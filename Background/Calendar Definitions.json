@@ -29,6 +29,20 @@
         {"monarch": "Elaine II", "start": "1720-03-26"},
         {"monarch": "Arryn III", "start": "1745-08-06"}
       ]
+    },
+    "DN": {
+      "type": "dynastic",
+      "monthLengths": [31, 28, 31, 30, 31, 30, 29, 29, 29, 29, 35, 33],
+      "monthNames": [
+        "January", "February", "March", "April", "May", "June",
+        "July", "August", "September", "October", "November", "Pralakar"
+      ],
+      "dynasties": [
+        {
+          "name": "Nayan",
+          "yearOne": { "calendar": "DR", "date": "1558-01-23" }
+        }
+      ]
     }
   },
   "moon": {
