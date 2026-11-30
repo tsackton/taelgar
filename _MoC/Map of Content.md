@@ -1,3 +1,7 @@
+---
+tags: [status/check/ai]
+---
+
 # Map of Content
 
 This directory contains information about how the vault is organized, including file structure, tags, and other metadata/front matter. It also contains information about how various frontmatter is used, and collections of pages to review and other cleanup auto-generated from frontmatter. 
@@ -16,6 +20,8 @@ Metadata is primarily used to control automatic header generation, and allow dat
 [[Vault Organization]] contains information about the actual directory structure of the Vault and how it is used / organized. 
 
 ## Scripts and Code
+
+[[Calendar Events]] explains dated events, the `DR` and `DR_end` shortcuts, and recurring festivals in the Obsidian month view.
 
 **Taelgarverse block references**
 
