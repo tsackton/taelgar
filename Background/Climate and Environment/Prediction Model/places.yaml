@@ -1,0 +1,10 @@
+# Native MapV4 pixels, rounded settlement-symbol positions. Locator input only.
+# Labeled world map registered to the PSB using the Aveil map-lab transform.
+# Checked against the symbols in the November 28, 2026 grid-free export.
+Darba: [4515, 7064]
+Tokra: [5209, 6881]
+Askandi: [5244, 7202]
+Karawa: [5607, 6912]
+Nayahar: [4756, 7711]
+Chardon: [3833, 5952]
+Arendum: [4521, 5693]

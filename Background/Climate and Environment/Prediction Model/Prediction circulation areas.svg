@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1780 1376" width="1780" height="1376">
+  <title>Regional circulation on the continental summer map</title>
+  <desc>Coloured outlines are a provisional reading of the circulation references. Hover over an area for its name. Open areas use the continental background. The axes follow the inner map frame of the continental pressure diagrams.</desc>
+  <image x="-60" y="-155" width="1900" height="1640" xlink:href="Prediction circulation preview.jpg"/>
+  <g id="systems" fill-opacity=".12" stroke-width="2">
+    <polygon fill="#5a8467" stroke="#315a3d" points="200,240 350,210 480,225 465,320 438,390 453,442 465,474 410,465 300,440 175,445"><title>Northern western storm coast</title></polygon>
+    <polygon fill="#d9a557" stroke="#896522" points="150,450 300,440 410,465 465,474 500,443 547,435 579,455 588,484 587,568 585,622 550,652 477,690 419,717 333,746 195,732"><title>Southern western coast</title></polygon>
+    <polygon fill="#b18d73" stroke="#805937" points="465,320 530,302 565,344 558,408 547,435 500,443 465,474 453,442 438,390"><title>Western mountain rain shadow</title></polygon>
+    <polygon fill="#9d94b3" stroke="#65517b" points="490,210 585,178 690,131 691,205 619,300 637,348 655,417 621,481 608,555 638,620 603,665 585,622 587,568 588,484 579,455 580,398 559,323 504,302"><title>Sentinel highlands</title></polygon>
+    <polygon fill="#598a84" stroke="#366c64" points="640,407 784,378 928,400 922,486 851,523 825,597 772,645 688,605 622,577 628,485"><title>Green Sea maritime inflow</title></polygon>
+    <polygon fill="#78a4be" stroke="#46738e" points="869,280 1077,211 1235,207 1326,273 1255,389 1115,419 928,400 820,370"><title>Northern Green Sea</title></polygon>
+    <polygon fill="#9bac9e" stroke="#59715f" points="832,488 936,461 999,496 1135,493 1249,524 1321,629 1465,686 1518,786 1430,791 1310,735 1150,686 1035,666 953,750 824,765 790,679"><title>Southern Green Sea</title></polygon>
+    <polygon fill="#88a7b7" stroke="#527b93" points="1390,245 1580,250 1660,390 1660,650 1525,758 1465,686 1360,632 1380,495"><title>Eastern ocean and island passages</title></polygon>
+    <polygon fill="#52a88f" stroke="#237861" points="337,715 420,683 478,679 518,691 554,682 580,682 597,694 580,716 555,743 545,770 580,809 609,856 644,901 657,941 556,974 455,980 353,930"><title>Nevos monsoon</title></polygon>
+    <polygon fill="#c1a35d" stroke="#896f26" points="518,691 567,643 639,646 693,672 728,723 727,767 701,793 681,815 650,838 616,838 580,809 545,770 555,743 580,716 597,694 580,682 554,682"><title>Nevos monsoon margin</title></polygon>
+    <polygon fill="#cc9663" stroke="#986132" points="616,838 650,838 681,815 701,793 727,767 791,765 841,839 893,867 899,931 858,963 775,958 699,923 644,901"><title>Sheltered Garamjala plateau</title></polygon>
+    <polygon fill="#d09267" stroke="#965734" points="963,772 1040,723 1150,704 1306,758 1399,800 1545,866 1657,941 1660,1060 1520,1120 1370,1112 1190,1068 1015,1009 921,934"><title>Great Desert interior</title></polygon>
+    <polygon fill="#86b167" stroke="#598640" points="455,980 556,974 657,941 699,923 775,958 805,1014 748,1059 631,1061 535,1049 448,1040"><title>Southern tropical rain belt</title></polygon>
+    <polygon fill="#65a9a3" stroke="#397d77" points="633,1061 748,1059 805,1014 859,1022 935,1066 952,1214 891,1250 774,1229 682,1181"><title>Humid tropical coast</title></polygon>
+    <polygon fill="#65a9a3" stroke="#397d77" points="1570,1150 1608,1135 1715,1158 1722,1205 1625,1216 1555,1235 1537,1210 1555,1181"><title>Humid tropical coast</title></polygon>
+  </g>
+  <g id="departures" fill-opacity=".13" stroke-width="3" stroke-dasharray="6,4">
+    <polygon fill="#337669" stroke="#21675a" points="505,461 532,456 557,461 575,483 569,532 570,562 562,595 543,628 499,633 482,619 478,595 481,568 490,538 483,506 488,481"><title>Enchanted forest moisture</title></polygon>
+    <polygon fill="#a777ac" stroke="#79487e" points="1438,286 1498,300 1519,398 1502,547 1501,695 1465,735 1402,733 1428,660 1442,548 1437,441 1411,387 1413,320"><title>Eastern Isles storm zone</title></polygon>
+  </g>
+</svg>

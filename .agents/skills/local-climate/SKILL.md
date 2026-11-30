@@ -1,16 +1,16 @@
 ---
 name: local-climate
-description: Estimate seasonal climate at a Taelgar map point, hex, named settlement or route using the readable prediction reference, the master map and global Earth land normals. Use for typical temperature, rainfall and blind point comparisons.
+description: Judge typical seasonal temperatures and rainfall anywhere on the Taelgar map using the continental and regional physical model, mapped geography and relevant Earth observations. Use for local climate, route contrasts and blind spot checks.
 ---
 
-Use the [prediction method](<../../../Background/Climate and Environment/Prediction Reference/Climate at a point.md>) and its seasonal circulation and map-evidence notes. Run the following from the vault root.
+Apply the [shared prediction method](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md>). Use its regional account and the mapped evidence for each fresh judgment. The Prediction Model folder contains all setting references for this skill. A place name locates the query and carries no separate climate parameters.
+
+From the vault root, gather evidence for the requested months or all twelve. Use native map pixels with `--point X Y`, a hex with `--hex`, a registered name with `--place`, or multiple places with `--route`. For an unregistered place request a hex or map position if the map cannot locate it. Use `--json` for the underlying measurements. For example:
 
 ```sh
-~/.local/miniforge3/envs/taelgar/bin/python _scripts/predict_climate.py --route Darba Tokra --month 7
+~/.local/miniforge3/envs/taelgar/bin/python _scripts/predict_climate.py --route Darba Tokra --month 1 4 7 10
 ```
 
-Use `--place NAME`, `--hex REF`, `--point X Y` in native MapV4 pixels, or `--route` for a sequence of names or hexes. An unregistered name needs map coordinates or a hex. Use `--month` for selected months and `--json` for all twelve months and the geographic and circulation-conditioned samples. `--spot-checks` runs a ready-made review across several parts of the continent.
+Form your own estimate from the seasonal cycle, the site's exposure and measured parallels that fit the particular climate variable. Name a comparison and its use where it materially determines a number. The helper reports Earth observations, including high and low elevation scenarios. It can also retrieve observations at an Earth coordinate you choose. A concentrated sample may still be useful for one variable and misleading for another. Report typical highs, lows and monthly totals with units. Include the principal uncertainty when it changes the usable answer. On open water, distinguish physical expectations from unavailable land-based normals.
 
-Report typical high and overnight low (normally whole °F), monthly precipitation and what the flow implies. Identify the month. Explain that the range describes Earth places and flag sparse samples, uncertain boundaries, or an important unknown height. Open water receives a qualitative circulation account. An elevation bracket supplied independently can be tested with `--elevation LOW_M HIGH_M`. Briefly explain the difference between the geographic comparison and the rainfall-conditioned one when it affects the answer.
-
-For blind trials use only the working reference, its map and the calculated Earth comparison. Keep previously played weather and the target's atlas, Gazetteer and habitat descriptions for review after generation. If a spot seems wrong, trace shared assumptions and test other coordinates before proposing a model revision. Dated weather and habitat still have separate pilot workflows.
+For a blind point comparison, keep drawn cover hidden and use only the inputs specified in the shared method. Make the point judgments before comparing them. For a repeatability test, start a fresh reading with the same inputs and withhold the previous results. Surface disagreements affecting climate character or play. A list of Earth medians from `--spot-checks` supplies evidence for this exercise.

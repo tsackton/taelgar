@@ -1,6 +1,6 @@
 # Taelgar Skills
 
-Last reviewed: **2026-11-29**
+Last reviewed: **2026-11-30**
 
 This guide covers the 38 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
 
@@ -85,12 +85,12 @@ The stages below are normally called by the session pipeline, except for the opt
 
 ## Climate, weather, and habitats
 
-Local climate uses the [prediction reference](<Background/Climate and Environment/Prediction Reference/Climate at a point.md>), the master map and global Earth land observations. Dated weather and habitat still use the earlier Dunmar and Chardon pilot described in the [engine guide](_scripts/taelgar_environment/README.md).
+All three skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). The skill interprets the mapped site and the regional physical account, using Earth observations to judge scale.
 
 | Skill | What it does | Example use case |
 | --- | --- | --- |
-| [local-climate](.agents/skills/local-climate/SKILL.md) | Estimates seasonal highs, lows, and precipitation from map geography and a readable circulation model. Shows Earth sample ranges and uncertain map inputs. | “What are July afternoons, nights, and rainfall like at Darba and an unnamed point inland?” |
-| [prepare-weather](.agents/skills/prepare-weather/SKILL.md) | Generates dated weather and daily highs and lows from a shared seed across places and route waypoints. | “Give me the next five days in Tokra using the same weather seed.” |
+| [local-climate](.agents/skills/local-climate/SKILL.md) | Judges seasonal highs, lows and rainfall using Taelgar circulation, map evidence and Earth comparisons chosen for the question. | “What are July afternoons, nights, and rainfall like at Darba and an unnamed point inland?” |
+| [prepare-weather](.agents/skills/prepare-weather/SKILL.md) | Develops a dated weather episode across places and continues from preceding days. | “Give me the next five days in Tokra continuing the storms we prepared.” |
 | [local-habitat](.agents/skills/local-habitat/SKILL.md) | Predicts habitat from annual climate and water, with an option to reveal mapped open ground, tree cover, and wetlands. | “Show me the habitats near the lower Hara, then reveal the mapped vegetation.” |
 
 ## Design, illustrations, and assets

@@ -1,16 +1,10 @@
 ---
 name: local-habitat
-description: Predict a Taelgar habitat at a map point, named settlement, hex or route in the Dunmar and Chardon prototype. Compare model-only placement with the vegetation depicted on the map.
+description: Infer Taelgar biome and local habitat from the shared annual climate, mapped terrain and water. Use for a point, hex, place or route and for blind comparison with the drawn vegetation.
 ---
 
-Run the habitat query from the vault with Tim’s taelgar Python environment.
+Use the [shared prediction method](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md>) to establish the annual water and temperature cycle, reusing a prior judgment for this site when available. Even a dated query needs the length and severity of the dry, cold or flooded season. Use the date for the appearance of the landscape.
 
-```sh
-~/.local/miniforge3/envs/taelgar/bin/python _scripts/environment.py habitat --point 5280 7200 --date 1752-07-15
-```
+Use the folder’s [habitat guide](<../../../Background/Climate and Environment/Prediction Model/Seasonal water and habitat.md>) to infer surrounding vegetation from that cycle, terrain and exposure. Then consider local departures such as a channel, lake margin, persistent snow or adopted magical moisture. Identify where soil, drainage, disturbance or land use leaves two habitats plausible. A river near the coordinate can sustain a local strip of trees without placing the whole site in a floodplain. Describe what travelers could see and the environmental reason for it. Use broader biome terms where the evidence supports only a broad answer.
 
-Accept `--place NAME`, `--hex REF`, or `--route WAYPOINT ...` as alternative locators. Use a representative stated date if the request omits one. Start with vegetation hidden. The surrounding habitat comes from the modeled annual climate and relief; a channel or lake can support a local patch. Keep the physical map observation distinct from the predicted habitat.
-
-For comparison with the artist’s vegetation, rerun at exactly the same point and date with `--vegetation`. Keep the climate-derived habitat in the answer. The plains symbol indicates open or partly open ground, from savanna to deep desert. The forest symbol indicates trees and can occur in sparse woods, upland pines, or dense jungle. Use the model’s climate and water evidence for ecological detail, and describe mixed symbols as neighborhood-scale patches. During blind testing, use only the engine’s results. Preserve unresolved land use and out-of-coverage points. [Engine and review sheet](../../../_scripts/taelgar_environment/README.md).
-
-When the DM wants to check the temperatures behind a habitat, add `--temperature-check`. Report any unusual months in the geographic comparison. The Earth calculation compares monthly temperatures. Ground habitat descriptions in the Taelgar model and the mapped evidence.
+For a blind run use the physical references and map with vegetation hidden. If the DM asks for a comparison, finish the prediction first and then rerun the same map query with `--vegetation`. Compare the exact cell with the surrounding marks. Open cover can include desert or savanna. Wooded cover can mean sparse trees, pines or dense tropical forest. Report disagreement without retroactively changing the prediction.

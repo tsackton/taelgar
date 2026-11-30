@@ -24,8 +24,6 @@ from PIL import Image, ImageChops, ImageDraw
 from scipy.ndimage import binary_fill_holes, label
 from scipy.spatial import cKDTree
 
-from .model import MODEL_DIR
-
 WORK = Path.home() / "Documents/RPGs/worldbuilding/taelgar-environment"
 DEFAULT_SOURCE = Path.home() / "Dropbox/TaeglarMaps/WorldMap/MapV4/base/taelgar-basemap.psb"
 STEP = 4
@@ -62,9 +60,14 @@ def point_for_hex(ref):
     return ((left + right) / 2, (top + bottom) / 2)
 
 
-def resolve_place(name):
+def resolve_place(name, registry=None):
     """Return the registered spelling and native coordinates of a named place."""
-    places = yaml.safe_load((MODEL_DIR / "geography" / "places.yaml").read_text(encoding="utf-8"))
+    if registry is None:
+        # Original pilot callers use their own registry. The skill supplies its
+        # model-local coordinates explicitly and can run without the pilot.
+        from .model import MODEL_DIR
+        registry = MODEL_DIR / "geography" / "places.yaml"
+    places = yaml.safe_load(registry.read_text(encoding="utf-8"))
     wanted = name.strip().casefold()
     for place, point in places.items():
         if wanted == place.casefold():
@@ -194,8 +197,24 @@ def _extract(source):
 
 
 class MapAtlas:
-    def __init__(self, cache_dir=None):
-        self.source = Path(os.environ.get("TAELGAR_MAP_PSB", DEFAULT_SOURCE)).expanduser()
+    def __init__(self, cache_dir=None, *, snapshot=None):
+        self.snapshot = Path(snapshot) if snapshot is not None and not os.environ.get("TAELGAR_MAP_PSB") else None
+        if self.snapshot is not None:
+            self.source = self.cache_path = self.snapshot
+        else:
+            self.source = Path(os.environ.get("TAELGAR_MAP_PSB", DEFAULT_SOURCE)).expanduser()
+            self.cache_path = self._source_cache(cache_dir)
+        with np.load(self.cache_path, allow_pickle=False) as data:
+            self.metadata = json.loads(str(data["meta"]))
+            if self.metadata["cache_version"] != CACHE_VERSION:
+                raise ValueError(f"Unsupported map layer version in {self.cache_path}.")
+            self._layers = {key: data[key] for key in data.files if key != "meta"}
+        self.width, self.height = self.metadata["native_size"]
+        grid = _coordinates().GEOMETRY
+        self.miles_per_pixel = grid["hexMiles"] / grid["hexPixels"]
+        self._trees = {}
+
+    def _source_cache(self, cache_dir):
         directory = Path(cache_dir or os.environ.get("TAELGAR_ENV_CACHE", WORK / "cache")).expanduser()
         try:
             before = self.source.stat()
@@ -203,8 +222,8 @@ class MapAtlas:
             raise FileNotFoundError(f"Set TAELGAR_MAP_PSB to the world master. Missing {self.source}") from None
         identity = f"{CACHE_VERSION}:{self.source.resolve()}:{before.st_size}:{before.st_mtime_ns}"
         key = hashlib.sha256(identity.encode()).hexdigest()[:20]
-        self.cache_path = directory / f"cartography-{key}.npz"
-        if not self.cache_path.exists():
+        cache_path = directory / f"cartography-{key}.npz"
+        if not cache_path.exists():
             directory.mkdir(parents=True, exist_ok=True)
             channels, meta = _extract(self.source)
             after = self.source.stat()
@@ -216,16 +235,10 @@ class MapAtlas:
                 temporary = Path(output.name)
             try:
                 np.savez_compressed(temporary, meta=json.dumps(meta), **channels)
-                os.replace(temporary, self.cache_path)
+                os.replace(temporary, cache_path)
             finally:
                 temporary.unlink(missing_ok=True)
-        with np.load(self.cache_path, allow_pickle=False) as data:
-            self.metadata = json.loads(str(data["meta"]))
-            self._layers = {key: data[key] for key in data.files if key != "meta"}
-        self.width, self.height = self.metadata["native_size"]
-        grid = _coordinates().GEOMETRY
-        self.miles_per_pixel = grid["hexMiles"] / grid["hexPixels"]
-        self._trees = {}
+        return cache_path
 
     def _distance(self, name, x, y):
         if name not in self._trees:

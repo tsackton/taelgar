@@ -1,16 +1,10 @@
 ---
 name: prepare-weather
-description: Generate or continue dated Taelgar weather in the Dunmar and Chardon prototype, including coherent weather along an itinerary and the effects of preceding days.
+description: Prepare or continue dated Taelgar weather at a map point or along a route using the shared local climate, regional circulation and preceding days.
 ---
 
-Run the shared environment engine from the vault using Tim’s taelgar Python environment.
+Use the [shared prediction method](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md>) for the seasonal baseline at the requested sites. Reuse an existing judgment for those sites and read the regional account in Prediction Model for the weather patterns that can occur in this season. The DM may give an episode or weather already experienced. This supplies the starting conditions.
 
-```sh
-~/.local/miniforge3/envs/taelgar/bin/python _scripts/environment.py weather --place Tokra --date 1752-07-15 --days 5 --seed 1
-```
+Choose one plausible regional development over the dates, then follow it across the terrain and time. Changes in cloud, wind, daytime highs, overnight lows and rain should agree. A break in the rain can warm the afternoon while upstream runoff still keeps a crossing high. Distinguish inferred effects from measured river conditions. For an itinerary use the actual dates and locations supplied. If dates or travel times are unspecified, state the assumed schedule; widely separated waypoints need credible elapsed time.
 
-Use an existing run’s seed when continuing or comparing points. If none is supplied, choose a seed and give it to the DM with the dates. Continue from the next DR date. The calendar has 365 days and skips February 29. Overlapping requests with the same model and seed reproduce the same weather. A new seed produces an alternative. Generation is provisional prep.
-
-Accept a named settlement, native pixel pair (`--point X Y`), hex reference (`--hex REF`), or an ordered `--route WAYPOINT ...`. For a route, `--days` is time at each waypoint and defaults to one. For unequal stops, query each dated leg with the same seed. Give each date’s modeled high and overnight low alongside the weather and any ground or river effects. Use the reader’s preferred unit, defaulting to whole degrees Fahrenheit. Mention the regional episode when it explains a change. Stay within the engine output during blind trials; report unsupported coverage directly. [Engine and review sheet](../../../_scripts/taelgar_environment/README.md).
-
-When the DM asks whether a place’s seasonal temperatures make sense, add `--temperature-check`. Compare the monthly climate normals with the Earth reference and give its sample coverage. A single hot afternoon or cold night belongs to the seeded weather sequence. Keep that distinction when discussing an unusual month.
+Give a dated sequence with daily high and low, conditions and the travel-relevant effects. Conclude with enough state to continue: latest date and location, the weather system's direction or phase, and lingering water, snow or ground conditions. For a continuation use the earlier sequence (including previously generated seeded pilot weather if supplied), preserve any overlapping dates and carry its state forward. If an earlier episode cannot be retrieved, ask for its last days before claiming continuity. A seed alone cannot reproduce an LLM judgment. The DR calendar has 365 days and skips February 29. Provisional prep stays in the response unless the DM asks to save it.

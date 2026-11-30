@@ -1,5 +1,22 @@
 # Taelgar environment prototype
 
+## Evidence for the local-climate skill
+
+The skill uses the map, the seasonal circulation notes and Earth comparisons to estimate Taelgar conditions. From the vault root, `predict_climate.py` retrieves the evidence used in that estimate.
+
+```sh
+ENV_PY="$HOME/.local/miniforge3/envs/taelgar/bin/python"
+"$ENV_PY" _scripts/predict_climate.py --place Darba --map-only
+"$ENV_PY" _scripts/predict_climate.py --spot-checks --month 1 4 7 10 --html
+"$ENV_PY" _scripts/predict_climate.py --earth-point 29.95 -90.07 --month 1 7
+```
+
+Taelgar queries report distances to mapped water, relief marks, coastal exposure and the physical system marked on the seasonal diagram. The Earth tables give the spread between comparable places. Use `--vegetation` to reveal the mapped cover after a blind reading. A standalone `--earth-point LAT LON` reads the original WorldClim grid for an independently chosen Earth coordinate. Repeat `--compare-earth LAT LON` to include additional cells alongside either kind of query. For land cells with complete data, `--json` includes all twelve monthly normals.
+
+[Prediction Model](<../../Background/Climate and Environment/Prediction Model/>) contains the skill's setting material, location registry, circulation polygons and preview, and the frozen 4-pixel map layers in `Prediction map layers.npz`. The helper reads this snapshot by default. To evaluate a different master, set `TAELGAR_MAP_PSB` to its path. The normal map extractor checks for an existing external cache and rebuilds it when needed. Both paths use the hex geometry in `taelgarverse-core` (`TAELGAR_MAP_CORE`). Earth comparisons read the WorldClim and Natural Earth sources or their local indexes (`TAELGAR_EARTH_DIR`). With `--map-only`, the packaged map, shared grid and Python environment suffice.
+
+## Earlier Dunmar and Chardon pilot
+
 The pilot predicts climate, habitat, and dated weather on land around Dunmar and the Gulf of Chardon. The comparison sheet opens directly in a browser. It contains six pairs of points, four seasonal dates, and eight weather seeds by default. All controls for the paired trials work offline.
 
 ## Use the sheet

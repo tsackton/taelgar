@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Query the readable climate reference using the master map and offline Earth data."""
+"""Gather Taelgar map evidence, seasonal circulation and WorldClim comparison data."""
 import argparse
 import calendar
 from html import escape
@@ -8,23 +8,27 @@ import math
 import sys
 
 from taelgar_environment.cartography import MapAtlas, point_for_hex, resolve_place
-from taelgar_environment.reference_climate import ClimateReference
+from taelgar_environment.reference_climate import (
+    CIRCULATION_DRAWING, REFERENCE, ClimateReference, EVIDENCE_GUIDANCE, earth_points,
+)
 
 
 def locations(args):
+    def locate(name):
+        return resolve_place(name, REFERENCE / "places.yaml")
     if args.spot_checks:
-        # Labels orient the reader. Only x and y enter the climate calculation.
-        return [resolve_place("Darba"), resolve_place("Tokra"),
+        # Labels are for navigation. Only coordinates enter the geographic lookup.
+        return [locate("Darba"), locate("Tokra"),
                 ("Unnamed point on the southern mainland", (4950, 7860)),
                 ("Western Green Sea hinterland", (6100, 5300)),
-                ("Outer Eastern Isles", (12194, 4446))]
+                ("Unnamed interior point", (9165, 7420))]
     if args.point is not None:
         return [("Map point", args.point)]
     if args.hex:
         return [(args.hex, point_for_hex(args.hex))]
     if args.place:
-        return [resolve_place(args.place)]
-    return [(p, point_for_hex(p)) if p[:1].isdigit() else resolve_place(p) for p in args.route]
+        return [locate(args.place)]
+    return [(p, point_for_hex(p)) if p[:1].isdigit() else locate(p) for p in args.route]
 
 
 def temperature(value):
@@ -37,16 +41,61 @@ def reading(row, metric):
     return f"{fmt(values['median'])} ({fmt(values['p10'])} to {fmt(values['p90'])})"
 
 
+def describe_earth(record, months):
+    requested, cell = record["requested"], record["cell"]
+    lines = [f"## Earth point ({requested['latitude_deg']:g}°, {requested['longitude_deg']:g}°)", "",
+             f"The requested coordinate falls in the 10′ cell centered at "
+             f"{cell['latitude_deg']:g}°, {cell['longitude_deg']:g}°."]
+    if record["status"] == "unavailable":
+        lines.append(record["reason"])
+    else:
+        lines += [f"The cell averages {cell['elevation_m']:,} m in elevation.",
+                  f"WorldClim {record['period']} monthly normals are interpolated from Earth observations.", "",
+                  "| Earth month | Mean daily high °F | Mean daily low °F | Mean precipitation mm/month |",
+                  "| --- | ---: | ---: | ---: |"]
+        for m in months:
+            row = record["months"][m-1]
+            lines.append(f"| {calendar.month_name[m]} | {temperature(row['high_c'])} | "
+                         f"{temperature(row['low_c'])} | {row['precip_mm']:g} |")
+    source = record["sources"][0]
+    lines += ["", f"[{source['title']}]({source['url']})"]
+    return "\n".join(lines)
+
+
+def describe_map(geo):
+    direct, site, point = geo["direct"], geo["approximate"], geo["point"]
+    lat = site["latitude_deg"]
+    surface = site['exposure']['site_landmass'] if direct['surface'] == 'land' else direct['surface']
+    lines = [f"Hex {point['hex'] or 'outside the named grid'} · {abs(lat):g}°{'N' if lat >= 0 else 'S'} · "
+             f"native pixel ({point['x']:g}, {point['y']:g}).", "",
+             f"The point lies on mapped {surface}. "
+             f"The nearest drawn coast is {site['coast_miles']:g} mi away, the nearest river "
+             f"{site['river_miles']:g} mi and the nearest lake {site['lake_miles']:g} mi. "
+             f"The sampling grid resolves about {site['map_resolution_miles']:.1f} mi.",
+             f"The local cell contains {', '.join(k for k, v in direct['feature_ink_in_cell'].items() if v) or 'no'} "
+             f"feature marks. Hill and mountain symbols give a terrain roughness score of {site['relief']:g} "
+             "in a neighborhood about 60 miles across. Scores run from 0 (little or no ink) to 1 (densely drawn, rugged terrain)."]
+    if site["coast_orientation"]:
+        lines.append(f"At 50–150 km the {site['coast_orientation']} quadrant faces the sea with mainland opposite.")
+    else:
+        lines.append(site["coast_orientation_note"])
+    lines.append("The map leaves site elevation, slope aspect, barrier height, river discharge, "
+                 "soil drainage and sea temperature unresolved.")
+    if "cover_ink_in_cell" in direct:
+        marks = ", ".join(k for k, v in direct["cover_ink_in_cell"].items() if v)
+        density = ", ".join(f"{k} {v:g}" for k, v in site["cover_in_neighborhood"].items())
+        lines += ["", "**Mapped vegetation reveal.** "
+                  f"The local cell shows {marks or 'no vegetation'} marks. "
+                  f"Neighborhood symbol densities (0–1) are {density}."]
+    return lines
+
+
 def describe(result, months):
     geo, circulation = result["map"], result["circulation"]
-    site, point = geo["approximate"], geo["point"]
-    lat = site["latitude_deg"]
-    lines = [f"## {result['label']}", "",
-             f"Hex {point['hex'] or 'outside the named grid'} · {abs(lat):g}°{'N' if lat >= 0 else 'S'} · "
-             f"{site['coast_miles']:g} mi to sea · native pixel ({point['x']:g}, {point['y']:g}).",
-             "", f"**{circulation['system']}** ({circulation['status']})."]
+    lines = [f"## {result['label']}", "", *describe_map(geo), "",
+             f"**{circulation['system']}** ({circulation['status']})."]
     if circulation["status"] == "transition":
-        lines.append("The point is near or between sketched areas. The numbers use geography alone.")
+        lines.append("The point is near or between sketched areas. The Earth comparison uses geography alone.")
     for name, record in circulation["systems"].items():
         if circulation["status"] == "transition" and name == circulation["system"]:
             continue
@@ -55,27 +104,29 @@ def describe(result, months):
                   f"**Northern winter.** {record['Northern winter']}"]
     for name, effect in circulation["departures"].items():
         lines += ["", f"**{name}** ({effect['location']}). {effect['consequence']}"]
-    lines += ["", result["numerical_status"]]
-    if any(m in (3, 4, 5, 9, 10, 11) for m in months):
-        lines.append("The summer and winter accounts bracket the transition seasons. Spring and autumn values use the corresponding Earth months.")
     data = result["earth"]
     if data is None:
+        lines += ["", result["numerical_status"]]
         return "\n".join(lines)
+    lines += ["", "### Comparable Earth climates", "", result["numerical_status"]]
+    if any(m in (3, 4, 5, 9, 10, 11) for m in months):
+        lines.append("The circulation accounts describe summer and winter. The Earth data also cover the intervening months.")
     names = {"geography": "Geography", "directional": "Coast orientation", "conditioned": "Seasonal rainfall match"}
-    selection = result["estimate"]
+    selection = result["earth_comparison"]
     if selection:
         target = data[selection]
-        lines += ["", "| Month | Typical high °F | Typical low °F | Precipitation mm/month |",
+        lines += ["", "| Earth month | Mean daily high °F | Mean daily low °F | Mean precipitation mm/month |",
                   "| --- | ---: | ---: | ---: |"]
         for m in months:
             row = target["months"][m - 1]
             values = [reading(row, key) for key in ("high_c", "low_c", "precip_mm")]
             lines.append(f"| {calendar.month_name[m]} | " + " | ".join(values) + " |")
-        lines += ["", f"Medians and middle 80% of {target['n_cells']:,} Earth cells, "
-                  f"{target['n_clusters']} geographic groups. " + " ".join(target["flags"])]
+        lines += ["", f"Medians and middle 80% across {target['n_cells']:,} Earth cells in "
+                  f"{target['n_clusters']} geographic groups. Each cell contributes its {data['period']} "
+                  "monthly average. " + " ".join(target["flags"])]
         examples = [f"{e['place']} ({e['place_distance_km']:g} km from sampled cell)" for e in target["examples"]]
         lines += ["", "Representative cells near " + " · ".join(examples) + "."]
-    lines += ["", "**What determined the numbers**", ""]
+    lines += ["", "**How Earth cells were selected**", ""]
     for key, label in names.items():
         group = data.get(key)
         if group is None:
@@ -89,7 +140,7 @@ def describe(result, months):
                 summaries.append(f"{calendar.month_abbr[m]} {temperature(row['high_c']['median'])}/"
                                  f"{temperature(row['low_c']['median'])}°F, {round(row['precip_mm']['median'])} mm")
             lines[-1] += " Median values are " + " and ".join(summaries) + "."
-    lines += [f"- Exposure. {site['coast_orientation_note']} {data['selection']['orientation']['detail']}",
+    lines += [f"- Exposure. {data['selection']['orientation']['detail']}",
               "- Elevation. " + ("The comparison uses the supplied elevation range." if data["selection"]["elevation_m"]
                                  else "Unknown at this point. Earth cells at any elevation can enter the comparison.")]
     for s in result["elevation_sensitivity"]:
@@ -102,31 +153,39 @@ def describe(result, months):
         else:
             detail = s["reason"] or "No comparable Earth cells."
         lines.append(f"- Earth sites at {lo:g} to {hi:g} m. {detail}")
+    lines += ["", " · ".join(f"[{s['title']}]({s['url']})" for s in data["sources"])]
     return "\n".join(line.rstrip() for line in lines)
 
 
-def review_page(results, months):
+def review_page(results, months, independent=()):
     """A portable point-review sheet with the actual working drawing behind the samples."""
     import base64
-    from io import BytesIO
     import xml.etree.ElementTree as ET
 
     import markdown
-    from PIL import Image
-    from taelgar_environment.reference_climate import REFERENCE
+
+    independent_html = "\n".join(markdown.markdown(describe_earth(r, months), extensions=["tables"])
+                                 for r in independent)
+    if not results:
+        return ("""<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Earth grid normals</title>
+<style>body{max-width:55rem;margin:2rem auto;padding:0 1rem;font:17px/1.5 system-ui}
+table{border-collapse:collapse}th,td{padding:.4rem;text-align:left;border-bottom:1px solid #bcc}</style>
+<main><h1>Earth grid normals</h1>""" + independent_html + "</main></html>")
 
     namespace = "http://www.w3.org/2000/svg"
     ET.register_namespace("", namespace)
     ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
-    svg = ET.parse(REFERENCE / "Circulation areas.svg").getroot()
+    svg = ET.parse(REFERENCE / CIRCULATION_DRAWING).getroot()
     background = svg.find(f"{{{namespace}}}image")
     href = "{http://www.w3.org/1999/xlink}href"
-    with Image.open(REFERENCE / background.attrib[href]) as chart:
-        chart.thumbnail((1550, 1550))
-        buffer = BytesIO()
-        chart.convert("RGB").save(buffer, format="JPEG", quality=83)
-    background.set(href, "data:image/jpeg;base64," + base64.b64encode(buffer.getvalue()).decode("ascii"))
-    headings = "".join(f"<th>{calendar.month_name[m]}</th>" for m in months)
+    preview = (REFERENCE / background.attrib[href]).resolve()
+    if not preview.is_relative_to(REFERENCE.resolve()) or preview.suffix.lower() not in (".jpeg", ".jpg"):
+        raise ValueError(f"{CIRCULATION_DRAWING} requires a JPEG preview inside {REFERENCE.name}.")
+    background.set(href, "data:image/jpeg;base64," + base64.b64encode(preview.read_bytes()).decode("ascii"))
+    show_months = any(r["earth"] is not None for r in results)
+    headings = ("".join(f"<th>{calendar.month_name[m]}</th>" for m in months) if show_months
+                else "<th>Latitude</th><th>Mapped surface</th>")
     rows, details = [], []
     for i, result in enumerate(results, 1):
         label = escape(result["label"])
@@ -138,15 +197,20 @@ def review_page(results, months):
                           attrib={"stroke-width": "2"})
             ET.SubElement(svg, f"{{{namespace}}}text", x=x, y=y, fill="white",
                           attrib={"text-anchor": "middle", "dy": "5.5", "font-size": "18"}).text = str(i)
-        group = result["earth"][result["estimate"]] if result["estimate"] else None
+        key = result["earth_comparison"]
+        group = result["earth"][key] if key else None
         cells = []
-        for m in months:
+        for m in (months if show_months else []):
             if group is None:
-                cells.append("<td>Qualitative only</td>")
+                cells.append("<td>No Earth sample</td>")
                 continue
             r = group["months"][m - 1]
             cells.append(f"<td><b>{temperature(r['high_c']['median'])} / {temperature(r['low_c']['median'])} °F</b>"
                          f"<br>{round(r['precip_mm']['median'])} mm</td>")
+        if not show_months:
+            lat = geo["latitude_deg"]
+            cells = [f"<td>{abs(lat):g}°{'N' if lat >= 0 else 'S'}</td>",
+                     f"<td>{escape(geo['exposure']['site_landmass'])}</td>"]
         assessment = escape(result["circulation"]["system"])
         if group and group["weak"]:
             assessment += "<br><em>Limited Earth comparison</em>"
@@ -155,20 +219,24 @@ def review_page(results, months):
         details.append(f"<details><summary>{i}. {label}</summary>"
                        f"{markdown.markdown(body, extensions=['tables'])}</details>")
     drawing = ET.tostring(svg, encoding="unicode")
+    table_title = "Earth comparisons at a glance" if show_months else "Map and circulation"
+    table_note = ("Each month gives Earth median daily highs and lows (°F) and monthly precipitation (mm). "
+                  "Open a point for the range across Earth cells." if show_months else
+                  "Open a point for mapped rivers, lakes, relief and seasonal circulation.")
     return f"""<!doctype html><html lang="en"><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Taelgar climate spot checks</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Taelgar climate evidence</title>
 <style>body{{font:17px/1.55 system-ui,sans-serif;margin:auto;max-width:62rem;padding:2rem;color:#173338}}
 h1,h2{{font-family:Georgia,serif;line-height:1.2}}table{{border-collapse:collapse;width:100%}}th,td{{text-align:left;padding:.65rem;border-bottom:1px solid #c2d0ca;vertical-align:top}}thead th{{background:#e9efec}}
 details{{margin:1rem 0;border-bottom:1px solid #c2d0ca;padding:.5rem 0}}summary{{cursor:pointer;font-weight:650}}
 svg{{max-width:100%;height:auto}}em{{color:#795024}}.scroll{{overflow-x:auto}}@media(max-width:600px){{body{{padding:.75rem;font-size:15px}}th,td{{padding:.4rem}}details{{overflow-x:auto}}}}</style>
-<main><h1>Taelgar climate spot checks</h1><p>Typical daytime high, overnight low and precipitation for the month.
-The figures are medians across Earth places selected using the Taelgar reference. Open a point for ranges and sample names.</p>
-<div class="scroll"><table><thead><tr><th>Point</th>{headings}<th>Regional influence</th></tr></thead>
+<main><h1>Evidence for the local-climate skill</h1><p>{escape(EVIDENCE_GUIDANCE)}</p>
+<h2>{table_title}</h2><p>{table_note}</p>
+<div class="scroll"><table><thead><tr><th>Taelgar point</th>{headings}<th>Taelgar circulation</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
 <details><summary>See the points and circulation areas on the continental map</summary>
 <p>Solid outlines are provisional areas of seasonal circulation. Dashed outlines mark regional magical influences.
 The chart covers part of the native basemap. Points beyond its frame receive the continental background.</p>{drawing}</details>
-<h2>Inspect a point</h2>{''.join(details)}</main></html>"""
+<h2>Inspect a point</h2>{''.join(details)}{independent_html}</main></html>"""
 
 
 def main():
@@ -177,35 +245,55 @@ def main():
     loc.add_argument("--place")
     loc.add_argument("--hex")
     loc.add_argument("--point", type=float, nargs=2, metavar=("X", "Y"))
+    loc.add_argument("--earth-point", type=float, nargs=2, metavar=("LAT", "LON"),
+                     help="Read the WorldClim cell at supplied Earth coordinates")
     loc.add_argument("--route", nargs="+", metavar="PLACE_OR_HEX")
     loc.add_argument("--spot-checks", action="store_true")
     parser.add_argument("--month", nargs="+", type=int, choices=range(1, 13), metavar="1..12",
                         default=[1, 7], help="Months to show in the text report (default January and July)")
     parser.add_argument("--elevation", type=float, nargs=2, metavar=("LOW_M", "HIGH_M"),
                         help="Compare Earth sites in this independently supplied elevation range")
+    parser.add_argument("--vegetation", action="store_true", help="Reveal mapped cover after a blind prediction")
+    parser.add_argument("--map-only", action="store_true", help="Read the Taelgar map and circulation without loading Earth data")
+    parser.add_argument("--compare-earth", type=float, nargs=2, metavar=("LAT", "LON"), action="append",
+                        default=[], help="Add an independently chosen Earth grid cell to the evidence (repeatable)")
     output = parser.add_mutually_exclusive_group()
     output.add_argument("--json", action="store_true", help="All months, sample provenance and map evidence")
     output.add_argument("--html", action="store_true", help="Write a self-contained spot-check page to stdout")
     args = parser.parse_args()
     try:
+        if args.earth_point is not None and (args.vegetation or args.elevation or args.map_only):
+            raise ValueError("Use vegetation, elevation and map-only options with a Taelgar location.")
+        if args.map_only and (args.elevation or args.compare_earth):
+            raise ValueError("A map-only query takes no Earth comparisons or Earth elevation bounds.")
         if args.elevation and (not all(map(math.isfinite, args.elevation)) or args.elevation[0] > args.elevation[1]):
             raise ValueError("Give finite elevation bounds in increasing order.")
-        sites = locations(args)
-        model, atlas = ClimateReference(), MapAtlas()
+        earth_coords = ([args.earth_point] if args.earth_point is not None else []) + args.compare_earth
+        comparisons = earth_points(earth_coords)
         results = []
-        for label, (x, y) in sites:
-            result = model.predict(atlas, x, y, args.elevation)
-            result["label"] = label
-            results.append(result)
+        if args.earth_point is None:
+            model, atlas = ClimateReference(), MapAtlas(snapshot=REFERENCE / "Prediction map layers.npz")
+            for label, (x, y) in locations(args):
+                result = model.evidence(atlas, x, y, args.elevation, cover=args.vegetation, include_earth=not args.map_only)
+                results.append({**result, "label": label})
         if args.json:
-            print(json.dumps(results if args.route or args.spot_checks else results[0], indent=2,
-                             ensure_ascii=False, allow_nan=False))
+            if args.earth_point is not None:
+                payload = comparisons if args.compare_earth else comparisons[0]
+            elif comparisons:
+                payload = {"product": "climate_evidence_collection", "sites": results, "earth_points": comparisons}
+            else:
+                payload = results if args.route or args.spot_checks else results[0]
+            print(json.dumps(payload, indent=2, ensure_ascii=False, allow_nan=False))
         elif args.html:
-            print(review_page(results, args.month))
+            print(review_page(results, args.month, comparisons))
         else:
-            print("# Climate from the prediction reference\n")
-            print("Monthly averages on land. Parentheses show the middle 80% of comparable Earth places.")
-            print("\n" + "\n\n".join(describe(r, args.month) for r in results))
+            if results:
+                print("# Evidence for the local-climate skill\n")
+                print(EVIDENCE_GUIDANCE + "\n")
+                print("\n\n".join(describe(r, args.month) for r in results))
+            if comparisons:
+                print("\n" if results else "# Earth grid normals\n")
+                print("\n\n".join(describe_earth(r, args.month) for r in comparisons))
     except (ValueError, FileNotFoundError, OSError, RuntimeError) as exc:
         print(f"Climate query failed: {exc}", file=sys.stderr)
         return 1
