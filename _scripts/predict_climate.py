@@ -7,28 +7,26 @@ import json
 import math
 import sys
 
-from taelgar_environment.cartography import MapAtlas, point_for_hex, resolve_place
+from taelgar_environment.cartography import MapAtlas, place_locator, point_for_hex
 from taelgar_environment.reference_climate import (
     CIRCULATION_DRAWING, REFERENCE, ClimateReference, EVIDENCE_GUIDANCE, earth_points,
 )
 
 
 def locations(args):
-    def locate(name):
-        return resolve_place(name, REFERENCE / "places.yaml")
     if args.spot_checks:
         # Labels are for navigation. Only coordinates enter the geographic lookup.
-        return [locate("Darba"), locate("Tokra"),
+        return [place_locator("Darba"), place_locator("Tokra"),
                 ("Unnamed point on the southern mainland", (4950, 7860)),
                 ("Western Green Sea hinterland", (6100, 5300)),
                 ("Unnamed interior point", (9165, 7420))]
     if args.point is not None:
         return [("Map point", args.point)]
     if args.hex:
-        return [(args.hex, point_for_hex(args.hex))]
+        return [(args.hex, args.hex)]
     if args.place:
-        return [locate(args.place)]
-    return [(p, point_for_hex(p)) if p[:1].isdigit() else locate(p) for p in args.route]
+        return [place_locator(args.place)]
+    return [(p, p) if p[:1].isdigit() else place_locator(p) for p in args.route]
 
 
 def temperature(value):
@@ -62,11 +60,11 @@ def describe_earth(record, months):
     return "\n".join(lines)
 
 
-def describe_map(geo):
+def describe_map(geo, locator=None):
     direct, site, point = geo["direct"], geo["approximate"], geo["point"]
     lat = site["latitude_deg"]
     surface = site['exposure']['site_landmass'] if direct['surface'] == 'land' else direct['surface']
-    lines = [f"Hex {point['hex'] or 'outside the named grid'} · {abs(lat):g}°{'N' if lat >= 0 else 'S'} · "
+    lines = [f"Hex {locator or point['hex'] or 'outside the named grid'} · {abs(lat):g}°{'N' if lat >= 0 else 'S'} · "
              f"native pixel ({point['x']:g}, {point['y']:g}).", "",
              f"The point lies on mapped {surface}. "
              f"The nearest drawn coast is {site['coast_miles']:g} mi away, the nearest river "
@@ -92,7 +90,7 @@ def describe_map(geo):
 
 def describe(result, months):
     geo, circulation = result["map"], result["circulation"]
-    lines = [f"## {result['label']}", "", *describe_map(geo), "",
+    lines = [f"## {result['label']}", "", *describe_map(geo, result.get("locator")), "",
              f"**{circulation['system']}** ({circulation['status']})."]
     if circulation["status"] == "transition":
         lines.append("The point is near or between sketched areas. The Earth comparison uses geography alone.")
@@ -272,9 +270,13 @@ def main():
         comparisons = earth_points(earth_coords)
         results = []
         if args.earth_point is None:
-            model, atlas = ClimateReference(), MapAtlas(snapshot=REFERENCE / "Prediction map layers.npz")
-            for label, (x, y) in locations(args):
+            model, atlas = ClimateReference(), MapAtlas()
+            for label, location in locations(args):
+                locator = location if isinstance(location, str) else None
+                x, y = point_for_hex(locator) if locator else location
                 result = model.evidence(atlas, x, y, args.elevation, cover=args.vegetation, include_earth=not args.map_only)
+                if locator:
+                    result["locator"] = locator
                 results.append({**result, "label": label})
         if args.json:
             if args.earth_point is not None:

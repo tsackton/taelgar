@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/metadata, status/check/lint]
+tags: [place, status/cleanup/metadata, status/check/lint, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 ancestry: Dunmari
@@ -28,7 +28,7 @@ A Dunmari city in the foothills of the [[Yuvanti Mountains]], a center of trade 
 
 %%^Metadata:map:v1%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: 15.09.F.12}
 %%^End%%
 
 %%^povNotes:v1%%

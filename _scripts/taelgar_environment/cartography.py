@@ -15,6 +15,7 @@ import logging
 import math
 import os
 from pathlib import Path
+import re
 import sys
 import tempfile
 
@@ -60,19 +61,69 @@ def point_for_hex(ref):
     return ((left + right) / 2, (top + bottom) / 2)
 
 
-def resolve_place(name, registry=None):
-    """Return the registered spelling and native coordinates of a named place."""
-    if registry is None:
-        # Original pilot callers use their own registry. The skill supplies its
-        # model-local coordinates explicitly and can run without the pilot.
-        from .model import MODEL_DIR
-        registry = MODEL_DIR / "geography" / "places.yaml"
-    places = yaml.safe_load(registry.read_text(encoding="utf-8"))
+GAZETTEER = Path(__file__).resolve().parents[2] / "Gazetteer"
+
+
+def _note_names(path):
+    """Look only at frontmatter when resolving a display name or alias."""
+    with path.open(encoding="utf-8-sig") as handle:
+        if handle.readline().strip() != "---":
+            return []
+        header = []
+        for line in handle:
+            if line.strip() in ("---", "..."):
+                break
+            header.append(line)
+        else:
+            return []
+    try:
+        metadata = yaml.load("".join(header), Loader=yaml.BaseLoader)
+    except yaml.YAMLError:
+        return []  # One malformed note should not suppress valid aliases elsewhere.
+    if not isinstance(metadata, dict):
+        return []
+    aliases = metadata.get("aliases", [])
+    if not isinstance(aliases, list):
+        aliases = [aliases]
+    return [v.casefold() for v in [metadata.get("name"), *aliases] if isinstance(v, str)]
+
+
+def place_locator(name, gazetteer=None):
+    """Read the world-map locator from the named Gazetteer note."""
+    root = GAZETTEER if gazetteer is None else gazetteer
     wanted = name.strip().casefold()
-    for place, point in places.items():
-        if wanted == place.casefold():
-            return place, tuple(point)
-    raise ValueError(f"Unregistered place {name!r}. Available: {', '.join(sorted(places))}. Or use map coordinates.")
+    notes = sorted(root.rglob("*.md"))
+    matches = [p for p in notes if wanted == p.stem.casefold()
+               or wanted == p.relative_to(root).with_suffix("").as_posix().casefold()]
+    if not matches:
+        matches = [p for p in notes if wanted in _note_names(p)]
+    if not matches:
+        raise ValueError(f"No Gazetteer place named {name!r}. Supply its note name, a hex, or map coordinates.")
+    if len(matches) > 1:
+        paths = ", ".join(p.relative_to(root).with_suffix("").as_posix() for p in matches)
+        raise ValueError(f"Ambiguous place {name!r}. Use a Gazetteer-relative name: {paths}.")
+    note = matches[0]
+    blocks = re.findall(r"^%%\^Metadata:map:v1%%[ \t]*\n(.*?)^%%\^End%%[ \t]*$", note.read_text(encoding="utf-8"),
+                        flags=re.MULTILINE | re.DOTALL)
+    if len(blocks) != 1:
+        raise ValueError(f"{note.stem} needs one Metadata:map:v1 block. Supply a hex or map coordinates.")
+    try:
+        metadata = yaml.safe_load(blocks[0])
+    except yaml.YAMLError:
+        raise ValueError(f"Cannot read the map metadata in {note.name}.") from None
+    locations = metadata.get("locations") if isinstance(metadata, dict) else None
+    if not isinstance(locations, list) or len(locations) != 1:
+        raise ValueError(f"{note.stem} does not identify a single location. Supply a specific hex or map coordinates.")
+    entry = locations[0]
+    locator = entry.get("locator") if isinstance(entry, dict) and entry.get("map") == "world" else None
+    if not isinstance(locator, str) or not locator.strip():
+        raise ValueError(f"{note.stem} has no usable world-map locator. Supply a hex or map coordinates.")
+    return note.stem, locator
+
+
+def resolve_place(name, gazetteer=None):
+    label, locator = place_locator(name, gazetteer)
+    return label, point_for_hex(locator)
 
 
 def point_for_place(name):
@@ -197,13 +248,9 @@ def _extract(source):
 
 
 class MapAtlas:
-    def __init__(self, cache_dir=None, *, snapshot=None):
-        self.snapshot = Path(snapshot) if snapshot is not None and not os.environ.get("TAELGAR_MAP_PSB") else None
-        if self.snapshot is not None:
-            self.source = self.cache_path = self.snapshot
-        else:
-            self.source = Path(os.environ.get("TAELGAR_MAP_PSB", DEFAULT_SOURCE)).expanduser()
-            self.cache_path = self._source_cache(cache_dir)
+    def __init__(self, cache_dir=None):
+        self.source = Path(os.environ.get("TAELGAR_MAP_PSB", DEFAULT_SOURCE)).expanduser()
+        self.cache_path = self._source_cache(cache_dir)
         with np.load(self.cache_path, allow_pickle=False) as data:
             self.metadata = json.loads(str(data["meta"]))
             if self.metadata["cache_version"] != CACHE_VERSION:

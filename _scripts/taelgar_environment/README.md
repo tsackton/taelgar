@@ -13,7 +13,7 @@ ENV_PY="$HOME/.local/miniforge3/envs/taelgar/bin/python"
 
 Taelgar queries report distances to mapped water, relief marks, coastal exposure and the physical system marked on the seasonal diagram. The Earth tables give the spread between comparable places. Use `--vegetation` to reveal the mapped cover after a blind reading. A standalone `--earth-point LAT LON` reads the original WorldClim grid for an independently chosen Earth coordinate. Repeat `--compare-earth LAT LON` to include additional cells alongside either kind of query. For land cells with complete data, `--json` includes all twelve monthly normals.
 
-[Prediction Model](<../../Background/Climate and Environment/Prediction Model/>) contains the skill's setting material, location registry, circulation polygons and preview, and the frozen 4-pixel map layers in `Prediction map layers.npz`. The helper reads this snapshot by default. To evaluate a different master, set `TAELGAR_MAP_PSB` to its path. The normal map extractor checks for an existing external cache and rebuilds it when needed. Both paths use the hex geometry in `taelgarverse-core` (`TAELGAR_MAP_CORE`). Earth comparisons read the WorldClim and Natural Earth sources or their local indexes (`TAELGAR_EARTH_DIR`). With `--map-only`, the packaged map, shared grid and Python environment suffice.
+[Prediction Model](<../../Background/Climate and Environment/Prediction Model/>) contains the climate reference and circulation diagrams. A named query uses the Gazetteer note’s single world-map locator in its `Metadata:map:v1` block. Use a hex or native pixel coordinates to specify an endpoint, an unmapped place, or an exact site inside a hex. The shared MapV4 grid converts the locator to its center. The live `taelgar-basemap.psb` in Dropbox supplies physical and vegetation layers. The extractor reuses its local cache until the master changes; the next query refreshes it. `TAELGAR_MAP_PSB`, `TAELGAR_MAP_CORE` and `TAELGAR_EARTH_DIR` override the master, shared grid and external Earth data locations respectively.
 
 ## Earlier Dunmar and Chardon pilot
 
@@ -33,7 +33,7 @@ ENV_PY="$HOME/.local/miniforge3/envs/taelgar/bin/python"
 "$ENV_PY" _scripts/environment.py serve
 ```
 
-The sheet is written to `~/Documents/RPGs/worldbuilding/taelgar-environment/environment-review.html`. The server prints its loopback address. In the live sheet, click a map or use the lookup form to enter a registered place such as Darba, a hex, or native pixel coordinates. A point outside the two pilot areas returns a coverage message. Leave the server running while using live queries. Run `review` again and reload the browser to update the six precomputed comparisons after editing the data. Restart the server after changing Python code or the master map.
+The sheet is written to `~/Documents/RPGs/worldbuilding/taelgar-environment/environment-review.html`. The server prints its loopback address. In the live sheet, click a map or use the lookup form to enter a mapped place such as Darba, a hex, or native pixel coordinates. A point outside the two pilot areas returns a coverage message. Leave the server running while using live queries. Run `review` again and reload the browser to update the six precomputed comparisons after editing the data. Restart the server after changing Python code or the master map.
 
 ## Query the engine
 
@@ -45,7 +45,7 @@ The sheet is written to `~/Documents/RPGs/worldbuilding/taelgar-environment/envi
 "$ENV_PY" _scripts/environment.py weather --route Darba Tokra Askandi --date 1752-07-15 --days 2 --seed 7
 ```
 
-All three queries return JSON. They accept a registered settlement, a native Photoshop point (`x` right, `y` down), a Taelgar map hex (such as `15.09.E.01`), or an ordered route of settlements and hexes. Names resolve to map coordinates. A single hex resolves to its center, so a town or a river elsewhere in that hex can have different conditions. Climate and habitat sample every waypoint on the requested date. Weather advances the DR date by the requested days at each waypoint. A one-day stop is the route default. For unequal stops, query consecutive legs with the same seed. DR uses 365 days every year.
+All three queries return JSON. They accept a mapped Gazetteer place, a native Photoshop point (`x` right, `y` down), a Taelgar map hex (such as `15.09.E.01`), or an ordered route of settlements and hexes. Names resolve to map coordinates. A single hex resolves to its center, so a town or a river elsewhere in that hex can have different conditions. Climate and habitat sample every waypoint on the requested date. Weather advances the DR date by the requested days at each waypoint. A one-day stop is the route default. For unequal stops, query consecutive legs with the same seed. DR uses 365 days every year.
 
 To make another standalone sheet, use `review --year 1748 --seed 25 --seeds 12 --output FILE`. Its four trials begin on the fifteenth of January, April, July, and October.
 
@@ -74,7 +74,7 @@ To prepare another machine, run these commands from the vault root. The first do
 
 | Editable source | What changes |
 | --- | --- |
-| [geography](<../../Background/Climate and Environment/Model/geography/>) | Coverage, moisture corridors, their strength and width, the Yuvanti barrier, local water contributions, and a short list of verified settlement coordinates. Geometry uses the native canvas. |
+| [geography](<../../Background/Climate and Environment/Model/geography/>) | Coverage, moisture corridors, their strength and width, the Yuvanti barrier, local water contributions. Geometry uses the native canvas. |
 | [climate](<../../Background/Climate and Environment/Model/climate/>) | Regional temperature calibration, rainfall opportunity, coastal influence, and seasonal winds. The annual cycle interpolates between midmonth anchors. |
 | [weather](<../../Background/Climate and Environment/Model/weather/>) | Seasonal selection weights, duration, strength, and local timing of regional episodes. A seed and DR date determine the same regional history regardless of the query order. |
 | [habitats](<../../Background/Climate and Environment/Model/habitats/placement.yaml>) | Ordered placement rules using the annual cycle, near-water patches, interpretation of mapped cover, and seasonal descriptions. |

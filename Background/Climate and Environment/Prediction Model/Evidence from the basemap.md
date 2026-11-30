@@ -6,7 +6,7 @@ POV: modern
 ---
 # Evidence from the basemap
 
-The native MapV4 canvas is 14,400 × 14,400 pixels, north up. Each 40-pixel main hex spans 24 miles. The gridded and grid-free exports use the same coordinates. The packaged `Prediction map layers.npz` holds the extracted coast, lake, river, relief and optional vegetation layers in four-pixel cells, about 2.4 miles across. Queries normally read that snapshot. An explicit `TAELGAR_MAP_PSB` selects a different layered master. Place names in `places.yaml` are locators only.
+The native MapV4 canvas is 14,400 × 14,400 pixels, north up. Each 40-pixel main hex spans 24 miles. The gridded and grid-free exports use the same coordinates. The helper reads the live Photoshop master and caches its coast, lake, river, relief and optional vegetation layers in four-pixel cells, about 2.4 miles across. The next query rebuilds the cache after the master changes. Set `TAELGAR_MAP_PSB` only to select a different master. Named queries use the center of the world-map locator in the Gazetteer note's `Metadata:map:v1` block.
 
 | Reading | What it supports |
 | --- | --- |

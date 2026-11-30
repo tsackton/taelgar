@@ -74,8 +74,6 @@ def map_evidence(atlas, x, y, *, cover=False):
         }
         approximate["cover_in_neighborhood"] = {name: site[layer] for name, layer in COVER_LAYERS.items()}
     sources = [atlas.metadata["source"], "MapV4 hex grid and latitude graticule", "1780 × 1376 seasonal diagram background"]
-    if getattr(atlas, "snapshot", None) is not None:
-        sources.insert(0, atlas.snapshot.name)
     return {"status": "ok", "point": {"x": x, "y": y, "hex": site["hex"]}, "direct": direct,
             "approximate": approximate, "unknown": unknown,
             "sources": sources}

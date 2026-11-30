@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 ancestry: Dunmari
@@ -31,7 +31,7 @@ not sure, but definitely a big religious/ceremonial aspect and big royal adminis
 
 %%^Metadata:map:v1%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: 17.08.G.01}
 %%^End%%
 
 %%^povNotes:v1%%

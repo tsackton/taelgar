@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/ai]
 typeOf: settlement
 typeOfAlias: town
 name: Karawa
@@ -49,7 +49,7 @@ The fields: To the southeast of town, some small scale agriculture provides a bi
 
 %%^Metadata:map:v1%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: 15.10.B.01}
 %%^End%%
 
 %%^povNotes:v1%%

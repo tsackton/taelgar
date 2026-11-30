@@ -6,7 +6,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import environment
-from taelgar_environment import temperature_check
+from taelgar_environment import cartography, temperature_check
 from taelgar_environment.model import EnvironmentModel
 
 
@@ -20,6 +20,9 @@ class PilotAtlas:
 
 
 def query(monkeypatch, command, *options):
+    # These tests exercise optional temperature checks at two positions inside the pilot.
+    sites = {"Darba": (4515, 7064), "Tokra": (5209, 6881)}
+    monkeypatch.setattr(cartography, "point_for_place", sites.__getitem__)
     monkeypatch.setattr(sys, "argv", ["environment.py", command, "--date", "1752-01-31", *options])
     return environment.point_query(environment.arguments(), EnvironmentModel(), PilotAtlas())
 

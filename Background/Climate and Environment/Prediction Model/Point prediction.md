@@ -6,7 +6,7 @@ POV: modern
 ---
 # Point prediction
 
-Use this folder as the complete Taelgar reference for a climate, weather or habitat query. The physical accounts supply the seasonal pattern. Earth observations help the reader estimate its magnitude. Reuse the same local climate when generating an episode or inferring a habitat.
+This folder holds the climate model for weather, climate and habitat queries. Use a place note only to resolve its name and world-map locator. The physical accounts supply the seasonal pattern. Earth observations help the reader estimate its magnitude. Reuse the same local climate when generating an episode or inferring a habitat.
 
 ## Find the point and its air supply
 
@@ -35,7 +35,7 @@ Give typical daily high and overnight low in °F and total precipitation in mm/m
 ~/.local/miniforge3/envs/taelgar/bin/python _scripts/predict_climate.py --route Darba Tokra --month 1 4 7 10
 ```
 
-`--earth-point LAT LON` looks up a 10′ WorldClim land cell. Add repeatable `--compare-earth LAT LON` to a query for additional parallels. `--json` includes all twelve months; `--html` displays the helper's evidence. External runtime inputs are the WorldClim/Natural Earth data and the shared MapV4 hex software. The extracted Taelgar map is in this folder. The skill makes the Taelgar estimate.
+`--earth-point LAT LON` looks up a 10′ WorldClim land cell. Add repeatable `--compare-earth LAT LON` to a query for additional parallels. `--json` includes all twelve months; `--html` displays the helper's evidence. Runtime inputs are the live MapV4 Photoshop master, shared hex geometry and the WorldClim/Natural Earth data. The skill makes the Taelgar estimate.
 
 ## Blind spot checks
 

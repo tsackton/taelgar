@@ -85,7 +85,7 @@ The stages below are normally called by the session pipeline, except for the opt
 
 ## Climate, weather, and habitats
 
-All three skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). The skill interprets the mapped site and the regional physical account, using Earth observations to judge scale.
+All three skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). Place-note map locators and the live Photoshop master locate the site. The skills interpret its regional physical account, using Earth observations to judge scale.
 
 | Skill | What it does | Example use case |
 | --- | --- | --- |
