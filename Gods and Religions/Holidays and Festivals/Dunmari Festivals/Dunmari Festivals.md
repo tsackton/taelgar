@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, status/check/lint]
+tags: [background, status/check/lint, status/check/ai]
 name: Dunmari Festivals
 dm_owner: tim
 dm_notes: none
@@ -18,7 +18,7 @@ The major festivals of the religious cycle are:
 
 - The Night of Whispers, celebrated on the first new moon of the year, following the Festival of the New Dawn, usually in February. Traditionally seen as a time when the gods are far away, and lost spirits haunt the night. Prayers for lost souls, and remembrance of those who have faded away, are common. Sometimes associated with Adra, who some Dunmari claim was born on the first new moon of the year. 
 
-- The [[Festival of Rebirth]], on the first full moon after the vernal equinox, usually in early April, marking the beginning of summer. A feast day celebrating Jeevali’s resurrection. This is one of the most important festivals of the year, and is almost always associated with large communal fairs and celebrations around temples, and the coming together of dispersed communities. Strongly associated with Jeevali and Bhishma.
+- The [[Festival of Rebirth]] marks the beginning of summer, usually in early April. The vigil begins at the second local sunset of the first full lunar phase whose midpoint follows the spring equinox. The feast follows the next day and celebrates Jeevali’s resurrection. This is one of the most important festivals of the year, and is almost always associated with large communal fairs and celebrations around temples, and the coming together of dispersed communities. Strongly associated with Jeevali and Bhishma.
 
 - The [[Feast of Bhishma]], starting the night before the third new moon after the Festival of Rebirth, usually in mid-June and marking the end of summer. A celebration of Bhishma’s ascension to godhood, as well as the founding of Dunmar. The first day is a day of remembrance, the second is a pure celebration, a feast and party holiday, usually celebrated with family and kin, not necessarily involving travel back to villages or temples. However, it was a time when the Mystai of Bhishma gathered for their annual council and gathering. This is usually around the summer solstice.
 

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/cleanup/metadata, status/check/lint]
+tags: [person, status/cleanup/metadata, status/check/lint, status/check/ai]
 species: human
 ancestry: Dunmari
 campaignInfo:
@@ -38,7 +38,7 @@ POV: 1748
 
 Johar is a confidant and close friend of [[Kenzo]]'s from the [[Lakan Monastery]] in [[Tokra]]. He works in the [[Tokra]] [[Archives]], primarily interested in documenting the miracles of [[Laka]], and the history of the [[Lakan Monastery]] and the community there.
 
-%%SECRET[v2:3144b8559c38b97ea299118a33fa6626]%%
+%%SECRET[v2:43e9ada9e6fd5933610267a437baaef2]%%
 
 %%^Metadata:names:v1%%
 - {name: Johar, language: unknown, pronunciation: JOH-hur, notes: "Proposed from the Dunmari cultural context and the Hindi analogue in Languages: j as in judge, a long o, an audible h, a reduced final vowel and a light r, with initial stress. The documented Persian alternative could instead favor jo-HAR. The name's specific language and accepted pronunciation are not established.", status: proposed}

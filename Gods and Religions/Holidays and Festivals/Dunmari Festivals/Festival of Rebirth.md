@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/fivesiblings, status/check/lint]
+tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
 typeOf: holiday
 fc-date: 1748-04-06
 name: Festival of Rebirth
@@ -11,7 +11,7 @@ POV: modern
 ---
 # The Festival of Rebirth
 
-The Festival of Rebirth is a major religious event in the Dunmari calendar, the most significant feast day of the goddess [[Jeevali]]. It is celebrated on the first full moon after the vernal equinox, marking the beginning of summer. It is the remembrance and thanks of Jeevali's resurrection during the [[Founding of Dunmar]]. As one of the most important festivals in the [[Dunmari Festivals|Dunmari religious calendar]], it is typically always associated with large communal fairs and celebrations around temples, and the coming together of dispersed communities, especially in the more nomadic [[Eastern Dunmar]]. 
+The Festival of Rebirth is a major religious event in the Dunmari calendar, the most significant feast day of the goddess [[Jeevali]]. It marks the beginning of summer. The vigil begins at the second local sunset of the first full lunar phase whose midpoint follows the spring equinox. At the feast the next day, Dunmari give thanks for Jeevali's resurrection during the [[Founding of Dunmar]]. As one of the most important festivals in the [[Dunmari Festivals|Dunmari religious calendar]], it is typically always associated with large communal fairs and celebrations around temples, and the coming together of dispersed communities, especially in the more nomadic [[Eastern Dunmar]].
 
 ## The Miracle of Jeevali's Resurrection
 
@@ -23,7 +23,7 @@ The central tale of the Festival of Rebirth is the story of Jeevali's Resurrecti
 
 The festival of rebirth is traditionally celebrated over the course of two days, with the celebration focused around a traditional shrine to Jeevali. Jeevali watches over and protects sources of water, and all around Dunmar there are shrines -- sometimes small and simple, sometimes substantial, elaborate statuaries -- that are placed near wells, fountains, oases, streams, and rivers. The Festival of Rebirth is, in many ways, about renewing and celebrating these shrines. 
 
-The celebration begins the evening before the feast day, when the blessed of Jeevali (usually priests or priestesses in larger communities) gather the old shrine or shrines, and form a procession, with the community following, to a public gathering place, invariably outside. Here, the story of Jeevali is told. As the people chant the tale of the death of Jeevali, the shrine is set alight, and burned to symbolize Jeevali's passing and sacrifice. This is usually a solemn ceremony, and begins a fast that lasts until Jeevali's rebirth, the next day; many priests keep vigil through the night, reflecting and echoing the prayers of Bhishma in the year of Dunmar's founding. 
+At sunset on the eve of the feast, the blessed of Jeevali (usually priests or priestesses in larger communities) gather the old shrine or shrines, and form a procession, with the community following, to a public gathering place, invariably outside. Here, the story of Jeevali is told. As the people chant the tale of the death of Jeevali, the shrine is set alight, and burned to symbolize Jeevali's passing and sacrifice. This is usually a solemn ceremony, and begins a fast that lasts until Jeevali's rebirth, the next day; many priests keep vigil through the night, reflecting and echoing the prayers of Bhishma in the year of Dunmar's founding.
 
 Through the night, or in the pre-dawn light and early morning the next day, the people of the community gather the materials for the new shrine. Gathering at the site of the old shrine, the community offers their contributions to the new shrine of Jeevali, and by some trick of the light or by the magic of the gods all these individual offerings begin to fuse together, symbolizing Jeevali's rebirth.
 

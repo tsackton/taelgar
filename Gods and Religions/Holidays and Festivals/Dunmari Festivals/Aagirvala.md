@@ -1,9 +1,9 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/fivesiblings, status/check/lint]
+tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
 typeOf: holiday
-fc-date: {day: 30, month: 9, year: 1748}
+fc-date: {day: 28, month: 9, year: 1748}
 name: Aagirvala
 dm_owner: tim
 dm_notes: color

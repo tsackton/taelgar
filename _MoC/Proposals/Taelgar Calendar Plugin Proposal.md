@@ -1,7 +1,7 @@
 # Taelgar Calendar Plugin Proposal
 
 > [!info] Proposal
-> Prepared October 19, 2026. This is a design and implementation plan for a new Obsidian plugin. Implementation has not started. The data structures, defaults, and milestones below are proposed; saving this note does not adopt new calendar lore or authorize implementation.
+> Prepared October 19, 2026 as a design proposal. See [[Calendar Backend Progress]] for the adopted calendar definitions, implemented features, and remaining work.
 
 ## Objective
 

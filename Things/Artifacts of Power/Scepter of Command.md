@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T00:07:38-04:00"
 lintVersion: "3.5"
-tags: [object, testcase, status/check/lint]
+tags: [object, testcase, status/check/lint, status/check/ai]
 typeOf: scepter
 rarity: unique
 campaignInfo:
@@ -43,10 +43,10 @@ From the mirror, you learned this is of Drankorian origin, constructed by [[Apol
 
 %%^Date:1748%%
 ## Destruction
-The Scepter of Command was destroyed in 1748, by [[Dunmar Fellowship]]. It was immersed in the sacred waters on the island of [[Vetta|Vetta]] in the Skaer Islands for 24 hours during a full moon, and then shattered with the combined power of [[Kenzo]]'s staff and the might of [[Kaikkea]]'s waters. 
+The Scepter of Command was destroyed in 1748, by [[Dunmar Fellowship]]. It was immersed in the sacred waters on the island of [[Vetta|Vetta]] in the Skaer Islands for 24 hours around the full moon, and then shattered with the combined power of [[Kenzo]]'s staff and the might of [[Kaikkea]]'s waters.
 %%^End%%
 
-%%SECRET[v2:ed02a62757915b63bead81777b966216]%%
+%%SECRET[v2:3ceb21c04f713d70adaafa646693ad0b]%%
 
 %%^Metadata:names:v1%%
 - {name: Scepter of Command, language: unknown}
