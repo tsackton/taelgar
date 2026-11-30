@@ -1,7 +1,9 @@
 ---
+tags: [status/check/ai]
 campaignInfo: []
 name: AC - Session 1
-fc-date: 05-16-1688
+calendarEvents:
+  - { once: { calendar: DR, start: 1688-05-16 } }
 ---
 
 ### Session 1

@@ -1,9 +1,10 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [status/review, background, status/check/lint]
+tags: [status/review, background, status/check/lint, status/check/ai]
 typeOf: holiday
-fc-date: {day: 11, month: 12}
+calendarEvents:
+  - { annual: { calendar: DR, start: YR-12-11 } }
 name: Viatela
 dm_owner: none
 dm_notes: color

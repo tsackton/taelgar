@@ -3,13 +3,16 @@ lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
 tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
 typeOf: holiday
-fc-date: {day: 28, month: 9, year: 1748}
+calendarEvents:
+  - { once: { calendar: DR, start: 1748-09-28 } }
 name: Aagirvala
 dm_owner: tim
 dm_notes: color
 POV: modern
 ---
 # Aagirvala
+
+%% The calendar entry preserves the recorded September 28 DR 1748 observance. The [[Dunmari Festivals]] rule gives the first full moon after the autumnal equinox. The current moon model puts the first full sunset on September 28 and the phase midpoint on September 29. Confirm which dates the annual observance. %%
 
 [[Aagir]]'s Feast Day, celebrated on the first full moon after the autumnal equinox. 
 

@@ -1,9 +1,10 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/mosnumena]
+tags: [background, religion/mosnumena, status/check/ai]
 typeOf: holiday
-fc-date: {day: 18, month: 4}
+calendarEvents:
+  - { annual: { calendar: DR, start: YR-04-18 } }
 name: Festival of the Miracle of the Mist
 dm_owner: mike
 dm_notes: color

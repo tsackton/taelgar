@@ -1,10 +1,10 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/fivesiblings]
+tags: [background, religion/fivesiblings, status/check/ai]
 typeOf: holiday
-fc-date: {day: 21, month: 7}
-fc-end: {day: 22, month: 7}
+calendarEvents:
+  - { annual: { calendar: DR, start: YR-07-21, end: YR-07-22 } }
 name: Jaankar
 pronunciation: JAWN-kar
 dm_owner: tim

@@ -1,16 +1,18 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/fivesiblings, status/check/lint]
+tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
 typeOf: holiday
-fc-date: {day: 17, month: 6, year: 1748}
-fc-end: {day: 19, month: 6, year: 1748}
+calendarEvents:
+  - { once: { calendar: DR, start: 1748-06-17, end: 1748-06-19 } }
 name: Feast of Bhishma
 dm_owner: tim
 dm_notes: color
 POV: modern
 ---
 # The Feast of Bhishma
+
+%% The calendar entry preserves the former June 17–19 DR 1748 span. [[Session 32 (DuFr)]] records the feast on June 18–19. The first new moon in June and the third new moon after Rebirth in [[Dunmari Festivals]] are competing annual rules. %%
 
 Bhishma's Feast day, celebrated as a two-day festival starting the day before the night of the first new moon in June, marks the end of summer and the start of the monsoon season. This is usually around the summer solstice.
 

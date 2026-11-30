@@ -1,9 +1,10 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/fivesiblings, status/check/lint]
+tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
 typeOf: holiday
-fc-date: {day: 21, month: 12}
+calendarEvents:
+  - { annual: { calendar: DR, start: YR-12-21 } }
 name: Day of Atonement
 aliases: ["Feast of Sonkar's Blessing"]
 dm_owner: tim

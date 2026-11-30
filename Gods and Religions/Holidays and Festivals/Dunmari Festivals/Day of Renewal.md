@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/fivesiblings]
+tags: [background, religion/fivesiblings, status/check/ai]
 typeOf: holiday
 name: Day of Renewal
 dm_owner: tim

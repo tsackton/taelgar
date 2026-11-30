@@ -1,9 +1,10 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/mosnumena]
+tags: [background, religion/mosnumena, status/check/ai]
 typeOf: holiday
-fc-date: {day: 3, month: 11}
+calendarEvents:
+  - { annual: { calendar: DR, start: YR-11-03 } }
 name: Festival of the Bridge
 dm_owner: mike
 dm_notes: color

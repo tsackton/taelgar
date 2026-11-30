@@ -1,10 +1,10 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/mosnumena]
+tags: [background, religion/mosnumena, status/check/ai]
 typeOf: holiday
-fc-date: {day: 29, month: 12}
-fc-end: {day: 31, month: 12}
+calendarEvents:
+  - { annual: { calendar: DR, start: YR-12-29, end: YR-12-31 } }
 name: Pyravela
 pronunciation: PIE-ra-VEL-a
 dm_owner: joint

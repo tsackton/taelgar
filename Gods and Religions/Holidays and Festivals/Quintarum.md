@@ -1,9 +1,10 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/mosnumena, status/check/lint]
+tags: [background, religion/mosnumena, status/check/lint, status/check/ai]
 typeOf: holiday
-fc-date: {day: 22, month: 1}
+calendarEvents:
+  - { annual: { calendar: DR, start: YR-01-22 } }
 name: Quintarum
 dm_owner: none
 dm_notes: none

@@ -3,7 +3,8 @@ lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
 tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
 typeOf: holiday
-fc-date: 1748-04-06
+calendarEvents:
+  - { lunar: { phase: full, from: spring-equinox, start: { sunset: 2 }, durationDays: 2 }, startAt: sunset }
 name: Festival of Rebirth
 dm_owner: none
 dm_notes: none
@@ -11,7 +12,7 @@ POV: modern
 ---
 # The Festival of Rebirth
 
-The Festival of Rebirth is a major religious event in the Dunmari calendar, the most significant feast day of the goddess [[Jeevali]]. It marks the beginning of summer. The vigil begins at the second local sunset of the first full lunar phase whose midpoint follows the spring equinox. At the feast the next day, Dunmari give thanks for Jeevali's resurrection during the [[Founding of Dunmar]]. As one of the most important festivals in the [[Dunmari Festivals|Dunmari religious calendar]], it is typically always associated with large communal fairs and celebrations around temples, and the coming together of dispersed communities, especially in the more nomadic [[Eastern Dunmar]].
+The Festival of Rebirth is a major religious event in the Dunmari calendar, the most significant feast day of the goddess [[Jeevali]]. It marks the beginning of summer. The vigil begins at the second local sunset of the first full lunar phase that begins after the spring equinox. At the feast the next day, Dunmari give thanks for Jeevali's resurrection during the [[Founding of Dunmar]]. As one of the most important festivals in the [[Dunmari Festivals|Dunmari religious calendar]], it is typically always associated with large communal fairs and celebrations around temples, and the coming together of dispersed communities, especially in the more nomadic [[Eastern Dunmar]].
 
 ## The Miracle of Jeevali's Resurrection
 

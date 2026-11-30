@@ -1,9 +1,10 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/fivesiblings, status/check/lint]
+tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
 typeOf: holiday
-fc-date: {day: 23, month: 1}
+calendarEvents:
+  - { annual: { calendar: DN, start: YR-01-01 } }
 name: Festival of the New Dawn
 dm_owner: tim
 dm_notes: color
