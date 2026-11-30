@@ -28,6 +28,8 @@ Choose Earth parallels by **the feature being compared**, before looking at thei
 
 Use `--earth-point LAT LON` for a direct 10′ Earth land-cell lookup or `--compare-earth LAT LON` for an additional comparison. `--map-only` skips Earth data. `--json` includes all months and the marked map path when requested. `--html` embeds the marked view.
 
+**At sea**, give highs and lows for the air on deck. Water usually narrows the day–night swing, while a front or an offshore wind from land can change air temperature sharply. For a numerical Earth check, choose comparable latitude, season, current and exposure before consulting a buoy climatology or an offshore reanalysis cell. Use air temperatures for highs and lows and accumulated precipitation for rainfall. If marine observations are unavailable, label the Taelgar ranges as estimates and give the seasonal pattern where a monthly total is poorly constrained. For dated weather, carry the same wind shift, visibility and lingering swell along the route and into a continuation. [NOAA buoy climatologies](https://www.ndbc.noaa.gov/climate.php) · [ERA5 offshore air and precipitation data](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries)
+
 ## Blind spot checks
 
 Use the shared atlas, the map with vegetation hidden, and the measured Earth evidence. Defer any regional image that shows drawn cover until after the inference. Infer habitat with [[Seasonal water and habitat]]. Complete the reading before revealing mapped cover or consulting past results. For independent checks use the same `--spot-checks` sites and compare seasonal cycles and geographic gradients. A discrepancy leads back to the shared regional account. Review sheets stay outside the vault.

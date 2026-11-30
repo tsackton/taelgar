@@ -34,7 +34,11 @@ Beyond the Mostreve and [[Salt Hills]], the [[Duchy of Maseau|Maseau]] and [[Mar
 
 The [[Aurbez Plateau]] has cooler nights, dry spells and occasional severe storms like the Colorado Front Range. Spring rain and Sentinel snowmelt feed streams, farms and the [[Aursen Marshes|upper Aursen marshes]]. The [[Masance]] can flood across the low plain. Rivers shrink in autumn before snow closes the high Sentinel passes. Plateau winters are cold and generally dry, with occasional snowstorms that blanket the ground for days. In a particularly cold winter the slow upper [[Aursen]] can freeze. The swift [[Douren]] stays open even then.
 
-The [[Upper Istaros]] lowlands have mild winters and a longer warm season, comparable to southern France or the southeastern United States. Country dries toward the southern interior. Historical [[Isingue]]'s magical fertility and the later [[Plaguelands]] desolation belong to their own periods.
+### Istaros lowlands and the dry interior
+
+Around [[Lake Aeulian]] and the upper [[Istaros]], winters are relatively mild and the long warm season brings warm to hot summers. Southern France and the southeastern United States offer temperature parallels. Seasonal rain reaches these lowlands, but the wettest months and the reach of summer air from the Western Gulf and the Nevos remain open. Historical [[Isingue]]'s exceptional fertility and the later [[Plaguelands]] desolation belong to their own periods.
+
+Follow the river south past the [[Kezhur]] and the valley narrows into rocky gorges. Farther on, the middle Istaros crosses arid country in [[Xurkhaz]]. Water from upstream sustains fields and grazing near the [[Kulthul]] confluence even when the ground between rivers is dry. For an unnamed site, first locate it on the floodplain, on higher ground, or out toward the desert. A flowing river is evidence of water available along its banks, even where local rain is scarce.
 
 ## Northern shores, Ursk and the Ket
 

@@ -7,7 +7,7 @@
     <polygon fill="#b18d73" stroke="#805937" points="465,320 530,302 565,344 558,408 547,435 500,443 465,474 453,442 438,390"><title>Western mountain rain shadow</title></polygon>
     <polygon fill="#9d94b3" stroke="#65517b" points="490,210 585,178 690,131 691,205 619,300 637,348 655,417 621,481 608,555 638,620 603,665 585,622 587,568 588,484 579,455 580,398 559,323 504,302"><title>Sentinel highlands</title></polygon>
     <polygon fill="#598a84" stroke="#366c64" points="640,407 784,378 928,400 922,486 851,523 825,597 772,645 688,605 622,577 628,485"><title>Green Sea maritime inflow</title></polygon>
-    <polygon fill="#78a4be" stroke="#46738e" points="869,280 1077,211 1235,207 1326,273 1255,389 1115,419 928,400 820,370"><title>Northern Green Sea</title></polygon>
+    <polygon fill="#78a4be" stroke="#46738e" points="869,280 1077,211 1235,207 1299,253 1306,234 1331,212 1360,194 1398,169 1409,211 1416,245 1390,245 1380,495 1249,524 1135,493 999,496 936,461 924,464 928,400 820,370"><title>Northern Green Sea</title><desc>Includes the northern shores and banks, the open crossing north of Irrla and the inner approach to the northern Eastern Isles. Read the current chart to distinguish waters within the basin.</desc></polygon>
     <polygon fill="#9bac9e" stroke="#59715f" points="832,488 936,461 999,496 1135,493 1249,524 1321,629 1465,686 1518,786 1430,791 1310,735 1150,686 1035,666 953,750 824,765 790,679"><title>Southern Green Sea</title></polygon>
     <polygon fill="#88a7b7" stroke="#527b93" points="1390,245 1580,250 1660,390 1660,650 1525,758 1465,686 1360,632 1380,495"><title>Eastern ocean and island passages</title></polygon>
     <polygon fill="#52a88f" stroke="#237861" points="337,715 420,683 478,679 518,691 554,682 580,682 597,694 580,716 555,743 545,770 580,809 609,856 644,901 657,941 556,974 455,980 353,930"><title>Nevos monsoon</title></polygon>
@@ -17,6 +17,7 @@
     <polygon fill="#86b167" stroke="#598640" points="455,980 556,974 657,941 699,923 775,958 805,1014 748,1059 631,1061 535,1049 448,1040"><title>Southern tropical rain belt</title></polygon>
     <polygon fill="#65a9a3" stroke="#397d77" points="633,1061 748,1059 805,1014 859,1022 935,1066 952,1214 891,1250 774,1229 682,1181"><title>Humid tropical coast</title></polygon>
     <polygon fill="#65a9a3" stroke="#397d77" points="1570,1150 1608,1135 1715,1158 1722,1205 1625,1216 1555,1235 1537,1210 1555,1181"><title>Humid tropical coast</title></polygon>
+    <polygon fill="#ae8faf" stroke="#77557a" points="618,577 622,577 688,605 772,645 804,616 790,679 824,765 953,750 963,772 921,934 899,931 893,867 841,839 791,765 727,767 728,723 693,672 639,646 618,645 638,620"><title>Istaros interior</title><desc>Routes the upper lowlands and adjoining dry country to the atlas. The outline does not establish how far Gulf or Nevos moisture reaches.</desc></polygon>
   </g>
   <g id="departures" fill-opacity=".13" stroke-width="3" stroke-dasharray="6,4">
     <polygon fill="#337669" stroke="#21675a" points="505,461 532,456 557,461 575,483 569,532 570,562 562,595 543,628 499,633 482,619 478,595 481,568 490,538 483,506 488,481"><title>Enchanted forest moisture</title></polygon>

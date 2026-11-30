@@ -31,6 +31,14 @@ Water can keep moving through and beneath the Eastern Isles when the islands shi
 
 For the four seasonal wind drawings, see [[Climate Maps#Green Sea|the Green Sea maps]].
 
+### Weather on the northern crossing
+
+From the Straits of Cymea toward Ursk or the northern Eastern Isles, use [[Green Sea water circulation.png]] to locate the ship on the cold coastal branch, over the mixed offshore return north of Irrla, or in an island passage. Read the winds for the season in the table above. The arrows on the current chart show which way the *water* travels. In July a ship in the offshore return can have an easterly wind while the underlying current still runs east.
+
+On the **northern banks and Urskan approaches**, mild, damp spring air over cold water favors fog even on a day with little rain. The water warms slowly and holds down summer afternoon temperatures. In winter, cold continental air crossing open water picks up heat and moisture. Snow squalls can cut visibility downwind while an upwind harbor has a clear approach. Some drift ice can reach the Urskan coast; its harbors generally retain open water.
+
+On the **offshore crossing**, long stretches of open water give waves room to build. A ship can leave fog on the cold side of a current boundary and meet clearer air over warmer water if the overlying air is otherwise similar. A winter low can bring rain ahead of its front, a wind shift, then colder showers or snow. The front may produce the day's highest or lowest air temperature well away from midday or dawn. In autumn, swell from a departing storm can persist into a fair sailing interval. In the **inner island passages**, the islands can shelter a ship from the swell while a narrowing channel with wind against current still has steep, short waves. Check the outer-isles storm zone only when the passage is exposed to that side of the chain.
+
 ## Seasonal navigation windows
 
 | When | Passage and prevailing opportunity |
