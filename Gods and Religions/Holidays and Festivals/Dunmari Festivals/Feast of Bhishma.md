@@ -4,7 +4,7 @@ lintVersion: "3.5"
 tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
 typeOf: holiday
 calendarEvents:
-  - { once: { calendar: DR, start: 1748-06-17, end: 1748-06-19 } }
+  - { lunar: { phase: new, from: { after: festival-of-rebirth }, occurrence: 3, start: { night: last, visible: none }, durationDays: 2 }, startAt: dawn }
 name: Feast of Bhishma
 dm_owner: tim
 dm_notes: color
@@ -12,9 +12,9 @@ POV: modern
 ---
 # The Feast of Bhishma
 
-%% The calendar entry preserves the former June 17–19 DR 1748 span. [[Session 32 (DuFr)]] records the feast on June 18–19. The first new moon in June and the third new moon after Rebirth in [[Dunmari Festivals]] are competing annual rules. %%
+%% The former calendar entry covered June 17–19 in DR 1748. [[Session 32 (DuFr)]] places the Shakun initiation on the evening of June 17 and the feast on June 18–19. The adopted rule counts from Rebirth and opens the feast at dawn on the date of the last moonless night. The earlier June-based rule and the eve-of-new-moon wording in [[Dunmari Festivals]] were superseded. %%
 
-Bhishma's Feast day, celebrated as a two-day festival starting the day before the night of the first new moon in June, marks the end of summer and the start of the monsoon season. This is usually around the summer solstice.
+The Feast of Bhishma is a two-day festival. It begins at dawn on the date of the last moonless night of the third new lunar phase after the [[Festival of Rebirth]]. The feast marks the end of summer and the start of the monsoon season, usually around the summer solstice.
 
 A celebration of Bhishma’s ascension to godhood, as well as the [[Founding of Dunmar]]. The first day is a day of remembrance, the second is a pure celebration, a feast and party holiday, usually celebrated with family and kin, not necessarily involving travel back to villages or temples. 
 
@@ -37,7 +37,7 @@ Next day: the following day is strictly a day of rest. No work is done. Families
 %%^End%%
 
 %%^povNotes:v1%%
-Temporal coverage: broadly modern recurring festival practices, with a historical reference to the former annual council of Bhishma's mystai; the DR 1748 calendar fields do not narrow the general account.
+Temporal coverage: broadly modern recurring festival practices, with a historical reference to the former annual council of Bhishma's mystai.
 %%^End%%
 
 %%^Lint%%

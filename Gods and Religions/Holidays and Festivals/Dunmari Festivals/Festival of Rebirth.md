@@ -4,7 +4,7 @@ lintVersion: "3.5"
 tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
 typeOf: holiday
 calendarEvents:
-  - { lunar: { phase: full, from: spring-equinox, start: { sunset: 2 }, durationDays: 2 }, startAt: sunset }
+  - { id: festival-of-rebirth, lunar: { phase: full, from: spring-equinox, start: { sunset: 2 }, durationDays: 2 }, startAt: sunset }
 name: Festival of Rebirth
 dm_owner: none
 dm_notes: none
