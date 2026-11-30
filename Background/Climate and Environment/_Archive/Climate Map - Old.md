@@ -1,12 +1,12 @@
 ---
-tags: [background]
+tags: [background, status/check/ai]
 dm_owner: joint
 dm_notes: none
 ---
 ## Climate Map of Taelgar
 
 > [!note] Archived climate material
-> Preserved for historical comparison. The current continental overview is [[Taelgar Climate Model]]; [[Regional Climate Atlas]] defines the current regional coverage.
+> Preserved for historical comparison. The current continental overview is [[Climate and Environment]], which links to the current regional chapters.
 
 This is a historical climate-design map, no longer considered canonical.
 
