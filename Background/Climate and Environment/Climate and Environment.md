@@ -8,70 +8,45 @@ POV: modern
 ---
 # Climate and Environment
 
-Nonpublic reference library for Taelgar's climate, weather, habitats, and their consequences for worldbuilding. This is intended as a reference for DMs and agents working on developing climate and weather for games in Taelgar. 
+| Northern summer | Northern winter |
+| --- | --- |
+| ![[Continental summer circulation.png]] | ![[Continental winter circulation.png]] |
 
->[!info] Key Points
-> - Constraints define weather introduced in play, climate facts, and related patterns of trade, travel, agriculture, habitat, and land use that the climate model must accommodate. These are treated as in-world evidence for the unobserved climate model, and are stored in the Evidence directory. Predictions from the model are not constraints until introduced in play, but land-use world-building can be. Human review should typically work by adding to the constraints document, and asking an agent to infer whether the constraints are adequately accommodated by the model. 
->- The physical climate model itself is not intended to be binding. The goal is to have a predictable system that avoids the need to hand wave inconsistent climate patterns, and to support verisimilitude, but the physical model can freely change if needed to accommodate new constraints, as long as it still accommodates all the existing constraints equally well. 
- 
-Common tasks and sources are listed here:
+Follow an arrow back from the place you care about. Has the air crossed open water? Does a mountain range stand in its way? A gap through the hills can carry sea air farther inland than it reaches on either side. On these maps **H** marks high pressure and **L** low pressure. Arrows point in the direction the air travels. A west wind comes *from* the west.
 
-| Task                                                          | Start here                                                                                                         |
-| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Look up a place or estimate conditions in undeveloped country | [[Regional Climate Atlas]] — five regional volumes with seasonal patterns and local contrasts; [[Taelgar Climate Model#Regional climates\|continental overviews]] for the wider context. |
-| Understand the connected continental climate                  | [[Taelgar Climate Model]] — shared physical assumptions, seasonal systems, and connections between regions.       |
-| Prepare a sequence of weather                                 | [[Weather Patterns of Taelgar]] — destination for recurring weather patterns and their local expressions.          |
-| Choose or describe a habitat                                  | [[Biomes of Taelgar]] — existing habitat catalog; regional placement remains to be connected.                      |
-| Think about fields, travel, or trade                          | [[Climate and Landscape Applications]] — agriculture, seasonal landscapes, and navigation.                         |
-| Explore an unusual or magical departure                       | [[Magical Climate Departures]] — compare the expected baseline with the adopted exception.                         |
-| Check what the model must accommodate                         | [[Climate and Weather Constraints]] — maintained climatic requirements, campaign weather and their qualifications. |
-| Browse maps                                                   | [[Climate Maps]] — prediction charts, physical-model diagrams, weather episodes and historical maps. |
-## Physical model
+## In summer
 
-The [[Taelgar Climate Model|continent-wide model]] is the shared framework. The physical models below explain regional moisture sources, terrain effects, seasonal changes, and recurring weather. Their maps use the continental maps' basemap and visual conventions; localized routes are qualitative hypotheses, not simulated winds or measured climate boundaries. The [[Regional Climate Atlas]] translates these mechanisms into regional conditions.
+Along the western coast, Chardon and Darba can have opposite summers. At Chardon a belt of high pressure over the ocean pushes most storms north toward Mawar. Cool marine air can fog the shore while fields inland bake in the sun. At Darba summer heating draws damp air off the Nevos Sea. The rains reach the southern Nayan plains first, then the Darba coast. Some of that air crosses the hills into Hara. Farther east whole monsoon spells can pass without rain.
 
-- [[Western Ocean and Coast Circulation]]
-- [[Dunmar and Nevos Circulation]]
-- [[Green Sea Atmospheric Circulation]]
-- [[Green Sea Ocean Circulation]] 
-- [[Sentinels and Continental Weather Connections]]
-- [[Southern Tropical and Desert Circulation]]
+East of the Sentinels, Sembara has a different source of summer rain. Winds blowing west across the Green Sea carry moisture through the Western Gulf into the riverlands and up the eastern foothills. Along the northern sea the prevailing winds turn easterly in midsummer, giving sailors a westbound passage. Farther south, heat draws air toward the Great Desert, but little moisture reaches its interior. Sea-facing mountains on its margins can catch rain while the desert beyond stays dry.
 
-The weather subdirectory stores things like storm tracks and weather patterns. The goal is to eventually build up an intuition and a reference for making changeable weather feel more like part of the world and making the world feel more alive and real in play. 
+## In winter
 
-The five regional atlas volumes contain detailed climatic and seasonal descriptions within their defined coverage. Southern and distant areas without a dedicated atlas volume remain covered by the continental overview and [[Southern Tropical and Desert Circulation]].
+The western storm track shifts south. Rain reaches Chardon and the western foothills, and snow builds up on exposed Sentinel slopes. A traveler following a storm east can leave rain at the foot of the mountains, climb into blowing snow, and descend into clear air on the far side. Sometimes the disturbance strengthens again east of the crest. It then draws fresh moisture inland from the Western Gulf. Sembara can get snow over cold ground while rain falls along the shore.
 
-## Habitats and Applications
+Across the northern interior, cold air settles over the highlands and occasionally spills south. The Green Sea cools more slowly than the land. When cold winds cross open water they can bring snow to the downwind shore. In Dunmar the summer inflow withdraws. Inland skies clear, sunny afternoons give way to cool nights, and rivers can still carry water from wetter high ground.
 
-In addition to a physical model (and the related weather and regional descriptions), this project also tracks habitat descriptions and a broad set of applications, intended to hold things like trade patterns, agriculture, and other aspects of the world that derive from climate but are not themselves a climate model or a biome. 
+## Find a region
 
-For habitats: full descriptions remain in [[Biomes of Taelgar]] while the family pages below mark their future homes. [[Tundra]], [[Boreal Forest]], and [[High Alpine]] already have separate entries.
+| If you want to understand… | Open |
+| --- | --- |
+| Nayahar’s seasonal forest, the rains at Darba or the grasslands around Tokra | [[Nevos and southern climates#The Dunmari year\|The Dunmari monsoon]] · [[Nevos and southern climates#Darba to Karawa\|Darba, Hara and the climb to Garamjala]] |
+| Illoria, the Chataans, Drankor, Orekatu or the Great Desert | [[Nevos and southern climates#Illoria and the Nevos approaches\|Illoria]] · [[Nevos and southern climates#Chataans and the Nayan forest margin\|Southern mainland and tropical regions]] |
+| Chardon, the Elderwood, Mawakel or the plains beyond the Fiatara | [[Western coast and Sentinel climates\|The western coast and interior]] |
+| A mountain crossing, the high icefields or the cold valleys of Zimkova | [[Western coast and Sentinel climates#Sentinel highlands and the eastern interior\|The Sentinels and northern highlands]] |
+| Sembara, Aurbez, Cymea, the northern shores or the Eastern Isles | [[Green Sea climates\|The Green Sea shores and riverlands]] |
+| A voyage between the Western Gulf, Ursk, Irrla or Medju | [[Green Sea currents and sailing seasons]] |
 
-- [[Desert Habitats]]
-- [[Temperate Forest Habitats]]
-- [[Tropical Habitats]]
-- [[Grassland Habitats]]
-- [[Wetland Habitats]]
-- [[Settled Landscape Types]]
+For the landscape on arrival, see [[Biomes of Taelgar]] or [[Agriculture and Seasonal Landscapes|the farming year in Sembara]]. All the climate charts and their editable originals are in [[Climate Maps]].
 
-For applications: current notes include these details. A general overview is in [[Climate and Landscape Applications]]
+## Using the atlas
 
-- [[Agriculture and Seasonal Landscapes]]
-- [[Magical Climate Departures]]
+The climate, habitat and weather skills use these same regional accounts. [[Point prediction]] explains how they combine a location on the map with seasonal winds and Earth observations to estimate temperatures and rain. The map shows rough terrain but cannot distinguish a smooth plateau from a low basin. Where that difference matters, the regional account supplies the known geography.
 
-
-## Work still to do
-*PLAUSIBLY INCOMPLETE*
-
-- Expand the weather-pattern catalog and give the episode maps complete captions and clearer legends.
-- Connect and organize the biome catalog, then develop worked regional applications beyond the initial Sembara example in [[Agriculture and Seasonal Landscapes]].
-- Produce an updated annual climate map; the regional seasonal and ocean figures are now reconciled with the continental seasonal maps and adopted Gulf exchange.
-- Test the qualitative weak points recorded in [[Climate and Weather Constraints]], especially the northern Green Sea summer ridge, autumn sailing opportunities, ocean heat and water exchange, and local forest and glacier moisture balances.
-- Develop numerical weather-generator inputs after the qualitative profiles and patterns are ready; address other unmodeled regional gaps as needed.
-- Consider structure - would it be better to have a specific AGENTS.md in this folder to supplement human details in this file?
+[[Climate and Weather Constraints]] keeps the evidence behind the atlas, including weather encountered in play. A dated journey can tell us in what order the monsoon arrived that year. The atlas describes which places usually get the rains first and leaves the dates free to vary.
 
 %%^povNotes:v1%%
-Temporal coverage: broadly modern campaign-era climate and weather reference library; revision tasks describe the current editorial project rather than an in-world historical state.
+Temporal coverage: modern campaign-era climate.
 %%^End%%
 
 %%^Lint%%
@@ -81,9 +56,9 @@ Temporal coverage: broadly modern campaign-era climate and weather reference lib
 - Added an explicit display name and modern temporal metadata.
 
 ### Validated judgments
-- The landing page performs its reference-library navigation role. The detailed revision sequence remains in [[Climate Revisions Plan]].
+- The landing page performs its reference-library navigation role. The detailed revision sequence remains in the former Climate Revisions Plan.
 
 ### Open findings
 
-- [ ] **Suggestion — structure.stale_navigation:** The Key Points callout says constraints “are stored in the Evidence directory,” but this collection has no Evidence directory; [[Climate and Weather Constraints]] is the maintained register named by the local `Background/Climate and Environment/AGENTS.md`. Replace that clause with “are recorded in [[Climate and Weather Constraints]].” The final Work still to do item also asks whether a local AGENTS.md should exist, although it now exists and [[Climate Revisions Plan]] identifies it as the lasting guide. Remove that obsolete question and, if a pointer is useful, replace it with “Follow the current revision sequence in [[Climate Revisions Plan]] and the lasting guidance in the local AGENTS.md.” This keeps the introduction from directing future work to missing or already-completed destinations.
+- [ ] **Suggestion — structure.stale_navigation:** The Key Points callout says constraints “are stored in the Evidence directory,” but this collection has no Evidence directory; [[Climate and Weather Constraints]] is the maintained register named by the local `Background/Climate and Environment/AGENTS.md`. Replace that clause with “are recorded in [[Climate and Weather Constraints]].” The final Work still to do item also asks whether a local AGENTS.md should exist, although it now exists and the former Climate Revisions Plan identifies it as the lasting guide. Remove that obsolete question and, if a pointer is useful, replace it with “Follow the current revision sequence in the former Climate Revisions Plan and the lasting guidance in the local AGENTS.md.” This keeps the introduction from directing future work to missing or already-completed destinations.
 %%^End%%
