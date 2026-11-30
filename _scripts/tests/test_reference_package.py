@@ -16,12 +16,17 @@ import pytest
 SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS))
 from taelgar_environment import cartography
-from taelgar_environment.reference_climate import CIRCULATION_DRAWING, CIRCULATION_NOTE, REFERENCE
+from taelgar_environment.reference_climate import CIRCULATION_DRAWING, CIRCULATION_NOTE, CLIMATE_MAPS, REFERENCE
 from taelgar_environment.reference_earth import REVISION
 
 
 def test_model_reading_links_and_svg_art_resolve_locally():
     files = {p.relative_to(REFERENCE) for p in REFERENCE.rglob("*") if p.is_file()}
+    map_index = REFERENCE.parent / "Climate Maps.md"
+    files.add(Path(map_index.name))
+    prediction_section = map_index.read_text().split("## Prediction maps\n", 1)[1].split("\n## ", 1)[0]
+    for name in re.findall(r"\[\[([^\]|]+\.png)\]\]", prediction_section):
+        assert (CLIMATE_MAPS / name).is_file(), name
     skills = {SCRIPTS.parent / ".agents/skills" / role / "SKILL.md"
               for role in ("local-climate", "prepare-weather", "local-habitat")}
     for note in [*REFERENCE.rglob("*.md"), *skills]:
@@ -134,8 +139,9 @@ def test_cli_uses_place_metadata_and_external_master_cache_in_isolation(tmp_path
     model.mkdir(parents=True)
     shutil.copy(CIRCULATION_DRAWING, package)
     shutil.copy(REFERENCE / CIRCULATION_NOTE, model)
-    (model / "Maps").mkdir()
-    shutil.copy(REFERENCE / "Maps/Continental summer circulation.png", model / "Maps")
+    maps = tmp_path / CLIMATE_MAPS.relative_to(SCRIPTS.parent)
+    maps.mkdir(parents=True)
+    shutil.copy(CLIMATE_MAPS / "Continental summer circulation.png", maps)
     gazetteer = tmp_path / "Gazetteer"
     gazetteer.mkdir()
     (gazetteer / "Test locality.md").write_text(

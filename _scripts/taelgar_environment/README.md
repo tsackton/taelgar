@@ -1,10 +1,10 @@
 # Taelgar climate, weather and habitat
 
-The three skills use [Point prediction](<../../Background/Climate and Environment/Prediction Model/Point prediction.md>) to interpret the map and Earth observations. To change what they predict, edit the relevant account in **Background/Climate and Environment/Prediction Model**. The [continental index](<../../Background/Climate and Environment/Prediction Model/Continental prediction index.md>) tells the reader which regional account and circulation maps to open. Add a reading instruction to the method or index for each new reference.
+The three skills use [Point prediction](<../../Background/Climate and Environment/Prediction Model/Point prediction.md>) to interpret the map and Earth observations. To change what they predict, edit the relevant account in **Background/Climate and Environment/Prediction Model**. The [continental index](<../../Background/Climate and Environment/Prediction Model/Continental prediction index.md>) directs each query to its regional account. The [prediction maps section](<../../Background/Climate and Environment/Climate Maps.md#prediction-maps>) identifies the seven charts the skills use and when to open each one.
 
 ## Refresh the vault maps
 
-After editing the MapV4 Photoshop master or the circulation artwork in `assets/worldbuilding/`, run this command from the vault root using the Taelgar Python environment. The publisher uses Inkscape and writes seven PNGs to [Prediction Model/Maps](<../../Background/Climate and Environment/Prediction Model/Maps/>).
+After editing the MapV4 Photoshop master or the circulation artwork in `assets/climate-maps/Worldbuilding/`, run this command from the vault root using the Taelgar Python environment. The publisher uses Inkscape and writes seven PNGs to [assets/climate-maps/](../../assets/climate-maps/).
 
 ```sh
 ~/.local/miniforge3/envs/taelgar/bin/python _scripts/publish_prediction_maps.py

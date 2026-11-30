@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T11:22:11-04:00"
 lintVersion: "3.5"
-tags: [meta, status/check/lint]
+tags: [meta, status/check/lint, status/check/ai]
 name: Climate and Environment
 noPublish: true
 POV: modern
@@ -25,7 +25,7 @@ Common tasks and sources are listed here:
 | Think about fields, travel, or trade                          | [[Climate and Landscape Applications]] — agriculture, seasonal landscapes, and navigation.                         |
 | Explore an unusual or magical departure                       | [[Magical Climate Departures]] — compare the expected baseline with the adopted exception.                         |
 | Check what the model must accommodate                         | [[Climate and Weather Constraints]] — maintained climatic requirements, campaign weather and their qualifications. |
-| Browse maps                                                   | [[Taelgar Climate Model#Seasonal atmospheric model\|Continental seasonal maps]]; the six physical-model pages below contain 15 regional figures in the same style. [[Weather Patterns of Taelgar]] links the connected-weather examples. |
+| Browse maps                                                   | [[Climate Maps]] — prediction charts, physical-model diagrams, weather episodes and historical maps. |
 ## Physical model
 
 The [[Taelgar Climate Model|continent-wide model]] is the shared framework. The physical models below explain regional moisture sources, terrain effects, seasonal changes, and recurring weather. Their maps use the continental maps' basemap and visual conventions; localized routes are qualitative hypotheses, not simulated winds or measured climate boundaries. The [[Regional Climate Atlas]] translates these mechanisms into regional conditions.

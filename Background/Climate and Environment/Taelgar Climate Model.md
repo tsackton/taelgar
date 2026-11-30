@@ -89,7 +89,7 @@ The seasons below are northern-hemisphere seasons; wind names indicate where the
 ### Summer
 
 > [!image|hero]
-> ![[assets/worldbuilding/taelgar-continental-pressure-summer-v2.png]]
+> ![[taelgar-continental-pressure-summer-v2.png]]
 > *Northern summer pressure and surface winds. The northern Green Sea easterlies represent the July–August tendency. Dashed red and blue lines indicate broad ridge and trough axes.*
 
 **Ocean highs expand northward while heated land favors lower pressure.** The western subtropical high extends toward Chardon and the Coastlands, bringing stable, dry summer weather. Clockwise flow around it favors **north to northwest winds** along exposed western shores and **west to southwest winds** farther north. Passing ocean lows chiefly affect Mawar and the northern coast, with occasional incursions toward Valandros and the western forests.
@@ -105,7 +105,7 @@ Farther south, the tropical rain belt shifts northward, helping extend seasonal 
 ### Winter
 
 > [!image|hero]
-> ![[assets/worldbuilding/taelgar-continental-pressure-winter-v2.png]]
+> ![[taelgar-continental-pressure-winter-v2.png]]
 > *Northern winter pressure and surface winds, using the same basemap extent and symbols as the summer view. Dashed purple arrows show occasional cold outbreaks from the continental interior.*
 
 **Cold continental highs strengthen while ocean storms become more active.** High pressure builds over the cold northern interior and uplands, including the Zimkova–Vostok country and the northern forests. Cold air spreads into the temperate districts in recurring **northerly and easterly outbreaks**. Mountain barriers and distance from the sea help these cold, dry conditions persist inland.

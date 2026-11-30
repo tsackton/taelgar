@@ -15,7 +15,7 @@ import textwrap
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSETS = ROOT / 'assets/worldbuilding'
+ASSETS = ROOT / 'assets/climate-maps/Worldbuilding'
 NS = 'http://www.w3.org/2000/svg'
 ET.register_namespace('', NS)
 COLORS = {'ink': '#233745', 'muted': '#64747d', 'high': '#c35b50',

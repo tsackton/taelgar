@@ -9,7 +9,7 @@
     Red = ridge country; 2500 - 4000 feet
     Green = highland forest; 1800 - 3000 feet
     Yellow = boreal wetland; 900 - 1800 feet
-![[Worldbuilding/Chats and Emails/_assets/discord/image-DCCCB.png]]
+![[image-DCCCB.png]]
 [2025-11-30 10:40 AM] Deciusmus: This sets up:
     
     * Upper Volta is low density, boreal wetland; bogs, peat. Good source of bog-iron, maybe coal, furs. 

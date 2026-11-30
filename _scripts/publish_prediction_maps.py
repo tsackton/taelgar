@@ -6,10 +6,10 @@ from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
 
 from taelgar_environment.cartography import MapAtlas
-from taelgar_environment.reference_climate import REFERENCE
+from taelgar_environment.reference_climate import CLIMATE_MAPS
 from taelgar_environment.reference_map import DIAGRAM_ORIGIN, DIAGRAM_SCALE, DIAGRAM_SIZE
 
-ART = Path(__file__).resolve().parents[1] / "assets/worldbuilding"
+ART = CLIMATE_MAPS / "Worldbuilding"
 CHARTS = {
     "Continental summer circulation": "continental-pressure-summer-v2",
     "Continental winter circulation": "continental-pressure-winter-v2",
@@ -35,8 +35,7 @@ def geography(atlas, bounds, output):
 def main():
     inkscape = shutil.which("inkscape") or "/Applications/Inkscape.app/Contents/MacOS/inkscape"
     atlas = MapAtlas()
-    output = REFERENCE / "Maps"
-    with TemporaryDirectory(dir=REFERENCE.parent) as tmp:
+    with TemporaryDirectory(dir=CLIMATE_MAPS.parent) as tmp:
         work = Path(tmp)
         full = work / "terrain.png"
         basin = work / "basin.png"
@@ -79,7 +78,7 @@ def main():
             subprocess.run([inkscape, str(drawing), "--export-area-page",
                             f"--export-filename={work / (name + '.png')}"], check=True)
         for name in CHARTS:
-            (work / f"{name}.png").replace(output / f"{name}.png")
+            (work / f"{name}.png").replace(CLIMATE_MAPS / f"{name}.png")
 
 
 if __name__ == "__main__":

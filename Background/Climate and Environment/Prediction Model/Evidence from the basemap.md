@@ -17,7 +17,7 @@ The native MapV4 canvas is 14,400 × 14,400 pixels, north up. Each 40-pixel main
 
 The continental charts share a 1780 × 1376 inner frame. Convert diagram coordinates to native pixels with `x = 608.7 + 7.6845 × u` and `y = 1426.7 + 7.6849 × v`. Median alignment error across 39 terrain patches was three native pixels. The sketched limits of regional influences are much less precise. A point in a gap or overlap needs a reading of the air supply across the surrounding terrain.
 
-On the [[Continental prediction index#Which map to open|circulation maps]], blue water, pale land and dark hill and mountain symbols come from MapV4. Drawn vegetation is hidden. Arrows show where air or water travels. Winds are named for where they originate. In the Northern Hemisphere, air circulates clockwise around a high and counterclockwise around a low.
+On the [[Climate Maps#Prediction maps|circulation maps]], blue water, pale land and dark hill and mountain symbols come from MapV4. Drawn vegetation is hidden. Arrows show where air or water travels. Winds are named for where they originate. In the Northern Hemisphere, air circulates clockwise around a high and counterclockwise around a low.
 
 %%^povNotes:v1%%
 Temporal coverage: the MapV4 geography used for modern point predictions.

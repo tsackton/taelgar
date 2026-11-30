@@ -8,22 +8,7 @@ POV: modern
 
 ## Which map to open
 
-Follow [[Point prediction#Find the point and its air supply]] to mark the location on the vault charts. Read both continental maps for an annual climate or habitat, and the map for the season in effect for dated weather. Read both during a transition. On a route, trace the same air supply from stop to stop.
-
-| Open this map | What to trace |
-| --- | --- |
-| [[Continental summer circulation.png]] | Follow summer winds around the ocean highs and into the heated interior. Identify which coasts and gaps admit moist air. |
-| [[Continental winter circulation.png]] | Trace the western storm track and possible northern outbreaks. Check which mountain face or open water lies upstream. |
-
-Open the regional map whenever the feature below helps determine conditions at the site.
-
-| When the judgment depends on… | Open this map |
-| --- | --- |
-| Nevos monsoon access through the Chataan–Yuvanti gap or shelter toward Garamjala | [[Nevos summer inflow.png]] |
-| The Nayan–Shrev rain belt or tropical maritime access to the southern mainland | [[Southern summer moisture.png]] |
-| The western summer ridge, coastal fog or moisture reaching western forests | [[Western summer coast.png]] |
-| A winter front crossing the Sentinels or redeveloping to their east | [[Sentinel winter storms.png]] |
-| A Green Sea current, water-mass boundary or its influence on shore temperature and fog | [[Green Sea water circulation.png]] |
+Open [[Climate Maps#Prediction maps]] to choose the seasonal charts and regional map for the site.
 
 ## Which regional account to read
 

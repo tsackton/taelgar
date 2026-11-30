@@ -9,7 +9,7 @@ import sys
 
 from taelgar_environment.cartography import MapAtlas, place_locator, point_for_hex
 from taelgar_environment.reference_climate import (
-    CIRCULATION_DRAWING, REFERENCE, ClimateReference, EVIDENCE_GUIDANCE, earth_points,
+    CIRCULATION_DRAWING, CLIMATE_MAPS, ClimateReference, EVIDENCE_GUIDANCE, earth_points,
 )
 
 
@@ -175,7 +175,7 @@ table{border-collapse:collapse}th,td{padding:.4rem;text-align:left;border-bottom
     ET.register_namespace("", namespace)
     ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
     svg = ET.parse(CIRCULATION_DRAWING).getroot()
-    summer = REFERENCE / "Maps" / "Continental summer circulation.png"
+    summer = CLIMATE_MAPS / "Continental summer circulation.png"
     encoded = base64.b64encode(summer.read_bytes()).decode("ascii")
     background = ET.Element(f"{{{namespace}}}image", x="-60", y="-155", width="1900", height="1640",
                             attrib={"{http://www.w3.org/1999/xlink}href": "data:image/png;base64," + encoded})
@@ -288,7 +288,7 @@ def main():
         if args.season_map:
             from taelgar_environment.seasonal_maps import marked_seasonal_map
 
-            seasonal_map = marked_seasonal_map(REFERENCE, results, args.season_map)
+            seasonal_map = marked_seasonal_map(CLIMATE_MAPS, results, args.season_map)
         if args.json:
             if args.earth_point is not None:
                 payload = comparisons if args.compare_earth else comparisons[0]

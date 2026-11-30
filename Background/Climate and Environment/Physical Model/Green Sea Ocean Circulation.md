@@ -15,7 +15,7 @@ This working ocean model accompanies [[Taelgar Climate Model]], [[Green Sea Atmo
 **Cold water enters in the northeast, warm water enters in the southeast, and their branches feed a shared eastward outflow offshore between Ursk and Irrla.** The eastern exchanges can operate at several depths through and beneath the moving [[Eastern Isles]]. A surface obstruction to ships need not stop the sea's water exchange.
 
 > [!image|hero]
-> ![[assets/worldbuilding/taelgar-green-sea-currents-v4.png]]
+> ![[taelgar-green-sea-currents-v4.png]]
 > *Blue shows the cold northern branch, orange the warm southern branch, and teal the shared offshore return. Dashed eastern segments leave exchange depths and passages unassigned. The grey Gulf corridor represents layered exchange, detailed below. Seasonal notes concern surface changes; arrows are not pilotage tracks.*
 
 The circulation map describes broad pathways. The seasonal exchange view distinguishes changes in upper-water flow from the persistent basin-scale return and shows the Western Gulf's two layers. Neither establishes a navigable channel, an ice boundary, or a measured transport volume.
@@ -109,7 +109,7 @@ The Western Gulf cools, its thermal layers weaken, and rainy episodes can renew 
 ## The Western Gulf
 
 > [!image|hero]
-> ![[assets/worldbuilding/taelgar-western-gulf-exchange-v1.png]]
+> ![[taelgar-western-gulf-exchange-v1.png]]
 > *The geographic view shows the shared strait corridor and western Cymean summer upwelling. The unscaled section separates fresher surface export from deeper cold, saltier inflow; it assigns no depth, layer thickness, or current speed.*
 
 The Western Gulf exchanges water with the larger sea through the [[Straits of Cymea]]. 

@@ -10,7 +10,7 @@ from pathlib import Path
 import xml.etree.ElementTree as E
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSETS = ROOT / 'assets/worldbuilding'
+ASSETS = ROOT / 'assets/climate-maps/Worldbuilding'
 NS = 'http://www.w3.org/2000/svg'
 E.register_namespace('', NS)
 C = {'ink':'#233745', 'muted':'#64747d', 'cold':'#478bbc',
@@ -164,5 +164,5 @@ def gulf():
 
 if __name__=='__main__':
     basin();gulf()
-    print('assets/worldbuilding/taelgar-green-sea-currents-v4.svg')
-    print('assets/worldbuilding/taelgar-western-gulf-exchange-v1.svg')
+    print((ASSETS / 'taelgar-green-sea-currents-v4.svg').relative_to(ROOT))
+    print((ASSETS / 'taelgar-western-gulf-exchange-v1.svg').relative_to(ROOT))

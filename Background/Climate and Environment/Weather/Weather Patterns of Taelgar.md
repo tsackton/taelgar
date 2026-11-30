@@ -20,7 +20,7 @@ This catalog connects the seasonal climate model to sequences of weather in part
 
 These are possible weather configurations, not an annual climate map or measured seasonal averages. The winter pair illustrates phases of a possible sequence. Surface wind direction can differ from the direction a whole storm system travels; temporary E–NE winds over Sembara do not replace the broader winter westerlies. Full individual captions and the clearer winter legend remain to be written.
 
-The five maps and their editable sources remain under `assets/worldbuilding/connected-weather-v1/`. Existing explanation: [[Sentinels and Continental Weather Connections#Winter storms from Chardon to the Green Sea]]. Regional expressions belong with [[Regional Climate Atlas]]; shared mechanisms belong in [[Taelgar Climate Model]] and its linked physical notes. Frequencies, durations, and generator inputs remain unassigned.
+See [[Climate Maps#Weather episodes|the five episode maps and their editable artwork]]. Existing explanation: [[Sentinels and Continental Weather Connections#Winter storms from Chardon to the Green Sea]]. Regional expressions belong with [[Regional Climate Atlas]]; shared mechanisms belong in [[Taelgar Climate Model]] and its linked physical notes. Frequencies, durations, and generator inputs remain unassigned.
 
 ## Western weather sequences
 

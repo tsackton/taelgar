@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T11:22:11-04:00"
 lintVersion: "3.5"
-tags: [meta]
+tags: [meta, status/check/ai]
 name: Dunmar and Nevos Circulation
 noPublish: true
 POV: modern
@@ -27,11 +27,11 @@ The model assumes a Nevos moisture supply sufficient for the adopted coastal mon
 ## Seasonal maps
 
 > [!image|hero]
-> ![[assets/worldbuilding/taelgar-dunmar-nevos-summer-v3.png]]
+> ![[taelgar-dunmar-nevos-summer-v3.png]]
 > *Summer monsoon access, the Darba saddle and the drying interior, within the fixed continental pressure pattern.*
 
 > [!image|hero]
-> ![[assets/worldbuilding/taelgar-dunmar-nevos-winter-v3.png]]
+> ![[taelgar-dunmar-nevos-winter-v3.png]]
 > *Winter continental flow and episodic western disturbances near the Chataans. Contours extending beyond the frame are parts of the continental pressure systems.*
 
 ## Seasonal cycle

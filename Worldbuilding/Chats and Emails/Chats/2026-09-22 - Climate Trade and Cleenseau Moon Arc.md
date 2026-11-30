@@ -89,7 +89,7 @@
 [2026-09-22 07:39 PM] Deciusmus: maybe you just need to get codex to draw lows on the map
 
 [2026-09-22 07:39 PM] Deciusmus: its kinda hard to follow this -- there is a H and then another H over Urks and then a low pressure trough but the words are next to the high over Irrla?
-![[../_assets/discord/image-cf01d89d92a2f8db.png]]
+![[image-cf01d89d92a2f8db.png]]
 
 [2026-09-22 07:41 PM] rsulfuratus: Yeah I’ll do another pass on the map
 
@@ -239,7 +239,7 @@
 [2026-09-22 09:45 PM] rsulfuratus: and Emyr of Tafolwen also wrote on planar connections and plausibly planar tides, and theoretically could even be alive in 1725, or maybe living in Twilight's Grace or something
 
 [2026-09-22 09:47 PM] rsulfuratus: btw new image from codex that i think is clearer
-![[assets/worldbuilding/taelgar-green-sea-summer-v2.png]]
+![[taelgar-green-sea-summer-v2.png]]
 
 [2026-09-22 09:54 PM] Deciusmus: How about something like the following (back to the moon):
 

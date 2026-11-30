@@ -54,7 +54,7 @@ Elevation adds a separate gradient throughout the region. High slopes and summit
 The subtropical ridge withdraws south of Chardon, allowing more active ocean systems and their fronts to reach the southern coast. The winter storm belt includes southern passages across the Coastlands and western forests, northeastward passages through Mawar toward Blackwater, and tracks farther north along the Slate Sea. The path of each low and the reach of its fronts determine which parts of the region share a wet spell.
 
 > [!image|hero]
-> ![[assets/worldbuilding/taelgar-western-winter-v3.png]]
+> ![[taelgar-western-winter-v3.png]]
 > *Broad winter pressure and maritime airflow. The dashed arrow shows general storm movement; the inset shows a northern cold outbreak during a separate episode.*
 
 ### Storm passages
@@ -100,7 +100,7 @@ Between passages, inland days warm rapidly while nights remain cool. Cold [[Lake
 The high expands around Chardon and the Gulf, with its offshore ridge extending along the Coastlands and persistent summer influence normally ending south of Mawakel. Most ocean lows are weaker than winter systems and pass north of Mawar, sometimes far enough north to leave even the peninsula settled. Southern dry intervals become long, while northern weather continues to alternate between maritime passages and temporary ridges.
 
 > [!image|hero]
-> ![[assets/worldbuilding/taelgar-western-summer-v3.png]]
+> ![[taelgar-western-summer-v3.png]]
 > *Summer ridge influence in the south, continued ocean passages in the north, and occasional inland moisture routes. The arrows summarize different parts of the seasonal circulation.*
 
 %% Physical comparison: [Met Office on seasonal changes in the jet stream](https://www.metoffice.gov.uk/blog/2026/do-changing-seasons-affect-the-jet-stream) explains the weaker summer temperature contrast and the tendency for ocean storm activity to shift poleward. %%

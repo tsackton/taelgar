@@ -14,7 +14,7 @@ PAGE_SIZE = (1900, 1640)
 INK = "#173845"
 
 
-def marked_seasonal_map(folder, results, season):
+def marked_seasonal_map(maps_folder, results, season):
     seasons = ("summer", "winter") if season == "both" else (season,)
     width, height = PAGE_SIZE
     markers = []
@@ -44,7 +44,7 @@ def marked_seasonal_map(folder, results, season):
     sheet = Image.new("RGB", (len(seasons) * width, height + 20 + len(lines) * 40), "white")
     font = ImageFont.load_default(size=24)
     for index, name in enumerate(seasons):
-        with Image.open(folder / "Maps" / f"Continental {name} circulation.png") as chart:
+        with Image.open(maps_folder / f"Continental {name} circulation.png") as chart:
             if chart.size != PAGE_SIZE:
                 raise ValueError(f"{chart.filename} must use the {width} × {height} continental page")
             page = chart.convert("RGB")
