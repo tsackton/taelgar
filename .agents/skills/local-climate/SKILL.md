@@ -3,7 +3,7 @@ name: local-climate
 description: Judge typical seasonal temperatures and rainfall anywhere on the Taelgar map using the continental and regional physical model, mapped geography and relevant Earth observations. Use for local climate, route contrasts and blind spot checks.
 ---
 
-Apply the [shared prediction method](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md>). Use its regional account and the mapped evidence for each fresh judgment. Prediction Model supplies the climate references. For a named place the helper resolves only its identity and its world-map locator from the Gazetteer. The live Photoshop master supplies terrain.
+Apply the [shared prediction method](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md>). Use the continental index to find the shared Regional Atlas chapter and compare its seasonal account with the mapped evidence. For a named place the helper resolves only its identity and its world-map locator from the Gazetteer. The live Photoshop master supplies terrain.
 
 From the vault root, use the climate Python environment described in the shared method to gather evidence for the requested months or all twelve. Use native map pixels with `--point X Y`, a hex with `--hex`, a Gazetteer name with `--place`, or multiple places with `--route`. For a blank locator or a linear feature, ask for the desired hex or native map position. Use `--json` for the underlying measurements. For example:
 

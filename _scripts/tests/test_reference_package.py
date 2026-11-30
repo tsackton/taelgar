@@ -21,9 +21,13 @@ from taelgar_environment.reference_earth import REVISION
 
 
 def test_model_reading_links_and_svg_art_resolve_locally():
-    files = {p.relative_to(REFERENCE) for p in REFERENCE.rglob("*") if p.is_file()}
+    files = {p.name for p in REFERENCE.glob("*.md")}
+    files.update(p.name for p in (REFERENCE.parent / "Regional Atlas").glob("*.md"))
+    for name in ("Climate and Environment.md", "Biomes of Taelgar.md"):
+        assert (REFERENCE.parent / name).is_file()
+        files.add(name)
     map_index = REFERENCE.parent / "Climate Maps.md"
-    files.add(Path(map_index.name))
+    files.add(map_index.name)
     prediction_section = map_index.read_text().split("## Prediction maps\n", 1)[1].split("\n## ", 1)[0]
     for name in re.findall(r"\[\[([^\]|]+\.png)\]\]", prediction_section):
         assert (CLIMATE_MAPS / name).is_file(), name
@@ -32,10 +36,10 @@ def test_model_reading_links_and_svg_art_resolve_locally():
     for note in [*REFERENCE.rglob("*.md"), *skills]:
         body = note.read_text()
         for match in re.findall(r"\[\[([^\]]+)\]\]", body):
-            title = match.split("|")[0].split("#")[0]
+            title = match.replace(r"\|", "|").split("|")[0].split("#")[0]
             if title:
-                target = Path(title) if Path(title).suffix else Path(title + ".md")
-                assert target in files or any(target == Path(p.name) for p in files), (note, title)
+                target = title if Path(title).suffix else title + ".md"
+                assert target in files, (note, title)
         for link in re.findall(r"\]\((<[^>]+>|[^)\s]+)\)", body):
             path = unquote(link.strip("<>").split("#", 1)[0])
             if path and not path.startswith(("https://", "http://")):
@@ -45,7 +49,7 @@ def test_model_reading_links_and_svg_art_resolve_locally():
     for element in ET.parse(CIRCULATION_DRAWING).iter():
         for key, href in element.attrib.items():
             if key.rsplit("}", 1)[-1] == "href" and not href.startswith("#"):
-                assert Path(href) in files, href
+                assert (CIRCULATION_DRAWING.parent / href).is_file(), href
 
 
 @pytest.fixture

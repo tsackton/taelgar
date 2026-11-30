@@ -29,7 +29,7 @@ Open the regional map whenever the feature below helps determine conditions at t
 
 ## Physical model maps
 
-The continental and regional notes use these figures to explain the circulation. Each SVG contains the editable drawing for its map.
+These figures show the underlying drawings, including seasonal views and ocean details. Each SVG is the editable source for its figure.
 
 ### Continental pressure and winds
 
@@ -68,7 +68,7 @@ The continental and regional notes use these figures to explain the circulation.
 
 ## Weather episodes
 
-[[Weather Patterns of Taelgar]] describes the five example sequences. The winter pair follows a storm from its western approach to redevelopment east of the mountains.
+These five illustrations show possible weather episodes. The winter pair follows [[Western coast and Sentinel climates#Winter storms from Chardon to the Green Sea|a storm crossing the Sentinels]]. The monsoon plate shows [[Nevos and southern climates#The Dunmari year|summer inflow from the Nevos]].
 
 - [[taelgar-connected-weather-overview-v1.png|Overview of all five episodes]]
 - Winter · western approach · [[taelgar-winter-western-approach-v1.png|Map]] · [[taelgar-winter-western-approach-v1.svg|Editable SVG]]

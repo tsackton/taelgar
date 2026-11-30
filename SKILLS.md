@@ -85,7 +85,7 @@ The stages below are normally called by the session pipeline, except for the opt
 
 ## Climate, weather, and habitats
 
-For a new computer, follow the [climate setup guide](_scripts/taelgar_environment/README.md). All three skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). Place-note map locators and the live Photoshop master locate the site. The skills open the marked seasonal circulation maps alongside the regional account and use Earth observations to judge scale.
+For a new computer, follow the [climate setup guide](_scripts/taelgar_environment/README.md). All three skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). Place-note map locators and the live Photoshop master locate the site. The skills open the marked seasonal circulation maps alongside the same [regional atlas](<Background/Climate and Environment/Climate and Environment.md#find-a-region>) a DM reads and use Earth observations to judge scale.
 
 | Skill | What it does | Example use case |
 | --- | --- | --- |

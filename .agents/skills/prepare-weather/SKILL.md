@@ -3,7 +3,7 @@ name: prepare-weather
 description: Prepare or continue dated Taelgar weather at a map point or along a route using the shared local climate, regional circulation and preceding days.
 ---
 
-Use the [shared prediction method](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md>) for the seasonal baseline at the requested sites. Reuse an existing judgment for those sites and read the regional account in Prediction Model for the weather patterns that can occur in this season. The DM may give an episode or weather already experienced. This supplies the starting conditions.
+Use the [shared prediction method](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md>) for the seasonal baseline at the requested sites. Reuse an existing judgment for those sites and read the chapter in the shared Regional Atlas for the weather patterns that can occur in this season. The DM may give an episode or weather already experienced. This supplies the starting conditions.
 
 For a fresh episode, include all known stops in the map query. Use `--season-map winter` or `summer` for the relevant northern circulation, or `both` for a transition. Open the returned image and trace the air reaching the numbered stops. Open the regional plate when it helps resolve a storm route, current or barrier. Reuse that reading when continuing the same episode at those sites.
 

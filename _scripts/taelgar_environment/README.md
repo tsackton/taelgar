@@ -1,6 +1,6 @@
 # Taelgar climate, weather and habitat
 
-Open the [climate maps index](<../../Background/Climate and Environment/Climate Maps.md>) in a copy of the vault to view all seven prediction charts. The three skills use the [shared prediction method](<../../Background/Climate and Environment/Prediction Model/Point prediction.md>) and its regional accounts. The helper gathers map and Earth evidence. The skill makes the climate, weather or habitat judgment.
+Open the [climate maps index](<../../Background/Climate and Environment/Climate Maps.md>) in a copy of the vault to view all seven prediction charts. The three skills use the [shared prediction method](<../../Background/Climate and Environment/Prediction Model/Point prediction.md>) and the [same regional atlas as the DM](<../../Background/Climate and Environment/Climate and Environment.md#find-a-region>). The helper gathers map and Earth evidence. The skill makes the climate, weather or habitat judgment.
 
 ## Set up another computer
 

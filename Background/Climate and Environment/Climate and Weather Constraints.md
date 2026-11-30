@@ -32,7 +32,7 @@ In the adopted regional account, dependable rains reach Nayahar first, Darba sec
 
 **Required:** the forest–scrub transition and year-round rivers. **Open:** how sufficient moisture is supplied, including the role of winter rain. **Basis:** explicitly retained landscape and water requirements, with campaign support. [[Dunmar]]; [[Darba Highlands]]
 
-The dry grasslands around Tokra green after soaking rain. The basin floor there is low and warm, with higher ground all around and a substantial climb east toward Garamjala. Near Darba, terrain and drainage divide savanna from open grassland. Near Nayahar the longer, more dependable wet season supports seasonal forest even above the floodplain.
+Around Tokra the grasslands green after soaking rain. The extent of grassland versus scrub toward the drier districts is still open. The basin floor there is low and warm, with higher ground all around and a substantial climb east toward Garamjala. Near Darba, terrain and drainage divide savanna from open grassland. Near Nayahar the longer, more dependable wet season supports seasonal forest even above the floodplain.
 
 **K04 — Along and south of the Shrev.** A tropical climate compatible with the accepted jungle and tropical hardwoods. Rainfall amount and seasonality remain open.
 
@@ -329,7 +329,7 @@ Humid, still heat followed by heavy rainfall. A local weather example, without a
 
 ## Earlier model assessment
 
-The 3 October 2026 review judged the earlier model compatible with all 32 requirements and all 22 weather groups at their stated scope. The western entries were reviewed again on 4 October. This was a qualitative assessment of the model then in use. The sources below preserve the evidence behind each entry, including additional accounts of the same events.
+The original requirements were adopted on 26 September 2026, with later revisions to K16 and K31 and subsequent regional decisions recorded above. The 3 October 2026 review judged the earlier model compatible with all 32 requirements and all 22 weather groups at their stated scope. The western entries were reviewed again on 4 October. This was a qualitative assessment of the model then in use. The sources below preserve the evidence behind each entry, including additional accounts of the same events.
 
 %% Evidence by consolidated requirement and weather group. These links are supplementary; the accepted interpretation is stated above.
 - K01: [[Dunmar]]; [[Western Dunmar]]; [[Dunmari Festivals]]; [[Day of Renewal]]; [[Jaankar]]; [[Feast of Bhishma]]; [[Shrev]]; [[Rudhan]]; [[Gazetteer/Greater Dunmar/Realms/Dunmar/Coastal Dunmar/Darba/Darba|Darba]]; [[Tokra-Darba Road]]; [[Ragath Dor]]; [[Amar's Story]]

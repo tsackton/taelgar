@@ -40,7 +40,7 @@ In [[The Dunmari Monsoon|DR 1748]], weeks of rain in the southwest preceded Tokr
 
 The hot basins of the southwestern United States suggest the daily temperature swing at Tokra and Karawa. A winter afternoon can be warm in the sun after a sharp dawn in a hollow. Air passing around the northern Yuvanti gives Songara and [[Samtal]] more dependable grazing rain than settlements farther south or east. Samtal also draws on mountain-fed streams.
 
-%% [[The Dunmari Monsoon]] describes dry grasslands at Tokra. K03 in [[Climate and Weather Constraints]] also records arid scrub and semi-desert toward Tokra in the broader Darba transition. The local extent of each remains open. %%
+%% [[The Dunmari Monsoon]] describes dry grasslands at Tokra. The earlier account placed arid scrub and semi-desert toward Tokra on the route from Darba. The adopted regional description in K03 of [[Climate and Weather Constraints]] leaves the extent of scrub among the surrounding grasslands open. %%
 
 **Karawa and the Yuvanti rain shadow.** The rains usually reach the northern peaks, [[Raven's Hold]], [[Karawa]] and [[Gomat]] later, then [[Askandi]] and deep Garamjala. One storm near Karawa may fill a canyon while the next wash stays dry. [[Nashtkar]] and northwestern Garamjala catch more storms than the deep desert. The plateau can be cooler than Hara and stays much drier.
 

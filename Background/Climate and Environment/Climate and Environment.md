@@ -16,7 +16,7 @@ Follow an arrow back from the place you care about. Has the air crossed open wat
 
 ## In summer
 
-Along the western coast, Chardon and Darba can have opposite summers. At Chardon a belt of high pressure over the ocean pushes most storms north toward Mawar. Cool marine air can fog the shore while fields inland bake in the sun. At Darba summer heating draws damp air off the Nevos Sea. The rains reach the southern Nayan plains first, then the Darba coast. Some of that air crosses the hills into Hara. Farther east whole monsoon spells can pass without rain.
+As the northern hemisphere warms, the tropical rain belt and the main paths of ocean storms shift north. Rain reaches farther across the southern mainland, while the temperate west has a striking contrast between Chardon and Darba. At Chardon a belt of high pressure over the ocean pushes most storms north toward Mawar. Cool marine air can fog the shore while fields inland bake in the sun. At Darba summer heating draws damp air off the Nevos Sea. The rains reach the southern Nayan plains first, then the Darba coast. Some of that air crosses the hills into Hara. Farther east whole monsoon spells can pass without rain.
 
 East of the Sentinels, Sembara has a different source of summer rain. Winds blowing west across the Green Sea carry moisture through the Western Gulf into the riverlands and up the eastern foothills. Along the northern sea the prevailing winds turn easterly in midsummer, giving sailors a westbound passage. Farther south, heat draws air toward the Great Desert, but little moisture reaches its interior. Sea-facing mountains on its margins can catch rain while the desert beyond stays dry.
 
@@ -24,14 +24,15 @@ East of the Sentinels, Sembara has a different source of summer rain. Winds blow
 
 The western storm track shifts south. Rain reaches Chardon and the western foothills, and snow builds up on exposed Sentinel slopes. A traveler following a storm east can leave rain at the foot of the mountains, climb into blowing snow, and descend into clear air on the far side. Sometimes the disturbance strengthens again east of the crest. It then draws fresh moisture inland from the Western Gulf. Sembara can get snow over cold ground while rain falls along the shore.
 
-Across the northern interior, cold air settles over the highlands and occasionally spills south. The Green Sea cools more slowly than the land. When cold winds cross open water they can bring snow to the downwind shore. In Dunmar the summer inflow withdraws. Inland skies clear, sunny afternoons give way to cool nights, and rivers can still carry water from wetter high ground.
+The tropical rain belt retreats south. Exposed tropical coasts can still receive showers from air that has crossed warm water. Across the northern interior, cold air settles over the highlands and occasionally spills south. The Green Sea cools more slowly than the land. When cold winds cross open water they can bring snow to the downwind shore. In Dunmar the summer inflow withdraws. Inland skies clear, sunny afternoons give way to cool nights, and rivers can still carry water from wetter high ground.
 
 ## Find a region
 
 | If you want to understand… | Open |
 | --- | --- |
-| Nayahar’s seasonal forest, the rains at Darba or the grasslands around Tokra | [[Nevos and southern climates#The Dunmari year\|The Dunmari monsoon]] · [[Nevos and southern climates#Darba to Karawa\|Darba, Hara and the climb to Garamjala]] |
-| Illoria, the Chataans, Drankor, Orekatu or the Great Desert | [[Nevos and southern climates#Illoria and the Nevos approaches\|Illoria]] · [[Nevos and southern climates#Chataans and the Nayan forest margin\|Southern mainland and tropical regions]] |
+| The rains at Darba or the grasslands around Tokra | [[Nevos and southern climates#The Dunmari year\|The Dunmari monsoon]] · [[Nevos and southern climates#Darba to Karawa\|Darba, Hara and the climb to Garamjala]] |
+| Illoria, the Chataans or Nayahar’s seasonal forest | [[Nevos and southern climates#Illoria and the Nevos approaches\|Illoria]] · [[Nevos and southern climates#Chataans and the Nayan forest margin\|Chataans and the Nayan forest margin]] |
+| Drankor, Orekatu or the Great Desert | [[Nevos and southern climates#Lower Istaros and the Drankor jungle coast\|Drankor]] · [[Nevos and southern climates#Orekatu and the Far South\|Orekatu]] · [[Nevos and southern climates#Great Desert interior\|Great Desert]] |
 | Chardon, the Elderwood, Mawakel or the plains beyond the Fiatara | [[Western coast and Sentinel climates\|The western coast and interior]] |
 | A mountain crossing, the high icefields or the cold valleys of Zimkova | [[Western coast and Sentinel climates#Sentinel highlands and the eastern interior\|The Sentinels and northern highlands]] |
 | Sembara, Aurbez, Cymea, the northern shores or the Eastern Isles | [[Green Sea climates\|The Green Sea shores and riverlands]] |
