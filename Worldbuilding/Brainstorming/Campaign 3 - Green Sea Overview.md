@@ -47,8 +47,8 @@ Player-facing brainstorming for a brief introduction to the Green Sea, with the 
 - [[Skaer]]
 - [[Great Northern Forest]]
 - [[Ursk]]
-- [[Climate of the Green Sea and Its Shores]]
-- [[Climate of the Sentinels and Northern Highlands]]
+- [[Green Sea climates]]
+- [[Western coast and Sentinel climates#Sentinel highlands and the eastern interior|Sentinel highlands]]
 %%
 
 ## Cymea and Irrla — Writing Reference
@@ -71,9 +71,9 @@ Player-facing brainstorming for a brief introduction to the Green Sea, with the 
 - [[Cymean Peninsula]]
 - [[Western Green Sea]]
 - [[Irrla]]
-- [[Climate of the Green Sea and Its Shores]]
-- [[Green Sea Atmospheric Circulation]]
-- [[Green Sea Ocean Circulation]]
+- [[Green Sea climates]]
+- [[Green Sea currents and sailing seasons#Winds through the year|Green Sea winds]]
+- [[Green Sea currents and sailing seasons]]
 
 Irrla's climate and biome description is a proposed application of the physical circulation model, rather than a summary of the older climate description in the Irrla note.
 %%
@@ -112,9 +112,9 @@ Picture wooded coastal hills, rivers cutting through toward the sea, and wide ag
 - [[Green Sea Brainstorming]] — older cotton-estate and Drankorian successor ideas; its detailed history remains tentative.
 - [[~South Cymea~]]
 - [[~Eastern Mountains~]]
-- [[Taelgar Climate Model]]
-- [[Green Sea Atmospheric Circulation]]
-- [[Climate of the Green Sea and Its Shores]]
+- [[Climate and Environment]]
+- [[Green Sea currents and sailing seasons#Winds through the year|Green Sea winds]]
+- [[Green Sea climates]]
 - [Fleisher et al., When Did the Swahili Become Maritime?](https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.12171)
 - [UNESCO: Gedi](https://whc.unesco.org/en/list/1720)
 - [National Cotton Council: Water Management](https://ams.cotton.org/tech/ace/water-management.cfm)
@@ -188,7 +188,7 @@ The oasis and mountain cities are possibilities rather than fixed settlements. O
 
 %% Sources:
 - [[Medju]] — established spice-city and desert-trade anchor; the wider network and settlement imagery above are brainstorming.
-- [[Climate of the Green Sea and Its Shores]] — dry Medju coast and desert-margin climate.
+- [[Green Sea climates]] — dry Medju coast and desert-margin climate.
 %%
 
 ## Names

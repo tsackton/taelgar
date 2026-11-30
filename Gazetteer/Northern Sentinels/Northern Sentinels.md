@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/ai]
 typeOf: region
 name: Northern Sentinels
 whereabouts:
@@ -78,7 +78,7 @@ In the long years leading up to the [[Great War]] the land of [[Pandar]] was [[C
 ## Climate
 
 %%^Campaign:none%%
-Continental overview: [[Taelgar Climate Model]]. Regional coverage: [[Climate of the Sentinels and Northern Highlands]], [[Climate of the Western Coast and Interior]]. See [[Regional Climate Atlas]] for the coverage index and [[Climate and Environment]] for the full reference library.
+See [[Climate and Environment|the continental overview]] and [[Western coast and Sentinel climates#Northern coast and Blackwater Fens|western foothills]], [[Western coast and Sentinel climates#Sentinel highlands and the eastern interior|Sentinel highlands]].
 %%^End%%
 
 The mountains here are snowy, rocky, and volcanic, marked by pine forests on the western slopes and long, bitter winters. The forests and fens to the west are marked by cold, snowy winters and short, wet summers. There is little farmable land here.

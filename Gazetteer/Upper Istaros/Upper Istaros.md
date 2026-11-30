@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/wip, status/check/lint]
+tags: [place, status/wip, status/check/lint, status/check/ai]
 typeOf: region
 name: Upper Istaros
 whereabouts:
@@ -159,7 +159,7 @@ Temporal coverage: broadly modern regional overview before the late-DR 1749 rest
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The public Major Historical Eras section has no historical account, although [[Istabor Alliance]] establishes the region’s prewar polity, agricultural and trade role, destruction, and refugee legacy. Copy-ready bounded summary: “Before the [[Great War]], the fertile upper Istaros supported the [[Istabor Alliance]], a loose confederation centered culturally and spiritually on [[Isingue]]. Its agricultural communities also prospered from trade between Cymea, Dunmar, and Sembara. The destruction of Isingue during [[Cha'mutte's Plague]] broke the alliance; many descendants of its refugees now live in the [[Refounded Alliance of Aurbez]].” This does not adopt the hidden draft’s additional unconfirmed early history.
 
-- [ ] **Warning — coverage.established_fact_missing:** The Climate section still contains `{descriptive in world text about climate}`. [[Climate of Greater Sembara and Aurbez#Upper Istaros and historical Isingue]] provides a limited baseline: “The Upper Istaros lowlands have warm to hot summers and relatively mild winters, becoming drier toward the southern interior.” The atlas separately describes colder Aurbez highlands and spring rain followed by summer drying in Andonne. Add a short account distinguishing those areas; retain uncertainty about ordinary lowland rainfall seasonality and do not equate historical magical fertility with the present Plaguelands.
+- [ ] **Warning — coverage.established_fact_missing:** The Climate section still contains `{descriptive in world text about climate}`. [[Green Sea climates#Mostreve to Aurbez and the upper Istaros|the upper Istaros]] provides a limited baseline: “The Upper Istaros lowlands have warm to hot summers and relatively mild winters, becoming drier toward the southern interior.” The atlas separately describes colder Aurbez highlands and spring rain followed by summer drying in Andonne. Add a short account distinguishing those areas; retain uncertainty about ordinary lowland rainfall seasonality and do not equate historical magical fertility with the present Plaguelands.
 
 - [ ] **Warning — coverage.later_material_change:** The overview still presents an entirely unrecovered Plaguelands and has no disposition for the lasting change recorded in [[dunmari-frontier-138-session-recap]] and that session’s finalized beat facts (beat-012 and beat-013): the ooze at Isingue was destroyed and the Heartroot returned, beginning local cleansing and a Ranger camp. Choose whether to update the article and POV, defer with an appropriate game-update status, or deliberately retain an earlier overview. Copy-ready dated addition if updating: “In late DR 1749, the [[Dunmar Fellowship]] destroyed the ooze at [[Isingue]]. The restored [[Heartroot]] began cleansing the river water, and [[Rangers]] established a camp among the ruins.” This establishes local recovery, not the healing of the entire Plaguelands. Any new Date or campaign visibility wrapper requires a human decision.
 

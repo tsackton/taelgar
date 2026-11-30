@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/wip, status/check/lint]
+tags: [place, status/wip, status/check/lint, status/check/ai]
 typeOf: region
 name: Central Highlands
 whereabouts:
@@ -81,7 +81,7 @@ Dangerous Wildernesses: Yes
 ## Climate
 
 %%^Campaign:none%%
-Continental overview: [[Taelgar Climate Model]]. Regional coverage: [[Climate of the Western Coast and Interior]], [[Climate of the Sentinels and Northern Highlands]]. See [[Regional Climate Atlas]] for the coverage index and [[Climate and Environment]] for the full reference library.
+See [[Climate and Environment|the continental overview]] and [[Western coast and Sentinel climates#Valandros and Ainumarya|western forests]], [[Western coast and Sentinel climates#Sentinel highlands and the eastern interior|Sentinel highlands]].
 %%^End%%
 
 

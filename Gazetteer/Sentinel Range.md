@@ -2,7 +2,7 @@
 lintedAt: "2026-09-05T16:06:33-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place]
+tags: [place, status/check/ai]
 typeOf: topographical feature
 typeOfAlias: mountain range
 name: Sentinel Range
@@ -24,7 +24,7 @@ The Sentinels are among the most prominent and significant features of Taelgar, 
 ## Climate and Character
 
 %%^Campaign:none%%
-Continental overview: [[Taelgar Climate Model]]. Regional coverage: [[Climate of the Sentinels and Northern Highlands]]. See [[Regional Climate Atlas]] for the coverage index and [[Climate and Environment]] for the full reference library.
+See [[Climate and Environment|the continental overview]] and [[Western coast and Sentinel climates#Sentinel highlands and the eastern interior|Sentinel highlands]].
 %%^End%%
 
 

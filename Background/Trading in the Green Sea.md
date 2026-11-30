@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T11:22:11-04:00"
 lintVersion: "3.5"
-tags: [background]
+tags: [background, status/check/ai]
 name: Trading in the Green Sea
 noPublish: true
 POV: modern
@@ -11,7 +11,7 @@ POV: modern
 >[!attention] 
 > This note exists to document the broader scale patterns that produce canonical, in-world patterns of trade around the Green Sea. It leaves blank large areas of the map that have not seen much or any time in play, and should not be considered a comprehensive overview of all trade in the Green Sea. Rather, this note documents in-game canon that future development should respect.
 
-This note describes oceanic trade in the Green Sea, guided by [[Taelgar Climate Model]] and [[Green Sea Ocean Circulation]]. This is intended as an incomplete background overview, focused on regions of the Green Sea with some in-game context. Plenty of details can be added, especially concerning the local trade in the poorly developed southeastern Green Sea. The northeastern Green Sea, and its trade context, remains to be established. Currently, the [[#The Tollen–Ursk Trading Season|Tollen-Ursk trading season]] and the [[#Halfling Itineraries|halfling annual circuit]] are the most developed routes, but **should not be read as the primary or only trading routes in the Green Sea.**
+This note describes oceanic trade in the Green Sea, guided by [[Climate and Environment]] and [[Green Sea currents and sailing seasons]]. This is intended as an incomplete background overview, focused on regions of the Green Sea with some in-game context. Plenty of details can be added, especially concerning the local trade in the poorly developed southeastern Green Sea. The northeastern Green Sea, and its trade context, remains to be established. Currently, the [[#The Tollen–Ursk Trading Season|Tollen-Ursk trading season]] and the [[#Halfling Itineraries|halfling annual circuit]] are the most developed routes, but **should not be read as the primary or only trading routes in the Green Sea.**
 
 The vibe and pattern of the Green Sea trading culture as a whole, however, is organized around regular, recognizable sailing seasons, concentrated on specific routes at specific times of the year. This is influenced by some of the historical vibes of the medieval Indian Ocean trade. Merchants can plan around the winds, while onset, storms, cargo availability, and local hazards still make individual voyages uncertain.
 
@@ -44,7 +44,7 @@ The principal design constraints are:
 
 > [!image|hero]
 > ![[green-sea-trade-networks-v2.png]]
-> *Sea-trade corridors in the Green Sea. Colored arrows distinguish seasonal voyages; purple dotted lines show proposed Cymean exchange connections, and grey dotted lines show regional links whose sailing seasons remain unresolved. Open circles mark offshore approaches or market areas, not exact harbors; Tollen's inland river leg is omitted. Routes represent schematic corridors rather than pilotage tracks. The northern return between Tollen and Ursk illustrates the offshore option. The faster coastal alternative described under [[#Summer return]] is not plotted as a navigable route; the separate map in [[Green Sea Ocean Circulation]] shows its regional current and the shared offshore outflow. Small hexes are 24 miles face-to-face.*
+> *Sea-trade corridors in the Green Sea. Colored arrows distinguish seasonal voyages; purple dotted lines show proposed Cymean exchange connections, and grey dotted lines show regional links whose sailing seasons remain unresolved. Open circles mark offshore approaches or market areas, not exact harbors; Tollen's inland river leg is omitted. Routes represent schematic corridors rather than pilotage tracks. The northern return between Tollen and Ursk illustrates the offshore option. The faster coastal alternative described under [[#Summer return]] is not plotted as a navigable route; the separate map in [[Green Sea currents and sailing seasons]] shows its regional current and the shared offshore outflow. Small hexes are 24 miles face-to-face.*
 ### Tollen and the guild network
 
 Tollen combines access to the Volta hinterland and Sembaran markets with shipbuilding, textile production, dyes, magical inks, and maritime services. Its navy protects the Western Gulf and controls the straits connecting it to the wider sea. The [[Port of Tollen]] connects deepwater quays and warehouses with the river trade above the Tollen Bridge.
@@ -101,7 +101,7 @@ The broad direction of traffic changes with the seasons, establishing the season
 | Eastern and southern routes, autumn–December     | Successive eastward, southward, and southwestward opportunities. | Selected island stops can lead to December arrival at Medju. Local legs have different winds and hazards.                                                                                                                               |
 | Medju, winter                                    | Increasing light-wind delays, strongest in January–February.     | December arrival is an ordinary target for ships wintering there; other winter bases support different calendars.                                                                                                                       |
 
-[[Green Sea Ocean Circulation]] distinguishes a **cold westward coastal current** from a **shared eastward offshore outflow between Ursk and Irrla**. Summer easterlies strengthen the coastal current and considerably weaken offshore surface outflow where they oppose it. Spring and autumn eastbound ships can seek the offshore current, then cross the coastal branch when approaching or leaving Ursk's ports. The warm southern westward current assists travel from Medju toward the peninsula; selected westward legs approaching Medju can also benefit, without removing calms or difficult channels.
+[[Green Sea currents and sailing seasons]] distinguishes a **cold westward coastal current** from a **shared eastward offshore outflow between Ursk and Irrla**. Summer easterlies strengthen the coastal current and considerably weaken offshore surface outflow where they oppose it. Spring and autumn eastbound ships can seek the offshore current, then cross the coastal branch when approaching or leaving Ursk's ports. The warm southern westward current assists travel from Medju toward the peninsula; selected westward legs approaching Medju can also benefit, without removing calms or difficult channels.
 
 The direct northern crossing has to proceed without intermediate harbors, since these shores are canonically dangerous (though, possibly less so with the death of [[Rhodar von Glauer]]). 
 
@@ -305,7 +305,7 @@ These six examples use measured routes on the linked trading map above, rounded 
 %% Measurement and scheduling notes:
 - Basemap: `/Users/tim/Library/CloudStorage/Dropbox/TaeglarMaps/WorldMap/taelgar-basemap.jpg`, 10410 × 6982 pixels, updated 22 September 2026. The grid measures 40 pixels per 24-mile hex, or 0.6 statute miles per pixel; see [[Protocol for Regional Maps]]. Distances follow water routes around coasts and islands, not straight lines across land.
 - Reference points use the trade overlay's 1907 × 1280 coordinate plane: Tollen river approach (843,431); Zakat (1278,391); Praznitsky (1371,379); peninsula west-coast anchorage (1243,697); eastern Cymean river-mouth anchorage (1019,538); Wahacha coastal reference (1750,622); Quanyi coastal reference (1690,760); Medju (1450,839). The unnamed peninsula and Cymean stops and the precise coastal anchorages are illustrative measurement choices, not adopted settlements or harbor positions. Routes extend the trade overlay's offshore approaches to these coastal references; Tollen includes the estuary passage.
-- Day counts are ceiling(route miles / 60 or 100), plus the stated whole-day holds. Holds are chosen good-season examples, not measured weather frequencies. The longer inward strait allowance follows [[Green Sea Ocean Circulation#The Western Gulf]]. Port stays are additional. Seasonal departures follow [[Taelgar Climate Model#Spring and autumn transitions]]; summer residence in Ursk assumes the foreign-port arrangements discussed above.
+- Day counts are ceiling(route miles / 60 or 100), plus the stated whole-day holds. Holds are chosen good-season examples, not measured weather frequencies. The longer inward strait allowance follows [[Green Sea currents and sailing seasons#The Western Gulf|the Western Gulf exchange]]. Port stays are additional. Seasonal departures follow [[Green Sea currents and sailing seasons#Seasonal navigation windows|seasonal navigation windows]]; summer residence in Ursk assumes the foreign-port arrangements discussed above.
 %%
 
 ## Real World Analogs 

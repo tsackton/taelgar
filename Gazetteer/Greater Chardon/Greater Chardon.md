@@ -2,7 +2,7 @@
 lintedAt: "2026-08-23T16:50:31-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/wip]
+tags: [place, status/wip, status/check/ai]
 typeOf: region
 name: Greater Chardon
 pronunciation: CHAR-din
@@ -51,7 +51,7 @@ Dangerous Wildernesses: No
 ## Climate
 
 %%^Campaign:none%%
-Continental overview: [[Taelgar Climate Model]]. Regional coverage: [[Climate of the Western Coast and Interior]], [[Climate of Dunmar and the Nevos]]. See [[Regional Climate Atlas]] for the coverage index and [[Climate and Environment]] for the full reference library.
+See [[Climate and Environment|the continental overview]] and [[Western coast and Sentinel climates]], [[Nevos and southern climates]].
 %%^End%%
 
 

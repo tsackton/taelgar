@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place, status/wip]
+tags: [place, status/wip, status/check/ai]
 typeOf: region
 name: Northwest Coast
 whereabouts:
@@ -74,7 +74,7 @@ Dangerous Wildernesses: Yes
 ## Climate
 
 %%^Campaign:none%%
-Continental overview: [[Taelgar Climate Model]]. Regional coverage: [[Climate of the Western Coast and Interior]]. See [[Regional Climate Atlas]] for the coverage index and [[Climate and Environment]] for the full reference library.
+See [[Climate and Environment|the continental overview]] and [[Western coast and Sentinel climates]].
 %%^End%%
 
 

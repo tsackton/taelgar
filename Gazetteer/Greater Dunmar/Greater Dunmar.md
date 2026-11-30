@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/wip, status/check/lint]
+tags: [place, status/wip, status/check/lint, status/check/ai]
 typeOf: region
 name: Greater Dunmar
 whereabouts:
@@ -63,7 +63,7 @@ Dangerous Wildernesses: No
 ## Climate
 
 %%^Campaign:none%%
-Continental overview: [[Taelgar Climate Model]]. Regional coverage: [[Climate of Dunmar and the Nevos]]. See [[Regional Climate Atlas]] for the coverage index and [[Climate and Environment]] for the full reference library.
+See [[Climate and Environment|the continental overview]] and [[Nevos and southern climates]].
 %%^End%%
 
 
@@ -133,7 +133,7 @@ Temporal coverage: broadly modern physical geography and climate, with a brief a
 
 ### Validated judgments
 - `status/wip` is supported by the unfinished regional template and central culture/history sections; the tag is retained.
-- The physical and seasonal overview is broadly supported by [[Hara Basin]], [[Garamjala Desert]] and [[Climate of Dunmar and the Nevos]].
+- The physical and seasonal overview is broadly supported by [[Hara Basin]], [[Garamjala Desert]] and [[Nevos and southern climates]].
 
 ### Editorial assessment
 **Underdeveloped** — The region has a substantive topographic account, but its central civilizations/cultures and historical-eras sections remain hidden planning or visible placeholders. A short account of the Dunmari and Nardikhun, with a linked outline of the Drankorian, early Dunmari and post-Great-War periods, is the smallest useful completion. The unfinished map and peripheral template fields do not independently require a larger article.

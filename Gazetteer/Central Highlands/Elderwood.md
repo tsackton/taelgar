@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/ai]
 typeOf: forest
 campaignInfo: null
 name: Elderwood
@@ -41,7 +41,7 @@ Temporal coverage: broadly modern forest geography, climate, and settlement, wit
 
 ### Validated judgments
 - Elderwood is an obvious English compound and needs no pronunciation guide; its in-world name language is unrecorded.
-- The visible climate agrees with [[Climate of the Western Coast and Interior]]. The existing comments remain nonpublic and no hidden causal explanation has been adopted into the article.
+- The visible climate agrees with [[Western coast and Sentinel climates]]. The existing comments remain nonpublic and no hidden causal explanation has been adopted into the article.
 - Confirmed local DM evidence supports the positive dm_notes attestation; private contents remain outside this report.
 
 ### Editorial assessment

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T12:50:50-04:00"
 lintVersion: "3.5"
-tags: [place, status/gameupdate/grli]
+tags: [place, status/gameupdate/grli, status/check/ai]
 typeOf: grassland
 name: Erbalta Plains
 pronunciation: air-BAHL-tuh
@@ -38,7 +38,7 @@ Sheltered from much of the [[Endless Ocean]]'s moisture and moderating influence
 Around Voltara and southern Erbalta, winters are relatively dry with limited snowfall. Recurring thaws from warm winds off the [[Fiatara Mountains]] leave lowland snow cover intermittent and uneven, though variable from year to year. Snowstorms and prolonged cold spells can however leave lasting snow, particularly in sheltered drifts, and severe winters retain cover much longer. Snow persists more readily farther north and higher in the mountains. Meltwater and springs from the Fiatara sustain rivers and riparian groves through dry spells on the plains.
 
 %%^Campaign:none%%
-**Continental grassland grading into cold semi-arid (Köppen BSk) steppe.** The wetter Voltara margin has a working **Dfb–BSk** comparison; BSk remains the stronger fit for drier Erbalta. Exact codes depend on monthly temperature and precipitation totals, which remain unassigned in [[Taelgar Climate Model#Northwestern mountains and plains]].
+**Continental grassland grading into cold semi-arid (Köppen BSk) steppe.** The wetter Voltara margin has a working **Dfb–BSk** comparison; BSk remains the stronger fit for drier Erbalta. Exact codes depend on monthly temperature and precipitation totals, which remain unassigned in [[Western coast and Sentinel climates#Fiatara lee and the Erbalta Plains|the Erbalta Plains]].
 
 Southern Alberta's prairie and foothill country provides the principal seasonal comparison, adapted to the Fiatara barrier and Taelgar's moisture routes. Its complete rainfall calendar and northward vegetation gradient are not imported. Other parallels concern selected dry landscapes:
 

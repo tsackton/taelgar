@@ -19,7 +19,7 @@ height: 450px
 
 *The Pearl Coast (2), the imperial province (3), Talshan (4), Medju (6), and Svolhas (7). The Passage Islands lie just north of the Pearl Coast.*
 
-The warm current runs west between Cape Odrava and southern Irrla, then turns north in the open water east of the Passage Islands. The Pearl Coast and the imperial ports lie well inside that bend. In the gulf west of the cape, a merchant cares chiefly about the angle of the wind on the outward and homeward crossings. Between Talshan and Irrla the current matters on both legs. See [[Green Sea Ocean Circulation]] for the broad current and [[Green Sea Atmospheric Circulation]] for the pressure systems.
+The warm current runs west between Cape Odrava and southern Irrla, then turns north in the open water east of the Passage Islands. The Pearl Coast and the imperial ports lie well inside that bend. In the gulf west of the cape, a merchant cares chiefly about the angle of the wind on the outward and homeward crossings. Between Talshan and Irrla the current matters on both legs. See [[Green Sea currents and sailing seasons]] for the broad current and [[Green Sea currents and sailing seasons#Winds through the year|Green Sea winds]] for the pressure systems.
 
 | Season | Default winds around Talshan |
 | --- | --- |

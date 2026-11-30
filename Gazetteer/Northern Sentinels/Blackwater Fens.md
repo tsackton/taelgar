@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/ai]
 typeOf: wetlands
 typeOfAlias: fen
 name: Blackwater Fens
@@ -58,7 +58,7 @@ Temporal coverage: broadly modern geography, climate, and ecology; the visible a
 
 ### Validated judgments
 - Blackwater Fens is a plain-English descriptive name; it does not need a pronunciation guide, and its in-world name language remains unestablished.
-- The cold, wet winter and locally variable ice are compatible with [[Climate of the Western Coast and Interior]]; the February DR 1748 open-water experience does not establish conditions everywhere or every winter.
+- The cold, wet winter and locally variable ice are compatible with [[Western coast and Sentinel climates]]; the February DR 1748 open-water experience does not establish conditions everywhere or every winter.
 
 ### Editorial assessment
 **Underdeveloped**: the geography and ecology omit the central established history of Nymthrax’s occupation, the displacement of inhabitants, and the end of his regime. Add one short sourced historical paragraph, with the known treaty stone as a distinct historical landmark; no invented ancient chronology is required.

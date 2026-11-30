@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-09-05T16:06:33-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/ai]
 typeOf: marine feature
 typeOfAlias: sea
 campaignInfo: null
@@ -29,7 +29,7 @@ The prevailing winds tend to favor sailing east in the winter, and west in the s
 
 
 %%^Campaign:none%%
-Continental overview: [[Taelgar Climate Model]]. Regional coverage: [[Climate of the Green Sea and Its Shores]]. See [[Regional Climate Atlas]] for the coverage index and [[Climate and Environment]] for the full reference library. Water circulation is described in [[Green Sea Ocean Circulation]].
+See [[Climate and Environment|the continental overview]] and [[Green Sea climates]]. Water circulation is described in [[Green Sea currents and sailing seasons]].
 %%^End%%
 
 %% Climate explanation - probably too much detail

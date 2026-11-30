@@ -2,7 +2,7 @@
 lintedAt: "2026-09-05T16:06:33-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/wip]
+tags: [place, status/wip, status/check/ai]
 typeOf: region
 name: Greater Sembara
 pronunciation: "sem-BAH-rah"
@@ -79,7 +79,7 @@ There are two large and ancient lizardfolk settlements: [[Ozabal]], in the delta
 ## Climate
 
 %%^Campaign:none%%
-Continental overview: [[Taelgar Climate Model]]. Regional coverage: [[Climate of Greater Sembara and Aurbez]], [[Climate of the Sentinels and Northern Highlands]], [[Climate of the Green Sea and Its Shores]]. See [[Regional Climate Atlas]] for the coverage index and [[Climate and Environment]] for the full reference library.
+See [[Climate and Environment|the continental overview]] and [[Green Sea climates#Western Gulf and Sembaran riverlands|Sembaran riverlands]], [[Green Sea climates#Mostreve to Aurbez and the upper Istaros|Aurbez]], [[Western coast and Sentinel climates#Sentinel highlands and the eastern interior|Sentinel highlands]].
 %%^End%%
 
 In general, the region’s climate is temperate, with four distinct seasons, dry winters, and wet summers. During the summer months, a monsoon wind blows from the [[Green Sea]], bringing ample rainfall. In winter, high pressure builds over the northern steppe, and the west winds that blow over the mountains are dry and cold. 

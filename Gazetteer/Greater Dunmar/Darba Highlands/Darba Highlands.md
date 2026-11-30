@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/map, status/check/lint]
+tags: [place, status/cleanup/map, status/check/lint, status/check/ai]
 typeOf: region
 typeOfAlias: null
 name: Darba Highlands
@@ -67,7 +67,7 @@ Temporal coverage: broadly modern regional geography, climate and ecology; the p
 - Corrected subject–verb agreement from “results” to “result” in the northwestern rainfall paragraph.
 
 ### Validated judgments
-- The physical geography and climate account is consistent with [[Rudhan Heights]], [[Rudhan]], and [[Climate of Dunmar and the Nevos]]; it is sufficient for this regional reference role.
+- The physical geography and climate account is consistent with [[Rudhan Heights]], [[Rudhan]], and [[Nevos and southern climates]]; it is sufficient for this regional reference role.
 - Confirmed local evidence supports the positive `dm_notes` attestation, which is preserved.
 - Status disposition: `status/cleanup/map` is not assessable because the intended regional map work is unspecified; preserve it. Region pages do not require the settlement/waterway/road locator model.
 - Real-world inspirations and unfinished-climatology guidance remain editorial context; the forest-density sentence is separately proposed for human adoption.
