@@ -1,31 +1,71 @@
 # Taelgar climate, weather and habitat
 
-The three skills use [Point prediction](<../../Background/Climate and Environment/Prediction Model/Point prediction.md>) to interpret the map and Earth observations. To change what they predict, edit the relevant account in **Background/Climate and Environment/Prediction Model**. The [continental index](<../../Background/Climate and Environment/Prediction Model/Continental prediction index.md>) directs each query to its regional account. The [prediction maps section](<../../Background/Climate and Environment/Climate Maps.md#prediction-maps>) identifies the seven charts the skills use and when to open each one.
+Open the [climate maps index](<../../Background/Climate and Environment/Climate Maps.md>) in a copy of the vault to view all seven prediction charts. The three skills use the [shared prediction method](<../../Background/Climate and Environment/Prediction Model/Point prediction.md>) and its regional accounts. The helper gathers map and Earth evidence. The skill makes the climate, weather or habitat judgment.
+
+## Set up another computer
+
+| What you want to do | What you need |
+| --- | --- |
+| Read the maps and model | The vault, including its assets |
+| Gather Taelgar point or route evidence | The Python environment below, the layered MapV4 Photoshop master and the shared grid from [taelgarverse-core](https://github.com/msackton/taelgarverse-core) |
+| Include Earth comparisons | Fetch the Earth sources once, as described below |
+| Republish the seven prediction PNGs | The Python environment, the layered master, Inkscape and the SVGs already in the vault |
+
+From the vault root, use Python 3.11 or newer. On macOS or Linux:
+
+```sh
+python3 -m venv "$HOME/.taelgar/venv"
+. "$HOME/.taelgar/venv/bin/activate"
+python -m pip install -r _scripts/taelgar_environment/requirements.txt
+```
+
+On Windows with PowerShell:
+
+```powershell
+py -3 -m venv "$HOME/.taelgar/venv"
+& "$HOME/.taelgar/venv/Scripts/python.exe" -m pip install -r _scripts/taelgar_environment/requirements.txt
+```
+
+In the commands below, `python` means the environment’s interpreter. A skill running in a fresh shell can call `~/.taelgar/venv/bin/python` directly on macOS or Linux, or `& "$HOME/.taelgar/venv/Scripts/python.exe"` in PowerShell. An existing active environment with the same requirements also works.
+
+Save the locations of the external inputs in **`~/.taelgar/climate.toml`**, in your home directory. For example, on a computer with the master under `Maps` and the grid checkout under `Projects`:
+
+```toml
+map_psb = '~/Maps/taelgar-basemap.psb'
+map_core = '~/Projects/taelgarverse-core'
+```
+
+Use your own paths. On Windows, forward slashes work, including drive paths such as `D:/Maps/taelgar-basemap.psb`. Omit `map_core` if the core checkout is beside the vault, or if you only publish maps. Install Inkscape for publishing. If its executable is outside your PATH, add an `inkscape` entry with its full path in the same file.
+
+The terrain cache defaults to `~/.taelgar/terrain`. The Earth sources and derived indices default to `~/.taelgar/earth`. To reuse existing directories, set `env_cache` and `earth_dir` in the file. An environment variable overrides its corresponding file entry for that run: `TAELGAR_MAP_PSB`, `TAELGAR_MAP_CORE`, `TAELGAR_INKSCAPE`, `TAELGAR_ENV_CACHE`, or `TAELGAR_EARTH_DIR`.
+
+## Prepare Earth comparisons
+
+```sh
+python -m _scripts.taelgar_environment.earth_index fetch
+```
+
+This downloads and verifies the pinned Earth sources, reusing files that already match. The first comparison builds the global index. A directional coastal comparison builds a second index when needed. Direct Earth-coordinate lookups use the original WorldClim rasters. Use `--map-only` for map evidence alone.
 
 ## Refresh the vault maps
 
-After editing the MapV4 Photoshop master or the circulation artwork in `assets/climate-maps/Worldbuilding/`, run this command from the vault root using the Taelgar Python environment. The publisher uses Inkscape and writes seven PNGs to [assets/climate-maps/](../../assets/climate-maps/).
+After editing the master or one of the seven circulation SVGs in `assets/climate-maps/Worldbuilding`, run:
 
 ```sh
-~/.local/miniforge3/envs/taelgar/bin/python _scripts/publish_prediction_maps.py
+python _scripts/publish_prediction_maps.py
 ```
 
-The skills add point and route markers to temporary copies of the published charts. For measurements at a location, the helper reads the live master and refreshes its terrain cache when the master changes.
+The publisher extracts terrain from the master on the first run and after the master changes. It renders all seven charts before replacing the published files in [assets/climate-maps](../../assets/climate-maps/). The skills add markers to temporary copies.
 
-## Gather evidence for a prediction
+The older five-episode illustrations have a separate Node builder. To regenerate them, copy `assets/climate-maps/Worldbuilding/connected-weather-v1/build.cjs` to a working directory, install `sharp` there with `npm install sharp`, and run `node build.cjs path/to/taelgar-basemap.jpg output-directory` from that directory. These illustrations use the original full-extent JPG.
 
-Run these commands from the vault root. Named queries read the Gazetteer note’s world-map locator. The shared hex grid resolves that locator to its center. Use a hex or native pixel coordinates for an unnamed location or a specific site within a hex.
+## Gather evidence
+
+Named queries read the world-map locator in the Gazetteer note. For an unnamed site use a hex or native map coordinates. The helper reports latitude, distances to mapped water, relief marks, coastal exposure, regional circulation and Earth observations.
 
 ```sh
-ENV_PY="$HOME/.local/miniforge3/envs/taelgar/bin/python"
-"$ENV_PY" _scripts/predict_climate.py --place Darba --season-map both
-"$ENV_PY" _scripts/predict_climate.py --earth-point 29.95 -90.07 --month 1 7
+python _scripts/predict_climate.py --place Darba --season-map both
+python _scripts/predict_climate.py --earth-point 29.95 -90.07 --month 1 7
 ```
 
-The helper reports latitude, distances to mapped water, relief marks, coastal exposure, regional circulation and observations from comparable Earth locations. The skill judges the Taelgar temperatures, rain, weather or habitat. Use `--map-only` for map evidence alone. Use `--vegetation` to reveal the drawn cover after a blind habitat reading.
-
-## Earth observations and local data
-
-To prepare the Earth sources, run `"$ENV_PY" -m _scripts.taelgar_environment.earth_index fetch`. The first comparison builds the global index from the verified source files. A directional coastal comparison builds a second cache when needed. Direct Earth-coordinate lookups use the original WorldClim rasters.
-
-The Python environment uses NumPy, SciPy, Pillow and PyYAML. Decoding the Photoshop master uses psd-tools 1.26.0. The HTML output also uses Python-Markdown. Set `TAELGAR_MAP_PSB` for the master, `TAELGAR_MAP_CORE` for the shared grid checkout, `TAELGAR_ENV_CACHE` for the terrain cache and `TAELGAR_EARTH_DIR` for the Earth sources and indices.
+Use `--vegetation` to reveal the drawn cover after a blind habitat reading.

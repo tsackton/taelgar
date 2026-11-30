@@ -259,5 +259,5 @@ def render(spec):
 if __name__ == '__main__':
     specs = [Path(p) for p in sys.argv[1:]] or [Path(__file__).with_name('regional_climate_maps.json')]
     for path in specs:
-        for spec in json.loads(path.read_text()):
+        for spec in json.loads(path.read_text(encoding="utf-8")):
             print(render(spec).relative_to(ROOT))

@@ -1,4 +1,5 @@
 """Publish the seven vault climate charts from their authored circulation and the MapV4 master."""
+import argparse
 from pathlib import Path
 import shutil
 import subprocess
@@ -6,7 +7,7 @@ from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
 
 from taelgar_environment.cartography import MapAtlas
-from taelgar_environment.reference_climate import CLIMATE_MAPS
+from taelgar_environment.paths import CLIMATE_MAPS, local_path
 from taelgar_environment.reference_map import DIAGRAM_ORIGIN, DIAGRAM_SCALE, DIAGRAM_SIZE
 
 ART = CLIMATE_MAPS / "Worldbuilding"
@@ -33,8 +34,17 @@ def geography(atlas, bounds, output):
 
 
 def main():
-    inkscape = shutil.which("inkscape") or "/Applications/Inkscape.app/Contents/MacOS/inkscape"
-    atlas = MapAtlas()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.parse_args()
+    try:
+        executable = local_path("inkscape", Path("inkscape"))
+        inkscape = shutil.which(str(executable))
+        if not inkscape:
+            parser.error(f"Cannot run {executable}. Install Inkscape on PATH or set inkscape "
+                         "in ~/.taelgar/climate.toml to its executable.")
+        atlas = MapAtlas()
+    except (OSError, ValueError) as error:
+        parser.error(str(error))
     with TemporaryDirectory(dir=CLIMATE_MAPS.parent) as tmp:
         work = Path(tmp)
         full = work / "terrain.png"

@@ -17,10 +17,11 @@ import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage
 
+from .paths import LOCAL, local_path
+
 
 EARTH_RADIUS_KM = 6371.0088
 QUADRANTS = ("NE", "SE", "SW", "NW")
-DEFAULT_DIR = Path.home() / "Documents/RPGs/worldbuilding/taelgar-environment/earth"
 SOURCE_URL = "https://geodata.ucdavis.edu/climate/worldclim/2_1/base/"
 OCEAN_FILE = "ne_10m_ocean.geojson"
 PLACES_FILE = "ne_10m_populated_places_simple.geojson"
@@ -48,7 +49,7 @@ LONGITUDES = -180 + (np.arange(2160) + 0.5) / 6
 
 
 def directory_path(directory=None):
-    return Path(directory or os.environ.get("TAELGAR_EARTH_DIR", DEFAULT_DIR)).expanduser()
+    return Path(directory).expanduser() if directory else local_path("earth_dir", LOCAL / "earth")
 
 
 @contextmanager

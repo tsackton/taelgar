@@ -59,7 +59,7 @@ def _clusters(lat, lon):
 
 def _marine_geography(ocean_path, row, col):
     """WorldClim cell centres on dry land and spherical distance to 1' ocean pixels."""
-    polygons = json.loads(ocean_path.read_text())["features"][0]["geometry"]["coordinates"]
+    polygons = json.loads(ocean_path.read_text(encoding="utf-8"))["features"][0]["geometry"]["coordinates"]
     land = np.zeros(len(row), dtype=bool)
     shore_parts = []
     for top in range(90, -90, -15):
@@ -119,7 +119,7 @@ def _build_directions(directory, target, data):
     for name in (OCEAN_FILE, "wc2.1_10m_elev.zip"):
         if _verify(source / name) != CHECKSUMS[name]:
             raise ValueError(f"Unexpected checksum for {source / name}. Restore the pinned Earth source.")
-    polygons = json.loads((source / OCEAN_FILE).read_text())["features"][0]["geometry"]["coordinates"]
+    polygons = json.loads((source / OCEAN_FILE).read_text(encoding="utf-8"))["features"][0]["geometry"]["coordinates"]
     mainland_grid = _continental(~_water_grid(polygons, 6, 90, -90))
     with ZipFile(source / "wc2.1_10m_elev.zip") as archive:
         elevation, missing = _raster(archive, "elev")

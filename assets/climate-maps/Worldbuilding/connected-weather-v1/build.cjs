@@ -1,17 +1,17 @@
 /* Taelgar qualitative weather-pattern atlas, 2026-09-26.
- * Build: node build.cjs [basemap.jpg] [output-directory]
+ * Build: node build.cjs basemap.jpg output-directory
  * Requires sharp. All overlays use the existing 1907 x 1280 map reference frame.
  * Geometry is schematic: it does not assign pressure contours, rain boundaries,
  * snowlines, storm frequency, exact passes, or a synchronized continental cycle.
  */
 const fs = require('fs');
 const path = require('path');
-let sharp;
-try { sharp = require('sharp'); } catch {
-  sharp = require('/Users/tim/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp');
+const [base, out] = process.argv.slice(2);
+if (!base || !out || base === '--help') {
+  console.error('Usage: node build.cjs basemap.jpg output-directory');
+  process.exit(base === '--help' ? 0 : 2);
 }
-const base = process.argv[2] || '/Users/tim/Library/CloudStorage/Dropbox/TaeglarMaps/WorldMap/taelgar-basemap.jpg';
-const out = process.argv[3] || '/tmp/taelgar-connected-weather/rendered';
+const sharp = require('sharp');
 fs.mkdirSync(out, {recursive:true});
 const C = {paper:'#faf9f4', ink:'#243b43', muted:'#63777d', rule:'#c3cecd', wind:'#703e91', track:'#293a48', high:'#bb5a2f', low:'#467bb2', wet:'#21806b', snow:'#238bac', magic:'#976689'};
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
@@ -201,7 +201,7 @@ async function main(){
     const stem='taelgar-'+v.slug+'-v1';
     fs.writeFileSync(path.join(out,stem+'.svg'),s);
     await sharp(Buffer.from(s)).png().toFile(path.join(out,stem+'.png'));
-    await sharp(Buffer.from(s)).resize(1700).png().toFile('/tmp/taelgar-connected-weather/'+v.number+'-preview.png');
+    await sharp(Buffer.from(s)).resize(1700).png().toFile(path.join(out,v.number+'-preview.png'));
     manifest.maps.push({number:v.number,title:v.title,stem,interpretation:v.sub,notes:v.cards,caveat:v.caveat});
     console.log(stem);
   }

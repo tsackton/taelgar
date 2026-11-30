@@ -5,12 +5,11 @@ from pathlib import Path
 from zipfile import ZipFile
 
 from .earth_index import LATITUDES, LONGITUDES, SOURCES, _raster, directory_path
+from .paths import CLIMATE_MAPS, VAULT
 from .reference_earth import ReferenceEarth, REGIMES
 from .reference_map import map_evidence
 
-VAULT = Path(__file__).resolve().parents[2]
 REFERENCE = VAULT / "Background/Climate and Environment/Prediction Model"
-CLIMATE_MAPS = VAULT / "assets/climate-maps"
 CIRCULATION_NOTE = "Regional circulation lookup.md"
 CIRCULATION_DRAWING = Path(__file__).with_name("Prediction circulation areas.svg")
 BACKGROUND = "Continental background"

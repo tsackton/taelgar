@@ -10,7 +10,7 @@ This folder holds the climate model for weather, climate and habitat queries. Us
 
 ## Find the point and its air supply
 
-Run the helper from the vault root. Use `--place`, `--point X Y` (native pixels), `--hex` or `--route`. The output gives mapped water, latitude, nearby rough terrain, the matching [[Regional circulation lookup|circulation rows]] and Earth comparisons. `--map-only` omits Earth data. See [[Evidence from the basemap]] for ambiguous terrain or a map reading close to a boundary.
+Run the helper from the vault root with the Python environment in the [climate setup guide](../../../_scripts/taelgar_environment/README.md). Use the configured interpreter directly when the environment is inactive. Use `--place`, `--point X Y` (native pixels), `--hex` or `--route`. The output gives mapped water, latitude, nearby rough terrain, the matching [[Regional circulation lookup|circulation rows]] and Earth comparisons. `--map-only` omits Earth data. See [[Evidence from the basemap]] for ambiguous terrain or a map reading close to a boundary.
 
 For a fresh climate or habitat judgment add `--season-map both` to the same query. For dated weather select `winter` or `summer` by the northern circulation in effect; use `both` during a transition. Supply all route stops together in travel order. Open the reported PNG before judging the point. It places numbered stops on copies of the same continental maps you can open in the vault. The legend lists any stops outside the chart. Text output gives its temporary path; JSON with this option returns `seasonal_map`, `sites` and `earth_points`. HTML embeds the marked view.
 
@@ -33,7 +33,7 @@ Choose each Earth comparison for a physical reason before inspecting its values.
 Give typical daily high and overnight low in °F and total precipitation in mm/month. Round the judgment to the precision the evidence supports. Check pre-rain heat against cloudy wet-season afternoons, humid nights, and conditions during breaks. Explain briefly which physical detail and which observations carry the estimate. Open water has a circulation account; the available WorldClim normals cover land.
 
 ```sh
-~/.local/miniforge3/envs/taelgar/bin/python _scripts/predict_climate.py --route Darba Tokra --month 1 4 7 10 --season-map both
+python _scripts/predict_climate.py --route Darba Tokra --month 1 4 7 10 --season-map both
 ```
 
 `--earth-point LAT LON` looks up a 10′ WorldClim land cell. Add repeatable `--compare-earth LAT LON` to a query for additional parallels. `--json` includes all twelve months; `--html` displays the helper's evidence. Runtime inputs are the live MapV4 Photoshop master, shared hex geometry and the WorldClim/Natural Earth data. The skill makes the Taelgar estimate.

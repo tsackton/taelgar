@@ -16,7 +16,6 @@ import math
 import os
 from pathlib import Path
 import re
-import sys
 import tempfile
 
 import numpy as np
@@ -25,8 +24,8 @@ from PIL import Image, ImageChops, ImageDraw
 from scipy.ndimage import binary_fill_holes, label
 from scipy.spatial import cKDTree
 
-WORK = Path.home() / "Documents/RPGs/worldbuilding/taelgar-environment"
-DEFAULT_SOURCE = Path.home() / "Dropbox/TaeglarMaps/WorldMap/MapV4/base/taelgar-basemap.psb"
+from .paths import LOCAL, VAULT, local_path
+
 STEP = 4
 CACHE_VERSION = 1
 KM_PER_MILE = 1.609344
@@ -45,10 +44,11 @@ CHANNELS = {
 
 @lru_cache(maxsize=1)
 def _coordinates():
-    root = Path(os.environ.get("TAELGAR_MAP_CORE", Path.home() / "RPGs/taelgarverse-core"))
+    root = local_path("map_core", VAULT.parent / "taelgarverse-core")
     path = root / "scripts/map-export/map_coordinates.py"
     if not path.is_file():
-        raise FileNotFoundError(f"Set TAELGAR_MAP_CORE to a taelgarverse-core checkout. Missing {path}")
+        raise FileNotFoundError(f"Missing {path}. Set map_core in ~/.taelgar/climate.toml or "
+                                "TAELGAR_MAP_CORE to the taelgarverse-core checkout.")
     spec = importlib.util.spec_from_file_location("environment_core_coordinates", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
@@ -61,7 +61,7 @@ def point_for_hex(ref):
     return ((left + right) / 2, (top + bottom) / 2)
 
 
-GAZETTEER = Path(__file__).resolve().parents[2] / "Gazetteer"
+GAZETTEER = VAULT / "Gazetteer"
 
 
 def _note_names(path):
@@ -210,16 +210,7 @@ def _ink(layer, size):
 
 
 def _extract(source):
-    try:
-        from psd_tools import PSDImage
-    except ModuleNotFoundError:
-        # Optional isolated installation, so the map exporter's dependency need
-        # not be installed into the campaign's shared Python environment.
-        install = WORK / "dependencies"
-        if not (install / "psd_tools").is_dir():
-            raise RuntimeError("The first map build requires psd-tools==1.26.0 in this Python environment") from None
-        sys.path.append(str(install))
-        from psd_tools import PSDImage
+    from psd_tools import PSDImage
     logging.getLogger("psd_tools.psd.tagged_blocks").setLevel(logging.ERROR)
     document = PSDImage.open(source, max_alloc_bytes=8 * 1024**3)
     native = (document.width, document.height)
@@ -240,7 +231,7 @@ def _extract(source):
 
 class MapAtlas:
     def __init__(self, cache_dir=None):
-        self.source = Path(os.environ.get("TAELGAR_MAP_PSB", DEFAULT_SOURCE)).expanduser()
+        self.source = local_path("map_psb")
         self.cache_path = self._source_cache(cache_dir)
         with np.load(self.cache_path, allow_pickle=False) as data:
             self.metadata = json.loads(str(data["meta"]))
@@ -248,16 +239,20 @@ class MapAtlas:
                 raise ValueError(f"Unsupported map layer version in {self.cache_path}.")
             self._layers = {key: data[key] for key in data.files if key != "meta"}
         self.width, self.height = self.metadata["native_size"]
-        grid = _coordinates().GEOMETRY
-        self.miles_per_pixel = grid["hexMiles"] / grid["hexPixels"]
         self._trees = {}
 
+    @cached_property
+    def miles_per_pixel(self):
+        grid = _coordinates().GEOMETRY
+        return grid["hexMiles"] / grid["hexPixels"]
+
     def _source_cache(self, cache_dir):
-        directory = Path(cache_dir or os.environ.get("TAELGAR_ENV_CACHE", WORK / "cache")).expanduser()
+        directory = Path(cache_dir).expanduser() if cache_dir else local_path("env_cache", LOCAL / "terrain")
         try:
             before = self.source.stat()
         except FileNotFoundError:
-            raise FileNotFoundError(f"Set TAELGAR_MAP_PSB to the world master. Missing {self.source}") from None
+            raise FileNotFoundError(f"Missing {self.source}. Set map_psb in ~/.taelgar/climate.toml "
+                                    "or TAELGAR_MAP_PSB to the layered master.") from None
         identity = f"{CACHE_VERSION}:{self.source.resolve()}:{before.st_size}:{before.st_mtime_ns}"
         key = hashlib.sha256(identity.encode()).hexdigest()[:20]
         cache_path = directory / f"cartography-{key}.npz"
