@@ -6,6 +6,8 @@ POV: modern
 ---
 # Continental prediction index
 
+Start with the point or route marked on the seasonal chart from [[Point prediction#Find the point and its air supply]]. The [[Continental winter circulation.png|winter overview]] locates the western storm flow and occasional outbreaks from the northern interior. The [[Prediction circulation areas.svg|summer overview with regional outlines]] shows the monsoon inflows and ocean ridges. Use the outlines to find candidate regional accounts in either season.
+
 Use the system names in the map helper’s `circulation.systems` and any `departures`. A system identifies the air supply. To choose a regional passage, locate the point relative to the coast, water body, upwind divide or gap on the map. Place names below identify stretches of country. The same passage applies to unnamed points with that exposure. For a lake cell near the western-system boundaries, check the lake and basin passage under Valandros as well as the upwind shore. On open water use the regional wind and water account. For a land cell, select the coast, interior or mountain case using the measured exposure. Where the map cannot identify which side of a divide the point occupies, give the shared expectation and make the slope-specific prediction conditional.
 
 | Helper system or geographic approach | Read for this part of the map |

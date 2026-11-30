@@ -155,7 +155,7 @@ def describe(result, months):
     return "\n".join(line.rstrip() for line in lines)
 
 
-def review_page(results, months, independent=()):
+def review_page(results, months, independent=(), seasonal_map=None):
     """A portable point-review sheet with the actual working drawing behind the samples."""
     import base64
     import xml.etree.ElementTree as ET
@@ -217,6 +217,11 @@ table{border-collapse:collapse}th,td{padding:.4rem;text-align:left;border-bottom
         details.append(f"<details><summary>{i}. {label}</summary>"
                        f"{markdown.markdown(body, extensions=['tables'])}</details>")
     drawing = ET.tostring(svg, encoding="unicode")
+    seasonal_figure = ""
+    if seasonal_map:
+        encoded = base64.b64encode(seasonal_map.read_bytes()).decode("ascii")
+        seasonal_figure = (f'<figure><img style="width:100%" alt="Marked seasonal circulation" '
+                           f'src="data:image/png;base64,{encoded}"></figure>')
     table_title = "Earth comparisons at a glance" if show_months else "Map and circulation"
     table_note = ("Each month gives Earth median daily highs and lows (°F) and monthly precipitation (mm). "
                   "Open a point for the range across Earth cells." if show_months else
@@ -227,11 +232,11 @@ table{border-collapse:collapse}th,td{padding:.4rem;text-align:left;border-bottom
 h1,h2{{font-family:Georgia,serif;line-height:1.2}}table{{border-collapse:collapse;width:100%}}th,td{{text-align:left;padding:.65rem;border-bottom:1px solid #c2d0ca;vertical-align:top}}thead th{{background:#e9efec}}
 details{{margin:1rem 0;border-bottom:1px solid #c2d0ca;padding:.5rem 0}}summary{{cursor:pointer;font-weight:650}}
 svg{{max-width:100%;height:auto}}em{{color:#795024}}.scroll{{overflow-x:auto}}@media(max-width:600px){{body{{padding:.75rem;font-size:15px}}th,td{{padding:.4rem}}details{{overflow-x:auto}}}}</style>
-<main><h1>Evidence for the local-climate skill</h1><p>{escape(EVIDENCE_GUIDANCE)}</p>
+<main><h1>Evidence for the local-climate skill</h1><p>{escape(EVIDENCE_GUIDANCE)}</p>{seasonal_figure}
 <h2>{table_title}</h2><p>{table_note}</p>
 <div class="scroll"><table><thead><tr><th>Taelgar point</th>{headings}<th>Taelgar circulation</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
-<details><summary>See the points and circulation areas on the continental map</summary>
+<details><summary>See the geographic lookup outlines on the summer chart</summary>
 <p>Solid outlines are provisional areas of seasonal circulation. Dashed outlines mark regional magical influences.
 The chart covers part of the native basemap. Points beyond its frame receive the continental background.</p>{drawing}</details>
 <h2>Inspect a point</h2>{''.join(details)}{independent_html}</main></html>"""
@@ -253,6 +258,8 @@ def main():
                         help="Compare Earth sites in this independently supplied elevation range")
     parser.add_argument("--vegetation", action="store_true", help="Reveal mapped cover after a blind prediction")
     parser.add_argument("--map-only", action="store_true", help="Read the Taelgar map and circulation without loading Earth data")
+    parser.add_argument("--season-map", choices=("summer", "winter", "both"),
+                        help="Render and report a temporary marked PNG of the northern seasonal circulation")
     parser.add_argument("--compare-earth", type=float, nargs=2, metavar=("LAT", "LON"), action="append",
                         default=[], help="Add an independently chosen Earth grid cell to the evidence (repeatable)")
     output = parser.add_mutually_exclusive_group()
@@ -260,8 +267,8 @@ def main():
     output.add_argument("--html", action="store_true", help="Write a self-contained spot-check page to stdout")
     args = parser.parse_args()
     try:
-        if args.earth_point is not None and (args.vegetation or args.elevation or args.map_only):
-            raise ValueError("Use vegetation, elevation and map-only options with a Taelgar location.")
+        if args.earth_point is not None and (args.vegetation or args.elevation or args.map_only or args.season_map):
+            raise ValueError("Use vegetation, elevation and map options with a Taelgar location.")
         if args.map_only and (args.elevation or args.compare_earth):
             raise ValueError("A map-only query takes no Earth comparisons or Earth elevation bounds.")
         if args.elevation and (not all(map(math.isfinite, args.elevation)) or args.elevation[0] > args.elevation[1]):
@@ -278,19 +285,28 @@ def main():
                 if locator:
                     result["locator"] = locator
                 results.append({**result, "label": label})
+        seasonal_map = None
+        if args.season_map:
+            from taelgar_environment.seasonal_maps import marked_seasonal_map
+
+            seasonal_map = marked_seasonal_map(REFERENCE, atlas, results, args.season_map)
         if args.json:
             if args.earth_point is not None:
                 payload = comparisons if args.compare_earth else comparisons[0]
-            elif comparisons:
+            elif comparisons or seasonal_map:
                 payload = {"product": "climate_evidence_collection", "sites": results, "earth_points": comparisons}
+                if seasonal_map:
+                    payload["seasonal_map"] = str(seasonal_map)
             else:
                 payload = results if args.route or args.spot_checks else results[0]
             print(json.dumps(payload, indent=2, ensure_ascii=False, allow_nan=False))
         elif args.html:
-            print(review_page(results, args.month, comparisons))
+            print(review_page(results, args.month, comparisons, seasonal_map))
         else:
             if results:
                 print("# Evidence for the local-climate skill\n")
+                if seasonal_map:
+                    print(f"Marked circulation map: {seasonal_map}\n")
                 print(EVIDENCE_GUIDANCE + "\n")
                 print("\n\n".join(describe(r, args.month) for r in results))
             if comparisons:

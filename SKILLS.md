@@ -85,12 +85,12 @@ The stages below are normally called by the session pipeline, except for the opt
 
 ## Climate, weather, and habitats
 
-All three skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). Place-note map locators and the live Photoshop master locate the site. The skills interpret its regional physical account, using Earth observations to judge scale.
+All three skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). Place-note map locators and the live Photoshop master locate the site. The skills open the marked seasonal circulation maps alongside the regional account and use Earth observations to judge scale.
 
 | Skill | What it does | Example use case |
 | --- | --- | --- |
-| [local-climate](.agents/skills/local-climate/SKILL.md) | Judges seasonal highs, lows and rainfall using Taelgar circulation, map evidence and Earth comparisons chosen for the question. | “What are July afternoons, nights, and rainfall like at Darba and an unnamed point inland?” |
-| [prepare-weather](.agents/skills/prepare-weather/SKILL.md) | Develops a dated weather episode across places and continues from preceding days. | “Give me the next five days in Tokra continuing the storms we prepared.” |
+| [local-climate](.agents/skills/local-climate/SKILL.md) | Judges seasonal highs, lows and rainfall using Taelgar circulation, map evidence and Earth comparisons chosen for the question. | “Compare the winter and summer air supply at Darba and an unnamed point inland. What does it mean for temperatures and rain?” |
+| [prepare-weather](.agents/skills/prepare-weather/SKILL.md) | Develops a dated weather episode across places and continues from preceding days. | “Follow a January storm across the Sentinels into Sembara and show me the marked route.” |
 | [local-habitat](.agents/skills/local-habitat/SKILL.md) | Predicts habitat from annual climate and water, with an option to reveal mapped open ground, tree cover, and wetlands. | “Show me the habitats near the lower Hara, then reveal the mapped vegetation.” |
 
 ## Design, illustrations, and assets

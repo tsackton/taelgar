@@ -8,8 +8,10 @@ Apply the [shared prediction method](<../../../Background/Climate and Environmen
 From the vault root, gather evidence for the requested months or all twelve. Use native map pixels with `--point X Y`, a hex with `--hex`, a Gazetteer name with `--place`, or multiple places with `--route`. For a blank locator or a linear feature, ask for the desired hex or native map position. Use `--json` for the underlying measurements. For example:
 
 ```sh
-~/.local/miniforge3/envs/taelgar/bin/python _scripts/predict_climate.py --route Darba Tokra --month 1 4 7 10
+~/.local/miniforge3/envs/taelgar/bin/python _scripts/predict_climate.py --route Darba Tokra --month 1 4 7 10 --season-map both
 ```
+
+Open the returned PNG and compare the summer and winter air routes at the marker before estimating the seasonal cycle. For a review show the image and identify the map feature that mattered.
 
 Form your own estimate from the seasonal cycle, the site's exposure and measured parallels that fit the particular climate variable. Name a comparison and its use where it materially determines a number. The helper reports Earth observations, including high and low elevation scenarios. It can also retrieve observations at an Earth coordinate you choose. A concentrated sample may still be useful for one variable and misleading for another. Report typical highs, lows and monthly totals with units. Include the principal uncertainty when it changes the usable answer. On open water, distinguish physical expectations from unavailable land-based normals.
 

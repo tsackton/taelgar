@@ -12,6 +12,10 @@ This folder holds the climate model for weather, climate and habitat queries. Us
 
 Run the helper from the vault root. Use `--place`, `--point X Y` (native pixels), `--hex` or `--route`. The output gives mapped water, latitude, nearby rough terrain, the matching [[Regional circulation lookup|circulation rows]] and Earth comparisons. `--map-only` omits Earth data. See [[Evidence from the basemap]] for ambiguous terrain or a map reading close to a boundary.
 
+For a fresh climate or habitat judgment add `--season-map both` to the same query. For dated weather select `winter` or `summer` by the northern circulation in effect; use `both` during a transition. Supply all route stops together in travel order. Open the reported PNG in an image viewer before judging the point. Text output gives its temporary path; JSON with this option returns `seasonal_map`, `sites` and `earth_points`. HTML embeds the marked view.
+
+Find the numbered site on each requested chart. Trace the prevailing air back over sea or land and across any intervening divide. Dashed outbreak arrows show a possible episode; their proximity to a point gives no recurrence rate. If a gap, storm redevelopment, current or rain shadow matters, open the relevant regional plate listed in [[Evidence from the basemap]]. For a blind vegetation comparison use the cover-free continental view and defer regional artwork that would reveal the local cover. A continuation can reuse a reading from the same places and seasonal phase. For review, show the marked image and say in one sentence how the visible circulation affected the judgment. Identify off-chart stops or unresolved exposure explicitly.
+
 Open [[Continental prediction index]] with the helper’s system names, surface, exposure and any regional departure. It routes named and unnamed points to the same regional sections. For a transition, trace the plausible air routes on both sides. If the point falls outside the drawing, use the continental framework below and carry any unresolved geographical choice into the prediction.
 
 Follow the air from its source across sea, plains, gaps and divides. Summer and winter below are northern seasons. In summer the tropical rain belt, ocean ridges and temperate storm tracks shift north. Land heating draws moisture inland where the winds cross open water. A hot interior can sustain a heat low under dry, stable air. In winter, western storms reach farther south. Northern continental highs send cold outbreaks toward the temperate districts between maritime storms.
@@ -29,7 +33,7 @@ Choose each Earth comparison for a physical reason before inspecting its values.
 Give typical daily high and overnight low in °F and total precipitation in mm/month. Round the judgment to the precision the evidence supports. Check pre-rain heat against cloudy wet-season afternoons, humid nights, and conditions during breaks. Explain briefly which physical detail and which observations carry the estimate. Open water has a circulation account; the available WorldClim normals cover land.
 
 ```sh
-~/.local/miniforge3/envs/taelgar/bin/python _scripts/predict_climate.py --route Darba Tokra --month 1 4 7 10
+~/.local/miniforge3/envs/taelgar/bin/python _scripts/predict_climate.py --route Darba Tokra --month 1 4 7 10 --season-map both
 ```
 
 `--earth-point LAT LON` looks up a 10′ WorldClim land cell. Add repeatable `--compare-earth LAT LON` to a query for additional parallels. `--json` includes all twelve months; `--html` displays the helper's evidence. Runtime inputs are the live MapV4 Photoshop master, shared hex geometry and the WorldClim/Natural Earth data. The skill makes the Taelgar estimate.
