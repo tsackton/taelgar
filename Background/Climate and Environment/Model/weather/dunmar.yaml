@@ -1,0 +1,38 @@
+# Provisional generator settings. One seeded opportunity per regional interval;
+# strength, duration and start offset vary. Weights are relative by month.
+interval_days: 8
+patterns:
+  monsoon:
+    label: Nevos monsoon pulse
+    weights: [0, 0, 0, 0, 1, 6, 11, 11, 8, 3, 0, 0]
+    duration_days: [3, 7]
+    strength: [0.24, 0.53]
+    access_delay_days: 2
+    wind: west-southwest
+    opening: Low cloud banks gather on the maritime approach.
+    peak: Moist air continues to push inland from the Nevos.
+    clearing: Gaps open between the retreating cloud banks.
+  thunder:
+    label: Scattered convective storms
+    weights: [1, 1, 1, 2, 3, 3, 3, 3, 4, 2, 1, 1]
+    duration_days: [2, 4]
+    strength: [0.16, 0.45]
+    access_delay_days: 0
+    wind: variable
+    opening: Towers of cloud develop inland.
+    peak: Dark cells build during the afternoon.
+    clearing: The cloud towers thin toward evening.
+  settled:
+    label: Settled continental air
+    weights: [9, 9, 10, 10, 9, 4, 2, 2, 3, 7, 10, 9]
+    duration_days: [3, 8]
+    strength: [-0.33, -0.14]
+    access_delay_days: 0
+    wind: seasonal
+    opening: Skies clear as the air settles.
+    peak: Long stretches of uninterrupted sun.
+    clearing: Light winds and mostly clear skies.
+interlude:
+  label: Pause between systems
+  strength: -0.24
+  text: Sun alternates with stretches of broken cloud.

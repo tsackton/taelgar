@@ -1,0 +1,33 @@
+# Coordinates are unnamed sample sites on the native 14,400-pixel map.
+# Labels orient the reviewer to nearby country and do not locate settlements.
+pairs:
+  - id: pair-01
+    title: A coastal opening and the inner basin
+    labels: [Darba approach, Hara country near Tokra]
+    a: [4545, 7010]
+    b: [5180, 6860]
+  - id: pair-02
+    title: Opposite sides of the Yuvanti
+    labels: [Nayan lowlands, Sheltered lower Hara country]
+    a: [4780, 7610]
+    b: [5320, 7250]
+  - id: pair-03
+    title: A river corridor and nearby dry ground
+    labels: [Hara channel near Askandi, East of the lower Hara]
+    a: [5280, 7200]
+    b: [5420, 7200]
+  - id: pair-04
+    title: Monsoon reach across the northern plains
+    labels: [Songara country, Karawa approach]
+    a: [4850, 6650]
+    b: [5580, 6880]
+  - id: pair-05
+    title: Gulf shore and inland valley
+    labels: [Shore near Chardon, Lower Chasa valley]
+    a: [3754, 5950]
+    b: [4460, 5750]
+  - id: pair-06
+    title: Inland water and neighboring lowlands
+    labels: [Southern Lake Valandros shore, Lowlands west of Valandros]
+    a: [3996, 5288]
+    b: [3760, 5350]

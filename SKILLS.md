@@ -1,8 +1,8 @@
 # Taelgar Skills
 
-Last reviewed: **2026-11-22**
+Last reviewed: **2026-11-29**
 
-This guide covers the 35 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
+This guide covers the 38 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
 
 Describe the task in ordinary language, or name a skill explicitly with `$skill-name`. Include the relevant note, session, source, or folder and what you want done. The linked skill instructions define the actual workflow and approvals; this guide is a way to choose the right starting point.
 
@@ -82,6 +82,16 @@ The stages below are normally called by the session pipeline, except for the opt
 | [review-linked-notes](.agents/skills/review-linked-notes/SKILL.md) | Collects the context pages linked from selected notes or session recaps, presents the scope, and coordinates approved creation and linting. It reviews the surrounding pages rather than rewriting the source note. A named ready subset can proceed with approval while blocked pages remain pending. | “Review the people and places linked from this session.” |
 | [vault-brainstorming-cleanup](.agents/skills/vault-brainstorming-cleanup/SKILL.md) | Finds substantial noncanonical idea passages and proposes their extraction, organization, consolidation, or retirement in reviewed batches. It preserves uncertainty and does not adopt ideas as canon. | “Find overlapping brainstorming about this region and propose a cleanup.” |
 | [summarize-lore-changes](.agents/skills/summarize-lore-changes/SKILL.md) | Reviews vault history for meaningful lore and campaign-content changes, optionally by contributor. Quotes small changes, identifies substantial rewrites, and skips lint, metadata, and header maintenance unless it changes the lore. | “Summarize tsackton’s lore changes over the last four days.” |
+
+## Climate, weather, and habitats
+
+Local climate uses the [prediction reference](<Background/Climate and Environment/Prediction Reference/Climate at a point.md>), the master map and global Earth land observations. Dated weather and habitat still use the earlier Dunmar and Chardon pilot described in the [engine guide](_scripts/taelgar_environment/README.md).
+
+| Skill | What it does | Example use case |
+| --- | --- | --- |
+| [local-climate](.agents/skills/local-climate/SKILL.md) | Estimates seasonal highs, lows, and precipitation from map geography and a readable circulation model. Shows Earth sample ranges and uncertain map inputs. | “What are July afternoons, nights, and rainfall like at Darba and an unnamed point inland?” |
+| [prepare-weather](.agents/skills/prepare-weather/SKILL.md) | Generates dated weather and daily highs and lows from a shared seed across places and route waypoints. | “Give me the next five days in Tokra using the same weather seed.” |
+| [local-habitat](.agents/skills/local-habitat/SKILL.md) | Predicts habitat from annual climate and water, with an option to reveal mapped open ground, tree cover, and wetlands. | “Show me the habitats near the lower Hara, then reveal the mapped vegetation.” |
 
 ## Design, illustrations, and assets
 

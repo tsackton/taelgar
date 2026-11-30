@@ -1,0 +1,29 @@
+name: Dunmar and the Nevos
+source: Dunmar and Nevos Circulation
+# Prototype dimensionless indices, interpolated between mid-month anchors, January first.
+# Warmth and thermal_moderation feed habitat placement. Moisture measures rain
+# opportunity. The temperature curves below own degree-valued climatology and daily highs/lows.
+warmth: [0.53, 0.60, 0.74, 0.86, 0.96, 0.94, 0.83, 0.80, 0.80, 0.72, 0.59, 0.53]
+background_rain: [0.07, 0.06, 0.04, 0.04, 0.06, 0.11, 0.12, 0.12, 0.10, 0.06, 0.04, 0.06]
+maritime_rain: [0.11, 0.08, 0.05, 0.06, 0.13, 0.62, 0.91, 0.93, 0.75, 0.34, 0.07, 0.09]
+coastal_access: 0.18
+inland_access: 0.00
+coastal_scale_miles: 85
+thermal_moderation: [0.06, 0.05, 0.02, -0.06, -0.13, -0.13, -0.08, -0.07, -0.07, -0.03, 0.04, 0.06]
+reference_latitude: 30
+phases: [cool dry season, cool dry season, rising heat, premonsoon heat, premonsoon heat, onset interval, summer monsoon, summer monsoon, summer monsoon, monsoon retreat, postmonsoon drying, cool dry season]
+wind: [northeast, northeast, variable, variable, variable, west-southwest, west-southwest, west-southwest, west-southwest, variable, northeast, northeast]
+# Provisional mid-month lowland temperature curves in °C at the reference latitude.
+# The continental model places ordinary coldest-month Darba days in the 50s–60s °F.
+# Premonsoon Hara/Karawa heat and a large day–night range are qualitative constraints.
+# The remaining numbers are tunable assumptions; no measured station series exists.
+temperature:
+  # Inland nights warm with the premonsoon afternoons. Monsoon cloud still narrows their range.
+  inland_high_c: [19, 22, 27, 33.5, 39, 40, 38, 37, 36, 31.5, 25, 20]
+  inland_low_c:  [5, 7, 11.5, 17.5, 23, 24, 23.5, 23.5, 21, 16.5, 10, 6]
+  coast_high_c: [18.5, 20.5, 24, 28.5, 32, 33.5, 33.5, 33.5, 32.5, 30, 24.5, 20]
+  coast_low_c:  [8.5, 9.5, 11.5, 15, 18, 22.5, 22.5, 22, 21.5, 18.5, 13, 9]
+  coastal_scale_miles: [85, 85, 145, 170, 180, 100, 85, 85, 85, 85, 85, 85]
+  latitude_gradient_c_per_degree: [0.85, 0.85, 0.85, 0.75, 0.60, 0.50, 0.48, 0.48, 0.52, 0.60, 0.80, 0.85]
+  air_mass_swing_c: [8, 8, 7, 7, 6, 5, 5, 5, 6, 7, 8, 8]
+  wet_interior_high_reduction_c: 2.5
