@@ -6,7 +6,26 @@ POV: modern
 ---
 # Continental prediction index
 
-Start with the point or route marked on the seasonal chart from [[Point prediction#Find the point and its air supply]]. The [[Continental winter circulation.png|winter overview]] locates the western storm flow and occasional outbreaks from the northern interior. The [[Prediction circulation areas.svg|summer overview with regional outlines]] shows the monsoon inflows and ocean ridges. Use the outlines to find candidate regional accounts in either season.
+## Which map to open
+
+Follow [[Point prediction#Find the point and its air supply]] to mark the location on the vault charts. Read both continental maps for an annual climate or habitat, and the map for the season in effect for dated weather. Read both during a transition. On a route, trace the same air supply from stop to stop.
+
+| Open this map | What to trace |
+| --- | --- |
+| [[Continental summer circulation.png]] | Follow summer winds around the ocean highs and into the heated interior. Identify which coasts and gaps admit moist air. |
+| [[Continental winter circulation.png]] | Trace the western storm track and possible northern outbreaks. Check which mountain face or open water lies upstream. |
+
+Open the regional map whenever the feature below helps determine conditions at the site.
+
+| When the judgment depends on… | Open this map |
+| --- | --- |
+| Nevos monsoon access through the Chataan–Yuvanti gap or shelter toward Garamjala | [[Nevos summer inflow.png]] |
+| The Nayan–Shrev rain belt or tropical maritime access to the southern mainland | [[Southern summer moisture.png]] |
+| The western summer ridge, coastal fog or moisture reaching western forests | [[Western summer coast.png]] |
+| A winter front crossing the Sentinels or redeveloping to their east | [[Sentinel winter storms.png]] |
+| A Green Sea current, water-mass boundary or its influence on shore temperature and fog | [[Green Sea water circulation.png]] |
+
+## Which regional account to read
 
 Use the system names in the map helper’s `circulation.systems` and any `departures`. A system identifies the air supply. To choose a regional passage, locate the point relative to the coast, water body, upwind divide or gap on the map. Place names below identify stretches of country. The same passage applies to unnamed points with that exposure. For a lake cell near the western-system boundaries, check the lake and basin passage under Valandros as well as the upwind shore. On open water use the regional wind and water account. For a land cell, select the coast, interior or mountain case using the measured exposure. Where the map cannot identify which side of a divide the point occupies, give the shared expectation and make the slope-specific prediction conditional.
 

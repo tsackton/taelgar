@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1780 1376" width="1780" height="1376">
-  <title>Regional circulation on the continental summer map</title>
+  <title>Regional circulation lookup polygons</title>
   <desc>Coloured outlines are a provisional reading of the circulation references. Hover over an area for its name. Open areas use the continental background. The axes follow the inner map frame of the continental pressure diagrams.</desc>
-  <image x="-60" y="-155" width="1900" height="1640" xlink:href="../../../assets/worldbuilding/taelgar-continental-pressure-summer-v2.png"/>
   <g id="systems" fill-opacity=".12" stroke-width="2">
     <polygon fill="#5a8467" stroke="#315a3d" points="200,240 350,210 480,225 465,320 438,390 453,442 465,474 410,465 300,440 175,445"><title>Northern western storm coast</title></polygon>
     <polygon fill="#d9a557" stroke="#896522" points="150,450 300,440 410,465 465,474 500,443 547,435 579,455 588,484 587,568 585,622 550,652 477,690 419,717 333,746 195,732"><title>Southern western coast</title></polygon>

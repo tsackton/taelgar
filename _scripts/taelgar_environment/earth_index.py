@@ -1,10 +1,4 @@
-"""Build the optional Earth comparison index from pinned WorldClim and Natural Earth files.
-
-From the vault root, run python -m _scripts.taelgar_environment.earth_index fetch
-once, then replace fetch with build. Both commands accept --directory PATH.
-The default 20–46° N input belt supplies the full ±2° latitude window for every
-Dunmar/Chardon pilot site. Build accepts --south and --north for other belts.
-"""
+"""Fetch and read the pinned sources for the global Earth climate comparison."""
 
 import argparse
 from contextlib import contextmanager
@@ -18,17 +12,12 @@ import tempfile
 import unicodedata
 from urllib.request import urlopen
 import xml.etree.ElementTree as ET
-from zipfile import ZipFile
 
 import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage
-from scipy.spatial import cKDTree
 
 
-COORDINATES_ONLY_REVISION = "worldclim21-ne511-v1"
-UNVERIFIED_SUBDIVISION_REVISION = "worldclim21-ne511-places512-v2"
-EARTH_REVISION = "worldclim21-ne511-places512-cldr47-v3"
 EARTH_RADIUS_KM = 6371.0088
 QUADRANTS = ("NE", "SE", "SW", "NW")
 DEFAULT_DIR = Path.home() / "Documents/RPGs/worldbuilding/taelgar-environment/earth"
@@ -56,7 +45,6 @@ PLACES_SOURCE = {"title": "Natural Earth populated places, 1:10 million",
 SUBDIVISION_SOURCE = {"title": "Unicode CLDR 47, English subdivision names", "url": SUBDIVISION_URL}
 LATITUDES = 90 - (np.arange(1080) + 0.5) / 6
 LONGITUDES = -180 + (np.arange(2160) + 0.5) / 6
-BUILD_COMMAND = "python -m _scripts.taelgar_environment.earth_index build"
 
 
 def directory_path(directory=None):
@@ -137,26 +125,6 @@ def sphere_xyz(latitude, longitude):
     return np.column_stack((np.cos(lat) * np.cos(lon), np.cos(lat) * np.sin(lon), np.sin(lat)))
 
 
-def _nearest_shore(ocean, north, resolution, latitude, longitude):
-    # Water cells bordering land. Strip edges never count as a coastline.
-    interior = ndimage.minimum_filter(ocean, size=3, mode=("nearest", "wrap"))
-    rr, cc = np.nonzero(ocean & ~interior)
-    shore_lat = north - (rr + 0.5) / resolution
-    shore_lon = -180 + (cc + 0.5) / resolution
-    tree = cKDTree(sphere_xyz(shore_lat, shore_lon))
-    chord, closest = tree.query(sphere_xyz(latitude, longitude))
-    distance = 2 * EARTH_RADIUS_KM * np.arcsin(np.clip(chord / 2, 0, 1))
-    return distance, shore_lat[closest]
-
-
-def _coast_distances(fine, coarse, top, bottom, latitude, longitude):
-    fine_km, _ = _nearest_shore(fine, top, 60, latitude, longitude)
-    # A far inland cell can be closer to an ocean outside the fine working strip.
-    # For those remote shores, distance is approximate at the 10' resolution.
-    coarse_km, coarse_lat = _nearest_shore(coarse, 90, 6, latitude, longitude)
-    return np.where((coarse_lat >= top) | (coarse_lat <= bottom), np.minimum(fine_km, coarse_km), fine_km)
-
-
 def _quadrant_fractions(fine, continental, top, row, col, coast_km):
     # Save integer hits and counts to preserve the inclusive 60% boundary. Each
     # quadrant is a 50–150 km annular sector sampled on the 1' marine grid.
@@ -195,39 +163,6 @@ def _quadrant_fractions(fine, continental, top, row, col, coast_km):
     return hits, mainland_hits, totals
 
 
-def _inputs(source, south, north):
-    polygons = json.loads((source / OCEAN_FILE).read_text())["features"][0]["geometry"]["coordinates"]
-    top, bottom = north + 3, south - 3
-    fine = _water_grid(polygons, 60, top, bottom)
-    coarse = _water_grid(polygons, 6, 90, -90)
-    with ZipFile(source / "wc2.1_10m_elev.zip") as archive:
-        elev, missing = _raster(archive, "elev")
-    land = elev != missing
-    row, col = np.where((LATITUDES[:, None] >= south) & (LATITUDES[:, None] < north) & land)
-    fine_row = (row - (90 - top) * 6) * 10 + 5
-    dry = ~fine[fine_row, col * 10 + 5]
-    row, col = row[dry], col[dry]
-    latitude, longitude = LATITUDES[row], LONGITUDES[col]
-    coast = _coast_distances(fine, coarse, top, bottom, latitude, longitude)
-    marine, mainland, counts = _quadrant_fractions(fine, _continental(~coarse), top, row, col, coast)
-    high = ndimage.maximum_filter(np.where(land, elev, -10000), size=5, mode=("nearest", "wrap"))
-    low = ndimage.minimum_filter(np.where(land, elev, 10000), size=5, mode=("nearest", "wrap"))
-    data = {"row": row.astype(np.int16), "col": col.astype(np.int16), "coast_km": coast.astype(np.float32),
-            "elevation_m": elev[row, col].astype(np.int16), "terrain_range_m": (high - low)[row, col].astype(np.int16),
-            "continental": _continental(land)[row, col], "marine_hits": marine, "mainland_hits": mainland, "sector_cells": counts}
-    for variable, key in (("tmax", "high_c"), ("tmin", "low_c"), ("prec", "prec_mm")):
-        monthly = []
-        with ZipFile(source / f"wc2.1_10m_{variable}.zip") as archive:
-            for month in range(1, 13):
-                image, missing = _raster(archive, variable, month)
-                values = image[row, col]
-                if not np.isfinite(values).all() or (values == missing).any():
-                    raise ValueError(f"Missing {variable} normals for indexed land cells in month {month}")
-                monthly.append(values)
-        data[key] = np.array(monthly, dtype=np.float32)
-    return data
-
-
 def name_key(text):
     """Match spellings that differ in case, accents, spaces or punctuation."""
     return "".join(c for c in unicodedata.normalize("NFKD", text.casefold()) if c.isalnum())
@@ -255,37 +190,12 @@ def _places(path, subdivisions_path):
             "place_latlon": np.asarray([p[3:5] for p in places], dtype=float)}
 
 
-def build(directory, south=20, north=46):
-    if not (-85 <= south < north <= 85) or north - south < 4:
-        raise ValueError("The index needs at least four degrees of latitude within 85°S–85°N.")
-    source = directory / "sources"
-    for name, expected in CHECKSUMS.items():
-        if _verify(source / name) != expected:
-            raise ValueError(f"The checksum of {source / name} differs from the pinned source.")
-    data = _inputs(source, south, north)
-    data.update(_places(source / PLACES_FILE, source / SUBDIVISION_FILE))
-    meta = {"revision": EARTH_REVISION, "index_id": f"{EARTH_REVISION}:{south}:{north}",
-            "south": south, "north": north, "period": "1970–2000", "source_sha256": CHECKSUMS}
-    path = directory / "index.npz"
-    with _atomic_target(path) as temporary:
-        np.savez_compressed(temporary, meta=json.dumps(meta), **data)
-    return path
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    commands = parser.add_subparsers(required=True, dest="command")
-    for verb in ("fetch", "build"):
-        command = commands.add_parser(verb)
-        command.add_argument("--directory", type=Path, default=None)
-    command.add_argument("--south", type=int, default=20)
-    command.add_argument("--north", type=int, default=46)
+    parser.add_argument("command", choices=["fetch"])
+    parser.add_argument("--directory", type=Path)
     args = parser.parse_args()
-    directory = directory_path(args.directory)
-    if args.command == "fetch":
-        fetch(directory)
-    else:
-        print(build(directory, args.south, args.north))
+    fetch(directory_path(args.directory))
 
 
 if __name__ == "__main__":

@@ -10,7 +10,7 @@ from .reference_map import map_evidence
 
 REFERENCE = Path(__file__).resolve().parents[2] / "Background/Climate and Environment/Prediction Model"
 CIRCULATION_NOTE = "Regional circulation lookup.md"
-CIRCULATION_DRAWING = "Prediction circulation areas.svg"
+CIRCULATION_DRAWING = Path(__file__).with_name("Prediction circulation areas.svg")
 BACKGROUND = "Continental background"
 EVIDENCE_GUIDANCE = (
     "The local-climate skill interprets the physical mechanisms at this site. "
@@ -141,7 +141,7 @@ class ClimateReference:
                            for name in ("Lowland sensitivity (m)", "Upland sensitivity (m)")}
         if not math.isfinite(self.edge) or self.edge < 0:
             raise ValueError("Boundary uncertainty must be finite and nonnegative.")
-        svg = ET.parse(folder / CIRCULATION_DRAWING).getroot()
+        svg = ET.parse(CIRCULATION_DRAWING).getroot()
         self.areas = _areas(svg, "systems", self.systems)
         self.overlays = _areas(svg, "departures", self.effects)
         if {name for name, _ in self.areas} != set(self.systems) - {BACKGROUND}:

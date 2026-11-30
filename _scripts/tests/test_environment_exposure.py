@@ -9,32 +9,30 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from taelgar_environment import cartography
 
 
-def test_place_queries_follow_the_note_and_ignore_prose(tmp_path, monkeypatch):
+def test_place_queries_follow_the_note_and_ignore_prose(tmp_path):
     note = tmp_path / "Test Town.md"
-    monkeypatch.setattr(cartography, "point_for_hex", lambda locator: locator)
     original = ("---\nname: Other spelling\naliases: [Old name]\n---\n"
                 "The text mentions 01.01.A01.\n%%^Metadata:map:v1%%\n"
                 "locations:\n  - {map: world, locator: 12.08.C23}\n%%^End%%\n")
     note.write_text(original)
     for name in (" test town ", "OTHER SPELLING", "Old name"):
-        assert cartography.resolve_place(name, tmp_path) == ("Test Town", "12.08.C23")
+        assert cartography.place_locator(name, tmp_path) == ("Test Town", "12.08.C23")
     note.write_text(original.replace("12.08.C23", "15.08.C17/2"))
-    assert cartography.resolve_place("Test Town", tmp_path)[1] == "15.08.C17/2"
+    assert cartography.place_locator("Test Town", tmp_path)[1] == "15.08.C17/2"
     for entry in ("", "15.08.C17}\n  - {map: world, locator: 12.08.C23"):
         note.write_text(original.replace("12.08.C23", entry))
         with pytest.raises(ValueError, match="specific hex|Supply a hex"):
-            cartography.resolve_place("Test Town", tmp_path)
+            cartography.place_locator("Test Town", tmp_path)
 
 
-def test_duplicate_place_names_require_a_specific_note(tmp_path, monkeypatch):
-    monkeypatch.setattr(cartography, "point_for_hex", lambda locator: locator)
+def test_duplicate_place_names_require_a_specific_note(tmp_path):
     for district in ("East", "West"):
         (tmp_path / district).mkdir()
         (tmp_path / district / "Town.md").write_text(
             "%%^Metadata:map:v1%%\nlocations: [{map: world, locator: 12.08.C23}]\n%%^End%%\n")
     with pytest.raises(ValueError, match="Ambiguous"):
-        cartography.resolve_place("town", tmp_path)
-    assert cartography.resolve_place("West/Town", tmp_path)[1] == "12.08.C23"
+        cartography.place_locator("town", tmp_path)
+    assert cartography.place_locator("West/Town", tmp_path)[1] == "12.08.C23"
 
 
 def atlas_from_layers(land, lakes):

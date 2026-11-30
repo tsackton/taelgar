@@ -12,9 +12,10 @@ from zipfile import ZipFile
 
 import numpy as np
 from scipy import ndimage
-from scipy.spatial import cKDTree
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
+from scipy.spatial import ConvexHull, QhullError, cKDTree
 
-from .earth import _clusters
 from .earth_index import (
     CHECKSUMS, EARTH_RADIUS_KM, LATITUDES, LONGITUDES, OCEAN_FILE, PLACES_FILE,
     PLACES_SOURCE, QUADRANTS, SOURCES, SUBDIVISION_FILE, SUBDIVISION_SOURCE, _atomic_target,
@@ -27,9 +28,33 @@ REVISION = "worldclim21-ne511-places512-cldr47-global-v1"
 COAST_BOUNDS_KM = (30, 120, 300, 650, 1200)
 REGIMES = ("geography", "summer_wet", "winter_wet", "dry", "year_round")
 EXAMPLE_COUNT = 3
+CLUSTER_LINK_KM = 250
 SECTOR_RADIUS_KM = [50, 150]
 SECTOR_FRACTION = 0.60
 SECTOR_MAX_LAT = 72
+
+
+def _clusters(lat, lon):
+    count = len(lat)
+    if count < 2:
+        return np.zeros(count, dtype=int)
+    xyz = sphere_xyz(lat, lon)
+    limit = 2 * math.sin(CLUSTER_LINK_KM / (2 * EARTH_RADIUS_KM))
+    if count > 3:
+        try:
+            # The spherical Delaunay graph contains a minimum spanning tree.
+            # Cutting its edges at the chord threshold yields the full proximity
+            # graph's components without generating millions of interior edges.
+            faces = ConvexHull(xyz).simplices
+            edges = np.vstack((faces[:, [0, 1]], faces[:, [0, 2]], faces[:, [1, 2]]))
+            edges = edges[np.linalg.norm(xyz[edges[:, 0]] - xyz[edges[:, 1]], axis=1) <= limit]
+        except QhullError:
+            # Points on one meridian or latitude ring can be coplanar.
+            edges = cKDTree(xyz).query_pairs(limit, output_type="ndarray")
+    else:
+        edges = cKDTree(xyz).query_pairs(limit, output_type="ndarray")
+    graph = coo_matrix((np.ones(len(edges), dtype=bool), edges.T), shape=(count, count))
+    return connected_components(graph, directed=False)[1]
 
 
 def _marine_geography(ocean_path, row, col):

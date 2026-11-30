@@ -36,7 +36,7 @@ def test_model_reading_links_and_svg_art_resolve_locally():
             if path and not path.startswith(("https://", "http://")):
                 target = (note.parent / path).resolve()
                 assert target.is_file() and (target.is_relative_to(REFERENCE) or target in skills), (note, path)
-    for element in ET.parse(REFERENCE / CIRCULATION_DRAWING).iter():
+    for element in ET.parse(CIRCULATION_DRAWING).iter():
         for key, href in element.attrib.items():
             if key.rsplit("}", 1)[-1] == "href" and not href.startswith("#"):
                 assert Path(href) in files, href
@@ -128,12 +128,14 @@ def test_cli_uses_place_metadata_and_external_master_cache_in_isolation(tmp_path
     package = scripts / "taelgar_environment"
     package.mkdir(parents=True)
     shutil.copy(SCRIPTS / "predict_climate.py", scripts)
-    for name in ("cartography", "earth", "earth_index", "reference_climate", "reference_earth", "reference_map"):
+    for name in ("cartography", "earth_index", "reference_climate", "reference_earth", "reference_map"):
         shutil.copy(SCRIPTS / "taelgar_environment" / f"{name}.py", package)
     model = tmp_path / REFERENCE.relative_to(SCRIPTS.parent)
     model.mkdir(parents=True)
-    for name in (CIRCULATION_NOTE, CIRCULATION_DRAWING, "Prediction circulation preview.jpg"):
-        shutil.copy(REFERENCE / name, model)
+    shutil.copy(CIRCULATION_DRAWING, package)
+    shutil.copy(REFERENCE / CIRCULATION_NOTE, model)
+    (model / "Maps").mkdir()
+    shutil.copy(REFERENCE / "Maps/Continental summer circulation.png", model / "Maps")
     gazetteer = tmp_path / "Gazetteer"
     gazetteer.mkdir()
     (gazetteer / "Test locality.md").write_text(
@@ -164,7 +166,7 @@ def test_cli_uses_place_metadata_and_external_master_cache_in_isolation(tmp_path
     assert master.name in point["map"]["sources"]
     assert point["earth"]["geography"]["months"][0]["high_c"]["median"] == 20
     output = query("--place", "Test locality", "--map-only", "--html")
-    assert output.returncode == 0 and "data:image/jpeg;base64," in output.stdout, output.stderr
+    assert output.returncode == 0 and "data:image/png;base64," in output.stdout, output.stderr
     assert "Test locality" in output.stdout and len(list(cache.glob("*.npz"))) == 1
     env["TAELGAR_MAP_PSB"] = str(tmp_path / "requested-but-missing.psb")
     output = query("--place", "Test locality", "--map-only")

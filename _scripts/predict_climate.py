@@ -174,13 +174,12 @@ table{border-collapse:collapse}th,td{padding:.4rem;text-align:left;border-bottom
     namespace = "http://www.w3.org/2000/svg"
     ET.register_namespace("", namespace)
     ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
-    svg = ET.parse(REFERENCE / CIRCULATION_DRAWING).getroot()
-    background = svg.find(f"{{{namespace}}}image")
-    href = "{http://www.w3.org/1999/xlink}href"
-    preview = (REFERENCE / background.attrib[href]).resolve()
-    if not preview.is_relative_to(REFERENCE.resolve()) or preview.suffix.lower() not in (".jpeg", ".jpg"):
-        raise ValueError(f"{CIRCULATION_DRAWING} requires a JPEG preview inside {REFERENCE.name}.")
-    background.set(href, "data:image/jpeg;base64," + base64.b64encode(preview.read_bytes()).decode("ascii"))
+    svg = ET.parse(CIRCULATION_DRAWING).getroot()
+    summer = REFERENCE / "Maps" / "Continental summer circulation.png"
+    encoded = base64.b64encode(summer.read_bytes()).decode("ascii")
+    background = ET.Element(f"{{{namespace}}}image", x="-60", y="-155", width="1900", height="1640",
+                            attrib={"{http://www.w3.org/1999/xlink}href": "data:image/png;base64," + encoded})
+    svg.insert(0, background)
     show_months = any(r["earth"] is not None for r in results)
     headings = ("".join(f"<th>{calendar.month_name[m]}</th>" for m in months) if show_months
                 else "<th>Latitude</th><th>Mapped surface</th>")
@@ -289,7 +288,7 @@ def main():
         if args.season_map:
             from taelgar_environment.seasonal_maps import marked_seasonal_map
 
-            seasonal_map = marked_seasonal_map(REFERENCE, atlas, results, args.season_map)
+            seasonal_map = marked_seasonal_map(REFERENCE, results, args.season_map)
         if args.json:
             if args.earth_point is not None:
                 payload = comparisons if args.compare_earth else comparisons[0]

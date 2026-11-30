@@ -12,8 +12,7 @@ from taelgar_environment.reference_map import diagram_at
 
 
 def test_reference_edits_change_the_rule_for_an_entire_region(tmp_path):
-    for name in (climate.CIRCULATION_NOTE, climate.CIRCULATION_DRAWING):
-        shutil.copy(climate.REFERENCE / name, tmp_path)
+    shutil.copy(climate.REFERENCE / climate.CIRCULATION_NOTE, tmp_path)
     path = tmp_path / climate.CIRCULATION_NOTE
     lines = path.read_text().splitlines()
     i = next(i for i, row in enumerate(lines) if row.startswith("| Nevos monsoon |"))

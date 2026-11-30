@@ -5,7 +5,7 @@ from textwrap import wrap
 
 from PIL import Image, ImageDraw, ImageFont
 
-from .reference_map import DIAGRAM_ORIGIN, DIAGRAM_SCALE, DIAGRAM_SIZE
+from .reference_map import DIAGRAM_SIZE
 
 
 # Both published charts place the same inner diagram on a 1900 × 1640 page.
@@ -14,15 +14,9 @@ PAGE_SIZE = (1900, 1640)
 INK = "#173845"
 
 
-def marked_seasonal_map(folder, atlas, results, season):
+def marked_seasonal_map(folder, results, season):
     seasons = ("summer", "winter") if season == "both" else (season,)
     width, height = PAGE_SIZE
-    left, top = DIAGRAM_ORIGIN
-    terrain = atlas.crop((left, top, left + DIAGRAM_SIZE[0] * DIAGRAM_SCALE[0],
-                          top + DIAGRAM_SIZE[1] * DIAGRAM_SCALE[1]), vegetation=False)
-    terrain = terrain.resize(DIAGRAM_SIZE, Image.Resampling.LANCZOS)
-    terrain = Image.blend(Image.new("RGB", DIAGRAM_SIZE, "white"), terrain, 0.48)
-
     markers = []
     legend = []
     occupied = []
@@ -50,10 +44,10 @@ def marked_seasonal_map(folder, atlas, results, season):
     sheet = Image.new("RGB", (len(seasons) * width, height + 20 + len(lines) * 40), "white")
     font = ImageFont.load_default(size=24)
     for index, name in enumerate(seasons):
-        page = Image.new("RGBA", PAGE_SIZE, "white")
-        page.paste(terrain, (FRAME_X, FRAME_Y))
-        with Image.open(folder / "Maps" / f"Continental {name} wind and pressure.png") as art:
-            page.alpha_composite(art.convert("RGBA"))
+        with Image.open(folder / "Maps" / f"Continental {name} circulation.png") as chart:
+            if chart.size != PAGE_SIZE:
+                raise ValueError(f"{chart.filename} must use the {width} × {height} continental page")
+            page = chart.convert("RGB")
         draw = ImageDraw.Draw(page)
         for number, x, y, bx, by in markers:
             draw.line((x, y, bx, by), fill="white", width=5)

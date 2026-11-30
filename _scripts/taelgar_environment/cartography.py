@@ -121,15 +121,6 @@ def place_locator(name, gazetteer=None):
     return note.stem, locator
 
 
-def resolve_place(name, gazetteer=None):
-    label, locator = place_locator(name, gazetteer)
-    return label, point_for_hex(locator)
-
-
-def point_for_place(name):
-    return resolve_place(name)[1]
-
-
 def hex_at(x, y):
     """Nearest 24-mile hex using the core viewer's lexicographic edge tie rule."""
     geometry = _coordinates().GEOMETRY
@@ -381,13 +372,13 @@ class MapAtlas:
         return {"radii_km": [50, 150], "site_landmass": "sea" if centre == "marine" else centre,
                 "quadrants": quadrants}
 
-    def crop(self, bounds, vegetation=False):
+    def crop(self, bounds, vegetation=False, *, max_size=(1100, 850)):
         """Render an unlabeled crop. Both modes have identical physical geography."""
         left, top, right, bottom = bounds
         w, h = right-left, bottom-top
         if not all(math.isfinite(v) for v in bounds) or min(w,h) <= 0:
             raise ValueError("Crop must have finite bounds and positive dimensions")
-        scale = min(1100/w, 850/h, 1)
+        scale = min(max_size[0]/w, max_size[1]/h, 1)
         size = (max(1, round(w*scale)), max(1, round(h*scale)))
         box = tuple(v/STEP for v in bounds)
         def sample(name):

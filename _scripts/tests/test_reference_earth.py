@@ -1,4 +1,5 @@
 """Climate-only Earth cohorts, using real selection logic on a tiny synthetic globe."""
+import json
 from pathlib import Path
 import sys
 
@@ -6,7 +7,7 @@ import numpy as np
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from taelgar_environment.earth_index import sphere_xyz
+from taelgar_environment.earth_index import _places, sphere_xyz
 from taelgar_environment.reference_earth import ReferenceEarth
 from scipy.spatial import cKDTree
 
@@ -124,3 +125,21 @@ def test_direction_uses_measured_sectors_before_screening_rain(reference):
     # Off-map unknown and exact ties are insufficient evidence for a single axis.
     exposure["quadrants"]["NE"].update(mainland=0.85, unknown=0.15)
     assert reference.sample(-30, 5, exposure=exposure)["directional"] is None
+
+
+def test_subdivision_spelling_requires_a_same_country_match(tmp_path):
+    places_path = tmp_path / "places.json"
+    sub_path = tmp_path / "subdivisions.xml"
+    rows = [("Sétif", "SZtif", "Algeria", "DZ"), ("Béni Ounif", "BZchar", "Algeria", "DZ"),
+            ("Town A", "Certifiee", "Algeria", "DZ"), ("Town B", "Punjab", "India", "IN"),
+            ("Town C", "Florida", "India", "IN")]
+    features = [{"geometry": {"coordinates": [20 + i, 30]}, "properties": {
+        "name": name, "adm1name": region, "adm0name": country, "iso_a2": code,
+    }} for i, (name, region, country, code) in enumerate(rows)]
+    places_path.write_text(json.dumps({"features": features}))
+    sub_path.write_text('<ldml><subdivision type="dz19">Sétif</subdivision>'
+                        '<subdivision type="dz08">Béchar</subdivision><subdivision type="dz01">Certifiée</subdivision>'
+                        '<subdivision type="inpb">Punjab</subdivision><subdivision type="usfl">Florida</subdivision></ldml>')
+    names = {name: (region, country) for name, region, country in _places(places_path, sub_path)["place_names"]}
+    assert names == {"Sétif": ("", "Algeria"), "Béni Ounif": ("", "Algeria"),
+                     "Town A": ("Certifiée", "Algeria"), "Town B": ("Punjab", "India"), "Town C": ("", "India")}
