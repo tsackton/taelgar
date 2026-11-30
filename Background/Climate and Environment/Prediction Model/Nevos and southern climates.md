@@ -24,23 +24,33 @@ At the peak, rain falls most days on the southern plains and the Darba coast. A 
 
 **Tokra and the northern basin.** Winter on the floor brings warm, sunny afternoons and cool nights. Some clear, still January mornings are sharp, especially in hollows where cold air settles. The hot basins of the southwestern United States offer a temperature comparison for the strong daily swing at both Tokra and Karawa. In summer, soaking spells turn dry, brown grasslands green well away from the rivers. The grass can keep growing through a hot break while exposed roads dry. Moisture passing around the northern Yuvanti and storms near the foothills give Songara and Samtal more dependable grazing than Karawa. Mountain-fed streams add to Samtal’s local rain.
 
-%% The Dunmari Monsoon describes dry grasslands at Tokra. K03 in [[Climate and Weather Constraints]] describes the broader transition as arid scrub and semi-desert toward Tokra. Their local extent remains open. %%
+%% The Dunmari Monsoon describes dry grasslands at Tokra. K03 in Climate and Weather Constraints describes the broader transition as arid scrub and semi-desert toward Tokra. Their local extent remains open. %%
 
 **Karawa and the lee of the Yuvanti.** Rain generally reaches the northern peaks, Raven’s Hold, Karawa and Gomat later, and Askandi and deep Garamjala later still. Near Karawa a storm may fill a wash while the next valley stays dry. The northwestern foothills and stronger monsoon incursions bring more rain to the plateau margin than to the deep desert. The moderately elevated plateau can be cooler than Hara. To the south of Tokra, the sheltered Sukal Plains receive unreliable rain. At Askandi the Hara can flood before local rain begins. Farther east the Istaros sustains watered Xurkhaz river districts through arid country.
 
-## Islands, mountain slopes and tropical lowlands
+## Illoria and the Nevos approaches
 
-Illoria's shores stay warm with small seasonal swings. Higher interiors are cooler. West- and southwest-facing slopes intercept active summer inflow. Winter northeasterlies can pick up moisture crossing open water and favor a different slope. The islands’ rainfall calendar remains open. Toward Emerald Bay the summer monsoon gives way to Chardon’s summer ridge.
+Illoria's shores stay warm with small seasonal swings. Higher interiors are cooler. West- and southwest-facing slopes intercept active summer inflow. Winter northeasterlies can pick up moisture crossing open water and favor a different slope. The offshore position favors the most dependable rain during active Nevos inflow. After withdrawal, sheltered lee shores have the best prospect of several dry weeks; a winter shore facing a long northeasterly sea crossing can still have repeated showers. The timing and strength of that contrast depend on exposure. Toward Emerald Bay the summer monsoon gives way to Chardon’s summer ridge.
+
+## Chataans and the Nayan forest margin
 
 On the Chataans, Nevos-facing slopes receive summer rain and feed seasonal waterfalls. Sheltered Alta Tonaro receives important winter rain from western disturbances and rare summer thunderstorms, much like the semiarid foothills of southeastern Spain. High Chataan and Yuvanti ridges can receive snow. Its ordinary persistence is uncertain.
 
 The Nayan floodplains resemble South Africa’s lowveld. Around Nayahar, repeated rains sustain savanna grading into seasonal subtropical forest even above the floodplain. Shrev floods add moisture on low ground. Winter is drier and grows gentler southward. Along and south of the Shrev, tropical hardwood forest needs more persistent moisture. Recurrent maritime showers between rain-belt passages and stored water could also contribute there. The width of this transition remains open.
 
-The rain belt shifts north in northern summer and south in winter. The lower Istaros descends toward the Awakened Jungle and Drankor, where humid still heat can give way to heavy rain. Rio de Janeiro offers a possible temperature comparison. Moist air from the adjoining tropical sea could reach coastal slopes and rain out below the Garamjala rim. How far inland it penetrates remains uncertain. Far to the east, Orekatu’s tropical warmth and recurring rain sustain jungle and swamp. Easterly trades crossing open water can feed windward slopes there. The length of any dry season remains open.
+## Lower Istaros and the Drankor jungle coast
+
+The rain belt shifts north in northern summer and south in winter. The lower Istaros descends toward the Awakened Jungle and Drankor, where humid still heat can give way to heavy rain. Rio de Janeiro offers a possible temperature comparison. Moist air from the adjoining tropical sea could reach coastal slopes and rain out below the Garamjala rim. The river descends through waterfalls into lush lowlands. A shallow layer of moist sea air can bring showers to the lower slopes while the plateau above stays dry. The inland reach and wettest months are uncertain. Humid still heat followed by heavy rain near Drankor in May 1749 illustrates one episode.
+
+## Orekatu and the Far South
+
+Far to the east, Orekatu's inhabited jungle lowlands receive dependable rain year-round. Clear intervals can dry the surface of a trail between showers; poorly drained ground stays swampy longer. Easterly trades can bring additional rain to slopes facing open water. The rain belt shifts the distribution of wet spells over the year. The Far South beyond the described districts has only a broad latitude, land–sea and exposure framework.
+
+## Great Desert interior
 
 The separate Great Desert resembles the hot interiors of North Africa and Egypt. Summer heating draws air inward and reinforces easterlies along the southern Green Sea. Dry, stable air aloft inhibits deep rain clouds. Marginal storms and rain on sea-facing mountains coexist with persistent interior aridity. Winter weakens the heat low, and clear inland nights grow cooler.
 
-%% Sources: [[The Dunmari Monsoon]] (1748 onset sequence), Dunmar and Nevos Circulation, Southern Tropical and Desert Circulation, Taelgar Climate Model, Climate and Weather Constraints (regional occurrence windows). %%
+%% Sources: The Dunmari Monsoon (1748 onset sequence), Dunmar and Nevos Circulation, Southern Tropical and Desert Circulation, Taelgar Climate Model, Climate and Weather Constraints (regional occurrence windows). %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern seasonal conditions.

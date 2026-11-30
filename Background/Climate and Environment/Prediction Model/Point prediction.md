@@ -12,14 +12,11 @@ This folder holds the climate model for weather, climate and habitat queries. Us
 
 Run the helper from the vault root. Use `--place`, `--point X Y` (native pixels), `--hex` or `--route`. The output gives mapped water, latitude, nearby rough terrain, the matching [[Regional circulation lookup|circulation rows]] and Earth comparisons. `--map-only` omits Earth data. See [[Evidence from the basemap]] for ambiguous terrain or a map reading close to a boundary.
 
-| Area returned by the helper | Read |
-| --- | --- |
-| Nevos monsoon or margin, sheltered Garamjala, southern rain belt, humid tropical coast, Great Desert | [[Nevos and southern climates]] |
-| Green Sea maritime inflow, northern or southern Green Sea, eastern ocean and island passages | [[Green Sea climates]] |
-| Southern western coast, northern western storm coast, western mountain rain shadow, Sentinel highlands | [[Western coast and Sentinel climates]] |
-| Transition or continental background | Use the framework below. Follow each plausible upwind route into the adjoining account. Outside the regional drawing, state how far the geography supports the inference. |
+Open [[Continental prediction index]] with the helper’s system names, surface, exposure and any regional departure. It routes named and unnamed points to the same regional sections. For a transition, trace the plausible air routes on both sides. If the point falls outside the drawing, use the continental framework below and carry any unresolved geographical choice into the prediction.
 
 Follow the air from its source across sea, plains, gaps and divides. Summer and winter below are northern seasons. In summer the tropical rain belt, ocean ridges and temperate storm tracks shift north. Land heating draws moisture inland where the winds cross open water. A hot interior can sustain a heat low under dry, stable air. In winter, western storms reach farther south. Northern continental highs send cold outbreaks toward the temperate districts between maritime storms.
+
+On a continental route, follow the same disturbance from one air supply to the next. A winter western front can wet Chardon, snow on the Sentinels, then redevelop east of the mountains with fresh gulf moisture. In summer a dry ridge over Chardon can coincide with rain on the eastern foothills. Check which side supplies the air on that day. The broad seasonal pattern permits both a western passage that fades at the crest and one that affects both sides.
 
 Latitude sets the broad temperature range. Inland clear skies permit stronger heating by day and cooling at night. Maritime inflow moderates these swings where terrain admits it. Uplands can be cool above warm valleys, and cold air can collect in a winter basin. Moist ascent supplies windward rain or snow; descending air warms and dries. Snowmelt, soil storage and water from upstream can keep a site green well beyond its rainy season. Shallow fog can wet vegetation even when rainfall is sparse.
 
