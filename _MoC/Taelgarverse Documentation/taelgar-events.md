@@ -62,7 +62,9 @@ A Markdown list item contributes a row when it contains a date field keyed by a 
 
 Recognized qualifiers such as `fall:` and `morning:` appear in the date label and help order events. Double parentheses around an inline date field record uncertainty.
 
-Dates in ordinary prose display in place. For example, `(DR:: 1748-07-23){as=CY format=long}` displays the date in CY. Use `short` or `long` for the format. An unknown calendar or a range written with two start fields, such as `(DR:: 1700) - (DR:: 1703)`, sends the entry to [[Date Review]]. Correcting the source updates the timeline.
+Dates in ordinary prose display in place. For example, `(DR:: 1748-03-17){as=CY format=long}` renders as (DR:: 1748-03-17){as=CY format=long}. Use `short` or `long` for the format.
+
+An unknown calendar or a range written with two start fields, such as `(DR:: 1700) - (DR:: 1703)`, sends the entry to [[Date Review]]. Correcting the source updates the timeline.
 
 The block skips its own source note and notes under `Worldbuilding`, underscore-prefixed folders, or dot-prefixed folders. Obsidian uses the whole requested date window, including local date and campaign variants. The website applies publication and reader-context visibility. It shows an event range or partial date once its latest possible date is within the reader’s context.
 
