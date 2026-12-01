@@ -2,7 +2,7 @@
 lintedAt: "2026-10-03T14:58:27-04:00"
 lintVersion: "3.5"
 displayDefaults: {boxInfo: "<subspecies> (<species:s>), <pronouns>"}
-tags: [person, testcase, status/gameupdate/dufr, status/check/lint, statust/cleanup/text]
+tags: [person, testcase, status/gameupdate/dufr, status/check/lint, status/cleanup/text]
 species: undead
 subspecies: lich
 born: null
