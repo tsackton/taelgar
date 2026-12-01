@@ -1,8 +1,11 @@
+---
+tags: [status/check/ai]
+---
 # People Known To Review
 
-Choose a campaign, then work through a small table at a time. **Start with “Linked, missing knownTo”**: these people have incoming links from material assigned to that campaign and lack its code in `knownTo`. Use the folder and name filters to narrow a batch; expand the source count to open the relevant campaign pages.
+Choose a campaign and start with **Evidence, missing knownTo**. Filter to session links, other campaign pages, or interactions recorded only in `campaignInfo`. Expand a source count to open the pages that mention the person. Each row shows the authored `knownTo` value, including a missing field, a blank, or an explicit empty list.
 
-This view includes indexed `#person` notes, including people outside the People folder. “Not marked known” means only that the selected code is absent, not that the party definitely does not know the person. Missing fields, blank fields, and explicit empty lists are shown separately. Linked planning and source pages count as review evidence. A valid authored `campaign` gives the source its campaign, with its registered folder as the fallback. Authored `knownTo` determines whether this view marks a person as known. `campaignInfo` is supporting evidence only. Edit the person note after reviewing the sources; this page never changes metadata.
+The list includes indexed `#person` notes throughout the vault. The campaign comes from each source’s authored `campaign` or its registered folder. Session notes, other campaign pages (including planning), and interaction records supply different evidence for a human decision about party knowledge. The **Marked known** group uses the authored `knownTo` field.
 
 Campaigns and directories come from [[Campaign Registry]] and its configuration. See [[Metadata Specification#Campaign Association and Party Knowledge|Campaign Association and Party Knowledge]] for the meaning of the field. Requires Dataview JavaScript queries; tables update when Dataview refreshes after note edits.
 
@@ -15,6 +18,10 @@ if (!queries?.getCampaigns) {
 }
 const registry = queries.getCampaigns();
 const campaigns = [...registry].sort((a, b) => a.name.localeCompare(b.name));
+if (!campaigns.length) {
+    dv.paragraph("No registered campaigns are available.");
+    return;
+}
 const campaignKey = value => String(value ?? "").trim().toLowerCase();
 const campaignCode = value => {
     const key = campaignKey(value);
@@ -28,20 +35,24 @@ const campaignFolders = registry
 const values = value => value == null ? [] : Array.isArray(value) ? value :
     typeof value.array === "function" ? value.array() : [value];
 const people = dv.pages("#person").array();
-const sourceCampaigns = new Map();
-const sourceCampaign = path => {
-    if (!sourceCampaigns.has(path)) {
+const sourceCache = new Map();
+const sourceFor = path => {
+    if (!sourceCache.has(path)) {
         const file = app.vault.getAbstractFileByPath(path);
-        const declared = file && app.metadataCache.getFileCache(file)?.frontmatter?.campaign;
+        const fm = file && app.metadataCache.getFileCache(file)?.frontmatter;
+        const declared = fm?.campaign;
         const declaredCode = typeof declared === "string" ? campaignCode(declared) : undefined;
         const notePath = normalizePath(path);
-        sourceCampaigns.set(path, declaredCode ?? campaignFolders.find(c => notePath.startsWith(c.path + "/"))?.code);
+        const code = declaredCode ?? campaignFolders.find(c => notePath.startsWith(c.path + "/"))?.code;
+        const tags = values(fm?.tags).flatMap(tag => String(tag).toLowerCase().split(/[\s,#]+/));
+        sourceCache.set(path, {path, code, session: tags.includes("session-note")});
     }
-    return sourceCampaigns.get(path);
+    return sourceCache.get(path);
 };
 const root = dv.container;
+const doc = root.ownerDocument;
 const make = (tag, parent, text) => {
-    const element = document.createElement(tag);
+    const element = doc.createElement(tag);
     if (text !== undefined) element.textContent = text;
     parent.appendChild(element);
     return element;
@@ -60,9 +71,12 @@ const select = (label, options) => {
 const campaign = select("Campaign", campaigns.map(c => [c.code, `${c.name} (${c.code})`]));
 campaign.value = campaigns.some(c => c.code === "dufr") ? "dufr" : campaigns[0].code;
 const group = select("Review group", [
-    ["priority", "Linked, missing knownTo"],
+    ["priority", "Evidence, missing knownTo"],
+    ["sessions", "Played session links, missing knownTo"],
+    ["otherLinks", "Other campaign links only, missing knownTo"],
+    ["interactions", "campaignInfo only, missing knownTo"],
     ["known", "Marked known"],
-    ["other", "Other not marked known"],
+    ["other", "No campaign evidence or recorded knowledge"],
 ]);
 const folder = select("Folder", [["", "All folders"], ...[...new Set(people.map(p => p.file.folder))]
     .sort().map(path => [path, path || "Vault root"])]);
@@ -84,32 +98,50 @@ const link = (parent, path, label) => {
     anchor.className = "internal-link";
     anchor.setAttribute("data-href", path);
     anchor.setAttribute("href", path);
+    anchor.addEventListener("click", event => {
+        event.preventDefault();
+        event.stopPropagation();
+        void dv.app.workspace.openLinkText(path, dv.current().file.path, event.metaKey || event.ctrlKey);
+    });
 };
 const knownText = p => {
-    if (p.knownTo === undefined) return "Missing field";
-    if (p.knownTo === null || p.knownTo === "") return "Blank field";
-    const entries = values(p.knownTo);
+    const fm = p.file.frontmatter ?? {};
+    if (!Object.hasOwn(fm, "knownTo")) return "Missing field";
+    if (fm.knownTo === null || fm.knownTo === "") return "Blank field";
+    const entries = values(fm.knownTo);
     return entries.length ? entries.map(String).join(", ") : "[] (none recorded)";
 };
+const campaignRows = new Map();
+function peopleInCampaign(code) {
+    if (campaignRows.has(code)) return campaignRows.get(code);
+    const rows = people.map(person => {
+        const fm = person.file.frontmatter ?? {};
+        const sources = [...new Set(values(person.file.inlinks).map(l => l.path))].sort()
+            .map(sourceFor).filter(s => s.code === code);
+        const sessionCount = sources.filter(s => s.session).length;
+        const known = values(fm.knownTo).some(value => typeof value === "string" && campaignCode(value) === code);
+        const interactions = values(fm.campaignInfo).filter(info => campaignCode(info?.campaign) === code);
+        const groups = [];
+        if (known) groups.push("known");
+        else if (sources.length || interactions.length) {
+            groups.push("priority", sessionCount ? "sessions" : sources.length ? "otherLinks" : "interactions");
+        } else groups.push("other");
+        return {person, sources, interactions, groups, sessionCount};
+    });
+    campaignRows.set(code, rows);
+    return rows;
+}
 function render() {
     const selected = campaigns.find(c => c.code === campaign.value);
     const prefix = selected.campaignRoot ? selected.campaignRoot + "/" : "";
-    const rows = people.map(person => {
-        // Dataview resolves aliased, relative, and heading links to their target file.
-        const sources = [...new Set(values(person.file.inlinks).map(l => l.path))]
-            .filter(path => sourceCampaign(path) === selected.code).sort();
-        const known = values(person.knownTo).some(value => typeof value === "string" && campaignCode(value) === selected.code);
-        const interactions = values(person.campaignInfo)
-            .filter(info => campaignCode(info?.campaign) === selected.code);
-        return {person, sources, interactions, group: known ? "known" : sources.length ? "priority" : "other"};
-    });
-    const count = key => rows.filter(r => r.group === key).length;
-    summary.textContent = `${selected.name}: ${count("priority")} linked, missing knownTo · ${count("known")} marked known · ${count("other")} other not marked known. Counts are before folder/name filters.`;
+    const rows = peopleInCampaign(selected.code);
+    const count = key => rows.filter(r => r.groups.includes(key)).length;
+    summary.textContent = `${selected.name} · ${count("priority")} with evidence, missing knownTo · ${count("known")} marked known · ${count("other")} with neither. Counts cover all folders.`;
     const query = search.value.trim().toLocaleLowerCase();
-    const filtered = rows.filter(r => r.group === group.value && (!folder.value || r.person.file.folder === folder.value)
+    const filtered = rows.filter(r => r.groups.includes(group.value) && (!folder.value || r.person.file.folder === folder.value)
         && [r.person.file.name, r.person.name, ...values(r.person.aliases)]
             .some(name => String(name ?? "").toLocaleLowerCase().includes(query)))
-        .sort((a, b) => (group.value === "priority" ? b.sources.length - a.sources.length : 0)
+        .sort((a, b) => (group.value === "priority" ? b.sessionCount - a.sessionCount || b.sources.length - a.sources.length : 0)
             || a.person.file.name.localeCompare(b.person.file.name));
     const pageSize = Number(size.value);
     const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -136,11 +168,11 @@ function render() {
         const sourceCell = make("td", tr);
         if (row.sources.length) {
             const details = make("details", sourceCell);
-            make("summary", details, `${row.sources.length} source page${row.sources.length === 1 ? "" : "s"}`);
-            for (const path of row.sources) {
+            make("summary", details, `${row.sessionCount} session · ${row.sources.length - row.sessionCount} other`);
+            for (const {path, session} of row.sources) {
                 const line = make("div", details);
                 const label = path.startsWith(prefix) ? path.slice(prefix.length) : path;
-                link(line, path, label.replace(/\.md$/, ""));
+                link(line, path, (session ? "Session · " : "") + label.replace(/\.md$/, ""));
             }
         } else sourceCell.textContent = "No campaign source links";
         make("td", tr, row.interactions.length
