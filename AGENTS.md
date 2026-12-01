@@ -101,7 +101,15 @@ Keep the review dashboards in `_MoC/Pages to Review/` and their index `_MoC/Map 
 
 1. **Check for an exemption.** The root directories `_sessions`, `_analysis`, `_scripts`, `_templates`, and `_Plugins` are exempt from routine AI tagging, as are dot-prefixed directories and directories named `_generated` at any depth. The monthly logs at `Worldbuilding/Research and Mechanics/Idea Capture/YYYY-MM.md` follow their tagless format. Under `Worldbuilding/Agentic Review`, YAML and inline tags are optional. A specific workflow may prescribe its own format.
 2. **New note under normal tagging rules.** Give the note an `ai` designation when the user’s request or a human-approved workflow calls for keeping the generated form. Otherwise add `status/check/ai`.
-3. **Existing note under normal tagging rules.** On a designated note, routine maintenance adds no `status/check/ai`. For edits confined to the opening YAML frontmatter, apply the metadata review rule below. On an ordinary note, any body change adds or retains `status/check/ai`, even for one word, a heading, a link, or a comment. The body begins after the closing frontmatter delimiter, or at the beginning of a note without frontmatter.
+3. **Existing note under normal tagging rules.** On a designated note, routine maintenance adds no `status/check/ai`. For edits confined to the opening YAML frontmatter, apply the metadata review rule below. On an ordinary note, a body change adds or retains `status/check/ai`, even for one word, a heading, a link, or a comment, unless the bulk replacement exception below applies. The body begins after the closing frontmatter delimiter, or at the beginning of a note without frontmatter.
+
+**Bulk replacement exception.** Skip adding `status/check/ai` only when the batch meets all three conditions.
+
+1. The user explicitly approves the specific bulk replacement in chat.
+2. The user explicitly approves skipping `status/check/ai` for that replacement in chat. Both approvals may appear in the same message.
+3. The replacement is entirely mechanical. The approved rule determines which occurrences to change and the exact replacement for each, without editorial judgment or agent-composed text.
+
+Preserve any `status/check/ai` tag that was present before the batch. Apply the normal body-edit rule to any additional edits.
 
 **Metadata review.** For an authorized frontmatter-only edit, add or retain `status/check/metadata` when an agent independently chooses a value that awaits human confirmation. Skip adding the tag when the user approved the values, approved an exact rule that determines them, or explicitly accepted the agent’s judgment for the batch. Permission to carry out a batch leaves independently chosen values subject to review unless the user also accepts those judgments. Use `status/cleanup/metadata` for identified work still to do. See [[Note Status]].
 
