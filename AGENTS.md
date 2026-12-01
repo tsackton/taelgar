@@ -81,6 +81,10 @@ If the user explicitly requests preservation for review, put **all pre-edit body
 
 ## 4. Metadata and Status
 
+**Bulk metadata updates preserve the text of every note.** A request to add, migrate, or correct metadata authorizes changes only to the specified metadata fields and applicable status tags. Preserve the rest of each note verbatim, including prose, headings, links, and existing comments. Rewording an article to match the terminology or precision of the new metadata requires explicit authorization to edit prose.
+
+If the new metadata would make an existing statement inaccurate, leave the statement in place. Add a short `%%` comment beside it identifying the specific discrepancy, and add or retain `status/check/ai` for human review.
+
 Before changing metadata, review [[Note Categorization]] and [[Metadata Specification]].
 
 - Frontmatter occurs once, at the top. Use the current appropriate template for new notes.
@@ -141,6 +145,7 @@ Omit the block when prose already links every relevant source. If the user reque
 Verify the result in proportion to the change:
 
 - Review all changes made by the task, including added or deleted files, against the pre-edit state. Confirm that only authorized content changed and that pre-existing work was preserved.
+- For a bulk metadata update, check the final diff for every affected note. Each change must be an authorized metadata edit, an applicable status-tag change, or a newly added discrepancy comment.
 - Read changed passages with enough surrounding context to judge meaning and continuity. Re-read the complete file for substantial rewrites, structural changes, or changes whose effects cannot be assessed locally.
 - Check affected metadata, tags, special syntax, and links. When frontmatter is created or changed, confirm that it occurs once at the top and parses as YAML.
 - Run scoped `git diff --check`. Do not fix unrelated or pre-existing findings; ignore harmless end-of-file-only whitespace differences.

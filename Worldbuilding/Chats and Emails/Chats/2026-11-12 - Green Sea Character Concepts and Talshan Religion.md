@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # 2026-11-12 - Green Sea Character Concepts and Talshan Religion
 
 %% Source: Discord channel 1059870250440593520. Tim–Mike Discord DM. %%

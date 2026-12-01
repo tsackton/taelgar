@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/fivesiblings, status/check/lint, status/check/ai]
+tags: [background, religion/fivesiblings, status/check/lint]
 typeOf: holiday
 calendarEvents:
   - { lunar: { phase: full, from: autumn-equinox, start: { sunset: 1 } } }
@@ -12,9 +12,7 @@ POV: modern
 ---
 # Aagirvala
 
-%% The annual rule gives September 28 in DR 1748, the date of the previous one-off calendar entry. %%
-
-[[Aagir]]'s feast lasts one day. It falls on the date of the first sunset in the first full lunar phase to begin after the autumnal equinox.
+[[Aagir]]'s Feast Day, celebrated on the first full moon after the autumnal equinox.
 
 A day to mark victory in battle, but also remember and acknowledge the viciousness of the war of conquest of the Dunmari, and remember those killed in anger. Can be a tense holiday, as it also has strongly nationalistic vibes. 
 
