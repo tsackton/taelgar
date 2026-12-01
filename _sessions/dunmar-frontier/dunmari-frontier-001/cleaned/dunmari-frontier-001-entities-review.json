@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "purpose": "session-entities-review",
+  "sessionYaml": "_sessions/dunmar-frontier/dunmari-frontier-001/cleaned/dunmari-frontier-001-session.yaml",
+  "mapSha256": "c4e285b0a93771251365c5c96bad0ede80965903b6ed323d95328f506780fe1b",
+  "history": [
+    {
+      "id": "h000001",
+      "at": "2026-12-01T13:49:04.686880+00:00",
+      "actor": "human",
+      "action": "edit",
+      "entity": "e001",
+      "reason": "",
+      "beforeMapSha256": "ddcbec0dda673940b687f9cba05c33605a17fdb6a1baa647d766217ec90a1045",
+      "afterMapSha256": "9bb1da0e8eecc44c6957e87be79d1afccc29e826715d86ed13e5e019b10d7f44",
+      "before": {
+        "id": "e001",
+        "kind": "npc",
+        "label": "Speaker Candrosa",
+        "importance": "supporting",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0046",
+              "endUid": "u0046"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1651",
+              "endUid": "u1657"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1699",
+              "endUid": "u1705"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1733",
+              "endUid": "u1757"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1874",
+              "endUid": "u1895"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "automatedReviewed"
+        },
+        "note": "People/Dunmari/Candrosa.md",
+        "names": [
+          "Candrosa",
+          "Speaker of Shakun"
+        ]
+      },
+      "after": {
+        "id": "e001",
+        "kind": "npc",
+        "label": "Speaker Candrosa",
+        "importance": "supporting",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0046",
+              "endUid": "u0046"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1651",
+              "endUid": "u1657"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1699",
+              "endUid": "u1705"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1733",
+              "endUid": "u1757"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1874",
+              "endUid": "u1895"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "humanReviewed"
+        },
+        "note": "People/Dunmari/Candrosa.md",
+        "names": [
+          "Candrosa",
+          "Speaker of Shakun"
+        ]
+      }
+    },
+    {
+      "id": "h000002",
+      "at": "2026-12-01T13:49:11.813964+00:00",
+      "actor": "human",
+      "action": "edit",
+      "entity": "e002",
+      "reason": "",
+      "beforeMapSha256": "9bb1da0e8eecc44c6957e87be79d1afccc29e826715d86ed13e5e019b10d7f44",
+      "afterMapSha256": "2c83af8938904339499476fdb46a28a58725812e4acc5327438e061023821782",
+      "before": {
+        "id": "e002",
+        "kind": "divine",
+        "label": "Shakun",
+        "importance": "cameo",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0080",
+              "endUid": "u0083"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1411",
+              "endUid": "u1418"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1818",
+              "endUid": "u1820"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "automatedReviewed"
+        },
+        "note": "Gods and Religions/Gods/Incorporeal Gods/Dunmari Pantheon/Shakun.md"
+      },
+      "after": {
+        "id": "e002",
+        "kind": "divine",
+        "label": "Shakun",
+        "importance": "cameo",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0080",
+              "endUid": "u0083"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1411",
+              "endUid": "u1418"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1818",
+              "endUid": "u1820"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "humanReviewed"
+        },
+        "note": "Gods and Religions/Gods/Incorporeal Gods/Dunmari Pantheon/Shakun.md"
+      }
+    },
+    {
+      "id": "h000003",
+      "at": "2026-12-01T13:49:17.823039+00:00",
+      "actor": "human",
+      "action": "edit",
+      "entity": "e003",
+      "reason": "",
+      "beforeMapSha256": "2c83af8938904339499476fdb46a28a58725812e4acc5327438e061023821782",
+      "afterMapSha256": "f8e47bbd086f164bd4e817861d4c04d378a0c8957b927f2f2612ef32098333bb",
+      "before": {
+        "id": "e003",
+        "kind": "organization",
+        "label": "Mystery cult of Shakun",
+        "importance": "supporting",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0088",
+              "endUid": "u0102"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1411",
+              "endUid": "u1418"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1613",
+              "endUid": "u1617"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1733",
+              "endUid": "u1744"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u2247",
+              "endUid": "u2275"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u2498",
+              "endUid": "u2511"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "automatedReviewed"
+        },
+        "note": "Groups/Dunmari Mystery Cults/Shakun Mystai.md",
+        "names": [
+          "Shakun",
+          "worshipers of Shakun"
+        ]
+      },
+      "after": {
+        "id": "e003",
+        "kind": "organization",
+        "label": "Mystery cult of Shakun",
+        "importance": "supporting",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0088",
+              "endUid": "u0102"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1411",
+              "endUid": "u1418"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1613",
+              "endUid": "u1617"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1733",
+              "endUid": "u1744"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u2247",
+              "endUid": "u2275"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u2498",
+              "endUid": "u2511"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "humanReviewed"
+        },
+        "note": "Groups/Dunmari Mystery Cults/Shakun Mystai.md",
+        "names": [
+          "Shakun",
+          "worshipers of Shakun"
+        ]
+      }
+    },
+    {
+      "id": "h000004",
+      "at": "2026-12-01T13:49:21.060071+00:00",
+      "actor": "human",
+      "action": "edit",
+      "entity": "e004",
+      "reason": "",
+      "beforeMapSha256": "f8e47bbd086f164bd4e817861d4c04d378a0c8957b927f2f2612ef32098333bb",
+      "afterMapSha256": "0a286f0570055625cd54a4a5cf60b8a59d1710ab784a5c676ade5f723afb8ca4",
+      "before": {
+        "id": "e004",
+        "kind": "npc",
+        "label": "Beli",
+        "importance": "supporting",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0693",
+              "endUid": "u0703"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0825",
+              "endUid": "u0832"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0990",
+              "endUid": "u1009"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1574",
+              "endUid": "u1617"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1717",
+              "endUid": "u1734"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "automatedReviewed"
+        },
+        "note": "People/Dunmari/Beli.md",
+        "names": [
+          "acolyte",
+          "woman who fought with you"
+        ]
+      },
+      "after": {
+        "id": "e004",
+        "kind": "npc",
+        "label": "Beli",
+        "importance": "supporting",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0693",
+              "endUid": "u0703"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0825",
+              "endUid": "u0832"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u0990",
+              "endUid": "u1009"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1574",
+              "endUid": "u1617"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1717",
+              "endUid": "u1734"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "humanReviewed"
+        },
+        "note": "People/Dunmari/Beli.md",
+        "names": [
+          "acolyte",
+          "woman who fought with you"
+        ]
+      }
+    },
+    {
+      "id": "h000005",
+      "at": "2026-12-01T13:49:24.228884+00:00",
+      "actor": "human",
+      "action": "edit",
+      "entity": "e005",
+      "reason": "",
+      "beforeMapSha256": "0a286f0570055625cd54a4a5cf60b8a59d1710ab784a5c676ade5f723afb8ca4",
+      "afterMapSha256": "81fb530e832e4cd6e7b82bc7a5ec436cce892fa2d8798c132b0b88f6481c9a5d",
+      "before": {
+        "id": "e005",
+        "kind": "npc",
+        "label": "Badya",
+        "importance": "cameo",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1065",
+              "endUid": "u1088"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "automatedReviewed"
+        },
+        "note": "People/Dunmari/Badya.md"
+      },
+      "after": {
+        "id": "e005",
+        "kind": "npc",
+        "label": "Badya",
+        "importance": "cameo",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1065",
+              "endUid": "u1088"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "humanReviewed"
+        },
+        "note": "People/Dunmari/Badya.md"
+      }
+    },
+    {
+      "id": "h000006",
+      "at": "2026-12-01T13:49:31.689648+00:00",
+      "actor": "human",
+      "action": "edit",
+      "entity": "e006",
+      "reason": "",
+      "beforeMapSha256": "81fb530e832e4cd6e7b82bc7a5ec436cce892fa2d8798c132b0b88f6481c9a5d",
+      "afterMapSha256": "c7a9634b79e904f3959a8ebb2ca23a507ab90330d60f1e648ed449055ad28a9a",
+      "before": {
+        "id": "e006",
+        "kind": "npc",
+        "label": "Cha'mutte",
+        "importance": "cameo",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1506",
+              "endUid": "u1514"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1859",
+              "endUid": "u1865"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "automatedReviewed"
+        },
+        "note": "People/Extraplanar Powers/Cha'mutte.md"
+      },
+      "after": {
+        "id": "e006",
+        "kind": "npc",
+        "label": "Cha'mutte",
+        "importance": "cameo",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1506",
+              "endUid": "u1514"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1859",
+              "endUid": "u1865"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "humanReviewed"
+        },
+        "note": "People/Extraplanar Powers/Cha'mutte.md"
+      }
+    },
+    {
+      "id": "h000007",
+      "at": "2026-12-01T13:49:35.021506+00:00",
+      "actor": "human",
+      "action": "edit",
+      "entity": "e007",
+      "reason": "",
+      "beforeMapSha256": "c7a9634b79e904f3959a8ebb2ca23a507ab90330d60f1e648ed449055ad28a9a",
+      "afterMapSha256": "c4e285b0a93771251365c5c96bad0ede80965903b6ed323d95328f506780fe1b",
+      "before": {
+        "id": "e007",
+        "kind": "npc",
+        "label": "Elder Kisa",
+        "importance": "supporting",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1651",
+              "endUid": "u1698"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1706",
+              "endUid": "u1716"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1848",
+              "endUid": "u1852"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1897",
+              "endUid": "u1905"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "automatedReviewed"
+        },
+        "note": "People/Dunmari/Kisa.md",
+        "names": [
+          "Kisa"
+        ]
+      },
+      "after": {
+        "id": "e007",
+        "kind": "npc",
+        "label": "Elder Kisa",
+        "importance": "supporting",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1651",
+              "endUid": "u1698"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1706",
+              "endUid": "u1716"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1848",
+              "endUid": "u1852"
+            }
+          },
+          {
+            "source": {
+              "kind": "transcript",
+              "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+              "startUid": "u1897",
+              "endUid": "u1905"
+            }
+          }
+        ],
+        "review": {
+          "confidence": "high",
+          "status": "humanReviewed"
+        },
+        "note": "People/Dunmari/Kisa.md",
+        "names": [
+          "Kisa"
+        ]
+      }
+    }
+  ],
+  "feedback": []
+}

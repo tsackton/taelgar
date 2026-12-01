@@ -1,5 +1,5 @@
 ---
-tags: [meta, status/check/ai]
+tags: [meta]
 noPublish: true
 name: Biomes of Taelgar
 POV: modern
@@ -128,7 +128,6 @@ Small grain plots, pasture, orchards, ponds and coppiced woods alternate within 
 
 Herd paths, folds, walls and hay barns show where people manage grass for livestock. Slopes, thin or stony soils, and ground too wet to plough may still give good grazing. A sheltered meadow can supply winter hay while exposed uplands serve as summer range. Pasture can form part of a mixed farming district or dominate the land above its arable fields.
 
-Return to [[Climate and Environment]].
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern habitat-selection guidance for Taelgar.

@@ -90,7 +90,7 @@ For a new computer, follow the [climate setup guide](_scripts/taelgar_environmen
 | Skill | What it does | Example use case |
 | --- | --- | --- |
 | [local-climate](.agents/skills/local-climate/SKILL.md) | Judges seasonal highs, lows and rainfall using Taelgar circulation, map evidence and Earth comparisons. Proposes the wording and extent of a DM correction and any separate change to the regional atlas. | “Compare the seasons at Darba and inland. Show me where my correction about the foothills would apply.” |
-| [prepare-weather](.agents/skills/prepare-weather/SKILL.md) | Develops a dated weather episode across places and continues from preceding days. | “Follow a January storm across the Sentinels into Sembara and show me the marked route.” |
+| [prepare-weather](.agents/skills/prepare-weather/SKILL.md) | Prepares dated weather for a place or route. Continues a saved forecast from the conditions established in play. | “Pick up the crossing from our last session and save the next three days in the same forecast.” |
 | [local-habitat](.agents/skills/local-habitat/SKILL.md) | Predicts habitat from annual climate and water, with an option to reveal drawn vegetation. Uses the shared correction workflow for a DM ruling on local habitat. | “This stretch of floodplain stays wooded. Show me the place entry and whether it suggests changing the atlas.” |
 
 ## Design, illustrations, and assets

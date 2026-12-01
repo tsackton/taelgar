@@ -1,16 +1,18 @@
 ---
 lintedAt: "2026-10-19T11:22:11-04:00"
 lintVersion: "3.5"
-tags: [meta, status/check/ai]
+tags: [meta]
 name: Climate and Weather Constraints
 noPublish: true
 POV: modern
 ---
 # Climate and Weather Constraints
 
-Use this register to check what a climate revision must preserve. **K01–K32** are regional requirements and preferences. **E01–E22** record individual journeys, observations and identified prep examples. A July downpour can establish that it rained on a particular day. Its date alone cannot establish when the rains normally begin.
+%% AI maintained climate constraints from vault and transcript review, used to develop the Taelgar climate model %%
 
-The regional entries retain their sources and any limits on what those sources establish. Where the DM has since settled a question, the adopted detail appears with the relevant entry. For the resulting climate, open [[Climate and Environment#Find a region|the atlas]].
+This is the historical record of how the climate model was developed. **K01–K32** were its regional requirements and preferences. **E01–E22** collected journeys, observations and prep examples available at the time. For subsequent sessions and setting decisions, see [[Weather in Play]] and [[Climate by Place]].
+
+The entries preserve the sources, uncertainties and rulings used during development. For the current model, open [[Climate and Environment#Find a region|the regional atlas]].
 
 ## Broad climatic requirements
 

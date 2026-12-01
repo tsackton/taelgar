@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T11:22:11-04:00"
 lintVersion: "3.5"
-tags: [meta, status/check/lint, status/check/ai]
+tags: [meta]
 name: Climate and Environment
 noPublish: true
 POV: modern
@@ -16,15 +16,23 @@ Follow an arrow back from the place you care about. Has the air crossed open wat
 
 ## In summer
 
-As the northern hemisphere warms, the tropical rain belt and the main paths of ocean storms shift north. Rain reaches farther across the southern mainland, while the temperate west has a striking contrast between Chardon and Darba. At Chardon a belt of high pressure over the ocean pushes most storms north toward Mawar. Cool marine air can fog the shore while fields inland bake in the sun. At Darba summer heating draws damp air off the Nevos Sea. The rains reach the southern Nayan plains first, then the Darba coast. Some of that air crosses the hills into Hara. Farther east whole monsoon spells can pass without rain.
+The **western ocean high** shifts north. Along the west coast at Chardon, north and northwest winds can bring fog to the shore while fields inland stay sunny and dry. Farther north, **passing lows** still bring wind and rain off the Slate Sea to Mawar and the western Fiatara. Early in summer some rain reaches Voltara around the southern end of the range. Deeper into the Erbalta Plains, the mountains shelter the grasslands and rain is less dependable.
 
-East of the Sentinels, Sembara has a different source of summer rain. Winds blowing west across the Green Sea carry moisture through the Western Gulf into the riverlands and up the eastern foothills. Along the northern sea the prevailing winds turn easterly in midsummer, giving sailors a westbound passage. Farther south, heat draws air toward the Great Desert, but little moisture reaches its interior. Sea-facing mountains on its margins can catch rain while the desert beyond stays dry.
+The tropical rain belt moves north, and the **monsoon trough** draws damp air off the Nevos Sea. The soaking rains usually reach the southern Nayan plains first, then the Darba coast. Some of that air crosses the hills into Hara. Farther east, in the Garamjala, whole monsoon spells can pass without rain.
+
+Over the northern Green Sea, a **cool maritime high** forms northeast of Ursk while summer heating creates the **Cymean heat low** to the southwest. Between them, winds from the east and northeast favor the July and August return voyage from Ursk to Tollen. Sea air also enters the Western Gulf and brings rain across Sembara to the eastern foothills of the Sentinels.
+
+Farther east, winds circle clockwise around the larger **eastern ocean high**. On its western side, ships off Irrla can sail north on a southerly wind. Along the southern Green Sea, the **Great Desert heat low** strengthens easterly winds off Medju. Moist air rising over sea-facing mountains can bring rain to the desert margin. Little of it reaches the interior.
 
 ## In winter
 
-The western storm track shifts south. Rain reaches Chardon and the western foothills, and snow builds up on exposed Sentinel slopes. A traveler following a storm east can leave rain at the foot of the mountains, climb into blowing snow, and descend into clear air on the far side. Sometimes the disturbance strengthens again east of the crest. It then draws fresh moisture inland from the Western Gulf. Sembara can get snow over cold ground while rain falls along the shore.
+The **western ocean high** retreats south, and **frequent ocean lows** now bring rain as far down the coast as Chardon. West and southwest winds carry storms inland. A traveler crossing the Sentinels can leave rain at the western foot, climb into blowing snow, and descend into clear air east of the crest. Some storms strengthen again farther east and draw moisture from the Western Gulf. When that moist air reaches cold air lingering over inland Sembara, it can bring sleet or snow.
 
-The tropical rain belt retreats south. Exposed tropical coasts can still receive showers from air that has crossed warm water. Across the northern interior, cold air settles over the highlands and occasionally spills south. The Green Sea cools more slowly than the land. When cold winds cross open water they can bring snow to the downwind shore. In Dunmar the summer inflow withdraws. Inland skies clear, sunny afternoons give way to cool nights, and rivers can still carry water from wetter high ground.
+The **cold continental high** brings long, cold, relatively dry spells to the northwestern interior. Around Voltara, winds descending the Fiatara can briefly thaw the plains even as snow falls in the mountains. Outbreaks of continental air also reach the Green Sea coasts of Vostok and Ursk. Where cold winds cross open water, snow showers can develop downwind.
+
+By winter the Nevos monsoon has withdrawn, and dry winds from the northeast prevail across Dunmar. The lowlands stay warm by day as the rivers fall from their monsoon floods. Even when the Sukal dwindles to a trickle in the Yuvanti rain shadow, rivers around Darba still flow. The tropical rain belt retreats south, though shores exposed to warm tropical seas can still receive showers.
+
+Across the northern Green Sea, **passing northern lows** bring changing winds and rough crossings. Westerlies prevail between cold outbreaks, and swell can linger after a storm has passed. Farther south, the **southern maritime ridge** stretches across the sea near Medju. Near its center the wind can fall light or turn variable, leaving ships waiting for a fair wind.
 
 ## Find a region
 
@@ -44,22 +52,8 @@ For the landscape on arrival, see [[Biomes of Taelgar]] or [[Agriculture and Sea
 
 The climate, habitat and weather skills use these same regional accounts. [[Point prediction]] explains how they combine a location on the map with seasonal winds and Earth observations to estimate temperatures and rain. The map shows rough terrain but cannot distinguish a smooth plateau from a low basin. Where that difference matters, the regional account supplies the known geography.
 
-[[Climate and Weather Constraints]] keeps the evidence behind the atlas, including weather encountered in play. A dated journey can tell us in what order the monsoon arrived that year. The atlas describes which places usually get the rains first and leaves the dates free to vary.
+[[Climate by Place]] records what we’ve established about a place or region, such as how long the rains usually last around Nayahar. [[Weather in Play]] records what people experienced on particular dates. To pick up a journey next session, find its last played entry and follow the link to the saved forecast if there is one. [[Climate and Weather Constraints]] preserves the evidence and decisions that shaped the original model.
 
 %%^povNotes:v1%%
 Temporal coverage: modern campaign-era climate.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added an explicit display name and modern temporal metadata.
-
-### Validated judgments
-- The landing page performs its reference-library navigation role. The detailed revision sequence remains in the former Climate Revisions Plan.
-
-### Open findings
-
-- [ ] **Suggestion — structure.stale_navigation:** The Key Points callout says constraints “are stored in the Evidence directory,” but this collection has no Evidence directory; [[Climate and Weather Constraints]] is the maintained register named by the local `Background/Climate and Environment/AGENTS.md`. Replace that clause with “are recorded in [[Climate and Weather Constraints]].” The final Work still to do item also asks whether a local AGENTS.md should exist, although it now exists and the former Climate Revisions Plan identifies it as the lasting guide. Remove that obsolete question and, if a pointer is useful, replace it with “Follow the current revision sequence in the former Climate Revisions Plan and the lasting guidance in the local AGENTS.md.” This keeps the introduction from directing future work to missing or already-completed destinations.
 %%^End%%

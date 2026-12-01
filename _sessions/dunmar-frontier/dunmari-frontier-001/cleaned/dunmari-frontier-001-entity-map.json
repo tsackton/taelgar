@@ -60,7 +60,7 @@
       ],
       "review": {
         "confidence": "high",
-        "status": "automatedReviewed"
+        "status": "humanReviewed"
       },
       "note": "People/Dunmari/Candrosa.md",
       "names": [
@@ -101,7 +101,7 @@
       ],
       "review": {
         "confidence": "high",
-        "status": "automatedReviewed"
+        "status": "humanReviewed"
       },
       "note": "Gods and Religions/Gods/Incorporeal Gods/Dunmari Pantheon/Shakun.md"
     },
@@ -162,7 +162,7 @@
       ],
       "review": {
         "confidence": "high",
-        "status": "automatedReviewed"
+        "status": "humanReviewed"
       },
       "note": "Groups/Dunmari Mystery Cults/Shakun Mystai.md",
       "names": [
@@ -219,7 +219,7 @@
       ],
       "review": {
         "confidence": "high",
-        "status": "automatedReviewed"
+        "status": "humanReviewed"
       },
       "note": "People/Dunmari/Beli.md",
       "names": [
@@ -244,7 +244,7 @@
       ],
       "review": {
         "confidence": "high",
-        "status": "automatedReviewed"
+        "status": "humanReviewed"
       },
       "note": "People/Dunmari/Badya.md"
     },
@@ -273,7 +273,7 @@
       ],
       "review": {
         "confidence": "high",
-        "status": "automatedReviewed"
+        "status": "humanReviewed"
       },
       "note": "People/Extraplanar Powers/Cha'mutte.md"
     },
@@ -318,7 +318,7 @@
       ],
       "review": {
         "confidence": "high",
-        "status": "automatedReviewed"
+        "status": "humanReviewed"
       },
       "note": "People/Dunmari/Kisa.md",
       "names": [
