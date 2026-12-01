@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T00:07:38-04:00"
 lintVersion: "3.5"
-tags: [object, testcase, status/check/lint, status/check/ai]
+tags: [object, testcase, status/check/lint]
 typeOf: scepter
 rarity: unique
 campaignInfo:

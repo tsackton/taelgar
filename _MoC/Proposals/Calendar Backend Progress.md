@@ -1,6 +1,3 @@
----
-tags: [meta, status/check/ai]
----
 # Calendar Backend Progress
 
 As of November 30, 2026, the date backend converts DR, CY, and modern Sembaran regnal dates. It also computes full and dark lunar phases, the Festival of Rebirth, and the scepter’s period of greatest strength. The examples below use the adopted vault definitions.
