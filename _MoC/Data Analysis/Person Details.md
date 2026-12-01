@@ -32,23 +32,16 @@ TABLE WITHOUT ID
   Status AS "Status"
 FROM #person AND !#status/stub
 WHERE !species
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT Status ASC
 ```
 
@@ -64,23 +57,16 @@ TABLE WITHOUT ID
   Status AS "Status"
 FROM #person
 WHERE species = "human" and !ancestry
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT Status ASC
 ```
 
@@ -92,23 +78,16 @@ No affiliation. Note this doesn't capture dwarves without a thuhr, for example, 
 table species, ancestry, family, Status as "status"
 from #person
 where !affiliations and (species = "dwarf" or species = "halfling") 
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 sort species, subspecies, ancestry
 ```
 
@@ -120,23 +99,16 @@ Not clear what makes an elf complete. For now, showing ka, subspecies, and ances
 table species, ancestry, subspecies, ka, Status as "status"
 from #person
 where species = "elf" 
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 sort species, ka
 ```
 
@@ -152,23 +124,16 @@ TABLE WITHOUT ID
   Status AS "Status"
 FROM #person AND !#status/stub
 WHERE (species = "fey" or species = "elemental" or species = "dragon" or species = "giant" or species = "undead") and !subspecies
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT species, Status
 ```
 
@@ -190,22 +155,15 @@ TABLE WITHOUT ID
   Status AS "Status"
 FROM #person AND !#status/stub
 WHERE species != "fey" and species != "elemental" and species != "dragon" and species != "giant" and species != "undead" and species != "human" and species != "elf" and species != "dwarf" and species != "lizardfolk" and species != "centaur" and species != "halfling" and species != "hobgoblin" and species != "kenku" and species != "orc" and species != "stoneborn"
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT species, Status
 ```

@@ -1,6 +1,6 @@
 # Pages That Need Review
 
-These are pages that need checking of some kind. Usually this is just a simple review. Pages that need extensive work should be tagged needswork, cleanup, or something else as appropriate. 
+This page collects open checks. See [[Note Status]] for the meaning of each tag.
 
 ## Review
 
@@ -67,15 +67,14 @@ where contains(file.name, "~")
 sort file.name
 ```
 
-## Minor Checks
+## Metadata awaiting confirmation
 
-### Needs Facts Checked
-```dataview
-list from #status/check/minor 
-```
+Review the recorded values on these notes. For metadata edits still to make, see [[Pages that Need Cleanup#Tagged Metadata Cleanup|metadata cleanup]].
 
-### Other Checking Needed (See Note for Details)
 ```dataview
-list from #status/check and !#status/check/tim and !#status/check/name and !#status/check/mike and !#status/check/minor and !#status/check/ai and !#status/check/errors and !#status/check/lint
+LIST
+FROM #status/check/metadata
+WHERE econtains(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), "status/check/metadata")
+SORT file.name ASC
 ```
 

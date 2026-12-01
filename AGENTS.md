@@ -41,8 +41,8 @@ Do not invent canon, dates, names, events, or connective explanations. Requested
 | `_dm_notes` | Git-shared, nonpublic DM or meta material, possibly tentative. Do not expose it in player-facing prose without direction or canonical support. |
 | `_MoC` | Authority for vault structure, metadata, and editorial conventions, not setting lore. |
 | `%%` comments | Meta, uncertain, or speculative; noncanonical by default. |
-| `status/check/*` | Lower-confidence material requiring human review. |
-| `status/gameupdate/*` | May have been superseded or affected by game events not recorded in the note. |
+| `status/check/*` | Open review of the detail, edit, or finding identified by the subtag. |
+| `status/gameupdate/*` | Marks a deferred article update for a specific change established in that campaign. Confirm the intended update on legacy tags. |
 
 These are defaults, not guarantees. Do not choose between conflicting sources for convenience. Preserve the uncertainty, report the inconsistency, and during an approved edit add a precise nearby `%%` comment identifying the conflict and sources.
 
@@ -99,7 +99,9 @@ Apply these rules to the destination Markdown content note. An `ai` designation 
 
 1. **Check for an exemption.** The root directories `_sessions`, `_analysis`, `_scripts`, `_templates`, and `_Plugins` are exempt from routine AI tagging, as are dot-prefixed directories and directories named `_generated` at any depth. The monthly logs at `Worldbuilding/Research and Mechanics/Idea Capture/YYYY-MM.md` follow their tagless format. Under `Worldbuilding/Agentic Review`, YAML and inline tags are optional. A specific workflow may prescribe its own format.
 2. **New note under normal tagging rules.** Give the note an `ai` designation when the user’s request or a human-approved workflow calls for keeping the generated form. Otherwise add `status/check/ai`.
-3. **Existing note under normal tagging rules.** On a designated note, routine maintenance adds no `status/check/ai`. On an ordinary note, route changes confined to the opening YAML frontmatter through the applicable metadata-edit rules. If any body content changes, add or retain `status/check/ai`, even for one word, a heading, a link, or a comment. The body begins after the closing frontmatter delimiter, or at the beginning of a note without frontmatter.
+3. **Existing note under normal tagging rules.** On a designated note, routine maintenance adds no `status/check/ai`. For edits confined to the opening YAML frontmatter, apply the metadata review rule below. On an ordinary note, any body change adds or retains `status/check/ai`, even for one word, a heading, a link, or a comment. The body begins after the closing frontmatter delimiter, or at the beginning of a note without frontmatter.
+
+**Metadata review.** For an authorized frontmatter-only edit, add or retain `status/check/metadata` when an agent independently chooses a value that awaits human confirmation. Skip adding the tag when the user approved the values, approved an exact rule that determines them, or explicitly accepted the agent’s judgment for the batch. Permission to carry out a batch leaves independently chosen values subject to review unless the user also accepts those judgments. Use `status/cleanup/metadata` for identified work still to do. See [[Note Status]].
 
 Preserve existing status tags unless the user or an approved workflow explicitly authorizes a change. Flag apparently obsolete tags for human review. In `review-stub-staging`, the human’s choice after full-page approval applies to the text being saved. Discord source exports follow their existing trimming rule. Support files such as `AGENTS.md`, `SKILLS.md`, scripts, and configuration are outside content-note tagging.
 

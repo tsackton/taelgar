@@ -40,7 +40,7 @@ Status tags track open work on a page’s completeness or accuracy. A canonical 
 
 ### check
 
-`status/check` indicates that a page has details that may be incorrect and need to be checked.
+Use the following `status/check/*` tags for open reviews.
 
 - `check/errors`: indicates the page has some factual errors that need to be corrected. *Should usually have a comment indicating what needs to be checked.*
 - `check/name`: indicates the name is not settled and might change; if the name is of the format `~(name)~` that always implies `status/check/name` even if the tag is not present. 
@@ -50,22 +50,19 @@ The Taelgar note linter preserves `status/check/name` as independent human-revie
 - `check/ai` marks an agent-created or agent-edited note awaiting human review. Even a one-word body edit on an ordinary note qualifies. A human can instead designate a note to be kept in generated form using the [[Note Categorization#AI tags|AI tag family]]. Routine edits to designated notes skip this review flag.
 - `check/lint`: indicates the Taelgar Note Linter found issues to correct on this page; see the lint block for more. 
 - `check/mike`, `check/tim`: indicates the page is staged for review and might have questions about what is canonical. *Should usually have a comment indicating what needs to be checked.*
-- `check/fact`, `check/minor`, and other `check` tags: indicate some additional thing needs checking, usually a minor detail or internal consistency check. 
+- `check/metadata` marks a specific metadata value awaiting human confirmation, whoever entered it. For a frontmatter-only edit, add the tag when an agent independently chooses a value. Skip adding it when the user approved the values, approved an exact rule that determines them, or explicitly accepted the agent’s judgment for the batch. Clear it after a human has reviewed the outstanding values. A note can also have `status/cleanup/metadata` for separate work still to do.
 
 ### gameupdate
 
-`status/gameupdate` indicates that a page was correct at one point, but game events have intervened and this note is now out of date. 
+Use `status/gameupdate/<campaign ID>` when play established a material change and a human decided to update the article later. Record the event and its source in a short `%%` comment so the task survives replacement of the Lint block. Each campaign tag needs its own reason. For an older tag with no recorded reason, confirm what update was intended.
 
-Subtags define the relevant campaign:
-`adma`: [[Addermarch Campaign]]
-`clee`: [[Cleenseau Campaign]]
-`dufr`: [[Dunmari Frontier Campaign]]
-`gl`: [[Great Library Campaign]]
-`chasm`: Into the Chasm mini-campaign
+Use the ID from [[Campaign Registry]]. Examples include `adma` for [[Addermarch Campaign]], `clee` for [[Cleenseau Campaign]], `dufr` for [[Dunmari Frontier Campaign]], `grli` for [[Great Library Campaign]], and `chasm` for Into the Chasm.
+
+A session can prompt a re-lint of affected notes. An older `POV` helps identify candidates. When lint finds a later material change, the human can update the article, defer the update with this tag, or keep the earlier snapshot. Completing the update or choosing to keep the snapshot closes that campaign’s task. See [[Taelgar Note Linter#Status disposition]].
 
 ### review
 
-A generic tag for "this page needs some kind of review", so treat with caution! If the page has specific factual or continuity errors, or needs to be verified/reviewed by a specific person, use a more specific `check` tag. Typically pages with status/review should have a top-line comment indicating what warrants the tag. 
+Use `status/review` for an editorial decision that the more specific check tags do not cover. In a short `%%` comment below the title and information callout, name the question and what would settle it. For example, identify which parts of a character backstory need a decision about adoption into a realm’s history. Close the review when the question is answered.
 
 ### wip
 
@@ -73,8 +70,16 @@ A generic tag for "this page needs some kind of review", so treat with caution! 
 
 ### stub
 
-`status/stub` should be reserved for pages with no detail, and can be removed from any page with complete headers and at least a minimal amount of content. 
+Use `status/stub` when the note lacks the detail needed to identify its subject and give useful context. A single sentence can be enough for a minor subject. Judge the note by what a reader still needs to know.
 
 ### cleanup
 
-`status/cleanup` is a legacy tag used for various kinds of "this note needs to be cleaned up" things. Might imply `gameupdate` or `wip` depending on the context, but should not imply errors. 
+Use cleanup tags for a specific improvement someone intends to make. A note can be usable and still have cleanup work outstanding.
+
+- `status/cleanup/text` tracks a prose polish or revision.
+- `status/cleanup/image` tracks a wanted illustration or a change to an existing image.
+- `status/cleanup/map` tracks a wanted map or a change to an existing map.
+- `status/cleanup/metadata` tracks an outstanding edit to metadata, such as adding campaign information or reconstructing a person’s travel dates.
+- `status/cleanup/whereabouts` tracks work specifically on the `whereabouts` field.
+
+Completing a cleanup task closes it. If an entered metadata value still needs confirmation, use `status/check/metadata` under the approval rule above.

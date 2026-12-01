@@ -59,23 +59,16 @@ FLATTEN filter(
     "#culture"
   ], tag)
 ) AS Descriptive
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT Status ASC, Descriptive ASC
 ```
 
@@ -124,23 +117,16 @@ FLATTEN filter(
     "#place"
   ], tag)
 ) AS Descriptive
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT Status ASC, Descriptive ASC
 ```
 
@@ -189,23 +175,16 @@ FLATTEN filter(
     "#item"
   ], tag)
 ) AS Descriptive
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT Status ASC, Descriptive ASC
 ```
 
@@ -262,23 +241,16 @@ FLATTEN filter(
     "#event"
   ], tag)
 ) AS Descriptive
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT Status ASC, Descriptive ASC
 ```
 
@@ -344,23 +316,16 @@ FLATTEN filter(
     "#meta"
   ], tag)
 ) AS Descriptive
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT Status ASC, Descriptive ASC
 ```
 
@@ -420,23 +385,16 @@ FLATTEN filter(
     "#session-note"
   ], tag)
 ) AS Descriptive
-FLATTEN choice(
-    length(filter(file.etags, (t) => startswith(t, "#status/stub"))) > 0,
-    "stub",
-    choice(
-      length(filter(file.etags, (t) => startswith(t, "#status/needswork"))) > 0,
-      "needs work",
-      choice(
-        length(filter(file.etags, (t) => startswith(t, "#status/check"))) > 0,
-        "check",
-        choice(
-          length(filter(file.etags, (t) => startswith(t, "#status/active"))) > 0,
-          "active",
-          "complete"
-        )
-      )
-    )
-  ) AS "Status"
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
 SORT Status ASC, Descriptive ASC
 ```
 

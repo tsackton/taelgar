@@ -20,25 +20,32 @@ let missingBoth = pages.filter(p => {
 //------------------------------------------------------------------
 // 2) Build a plain JS array of data
 //------------------------------------------------------------------
-let data = missingBoth.map(p => {
-  let tags   = p.file.etags ?? [];
-  let status = "complete";
-  if (tags.some(t => t.startsWith("#status/stub")))         status = "stub";
-  else if (tags.some(t => t.startsWith("#status/needswork"))) status = "needs work";
-  else if (tags.some(t => t.startsWith("#status/check")))     status = "check";
-  else if (tags.some(t => t.startsWith("#status/active")))    status = "active";
+function editorialStatus(page) {
+  const tags = String(page.file.frontmatter?.tags ?? "").toLowerCase().split(/[#,\s]+/)
+    .filter(tag => tag.startsWith("status/"));
+  if (tags.includes("status/stub")) return "Stub";
+  if (tags.includes("status/check/ai")) return "AI review";
+  const inFamily = (tag, family) => tag === family || tag.startsWith(family + "/");
+  if (tags.some(tag => inFamily(tag, "status/check/errors")
+    || (!inFamily(tag, "status/check") && !inFamily(tag, "status/gameupdate")))) return "Needs work";
+  if (tags.some(tag => inFamily(tag, "status/check") && tag !== "status/check/lint")) return "Check";
+  if (tags.some(tag => inFamily(tag, "status/gameupdate"))) return "Updates pending";
+  if (tags.includes("status/check/lint")) return "Lint";
+  return "Complete";
+}
 
+let data = missingBoth.map(p => {
   return {
     person:   p.file.link,
     species:  p.species ?? "missing",
-    status
+    status:   editorialStatus(p)
   };
 });
 
 //------------------------------------------------------------------
 // 3) Sort: (1) status in custom order, (2) species alphabetically
 //------------------------------------------------------------------
-let statusOrder = ["stub", "needs work", "check", "complete", "active"];
+const statusOrder = ["Stub", "Needs work", "Check", "Lint", "AI review", "Updates pending", "Complete"];
 function getStatusIndex(s) {
   let idx = statusOrder.indexOf(s);
   return idx >= 0 ? idx : statusOrder.length; 

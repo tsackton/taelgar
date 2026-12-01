@@ -24,31 +24,17 @@ TABLE WITHOUT ID
   split(GroupKey, "\\|")[0] AS "dm_notes",
   length(rows) AS "count"
 FROM !"_DM_" AND !"_MoC" AND !"_scripts" AND !"_templates" AND !"assets" AND !"Campaigns" AND !"Worldbuilding"
-GROUP BY (
-  default(dm_notes, "missing")
-  + "|" 
-  + default(dm_owner, "missing")
-  + "|" 
-  + (
-    choice(
-      length(filter(file.etags, (tag) => startswith(tag, "#status/stub"))) > 0, 
-      "stub",
-      choice(
-        length(filter(file.etags, (tag) => startswith(tag, "#status/needswork"))) > 0, 
-        "needs work",
-        choice(
-          length(filter(file.etags, (tag) => startswith(tag, "#status/check"))) > 0, 
-          "check",
-          choice(
-            length(filter(file.etags, (tag) => startswith(tag, "#status/active"))) > 0, 
-            "active",
-            "complete"
-          )
-        )
-      )
-    )
-  )
-) AS GroupKey
+FLATTEN [filter(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), (tag) => startswith(tag, "status/"))] AS StatusTags
+FLATTEN nonnull(
+  choice(econtains(StatusTags, "status/stub"), "Stub", null),
+  choice(econtains(StatusTags, "status/check/ai"), "AI review", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check/errors(/.*)?", tag) or !regexmatch("status/(check|gameupdate)(/.*)?", tag)), "Needs work", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/check(/.*)?", tag) and tag != "status/check/lint"), "Check", null),
+  choice(any(StatusTags, (tag) => regexmatch("status/gameupdate(/.*)?", tag)), "Updates pending", null),
+  choice(econtains(StatusTags, "status/check/lint"), "Lint", null),
+  "Complete"
+)[0] AS Status
+GROUP BY (default(dm_notes, "missing") + "|" + default(dm_owner, "missing") + "|" + Status) AS GroupKey
 SORT split(GroupKey, "\\|")[2] ASC, split(GroupKey, "\\|")[1] ASC, split(GroupKey, "\\|")[0] ASC
 
 ```

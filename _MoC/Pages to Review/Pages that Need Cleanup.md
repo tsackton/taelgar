@@ -21,6 +21,8 @@ SORT join(split(file.path, "/", 2), "/"), BacklinkCount DESC
 
 ## Tagged Metadata Cleanup
 
+These notes have metadata work still to do. To confirm a value already entered, see [[Pages That Need Review#Metadata awaiting confirmation|metadata awaiting confirmation]].
+
 ```dataview
 TABLE join(split(file.path, "/", 2), "/") as Folder, 
       length(file.inlinks) as Backlinks
