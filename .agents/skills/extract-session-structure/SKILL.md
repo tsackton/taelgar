@@ -1,28 +1,29 @@
 ---
 name: extract-session-structure
-description: Run the six structured transcript extractions through a shared sequential read and focused combat and interaction passes. Produce a session review and grouped time watches, or rebuild the review from current extractions.
+description: Extract time, locations, played weather, entities, interactions, segments and combat through a shared sequential read and focused passes. Build or refresh the structured review with weather proposals and grouped time watches.
 ---
 
 # Structured transcript extraction coordinator
 
-Use the installed component skills as the owners of inclusion rules, schemas, evidence, and verification:
+Use these instructions for each extraction’s inclusion rules, format, evidence, and verification. This coordinator owns played weather.
 
 - [Time](../extract-time-markers/SKILL.md)
 - [Location](../extract-location-markers/SKILL.md)
+- [Played weather](references/played-weather.md)
 - [Entities](../check-session-entities/SKILL.md)
 - [Interactions](../extract-entity-passages/SKILL.md)
 - [Classification](../classify-transcript-segments/SKILL.md)
 - [Combat](../extract-combat/SKILL.md)
 
-Read these skills and their required format references before extraction. Keep all six JSON files independently usable. Only human review can resolve conflicting evidence by changing the owning structured JSON. The agent may infer from compatible evidence, preserve an unresolved reading, and flag a conflict. Follow the same boundary when rebuilding a review. A full run ends with two derived products, `cleaned/<stem>-structured-data-review.md` and `cleaned/<stem>-time-watches.json`.
+Read the component skills and their required format references before extraction. Keep the seven JSON products independently usable. Only human review can resolve conflicting evidence by changing the owning structured JSON. The agent may infer from compatible evidence, preserve an unresolved reading, and flag a conflict. Follow the same boundary when rebuilding a review. A full run ends with two derived products, `cleaned/<stem>-structured-data-review.md` and `cleaned/<stem>-time-watches.json`.
 
-**Review only.** When asked to summarize existing structured data or refresh the review, go directly to [Build the session review](references/session-review.md). Use the current six extractions, including their retained evidence and interaction text; check relevant transcript passages only where needed. A complete transcript reread is not required. Report missing or stale inputs by component.
+**Review only.** When asked to summarize existing structured data or refresh the review, go directly to [Build the session review](references/session-review.md). Use existing extractions, including weather when available, retained evidence and interaction text; check relevant transcript passages only where needed. A complete transcript reread is not required. Report missing or stale inputs by component. An older bundle can receive a review without a weather backfill.
 
 ## Prepare once
 
 Use a registered numbered bundle and resolve the polished transcript through its session YAML. Parse its existing UID mappings once and retain exact original text for evidence and excerpt assembly. Bind all outputs to the same source revision. Inspect existing same-session outputs and durable human decisions, and earlier entity maps as required by the entity skill. Do not reread earlier transcripts as a default.
 
-For a comparison trial, use an explicitly separate output directory and fingerprint the existing outputs before starting. Do not rewrite source manifests to register experiments. Record experimental reading measurements separately from the six output schemas. Mechanical source parsing is not a semantic read.
+For a comparison trial, use an explicitly separate output directory and fingerprint the existing outputs before starting. Do not rewrite source manifests to register experiments. Record experimental reading measurements separately from the output schemas. Mechanical source parsing is not a semantic read.
 
 ## Shared sequential read
 
@@ -30,12 +31,13 @@ Read the complete transcript in source order, using manageable windows and respe
 
 - Draft sparse time markers for established anchors, elapsed gameplay, and shifts of narrated time. Apply the time skill’s inclusion rules in each window. Attach later confirmations and corrections to the affected marker, retaining their source UIDs. Leave other gameplay unassigned, including split-party actions whose timing the table leaves open. Record supported values and exact evidence during this read.
 - Draft location markers and dictionary entries at the narrated scale, retaining supported enclosing sites/regions, containment evidence, and verified vault identities as well as local rooms. Keep journeys together when appropriate; repeated descriptions or dictionary parents do not automatically create new markers.
+- Draft sparse [played-weather observations](references/played-weather.md) as you read, including stationary scenes. Keep date or range, place or route, conditions and exact UID-backed quotations together. Attach later corrections to that observation.
 - Extend the segment classification, carrying open segments across reading windows. Classification boundaries are not scenes and do not control which other facts may be extracted.
 - Record entity candidates, identity-bearing occurrences, meaningful exclusions, and provisional importance. Defer final identity matching and whole-session importance until the full read is complete.
 - When combat actions are already being read closely, retain an action draft with its citations. It remains provisional until the mandatory dedicated combat pass; drafting during the shared read does not satisfy that requirement.
 - Retain candidate complete interaction ranges and their focal entities, including pending exchanges continuing beyond the window. Representative entity occurrences alone are insufficient to recover these ranges later.
 
-Temporary working notes can carry unresolved references, open exchanges, split-party context, and evidence needing focused checking. They are working state, not a new maintained extraction format. Do not substitute a prose summary for source evidence. Do not skip combat, table talk, or session framing when extracting time, places, or entities.
+Temporary working notes can carry unresolved references, open exchanges, split-party context, and evidence needing focused checking. They are working state, not a new maintained extraction format. Do not substitute a prose summary for source evidence. Do not skip combat, table talk, or session framing when extracting time, places, weather, or entities.
 
 ## Complete the dependent work
 
@@ -51,7 +53,7 @@ The full combat-segment reread is required; other focused reads depend on the wo
 
 Run each component's structural and source checks. Check references across files only where their schemas define a dependency: entities to interactions, classification to combat, and optional time links in location. All must share the same session and source revision. Do a substantive check of uncertain decisions and boundaries; validation does not establish semantic completeness or human review.
 
-After verifying the six extractions, [build the session review](references/session-review.md). Deliver the review page and its watch data alongside the six source products. The page groups time evidence by working campaign date and inferred or stated watch, and shows the named settings of played locations. Use the time skill’s per-marker table when a detailed timing audit is requested.
+After verifying all seven extractions, [build the session review](references/session-review.md). Deliver the review page and its watch data alongside the source products. Weather entries are proposals until reviewed. Use the [Weather in Play handoff](references/weather-ledger.md) for an explicitly approved addition. The page groups time evidence by working campaign date and inferred or stated watch, and shows the named settings of played locations. Use the time skill’s per-marker table when a detailed timing audit is requested.
 
 Use the owning validators without changing installed code. If a validator hard-codes ordinary output locations, an isolated trial harness may bind its in-memory bundle to the explicit trial path while preserving every other check. Disclose that adaptation; do not write experimental files to ordinary locations just to satisfy it.
 
