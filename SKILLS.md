@@ -2,7 +2,7 @@
 
 Last reviewed: **2026-12-01**
 
-This guide covers the 38 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
+This guide covers the 39 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
 
 Describe the task in ordinary language, or name a skill explicitly with `$skill-name`. Include the relevant note, session, source, or folder and what you want done. The linked skill instructions define the actual workflow and approvals; this guide is a way to choose the right starting point.
 
@@ -84,6 +84,7 @@ The stages below are normally called by the session pipeline, except for the opt
 | [review-linked-notes](.agents/skills/review-linked-notes/SKILL.md) | Collects the context pages linked from selected notes or session recaps, presents the scope, and coordinates approved creation and linting. It reviews the surrounding pages rather than rewriting the source note. A named ready subset can proceed with approval while blocked pages remain pending. | “Review the people and places linked from this session.” |
 | [vault-brainstorming-cleanup](.agents/skills/vault-brainstorming-cleanup/SKILL.md) | Finds substantial noncanonical idea passages and proposes their extraction, organization, consolidation, or retirement in reviewed batches. It preserves uncertainty and does not adopt ideas as canon. | “Find overlapping brainstorming about this region and propose a cleanup.” |
 | [summarize-lore-changes](.agents/skills/summarize-lore-changes/SKILL.md) | Reviews vault history for meaningful lore and campaign-content changes, optionally by contributor. Quotes small changes, identifies substantial rewrites, and skips lint, metadata, and header maintenance unless it changes the lore. | “Summarize tsackton’s lore changes over the last four days.” |
+| [vault-catch-up](.agents/skills/vault-catch-up/SKILL.md) | Gives a Git-based briefing from a date, your last commit, or a named checkpoint. Leads with lore, calls out non-lint review flags, and briefly covers AI-designated notes and vault upkeep. You choose the emphasis on DM material. | “What’s happened since my last commit? Focus on the regular vault and give me a line on DM prep.” |
 
 ## Climate, weather, and habitats
 

@@ -29,7 +29,7 @@ The garrison is situated in the east end of town, nestled into the gates. The ga
 * (DR:: 1719-12-02): Arrives [[Dunfry]] after some confusion on the road
 * (DR:: 1720-12-26): On the eve of [[Pyravela]], the River Patrol and a squad from the Bridge Patrol depart [[Dunfry]] for [[Cleenseau]] on the authority of [[Claude Leclerc]]. [[Ancer Benthey]] and part of the Bridge Patrol stay in [[Dunfry]] to await formal orders and bring further messages to [[Cleenseau]] when the situation clarifies
 * (DR:: 1720-01-06): The garrison is ambushed on the [[South Watch Road]] by many zombies - at least 60. Approximately fifteen die in the combat, or from wounds shortly afterwards, and another ten are badly wounded and need healing and rest.
-* (DR:: January 10, 1720): A day's ride outside of Cleenseau, the [[Heroes of Cleenseau]] heal and mend the garrison, using magical healing to restore to health the wounded. The troops ride the next morning as if on parade.
+* (DR:: 1720-01-10): A day's ride outside of Cleenseau, the [[Heroes of Cleenseau]] heal and mend the garrison, using magical healing to restore to health the wounded. The troops ride the next morning as if on parade.
 
 %% Chronology conflict: the 1720-12-26 departure is placed before the January 1720 return in this list; 1719-12-26 is a candidate year correction. The ambush is dated January 6 here and in [[Cleenseau Timeline (Email)]], but January 7 in [[Cleenseau Campaign - Timeline]]. The healing is dated January 10 here, while that timeline places it on January 9. Confirm these dates before changing them. %%
 
