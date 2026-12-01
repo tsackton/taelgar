@@ -1,11 +1,3 @@
----
-tags: [status/check/ai]
-campaignInfo: []
-name: AC - Session 1
-calendarEvents:
-  - { once: { calendar: DR, start: 1688-05-16 } }
----
-
 ### Session 1
 *in Taelgar, May 16th - May 17th 1688 (on Earth, September 11th, 2022)*
 

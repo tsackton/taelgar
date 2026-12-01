@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [status/review, background, status/check/lint, status/check/ai]
+tags: [status/review, background, status/check/lint]
 typeOf: holiday
 calendarEvents:
   - { annual: { calendar: DR, start: YR-12-11 } }

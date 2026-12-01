@@ -2,7 +2,7 @@
 lintedAt: "2026-09-05T16:06:33-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/ai]
+tags: [place]
 typeOf: topographical feature
 typeOfAlias: mountain range
 name: Sentinel Range

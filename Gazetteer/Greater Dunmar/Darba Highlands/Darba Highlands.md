@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/map, status/check/lint, status/check/ai]
+tags: [place, status/cleanup/map, status/check/lint]
 typeOf: region
 typeOfAlias: null
 name: Darba Highlands

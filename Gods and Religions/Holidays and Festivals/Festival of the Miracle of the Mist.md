@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/mosnumena, status/check/ai]
+tags: [background, religion/mosnumena]
 typeOf: holiday
 calendarEvents:
   - { annual: { calendar: DR, start: YR-04-18 } }
