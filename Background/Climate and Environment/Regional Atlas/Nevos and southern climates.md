@@ -6,57 +6,65 @@ POV: modern
 ---
 # Nevos and southern climates
 
-A summer crossing from the [[Nevos Sea]] to the [[Garamjala Plateau]] can begin in flooded rice country, pass through wooded valleys and green pasture, and end at a desert wash still dry well into the rains. Farther south, tropical air can reach the [[Awakened Jungle]] from the sea below the plateau.
+A crossing during the monsoon from the [[Nevos Sea]] to the [[Garamjala Plateau]] can begin in flooded rice country, pass through wooded valleys and green pasture, and end at a desert wash still dry well into the rains. Farther south, tropical air can reach the [[Awakened Jungle]] from the sea below the plateau.
 
 ## The Dunmari year
 
-The monsoon usually reaches the southern Nayan plains around Nayahar first, then the Darba coast, then [[Tokra]] and the [[Songara Plains]] by way of the Yuvanti foothills and [[Copper Hills]]. At the peak, rain falls most days on the southern plains and the Darba coast. Breaks grow longer and storms patchier eastward. In deep Garamjala a few thunderstorms can be the whole rainy season.
+Across [[Dunmar]], the arrival of the rains ends the hottest part of the year. A traveler can leave a flooded plain near Nayahar and reach Tokra while the grass is still brown. The [[Nevos Sea]] supplies two branches of moist air, and the mountains give them different routes inland.
 
 ![[Nevos summer inflow.png]]
 
 *The summer airflow marked here climbs through the Darba gap. Farther south, sea air also crosses the Nayan plains directly to the western Yuvanti.*
 
-**The cool dry season.** Drier continental or northeasterly winds prevail across [[Dunmar]]. Western lowlands have warm afternoons and cool nights. Rivers recede, and fog can form in damp hollows.
+**Cool dry season.** Continental and northeasterly winds prevail. In the western lowlands, afternoons are warm and nights cool. Rivers fall from their monsoon floods, and fog can form in damp hollows.
 
-**Dunmari summer.** Roughly April through June in the [[Dunmari Festivals|festival calendar]], clear skies and dusty roads accompany the fiercest premonsoon heat. Humidity can build along the coast while the interior is still dry.
+**Premonsoon heat (Dunmari summer).** Roughly April through June in the [[Dunmari Festivals|festival calendar]], clear skies bring the fiercest daytime heat. Roads grow dusty. Humidity can build along the coast while the interior is still dry.
 
-**The summer rains.** A trough over the northern Nevos draws west and southwest air into [[Dunmar]]. One branch crosses the [[Nayan Floodplains]] to the western [[Yuvanti Mountains|Yuvanti]]. The other enters between the Yuvanti and [[Chataan Mountains|Chataans]]. It climbs across the [[Darba Highlands]] toward the Rudhan Heights and loses moisture as rain before reaching [[Hara Basin|Hara]]. This cycle and the [[Green Sea climates|Green Sea summer inflow]] have separate timing.
+**Monsoon.** As a trough develops over the northern Nevos, winds from the west and southwest carry moisture across the [[Nayan Floodplains]] to the western [[Yuvanti Mountains|Yuvanti]]. Farther north a second branch enters the gap between the Yuvanti and [[Chataan Mountains|Chataans]], climbs the [[Darba Highlands]] toward the Rudhan Heights and sheds rain before reaching [[Hara Basin|Hara]]. The usual order of arrival is **Nayahar first, Darba second, Tokra third**. From the western foothills and [[Copper Hills]], the rains reach Tokra and the [[Songara Plains]]. Communities celebrate the [[Day of Renewal]] the day after their first monsoon rain.
 
-Rains commonly begin in June or July. Communities observe the [[Day of Renewal]] after their first monsoon rain. Coastal rain generally falls within June–September. Around Nayahar the dependable rain tends to last longer than in Darba. Interior storms can still occur in October.
+The rains commonly begin in June or July. At their peak, soaking rain falls most days around Nayahar and Darba. Nayahar’s dependable rains also last longer into the year than Darba’s. Inland, breaks grow longer toward the east. In deep Garamjala an entire season may bring only a few thunderstorms, or none. The [[Green Sea climates|Green Sea summer inflow]] has its own timing.
 
-**Autumn.** Dry days become more frequent as the trough weakens. Nights cool, and water stored in rivers and soils can sustain growth and harvests into November, as on the plains in [[Session 69 (DuFr)|DR 1748]].
+**Withdrawal (autumn).** As the trough weakens, dry days become more frequent and nights cool. Most coastal monsoon rain falls between June and September, though inland storms can still occur in October. Water stored in soils and rivers after the rains can support growth and harvests into November. The plains in [[Session 69 (DuFr)|DR 1748]] provide one example.
 
 ### An active Nevos monsoon
 
 Along the coast, showers alternate with sunshine or build into several cloudy days. Afternoon heat eases, nights stay humid, and rivers spread over low ground. A strong spell can soak Hara's grasslands for several days. When the trough shifts, the basin can return to sunny heat and drying roads while showers continue closer to the sea.
 
-In [[The Dunmari Monsoon|DR 1748]], weeks of rain in the southwest preceded Tokra's [[Session 41 (DuFr)|July 9 onset]], slightly late for the town. The [[Climate Maps#Weather episodes|active monsoon chart]] shows a wet spell in Dunmar while Chardon stays under the summer ridge.
+**In play.** In [[The Dunmari Monsoon|DR 1748]], weeks of rain in the southwest preceded Tokra's [[Session 41 (DuFr)|July 9 onset]], slightly late for the town. The [[Climate Maps#Weather episodes|active monsoon chart]] illustrates how Dunmar can be wet while Chardon stays under the summer ridge.
 
 ## Darba to Karawa
 
-**Darba and the western highlands.** The rocky coast near [[Darba]] and the lower [[Rudhan]] valley have warm summers and mild, noticeably cooler winters, like the subtropical Australian coast. Wet-season recharge can sustain year-round rivers and seasonally dry forest through groundwater and shaded soils. The coastal Chataan foothills also get occasional winter rain. Farther inland toward the Rudhan Heights and Copper Hills, rocky slopes dry faster and storms can send torrents through dry crossings.
+**Darba and the western highlands.** The rocky coast near [[Darba]] and the lower [[Rudhan]] valley have mild winters, noticeably cooler than summer. The subtropical Australian coast offers a temperature comparison. In the cool dry season the small coastal rivers still flow, and the Chataan foothills occasionally receive winter rain. During the monsoon the rivers rise and exposed slopes take soaking rains. Groundwater replenished in the wet months and moisture retained in shaded soils can sustain the rivers and seasonally dry forest. Farther inland toward the Rudhan Heights and Copper Hills, a storm can send torrents through a dry crossing while the rocky slopes soon dry again.
 
-**Hara and the northern grazing country.** Tokra sits low on the Hara floor, below the Copper Hills, Chataans, [[Myraeni Gap]], [[Sentinel Range|Sentinels]], Garamjala Plateau and Yuvanti. The basin is endorheic. Rivers drain to the low interior with no surface outlet to the sea. Eastbound, the monsoon weakens across the plain before the substantial climb onto Garamjala.
+**Hara and the northern grazing country.** [[Tokra]] lies on the low, warm floor of the Hara Basin. Higher terrain surrounds it on every side, including the Copper Hills, Chataans, [[Myraeni Gap]], [[Sentinel Range|Sentinels]], Garamjala Plateau and Yuvanti. The basin is endorheic. Water drains toward the low interior; the Hara runs from the north to the south and is the primary river of the basin. East of Tokra the monsoon weakens across the plain before the substantial climb onto the plateau.
 
-The hot basins of the southwestern United States suggest the daily temperature swing at Tokra and Karawa. A winter afternoon can be warm in the sun after a sharp dawn in a hollow. Air passing around the northern Yuvanti gives Songara and [[Samtal]] more dependable grazing rain than settlements farther south or east. Samtal also draws on mountain-fed streams.
+In the **cool dry season**, a sharp dawn in a hollow can give way to a warm afternoon at Tokra or Karawa, a day–night swing familiar in the dry basins of the southwestern United States. In the **premonsoon heat**, the open grass around Tokra stays brown. **Monsoon** downpours turn it green, with sunny breaks even during the rains. Air passing around the northern Yuvanti gives Songara and [[Samtal]] more dependable grazing rain than country farther south or east. Mountain-fed streams also water the Samtal.
 
 %% [[The Dunmari Monsoon]] describes dry grasslands at Tokra. The earlier account placed arid scrub and semi-desert toward Tokra on the route from Darba. The adopted regional description in K03 of [[Climate and Weather Constraints]] leaves the extent of scrub among the surrounding grasslands open. %%
 
-**Karawa and the Yuvanti rain shadow.** The rains usually reach the northern peaks, [[Raven's Hold]], [[Karawa]] and [[Gomat]] later, then [[Askandi]] and deep Garamjala. One storm near Karawa may fill a canyon while the next wash stays dry. [[Nashtkar]] and northwestern Garamjala catch more storms than the deep desert. The plateau can be cooler than Hara and stays much drier.
+**Karawa and the Yuvanti rain shadow.** In the cool dry season the [[Sukal]] can shrink to a trickle on the [[Sukal Plains]] south of Tokra. During the monsoon, the northern peaks, [[Raven's Hold]], [[Karawa]] and [[Gomat]] usually receive their first rains later than Tokra. A storm can fill one canyon near Karawa and leave the next wash dry. [[Nashtkar]] and northwestern Garamjala catch more storms than the deep plateau, where rain may arrive very late or not at all. The higher plateau can be moderately cooler than the Hara floor and stays much drier.
 
-South of Tokra, the [[Sukal Plains]] sit directly behind the Yuvanti. In winter the [[Sukal]] can shrink to a trickle. At Askandi the [[Hara]] can flood before local rain arrives. Farther east, the [[Istaros]] sustains irrigation and riparian growth in arid [[Xurkhaz]].
+At [[Askandi]], the first flood of the [[Hara]] can arrive from the wetter plains before any local rain. Farther east, water carried by the [[Istaros]] sustains irrigation and riparian growth in arid [[Xurkhaz]].
 
 ## Illoria and the Nevos approaches
 
-[[Illoria]] has warm subtropical shores and cooler upland interiors. West- and southwest-facing slopes catch the active summer inflow. When the monsoon withdraws, a sheltered lee shore has the best prospect of several dry weeks. Northeasterly air crossing a long stretch of open sea can bring repeated winter showers to the opposite exposure. The strength of that shift depends on island relief and the length of the sea crossing. The islands' detailed rainfall calendar and Nevos currents remain open.
+[[Illoria]] has warm subtropical shores and cooler upland interiors. As the winds turn, different slopes face the incoming air. How strongly the shores differ depends on island relief and the distance the air has traveled over water. The islands' detailed rainfall calendar and the Nevos currents remain open.
 
-Active summer winds can oppose westward sailing, as they did in [[Session 47 (DuFr)|August DR 1748]] on the Darba–Illoria leg of a voyage that continued to Chardon. Farther north, squalls can reach the approaches to southern [[Emerald Bay]] during a monsoon pulse. The winds grow variable near the summer ridge, with lighter or more easterly intervals toward [[Western coast and Sentinel climates#Apporia, Chardon and the Coastlands|Apporia and Chardon]].
+**Cool season.** Northeasterly air that crosses a long stretch of open sea can bring repeated showers to the slopes it meets.
+
+**Monsoon.** West- and southwest-facing slopes catch the active summer inflow. Strong winds can oppose westward sailing. Squalls sometimes reach the approaches to southern [[Emerald Bay]], while winds near the summer ridge are more variable, with lighter or more easterly intervals toward [[Western coast and Sentinel climates#Apporia, Chardon and the Coastlands|Apporia and Chardon]].
+
+**Withdrawal.** Once the monsoon weakens, a shore sheltered from the incoming winds has the best prospect of several dry weeks.
+
+**In play.** On the voyage from Darba to Chardon, the party sailed west toward Illoria against the summer winds in [[Session 47 (DuFr)|August DR 1748]].
 
 ## Chataans and the Nayan forest margin
 
-The [[Chataan Mountains|Chataans]] divide districts with opposite rainy seasons. Nevos-facing slopes get summer rain that feeds seasonal waterfalls. Across the ridges, sheltered [[Alta Tonaro]] gets most of its useful rain from western winter disturbances, with rare summer thunderstorms. Southeastern Spain's semiarid foothills are a comparison for the dry canyons, sparse grasses and juniper. High Chataan and Yuvanti ridges can receive snow. How long it ordinarily lingers remains open.
+**The Chataans.** Opposite sides of the [[Chataan Mountains|range]] get most of their rain in different seasons. In winter, disturbances from the west water the dry foothills around [[Alta Tonaro]]. Southeastern Spain's semiarid foothills give a picture of its dry canyons, sparse grass and juniper. When the monsoon arrives, seasonal waterfalls run on Nevos-facing slopes while Alta Tonaro gets only rare thunderstorms. Snow can fall on high Chataan and Yuvanti ridges. How long it usually lasts remains open.
 
-On the [[Nayan Floodplains]], the southern rains flood the [[Nayan]] and [[Shrev]], nourish rice fields, and green savanna and seasonal woodland above flood level. The hot wet season and gentler dry winter resemble South Africa's lowveld. Closer to and south of the Shrev, winter cooling weakens and more persistent moisture sustains tropical hardwoods. The tropical rain belt moves north in northern summer and back south in winter. Coastal showers between its passages and water stored in the ground can help sustain forest through drier intervals. The width of the savanna-to-forest transition and the relative importance of those sources remain open.
+**The Nayan and Shrev.** The [[Nayan Floodplains]] have a milder dry winter and a hot wet season, much like South Africa's lowveld. As the tropical rain belt moves north and the monsoon sets in, the [[Nayan]] and [[Shrev]] rise over the low ground and water the rice fields. Rain also greens the savanna and sustains seasonal subtropical woods on ground above flood level around Nayahar.
+
+As the rain belt retreats south, winter cooling is weaker near and south of the Shrev. Tropical hardwoods grow where moisture lasts through the drier intervals. Coastal showers and water stored in the ground can both help. The balance between them, and the width of the transition from savanna to forest, remain open.
 
 ## Lower Istaros and the Drankor jungle coast
 
@@ -64,17 +72,25 @@ On the [[Nayan Floodplains]], the southern rains flood the [[Nayan]] and [[Shrev
 
 *Summer moisture reaches the southern coast from the tropical sea below the plateau. Mountains and distance shelter Garamjala from the Nevos, and the Great Desert has a separate heat low.*
 
-Below the waterfalls of the lower [[Istaros]], the country becomes lush toward [[Drankor]] and the [[Awakened Jungle]]. Tropical heat and humid air persist through the year. Rio de Janeiro offers a temperature comparison. On May 23, DR 1749, [[Session 115 (DuFr)|the party encountered still, humid heat followed by heavy rain]]. Ocean breezes and tropical convergence can supply showers, especially where coastal slopes lift the air. A shallow layer of moist air can water the slopes and forest while the plateau rim above stays dry. Mangroves occupy suitable tidal ground. The wettest months and the reach of frequent rain inland are still open.
+Below the waterfalls of the lower [[Istaros]], the country becomes lush toward [[Drankor]] and the [[Awakened Jungle]]. Heat and humidity persist year-round. Rio de Janeiro offers a comparison for temperatures. Ocean breezes and converging tropical air can feed showers where coastal slopes lift the air. A shallow layer of moist air can water the forest while the plateau rim above stays dry. Mangroves occupy suitable tidal ground. The wettest months and the reach of frequent rain inland remain open.
+
+**In play.** On May 23, DR 1749, [[Session 115 (DuFr)|the party encountered still, humid heat followed by heavy rain]].
 
 %% [[Garamjala Desert]] describes a sharper southern transition and a historical Hara–Istaros connection. [[Istaros]] leaves the modern lower connection uncertain. K30 in [[Climate and Weather Constraints]] retains the jungle coast while leaving the forest transition, modern river course and historical swamps unresolved. %%
 
 ## Orekatu and the Far South
 
-Far to the east, [[Orekatu]] has tropical warmth and dependable year-round rain in the inhabited jungle lowlands. Clear intervals can dry the surface of a trail while poorly drained ground remains swampy. Easterly trades favor hills and shores facing a long crossing of open water, and the shifting rain belt can redistribute the heaviest wet spells. The timing and length of locally drier intervals remain open. Other lands of the [[Far South]] are only broadly described. Apply the rain belt, latitude and maritime exposure to the geography that is known.
+In [[Orekatu]]'s inhabited jungle lowlands, warmth and dependable rain persist year-round. A clear interval can dry the surface of a trail while poorly drained hollows stay swampy. Easterly trades favor hills and shores facing a long stretch of open water. As the tropical rain belt shifts, the heaviest spells can move from one district to another. The timing and length of locally drier intervals remain open.
+
+Elsewhere in the [[Far South]], use latitude, the seasonal movement of the rain belt and the site's exposure to the sea. The regional descriptions are sparse.
 
 ## Great Desert interior
 
-Inland from the [[Green Sea climates#Cymea and the Medju margin|Medju margin]], the separate [[Great Desert]] resembles the hot interiors of North Africa and Egypt. Strong northern summer heating draws air into a low near the ground and reinforces easterlies along its northern flank over the southern Green Sea. Dry, stable air above the heat low limits deep rain clouds. Moist air can produce rain on exposed coastal mountains and an occasional storm can reach the margins while the broad interior remains arid. As heating weakens in winter, clear inland nights cool and the seasonal heat low slackens.
+Inland from the [[Green Sea climates#Cymea and the Medju margin|Medju margin]], the [[Great Desert]] is persistently arid, like the hot interiors of North Africa. Exposed coastal mountains can receive rain and occasional storms reach the margins.
+
+**Northern winter.** As heating weakens, inland nights turn cooler under clear skies and the heat low slackens.
+
+**Northern summer.** Strong heating draws air into a low near the ground. Easterlies strengthen along its northern flank over the southern Green Sea. Dry, stable air above the low limits deep rain clouds over the desert interior.
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern seasonal conditions.

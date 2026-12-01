@@ -2,10 +2,6 @@
 tags: [ai/brainstorming]
 ---
 
----
-headerVersion: 2023.11.25
-tags: [status/check/ai]
----
 ###### ChatGPT said:
 
 This is a fantastic, eerie setup with a lot of intrigue and atmospheric tension! Peydon seems like it has really descended into a strange, fearful existence under the influence of the hag.

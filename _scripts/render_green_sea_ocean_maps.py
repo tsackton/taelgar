@@ -84,7 +84,7 @@ def basin():
         t(vp,x,y,v,size,c,anchor,2.7)
     for x,y,v in [(835,365,'Sembara'),(910,295,'Vostok'),(1030,312,'Skaerhem'),(1260,330,'Ursk'),(950,540,'Cymea'),(1340,560,'Irrla'),(1510,865,'Medju'),(1820,570,'Eastern Isles'),(1820,615,'Outer Ocean')]:label(x,y,v)
     label(830,420,'Tollen',11,anchor='start');label(837,513,'Western Gulf',10)
-    label(1280,754,'Maritime Trade',11);label(1280,770,'Peninsula',11)
+    label(1280,754,'Cape Odrava',11)
     label(1510,305,'Cold northern inflow',15,'cold')
     label(1210,397,'Coastal branch',11,'cold')
     label(1450,490,'Shared offshore return',15,'water')

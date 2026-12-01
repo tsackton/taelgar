@@ -8,35 +8,51 @@ POV: modern
 
 The [[Green Sea]] joins cold northern forests, warm Cymean coasts, the dry Medju margin and the ocean-facing Eastern Isles. Sea air reaches inland through low gaps around the Western Gulf. The country dries and rises toward Aurbez. To the north, open headlands can stay cool and foggy while grain valleys inland have sunshine.
 
-> [!image|hero]
-> ![[Continental summer circulation.png]]
-> *On the east side of the map, follow summer maritime air into Sembara and the separate streams of wind along the northern sea, west of Irrla and near Medju.*
+| Winter winds | Summer winds |
+| --- | --- |
+| ![[taelgar-green-sea-winter-v3.png]] | ![[taelgar-green-sea-summer-v3.png]] |
 
-## Winds through the year
+[[taelgar-green-sea-spring-v3.png|Spring wind map]] · [[taelgar-green-sea-autumn-v3.png|Autumn wind map]]
 
-In summer, air flows north offshore west of Irrla. A separate branch brings moist air from the northeast through the Western Gulf into Sembara. Winds from the east and northeast also prevail on the northern sea in July and August. For how the winds change in other seasons and what they mean for a voyage, see [[Green Sea currents and sailing seasons#Winds through the year]].
+For the spring and autumn transitions, and how the prevailing winds change across the northern sea, Irrla and Medju, see [[Green Sea currents and sailing seasons#Winds through the year|Winds through the year]].
 
 ## Western Gulf and Sembaran riverlands
 
-The [[Western Gulf]] softens coastal temperatures. Inland [[Sembara]] has summer warmth like the French lowlands and New England's alternation of winter frost and thaw. In **spring**, milder sea air brings mist and steady rain over still-cold ground. Rain and snowmelt raise the [[Enst]]. **Summer** is humid, with showers and thunderstorms between drying spells and a later rise on the Enst. Exposed foothills get more rain than sheltered valleys. In **autumn**, frost reaches the interior while the gulf still warms the shore. Some **winter** storms draw sea air over cold ground, leaving snow or sleet inland while rain falls near the water. Thaws soften low roads, and snow lasts farther north and in the western highlands.
+Inland [[Sembara]] has four distinct seasons. Spring and summer are generally wetter. The [[Western Gulf]] moderates the coast, while frost comes earlier and snow lasts longer inland.
 
-[[Tyrwingha]] has milder wet winters and moist summers. Its lowlands support wheat and vines and its exposed Mostreve slopes more woodland. [[Tollen]] resembles London with warmer summers and sharper winter cold spells. Snow often melts between storms. The large tidal lower [[Volta]] usually stays open, and its low southern banks and tributary mouths can flood at high tide. See [[Hydrology of Tollen]].
+**Winter.** Frost alternates with thaws. A storm drawing air off the gulf can bring rain near the shore and sleet or snow farther inland. Thaws soften low roads. Snow lingers longest in the north and the western highlands.
+
+**Spring.** Mild sea air brings mist and steady rain over ground that is still cold. Rain and melting snow raise the [[Enst]].
+
+**Summer.** Days are warm and humid. Showers and thunderstorms alternate with spells long enough for fields to dry. Exposed foothills catch more rain than sheltered valleys. The Enst rises again later in the summer.
+
+**Autumn.** The first frosts reach inland farms while the gulf still keeps the shore mild.
+
+**Tyrwingha.** Winters are comparatively mild and wet, and summers are moist. Wheat and vines grow in the lowlands of [[Tyrwingha]], with more woodland on the exposed Mostreve slopes.
+
+**Tollen and the lower Volta.** High tides can flood the low southern banks and tributary mouths of the [[Volta]]. At [[Tollen]], winter is usually mild, though cold spells can be sharper than in London. Snow often melts between storms, and the tidal river usually stays open. Summers are warmer than London's. See [[Hydrology of Tollen]].
 
 ## Mostreve to Aurbez and the upper Istaros
 
 ### Mostreve and Addermarch
 
-The [[Mostreve Hills]] and [[Addermarch]] resemble the mid-Atlantic Appalachians. The Tyrwinghan side is wetter and more wooded. Lower Addermarch valleys have hot, humid summers and little lasting snow. The higher roads stay snowy or muddy into the thaw. The sheltered southwestern slopes get less rain.
+The Tyrwinghan side of the [[Mostreve Hills]] is wetter and more wooded. In [[Addermarch]], the sheltered southwestern slopes receive less rain. Winter snow seldom lasts in the lower valleys, while the higher roads stay snowy and then muddy through the thaw. Summer in the low valleys is hot and humid, much like summer in the mid-Atlantic Appalachians.
 
 ### Maseau, Andonne and Aurbez
 
-Beyond the Mostreve and [[Salt Hills]], the [[Duchy of Maseau|Maseau]] and [[March of Andonne|Andonne]] lowlands get spring rains followed by hot, dry summer spells, longest where hills shelter the country from sea air. Easterlies carry Plaguelands ash into the scrubgrass and grazing country of Andonne. Occasional thunderstorms can bring hail and flash floods.
+Beyond the Mostreve and [[Salt Hills]], sea air reaches the lowlands of the [[Duchy of Maseau|Maseau]] and [[March of Andonne]] more readily than valleys sheltered by hills. The [[Aurbez Plateau]] has cooler nights. The Colorado Front Range offers a comparison for the plateau's dry spells punctuated by severe storms.
 
-The [[Aurbez Plateau]] has cooler nights, dry spells and occasional severe storms like the Colorado Front Range. Spring rain and Sentinel snowmelt feed streams, farms and the [[Aursen Marshes|upper Aursen marshes]]. The [[Masance]] can flood across the low plain. Rivers shrink in autumn before snow closes the high Sentinel passes. Plateau winters are cold and generally dry, with occasional snowstorms that blanket the ground for days. In a particularly cold winter the slow upper [[Aursen]] can freeze. The swift [[Douren]] stays open even then.
+**Winter.** The plateau is cold and generally dry. An occasional snowstorm blankets the ground for days. In a particularly cold winter the slow upper [[Aursen]] can freeze. The swift [[Douren]] stays open even then.
+
+**Spring.** Rain waters the lowland grazing country. On the plateau, spring rain and Sentinel snowmelt feed farms, streams and the [[Aursen Marshes|upper Aursen marshes]]. The [[Masance]] can flood across the low plain.
+
+**Summer.** The lowlands have hot, dry spells, longest in the sheltered valleys. Easterlies can carry Plaguelands ash across the scrub and grazing land of Andonne. Occasional thunderstorms bring hail or flash floods.
+
+**Autumn.** Rivers shrink before snow closes the high Sentinel passes.
 
 ### Istaros lowlands and the dry interior
 
-Around [[Lake Aeulian]] and the upper [[Istaros]], winters are relatively mild and the long warm season brings warm to hot summers. Southern France and the southeastern United States offer temperature parallels. Seasonal rain reaches these lowlands, but the wettest months and the reach of summer air from the Western Gulf and the Nevos remain open. Historical [[Isingue]]'s exceptional fertility and the later [[Plaguelands]] desolation belong to their own periods.
+Around [[Lake Aeulian]] and the upper [[Istaros]], winters are relatively mild and the growing season is long. Summers are warm to hot. Southern France and the southeastern United States offer comparisons for temperature. Rain reaches these lowlands seasonally, but the wettest months and the inland reach of summer air from the Western Gulf and the Nevos remain open. [[Isingue]] was exceptionally fertile before the [[Plaguelands]] formed.
 
 Follow the river south past the [[Kezhur]] and the valley narrows into rocky gorges. Farther on, the middle Istaros crosses arid country in [[Xurkhaz]]. Water from upstream sustains fields and grazing near the [[Kulthul]] confluence even when the ground between rivers is dry. For an unnamed site, first locate it on the floodplain, on higher ground, or out toward the desert. A flowing river is evidence of water available along its banks, even where local rain is scarce.
 
@@ -44,31 +60,66 @@ Follow the river south past the [[Kezhur]] and the valley narrows into rocky gor
 
 ### Coastal Vostok and Skaerhem
 
-Coastal [[Vostok]] and [[Skaerhem]] resemble northern Atlantic and Scandinavian shores, with cool summers, late spring warming and stormy autumns. Mild air over cold water can fog a bank or channel while a sheltered valley clears. Exposed headlands get more wind and spray. Winter cold outbreaks alternate with thaws, rain and wet snow. [[Pyhlla]] often has snow cover and its rivers regularly freeze. Winter snowfall is modest on [[Vetta]]. Skaer waters generally stay open, with occasional drift ice or ice in sheltered shallows.
+Exposed headlands in coastal [[Vostok]] and [[Skaerhem]] take more wind and spray than sheltered valleys. Like northern Atlantic and Scandinavian shores, they warm slowly in spring and stay cool in summer.
+
+**Winter.** Cold outbreaks alternate with thaws, rain and wet snow. [[Pyhlla]] often has snow cover and its rivers regularly freeze. On [[Vetta]], winter snowfall is modest. Skaer waters generally stay open, though drift ice or ice in sheltered shallows is possible.
+
+**Spring and summer.** Mild air moving over still-cold water can fog a bank or channel while a sheltered valley clears.
+
+**Autumn.** Storms return to the headlands and sea crossings.
 
 ### Ursk, the grain valleys and northern forest
 
-[[Ursk]] has long, cold winters, with snow possible from October into May. Some sea ice reaches parts of the coast, mostly as scattered drift or a fringe in sheltered water. Harbors generally stay open, while substantial ice can form inland on rivers including the [[Ket]]. In spring the open valleys thaw before shaded woods and uplands. Meltwater and moving river ice can hinder travel while the harbors are already usable.
+The coast of [[Ursk]] and the grain valleys around [[Yamgov]] and the [[Dalinka]] can have quite different weather on the same day. Farther north the growing season shortens across the [[Great Northern Forest]] and [[Ket]] country, where boreal woodland gives way to tundra and eventually polar country.
 
-Around [[Yamgov]] and the [[Dalinka]], warmth, long days and summer rain support hardy grain. An easterly can leave the shore under low cloud while inland fields are sunny. St. Petersburg and Moscow give a sense of the warm-summer continental climate (Dfb). The coldest monthly mean is at or below freezing, and at least four months average above 10°C (50°F). Autumn frosts come early inland. Snowmelt, summer rain and slow drying sustain boreal woodland and wetlands in the [[Great Northern Forest]] and Ket country. Toward the [[Far North]], summers shorten and the forest grades into tundra and then polar country.
+**Winter.** The cold season is long and snowy. Snow can fall from October into May. Scattered drift ice or a fringe of ice reaches sheltered stretches of the coast. Harbors generally retain open water even when substantial ice has formed inland on the Ket.
+
+**Spring.** Open valleys thaw before shaded woods and uplands. Meltwater and moving river ice can hinder inland travel while the harbors are already usable.
+
+**Summer.** The season is short, but warmth, long days and summer rain ripen hardy grain in the valleys. An easterly can leave the shore under low cloud while the inland fields are sunny. In the northern forest, snowmelt, summer rain and slow drying sustain woods and wetlands.
+
+**Autumn.** Frost returns early inland.
+
+**Temperature comparison.** For the grain valleys, St. Petersburg and Moscow are useful comparisons. In this warm-summer continental range (Dfb), the coldest monthly mean is at or below freezing and at least four months average above 10°C (50°F).
 
 ## Svinjo and Yengorza highlands
 
-The [[Svinjo Mountains]] rise above wooded Vostok and include the high country around [[Isenborg]]. The [[Yengorza Mountains]] are farther east, north of Ursk. Follow the incoming storm to find the face that gets the most snow. In March DR 1749, a [[Session 91 (DuFr)|clear approach to the Svinjo gave way to a natural whiteout, then cleared again the next day]]. Lower valleys thaw first, leaving lee drifts, shaded snowbeds and overhanging cornices. Spring warming or fresh windblown snow can make avalanche slopes dangerous after lower roads clear. Glaciers persist through the short summer in both ranges. Fresh autumn snow reaches high saddles first. For interior Vostok west of the Svinjo see [[Western coast and Sentinel climates#Sentinel highlands and the eastern interior]].
+The [[Svinjo Mountains]] rise above wooded Vostok and include the high country around [[Isenborg]]. The [[Yengorza Mountains]] lie farther east, north of Ursk. In both ranges, the slopes facing an incoming storm take the most snow. For interior Vostok west of the Svinjo, see [[Western coast and Sentinel climates#Sentinel highlands and the eastern interior]].
+
+**Winter and spring.** A mountain approach can close in a whiteout. In the thaw, lower valleys clear first while lee drifts, shaded snowbeds and overhanging cornices persist. Spring warming or fresh windblown snow can leave an avalanche slope dangerous after the lower road clears.
+
+**Summer and autumn.** Glaciers persist through the short summer. Fresh autumn snow reaches high saddles first.
+
+**In play.** In March DR 1749, a [[Session 91 (DuFr)|clear approach to the Svinjo gave way to a natural whiteout]]. The route cleared again the next day.
 
 ## Cymea and the Medju margin
 
-The [[Cymean Peninsula]] has mild winters and warm to hot summers like coastal Italy. Passing winter disturbances bring rain to the lowlands and colder weather to the [[Plataca Hills]] and [[Mistfold Mountains]]. In spring and summer, moist sea air brings cloud and rain to exposed slopes while sheltered valleys stay brighter and drier. On west-facing Cymean shores, [[Green Sea currents and sailing seasons#The Western Gulf|cold water rising from below]] can bring fog or cooler afternoons. In autumn the sea keeps the shore mild as inland slopes cool.
+Temperatures on the [[Cymean Peninsula]] resemble those of coastal Italy. Sea-facing slopes catch more rain than sheltered inland valleys. Around [[Medju]], the coastal lowlands give way inland to dry steppe and desert, much as they do along the North African margin.
 
-Toward [[Medju]], the lowlands grade into dry steppe and desert, comparable to North Africa and Egypt. Summer easterlies can water a sea-facing mountain while dry air above the [[Great Desert]] keeps the interior arid. Settled winter spells still allow occasional coastal rain.
+**Winter.** On Cymea, winters are mild. Passing disturbances bring rain to the lowlands and colder weather to the [[Plataca Hills]] and [[Mistfold Mountains]]. Along the Medju coast, settled weather can give way to occasional rain.
+
+**Spring and summer.** Moist sea air brings cloud and rain to exposed Cymean slopes. Sheltered valleys stay brighter and drier. Cymean summers are warm to hot, although [[Green Sea currents and sailing seasons#The Western Gulf|cold water rising off the western shore]] can bring fog and cooler afternoons. Near Medju, summer easterlies can water a sea-facing mountain while dry air above the [[Great Desert]] keeps the interior arid.
+
+**Autumn.** The sea keeps the Cymean shore mild as inland slopes cool.
+
+## Cape Odrava and the Zingra
+
+**The gulf west of Cape Odrava.** The Passage Islands lie just north of the Pearl Coast. In spring, ships sailing from either to Talshan meet winds from the south or southeast. By summer, winds from the south prevail across the gulf. The warm southern current bends north in open water east of the islands, well offshore of the Pearl Coast ports.
+
+**Talshan and the cape.** Talshan stands at the tip of the peninsula, where the sea tempers both summer heat and winter cold. In winter, winds can fall light under the southern ridge while the current still runs west between the cape and southern [[Irrla]]. In summer, a ship rounding the headland from the Pearl Coast toward Irrla can leave a southerly behind and meet a strong east wind. Winds grow changeable in late summer. By autumn, westerlies and northwesterlies favor the passage east from Talshan.
+
+**From the Zingra to the dry coast.** In the Zingra, winding channels lead through mangroves to lizardfolk villages, with fish weirs among the reeds. Farther east toward Medju, the shore borders dry country. The timing and amount of rainfall along this coast remain open. So does the relative contribution of local rain and upstream rivers to water levels in the Zingra.
 
 ## Irrla and the Eastern Isles
 
-[[Irrla]] and the distant southern peninsulas have ocean-moderated shores and cooler uplands. Windward slopes receive more rain than sheltered valleys. The northern [[Eastern Isles]] get cool springs and stormier autumns and winters. The southern islands stay warmer later in the year. Winds in the inner passages shift with passing lows and ridges.
+[[Irrla]] and the distant southern peninsulas have ocean-moderated shores and cooler uplands. Windward slopes receive more rain than sheltered valleys. In the inner island passages, winds shift as lows and ridges pass.
+
+The northern [[Eastern Isles]] have stormy winters and cool springs. In autumn storms become more frequent again in the north while warmth lingers in the southern islands.
 
 A recurring magical storm zone lies on the [[Outer Ocean]] side of the Eastern Isles. Allow for exceptional storms there and use ordinary sea winds between them. How far inland or into the inner passages the zone reaches, and the timing and intensity of its storms, remain open.
 
 %% Sources and standing:
+- [[Green Sea Campaign Intro#A Tour of the Green Sea]] locates Talshan and describes the Zingra channels. [[The Trading Year in Talshan#The coast and the crossings]] gives the working seasonal winds around the cape and the path of the warm current.
 - [[Aurbez and the Andonne]] describes the upper Aursen and Douren ice. [[Western Cymea]] and [[Trading in the Green Sea]] supply local maritime context.
 - [[Climate and Weather Constraints#Retcons, exclusions and source authority]] excludes the Gazetteer's Irrla climate and ecology from the physical model's constraints. Older accounts also differ on the island's seasons.
 - [[Svinjo Mountains]], [[Radomir]] and [[Session 92 (DuFr)]] give highland and glacier evidence.

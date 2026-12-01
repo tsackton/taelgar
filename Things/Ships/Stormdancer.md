@@ -2,7 +2,7 @@
 lintedAt: "2026-10-19T00:07:38-04:00"
 lintVersion: "3.5"
 displayDefaults: {wOrigin: "Home area: <origin>", prep: "on", wHome: ""}
-tags: [object, status/cleanup/whereabouts, status/check/lint]
+tags: [object, status/cleanup/metadata, status/check/lint]
 typeOf: vehicle
 typeOfAlias: boat
 ancestry: halfling

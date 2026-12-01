@@ -64,6 +64,7 @@ These figures show the underlying drawings, including seasonal views and ocean d
 - Summer winds · [[taelgar-green-sea-summer-v3.png|Map]] · [[taelgar-green-sea-summer-v3.svg|Editable SVG]]
 - Autumn winds · [[taelgar-green-sea-autumn-v3.png|Map]] · [[taelgar-green-sea-autumn-v3.svg|Editable SVG]]
 - Ocean currents · [[taelgar-green-sea-currents-v4.png|Map]] · [[taelgar-green-sea-currents-v4.svg|Editable SVG]]
+- [[Cape Odrava seasonal winds and currents.png|Talshan and Cape Odrava through the sailing year]]
 - Western Gulf exchange · [[taelgar-western-gulf-exchange-v1.png|Map]] · [[taelgar-western-gulf-exchange-v1.svg|Editable SVG]]
 
 ## Weather episodes

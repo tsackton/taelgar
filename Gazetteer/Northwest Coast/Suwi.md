@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/whereabouts]
+tags: [place, status/cleanup/metadata]
 typeOf: settlement
 typeOfAlias: village
 campaignInfo:
