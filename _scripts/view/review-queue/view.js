@@ -86,7 +86,9 @@ for (const filter of filters) {
     select(filter.key, filter.label, counted, filter.defaultValue, filter.required);
 }
 select("topFolder", "Top-level folder", optionsFor(rows.map(folderOf)));
-select("sort", "Order", [{value:"name", label:"Name"}, {value:"folder", label:"Folder, then name"}], "name", true);
+const orders = [{value:"name", label:"Name"}, {value:"folder", label:"Folder, then name"}];
+if (input.order) orders.unshift({value:"newest", label:input.order.label});
+select("sort", "Order", orders, input.order ? "newest" : "name", true);
 select("size", "Per page", [10,25,50,100].map(n => ({value:String(n), label:String(n)})), "10", true);
 
 const pager = make(root, "div");
@@ -107,7 +109,8 @@ function render() {
         (!state.topFolder || folderOf(row) === state.topFolder) &&
         filters.every(f => !state[f.key] || list(row[f.key]).some(v => String(v) === state[f.key])) &&
         words.every(word => searchable[i].includes(word)));
-    chosen.sort((a,b) => (state.sort === "folder" ? compare(a.folder ?? "", b.folder ?? "") : 0) ||
+    chosen.sort((a,b) => (state.sort === "newest" ? b[input.order.key] - a[input.order.key] : 0) ||
+        (state.sort === "folder" ? compare(a.folder ?? "", b.folder ?? "") : 0) ||
         compare(a.name, b.name) || compare(a.path, b.path));
     const size = Number(state.size);
     const pageCount = Math.max(1, Math.ceil(chosen.length / size));
