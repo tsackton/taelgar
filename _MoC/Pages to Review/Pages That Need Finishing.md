@@ -1,36 +1,19 @@
 # Pages That Need Finishing
 
+Open [[Pages in Staging]] to find notes awaiting filing and see which campaign or reference pages link to each one.
+
 ## Stubs
 
-```dataview
-TABLE file.folder AS Folder, length(file.inlinks) AS Backlinks
-FROM #status/stub
-WHERE econtains(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), "status/stub")
-SORT length(file.inlinks) DESC, file.name ASC
-```
+Stubs are ordered by the number of other Markdown notes that link to them. The campaign column counts the linking notes from each registered campaign. Compare these counts with total backlinks to see whether a stub also matters outside that campaign.
 
-## Stubs linked from campaign folders
-
-Each row counts the notes in one campaign folder that link to the stub. **Only this folder** means every incoming link comes from that folder.
-
-```dataview
-TABLE WITHOUT ID file.link AS Stub, campaignFolder AS "Campaign folder",
-    length(campaignLinks) AS "Linking notes", length(campaignLinks) = length(file.inlinks) AS "Only this folder"
-FROM #status/stub
-WHERE econtains(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), "status/stub")
-FLATTEN unique(map(filter(file.inlinks, (b) =>
-    startswith(meta(b).path, "Campaigns/") AND length(split(meta(b).path, "/")) > 2
-    AND !startswith(split(meta(b).path, "/")[1], "_") AND !startswith(split(meta(b).path, "/")[1], ".")),
-    (b) => split(meta(b).path, "/")[1])) AS campaignFolder
-FLATTEN list(filter(file.inlinks, (b) => startswith(meta(b).path, "Campaigns/" + campaignFolder + "/"))) AS campaignLinks
-SORT campaignFolder ASC, length(campaignLinks) DESC, file.name ASC
+```dataviewjs
+await dv.view("_scripts/view/filing-queues", {mode: "stubs"});
 ```
 
 ## Work in progress
 
-```dataview
-LIST
-FROM #status/wip AND !"_templates"
-WHERE econtains(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), "status/wip")
-SORT file.folder ASC, file.name ASC
+These notes carry `status/wip` for an unfinished formatting or restructuring pass.
+
+```dataviewjs
+await dv.view("_scripts/view/filing-queues", {mode: "wip"});
 ```
