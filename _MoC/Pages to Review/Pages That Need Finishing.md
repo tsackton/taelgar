@@ -1,6 +1,3 @@
----
-tags: [meta, status/check/ai]
----
 # Pages That Need Finishing
 
 ## Stubs

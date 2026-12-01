@@ -97,6 +97,8 @@ Before changing metadata, review [[Note Categorization]] and [[Metadata Specific
 
 Apply these rules to the destination Markdown content note. An `ai` designation is the YAML tag `ai` or any `ai/…` descendant. See [[Note Categorization#AI tags|AI tags]] for their meanings. Only a human may add, remove, or change an existing note’s designation.
 
+Keep the review dashboards in `_MoC/Pages to Review/` and their index `_MoC/Map of Content.md` tagless. Their queries can reference the tags they display.
+
 1. **Check for an exemption.** The root directories `_sessions`, `_analysis`, `_scripts`, `_templates`, and `_Plugins` are exempt from routine AI tagging, as are dot-prefixed directories and directories named `_generated` at any depth. The monthly logs at `Worldbuilding/Research and Mechanics/Idea Capture/YYYY-MM.md` follow their tagless format. Under `Worldbuilding/Agentic Review`, YAML and inline tags are optional. A specific workflow may prescribe its own format.
 2. **New note under normal tagging rules.** Give the note an `ai` designation when the user’s request or a human-approved workflow calls for keeping the generated form. Otherwise add `status/check/ai`.
 3. **Existing note under normal tagging rules.** On a designated note, routine maintenance adds no `status/check/ai`. For edits confined to the opening YAML frontmatter, apply the metadata review rule below. On an ordinary note, any body change adds or retains `status/check/ai`, even for one word, a heading, a link, or a comment. The body begins after the closing frontmatter delimiter, or at the beginning of a note without frontmatter.

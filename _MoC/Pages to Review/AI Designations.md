@@ -1,6 +1,3 @@
----
-tags: [meta, status/check/ai]
----
 # AI Designations
 
 Notes a human has chosen to keep in generated form, grouped by their YAML designation. A note with two designations appears in both groups. See [[Note Categorization#AI tags|AI tag definitions]] or open [[AI Review]] for edits awaiting human review.

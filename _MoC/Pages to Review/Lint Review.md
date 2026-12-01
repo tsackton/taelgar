@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # Lint Review
 
 Choose a queue, narrow it to a folder or topic, and review ten notes at a time. **Names only** selects notes whose parsed findings all concern naming, language, or pronunciation. Expand a row to read every open finding and its proposals; source links open the cited notes.

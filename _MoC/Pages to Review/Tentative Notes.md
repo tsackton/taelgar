@@ -1,6 +1,3 @@
----
-tags: [meta]
----
 # Tentative Notes
 
 The `Worldbuilding/Tentative` directory contains candidate note subjects whose existence, boundaries, continuity, or value as standalone notes remains unresolved. `tentativeReason` is deliberately freeform and should briefly record why each note is here.

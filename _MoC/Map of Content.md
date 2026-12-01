@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # Map of Content
 
 This directory contains information about how the vault is organized, including file structure, tags, and other metadata/front matter. It also contains information about how various frontmatter is used, and collections of pages to review and other cleanup auto-generated from frontmatter. 

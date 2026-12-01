@@ -1,6 +1,3 @@
----
-tags: [meta, status/check/ai]
----
 # Reviewer and Error Checks
 
 Choose Mike, Tim, or factual errors to see the corresponding open checks. The assignment filter shows shared reviews and errors with no named reviewer. Each note appears once and carries every applicable check.

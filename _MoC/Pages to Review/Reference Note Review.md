@@ -1,6 +1,3 @@
----
-tags: [meta, status/check/ai]
----
 # Reference Note Review
 
 The opening list shows reference notes with a recorded completion at the current [[Taelgar Note Linter|linter version]] and no open YAML status tags. Use it to browse the vault’s reviewed reference material by folder, subject, or temporal POV.

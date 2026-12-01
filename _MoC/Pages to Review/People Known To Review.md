@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # People Known To Review
 
 Choose a campaign and start with **Evidence, missing knownTo**. Filter to session links, other campaign pages, or interactions recorded only in `campaignInfo`. Expand a source count to open the pages that mention the person. Each row shows the authored `knownTo` value, including a missing field, a blank, or an explicit empty list.

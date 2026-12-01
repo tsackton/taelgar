@@ -1,6 +1,3 @@
----
-tags: [meta, status/check/ai]
----
 # DM Metadata Review
 
 Use **Field state** to find missing or unrecognized values, or combine **DM owner** and **DM notes** to find, for example, the reference notes where Mike has important private details. Campaigns, primary sources, and Worldbuilding have their own area filters.
