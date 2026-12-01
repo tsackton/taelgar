@@ -39,7 +39,7 @@ const appendValue = (parent, value) => {
         anchor.addEventListener("click", event => {
             event.preventDefault();
             event.stopPropagation();
-            void dv.app.workspace.openLinkText(item.path, dv.current().file.path, event.metaKey || event.ctrlKey);
+            void dv.app.workspace.openLinkText(item.path, dv.currentFilePath, event.metaKey || event.ctrlKey);
         });
     }
 };
@@ -73,8 +73,17 @@ function optionsFor(values) {
     return unique.sort(compare).map(value => ({value, label: value}));
 }
 for (const filter of filters) {
-    const options = filter.options ?? optionsFor(rows.flatMap(row => list(row[filter.key])));
-    select(filter.key, filter.label, options, filter.defaultValue, filter.required);
+    const counts = new Map();
+    for (const row of rows) {
+        for (const value of new Set(list(row[filter.key]).map(String))) {
+            counts.set(value, (counts.get(value) || 0) + 1);
+        }
+    }
+    const options = filter.options ?? optionsFor([...counts.keys()]);
+    const counted = options.map(({value, label}) => ({
+        value, label: label + " (" + (counts.get(String(value)) || 0).toLocaleString() + ")",
+    }));
+    select(filter.key, filter.label, counted, filter.defaultValue, filter.required);
 }
 select("topFolder", "Top-level folder", optionsFor(rows.map(folderOf)));
 select("sort", "Order", [{value:"name", label:"Name"}, {value:"folder", label:"Folder, then name"}], "name", true);

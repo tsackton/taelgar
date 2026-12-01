@@ -37,10 +37,22 @@ function sharedLines(markdown) {
 function readEvidence(markdown) {
     const source = sharedLines(markdown);
     const comments = [], visible = [], blocks = [];
-    let povNotes = "", cursor = 0;
+    let povNotes = "", cursor = 0, laterChange = false;
+    const laterChangeLinks = new Set();
     function content(text) {
         if (!blocks.length) visible.push(text);
         else if (blocks.at(-1).pov) blocks.at(-1).text += text;
+        else if (blocks.at(-1).lint) {
+            const block = blocks.at(-1);
+            for (const line of text.split("\n")) {
+                if (/^#{1,3}\s/.test(line)) block.findings = /^### Open findings\s*$/i.test(line);
+                if (!block.findings || !/^- \[ \] \*\*(?:Warning|Error|Suggestion)\s+[—–-]\s+coverage\.later_material_change:\*\*/i.test(line)) continue;
+                laterChange = true;
+                if (!privateWording.test(line)) {
+                    for (const link of line.matchAll(/\[\[[^\]\n]+\]\]/g)) laterChangeLinks.add(link[0]);
+                }
+            }
+        }
     }
     while (cursor < source.length) {
         const begin = source.indexOf("%%", cursor);
@@ -57,13 +69,14 @@ function readEvidence(markdown) {
                 if (coverage) povNotes = coverage[1].trim();
             }
         } else if (token.startsWith("^")) {
-            blocks.push({pov: !blocks.length && /^\^povNotes:v1$/i.test(token), text: ""});
+            blocks.push({pov: !blocks.length && /^\^povNotes:v1$/i.test(token),
+                lint: !blocks.length && /^\^Lint$/i.test(token), text: ""});
         } else if (!blocks.length && token && !/^(?:Sources?:|DM\b|Meta\b|Notes\s*$|SECRET)/i.test(token)
             && !privateWording.test(token)) {
             comments.push(token);
         }
     }
-    return {comments, publicText: visible.join("\n"), povNotes};
+    return {comments, publicText: visible.join("\n"), povNotes, laterChange, laterChangeLinks: [...laterChangeLinks].join(" ")};
 }
 
 function sourceLinks(text, notePath) {
