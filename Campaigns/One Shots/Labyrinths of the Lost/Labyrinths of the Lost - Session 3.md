@@ -18,7 +18,7 @@ POV: 1748
 
 >[!info] Grimstone's Last Experiment: in which the party defeats Grimstone and escapes the manor
 > *Featuring: [[Acescale]], [[Gaudin]], [[Loria Underbough|Loria]], [[Dilion]]*
-> *In Taelgar: (DR:: 1748-10-18) to (DR:: 1748-10-19)*
+> *In Taelgar: (DR:: 1748-10-18) to (DR_end:: 1748-10-19)*
 > *On Earth: Sunday, December 10, 2023*
 > *[[Perdoli Manor]], [[Grimstone's Lair|Grimstone's lair]], and mountain road below [[Perdoli Manor]]*
 

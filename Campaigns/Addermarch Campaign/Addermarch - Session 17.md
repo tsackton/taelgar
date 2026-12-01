@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Skeletons at Serethwyn Tor: in which the party defeats a skeleton host
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-24) - (DR:: 1715-05-26)*
+> *In Taelgar: (DR:: 1715-05-24) - (DR_end:: 1715-05-26)*
 > *On Earth: Sunday December 28, 2025*
 > *[[Highmoor]], [[Westcliff]], and [[Serethwyn Tor]]*
 

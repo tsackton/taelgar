@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Into the Mine: in which the party fights skeletons and finds the mine blocked
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-26) - (DR:: 1715-05-27)*
+> *In Taelgar: (DR:: 1715-05-26) - (DR_end:: 1715-05-27)*
 > *On Earth: Friday January 2, 2026*
 > *[[Serethwyn Tor]]*
 

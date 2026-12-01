@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] The Briarheart's Realm: in which the party returns to the Feywild
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-28) - (DR:: 1715-05-30)*
+> *In Taelgar: (DR:: 1715-05-28) - (DR_end:: 1715-05-30)*
 > *On Earth: Sunday September 27, 2026*
 > *[[Thornweald]]*
 

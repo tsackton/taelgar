@@ -19,7 +19,7 @@ POV: 1747
 
 >[!info] The Tragedy of Azar: in which a grieving killer is unmasked
 > *Featuring: [[Ryu]], [[Wazir]], [[Trok]], [[Kaleho]]*
-> *In Taelgar: (DR:: 1747-08-03) to (DR:: 1747-08-09)*
+> *In Taelgar: (DR:: 1747-08-03) to (DR_end:: 1747-08-09)*
 > *On Earth: Thursday, August 19, 2021*
 > *[[Hamri]] and the [[North Cliffs]]*
 

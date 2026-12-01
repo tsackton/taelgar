@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Trail to Serethwyn Tor: in which old records point toward a cursed hill-fort
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-22) - (DR:: 1715-05-24)*
+> *In Taelgar: (DR:: 1715-05-22) - (DR_end:: 1715-05-24)*
 > *On Earth: Sunday November 30, 2025*
 > *[[Roscombe]] and environs*
 

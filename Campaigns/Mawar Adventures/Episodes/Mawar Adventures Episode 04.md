@@ -19,7 +19,7 @@ POV: 1747
 
 >[!info] The Chained Beast: In which Ander, Nerissa, and Ryu battle to save a captive dragon turtle.
 > *Featuring: [[Ryu]], [[Nerissa]], [[Ander]]*
-> *In Taelgar: (DR:: 1747-11-08) to (DR:: 1747-11-09)*
+> *In Taelgar: (DR:: 1747-11-08) to (DR_end:: 1747-11-09)*
 > *On Earth: Monday, December 27, 2021*
 > *[[Hamri]], [[Eskorola]], and the [[Tzingola|Tzingola Marshes]]*
 

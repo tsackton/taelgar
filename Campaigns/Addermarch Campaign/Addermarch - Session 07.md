@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Into the Cave: in which the party discovers a cave dweller
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-12) to (DR:: 1715-05-13)*
+> *In Taelgar: (DR:: 1715-05-12) to (DR_end:: 1715-05-13)*
 > *On Earth: Sunday Dec 01, 2024*
 > *[[Stonewolds]]*
 

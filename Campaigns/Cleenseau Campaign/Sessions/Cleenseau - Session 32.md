@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] Closing the Portal: in which a gazebo dies and tea follows
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1720-10-20) to (DR:: 1720-10-26)*
+> *In Taelgar: (DR:: 1720-10-20) to (DR_end:: 1720-10-26)*
 > *On Earth: Sunday, March 8, 2026*
 > *[[Cleenseau]] and [[Duskmire]]*
 > *Kiya's Recap: [Defeating the Gazebo before Teatime](https://kiya.dreamwidth.org/827993.html)*
@@ -34,7 +34,7 @@ The party destroys the magic holding the [[Cleenseau]] portal open, escapes acro
 
 
 - (DR:: 1720-10-20): The party arms itself, enters the Feywild portal, fights through the thorn maze, and destroys the ritual knot that keeps the gateway open.
-- (DR:: 1720-10-20) - (DR:: 1720-10-25): Five material-world days pass during a journey that feels like only a few hours before the party reaches a pine-forest cottage.
+- (DR:: 1720-10-20) - (DR_end:: 1720-10-25): Five material-world days pass during a journey that feels like only a few hours before the party reaches a pine-forest cottage.
 - (DR:: 1720-10-25): Questioning the goatboy reveals that Izar the Red holds wings that may be Greymalkin's, and dinner ends with the old lady quietly approving any move against him.
 - (DR:: 1720-10-26): In the morning the party trades for the goatboy, takes directions to Izar's keep, and marches halfway there before pausing to plan how to help him.
 

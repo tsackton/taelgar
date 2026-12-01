@@ -21,7 +21,7 @@ POV: 1748
 
 >[!info] Karawa at the Crossroads: in which a council debates how to save the village
 > *Featuring: [[Kenzo]], [[Wellby]], [[Delwath]], and [[Seeker]]*
-> *In Taelgar: (DR:: 1748-03-30) to (DR:: 1748-04-04)*
+> *In Taelgar: (DR:: 1748-03-30) to (DR_end:: 1748-04-04)*
 > *On Earth: Friday, July 24, 2020*
 > *[[Karawa]]*
 

@@ -21,7 +21,7 @@ POV: 1748
 
 >[!info] Hyena Rampage: in which the party meets and confronts dangers in Karawa
 > *Featuring: [[Kenzo]], [[Wellby]], [[Delwath]], and [[Seeker]]*
-> *In Taelgar: (DR:: 1748-03-22) to (DR:: 1748-03-23)*
+> *In Taelgar: (DR:: 1748-03-22) to (DR_end:: 1748-03-23)*
 > *On Earth: Friday, May 29, 2020*
 > *[[Karawa]], [[Karawa Desert]], [[Stoneway]], and [[Gomat|Gomat Oasis]]*
 

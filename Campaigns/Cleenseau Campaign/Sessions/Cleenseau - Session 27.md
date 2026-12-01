@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] Paranoia in Veltor: in which the party gathers evidence and is accused of necromancy
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1720-03-19) to (DR:: 1720-03-21)*
+> *In Taelgar: (DR:: 1720-03-19) to (DR_end:: 1720-03-21)*
 > *On Earth: Sunday, September 7, 2025*
 > *[[Veltor]], [[Granite Mug]], and [[Veltor Keep]]*
 > *Source: [Original player recap](https://kiya.dreamwidth.org/822514.html)*
@@ -33,7 +33,7 @@ Entering [[Veltor]] under strict magical restrictions, the party gathers evidenc
 
 
 - (DR:: 1720-03-19): The party enters [[Veltor]], gathers local information, and uses Viepuck's disguised infiltration to test the Baroness's increasingly paranoid response.
-- (DR:: 1720-03-20) - (DR:: 1720-03-21): The party shares evidence of the Baroness's fey pact, endures magical countermeasures, and is publicly accused and detained for trial.
+- (DR:: 1720-03-20) - (DR_end:: 1720-03-21): The party shares evidence of the Baroness's fey pact, endures magical countermeasures, and is publicly accused and detained for trial.
 
 ## People and Places
 

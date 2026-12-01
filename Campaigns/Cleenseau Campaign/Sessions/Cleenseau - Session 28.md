@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] The End of Malach: in which a false trial becomes the lich's final intervention
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1720-03-21) to (DR:: 1720-04-01)*
+> *In Taelgar: (DR:: 1720-03-21) to (DR_end:: 1720-04-01)*
 > *On Earth: Sunday, October 5, 2025*
 > *[[Veltor]], [[Veltor Keep]], and [[Asineau]]*
 > *Source: [Original player recap](https://kiya.dreamwidth.org/823914.html)*
@@ -33,7 +33,7 @@ At their trial, the party exposes the lich behind the false charges and survives
 
 
 - (DR:: 1720-03-21): At the party's trial, exposing the lich behind the false charges triggers a deadly shadow attack that the party defeats.
-- (DR:: 1720-03-26) - (DR:: 1720-04-01): A royal messenger confirms Malach's defeat, takes the Baroness into custody, and offers [[Robin of Abenfyrd|Robin]] stewardship of [[Asineau]].
+- (DR:: 1720-03-26) - (DR_end:: 1720-04-01): A royal messenger confirms Malach's defeat, takes the Baroness into custody, and offers [[Robin of Abenfyrd|Robin]] stewardship of [[Asineau]].
 
 ## People and Places
 

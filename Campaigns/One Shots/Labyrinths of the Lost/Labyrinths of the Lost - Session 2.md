@@ -19,7 +19,7 @@ POV: 1748
 
 >[!info] Into the Manor: in which a sneaky path leads to ghostly clues
 > *Featuring: [[Acescale]], [[Gaudin]], [[Loria Underbough|Loria]], [[Dilion]]*
-> *In Taelgar: (DR:: 1748-10-17) to (DR:: 1748-10-18)*
+> *In Taelgar: (DR:: 1748-10-17) to (DR_end:: 1748-10-18)*
 > *On Earth: Saturday, November 25, 2023*
 > *[[Perdoli Manor]]*
 

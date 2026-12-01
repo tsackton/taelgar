@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Cockatrice Hunt: in which the party explores a cockatrice lair
 > *Featuring: [[Yvan Greenrabbit|Yvan]], [[Drou]], [[Fazoth de Brune|Fazoth]]*
-> *In Taelgar: (DR:: 1715-05-02) to (DR:: 1715-05-04)*
+> *In Taelgar: (DR:: 1715-05-02) to (DR_end:: 1715-05-04)*
 > *On Earth: Friday Sep 20, 2024*
 > *[[Roscombe]] and the [[Stonewolds]]*
 

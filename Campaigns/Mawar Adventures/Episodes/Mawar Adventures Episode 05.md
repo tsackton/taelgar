@@ -19,7 +19,7 @@ POV: 1749
 
 >[!info] The Lost Legacy: in which the ocean's lost song is freed
 > *Featuring: [[Ryu]], [[Wazir]], [[Trok]], [[Nerissa]], [[Ander]]*
-> *In Taelgar: (DR:: 1749-05-26) to (DR:: 1749-05-27)*
+> *In Taelgar: (DR:: 1749-05-26) to (DR_end:: 1749-05-27)*
 > *On Earth: Tuesday, March 10, 2026*
 > *[[Leviathan Inn]], [[North Cliffs]], and [[Shrine to Guzo the Mariner]]*
 

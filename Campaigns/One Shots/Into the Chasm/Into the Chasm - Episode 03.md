@@ -19,7 +19,7 @@ POV: 1730
 
 >[!info] The Beast and the Palace: in which the explorers defeat a beast, and reach the strange village of Melusa
 > *Featuring: [[Finnan Oakstride|Finnan]], [[Jrain Fanlish|Jrain]], [[Eolo]], [[Ekko]], [[Justas Rhostrin|Justas]]*
-> *In Taelgar: (DR:: 1730-01-25) to (DR:: 1730-01-26)*
+> *In Taelgar: (DR:: 1730-01-25) to (DR_end:: 1730-01-26)*
 > *On Earth: Tuesday, December 16, 2025*
 > *[[Zeyfa's Labyrinth]] and [[Melusa]]*
 

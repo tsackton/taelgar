@@ -21,7 +21,7 @@ POV: 1748
 
 >[!info] Curses and Cockatrices: in which an old fort reveals its secrets
 > *Featuring: [[Kenzo]], [[Wellby]], [[Delwath]], and [[Seeker]]*
-> *In Taelgar: (DR:: 1748-03-25) to (DR:: 1748-03-26)*
+> *In Taelgar: (DR:: 1748-03-25) to (DR_end:: 1748-03-26)*
 > *On Earth: Thursday, July 2, 2020*
 > *[[Dunmari Fort (Gomat)]] and [[Nashtkar]]*
 

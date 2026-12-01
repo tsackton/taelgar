@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] The Heroes Meet: in which four travelers defend Taviose from giant spiders
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1719-10-19) to (DR:: 1719-10-21)*
+> *In Taelgar: (DR:: 1719-10-19) to (DR_end:: 1719-10-21)*
 > *On Earth: Sunday, January 8, 2023*
 > *[[Cleenseau]], [[The Fox's Flagon]], [[South Watch Road]], [[Taviose]], and [[Essford Manor]]*
 

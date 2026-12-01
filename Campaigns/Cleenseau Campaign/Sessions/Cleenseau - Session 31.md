@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] The Queen's Escort: in which the queen nearly takes wing
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1720-07-05) to (DR:: 1720-10-19)*
+> *In Taelgar: (DR:: 1720-07-05) to (DR_end:: 1720-10-19)*
 > *On Earth: Sunday, February 1, 2026*
 > *[[Asineau]] and [[Cleenseau Wood]]*
 > *Kiya's Recap: [Monty Python's Flying Royalty](https://kiya.dreamwidth.org/826614.html)*
@@ -34,7 +34,7 @@ After settling the dragon's aftermath, the party prevents a fey ambush from abdu
 
 
 - (DR:: 1720-07-05): The party settles the dragon's remains in [[Asineau]] and begins mapping the surrounding [[Fey Realms|fey realms]].
-- (DR:: 1720-10-15) - (DR:: 1720-10-18): Royal retainers inspect [[Asineau]], and the party prepares to escort Queen [[Elaine II]] through the swamps.
+- (DR:: 1720-10-15) - (DR_end:: 1720-10-18): Royal retainers inspect [[Asineau]], and the party prepares to escort Queen [[Elaine II]] through the swamps.
 - (DR:: 1720-10-19): The party saves Queen [[Elaine II]] from the Hunter's ambush and accepts her order to close Lord Umbraeth's portal.
 
 ## People and Places

@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Worg Attack: in which the party defends Haldrenn and searches for answers.
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-17) to (DR:: 1715-05-18)*
+> *In Taelgar: (DR:: 1715-05-17) to (DR_end:: 1715-05-18)*
 > *On Earth: Monday Sept 1, 2025*
 > *[[Highmoor]] and [[Haldrenn]]*
 

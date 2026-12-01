@@ -21,7 +21,7 @@ POV: 1748
 
 >[!info] Into the Wilds: in which the party follows signs of unnatural violence into the Nashtkar
 > *Featuring: [[Kenzo]], [[Wellby]], [[Delwath]], and [[Seeker]]*
-> *In Taelgar: (DR:: 1748-03-23) to (DR:: 1748-03-25)*
+> *In Taelgar: (DR:: 1748-03-23) to (DR_end:: 1748-03-25)*
 > *On Earth: Friday, June 12, 2020*
 > *[[Gomat|Gomat Oasis]], [[Daraar Canyon]], [[Nashtkar]], and [[Dunmari Fort (Gomat)]]*
 

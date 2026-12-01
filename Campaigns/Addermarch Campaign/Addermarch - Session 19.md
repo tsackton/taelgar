@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] The Depths of Serenwyth Tor: in which the party descends through the mines
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-27) - (DR:: 1715-05-27)*
+> *In Taelgar: (DR:: 1715-05-27) - (DR_end:: 1715-05-27)*
 > *On Earth: Monday February 16, 2026*
 > *[[Serethwyn Tor]] and the mine below*
 

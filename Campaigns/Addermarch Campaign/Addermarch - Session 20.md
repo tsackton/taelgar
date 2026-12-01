@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] The Heart Beneath Serethwyn Tor: in which the axe is unmade
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-27) - (DR:: 1715-05-28)*
+> *In Taelgar: (DR:: 1715-05-27) - (DR_end:: 1715-05-28)*
 > *On Earth: Sunday March 8, 2026*
 > *[[Serethwyn Tor]] and the mine below*
 

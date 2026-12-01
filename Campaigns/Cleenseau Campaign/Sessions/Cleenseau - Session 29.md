@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] Asineau and the Dragon: in which Asineau prospers and a dragon nears
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1720-04-01) to (DR:: 1720-07-05)*
+> *In Taelgar: (DR:: 1720-04-01) to (DR_end:: 1720-07-05)*
 > *On Earth: Sunday, November 9, 2025*
 > *[[Asineau]], [[Ganboa]], and [[Marwick]]*
 > *Kiya's Recap: [An interlude, soon to be slightly on fire](https://kiya.dreamwidth.org/824905.html)*
@@ -33,7 +33,7 @@ The party begins restoring [[Asineau]], then travels to [[Marwick]] and prepares
 
 
 
-- (DR:: 1720-04-01) - (DR:: 1720-07-04): [[Robin of Abenfyrd|Robin]] settles into [[Asineau]], the village begins to thrive under the party's attention, and Vahaiya's warning sends the party east to [[Marwick]] to hunt a dragon.
+- (DR:: 1720-04-01) - (DR_end:: 1720-07-04): [[Robin of Abenfyrd|Robin]] settles into [[Asineau]], the village begins to thrive under the party's attention, and Vahaiya's warning sends the party east to [[Marwick]] to hunt a dragon.
 - (DR:: 1720-07-04): At the ruined village, the party captures a kobold scouting band, learns how the dragon and its followers operate, and turns the encounter into an ambush plan.
 - (DR:: 1720-07-05): After midnight, the party's lookout reports the dragon and five kobolds descending toward the hidden ambush.
 

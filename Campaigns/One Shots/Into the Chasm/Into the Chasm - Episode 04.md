@@ -19,7 +19,7 @@ POV: 1730
 
 >[!info] Escape from Melusa: in which the party bargains with Malquin for a way home
 > *Featuring: [[Finnan Oakstride|Finnan]], [[Jrain Fanlish|Jrain]], [[Eolo]], [[Ekko]], [[Justas Rhostrin|Justas]]*
-> *In Taelgar: (DR:: 1730-01-26) to (DR:: 1730-01-29)*
+> *In Taelgar: (DR:: 1730-01-26) to (DR_end:: 1730-01-29)*
 > *On Earth: Thursday, January 8, 2026*
 > *[[Melusa]], Ice Palace, and [[Great Chasm]]*
 

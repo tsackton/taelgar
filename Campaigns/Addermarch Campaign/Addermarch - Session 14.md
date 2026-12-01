@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] The Singing Tree: in which the fey threat is temporarily halted
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-18) - (DR:: 1715-05-19)*
+> *In Taelgar: (DR:: 1715-05-18) - (DR_end:: 1715-05-19)*
 > *On Earth: Sunday November 2, 2025*
 > *[[Highmoor]] and the [[Thornweald]]*
 

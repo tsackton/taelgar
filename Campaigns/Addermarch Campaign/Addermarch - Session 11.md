@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] The Cursed Song: in which the party discovers a fey mystery.
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-16) to (DR:: 1715-05-17)*
+> *In Taelgar: (DR:: 1715-05-16) to (DR_end:: 1715-05-17)*
 > *On Earth: Sunday June 15, 2025*
 > *[[Roscombe]], [[Highmoor]], and [[Haldrenn]]*
 

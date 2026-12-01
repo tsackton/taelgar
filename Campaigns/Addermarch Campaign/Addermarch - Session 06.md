@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] The Ankheg of Fontwick: in which the party faces a burrowing menace
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-09) to (DR:: 1715-05-12)*
+> *In Taelgar: (DR:: 1715-05-09) to (DR_end:: 1715-05-12)*
 > *On Earth: Sunday Nov 17, 2024*
 > *[[Roscombe]] and [[Fontwick]]*
 

@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Rescue and Confrontation: in which a prisoner is freed and a queen defeated
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-08) to (DR:: 1715-05-09)*
+> *In Taelgar: (DR:: 1715-05-08) to (DR_end:: 1715-05-09)*
 > *On Earth: Sunday Oct 27, 2024*
 > *The [[Highmoor]] and [[Roscombe]]*
 

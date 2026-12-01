@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] Between Crises: in which the party studies Ianto's trophies, returns to Clawyn for Viatela, and sets out for Orenlas
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1720-11-16) to (DR:: 1720-12-12)*
+> *In Taelgar: (DR:: 1720-11-16) to (DR_end:: 1720-12-12)*
 > *On Earth: Sunday, August 2, 2026*
 > *[[Twilight's Grace]], [[Orchard Close]], [[Ash Court]], [[Twilight's Pool]], [[Silver Vineyard]], [[Clawyn]], and [[Tyrwinghan Hills]]*
 > *Kiya's Recap: [The existential question of what to do when there isn't a crisis](https://kiya.dreamwidth.org/831585.html)*
@@ -38,8 +38,8 @@ The party investigates Ianto's trophies in [[Twilight's Grace]], returns through
 
 
 
-- (DR:: 1720-11-16) - (DR:: 1720-11-27): The party spends an interstitial period in [[Twilight's Grace]], sharing a meal in [[Orchard Close]] and consulting scholars in [[Ash Court]] before using [[Twilight's Pool]] to locate the living unicorn whose horn was among [[Ianto|Ianto's]] trophies.
-- (DR:: 1720-11-27) - (DR:: 1720-12-11): The party rests in the [[Silver Vineyard]], returns to mortal [[Tyrwingha]], and reaches [[Clawyn]], where it remains through [[Viatela]].
+- (DR:: 1720-11-16) - (DR_end:: 1720-11-27): The party spends an interstitial period in [[Twilight's Grace]], sharing a meal in [[Orchard Close]] and consulting scholars in [[Ash Court]] before using [[Twilight's Pool]] to locate the living unicorn whose horn was among [[Ianto|Ianto's]] trophies.
+- (DR:: 1720-11-27) - (DR_end:: 1720-12-11): The party rests in the [[Silver Vineyard]], returns to mortal [[Tyrwingha]], and reaches [[Clawyn]], where it remains through [[Viatela]].
 - (DR:: 1720-12-12): The party leaves [[Clawyn]], travels around the mountains toward [[Orenlas]], and lets a startled owlbear retreat without a fight.
 
 ## People and Places

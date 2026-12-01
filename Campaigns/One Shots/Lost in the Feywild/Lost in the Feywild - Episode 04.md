@@ -19,7 +19,7 @@ POV: 1740
 
 >[!info] The House that Moves: in which the house refuses to hold still
 > *Featuring: [[Kaito Min]], [[Edric]], [[Tarek]], [[Ayveen]], [[Txarro]]*
-> *In Taelgar: (DR:: 1740-10-05) to (DR:: 1740-10-06)*
+> *In Taelgar: (DR:: 1740-10-05) to (DR_end:: 1740-10-06)*
 > *On Earth: Monday, July 6, 2026*
 > *Feywild promontory, [[27th House|27th Room]], [[Dandelion House]] (mentioned), and [[Lord Endless Ending's Manor|Lord Endless Ending's manor]] (mentioned)*
 

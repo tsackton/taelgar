@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] Delivering the Phylactery: in which the party crosses the old forest and guards a planar exchange
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1720-03-12) to (DR:: 1720-03-19)*
+> *In Taelgar: (DR:: 1720-03-12) to (DR_end:: 1720-03-19)*
 > *On Earth: Sunday, July 27, 2025*
 > *[[Cleenseau Wood]], [[Beldor]], and [[Aveil Ridge]]*
 > *Source: [Original player recap](https://kiya.dreamwidth.org/816893.html)*
@@ -32,8 +32,8 @@ The party carries the phylactery through [[Cleenseau Wood]], survives several su
 
 
 
-- (DR:: 1720-03-12) - (DR:: 1720-03-18): The party crosses [[Cleenseau Wood]] with the phylactery fragment, survives several supernatural threats, and transfers it to the group preparing to destroy it.
-- (DR:: 1720-03-18) - (DR:: 1720-03-19): Near [[Beldor]], the party guards the planar departure and defeats the fiends displaced into Taelgar.
+- (DR:: 1720-03-12) - (DR_end:: 1720-03-18): The party crosses [[Cleenseau Wood]] with the phylactery fragment, survives several supernatural threats, and transfers it to the group preparing to destroy it.
+- (DR:: 1720-03-18) - (DR_end:: 1720-03-19): Near [[Beldor]], the party guards the planar departure and defeats the fiends displaced into Taelgar.
 
 ## People and Places
 

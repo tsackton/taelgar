@@ -21,7 +21,7 @@ POV: 1748
 
 >[!info] The Festival of Rebirth: in which Karawa’s festival becomes a fight for survival
 > *Featuring: [[Kenzo]], [[Wellby]], [[Delwath]], [[Seeker]], and [[Riswynn]]*
-> *In Taelgar: (DR:: 1748-04-04) to (DR:: 1748-04-07)*
+> *In Taelgar: (DR:: 1748-04-04) to (DR_end:: 1748-04-07)*
 > *On Earth: Thursday, August 6, 2020*
 > *[[Karawa]]*
 

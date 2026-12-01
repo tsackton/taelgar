@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Desolation at Torvaine Watch: in which the party battles zombies
 > *Featuring: [[Yvan Greenrabbit|Yvan]], [[Drou]], [[Fazoth de Brune|Fazoth]]*
-> *In Taelgar: (DR:: 1715-04-25) to (DR:: 1715-04-28)*
+> *In Taelgar: (DR:: 1715-04-25) to (DR_end:: 1715-04-28)*
 > *On Earth: Sunday Sep 08, 2024*
 > *[[Torvaine Watch]]*
 

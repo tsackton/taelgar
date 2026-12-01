@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] The Cursed Dagger's Tale: in which a cursed dagger wreaks havoc
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-04-28) to (DR:: 1715-05-01)*
+> *In Taelgar: (DR:: 1715-04-28) to (DR_end:: 1715-05-01)*
 > *On Earth: Sunday Sep 15, 2024*
 > *[[Torvaine Watch]] and [[Roscombe]]*
 

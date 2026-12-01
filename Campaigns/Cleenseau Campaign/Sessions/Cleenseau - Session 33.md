@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] Ianto's Fortress: in which the party kills the redcap and recovers Greymalkin's wings
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1720-10-26) to (DR:: 1720-10-28)*
+> *In Taelgar: (DR:: 1720-10-26) to (DR_end:: 1720-10-28)*
 > *On Earth: Sunday, April 12, 2026*
 > *[[Fortress of Ianto the Red]]*
 > *Kiya's Recap: [I know adventuring parties who use subtlety and they're all cowards.](https://kiya.dreamwidth.org/829738.html)*
@@ -32,7 +32,7 @@ The party infiltrates a redcap fortress, kills its ruler, frees the surviving go
 
 
 
-- (DR:: 1720-10-26) - (DR:: 1720-10-27): The party travels through the shifting Feywild landscape and rests below Ianto's fortress before attacking.
+- (DR:: 1720-10-26) - (DR_end:: 1720-10-27): The party travels through the shifting Feywild landscape and rests below Ianto's fortress before attacking.
 - (DR:: 1720-10-28): The party defeats [[Ianto]] and his redcaps, frees the surviving goblins, and recovers the trophies held in the fortress.
 
 ## People and Places

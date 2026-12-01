@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Battle with Darkmantles: in which the party fights darkmantles for [[Uligium]].
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-14) to (DR:: 1715-05-15)*
+> *In Taelgar: (DR:: 1715-05-14) to (DR_end:: 1715-05-15)*
 > *On Earth: Sunday Feb 16, 2025*
 > *[[West Stonewolds Caves]]*
 

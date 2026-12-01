@@ -18,7 +18,7 @@ POV: 1715
 
 >[!info] The Haunted Cottage: in which the party confronts a ghost and gathers clues
 > *Featuring: [[Yvan Greenrabbit]], [[Drou]], [[Fazoth de Brune]]*
-> *In Taelgar: (DR:: 1715-05-19) - (DR:: 1715-05-21)*
+> *In Taelgar: (DR:: 1715-05-19) - (DR_end:: 1715-05-21)*
 > *On Earth: Sunday November 16, 2025*
 > *[[Haldrenn]] and [[Roscombe]]*
 

@@ -17,7 +17,7 @@ POV: 1715
 
 >[!info] Goblin Lair Assault: in which the party confronts goblins and traps
 > *Featuring: [[Yvan Greenrabbit|Yvan]], [[Drou]], [[Fazoth de Brune|Fazoth]]*
-> *In Taelgar: (DR:: 1715-05-05) to (DR:: 1715-05-08)*
+> *In Taelgar: (DR:: 1715-05-05) to (DR_end:: 1715-05-08)*
 > *On Earth: Sunday Oct 13, 2024*
 > *[[Roscombe]] and the [[Highmoor]]*
 

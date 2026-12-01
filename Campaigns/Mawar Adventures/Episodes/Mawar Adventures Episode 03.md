@@ -19,7 +19,7 @@ POV: 1747
 
 >[!info] The Tomb of Yerkir-khor: in which a missing treasure hunter leads to a hidden tomb
 > *Featuring: [[Ryu]], [[Trok]], [[Kaleho]], [[Nerissa]]*
-> *In Taelgar: (DR:: 1747-10-23) to (DR:: 1747-10-28)*
+> *In Taelgar: (DR:: 1747-10-23) to (DR_end:: 1747-10-28)*
 > *On Earth: Saturday, November 27, 2021*
 > *[[Hamri]] and [[Tomb of Yerkir-Khor|Yerkir-khor's monument and tomb]]*
 

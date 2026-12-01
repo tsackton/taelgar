@@ -19,7 +19,7 @@ session-template: cleenseau-template.md
 
 >[!info] Wondering the Grey Mists: in which the party crosses the Grey Mists and reaches Twilight's Grace
 > *Featuring: [[Robin of Abenfyrd|Robin]], [[Viepuck]], [[Celyn]], and [[Izgil Moonseeker|Izgil]]*
-> *In Taelgar: (DR:: 1720-10-28) to (DR:: 1720-11-16)*
+> *In Taelgar: (DR:: 1720-10-28) to (DR_end:: 1720-11-16)*
 > *On Earth: Sunday, May 31, 2026*
 > *[[Fortress of Ianto the Red]], [[Grey Mists]], [[Camp of Horn and Feather]], [[Evensong Spire]], and [[Twilight's Grace]]*
 > *Kiya's Recap: [Wondering the Grey Mists](https://kiya.dreamwidth.org/830290.html)*
@@ -47,8 +47,8 @@ The party crosses the [[Grey Mists]], recovers at the [[Camp of Horn and Feather
 
 
 
-- (DR:: 1720-10-28) - (DR:: 1720-11-05): The party leaves the [[Fortress of Ianto the Red]] with Ianto's trophies, buries his recent victims, meets [[Tarastië]], and travels east toward [[Twilight's Grace]].
-- (DR:: 1720-11-05) - (DR:: 1720-11-15): The party crosses the memory-altering [[Grey Mists]], then accepts hospitality at the [[Camp of Horn and Feather]], recovers its memories, and rests after a night of contests and revelry.
+- (DR:: 1720-10-28) - (DR_end:: 1720-11-05): The party leaves the [[Fortress of Ianto the Red]] with Ianto's trophies, buries his recent victims, meets [[Tarastië]], and travels east toward [[Twilight's Grace]].
+- (DR:: 1720-11-05) - (DR_end:: 1720-11-15): The party crosses the memory-altering [[Grey Mists]], then accepts hospitality at the [[Camp of Horn and Feather]], recovers its memories, and rests after a night of contests and revelry.
 - (DR:: 1720-11-16): The party reaches [[Evensong Spire]], travels by giant black swan to [[Twilight's Grace]], and receives an audience in which [[Archfey Ethlenn|Ethlenn]] restores Greymalkin's wings, grants [[Snikket]] freedom of form within her realm, and bonds [[Tarastië]] with [[Celyn]].
 
 ## People and Places

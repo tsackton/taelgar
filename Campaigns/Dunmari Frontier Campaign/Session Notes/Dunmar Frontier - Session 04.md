@@ -21,7 +21,7 @@ POV: 1748
 
 >[!info] Shakun's Wane: in which the party learns dire secrets about Karawa
 > *Featuring: [[Kenzo]], [[Wellby]], [[Delwath]], and [[Seeker]]*
-> *In Taelgar: (DR:: 1748-03-26) to (DR:: 1748-03-29)*
+> *In Taelgar: (DR:: 1748-03-26) to (DR_end:: 1748-03-29)*
 > *On Earth: Thursday, July 9, 2020*
 > *[[Dunmari Fort (Gomat)]], [[Karawa Desert]], and [[Karawa]]*
 
