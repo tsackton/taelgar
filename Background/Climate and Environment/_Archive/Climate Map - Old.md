@@ -1,5 +1,5 @@
 ---
-tags: [background, status/check/ai]
+tags: [background]
 dm_owner: joint
 dm_notes: none
 ---
@@ -10,21 +10,10 @@ dm_notes: none
 
 This is a historical climate-design map, no longer considered canonical.
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: climate-map-taelgar
-image: [[world-map-climate-clean.png]] 
-bounds: 
-- [0,0]
-- [5156.7, 6636.233]
-height: 900px  
-lat: 3333
-long: 2000
-minZoom: -2
+source: assets/climate-maps/world-map-climate-clean.map.json
+height: 900px
 maxZoom: 2
-defaultZoom: -1
-unit: miles 
-scale: 1
-draw: false
-darkMode: false
-markerTag: location-source
 ```

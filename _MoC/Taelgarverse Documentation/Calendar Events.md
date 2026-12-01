@@ -1,7 +1,3 @@
----
-tags: [meta, status/check/ai]
----
-
 # Calendar Events
 
 Taelgarverse 3.4.1 reads event dates from note frontmatter in the Obsidian campaign calendar. Turn on **Enable campaign calendar** in the Taelgarverse settings and run **Taelgarverse: Open campaign calendar**. Select a date to see its events and sky details. Event titles link to their source notes.

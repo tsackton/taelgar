@@ -1,12 +1,13 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/metadata, status/check/lint, status/check/ai]
+tags: [place]
 typeOf: settlement
 typeOfAlias: city
 ancestry: Dunmari
 name: Askandi
 pronunciation: uh-SKUN-dee
+created: 1602
 whereabouts:
   - {type: home, location: Central Dunmar}
 dm_owner: tim
@@ -20,10 +21,8 @@ POV: modern
 
 A Dunmari city in the foothills of the [[Yuvanti Mountains]], a center of trade with the dwarves of [[Nardith]]. 
 
-%% check Dunmar history for founding date, post Great War %%
-
 %%^Metadata:names:v1%%
-- {name: Askandi, language: unknown, pronunciation: uh-SKUN-dee, status: documented}
+- {name: Askandi, language: Dunmari, pronunciation: uh-SKUN-dee, status: documented}
 %%^End%%
 
 %%^Metadata:map:v1%%
@@ -35,25 +34,8 @@ locations:
 Temporal coverage: broadly modern description of Askandi's location and role in trade with Nardith; no founding date is established in the article.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
+%%
 
-### Applied changes
-- Normalized frontmatter ordering and collection formatting while preserving existing values.
-- Added persistent name metadata using the existing accepted pronunciation; the name's language remains unknown.
-- Added the required settlement map skeleton and recorded the article's broadly modern viewpoint in `POV` and `povNotes`.
-
-### Validated judgments
-- The existing trade-city description is corroborated by [[Dunmar]] and [[Hara Basin]].
-- Confirmed local source matches support `dm_notes: important`; the human attestation is preserved.
-- `status/cleanup/metadata` remains supported by the unresolved map position and is preserved.
-- The founding-date reminder remains unresolved editorial guidance; no founding date was adopted.
-
-### Open findings
-
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map block has a blank `locator`. Identify Askandi's world-map hex and fill the existing entry `- {map: world, locator: }` with that verified coordinate. The reviewed text supplies no map coordinate, so none was inferred.
-
-### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]
 - [[_DM_/Secret Worldbuilding/History of Dunmar]]
 - [[_DM_/Timelines/NPC Travels]]
@@ -73,4 +55,5 @@ Temporal coverage: broadly modern description of Askandi's location and role in 
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Player Characters/Dates - Dunmar Campaign Player Background]]
 - [[_DM_/_Dunmari Frontier/Pre-Session-63/Chardonian Treasure Hunters]]
 - [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 84 - Dunmar Notes]]
-%%^End%%
+
+%%
