@@ -29,14 +29,15 @@ def selected_entries(bundle, document, ids, entry_line):
     return entries
 
 
-def propose(text, campaign_name, entries):
+def propose(text, section, entries, *, campaign=True):
     """Insert new bullets without rendering existing Markdown again."""
     lines = text.splitlines(keepends=True)
     newline = '\r\n' if '\r\n' in text else '\n'
-    labels = {campaign_name, campaign_name.removesuffix(' Campaign')}
+    default_heading = section.removesuffix(' Campaign') if campaign else section
+    labels = {section, default_heading}
     titles = {'## ' + label for label in labels}
     headings = [i for i, line in enumerate(lines) if line.rstrip() in titles]
-    require(len(headings) <= 1, f'Ambiguous campaign sections for {campaign_name}.')
+    require(len(headings) <= 1, f'Ambiguous sections for {section}.')
     if headings:
         start = headings[0]
         heading = lines[start].rstrip()[3:]
@@ -44,7 +45,7 @@ def propose(text, campaign_name, entries):
                     if lines[i].startswith(('## ', '# ', '%%^'))), len(lines))
     else:
         start = -1
-        heading = campaign_name.removesuffix(' Campaign')
+        heading = default_heading
         end = next((i for i, line in enumerate(lines) if line.startswith(('%%^povNotes:', '%%^Metadata:', '%%^Lint'))), len(lines))
 
     existing = [line.rstrip('\r\n') for line in lines]
@@ -60,13 +61,19 @@ def propose(text, campaign_name, entries):
         # A matching date/place label deserves comparison before a second bullet.
         label = re.match(r'- \*\*.+?\*\*', bullet)
         if bullet in existing:
+            if not campaign:
+                require(headings and all(start < i < end for i, line in enumerate(existing) if line == bullet),
+                        'Compare the identical entry already filed under a different region.')
             continue
-        if label and any(line.startswith(label[0]) for line in [*existing, *insert]):
+        if campaign and label and any(line.startswith(label[0]) for line in [*existing, *insert]):
             raise ValueError(f'Compare existing coverage of {label[0][2:]}. Merge any additional evidence into the existing row after approval.')
         insert.append(f'{bullet} {key}')
     if not insert:
         return text, heading, insert
 
+    if headings and not campaign:
+        # Regional entries belong to the selected H2, above any nested topics.
+        end = next((i for i in range(start + 1, end) if lines[i].startswith('### ')), end)
     while end > start + 1 and not lines[end - 1].strip():
         end -= 1
     before, after = ''.join(lines[:end]), ''.join(lines[end:])

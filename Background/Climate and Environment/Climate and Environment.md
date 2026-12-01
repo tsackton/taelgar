@@ -46,7 +46,7 @@ Across the northern Green Sea, **passing northern lows** bring changing winds an
 | Sembara, Aurbez, Cymea, the northern shores or the Eastern Isles | [[Green Sea climates\|The Green Sea shores and riverlands]] |
 | A voyage between the Western Gulf, Ursk, Irrla or Medju | [[Green Sea currents and sailing seasons]] |
 
-For the landscape on arrival, see [[Biomes of Taelgar]] or [[Agriculture and Seasonal Landscapes|the farming year in Sembara]]. All the climate charts and their editable originals are in [[Climate Maps]].
+For the habitats a traveler might find, see [[Biomes of Taelgar]]. For accounts of how people farm, graze animals, fish and gather food, see [[Agriculture and Seasonal Landscapes]]. All the climate charts and their editable originals are in [[Climate Maps]].
 
 ## Using the atlas
 

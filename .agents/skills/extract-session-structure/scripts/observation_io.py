@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Shared provenance, evidence validation and review-safe saving for transcript observations."""
+import argparse
+import json
+from pathlib import Path
+import sys
+
+import yaml
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'map-transcript-scenes/scripts'))
+import scene_map
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
+from session_bundles import session_identity, session_number
+from transcript_core import atomic, current_hash, lock, safe
+
+require = scene_map.require
+
+
+def open_bundle(manifest):
+    manifest = manifest.resolve()
+    identity = session_identity(manifest, vault=scene_map.VAULT)
+    bundle = scene_map.load(manifest, vault_root=scene_map.VAULT, allow_unknown_dates=True)
+    bundle['sessionIdentity'] = identity
+    return bundle
+
+
+def provenance(bundle):
+    manifest = bundle['manifest']
+    return dict(sessionId=manifest.name.removesuffix('-session.yaml'), sessionYaml=bundle['sessionYaml'],
+                sessionYamlSha256=bundle['fingerprints'][str(manifest.relative_to(bundle['root']))],
+                transcriptPath=bundle['source'].relative_to(bundle['vault']).as_posix(),
+                transcriptSha256=bundle['sourceSha256'])
+
+
+def output_path(manifest, directory, key):
+    return safe(directory, manifest.name.removesuffix('-session.yaml') + '-' + key + '.json')
+
+
+def validate_header(bundle, document, key, version):
+    label = key.split('-')[0]
+    scene_map.object_fields(document, {'schemaVersion', 'provenance', 'observations'},
+                            {'sessionNote', 'limitations'}, key)
+    require(document['schemaVersion'] == version, f'Unsupported {label} observation format')
+    require(document['provenance'] == provenance(bundle), f'Stale source for {key}')
+    if 'sessionNote' in document:
+        scene_map.string(document['sessionNote'], 'sessionNote')
+        path = safe(bundle['vault'], document['sessionNote'])
+        require(path.is_file() and path.suffix == '.md', f'Missing {label} session note')
+        with path.open(encoding='utf-8-sig') as note:
+            require(note.readline().strip() == '---', f'{label.capitalize()} session note needs frontmatter')
+            header = []
+            for line in note:
+                if line.rstrip() == '---':
+                    break
+                header.append(line)
+            else:
+                raise ValueError(f'{label.capitalize()} session note has unclosed frontmatter')
+        try:
+            fields = yaml.safe_load(''.join(header))
+        except yaml.YAMLError as error:
+            raise ValueError(f'Invalid {label} session note frontmatter: {error}') from error
+        require(isinstance(fields, dict) and
+                (fields.get('campaign'), session_number(fields.get('sessionNumber'))) == bundle['sessionIdentity'],
+                f'{label.capitalize()} session note refers to a different campaign or session')
+    if 'limitations' in document:
+        scene_map.string(document['limitations'], f'{label} limitations')
+    require(isinstance(document['observations'], list), f'{label.capitalize()} observations must be a list')
+
+
+def evidence_groups(bundle):
+    return {(g['startUid'], g['endUid']): g['turns'] for g in bundle['groups']}
+
+
+def check_evidence(groups, items, label):
+    require(isinstance(items, list) and items, f'{label.capitalize()} needs exact transcript evidence')
+    for item in items:
+        scene_map.object_fields(item, {'startUid', 'endUid', 'quote'}, set(), f'{label} evidence')
+        for field in ('startUid', 'endUid'):
+            scene_map.string(item[field], field)
+        turns = groups.get((item['startUid'], item['endUid']))
+        require(turns, f'Cite one whole polished UID group per {label} quote')
+        excerpt = item['quote']
+        require(isinstance(excerpt, str) and excerpt.strip() and any(excerpt in t['body'] for t in turns),
+                f"{label.capitalize()} quote missing from {item['startUid']}–{item['endUid']}")
+
+
+def check_decisions(previous, document, reviewed, label):
+    old = {row['id']: row for row in previous.get('observations', [])}
+    new = {row['id']: row for row in document['observations']}
+    require(reviewed <= new.keys(), f'A reviewed ID must be retained in the {label} observations')
+    for ident in old.keys() | new.keys():
+        before, after = old.get(ident, {}), new.get(ident, {})
+        decided = any(row.get('review', 'proposed') != 'proposed' or
+                      'dmConfirmation' in row.get('forecastDay', {}) for row in (before, after))
+        if decided and before != after:
+            require(ident in reviewed, f'Preserve human {label} decision {ident} or supply its explicit --review')
+    if any(r['review'] == 'accepted' and r['id'] not in reviewed for r in old.values()):
+        require(document.get('sessionNote') == previous.get('sessionNote'),
+                f'Changing the session link affects accepted {label} entries')
+
+
+def observation_cli(key, version, validate, description):
+    label = key.split('-')[0]
+    parser = argparse.ArgumentParser(description=description)
+    parser.add_argument('manifest', type=Path)
+    actions = parser.add_mutually_exclusive_group(required=True)
+    actions.add_argument('--prepare', action='store_true', help='Print a working copy with its prior fingerprint')
+    actions.add_argument('--save', type=Path, help='Validate and save a completed working copy')
+    parser.add_argument('--review', action='append', default=[], metavar='ID',
+                        help='Apply the explicit human review decision for this ID')
+    parser.add_argument('--output-dir', type=Path, help='Separate directory for a comparison trial')
+    args = parser.parse_args()
+    bundle = open_bundle(args.manifest)
+    manifest = bundle['manifest']
+    directory = (args.output_dir or manifest.parent).resolve()
+    require(directory == manifest.parent or not list(directory.glob('*-session.yaml')),
+            'Another registered session cannot be the output directory')
+    path = output_path(manifest, directory, key)
+    require(path not in {bundle['root'] / rel for rel in bundle['fingerprints']}, f'{label.capitalize()} output aliases source')
+    with lock(bundle['root']):
+        scene_map.check_inputs(bundle)
+        raw = path.read_bytes() if path.exists() else None
+        previous = json.loads(raw) if raw is not None else {}
+        fingerprint = scene_map.draft.sha(raw) if raw is not None else None
+        if args.prepare:
+            document = previous or dict(schemaVersion=version, provenance=provenance(bundle), observations=[])
+            working = dict(previousSha256=fingerprint, document=document)
+            if document['provenance'] != provenance(bundle):
+                working['currentProvenance'] = provenance(bundle)
+            print(json.dumps(working, ensure_ascii=False, indent=2))
+            return
+        draft = json.loads(args.save.read_bytes())
+        document = draft['document']
+        validate(bundle, document)
+        data = scene_map.encoded(document)
+        if raw == data:
+            return
+        require(draft['previousSha256'] == fingerprint, f'{label.capitalize()} observations changed. Inspect the latest file.')
+        check_decisions(previous, document, set(args.review), label)
+        require(current_hash(path) == fingerprint, f'{label.capitalize()} file changed before save')
+        atomic(directory, path.name, data)

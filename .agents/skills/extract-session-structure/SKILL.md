@@ -1,23 +1,26 @@
 ---
 name: extract-session-structure
-description: Extract time, locations, played weather, entities, interactions, segments and combat through a shared sequential read and focused passes. Build or refresh the structured review with weather proposals and grouped time watches.
+description: Extract time, locations, weather, climate, biome, human land use, entities, interactions, segments and combat from played sessions. Build the structured review and file selected evidence in Weather in Play, Climate by Place or Agriculture and Seasonal Landscapes.
 ---
 
 # Structured transcript extraction coordinator
 
-Use these instructions for each extraction’s inclusion rules, format, evidence, and verification. This coordinator owns played weather.
+Use these instructions for each extraction’s inclusion rules, format, evidence, and verification. This coordinator owns the played-weather and environmental observations.
 
 - [Time](../extract-time-markers/SKILL.md)
 - [Location](../extract-location-markers/SKILL.md)
 - [Played weather](references/played-weather.md)
+- [Climate, biome and human use](references/environment-observations.md)
 - [Entities](../check-session-entities/SKILL.md)
 - [Interactions](../extract-entity-passages/SKILL.md)
 - [Classification](../classify-transcript-segments/SKILL.md)
 - [Combat](../extract-combat/SKILL.md)
 
-Read the component skills and their required format references before extraction. Keep the seven JSON products independently usable. Only human review can resolve conflicting evidence by changing the owning structured JSON. The agent may infer from compatible evidence, preserve an unresolved reading, and flag a conflict. Follow the same boundary when rebuilding a review. A full run ends with two derived products, `cleaned/<stem>-structured-data-review.md` and `cleaned/<stem>-time-watches.json`.
+Read the component skills and their required format references before extraction. Keep the eight JSON products independently usable. Only human review can resolve conflicting evidence by changing the owning structured JSON. The agent may infer from compatible evidence, preserve an unresolved reading, and flag a conflict. Follow the same boundary when rebuilding a review. A full run ends with two derived products, `cleaned/<stem>-structured-data-review.md` and `cleaned/<stem>-time-watches.json`.
 
-**Review only.** When asked to summarize existing structured data or refresh the review, go directly to [Build the session review](references/session-review.md). Use existing extractions, including weather when available, retained evidence and interaction text; check relevant transcript passages only where needed. A complete transcript reread is not required. Report missing or stale inputs by component. An older bundle can receive a review without a weather backfill.
+**Review only.** When asked to summarize existing structured data or refresh the review, go directly to [Build the session review](references/session-review.md). Use the available extractions, retained evidence and interaction text. Check relevant transcript passages only where needed. Report missing or stale inputs by component. An older bundle can receive a review without backfilling weather or environment.
+
+**File selected evidence.** A request such as “record the coppicing entry and the two habitat entries from this session” goes directly to the [regional notes handoff](references/environment-ledger.md). Use the [weather handoff](references/weather-ledger.md) for particular days’ weather. Resolve the named entries from the existing review.
 
 ## Prepare once
 
@@ -32,6 +35,7 @@ Read the complete transcript in source order, using manageable windows and respe
 - Draft sparse time markers for established anchors, elapsed gameplay, and shifts of narrated time. Apply the time skill’s inclusion rules in each window. Attach later confirmations and corrections to the affected marker, retaining their source UIDs. Leave other gameplay unassigned, including split-party actions whose timing the table leaves open. Record supported values and exact evidence during this read.
 - Draft location markers and dictionary entries at the narrated scale, retaining supported enclosing sites/regions, containment evidence, and verified vault identities as well as local rooms. Keep journeys together when appropriate; repeated descriptions or dictionary parents do not automatically create new markers.
 - Draft sparse [played-weather observations](references/played-weather.md) as you read, including stationary scenes. Keep date or range, place or route, conditions and exact UID-backed quotations together. Attach later corrections to that observation.
+- Capture [environmental evidence](references/environment-observations.md) in the same read. A marsh seen on a journey, a boatman's account of the usual floods, and farmers cutting reeds yield different claims. Keep each at the place, time and level of certainty the speaker supports. A shower on the journey belongs in played weather. A statement about the usual rainy season can support a separate climate entry.
 - Extend the segment classification, carrying open segments across reading windows. Classification boundaries are not scenes and do not control which other facts may be extracted.
 - Record entity candidates, identity-bearing occurrences, meaningful exclusions, and provisional importance. Defer final identity matching and whole-session importance until the full read is complete.
 - When combat actions are already being read closely, retain an action draft with its citations. It remains provisional until the mandatory dedicated combat pass; drafting during the shared read does not satisfy that requirement.
@@ -53,7 +57,7 @@ The full combat-segment reread is required; other focused reads depend on the wo
 
 Run each component's structural and source checks. Check references across files only where their schemas define a dependency: entities to interactions, classification to combat, and optional time links in location. All must share the same session and source revision. Do a substantive check of uncertain decisions and boundaries; validation does not establish semantic completeness or human review.
 
-After verifying all seven extractions, [build the session review](references/session-review.md). Deliver the review page and its watch data alongside the source products. Weather entries are proposals until reviewed. Use the [Weather in Play handoff](references/weather-ledger.md) for an explicitly approved addition. The page groups time evidence by working campaign date and inferred or stated watch, and shows the named settings of played locations. Use the time skill’s per-marker table when a detailed timing audit is requested.
+After verifying all eight extractions, [build the session review](references/session-review.md). Deliver the review page and its watch data alongside the source products. Show environmental and weather proposals with their source and destination. Use the appropriate handoff above when the DM asks to file them. The page groups time evidence by working campaign date and inferred or stated watch, and shows the named settings of played locations. Use the time skill’s per-marker table when a detailed timing audit is requested.
 
 Use the owning validators without changing installed code. If a validator hard-codes ordinary output locations, an isolated trial harness may bind its in-memory bundle to the explicit trial path while preserving every other check. Disclose that adaptation; do not write experimental files to ordinary locations just to satisfy it.
 

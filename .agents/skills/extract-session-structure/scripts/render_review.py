@@ -14,6 +14,7 @@ from urllib.parse import quote
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'map-transcript-scenes/scripts'))
 import scene_map
+import environment_observations as environment
 import weather_observations as weather
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
 from session_bundles import session_identity
@@ -21,6 +22,7 @@ from session_bundles import session_identity
 from transcript_core import atomic, current_hash, lock, parse_units, safe, seconds
 
 VAULT = scene_map.VAULT
+OBSERVATIONS = ((weather, 'Weather in Play'), (environment, 'Climate, biome and human use'))
 
 WATCHES = {'dawn', 'morning', 'midday', 'afternoon', 'dusk', 'midnight'}
 LEGACY_SEGMENTS = '0.1-transcript-segments-draft'
@@ -92,21 +94,22 @@ def read_sources(manifest, input_dir, time_path):
             'Combat refers to a different segment format')
     if 'timeMarkers' in sources['location-markers']['provenance']:
         check_binding(sources['location-markers']['provenance']['timeMarkers'], 'time-markers')
-    weather_path = weather.output_path(manifest, input_dir)
-    if weather_path.exists():
-        require(weather_path.is_relative_to(VAULT), 'Weather input must be inside the vault')
-        raw = weather_path.read_bytes()
-        paths[weather.KEY] = weather_path
-        info = {'path': weather_path.relative_to(VAULT).as_posix(), 'sha256': hashlib.sha256(raw).hexdigest()}
-        fingerprints[weather.KEY] = info
-        try:
-            document = json.loads(raw)
-            weather.validate(bundle, document)
-        except (ValueError, KeyError, TypeError, OSError) as error:
-            info['unavailable'] = str(error)
-            bundle['weatherIssue'] = f'Weather observations need review before use. {error}'
-        else:
-            sources[weather.KEY] = document
+    for product, _ in OBSERVATIONS:
+        path = product.output_path(manifest, input_dir)
+        if path.exists():
+            require(path.is_relative_to(VAULT), f'{product.KEY} must be inside the vault')
+            raw = path.read_bytes()
+            paths[product.KEY] = path
+            info = {'path': path.relative_to(VAULT).as_posix(), 'sha256': hashlib.sha256(raw).hexdigest()}
+            fingerprints[product.KEY] = info
+            try:
+                document = json.loads(raw)
+                product.validate(bundle, document)
+            except (ValueError, KeyError, TypeError, OSError) as error:
+                info['unavailable'] = str(error)
+                bundle.setdefault('observationIssues', {})[product.KEY] = f'Observations need review before use. {error}'
+            else:
+                sources[product.KEY] = document
     return bundle, paths, sources, fingerprints
 
 
@@ -393,7 +396,8 @@ def render(bundle, paths, sources, edit, output, timing):
         return f'[{label}]({quote(os.path.relpath(path, output))})'
     campaign, number = bundle['sessionIdentity']
     lines = [f"# {campaign} · Session {number}", '## Review flags']
-    limits = [f"{k} — {v['limitations']}" for k, v in sources.items() if v.get('limitations')]
+    limits = [f"{k} — {v['limitations']}" for k, v in sources.items()
+              if k != environment.KEY and v.get('limitations')]
     lines.append('\n'.join(f'- {f}' for f in edit['flags']) or 'No human action requested.')
     lines.extend(['## In-world time', edit['dates']])
     rows = []
@@ -475,8 +479,9 @@ def render(bundle, paths, sources, edit, output, timing):
         lines.append(location_table(['Observed location', 'Observer', 'From', 'Markers'], observations))
     if not visits and not observations:
         lines.append('No location markers.')
-    lines.extend(['## Weather in Play', bundle.get('weatherIssue') or
-                  weather.review_section(bundle, sources.get(weather.KEY))])
+    for product, heading in OBSERVATIONS:
+        issue = bundle.get('observationIssues', {}).get(product.KEY)
+        lines.extend(['## ' + heading, issue or product.review_section(bundle, sources.get(product.KEY))])
     entity_map = {e['id']: e for e in sources['entity-map']['entities']}
     kinds = Counter(e['importance'] for e in entity_map.values())
     lines.extend(['## Entities',
@@ -546,8 +551,9 @@ def main():
 
     with lock(bundle['root']):
         scene_map.check_inputs(bundle)
-        require(weather.output_path(manifest, input_dir).exists() == (weather.KEY in paths),
-                'Weather observations appeared or disappeared during review')
+        for product, _ in OBSERVATIONS:
+            require(product.output_path(manifest, input_dir).exists() == (product.KEY in paths),
+                    f'{product.KEY} appeared or disappeared during review')
         for key, path in paths.items():
             require(file_hash(path) == fingerprints[key]['sha256'], f'{key} changed during review')
         watch_file, review_file = output_names(manifest)

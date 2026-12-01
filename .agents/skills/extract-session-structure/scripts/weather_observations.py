@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Validate and save played weather from the structured extraction's sequential read."""
-import argparse
 import json
 from pathlib import Path
 import re
@@ -9,78 +8,21 @@ import sys
 import yaml
 
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'map-transcript-scenes/scripts'))
-import scene_map
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
-from session_bundles import session_identity, session_number
-from transcript_core import atomic, current_hash, lock, safe
+import observation_io as observations
+from observation_io import open_bundle, provenance, require, safe, scene_map
 
 KEY = 'weather-observations'
 VERSION = '0.1-weather-observations'
 PREP = Path('Background/Climate and Environment/Weather Prep')
-require = scene_map.require
-
-
-def open_bundle(manifest):
-    manifest = manifest.resolve()
-    identity = session_identity(manifest, vault=scene_map.VAULT)
-    bundle = scene_map.load(manifest, vault_root=scene_map.VAULT, allow_unknown_dates=True)
-    bundle['sessionIdentity'] = identity
-    return bundle
-
-
-def provenance(bundle):
-    manifest = bundle['manifest']
-    return dict(sessionId=manifest.name.removesuffix('-session.yaml'), sessionYaml=bundle['sessionYaml'],
-                sessionYamlSha256=bundle['fingerprints'][str(manifest.relative_to(bundle['root']))],
-                transcriptPath=bundle['source'].relative_to(bundle['vault']).as_posix(),
-                transcriptSha256=bundle['sourceSha256'])
 
 
 def output_path(manifest, directory):
-    return safe(directory, manifest.name.removesuffix('-session.yaml') + '-' + KEY + '.json')
+    return observations.output_path(manifest, directory, KEY)
 
 
 def validate(bundle, document):
-    scene_map.object_fields(document, {'schemaVersion', 'provenance', 'observations'},
-                            {'sessionNote', 'limitations'}, KEY)
-    require(document['schemaVersion'] == VERSION, 'Unsupported weather observation format')
-    require(document['provenance'] == provenance(bundle), 'Stale source for weather-observations')
-    if 'sessionNote' in document:
-        scene_map.string(document['sessionNote'], 'sessionNote')
-        path = safe(bundle['vault'], document['sessionNote'])
-        require(path.is_file() and path.suffix == '.md', 'Missing weather session note')
-        with path.open(encoding='utf-8-sig') as note:
-            require(note.readline().strip() == '---', 'Weather session note needs frontmatter')
-            header = []
-            for line in note:
-                if line.rstrip() == '---':
-                    break
-                header.append(line)
-            else:
-                raise ValueError('Weather session note has unclosed frontmatter')
-        try:
-            fields = yaml.safe_load(''.join(header))
-        except yaml.YAMLError as error:
-            raise ValueError(f'Invalid weather session note frontmatter: {error}') from error
-        require(isinstance(fields, dict) and
-                (fields.get('campaign'), session_number(fields.get('sessionNumber'))) == bundle['sessionIdentity'],
-                'Weather session note refers to a different campaign or session')
-    if 'limitations' in document:
-        scene_map.string(document['limitations'], 'weather limitations')
-    groups = {(g['startUid'], g['endUid']): g['turns'] for g in bundle['groups']}
-
-    def check_evidence(items):
-        require(isinstance(items, list) and items, 'Weather needs exact transcript evidence')
-        for item in items:
-            scene_map.object_fields(item, {'startUid', 'endUid', 'quote'}, set(), 'weather evidence')
-            turns = groups.get((item['startUid'], item['endUid']))
-            require(turns, 'Cite one whole polished UID group per weather quote')
-            excerpt = item['quote']
-            require(isinstance(excerpt, str) and excerpt.strip() and any(excerpt in t['body'] for t in turns),
-                    f"Weather quote missing from {item['startUid']}–{item['endUid']}")
-
-    require(isinstance(document['observations'], list), 'Weather observations must be a list')
+    observations.validate_header(bundle, document, KEY, VERSION)
+    groups = observations.evidence_groups(bundle)
     seen = set()
     for row in document['observations']:
         scene_map.object_fields(row, {'id', 'date', 'place', 'weather', 'evidence', 'review'},
@@ -93,14 +35,14 @@ def validate(bundle, document):
             if field in row:
                 scene_map.string(row[field], f'{ident} {field}')
         require(row['review'] in ('proposed', 'accepted', 'deferred', 'declined'), f'{ident} has unknown review status')
-        check_evidence(row['evidence'])
+        observations.check_evidence(groups, row['evidence'], 'weather')
         if 'forecastDay' in row:
             day = row['forecastDay']
             scene_map.object_fields(day, {'path', 'heading'}, {'evidence', 'dmConfirmation'}, 'forecastDay')
             require(('evidence' in day) != ('dmConfirmation' in day),
                     'Forecast use needs transcript evidence or explicit DM confirmation')
             if 'evidence' in day:
-                check_evidence(day['evidence'])
+                observations.check_evidence(groups, day['evidence'], 'weather')
             else:
                 scene_map.string(day['dmConfirmation'], 'DM confirmation of forecast use')
             scene_map.string(day['path'], 'forecast path')
@@ -149,60 +91,8 @@ def review_section(bundle, document):
             else 'No played weather established in this transcript.')
 
 
-def check_decisions(previous, document, reviewed):
-    old = {row['id']: row for row in previous.get('observations', [])}
-    new = {row['id']: row for row in document['observations']}
-    require(reviewed <= new.keys(), 'A reviewed ID must be retained in the weather observations')
-    for ident in old.keys() | new.keys():
-        before, after = old.get(ident, {}), new.get(ident, {})
-        decided = any(row.get('review', 'proposed') != 'proposed' or
-                      'dmConfirmation' in row.get('forecastDay', {}) for row in (before, after))
-        if decided and before != after:
-            require(ident in reviewed, f'Preserve human weather decision {ident} or supply its explicit --review')
-    if any(r['review'] == 'accepted' and r['id'] not in reviewed for r in old.values()):
-        require(document.get('sessionNote') == previous.get('sessionNote'),
-                'Changing the session link affects accepted weather entries')
-
-
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('manifest', type=Path)
-    actions = parser.add_mutually_exclusive_group(required=True)
-    actions.add_argument('--prepare', action='store_true', help='Print a working copy with its prior fingerprint')
-    actions.add_argument('--save', type=Path, help='Validate and save a completed working copy')
-    parser.add_argument('--review', action='append', default=[], metavar='ID',
-                        help='Apply the explicit human review decision for this ID')
-    parser.add_argument('--output-dir', type=Path, help='Separate directory for a comparison trial')
-    args = parser.parse_args()
-    bundle = open_bundle(args.manifest)
-    manifest = bundle['manifest']
-    directory = (args.output_dir or manifest.parent).resolve()
-    require(directory == manifest.parent or not list(directory.glob('*-session.yaml')),
-            'Another registered session cannot be the output directory')
-    path = output_path(manifest, directory)
-    require(path not in {bundle['root'] / rel for rel in bundle['fingerprints']}, 'Weather output aliases source')
-    with lock(bundle['root']):
-        scene_map.check_inputs(bundle)
-        raw = path.read_bytes() if path.exists() else None
-        previous = json.loads(raw) if raw is not None else {}
-        fingerprint = scene_map.draft.sha(raw) if raw is not None else None
-        if args.prepare:
-            document = previous or dict(schemaVersion=VERSION, provenance=provenance(bundle), observations=[])
-            working = dict(previousSha256=fingerprint, document=document)
-            if document['provenance'] != provenance(bundle):
-                working['currentProvenance'] = provenance(bundle)
-            print(json.dumps(working, ensure_ascii=False, indent=2))
-            return
-        draft = json.loads(args.save.read_bytes())
-        document = draft['document']
-        validate(bundle, document)
-        data = scene_map.encoded(document)
-        if raw == data:
-            return
-        require(draft['previousSha256'] == fingerprint, 'Weather observations changed. Inspect the latest file.')
-        check_decisions(previous, document, set(args.review))
-        require(current_hash(path) == fingerprint, 'Weather file changed before save')
-        atomic(directory, path.name, data)
+    observations.observation_cli(KEY, VERSION, validate, __doc__)
 
 
 if __name__ == '__main__':

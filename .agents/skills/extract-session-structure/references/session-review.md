@@ -28,6 +28,10 @@ The renderer takes each one-line entry, its review status, evidence UIDs and qua
 
 A review-only run reads the available observations. It makes no extraction or ledger changes. For a human decision, update the owning weather record first, then follow the [approved-entry handoff](weather-ledger.md) if the DM wants the selected lines added.
 
+## Climate, biome and human use
+
+The renderer shows environmental proposals from [the session’s environment observations](environment-observations.md). Each row names its kind, intended note, review status, source passage and whether it records a sighting, a usual condition or an attributed report. Report missing, partial or stale coverage as such. An empty extraction from a complete read means the transcript yielded no qualifying evidence. A review refresh alone never files an entry. Follow the [regional notes handoff](environment-ledger.md) when the DM selects observations to record.
+
 ## Prepare the review
 
 From the vault root, take a snapshot before drafting. Use a temporary path outside the session bundle for `DRAFT_JSON`.
@@ -71,7 +75,7 @@ Calibration from existing JSON:
 python3 .agents/skills/extract-session-structure/scripts/render_review.py SESSION_YAML --editorial DRAFT_JSON
 ```
 
-The renderer reads the six existing component files and the coordinator’s `cleaned/<stem>-weather-observations.json` when present. It writes `<stem>-structured-data-review.md` and `<stem>-time-watches.json` beside them and links the keyed files. When replacing older generic outputs, inspect both old files, check their conclusions against the owning extractions, and verify the new pair before retiring the superseded generated files within the approved migration scope. Recording time comes from the YAML-registered cleaned UID transcript, falling back to the prepared UID transcript when cleaned is not registered. Its headers contain ranges such as `[u0001 | 00:00:08.710-00:00:10.210 | DM]`. Polished Markdown markers contain character offsets, not recording timestamps. Do not use speaker-stat totals as recording length.
+The renderer reads the six component files plus the coordinator’s `cleaned/<stem>-weather-observations.json` and `cleaned/<stem>-environment-observations.json` when present. It writes `<stem>-structured-data-review.md` and `<stem>-time-watches.json` beside them and links the keyed files. When replacing older generic outputs, inspect both old files, check their conclusions against the owning extractions, and verify the new pair before retiring the superseded generated files within the approved migration scope. Recording time comes from the YAML-registered cleaned UID transcript, falling back to the prepared UID transcript when cleaned is not registered. Its headers contain ranges such as `[u0001 | 00:00:08.710-00:00:10.210 | DM]`. Polished Markdown markers contain character offsets, not recording timestamps. Do not use speaker-stat totals as recording length.
 
 The recording-length estimate is the timestamp extent, `latest end − earliest start`, across all UIDs, not necessarily the final UUID's end. Display the endpoints too; silence before the first or after the last timestamp and the complete audio-file duration remain unknown. For each segment JSON record, elapsed time spans its earliest UID start through its latest UID end (normally its first start and last end), including internal gaps and pauses. Sum those blocks by class; do not span intervening blocks of other classes or merge separate encounters. Speaking time covers only the UID timestamp intervals. Count overlapping milliseconds once in each measure, assigning overlaps to the earliest source block or utterance so class totals remain additive. Elapsed and speaking shares each use their own total. Report gaps between block spans separately from both totals.
 

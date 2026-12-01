@@ -1,42 +1,20 @@
-from contextlib import redirect_stdout
 from copy import deepcopy
-from io import StringIO
 import json
-from pathlib import Path
-import sys
-import tempfile
 import unittest
-from unittest.mock import patch
 
-from review_fixtures import registered_manifest
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-import render_review as review
+from observation_fixture import ObservationFixture
 import weather_observations as weather
 import weather_ledger as ledger
 
 
-class PlayedWeatherTest(unittest.TestCase):
-    def setUp(self):
-        temp = tempfile.TemporaryDirectory()
-        self.addCleanup(temp.cleanup)
-        self.vault = Path(temp.name).resolve()
-        for target in (review, weather.scene_map):
-            setting = patch.object(target, 'VAULT', self.vault)
-            setting.start()
-            self.addCleanup(setting.stop)
-        self.manifest = registered_manifest(self.vault, 'fixture-001', 'fixture-001-session.yaml')
-        self.manifest.write_text('sourceType: transcript\ncampaign: Regression\nsessionNumber: 999\n'
-                                 'transcriptProcessing:\n  artifacts:\n    polishedMarkdown:\n'
-                                 '      path: cleaned/inn.md\n')
-        self.manifest.with_name('inn.md').write_text(
+class PlayedWeatherTest(ObservationFixture):
+    transcript = (
             '%% u0001:0-8, u0002:0-2 %%\nDM: At the ferry inn on the 12th, you wake to sleet.\n\n'
             '%% u0002:2-5 %%\nPlayer: Here at the inn?\n\n'
             '%% u0003:0-8 %%\nDM: Sorry, cold rain. I used the 12th from the ferry forecast.\n')
-        self.session = self.vault / 'Session One.md'
-        self.session.write_text('---\ncampaign: dufr\nsessionNumber: 1\n---\n# Session One\n')
-        self.bundle = weather.open_bundle(self.manifest)
-        self.draft_file = self.vault / 'working.json'
+
+    def setUp(self):
+        super().setUp()
         self.row = dict(id='w01', date='The 12th, month uncertain', place='ferry inn',
                         weather='Cold rain fell at the inn.', review='proposed',
                         evidence=[dict(startUid='u0001', endUid='u0002', quote='you wake to sleet.'),
@@ -45,46 +23,12 @@ class PlayedWeatherTest(unittest.TestCase):
                         provenance=weather.provenance(self.bundle), observations=[self.row])
         self.path = weather.output_path(self.manifest, self.manifest.parent)
 
-    def cli(self, module, args):
-        out = StringIO()
-        with patch.object(sys, 'argv', ['script', str(self.manifest), *args]), redirect_stdout(out):
-            module.main()
-        return out.getvalue()
-
     def save(self, draft, *review_args):
         self.draft_file.write_text(json.dumps(draft))
         self.cli(weather, ['--save', str(self.draft_file), *review_args])
 
     def prepare(self):
         return json.loads(self.cli(weather, ['--prepare']))
-
-    def ordinary_inputs(self):
-        # Minimal current, mutually bound extractions with no movement or clock readings.
-        docs = {'time-markers': {'markers': []}, 'location-markers': {'places': {}, 'markers': []},
-                'combat': {'combats': []}, 'segments': {'segments': []},
-                'entity-map': {'entities': [], 'inputs': {'sessionInputs': self.bundle['inputs']}},
-                'interactions': {'inputs': {'transcript': {'sha256': self.bundle['sourceSha256']}}}}
-        bindings = {}
-        for key in ('entity-map', 'segments', 'combat', 'interactions', 'time-markers', 'location-markers'):
-            doc = docs[key]
-            doc['schemaVersion'] = review.VERSIONS[key]
-            if key in ('interactions', 'entity-map'):
-                doc['sessionYaml'] = self.bundle['sessionYaml']
-            else:
-                doc['provenance'] = weather.provenance(self.bundle)
-            if key == 'combat':
-                doc['provenance']['segments'] = dict(bindings['segments'], schemaVersion=review.VERSIONS['segments'])
-            elif key == 'interactions':
-                doc['inputs']['entityMap'] = bindings['entity-map']
-            path = self.manifest.with_name('fixture-001-' + key + '.json')
-            path.write_text(json.dumps(doc))
-            bindings[key] = dict(path=path.relative_to(self.vault).as_posix(), sha256=review.file_hash(path))
-
-    def render(self):
-        edit = json.loads(self.cli(review, ['--prepare']))
-        self.draft_file.write_text(json.dumps(edit))
-        self.cli(review, ['--editorial', str(self.draft_file)])
-        return self.manifest.with_name('fixture-001-structured-data-review.md').read_text()
 
     def test_review_only_distinguishes_older_empty_partial_stale_and_played(self):
         self.ordinary_inputs()

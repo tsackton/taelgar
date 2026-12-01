@@ -8,7 +8,7 @@ POV: modern
 
 %% AI maintained climate notes from chat, vault, and transcript review, used to inform climate and weather prediction %%
 
-These are the seasons, landscapes and local exceptions established in the vault or by the DM. Add a new description under the place or stretch of country it applies to, with its source or a brief attribution to the DM. A storm on a particular journey belongs in [[Weather in Play]]. The [[Climate and Environment#Find a region|Regional Atlas]] explains how the climate model connects these places.
+These are the seasons, landscapes and local exceptions established in the vault or by the DM. Add a new description under the place or stretch of country it applies to, with its source or a brief attribution to the DM. For a habitat seen on one journey, give the stretch traveled and the date if known. If someone describes what usually happens there, say who gave that account. A storm on a particular journey belongs in [[Weather in Play]]. How people use the land and water belongs in [[Agriculture and Seasonal Landscapes]]. The [[Climate and Environment#Find a region|Regional Atlas]] explains how the climate model connects these places.
 
 ## Dunmar and the Nevos
 
