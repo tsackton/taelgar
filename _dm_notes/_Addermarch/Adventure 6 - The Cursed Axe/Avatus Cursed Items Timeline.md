@@ -1,3 +1,6 @@
+---
+tags: [ai/research]
+---
 ## Basic Overview
 
 ### Weather

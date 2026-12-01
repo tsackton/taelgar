@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 # Tecnology in Taelgar-2
 
 This is a brainstorming note about technology in the current day of Taelgar-2 written by Codex and Tim Sackton. 

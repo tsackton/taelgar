@@ -1,3 +1,6 @@
+---
+tags: [ai/maintained]
+---
 # Lost in the Feywild Note Index
 
 This index collects the human-facing notes most directly relevant to the [[Lost in the Feywild]] adventure. It includes the campaign itself, notes linked from its episodes, books explicitly named in episode prose, and the final session recaps. Intermediate transcripts, beat contexts, cleanup artifacts, and generated session components are not individually listed.

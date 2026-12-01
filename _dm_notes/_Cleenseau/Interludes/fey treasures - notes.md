@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 # How the four trophies now divide
 
 | Trophy                     | Location                                                                            | Core question                                     |

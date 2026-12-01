@@ -1,5 +1,5 @@
 ---
-tags: [meta]
+tags: [meta, ai/maintained]
 campaign: chasm
 name: Into the Chasm - Note Index
 noPublish: true

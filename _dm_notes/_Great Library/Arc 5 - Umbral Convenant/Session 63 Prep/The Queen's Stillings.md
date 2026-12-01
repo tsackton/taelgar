@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 # The Queen's Stillings
 
 %% Speculative Session 63 prep generated at user request. This note develops the Stillings as adventure structure for [[Cairn Dor]] and should be reviewed after play. %%

@@ -1,3 +1,8 @@
+---
+tags: [ai/brainstorming]
+---
+
+
 ### Lord's Household
 
 - **Ysabeau du Vinge (Steward)** – The true day-to-day ruler of the town, she manages the lord’s affairs. She is stern, intelligent, and devoted to protecting Peydon, but knows she walks a tightrope. She might reveal crucial hints about the hag’s hidden power if persuaded.

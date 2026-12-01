@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 # Serethwyn Tor — Scale & Layout
 
 - **Fort footprint:** roughly **240 ft long × 160 ft wide** (oval hilltop enclosure).

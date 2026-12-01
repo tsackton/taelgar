@@ -1,5 +1,5 @@
 ---
-tags: [meta, status/check/ai]
+tags: [meta, ai/brainstorming]
 ---
 
 # E07 — Zaurmath's Broken Hall

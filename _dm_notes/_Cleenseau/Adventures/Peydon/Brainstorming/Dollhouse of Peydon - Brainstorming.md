@@ -1,3 +1,8 @@
+---
+tags: [ai/brainstorming]
+---
+
+
 Certainly! Here’s a revised take on **The Dollhouse of Peydon**, emphasizing it as a symbolic manifestation of the hag’s bargains and control, with clues that hint at its existence through uncanny details, subconscious glimpses, and eerie patterns.
 
 ---

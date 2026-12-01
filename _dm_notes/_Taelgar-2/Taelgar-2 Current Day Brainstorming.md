@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 # Dark Taelgar in the Current Day
 
 This note captures the current-day tone and broad structure of dark Taelgar. It is not yet a history of how the world reached this state, and the exact technology available remains provisional.

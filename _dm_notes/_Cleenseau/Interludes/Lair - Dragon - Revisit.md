@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 Yes, this is probably one of the best **post-arc interludes** because it is recognizably connected to a major earlier adventure, but it points toward treasure-hunting and planar ruin rather than immediately back toward Malach.
 
 It also has a clean premise:

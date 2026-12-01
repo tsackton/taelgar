@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 Yes. We discussed **Tafolwern** as the most obvious Tyrwinghan destination for the party if they leave Twilight’s Grace but do not want to go directly home.
 
 ## Tafolwern itself

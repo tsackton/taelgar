@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 Absolutely. I think just **one memorable visual hook** is enough. Something you can drop into a description without reading a paragraph.
 
 - **Lady Merien**: Elderly courtier in flowing silver-blue silks, always carrying a closed parasol.

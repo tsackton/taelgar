@@ -1,5 +1,5 @@
 ---
-tags: [meta, status/check/ai]
+tags: [meta, ai/maintained]
 ---
 # Vraedhul's Broken Lair — Design Resumption Guide
 
