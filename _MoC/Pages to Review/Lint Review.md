@@ -49,7 +49,7 @@ const inline = (parent, text, origin = sourcePath) => {
 };
 const noteTags = p => values(p.file.frontmatter?.tags).flatMap(t => String(t).toLowerCase().split(/[#,\s]+/));
 const has = (p, tag) => noteTags(p).includes(tag);
-const backlinks = p => new Set(values(p.file.inlinks).map(l => l.path)).size;
+const backlinks = p => p.backlinkCount;
 const byName = (a, b) => String(a.p.name || a.p.file.name).localeCompare(String(b.p.name || b.p.file.name));
 const within = (p, folder) => !folder || p.file.folder === folder || p.file.folder.startsWith(folder + "/");
 const nameMatches = (p, query) => [p.file.name, p.name, ...values(p.aliases)]
@@ -168,7 +168,24 @@ if (!currentVersion) {
     summary.textContent = "Cannot read linterVersion from Taelgar Note Linter. Open the specification and refresh this view.";
     return;
 }
-const pages = dv.pages("#status/check/lint").array().filter(p => has(p, "status/check/lint"));
+const pages = [];
+const byPath = new Map();
+for (const file of dv.app.vault.getMarkdownFiles()) {
+    const frontmatter = dv.app.metadataCache.getFileCache(file)?.frontmatter;
+    if (!frontmatter) continue;
+    const page = {name: frontmatter.name, aliases: frontmatter.aliases, lintVersion: frontmatter.lintVersion,
+        file: {path: file.path, name: file.basename, folder: file.parent?.path ?? "", frontmatter}, backlinkCount: 0};
+    if (!has(page, "status/check/lint")) continue;
+    pages.push(page);
+    byPath.set(file.path, page);
+}
+// Each source file contributes one backlink, even if it links to a target more than once.
+for (const destinations of Object.values(dv.app.metadataCache.resolvedLinks)) {
+    for (const path of Object.keys(destinations)) {
+        const page = byPath.get(path);
+        if (page) page.backlinkCount++;
+    }
+}
 const category = rule => {
     if (/^(pronunciation\.|metadata\.(names(?:_|\.)|pronunciation|language)|correctness\.name(?:$|_))/.test(rule)) return "names";
     if (/^(correctness\.|temporal\.)/.test(rule) || /(?:conflict|mismatch|chronology)/.test(rule)) return "conflicts";

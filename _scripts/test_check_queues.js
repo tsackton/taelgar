@@ -84,3 +84,24 @@ test("lint membership requires the exact YAML tag", () => {
     assert.equal(has(["status/check/lint/child"]), false);
     assert.equal(has("place, #status/check/lint"), true);
 });
+
+test("Obsidian cache changes immediately update lint membership", () => {
+    const collect = new Function("dv", fragment("const values = ", "const make = ") +
+        fragment("const noteTags = ", "const backlinks = ") +
+        fragment("const pages = [];", "const category = ") + "return pages;");
+    const files = ["Old", "New"].map(name => ({path: name + ".md", basename: name}));
+    const frontmatter = [{tags: ["status/check/lint"]}, {tags: []}];
+    const dv = {app: {vault: {getMarkdownFiles: () => files}, metadataCache: {
+        getFileCache: file => ({frontmatter: frontmatter[files.indexOf(file)]}),
+        resolvedLinks: {"Source.md": {"New.md": 3}, "Other.md": {"New.md": 1}},
+    }}};
+    assert.deepEqual(collect(dv).map(p => p.file.name), ["Old"]);
+    frontmatter[0].tags = [];
+    frontmatter[1] = {name: "Newly reviewed", tags: ["status/check/lint"], lintVersion: "3.5", aliases: ["New"]};
+    const pages = collect(dv);
+    assert.deepEqual(pages.map(p => p.file.name), ["New"]);
+    assert.equal(pages[0].name, "Newly reviewed");
+    assert.deepEqual(pages[0].aliases, ["New"]);
+    assert.equal(pages[0].lintVersion, "3.5");
+    assert.equal(pages[0].backlinkCount, 2);
+});

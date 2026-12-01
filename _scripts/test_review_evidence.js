@@ -32,6 +32,8 @@ test("keeps private, gated, generated and example text out of review excerpts", 
         "```markdown", "%% status/review: HIDDEN %%", "```",
         "<!-- status/review: HIDDEN -->", "> [!secret]", "> %% status/review: HIDDEN %%",
         "## DM Notes", "HIDDEN", "### Work", "%% HIDDEN %%", "## Article",
+        "%%^Campaign:none%%", "## DM Notes", "%%^Date:1749%%", "## Elsewhere",
+        "%%^End%%", "%% status/review: HIDDEN %%", "%%^End%%",
         "%% status/review: shared task %%", "Visible", "%%SECRET unterminated HIDDEN",
     ].join("\n");
     const evidence = helpers.readEvidence(source);

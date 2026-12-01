@@ -2,8 +2,8 @@
 const privatePath = path => /(?:^|\/)(?:_dm_|_dm_notes|\.secrets[^/]*)(?:\/|$)/i.test(path);
 const privateWording = /\b(?:secret|private|dm[ -]?notes?|dm[ -]?only|nonpublic|not for players)\b|(?:^|[\[/])_dm(?:_|_notes)\//i;
 
-// Remove fenced examples, HTML comments and explicitly marked DM sections before
-// looking for Obsidian comments. Unclosed private sections stay suppressed.
+// Keep delimiters in private headings and callouts so nested blocks close in order.
+const hiddenLine = "\u0000";
 function sharedLines(markdown) {
     const lines = String(markdown ?? "").replace(/^\uFEFF/, "").split(/\r?\n/);
     let start = 0;
@@ -11,7 +11,9 @@ function sharedLines(markdown) {
         start = lines.findIndex((line, i) => i > 0 && /^---\s*$/.test(line)) + 1;
         if (!start) return "";
     }
-    const text = lines.slice(start).join("\n").replace(/<!--[\s\S]*?(?:-->|$)/g, "");
+    const text = lines.slice(start).join("\n")
+        .replace(/%%\s*SECRET\b[\s\S]*?(?:%%|$)/gi, "")
+        .replace(/<!--[\s\S]*?(?:-->|$)/g, "");
     const result = [];
     let fence = "", privateHeading = 0, privateQuote = false;
     for (const line of text.split("\n")) {
@@ -26,10 +28,9 @@ function sharedLines(markdown) {
             if (privateHeading && heading[1].length <= privateHeading) privateHeading = 0;
             if (!privateHeading && /^(?:DM\b|GM\b|Private\b|Secrets?\b)/i.test(heading[2])) privateHeading = heading[1].length;
         }
-        if (privateHeading) continue;
         if (!/^\s*>/.test(line)) privateQuote = false;
         if (/^\s*>\s*\[!(?:secret|dm|gm|private)\b/i.test(line)) privateQuote = true;
-        if (!privateQuote) result.push(line);
+        result.push((privateHeading || privateQuote ? hiddenLine : "") + line);
     }
     return result.join("\n");
 }
@@ -39,7 +40,9 @@ function readEvidence(markdown) {
     const comments = [], visible = [], blocks = [];
     let povNotes = "", cursor = 0, laterChange = false;
     const laterChangeLinks = new Set();
-    function content(text) {
+    const hiddenAt = pos => source[source.lastIndexOf("\n", pos - 1) + 1] === hiddenLine;
+    function content(raw) {
+        const text = raw.split("\n").filter((line, i) => !line.startsWith(hiddenLine) && !(i === 0 && hiddenAt(cursor))).join("\n");
         if (!blocks.length) visible.push(text);
         else if (blocks.at(-1).pov) blocks.at(-1).text += text;
         else if (blocks.at(-1).lint) {
@@ -62,6 +65,7 @@ function readEvidence(markdown) {
         if (end === -1) break;
         cursor = end + 2;
         const token = source.slice(begin + 2, end).trim();
+        const hidden = hiddenAt(begin) || token.includes(hiddenLine);
         if (/^\^End$/i.test(token)) {
             const block = blocks.pop();
             if (block?.pov && !privateWording.test(block.text)) {
@@ -69,9 +73,9 @@ function readEvidence(markdown) {
                 if (coverage) povNotes = coverage[1].trim();
             }
         } else if (token.startsWith("^")) {
-            blocks.push({pov: !blocks.length && /^\^povNotes:v1$/i.test(token),
-                lint: !blocks.length && /^\^Lint$/i.test(token), text: ""});
-        } else if (!blocks.length && token && !/^(?:Sources?:|DM\b|Meta\b|Notes\s*$|SECRET)/i.test(token)
+            blocks.push({pov: !hidden && !blocks.length && /^\^povNotes:v1$/i.test(token),
+                lint: !hidden && !blocks.length && /^\^Lint$/i.test(token), text: ""});
+        } else if (!hidden && !blocks.length && token && !/^(?:Sources?:|DM\b|Meta\b|Notes\s*$|SECRET)/i.test(token)
             && !privateWording.test(token)) {
             comments.push(token);
         }
