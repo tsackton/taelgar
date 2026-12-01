@@ -1,0 +1,29 @@
+.taelgar-review-queue .rq-filters,
+.taelgar-review-queue .rq-pager {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: .65rem .9rem;
+    margin-block: .8rem;
+}
+.taelgar-review-queue .rq-filters {
+    padding: .85rem;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: var(--radius-m, 8px);
+    background: var(--background-secondary);
+}
+.taelgar-review-queue label { display: grid; gap: .2rem; }
+.taelgar-review-queue label span,
+.taelgar-review-queue small,
+.taelgar-review-queue .rq-muted { color: var(--text-muted); font-size: var(--font-ui-small); }
+.taelgar-review-queue select,
+.taelgar-review-queue input { max-width: min(18rem, 100%); }
+.taelgar-review-queue .rq-pager { align-items: center; }
+.taelgar-review-queue [role=status] { margin-inline-end: auto; font-variant-numeric: tabular-nums; }
+.taelgar-review-queue .rq-results { overflow-x: auto; }
+.taelgar-review-queue table { width: 100%; }
+.taelgar-review-queue td { vertical-align: top; overflow-wrap: anywhere; }
+.taelgar-review-queue td:first-child { min-width: 10em; }
+.taelgar-review-queue small { display: block; }
+.taelgar-review-queue details { margin-top: .3rem; font-size: var(--font-ui-small); }
+.taelgar-review-queue summary { color: var(--text-accent); cursor: pointer; }

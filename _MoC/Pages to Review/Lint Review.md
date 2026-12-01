@@ -1,10 +1,13 @@
+---
+tags: [status/check/ai]
+---
 # Lint Review
 
 Choose a queue, narrow it to a folder or topic, and review ten notes at a time. **Names only** selects notes whose parsed findings all concern naming, language, or pronunciation. Expand a row to read every open finding and its proposals; source links open the cited notes.
 
 This page reads the existing reports; it does not run the linter, validate proposals, or change notes. Category assignments use rule IDs and are browsing aids. Current-version reports are selected by default using [[Taelgar Note Linter]]. Cards count notes, and categories may overlap. Reports that cannot be parsed remain accessible under **Inspect report**.
 
-Review AI-edited content separately in [[AI Review]]. Requires Dataview JavaScript queries. Filters and position persist in this window's session; note edits appear after Dataview refreshes.
+Open [[Name Review]] for unsettled names and placeholders, or [[AI Review]] for AI-edited content. Filters and position persist in this window's session. Dataview refreshes the queue after note edits.
 
 ```dataviewjs
 const reviewKind = "lint";
@@ -44,7 +47,7 @@ const inline = (parent, text, origin = sourcePath) => {
     }
     parent.appendChild(doc.createTextNode(text.slice(end)));
 };
-const noteTags = p => values(p.file.etags).map(t => String(t).replace(/^#/, ""));
+const noteTags = p => values(p.file.frontmatter?.tags).flatMap(t => String(t).toLowerCase().split(/[#,\s]+/));
 const has = (p, tag) => noteTags(p).includes(tag);
 const backlinks = p => new Set(values(p.file.inlinks).map(l => l.path)).size;
 const byName = (a, b) => String(a.p.name || a.p.file.name).localeCompare(String(b.p.name || b.p.file.name));
@@ -167,21 +170,45 @@ if (!currentVersion) {
 }
 const pages = dv.pages("#status/check/lint").array().filter(p => has(p, "status/check/lint"));
 const category = rule => {
-    if (/^(metadata\.(names(?:_|\.)|pronunciation|language)|correctness\.name(?:$|_))/.test(rule)) return "names";
+    if (/^(pronunciation\.|metadata\.(names(?:_|\.)|pronunciation|language)|correctness\.name(?:$|_))/.test(rule)) return "names";
     if (/^(correctness\.|temporal\.)/.test(rule) || /(?:conflict|mismatch|chronology)/.test(rule)) return "conflicts";
     if (/^coverage\.(established_fact_missing|later_material_change)/.test(rule)) return "coverage";
     return "other";
 };
 const parse = text => {
-    const blocks = [...text.matchAll(/^%%\^Lint%%[ \t]*\r?\n([\s\S]*?)^%%\^End%%/gm)];
-    if (blocks.length !== 1) return {findings: [], problem: blocks.length ? "Multiple Lint blocks" : "Missing or incomplete Lint block"};
-    const section = blocks[0][1].split(/^### Open findings\s*$/m);
-    if (section.length !== 2) return {findings: [], problem: "Missing or repeated Open findings heading"};
-    const open = section[1].split(/^### /m)[0];
-    const tasks = [...open.matchAll(/^- \[ \] ([\s\S]*?)(?=^- \[[ xX]\] |$(?![\s\S]))/gm)];
-    const findings = tasks.map(m => {
-        const match = m[1].match(/^\*\*(Error|Warning|Suggestion)\s*[—–-]\s*([^:*]+):\*\*\s*([\s\S]*)/i);
-        if (!match) return {severity: "unknown", rule: "Unparsed finding", category: "other", text: m[1].trim()};
+    // A proposed passage can contain a complete Date block, a heading, or a task.
+    // Use the original lines for display and only unfenced lines for structure.
+    const lines = text.split(/\r?\n/);
+    let fence = "";
+    const structure = lines.map(line => {
+        const marker = line.match(/^\s*(`{3,}|~{3,})(.*)$/);
+        if (fence) {
+            if (marker && marker[1].startsWith(fence) && !marker[2].trim()) fence = "";
+            return "";
+        }
+        if (marker) {
+            fence = marker[1];
+            return "";
+        }
+        return line.trimEnd();
+    });
+    const starts = structure.flatMap((line, i) => line === "%%^Lint%%" ? [i] : []);
+    if (starts.length !== 1) return {findings: [], problem: starts.length ? "Multiple Lint blocks" : "Missing or incomplete Lint block"};
+    const end = structure.indexOf("%%^End%%", starts[0] + 1);
+    if (end < 0) return {findings: [], problem: "Missing or incomplete Lint block"};
+    const headings = structure.flatMap((line, i) => i > starts[0] && i < end && line === "### Open findings" ? [i] : []);
+    if (headings.length !== 1) return {findings: [], problem: "Missing or repeated Open findings heading"};
+    const next = structure.findIndex((line, i) => i > headings[0] && /^#{1,3}\s/.test(line));
+    const limit = next >= 0 ? Math.min(next, end) : end;
+    const tasks = [];
+    for (let i = headings[0] + 1; i < limit; i++) {
+        if (/^- \[[ xX]\] /.test(structure[i])) tasks.push(i);
+    }
+    const findings = tasks.flatMap((i, n) => {
+        if (!structure[i].startsWith("- [ ] ")) return [];
+        const body = lines.slice(i, tasks[n + 1] ?? limit).join("\n").slice(6).trim();
+        const match = body.match(/^\*\*(Error|Warning|Suggestion)\s*[—–-]\s*([^:*]+):\*\*\s*([\s\S]*)/i);
+        if (!match) return {severity: "unknown", rule: "Unparsed finding", category: "other", text: body};
         const rule = match[2].trim();
         return {severity: match[1].toLowerCase(), rule, category: category(rule), text: match[3].trim()};
     });
