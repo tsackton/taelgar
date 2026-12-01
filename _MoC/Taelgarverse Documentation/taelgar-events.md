@@ -1,6 +1,9 @@
+---
+tags: [status/check/ai]
+---
 # `taelgar-events`
 
-Use `taelgar-events` to render a chronological table with **Date**, **Event**, and **File** columns. It is available in Taelgarverse for Obsidian 3.3.0 and on the website.
+Use `taelgar-events` in Obsidian or on the website to render a chronological table with **Date**, **Event**, and **File** columns.
 
 This example includes authored dates from event notes and from people known to the Dunmar Fellowship. It also includes dated lifecycle entries from those sources.
 
@@ -19,9 +22,12 @@ sources:
 
 | Option | Behavior |
 | --- | --- |
-| `yearStart` | Required. Use a DR year or a quoted `YYYY-MM-DD` date. A year starts on January 1. |
+| `yearStart` | Use a DR year or a quoted `YYYY-MM-DD` date. A year starts on January 1. |
 | `yearEnd` | Defaults to `yearStart`. A year ends on December 31. Both bounds are inclusive. |
-| `includeLifecycle` | Include dated starts and ends, such as births, deaths, foundings, and destructions. Defaults to `false`. |
+| `from`, `through` | Alternative to `yearStart` and `yearEnd`. Accepts dates in registered calendars. For example, `from: DN Nayan 192` on its own queries that year. An optional `through` is inclusive. |
+| `dateCalendar` | Calendar ID for the Date column. Defaults to `DR`. If a conversion is unavailable or uncertain, the authored date remains visible. |
+| `includeLifecycle` | Use `true` for all four dated lifecycle fields or a list such as `[born, died]`. The other fields are `created` and `destroyed`. Defaults to `false`. |
+| `includeRecurring` | Use `true` for both annual and lunar entries, or `[annual]` or `[lunar]` to choose. Defaults to `false`. The usual source selectors apply. |
 | `includeTravel` | Include dated arrivals, moves, visits, and departures from `whereabouts`. Defaults to `false`. |
 | `heading` | Add an **Events** H2 with `true`. Defaults to `false`. |
 | `show` | `both` is the default. Use `website` or `obsidian` for one host. |
@@ -44,14 +50,19 @@ Use a registered campaign ID such as `dufr` or `clee` for `knownTo` and `campaig
 
 ## Dates and visibility
 
-Authored events come from frontmatter `DR` and from Markdown list items with an inline `DR::` field. Use `DR_end` or a date string with `to` to record a range. A range appears once when it overlaps the requested window. Year and month precision is preserved in the date label.
+Frontmatter `DR` with optional `DR_end` and an equivalent `calendarEvents.once` describe one event in both the calendar and timeline. A one-off needs no query switch. See [[Calendar Events]] for the frontmatter examples. A range appears once when it overlaps the requested window. Year and month precision is preserved.
+
+A Markdown list item contributes a row when it contains a date field keyed by a registered calendar ID. Use the calendar's `_end` field for the second endpoint, or the existing single-field `date to date` spelling.
 
 ```markdown
 - (DR:: 1549), fall: The [[Bloodlust Wars]] end.
 - (DR:: 1749-06-15) (DR_end:: 1749-06-17): The delegation meets in Tollen.
+- (CY:: 3902) The city is founded.
 ```
 
 Recognized qualifiers such as `fall:` and `morning:` appear in the date label and help order events. Double parentheses around an inline date field record uncertainty.
+
+Dates in ordinary prose display in place. For example, `(DR:: 1748-07-23){as=CY format=long}` displays the date in CY. Use `short` or `long` for the format. An unknown calendar or a range written with two start fields, such as `(DR:: 1700) - (DR:: 1703)`, sends the entry to [[Date Review]]. Correcting the source updates the timeline.
 
 The block skips its own source note and notes under `Worldbuilding`, underscore-prefixed folders, or dot-prefixed folders. Obsidian uses the whole requested date window, including local date and campaign variants. The website applies publication and reader-context visibility. It shows an event range or partial date once its latest possible date is within the reader’s context.
 

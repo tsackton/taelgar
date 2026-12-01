@@ -1,12 +1,15 @@
+---
+tags: [status/check/ai]
+---
 # Calendar Events
 
-Taelgarverse 3.4.1 reads event dates from note frontmatter in the Obsidian campaign calendar. Turn on **Enable campaign calendar** in the Taelgarverse settings and run **Taelgarverse: Open campaign calendar**. Select a date to see its events and sky details. Event titles link to their source notes.
+Turn on **Enable campaign calendar** in the Taelgarverse settings and run **Taelgarverse: Open campaign calendar**. Select a date to see its events and sky details. Event titles link to their source notes.
 
 Use `DR` and `DR_end` for a straightforward historical event. Use `calendarEvents` for a one-off in another reckoning, a recurring observance, or an entry with its own name or time of day.
 
 ## One-off events with DR and DR_end
 
-Use the `event` tag and a complete DR date. The month grid accepts both `YYYY-MM-DD` and year/day-of-year, such as `"1749/202"`. `DR_end` is optional and inclusive. Omit it for a one-day event. This is the range on [[Chardon-Dunmar War]].
+On any eligible source note, give the date to the precision you know. The month grid accepts both `YYYY-MM-DD` and year/day-of-year, such as `"1749/202"`. `DR_end` is optional and inclusive. Omit it for a single event. This is the range on [[Chardon-Dunmar War]].
 
 ```yaml
 tags: [event]
@@ -14,16 +17,18 @@ DR: 1747-05-28
 DR_end: 1749-07-25
 ```
 
-The explicit equivalent uses `once`. Give it a calendar ID and a complete start date. The optional end follows the same rules.
+The explicit equivalent uses `once`. Give it a calendar ID and start date. The optional end follows the same rules.
 
 ```yaml
 calendarEvents:
   - once: { calendar: DR, start: "1747-05-28", end: "1749-07-25" }
 ```
 
-Both forms can coexist on a note. If an explicit `once` entry covers the same dates as the note’s shortcut, the calendar shows the explicit entry once and uses its details. Recurring entries on the same note are independent.
+Both forms can coexist on a note. If an explicit `once` entry describes the same event as the note’s shortcut, the calendar shows it once and uses its details. On a session note, a single unnamed `once` can give the session span. An explicitly named or timed event on that note is a separate occurrence. Recurring entries are independent.
 
-`DR` and `DR_end` also serve as historical or session dates elsewhere in the vault. See [[Metadata Specification#Date Formats|Date Formats]] for those conventions and [[taelgar-events]] for chronological tables, which can also use year- or month-level dates. The campaign month grid places events on complete dates.
+A year such as `1749` or a month such as `"1749-07"` appears under **Dates with limited precision** in each matching month. A span with imprecise endpoints appears under **Ongoing** on days it certainly covers. A single event known only to the month gets one entry in that month's list.
+
+Use **Sessions** to show sessions for a campaign. Under **Additional events**, select births, deaths, creations and foundings, destructions, or dated list entries. These switches apply to the open calendar view. See [[taelgar-events]] for timeline options, inline dates and calendar conversions. [[Date Review]] lists date errors with links to their source.
 
 ## Annual events
 
