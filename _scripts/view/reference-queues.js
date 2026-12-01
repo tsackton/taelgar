@@ -83,9 +83,9 @@ function dmQueue() {
         return;
     }
     const field = (fm, key, accepted) => {
-        if (!Object.hasOwn(fm, key)) return {show: "Missing", state: "missing"};
+        if (!Object.hasOwn(fm, key)) return {show: "Not recorded", state: "absent"};
         const raw = fm[key];
-        if (raw == null || (typeof raw === "string" && !raw.trim())) return {show: "Blank", state: "missing"};
+        if (raw == null || (typeof raw === "string" && !raw.trim())) return {show: "Blank", state: "blank"};
         if (typeof raw === "string" && accepted.includes(raw)) return {show: raw, state: "valid"};
         return {show: JSON.stringify(raw), state: "invalid"};
     };
@@ -94,22 +94,24 @@ function dmQueue() {
         const area = areaOf(file);
         if (area === "Other indexed notes") continue;
         const fm = metadata(file);
+        if (!Object.hasOwn(fm, "dm_owner") && !Object.hasOwn(fm, "dm_notes")) continue;
         const owner = field(fm, "dm_owner", owners);
         const notes = field(fm, "dm_notes", attestations);
         const issues = [];
-        if (owner.state === "missing") issues.push("Owner missing or blank");
-        if (notes.state === "missing") issues.push("Attestation missing or blank");
+        if (owner.state === "blank") issues.push("Blank owner");
+        if (notes.state === "blank") issues.push("Blank attestation");
         if (owner.state === "invalid") issues.push("Unrecognized owner");
         if (notes.state === "invalid") issues.push("Unrecognized attestation");
-        const group = issues.length ? ["Fields to review", ...issues] : ["Both fields recorded"];
+        const group = [owner.state === "absent" ? "Attestation only" : notes.state === "absent" ? "Owner only" : "Both fields present"];
+        if (issues.length) group.push("Fields to review", ...issues);
         rows.push({...note(file, fm), area, group, issues, owner: owner.show, attestation: notes.show});
     }
     return dv.view("_scripts/view/review-queue", {
         id: "dm-metadata", rows,
         columns: [{key: "owner", label: "DM owner"}, {key: "attestation", label: "DM notes"}, {key: "issues", label: "To review"}],
         filters: [{key: "area", label: "Vault area", options: options(["Reference", "Campaigns", "Primary Sources", "Worldbuilding"]), defaultValue: "Reference"},
-            {key: "group", label: "Field state", options: options(["Fields to review", "Owner missing or blank", "Attestation missing or blank",
-                "Unrecognized owner", "Unrecognized attestation", "Both fields recorded"])},
+            {key: "group", label: "Field state", options: options(["Fields to review", "Blank owner", "Blank attestation",
+                "Unrecognized owner", "Unrecognized attestation", "Owner only", "Attestation only", "Both fields present"])},
             {key: "owner", label: "DM owner"}, {key: "attestation", label: "DM notes"}],
     });
 }
