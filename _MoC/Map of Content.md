@@ -1,3 +1,6 @@
+---
+tags: [status/check/ai]
+---
 # Map of Content
 
 This directory contains information about how the vault is organized, including file structure, tags, and other metadata/front matter. It also contains information about how various frontmatter is used, and collections of pages to review and other cleanup auto-generated from frontmatter. 
@@ -37,4 +40,4 @@ Metadata is primarily used to control automatic header generation, and allow dat
 - Data Cleaning: Contains various pages with queries that are meant to uncover bad data in various ways. These are generally speaking either notes that should have specific frontmatter but don't, or various kinds of bad or obsolete data. 
 - Data Quality: Contains various pages with queries meant to uncover potentially missing things, or various other kinds of issues that don't rise to the level of major data issues 
 - Queries: Contains examples of various useful dataview and dataviewjs queries that might be reused; also contains information about how to write new queries. (formerly "Examples")
-- Pages to Review: Contains pages that need review in various ways, usually based on status tags and/or dm_notes.
+- [[Pages That Need Review|Pages to Review]] collects the editorial queues, metadata reviews, and reference-note browser.

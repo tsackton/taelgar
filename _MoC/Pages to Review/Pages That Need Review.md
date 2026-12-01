@@ -1,80 +1,35 @@
+---
+tags: [meta, status/check/ai]
+---
 # Pages That Need Review
 
-This page collects open checks. See [[Note Status]] for the meaning of each tag.
+## Checks
 
-## Review
+| Queue | Open it to review |
+| --- | --- |
+| [[Lint Review]] | Findings and proposed corrections from completed lints |
+| [[Name Review]] | Unsettled names and temporary names marked with tildes |
+| [[Reviewer and Error Checks]] | Questions assigned to Mike or Tim and reported factual errors |
+| [[AI Review]] | Agent edits awaiting human review |
+| [[Editorial Review]] | A specific editorial decision recorded on a note |
 
-### Needs AI Cleanup
+## Work to do
 
-```dataview
-TABLE join(split(file.path, "/", 2), "/") as Folder, 
-      length(file.inlinks) as Backlinks
-FROM #status/check/ai
-FLATTEN length(file.inlinks) AS BacklinkCount
-SORT join(split(file.path, "/", 2), "/"), BacklinkCount DESC
-```
+| Queue | Open it to review |
+| --- | --- |
+| [[Pages that Need Cleanup|Images, maps, and text]] | Requested illustrations, cartographic work, and prose revisions |
+| [[Metadata Review]] | Recorded metadata awaiting confirmation, metadata edits still to make, and whereabouts work |
+| [[Pages That Need Game Updates|Game updates]] | Deferred changes by campaign, with the article’s POV and recorded reason |
+| [[Pages That Need Finishing|Stubs and work in progress]] | Shortlists by backlinks and campaign folder, plus unfinished formatting |
 
-### Need Lint Cleanup
-currentLinterVersion:: "3.5"
+## Browse and audit
 
-Has the lint status tag and the current linter version. 
+- [[Reference Note Review]] — browse current lint-clean reference notes, outstanding human work after lint, and status-free notes with older or missing lint.
+- [[People Known To Review]] — compare a party’s recorded knowledge with links and interactions from its campaign.
+- [[DM Metadata Review]] — review ownership and attestations about material held outside the shared record.
+- [[AI Designations]] — browse notes kept in AI-generated form by designation.
+- [[Pages in Staging]] and [[Tentative Notes]] — review filing candidates and subjects whose place in the setting is unsettled.
+- [[Link Cleanup]], [[Dangling Links]], and [[Unresolved Links]] — inspect links into development material and missing targets.
+- [[Recent Changes]] and [[Recently Created]] — browse recently edited or added notes.
 
-```dataview
-TABLE join(split(file.path, "/", 2), "/") as Folder, 
-      length(file.inlinks) as Backlinks
-FROM #status/check/lint
-WHERE lintVersion = this.currentLinterVersion
-FLATTEN length(file.inlinks) AS BacklinkCount
-SORT join(split(file.path, "/", 2), "/")
-```
-
-### Check: Mike
-```dataview
-list from #status/check/mike and !#status/check/tim
-```
-
-### Check: Tim
-```dataview
-list from #status/check/tim and !#status/check/mike
-```
-
-### Check: Mike & Tim
-```dataview
-list from #status/check/tim and #status/check/mike
-```
-
-## Errors
-
-```dataview
-TABLE join(split(file.path, "/", 2), "/") as Folder, 
-      length(file.inlinks) as Backlinks
-FROM #status/check/errors and !"Worldbuilding" and !"_DM_"
-FLATTEN length(file.inlinks) AS BacklinkCount
-SORT BacklinkCount DESC, join(split(file.path, "/", 2), "/")
-```
-## Names
-
-### Needs Name Confirmation
-```dataview
-list from #status/check/name and !"Worldbuilding"
-where !contains(file.name, "~")
-sort file.name
-```
-### Needs Official Name
-```dataview
-list from !"Worldbuilding"
-where contains(file.name, "~")
-sort file.name
-```
-
-## Metadata awaiting confirmation
-
-Review the recorded values on these notes. For metadata edits still to make, see [[Pages that Need Cleanup#Tagged Metadata Cleanup|metadata cleanup]].
-
-```dataview
-LIST
-FROM #status/check/metadata
-WHERE econtains(split(lower(join(file.frontmatter.tags, " ")), "[#,\\s]+"), "status/check/metadata")
-SORT file.name ASC
-```
-
+See [[Note Status]] for the tag definitions.
