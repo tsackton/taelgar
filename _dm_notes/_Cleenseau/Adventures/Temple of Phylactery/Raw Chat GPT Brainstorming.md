@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 Here are a few ideas for an ancient ruin filled with traps, tricks, and puzzles where one piece of Malach’s phylactery is hidden:
 
 ### 1. **The Sunken Halls of Ehlvaris**

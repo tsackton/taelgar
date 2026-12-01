@@ -1,5 +1,5 @@
 ---
-tags: [background]
+tags: [background, ai/brainstorming]
 name: History of Taelgar - Non-Canonical Ideas
 noPublish: true
 dm_owner: joint

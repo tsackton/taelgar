@@ -1,5 +1,5 @@
 ---
-tags: [meta, status/check/ai]
+tags: [meta, ai/maintained]
 noPublish: true
 name: Nevos and southern climates
 POV: modern

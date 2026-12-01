@@ -1,3 +1,6 @@
+---
+tags: [ai/research]
+---
 # Session 63 Background
 
 %% AI note: This note collates existing vault material for Session 63 prep. It does not add new canon. Session-note records are treated as the strongest source; older DM planning notes are included only where useful and are flagged when they may have been superseded by play. %%

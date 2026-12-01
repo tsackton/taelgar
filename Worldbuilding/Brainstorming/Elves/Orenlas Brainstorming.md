@@ -1,4 +1,5 @@
 ---
+tags: [ai/brainstorming]
 dm_owner: joint
 dm_notes: none
 ---

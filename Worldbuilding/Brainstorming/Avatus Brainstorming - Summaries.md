@@ -1,3 +1,6 @@
+---
+tags: [ai/research]
+---
 ## Avatus Brainstorming (AI Summary)
 
 Codex summary of all notes that mention Avatus. 

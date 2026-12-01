@@ -1,5 +1,5 @@
 ---
-tags: [meta, status/check/ai]
+tags: [meta, ai/brainstorming]
 ---
 # Campaign 3 — Green Sea Overview
 

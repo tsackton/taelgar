@@ -1,5 +1,5 @@
 ---
-tags: [background]
+tags: [background, ai/research]
 name: History of Taelgar - Open Questions
 noPublish: true
 dm_owner: joint

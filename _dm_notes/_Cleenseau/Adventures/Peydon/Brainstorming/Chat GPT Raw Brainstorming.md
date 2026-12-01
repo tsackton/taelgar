@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 
 ---
 headerVersion: 2023.11.25

@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 Thought for 20 seconds
 
 Okay, so the user is creating a D&D adventure for 4 level 6 players. The main antagonist is a hag who's taken over a village through bargains. The key points are:

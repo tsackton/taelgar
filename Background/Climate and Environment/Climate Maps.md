@@ -1,5 +1,5 @@
 ---
-tags: [meta]
+tags: [meta, ai/maintained]
 noPublish: true
 name: Climate Maps
 POV: modern

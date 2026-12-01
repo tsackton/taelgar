@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 ### **The Hollow Watcher Encounter**
 
 **Theme**: _A tragic fusion of a seer’s corpse and Umidzka’s nihilistic power, the Hollow Watcher embodies despair and the Void Mind’s hunger to unmake life._

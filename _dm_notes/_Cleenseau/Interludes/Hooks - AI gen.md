@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 These are all **postwar cleanup episodes**: recognizable allies, consequences of Malach’s reign, and a problem that ends cleanly after one or two sessions. The underlying campaign callbacks are grounded in the earlier notes, while the specific incidents below are new possibilities.
 
 ## 1. A Soldier’s Funeral Without a Body

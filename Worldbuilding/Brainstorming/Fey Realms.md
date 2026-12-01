@@ -1,3 +1,6 @@
+---
+tags: [ai/brainstorming]
+---
 A list of ideas for fey realms, largely unedited from ChatGPT. 
 
 ## Full Realms

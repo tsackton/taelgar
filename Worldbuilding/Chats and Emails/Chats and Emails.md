@@ -1,3 +1,6 @@
+---
+tags: [ai/maintained]
+---
 # Chats and Emails
 
 This folder preserves worldbuilding correspondence and older development documents as readable source notes. These exchanges record proposals, alternatives, disagreements, and decisions in their original context; inclusion here does not by itself make an idea canon. Imports should preserve authorship, dates, substantive wording, and uncertainty rather than turn conversations into lore summaries.

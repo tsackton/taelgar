@@ -1,5 +1,5 @@
 ---
-tags: [meta, status/check/ai]
+tags: [meta, ai/maintained]
 noPublish: true
 name: Western coast and Sentinel climates
 POV: modern

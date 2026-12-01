@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T11:22:11-04:00"
 lintVersion: "3.5"
-tags: [meta]
+tags: [meta, ai/research]
 name: Climate and Weather Constraints
 noPublish: true
 POV: modern

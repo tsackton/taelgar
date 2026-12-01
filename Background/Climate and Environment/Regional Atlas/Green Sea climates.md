@@ -1,5 +1,5 @@
 ---
-tags: [meta, status/check/ai]
+tags: [meta, ai/maintained]
 noPublish: true
 name: Green Sea climates
 POV: modern

@@ -1,5 +1,5 @@
 ---
-tags: [meta]
+tags: [meta, ai/maintained]
 noPublish: true
 name: Regional circulation lookup
 POV: modern
