@@ -1356,7 +1356,7 @@ class SessionNoteComponentsTest(unittest.TestCase):
         ).read_text(encoding="utf-8")
         self.assertIn("<!-- SLOT: session.dr_end -->\n1730-01-27", info_text)
         self.assertIn(
-            "<!-- SLOT: session.dr_range_inline -->\n(DR:: 1730-01-25) to (DR:: 1730-01-27)",
+            "<!-- SLOT: session.dr_range_inline -->\n(DR:: 1730-01-25) to (DR_end:: 1730-01-27)",
             info_text,
         )
 

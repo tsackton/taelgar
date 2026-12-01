@@ -1331,7 +1331,7 @@ def format_dr_range_inline(dr_start: str, dr_end: str) -> str:
     start = (dr_start or "").strip()
     end = (dr_end or "").strip()
     if end and end != start:
-        return f"(DR:: {start}) to (DR:: {end})"
+        return f"(DR:: {start}) to (DR_end:: {end})"
     return f"(DR:: {start})"
 
 
