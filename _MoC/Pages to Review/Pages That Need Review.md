@@ -5,6 +5,7 @@
 | Queue | Open it to review |
 | --- | --- |
 | [[Lint Review]] | Findings and proposed corrections from completed lints |
+| [[Date Review]] | Invalid event dates, repeated start fields, and unsupported calendar tags |
 | [[Name Review]] | Unsettled names and temporary names marked with tildes |
 | [[Reviewer and Error Checks]] | Questions assigned to Mike or Tim and reported factual errors |
 | [[AI Review]] | Agent edits awaiting human review |
