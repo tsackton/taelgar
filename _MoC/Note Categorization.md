@@ -1,5 +1,8 @@
+---
+tags: [status/check/ai]
+---
 # Note Categorization
-*last update: Sep 29th 2026*
+*last update: Dec 1st 2026*
 
 linterDescriptiveTags:: "person", "power", "place", "event", "object", "group", "ancestry", "creature", "session-note", "story", "source", "background", "meta"
 linterDescriptiveTagAliases:: {"item": "object", "primary-source": "source", "organization": "group"}
@@ -298,3 +301,16 @@ The meta tag does not currently expect additional metadata, and does not have a 
 There are two other tags that can be added to clarify the page but one of these items on its own is not sufficient to remove the page from the missing tags list:
 * **religion**: a page something about a specific religion. Use a subtype to define the type of religion. Also should be used for organization and deity pages that are part of this religion, i.e. religion/mosnumena should get all of the pages about the Mos Numena religion.
 * **testcase**: this page makes use of complex Javascript features and is a good page for testing changes with
+
+## AI tags
+
+Use `ai` and its descendants for notes intentionally kept in AI-generated form, with no expectation of human prose cleanup. Put the most specific applicable tag in YAML alongside the note’s descriptive tag, for example `tags: [meta, ai/research]`. A descendant includes the meaning of `ai` on its own.
+
+| Tag | How to use the note |
+| --- | --- |
+| `ai` | The generated form is accepted. Use the note’s sources, purpose, and any adoption decision to judge its claims. |
+| `ai/maintained` | A living reference kept current through authorized edits. Use an adopted model, such as the climate model, within its stated scope. Its predictions can guide prep. The record of play establishes what happened on a particular day. |
+| `ai/research` | A source-linked survey or report. Follow its references when relying on a claim. Distinguish observations from the author’s calculations and inferences, and preserve disagreements between sources. |
+| `ai/brainstorming` | Generated possibilities kept for later development. Treat them as proposals until a human adopts them. Cite the record of that decision when using an adopted idea as lore. |
+
+Keep maintained references with their subject. `Worldbuilding/Research and Mechanics` and `Worldbuilding/Brainstorming` can hold research and ideas suitable for Git sharing. `Worldbuilding/Agentic Review` holds local, Git-ignored work. The publisher excludes `Worldbuilding`. Elsewhere, use the existing [[Metadata Specification#Taelgarverse|publication controls]] to keep a note or folder unpublished.

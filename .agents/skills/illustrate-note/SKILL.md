@@ -154,7 +154,7 @@ Read the current [Image Callouts](../../../_MoC/Taelgarverse%20Documentation/Ima
 
 Use `right standard` for a typical aside, `figure standard` for a scene, or `hero` for a selected wide image. Resolve filename collisions before using bare image embeds. Offer a gallery only when the images belong together at the same point in the text.
 
-Keep the summary in chat unless the user requests a Markdown file at a specified location. Preview the contents and any replacement scope before a write not already authorized. Follow that location's content-note metadata and status rules, including the no-tags exception for `Worldbuilding/Agentic Review`.
+Keep the summary in chat unless the user requests a Markdown file at a specified location. Preview the contents and any replacement scope before a write not already authorized. Follow the destination’s metadata and tagging rules in `AGENTS.md`.
 
 Offer to insert the selected images, captions, and placements. Obtain authorization for the concrete edits unless already provided:
 

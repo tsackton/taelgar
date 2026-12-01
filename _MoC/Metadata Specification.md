@@ -1,5 +1,8 @@
+---
+tags: [status/check/ai]
+---
 # Metadata Specification
-*last update: Aug 20th 2026*
+*last update: Dec 1st 2026*
 
 This note summarizes the metadata specification for YAML frontmatter. 
 
@@ -10,7 +13,7 @@ Some brainstorming and ideas:
 
 ### Core Universal Fields
 
-- `tags`: Obsidian tags for categorization and status. One descriptive tag is usually required (`person`, `place`, `organization`, `item`, `event`, etc.); status tags (e.g. `status/stub`, `status/cleanup/*`, `status/gameupdate/*`) are optional. Represented as an inline list (`tags: [person]`). See: [[Note Categorization]] and [[Note Status]].
+- `tags` is an inline YAML list, for example `tags: [person]`. Most notes require a descriptive tag from [[Note Categorization]]. Add [[Note Status|status tags]] when applicable. The optional [[Note Categorization#AI tags|AI tag family]] identifies notes intentionally kept in generated form.
 - `dm_owner`: String indicating who is responsible for the page. The reviewable accepted-value list lives in [[Note Status]].
 - `dm_notes`: Human attestation indicating whether useful private, non-shared DM information remains that is not already captured in the shared or public note or its shared backlinks. The reviewable accepted-value list lives in [[Note Status]]; linting does not adjudicate between the positive values or automatically change an attestation. Batch preparation mechanically dossiers matching `_DM_` Markdown notes and clusters duplicate contexts without discarding source paths. For the negative value, a genuine cluster with plausible recoverable material receives a private chat-only summary and copy-ready candidate so the human can judge both the material and the continued accuracy of the attestation; matching but unhelpful clusters remain traceable temporary evidence without user-facing output. A positive value plus no confirmed matches receives a verification suggestion. Confirmed positive-attestation matches are always reported as exact source links: mechanically inserted as separate dash-bulleted wikilinks in an independently open Lint block, or listed in the mechanically generated private handoff when the note is clean. Private content never enters the Git-shared report, and privacy review is a quick semantic sanity check rather than raw-text overlap proof. Once reviewed under the adopted `dmNotesReviewVersion`, `lintedAt` validates the attestation until a matching `_DM_` file is modified later or the minimum review version is raised. In-note `%%SECRET[v2:2813636d58fe60b6f07f9b3fae26e409]%%`, ordinary comments, and `Campaign:none` blocks never count as positive external evidence and never affect the candidate-based review. `SECRET` blocks are nevertheless eligible for the same private chat-only recovery handoff. See: [[Note Status]] and [[Taelgar Note Linter]].
 - `name`: Canonical page name used by display code. If omitted, the file name is used. This frontmatter field does not replace the persistent `Metadata:names:v1` block required when the note's subject is a named in-world thing or work; see [[Name Metadata]].

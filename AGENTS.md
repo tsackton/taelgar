@@ -83,7 +83,7 @@ If the user explicitly requests preservation for review, put **all pre-edit body
 
 **Bulk metadata updates preserve the text of every note.** A request to add, migrate, or correct metadata authorizes changes only to the specified metadata fields and applicable status tags. Preserve the rest of each note verbatim, including prose, headings, links, and existing comments. Rewording an article to match the terminology or precision of the new metadata requires explicit authorization to edit prose.
 
-If the new metadata would make an existing statement inaccurate, leave the statement in place. Add a short `%%` comment beside it identifying the specific discrepancy, and add or retain `status/check/ai` for human review.
+If the new metadata would make an existing statement inaccurate, preserve the statement and identify the discrepancy in a short nearby `%%` comment. Adding that comment counts as a body edit on that note.
 
 Before changing metadata, review [[Note Categorization]] and [[Metadata Specification]].
 
@@ -95,16 +95,15 @@ Before changing metadata, review [[Note Categorization]] and [[Metadata Specific
 
 ### Status lifecycle
 
-These are the default rules; an applicable workflow may state a specific exception under the precedence rule above.
+Apply these rules to the destination Markdown content note. An `ai` designation is the YAML tag `ai` or any `ai/…` descendant. See [[Note Categorization#AI tags|AI tags]] for their meanings. Only a human may add, remove, or change an existing note’s designation.
 
-- Ordinary agent-edited content notes must include YAML tag `status/check/ai`.
-- `_sessions` is exempt from both `status/check/ai` and `status/check/lint`.
-- Files anywhere under `Worldbuilding/Agentic Review` must have no YAML `tags` field and no inline tags.
-- An explicitly approved note-linter run uses the lint lifecycle instead: a complete lint with open errors, warnings, or suggestions adds or retains `status/check/lint` and a Lint block. A complete clean lint leaves neither and may remove the previous Lint block and `status/check/lint`.
-- Outside applicable workflow exceptions, the only permitted status operations are adding `status/check/ai` for ordinary edits, adding `status/check/lint` for open lint work, and removing `status/check/lint` after an explicitly approved complete clean re-lint.
-- Do not change status tags beyond the operations above unless explicitly authorized by the user or by an applicable workflow after its required approvals. For example, `review-stub-staging` removes `status/stub` and applies the selected review disposition after full-page approval. Report other apparently wrong or obsolete tags for human review.
+1. **Check for an exemption.** The root directories `_sessions`, `_analysis`, `_scripts`, `_templates`, and `_Plugins` are exempt from routine AI tagging, as are dot-prefixed directories and directories named `_generated` at any depth. The monthly logs at `Worldbuilding/Research and Mechanics/Idea Capture/YYYY-MM.md` follow their tagless format. Under `Worldbuilding/Agentic Review`, YAML and inline tags are optional. A specific workflow may prescribe its own format.
+2. **New note under normal tagging rules.** Give the note an `ai` designation when the user’s request or a human-approved workflow calls for keeping the generated form. Otherwise add `status/check/ai`.
+3. **Existing note under normal tagging rules.** On a designated note, routine maintenance adds no `status/check/ai`. On an ordinary note, route changes confined to the opening YAML frontmatter through the applicable metadata-edit rules. If any body content changes, add or retain `status/check/ai`, even for one word, a heading, a link, or a comment. The body begins after the closing frontmatter delimiter, or at the beginning of a note without frontmatter.
 
-[[Taelgar Note Linter]] owns lint semantics. Support files such as `AGENTS.md`, scripts, and configuration are not content notes.
+Preserve existing status tags unless the user or an approved workflow explicitly authorizes a change. Flag apparently obsolete tags for human review. In `review-stub-staging`, the human’s choice after full-page approval applies to the text being saved. Discord source exports follow their existing trimming rule. Support files such as `AGENTS.md`, `SKILLS.md`, scripts, and configuration are outside content-note tagging.
+
+An explicitly approved lint follows [[Taelgar Note Linter]]. A complete lint with open findings adds or retains `status/check/lint` and a Lint block. A complete clean lint clears both if present. Session artifacts under `_sessions` are also exempt from `status/check/lint`.
 
 ## 5. Obsidian Comments and Links
 

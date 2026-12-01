@@ -97,11 +97,11 @@ After the readable core text has been approved and identity metadata, pronunciat
 
 For a Staging page, show the exact proposed destination alongside the preview. Select the appropriate existing canonical directory using species and human ancestry for people, or place type and geographic hierarchy for places, together with similar notes and directory instructions. Places usually belong in `Gazetteer`; use the documented exception for planes in `Cosmology`. Keep the filename unchanged. If classification or destination is ambiguous, settle it with the user before saving or moving. A page outside `Worldbuilding/Staging` stays at its current path.
 
-After the user approves the complete text, ask: **“Which review tag should this page have: ai, mike, tim, or none? Would you like a lint after completion?”** These are required workflow choices; wait for an answer before saving. Do not re-ask a choice the user has already explicitly supplied for this page or as a standing instruction. If the text changes materially, present the revised complete file for approval again.
+After the user approves the complete text, ask: **“Which review disposition should this page have (`status/check/ai`, Mike, Tim, or none)? Would you like a lint after completion?”** These are required workflow choices; wait for an answer before saving. Do not re-ask a choice the user has already explicitly supplied for this page or as a standing instruction. If the text changes materially, present the revised complete file for approval again.
 
 Apply the chosen disposition:
 
-- `ai` → `status/check/ai`;
+- `status/check/ai` → queue the approved page for AI-edit review;
 - `mike` → `status/check/mike`;
 - `tim` → `status/check/tim`;
 - `none` → none of those three tags.
@@ -113,9 +113,9 @@ If the user selects `tim` or `mike`, ask what context should be provided to that
 %% @check/mike : context %%
 ```
 
-Use only the line for the selected reviewer, replacing `context` with the supplied text. Place it below the generated header, near the relevant passage or with other editorial comments, before persistent metadata blocks. Preserve existing unrelated review comments. This requested context addition is part of the agreed review disposition; do not invent context or require another full-page approval solely to add the user's supplied comment. Do not ask for reviewer context when the selected tag is `ai` or `none`.
+Use only the line for the selected reviewer, replacing `context` with the supplied text. Place it below the generated header, near the relevant passage or with other editorial comments, before persistent metadata blocks. Preserve existing unrelated review comments. This requested context addition is part of the agreed review disposition; do not invent context or require another full-page approval solely to add the user's supplied comment. Do not ask for reviewer context when the choice is `status/check/ai` or `none`.
 
-Treat the choice as replacement of the ai/mike/tim review disposition: remove competing tags from that set, preserving all other tags, including `status/check/lint`, `status/check/name`, and unrelated human review states. “None” does not clear independently managed lint or name state. Do not add `status/check/ai` when the user chooses mike, tim, or none. Always remove `status/stub` from the approved completed page, regardless of the chosen review tag or whether the user wants a lint. Do not change other non-check status tags.
+Apply the choice only to the three `status/check/` reviewer tags. Remove competing reviewer tags and preserve any `ai` designation, `status/check/lint`, `status/check/name`, and unrelated human review states. “None” does not clear independently managed lint or name state. Do not add `status/check/ai` when the user chooses mike, tim, or none. Always remove `status/stub` from the approved completed page, regardless of the chosen review tag or whether the user wants a lint. Do not change other non-check status tags.
 
 After the answers, apply only the approved full text plus these agreed tag changes, any supplied reviewer-context comment, and, if applicable, the approved Staging move. Recheck the branch and target's live contents before writing; reconcile any concurrent edit instead of overwriting it. Check the resolved source and destination paths stay inside the vault and never overwrite an existing destination. Move using path-safe native operations, preserving the filename and checking affected path-qualified references. Ordinary bare wikilinks need no change. If required link updates expand beyond the reviewed scope, show those changes for approval first.
 
@@ -123,7 +123,7 @@ After the answers, apply only the approved full text plus these agreed tag chang
 
 Read the final file completely, validate YAML and edited identity fields/name-block structure, check links and tags, and inspect the complete scoped diff (including the destination for a move). Run scoped `git diff --check`. Confirm no unrelated files changed.
 
-If the user requested lint, hand the final canonical path to `lint-taelgar-note` and follow its full workflow. For a page with existing valid lint completion metadata, ask specifically about **re-lint** unless the user's choice already explicitly authorized re-linting. Staging must be filed before a full lint because Worldbuilding paths are ineligible. Full lint may independently add or clear `status/check/lint`; it must not override the selected ai/mike/tim disposition. Do not claim partial name review is a completed lint.
+If the user requested lint, hand the final canonical path to `lint-taelgar-note` and follow its full workflow. For a page with existing valid lint completion metadata, ask specifically about **re-lint** unless the user's choice already explicitly authorized re-linting. Staging must be filed before a full lint because Worldbuilding paths are ineligible. Full lint may independently add or clear `status/check/lint`; preserve the selected review disposition. Do not claim partial name review is a completed lint.
 
 ## Commit the approved page and offer remote update
 

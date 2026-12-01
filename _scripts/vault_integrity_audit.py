@@ -376,7 +376,7 @@ def write_unresolved_note(path, broken, metadata):
 
     lines = [
         '---',
-        'tags: [status/check/ai]',
+        'tags: [ai/research]',
         '---',
         '# Unresolved Links',
         '',

@@ -62,7 +62,7 @@ Before writing, check the current branch and working tree under the vault Git pr
 
 - Add directly supported metadata and a small factual bullet outline, with source links or a hidden source block. Do not add narrative expansion or pad sparse evidence. Infer dates, affiliations, whereabouts, and campaign knowledge only when the evidence supports their documented meanings.
 - Use the approved canonical location when identity and classification are settled. Use the approved staging destination when filing or interpretation remains open. Staging does not promote provisional content into canon.
-- Apply `status/check/ai` where required. “Stub” describes minimal content here; never add or change `status/stub` or other human-owned status tags. Apply the no-tags exception for `Worldbuilding/Agentic Review` if that destination was explicitly selected.
+- Apply the AI tagging rules in `AGENTS.md` to each destination note. “Stub” describes minimal content here; never add or change `status/stub` or other human-owned status tags.
 - Do not rename or move existing files. If staging needs a backlink or the source uses the wrong link target, propose the source change separately. For generated session notes, any authorized correction must follow that session workflow's durable source rules; do not patch only rendered output.
 
 Validate and read back created files under `AGENTS.md`. Do not treat approved destinations or metadata proposals as permission to modify unrelated notes.
@@ -97,7 +97,7 @@ If this option is undecided, explicitly ask whether the user wants the summary s
 
 The saved summary should include the collection source, snapshot date, substantive findings from this run, applied changes versus proposals, the complete status table, and exclusions or remaining decisions. Read final live completion fields, tags, and saved reports for the table without re-linting preserved notes. Useful columns are **Page**, **Referenced by**, **Tags**, **Lint state**, and **Outstanding work**; include image status only when relevant. Clearly distinguish newly completed clean/open results from preserved, skipped, excluded, blocked, or failed work. A completion pair with no report records prior state, not a new assurance of completeness; flag tag/report mismatches without repairing them or inferring findings from tags alone.
 
-Keep private evidence out of shared summaries. Preserve unrelated destination content and apply its status/tag rules; under `Worldbuilding/Agentic Review`, use no YAML or inline tags, and display source-note tags as plain text. Preview any unapproved destination, section, or replacement before writing. Read back the saved artifact and verify its paths and values.
+Keep private evidence out of shared summaries. Preserve unrelated destination content. Tags on a summary in `Worldbuilding/Agentic Review` are optional. Display source-note tags as plain text in the table. Preview any unapproved destination, section, or replacement before writing. Read back the saved artifact and verify its paths and values.
 
 ### Images
 
