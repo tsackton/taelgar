@@ -24,7 +24,7 @@
 - [[Reference Note Review]] — browse current lint-clean reference notes, outstanding human work after lint, and status-free notes with older or missing lint.
 - [[People Known To Review]] — compare a party’s recorded knowledge with links and interactions from its campaign.
 - [[DM Metadata Review]] — review ownership and attestations about material held outside the shared record.
-- [[AI Designations]] — browse notes kept in AI-generated form by designation.
+- [[AI Designations]] — browse notes kept in AI-generated form by designation and top-level folder.
 - [[Pages in Staging]] and [[Tentative Notes]] — review filing candidates and subjects whose place in the setting is unsettled.
 - [[Link Cleanup]], [[Dangling Links]], and [[Unresolved Links]] — inspect links into development material and missing targets.
 - [[Recent Changes]] and [[Recently Created]] — browse recently edited or added notes.
