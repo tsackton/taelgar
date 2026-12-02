@@ -1,8 +1,8 @@
 # Taelgar Skills
 
-Last reviewed: **2026-12-01**
+Last reviewed: **2026-12-02**
 
-This guide covers the 39 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
+This guide covers the 38 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
 
 Describe the task in ordinary language, or name a skill explicitly with `$skill-name`. Include the relevant note, session, source, or folder and what you want done. The linked skill instructions define the actual workflow and approvals; this guide is a way to choose the right starting point.
 
@@ -88,13 +88,12 @@ The stages below are normally called by the session pipeline, except for the opt
 
 ## Climate, weather, and habitats
 
-For a new computer, follow the [climate setup guide](_scripts/taelgar_environment/README.md). All three skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). Place-note map locators and the live Photoshop master locate the site. The skills open the marked seasonal circulation maps and a local terrain sheet alongside the same [regional atlas](<Background/Climate and Environment/Climate and Environment.md#find-a-region>) a DM reads and use Earth observations to judge scale. Climate and habitat share one reading of the seasons. Ordinary variation fits in one landscape. Alternative cases cover unresolved features that change the answer.
+For a new computer, follow the [climate setup guide](_scripts/taelgar_environment/README.md). Both skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). Place-note map locators and the live Photoshop master locate the site. The skills open the marked seasonal circulation maps and a local terrain sheet alongside the same [regional atlas](<Background/Climate and Environment/Climate and Environment.md#find-a-region>) a DM reads and use Earth observations to judge scale. Climate and habitat share one reading of the seasons. Ordinary variation fits in one landscape. Alternative cases cover unresolved features that change the answer.
 
 | Skill | What it does | Example use case |
 | --- | --- | --- |
-| [local-climate](.agents/skills/local-climate/SKILL.md) | Judges typical temperatures and rainfall at the requested depth. Explains a measured Earth comparison in plain language and can give the landscape and human uses in the same reading. | “What are the seasons and biome along the southern Garamjala rim if the route could be above or below the cliffs?” |
+| [local-environment](.agents/skills/local-environment/SKILL.md) | Builds a site reading from the physical model and checks it against local evidence. Covers geography, seasonal climate with representative temperatures and rainfall, habitat and water, plausible human uses, and two complementary Earth parallels by default. | `local-environment hex 10.08.I.21` |
 | [prepare-weather](.agents/skills/prepare-weather/SKILL.md) | Prepares or continues dated weather under an explicit local assumption when needed. A weather review gives the seasonal baseline, preceding weather and incoming system. Can focus on impacts on travel or work. | “Show how the last few days upstream affect today’s crossing, then give me tomorrow’s weather.” |
-| [local-habitat](.agents/skills/local-habitat/SKILL.md) | Describes seasonal cover, drainage and human uses. Distinguishes documented practice from what the land could support. Can compare a blind reading with mapped cover. | “What would I see walking uphill from the Hara, and where could livestock graze late in the dry season?” |
 
 ## Design, illustrations, and assets
 

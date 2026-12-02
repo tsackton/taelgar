@@ -6,7 +6,7 @@ POV: modern
 ---
 # Point prediction
 
-Start with the two seasons in [[Climate and Environment]]. The [[Continental prediction index]] takes you from a point on the map to the relevant passage in the Regional Atlas. The atlas describes Taelgar. Earth observations help estimate how warm or wet a particular season could be. For an ordinary prediction, use the regional text, published maps and established local evidence described below. Links to Gazetteer articles, campaign sources and archived alternatives are for checking provenance when requested.
+Start with the two seasons in [[Climate and Environment]]. The [[Continental prediction index]] takes you from a point on the map to the relevant passage in the Regional Atlas. The atlas describes Taelgar. Earth observations help estimate how warm or wet a particular season could be. Gather the physical evidence from the regional text, maps and Earth observations. For local-environment, finish a model-based draft before checking site-specific accounts.
 
 ## Find the point and its air supply
 
@@ -22,7 +22,11 @@ Read the atlas section for the site’s exposure. At a boundary compare both sid
 
 For an unnamed hex near a regional boundary, use the physical landmarks in the atlas to place it. The helper accepts a target hex and atlas landmark hexes together with `--route` and `--season-map both`. Follow the mapped ridge or river between those markers. A nearby confluence can identify a highland river valley even when the generic circulation label also covers the lowlands. Proximity alone leaves the marker's precise elevation and local drainage open.
 
-For an ordinary place query, check the relevant region in [[Climate by Place]] for established geography, habitat or seasonal conditions. Respect the extent of each account. For inhabited or cultivated country, [[Agriculture and Seasonal Landscapes]] can also establish what occupies the ground. If a local account conflicts with the prediction, identify which shared assumption needs review. For a blind check, make the prediction first, then compare it with the place record.
+## Check local evidence
+
+In the second pass of local-environment, check the draft against local evidence. For a hex query, check the Gazetteer for equivalent world locators in `Metadata:map:v1` blocks. Search both the dotted and undotted forms of the cell number, such as `10.08.I.21` and `10.08.I21`, accounting for case and zero padding. Verify any match in its world-map entry. A settlement in the cell gives evidence about its own terrain. Apply it across the hex only where the atlas or landforms support that extent.
+
+Check the atlas for adopted local exceptions and [[Climate by Place]] for established geography, habitat or seasonal conditions. [[Agriculture and Seasonal Landscapes]] and relevant local sources can establish what occupies the ground and how people use it. Check the extent and season of each account and distinguish a single observation from a usual condition. Revise the draft where established conditions apply and keep compatible details inferred from the physical setting. If a material conflict remains for the same site, extent and season, explain it briefly and identify the assumption in question. In a blind check, defer these checks until a requested comparison.
 
 ## When the geography is undecided
 
@@ -55,9 +59,9 @@ When the terrain rises inland, weigh the competing effects by season. On a clear
 
 ### Explain an Earth comparison
 
-Usually one physical comparison is enough. Locate it for a reader who has never been there, describe the experience in ordinary words and name the season and quantity it helps estimate. For a numerical claim, put a measured value next to the Taelgar estimate for the same quantity and season. Explain what they share and why a gap is credible. Include a second place only when it answers a different question. A comparison for summer nights can leave rainfall entirely open. If a large difference lacks a physical or vault-supported explanation, seek a better match, widen the range or leave that quantity open.
+For a local-environment reading, default to two named places that explain different features. Locate each for a reader who has never been there, describe what they could see there, and say what it helps picture in Taelgar. Link to a verified page that shows the feature, such as a park guide or photo gallery. For a focused comparison, one place is usually enough. For a climate comparison, name the season and quantity it helps estimate. For a numerical claim, put a measured value next to the Taelgar estimate for the same quantity and season. Explain what they share and why a gap is credible. Keep numerical sources with the estimates they support. A comparison for summer nights can leave rainfall entirely open. If a large difference lacks a physical or vault-supported explanation, seek a better match, widen the range or leave that quantity open.
 
-For example, a WorldClim cell in the wooded Green Mountains of Vermont in the northeastern United States (44.25°N, 72.85°W, mean elevation 546 m) has typical July nights around 54°F. For a comparable Taelgar upland, an estimate in the mid-50s means a traveler may want a blanket even after a warm day. The comparison helps with the overnight low. It gives little guidance about how much rain crosses a Sentinel divide.
+As an example of the numerical comparison, a WorldClim cell in the wooded Green Mountains of Vermont in the northeastern United States (44.25°N, 72.85°W, mean elevation 546 m) has typical July nights around 54°F. For a comparable Taelgar upland, an estimate in the mid-50s means a traveler may want a blanket even after a warm day. The comparison helps with the overnight low. It gives little guidance about how much rain crosses a Sentinel divide.
 
 The automatic WorldClim sample is a geographic cross-check. Latitude and distance to sea can match while elevation, winds or access to moist air differ. The helper can further select for one coast orientation or an assumed seasonal rainfall pattern. Each high, low and rainfall figure is a separate median across cells. The middle 80% describes variation among those Earth cells. A nearby town in the sample inventory helps locate a cell. Give the reader the chosen comparison and its meaning first. Put sample tables in optional evidence. In a review, show one material disagreement with the sample in the same units and explain which evidence carried the prediction. If the original reasoning leaves the gap unexplained, say so.
 
@@ -67,7 +71,7 @@ Use `--earth-point LAT LON` for a direct 10′ Earth land-cell lookup or `--comp
 
 ## Match the detail to the question
 
-For a quick question, answer it directly with the seasonal or local qualification that matters. An ordinary climate and habitat reading should give enough detail to picture a year there. Describe the typical afternoon and night during the contrasting seasons, when water arrives or disappears, and what a traveler would see underfoot and overhead as a result. Include a short **Human uses** section as described in [[Seasonal water and habitat#Human uses]]. Give representative numbers where the evidence supports them. Focus a climate-only answer on the seasonal climate.
+For a quick question, answer it directly with the seasonal or local qualification that matters. An ordinary local-environment reading orients the reader to the geography, then gives a compact account of climate, habitat and water, human uses, and Earth parallels. Include representative monthly climate figures where the evidence supports them. Give enough physical detail to picture the site at the table. See [[Seasonal water and habitat]] for habitat and human uses.
 
 Expand along the dimension the user asks about. A year of campaign planning can call for a monthly table, starts and breaks in the rains, or the window for snow-free travel. A farmer asking about a single valley needs spring ground conditions, dry-season water and frost risk. A habitat close-up can follow a traveler from the river to the hillside. Use the same annual judgment at each depth.
 
@@ -78,5 +82,5 @@ Use the shared atlas, the map with vegetation hidden, and the measured Earth evi
 At review, say which evidence supports a match or a conflict. If the terrain is undecided, judge whether the outcome follows from its stated assumption and leave the actual landscape open. A discrepancy with established geography leads back to the shared regional account. Keep the original predictions and verdicts in the review material.
 
 %%^povNotes:v1%%
-Temporal coverage: modern baseline for the three prediction skills.
+Temporal coverage: modern baseline for local-environment and prepare-weather.
 %%^End%%

@@ -247,7 +247,7 @@ table{border-collapse:collapse}th,td{padding:.4rem;text-align:left;border-bottom
 h1,h2{{font-family:Georgia,serif;line-height:1.2}}table{{border-collapse:collapse;width:100%}}th,td{{text-align:left;padding:.65rem;border-bottom:1px solid #c2d0ca;vertical-align:top}}thead th{{background:#e9efec}}
 details{{margin:1rem 0;border-bottom:1px solid #c2d0ca;padding:.5rem 0}}summary{{cursor:pointer;font-weight:650}}
 svg{{max-width:100%;height:auto}}em{{color:#795024}}.scroll{{overflow-x:auto}}@media(max-width:600px){{body{{padding:.75rem;font-size:15px}}th,td{{padding:.4rem}}details{{overflow-x:auto}}}}</style>
-<main><h1>Evidence for the local-climate skill</h1><p>{escape(EVIDENCE_GUIDANCE)}</p>{seasonal_figure}
+<main><h1>Taelgar climate evidence</h1><p>{escape(EVIDENCE_GUIDANCE)}</p>{seasonal_figure}
 <details{' open' if not show_months else ''}><summary>{table_title}</summary><p>{table_note}</p>
 <div class="scroll"><table><thead><tr><th>Taelgar point</th>{headings}<th>Taelgar circulation</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div></details>
@@ -323,7 +323,7 @@ def main():
             print(review_page(results, args.month, comparisons, seasonal_map, terrain_map))
         else:
             if results:
-                print("# Evidence for the local-climate skill\n")
+                print("# Taelgar climate evidence\n")
                 if seasonal_map:
                     print(f"Marked circulation map: {seasonal_map}\n")
                     print(f"Local terrain map: {terrain_map}\n")

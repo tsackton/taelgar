@@ -1,6 +1,6 @@
 # Climate and Environment
 
-The root vault instructions apply here. The human reading path starts at `Climate and Environment.md` and continues to a section in `Regional Atlas/`. All three environmental skills use the same atlas.
+The root vault instructions apply here. The human reading path starts at `Climate and Environment.md` and continues to a section in `Regional Atlas/`. The local-environment and prepare-weather skills use the same atlas.
 
 - Keep the continental account short enough to read beside the summer and winter maps. Explain seasonal air supplies and connections that cross regions.
 - Keep each regional mechanism, adopted magical effect and its observable consequences together. Describe the terrain and seasonal sequence that apply to neighboring unnamed sites. When a prediction feels wrong, revise the shared account. A reviewed example never becomes a point override.
