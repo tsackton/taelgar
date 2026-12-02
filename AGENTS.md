@@ -63,6 +63,8 @@ Make the smallest sufficient change. Preserve unrelated prose, formatting, headi
 
 Canonical reference prose uses a professional, player-facing, in-world encyclopedia voice. Write directly; use “it is said that” only to attribute an actual in-world claim. Other note types follow their established purpose and style.
 
+Match the precision to what the reader needs. Preserve the author’s natural wording when it conveys the intended meaning. Describe setting practices in ordinary language, such as “the first full moon after the spring equinox.” Put exact cutoffs, formulas, and software behavior in technical documentation. If an edge case matters for play or interpretation, explain its practical consequence in chat.
+
 ### Sparse notes, stubs, and Staging
 
 - Match length to evidence: one supported fact may warrant one sentence. Do not pad with atmosphere, repetition, or a campaign recap.

@@ -1,3 +1,6 @@
+---
+tags: [status/check/ai]
+---
 # Display Control
 *last update: Dec 15th 2025*
 
@@ -76,7 +79,8 @@ These tokens depend on whereabouts and page‑level dates:
 - `lastKnown`: The last known whereabouts chain; falls back to `current` if there is no earlier ended location.
 - `lastknowndate`: The date of the last known whereabout, or the current date if there is no last known whereabout; “Unknown” if no date exists.
 - `currentdate` / `targetdate` / `target`: The *target date* supplied to the formatter:
-	- Usually the current in‑world date (via Fantasy Calendar / Calendarium).
+	- In Obsidian, Taelgarverse uses the active campaign’s date or the selected **Custom** date. A temporary CustomJS date override takes precedence, followed by the note’s `pageTargetDate`. When the campaign calendar is disabled, Taelgarverse can use Fantasy Calendar or Calendarium as a fallback.
+	- On the website, the date comes from the reader’s selected context.
 	- When formatting campaignInfo, it is the campaignInfo `date`.
 - `startdate`: Page start date (from `born` / `created` / DR when appropriate); uses the display value of the date; blank if not set or hidden (`0001`).
 - `enddate`: Page end date (from `died` / `destroyed` / DR_end / DR for events); uses the display value; blank if not set or hidden (`9999`).

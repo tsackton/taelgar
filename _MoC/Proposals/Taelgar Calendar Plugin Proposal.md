@@ -1,7 +1,10 @@
+---
+tags: [status/check/ai]
+---
 # Taelgar Calendar Plugin Proposal
 
 > [!info] Proposal
-> Prepared October 19, 2026 as a design proposal. See [[Calendar Backend Progress]] for the adopted calendar definitions, implemented features, and remaining work.
+> This note records the original October 19, 2026 design. See [[Calendar Events]] for the current calendar and [[Calendar Definitions.json|Calendar Definitions]] for the adopted reckonings and lunar settings.
 
 ## Objective
 

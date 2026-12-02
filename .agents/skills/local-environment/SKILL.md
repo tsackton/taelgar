@@ -19,7 +19,11 @@ For a fresh reading, open the local terrain sheet and both seasonal circulation 
 
 ## Second pass with local evidence
 
-Once the draft is complete, [check relevant local evidence](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md#check-local-evidence>). For a hex, check equivalent Gazetteer locators. Look for adopted local exceptions in the atlas and consult the place and land-use records where they bear on the draft. Correct it where established conditions apply. Carry forward compatible inferences that give the reader new details, and mention a documented fact when it grounds a detail or explains a discrepancy. Flag a material conflict in a sentence if the model and observation concern the same site, geographic extent, and season. Give one integrated answer.
+Once the draft is complete, [check relevant local evidence](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md#check-local-evidence>). For a hex, check equivalent Gazetteer locators. Look for adopted local exceptions in the atlas and consult the place and land-use records. Before revising, compare their claims about climate, habitat, water, and land use against the first pass. Test newly encountered crops and habitats against the growing season, moisture, and terrain you inferred. Check whether each claim applies to the same place, extent, and season, and whether a documented local condition explains an apparent mismatch.
+
+Put a short **Discrepancy** note next to the affected section for any material disagreement. Link the vault claim, state what the first pass predicted, and explain the physical reason for the mismatch. Keep the flag even if the local evidence takes precedence in the main description. Mark any proposed explanation as tentative.
+
+Give one integrated reading. Use established local conditions where they apply and carry forward compatible inferences that give the reader new details.
 
 ## Give the default answer
 

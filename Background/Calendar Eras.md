@@ -25,7 +25,7 @@ POV: modern
 
 There are many different ways of counting years in use across the world of Taelgar. The two most commonly used, both in these notes and by scholars and the learned across Taelgar are Drankorian Reckoning (DR), and the Dwarven Count of Years (CY).  
 
-> Note: [[Drankor]] was founded towards the end of the year 4133 in the Dwarven Reckoning. To approximately convert a year, add or subtract 4133.
+> Note: [[Drankor]] was founded towards the end of the year 4133 in the Dwarven Reckoning. For exact conversion, DR 1748-03-17 corresponds to CY 5881-01-01. Adding or subtracting 4133 gives an approximate year because the two reckonings begin their years on different days.
 
 ## Drankorian Reckoning
 The system of dates and years developed by the world-spanning [[Drankorian Empire]], dating years from the founding of the city of [[Drankor]]. The new year in Drankorian Reckoning begins on January 1st. Usually abbreviated DR. 
