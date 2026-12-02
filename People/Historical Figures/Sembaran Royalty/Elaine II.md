@@ -11,7 +11,7 @@ name: Elaine II
 affiliations:
   - {org: House of Lils, type: primary}
   - {org: Tyrwingha, type: leader, title: Queen, start: 1713-09-12}
-  - {org: Sembara, type: leader, title: Queen, start: 1720-06-15}
+  - {org: Sembara, type: leader, title: Queen, start: 1720-03-26}
 knownTo: [clee]
 dm_owner: mike
 dm_notes: none

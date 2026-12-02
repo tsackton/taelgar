@@ -6,7 +6,7 @@ species: human
 ancestry: Sembaran
 born: 1660
 gender: male
-died: 1720-06-15
+died: 1720-03-21
 title: King
 name: Robert I
 affiliations:
