@@ -42,11 +42,11 @@ The Tyrwinghan side of the [[Mostreve Hills]] is wetter and more wooded. In [[Ad
 
 Beyond the Mostreve and [[Salt Hills]], sea air reaches the lowlands of the [[Duchy of Maseau|Maseau]] and [[March of Andonne]] more readily than valleys sheltered by hills. The [[Aurbez Plateau]] has cooler nights. Along the eastern foot of the Rocky Mountains in Colorado, a thunderstorm can bring hail and a sudden flood after a long dry spell. The comparison fits the timing of rain on the plateau.
 
-**Winter.** The plateau is cold and generally dry. An occasional snowstorm blankets the ground for days. In a particularly cold winter the slow upper [[Aursen]] can freeze. The swift [[Douren]] stays open even then.
+**Winter.** The plateau is cold and generally dry. An occasional snowstorm blankets the ground for days. In a particularly cold winter, the slow upper [[Aursen]] can freeze over on the plateau. The [[Douren]]’s rapids usually stay open, though quieter reaches in the highlands can freeze over in a prolonged cold spell. In the milder lowland basin, both rivers’ main channels generally stay open. Exceptional cold can still bring ice to the banks and sheltered shallows.
 
 **Spring.** Rain waters the lowland grazing country. On the plateau, spring rain and Sentinel snowmelt feed farms, streams and the [[Aursen Marshes|upper Aursen marshes]]. The [[Masance]] can flood across the low plain.
 
-**Summer.** The lowlands have hot, dry spells, longest in the sheltered valleys. Easterlies can carry Plaguelands ash across the scrub and grazing land of Andonne. Occasional thunderstorms bring hail or flash floods.
+**Summer.** The lowlands have hot, dry spells, longest in the sheltered valleys. Easterlies carry mostly coarse, faintly magical ash from the Plaguelands across the scrub and grazing land of Andonne. Coarser grains settle along the way, and shallow ash winds can leave the plateau largely clear. Deeper easterly storms can carry ash up the escarpment and deposit it along the eastern rim. Occasional thunderstorms bring hail or flash floods.
 
 **Autumn.** Rivers shrink before snow closes the high Sentinel passes.
 

@@ -92,7 +92,7 @@ Gazetteer: [[Aurbez and the Andonne]], [[Aurbez Plateau]], [[March of Andonne]].
 
 **Required:** the adopted broad seasonal pattern, including dry summer easterlies, occasional storms and spring rain. **Open:** winter severity, snow duration and ordinary freeze dates. **Basis:** confirmed regional seasonality and played landscapes; winter specifics lack a campaign visit. [[Aurbez and the Andonne]]; [[Aurbez Plateau]]
 
-The DM adopted the named-river account in [[Aurbez and the Andonne]]. The upper Aursen can freeze in a particularly cold winter. The swift Douren stays open even then.
+The DM originally adopted the named-river account in [[Aurbez and the Andonne]], in which the upper Aursen could freeze in a particularly cold winter and the Douren stayed open. For the later clarification on highland and lowland reaches, see [[Green Sea climates#Maseau, Andonne and Aurbez]].
 
 **Supporting observations and limits.** Spring meltwater, episodic summer flash floods, ash-bearing winds, grazing country and watered agricultural margins support **K11**. Aursen marshes and August peat conditions do not require rainy summers.
 

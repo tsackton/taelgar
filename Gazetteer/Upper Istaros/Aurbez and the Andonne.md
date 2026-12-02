@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/ai]
 typeOf: region
 name: Aurbez and the Andonne
 whereabouts: Upper Istaros
@@ -15,7 +15,7 @@ POV: modern
 
 This region is a borderland, caught between the [[Sentinel Range]] to the west and the [[Plaguelands]] to the east. It is a marginal land, with hot, dry summers when the ash-wind blows from the east and cold, dry winters when the westerlies blow over the mountains. The main rainfall is in the spring, when in lucky years several soaking rains will replenish the land, and in the summer when the punishing thunderstorms race from the east, bringing flash floods, lightning, and hail. In autumn the rivers shrink, and the temperature is briefly moderate before the cooler winters come.
 
-Snow is rare, but sometimes a large winter storm will blanket the [[Aurbez Plateau]] for days, and the upper [[Aursen]] can freeze in particularly cold winters. The [[Douren]], however, rushes too fast to freeze even in the coldest winters.
+Snow is rare, but sometimes a large winter storm will blanket the [[Aurbez Plateau]] for days. In particularly cold winters, the slow upper [[Aursen]] can freeze over on the plateau. The [[Douren]]’s rapids usually stay open through winter, though quieter reaches in the highlands can freeze over in a prolonged cold spell. In the milder lowland basin, the main channels of both rivers generally stay open through winter.
 
 ## Borders and Overview
 The region is bordered by the [[Plaguelands]] and the [[Darkwood]] in the east, the [[Maseau Gap]] and the [[Salt Hills]] in the north (which forms an informal and shifting border with the [[Duchy of Maseau]]), the [[Sentinel Range]] in the west, and the [[Andonne]] and [[Douren]] rivers in the south. 

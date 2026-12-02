@@ -88,7 +88,7 @@ Savanna mixes with open grassland according to terrain and drainage. The coast g
 
 ## Douren
 
-The swift [[Douren]] stays open even in the coldest winters.
+The [[Douren]]’s rapids usually stay open through winter, though quieter reaches in the highlands can freeze over in a prolonged cold spell. The lower river generally stays open in the milder basin.
 
 %% Sources: [[Aurbez and the Andonne]]. %%
 
@@ -280,7 +280,7 @@ Winters in [[Tyrwingha]] are comparatively mild. The coast is exposed to the mod
 
 ## Upper Aursen
 
-In a particularly cold winter the slow upper [[Aursen]] can freeze.
+In a particularly cold winter, the slow upper [[Aursen]] can freeze over on the Aurbez Plateau.
 
 %% Sources: [[Aurbez and the Andonne]]. %%
 
