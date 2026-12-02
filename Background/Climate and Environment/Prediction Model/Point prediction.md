@@ -34,7 +34,7 @@ At the usual 24-mile scale, describe one landscape first. A riverbank can stay g
 
 When the DM describes what a place or stretch of country is usually like, compare the ruling with its entry in [[Climate by Place]] and the relevant atlas passage. Leave generated estimates in the review. A storm or thaw on one journey belongs in [[Weather in Play]]. If the DM also says how often it happens, that statement can support a place entry.
 
-- **Place record.** Show the sentence you would add or revise in [[Climate by Place]], with a brief attribution to the DM or a link to the source they identify. Name the area and season the ruling covers. Keep any uncertainty about its limits in the wording.
+- **Place record.** Show the single-place heading and the sentence you would add or revise in [[Climate by Place]], with a brief attribution to the DM or a link to the source they identify. Check the geography against the Gazetteer or map before attaching a regional name to feedback on an anonymous site. Give each place in a batch its own entry. Name the season and preserve any uncertainty about how far the ruling extends.
 - **Regional model.** If the ruling suggests a change to the atlas, separately identify the section and propose its wording. Explain the inference, including which wind exposure, terrain, drainage or other condition would give comparable sites the same result. A local exception can stand on its own.
 
 Ask which changes to adopt. Apply only those the DM accepts, amending an existing account where it already covers the ruling. An accepted regional change belongs in the shared atlas passage used for other sites with those conditions, including unnamed ones.

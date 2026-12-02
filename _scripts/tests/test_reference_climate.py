@@ -8,6 +8,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from taelgar_environment import reference_climate as climate
+from taelgar_environment.cartography import point_for_hex
 from taelgar_environment.reference_map import diagram_at
 
 
@@ -38,11 +39,52 @@ def test_low_western_foothills_have_winter_rain_independent_of_magic():
 
 def test_no_regime_is_forced_at_a_boundary_or_beyond_the_drawing():
     reference = climate.ClimateReference()
-    c = reference.circulation((465, 474))
+    # Exercise the uncertainty band on the current drawing as its outlines evolve.
+    _, outline = reference.areas[0]
+    c = reference.circulation(outline[0])
     assert c["status"] == "transition"
     assert c["system"] == climate.BACKGROUND
     assert len(c["systems"]) > 1
     assert reference.circulation(None)["status"] == "outside circulation diagram"
+
+
+@pytest.mark.parametrize(("site", "region"), [
+    pytest.param("10.07.F.13", "Northern western storm coast", id="windward-Tawir"),
+    pytest.param("10.08.G.10", "Western mountain rain shadow", id="leeward-Erbalta"),
+    pytest.param("14.10.B.08", "Sentinel highlands", id="southern-Sentinel-spur"),
+    pytest.param("16.11.A.11", "Sheltered Garamjala plateau", id="between-Kharja-and-Istaros"),
+    pytest.param("15.09.F.12", "Nevos monsoon margin", id="Askandi-basin"),
+    pytest.param("18.16.D.16", "Great Desert interior", id="inland-Great-Desert"),
+    pytest.param("15.16.B.02", "Southern Green Sea", id="Zingra-coastal-wetland"),
+    pytest.param("19.11.E.17", "Humid tropical coast", id="lower-Istaros-mouth"),
+])
+def test_region_at_established_geographic_controls(site, region):
+    result = climate.ClimateReference().circulation(diagram_at(*point_for_hex(site)))
+    assert result["system"] == region
+
+
+@pytest.mark.parametrize(("site", "excluded"), [
+    pytest.param("08.08.H.23", "Sentinel highlands", id="Blackwater-lowlands"),
+    pytest.param("15.16.B.02", "Great Desert interior", id="Zingra-wetlands"),
+    pytest.param("16.15.A.21", "Great Desert interior", id="undecided-northern-desert-approach"),
+    pytest.param("21.11.D.02", "Humid tropical coast", id="open-Sea-of-Storms"),
+])
+def test_region_stays_clear_of_known_exclusions(site, excluded):
+    result = climate.ClimateReference().circulation(diagram_at(*point_for_hex(site)))
+    assert excluded not in result["systems"]
+
+
+def test_enchanted_moisture_reaches_lakeside_woods_and_spares_open_chasa_valley():
+    reference = climate.ClimateReference()
+    for site, forest in (("11.07.I.15", True), ("13.08.D.17", True), ("13.07.G.02", False)):
+        result = reference.circulation(diagram_at(*point_for_hex(site)))
+        assert ("Enchanted forest moisture" in result["departures"]) == forest
+
+
+def test_undecided_southern_escarpment_offers_both_exposures():
+    result = climate.ClimateReference().circulation(diagram_at(*point_for_hex("18.11.C.19")))
+    assert result["status"] == "transition"
+    assert {"Sheltered Garamjala plateau", "Humid tropical coast"} <= result["systems"].keys()
 
 
 def test_water_can_be_described_without_loading_earth_land_data(monkeypatch):
