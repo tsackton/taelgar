@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # Note Status
 *last update: Dec 1st 2026*
 

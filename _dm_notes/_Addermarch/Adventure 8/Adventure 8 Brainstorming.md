@@ -25,7 +25,7 @@ haven't really done any city adventures or anything built around interacting / N
 
 Okay, so, imagine news comes with High Sun. Visitors to town, something like that. They have a tale to tell, from somewhere not so close, but not so far. An idiot poking in old ruins, turned murderer. Some cursed sword. A wizard came from Out of Town - didn't much like the look of her, but she offered to pay for the cursed weapon, and to take it away too, so we let her. 
 
-Caradoc can talk to the party. Listen, you've been a fine help these past few months, and I'm sure the Lady Duval would take you on should you wish to stay. But this story.... (need this conversation to resolve Caradoc as a character, and set up the next campaign arc). (also think about fey resolution from Fazoth's point of view)
+Caradoc can talk to the party. Listen, you've been a fine help these past few months, and I'm sure the Lady Duval would take you on should you wish to stay. But this story.... (need this conversation to resolve Caradoc as a character, and set up the next campaign arc). (also think about fey resolution from Fazoth's point of view). One idea for this - Caradoc's quests have been a test. The party passed. Caradoc is prepared to send them on to Sunward Reach if they want to, but won't send them if they are not interested in entering the service of a fey lord. Advises them to think on it at least until High Sun (needs new name). 
 
 Then the party can go chasing after the mysterious wizard. Would need clues, obviously. Etc, etc. 
 

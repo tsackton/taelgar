@@ -19,12 +19,12 @@ Follow [[Point prediction#Find the point and its air supply]] to mark the locati
 
 Open the regional map whenever the feature below helps determine conditions at the site.
 
-| When the judgment depends on… | Open this map |
-| --- | --- |
-| Nevos monsoon access through the Chataan–Yuvanti gap or shelter toward Garamjala | [[Nevos summer inflow.png]] |
-| The Nayan–Shrev rain belt or tropical maritime access to the southern mainland | [[Southern summer moisture.png]] |
-| The western summer ridge, coastal fog or moisture reaching western forests | [[Western summer coast.png]] |
-| A winter front crossing the Sentinels or redeveloping to their east | [[Sentinel winter storms.png]] |
+| When the judgment depends on…                                                          | Open this map                       |
+| -------------------------------------------------------------------------------------- | ----------------------------------- |
+| Nevos monsoon access through the Chataan–Yuvanti gap or shelter toward Garamjala       | [[Nevos summer inflow.png]]         |
+| The Nayan–Shrev rain belt or tropical maritime access to the southern mainland         | [[Southern summer moisture.png]]    |
+| The western summer ridge, coastal fog or moisture reaching western forests             | [[Western summer coast.png]]        |
+| A winter front crossing the Sentinels or redeveloping to their east                    | [[Sentinel winter storms.png]]      |
 | A Green Sea current, water-mass boundary or its influence on shore temperature and fog | [[Green Sea water circulation.png]] |
 
 ## Physical model maps

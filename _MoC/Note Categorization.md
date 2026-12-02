@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # Note Categorization
 *last update: Dec 1st 2026*
 
@@ -305,6 +302,8 @@ There are two other tags that can be added to clarify the page but one of these 
 ## AI tags
 
 Use `ai` and its descendants for notes intentionally kept in AI-generated form, with no expectation of human prose cleanup. Put the most specific applicable tag in YAML alongside the note’s descriptive tag, for example `tags: [meta, ai/research]`. A descendant includes the meaning of `ai` on its own.
+
+Notes tagged `ai` are allowed to be freely edited by agents, so might require occasional pruning and cruft-removal. This is particularly true for `ai/maintained`. 
 
 | Tag | How to use the note |
 | --- | --- |

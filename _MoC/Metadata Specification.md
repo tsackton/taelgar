@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # Metadata Specification
 *last update: Dec 1st 2026*
 
@@ -26,11 +23,10 @@ Some brainstorming and ideas:
 - `typeOf`: Primary type classification for the page (e.g. `settlement`, `region`, `war`, `mirror`, `mystery cult`, `skyship`). Required for many descriptive tags and used by header scripts and dataview queries. Controlled vocabulary; see: [[Note Categorization]].
 - `species`: Species of a person or creature (e.g. `human`, `elf`, `orc`). Used as an alias for typeOf on `person` pages. This should usually match the name or an alias of a creature page, and will generate a link in the header if it matches. See: [[Note Categorization]].
 - `typeOfAlias`: Human‑friendly display string for `typeOf` (e.g. “mountain range”, “city”). Free text, not controlled. Used to provide more specific and more useful header text than a plain `typeOf` value. See: [[Note Categorization]].
-- `subTypeOf`: Secondary type classifier. *Potentially obsolete, and used inconsistently; avoid adding new for now*. See: [[Note Categorization]].
-- `subspecies`: Alias for subTypeOf used on person pages. *Potentially obsolete, and used inconsistently across pages; avoid adding new for now.* See: [[Note Categorization]].
-- `speciesAlias`: Alias for typeOfAlias used on person pages. *Potentially obsolete, and used inconsistently across pages; avoid adding new for now.* See: [[Note Categorization]].
+- `subTypeOf`: Optional secondary classification within a note’s `typeOf`. See [[Note Categorization]].
+- `subspecies`: A distinct subdivision of a person’s `species`. Use `ancestry` for a cultural distinction. See [[Note Categorization]].
+- `speciesAlias`: Display wording for a person’s species when the header needs a different label from the stored `species` value. See [[Note Categorization]].
 - `ancestry`:Cultural or ancestry descriptor (e.g. `Chardonian`, `Sembaran`, `Dunmari`, `Dwarven`). Can potentially be used on any note. This should usually match the name or alias of a culture or realm page, and will generate a link in the header if it matches. See: [[Note Categorization]].
-- `deity`: On religious organization pages, the associated deity (e.g. `Laka`, `Bhishma`). Typically matches the name of a deity page. ***Warning: possibly obsolete / will likely be depreciated.**
 
 ### Temporal and Chronology Fields
 
@@ -39,9 +35,20 @@ See: [[Metadata Specification#Date Formats|Date Formats]]
 - `born` / `created`: Start date for a person, organization, place, or item. Typically in DR as `YYYY`, `YYYY‑MM`, or `YYYY‑MM‑DD`. Synonyms and treated the same way in code. `born` is used for person notes, `created` for other notes. 
 - `died` / `destroyed`: End date for a person, organization, place, or item. Same date formats as `born`/`created`. Synonyms and treated the same way in code. `died` is used for person notes, `destroyed` for other notes. Note that a died of 0001 can be used to indicate "died at a unknown but long ago date"
 - `DR`: Primary in‑world date for an event or session. Typically `YYYY`, `YYYY‑MM`, or `YYYY‑MM‑DD` in Drankorian Reckoning.
-- `DR_end`: End date for a DR range, used when the event or session spans multiple days. Same date format as DR. 
+- `DR_end`: Optional inclusive end date for an event or session that spans multiple days. Use the same date format as `DR`.
+- `calendarEvents`: Optional YAML list of events defined by the note. Use `DR` and optional `DR_end` for a straightforward one-off event in Drankorian Reckoning. Use `calendarEvents` for a one-off in another reckoning, a recurring observance, or an entry with its own name or time of day. Each entry uses one rule. `once` records a dated occurrence, `annual` repeats on a date in the chosen calendar, and `lunar` places an observance relative to a full or new moon. When a `once` entry describes the same event as the note’s `DR` range, the calendar displays it once using the explicit entry’s details.
+
+  [[Jaankar]] falls on July 21–22 each year in Drankorian Reckoning. `YR` stands for the year in that calendar.
+
+  ```yaml
+  calendarEvents:
+    - annual: { calendar: DR, start: "YR-07-21", end: "YR-07-22" }
+  ```
+
+  See [[Calendar Events]] for syntax and examples, [[Calendar Definitions.json]] for calendar IDs, and [[Seasonal Dates]] for the equinoxes and solstices used as lunar anchors.
+
 - `realWorldDate`: Real‑world date a session was played, in `YYYY‑MM‑DD` form.
-- `timelineDescriptor`:Label used in timelines and event lists (e.g. “War of the Cloak”) for dates extracted from this note. Often matches or summarizes the page title. ***Warning: possibly obsolete / possibly not working, and inconsistently used.***
+- `timelineDescriptor`: Optional label prefixed to the note’s inline dated entries in a timeline.
 - `pageTargetDate`: Optional override for “current date” used by queries and header scripts, primarily for debugging. 
 - `POV`: The article's best single temporal reading position, chosen from `modern`, a decade, a year, or `undated`. Test `modern`, a decade, and a year in that order; use `undated` only when the note and its sources support none of them. `undated` records missing temporal support, not timeless truth or stability. `POV` is not a validity interval. For most notes, the persistent `%%^povNotes:v1%%` text block records approximate, uncertain, narrow, discontinuous, or unsupported temporal coverage. When the visible undated prose naturally functions as current-era reference prose and no evidence requires a narrower or nonmodern reading, `modern` with a generic broadly-modern coverage statement is sufficient. When no coherent temporal reading position is supported, use `undated` and record that limitation. Notes under `Campaigns/**` tagged `session-note`, `story`, `meta`, or `source` require `POV` but must not be given a new `povNotes` block. A present `povNotes` block is always contextually rechecked and retained; removing an existing block is always a human-only decision. Only when the block is absent does a valid prior lint at or above the adopted `povReviewVersion` skip contextual POV selection and preserve the block's absence; deterministic validation still checks the stored `POV` and reports a categorically forbidden block for human review. See [[Temporal POV Metadata]]. In canonical frontmatter order, `POV` is the final field, immediately after `dm_notes` when that field is present.
 
@@ -57,8 +64,8 @@ For PC pages:
 - `player`: Real‑world player name on PC notes (e.g. `player: Chris Kelly`).
 
 For items:
-- `pcOwner`: Name of the PC that owns an item; used mainly on treasure/equipment notes for dataview queries. ***Warning: inconsistently used, possibly will be depreciated***
-- `rarity`: Used specifically for magic items. ***Warning: inconsistently used, possibly will be depreciated***
+- `pcOwner`: Name of the player character or party that owns an item.
+- `rarity`: The rarity of a magic item.
 
 For item and PC pages:
 - `ddbLink`: External link to mechanics pages (typically D&D Beyond). 
@@ -110,8 +117,6 @@ Session-note links and `campaignInfo` entries can support a review of party know
 - `noPublish: true`: Boolean frontmatter that omits the entire note from Taelgarverse publication and website previews, including every campaign and date view and Behind the Curtain. Use an unquoted `true`. Republish to update the live site.
 - `activeYear`: The first in-world DR year in which the page can appear. Taelgarverse hides the page before the start of that year, and any later `born` or `created` date still applies.
 - `hide`: Website layout options. Use `hide: [navigation]` to omit section links and left navigation, `hide: [toc]` to omit the table of contents, or `hide: [navigation, toc]` for both. The article remains available.
-- `excludePublish`: Retired. The current website ignores this field, including in existing snapshots.
-- `template`: Legacy MkDocs layout field. Taelgarverse Core uses its own page layouts.
 
 The publisher also omits notes tagged `status/stub` and folders marked with `.nopublish`. Use `noPublish: true` for a whole-note publishing exclusion.
 
@@ -136,7 +141,7 @@ Typical place pages (e.g. `Gazetteer/*/*.md`) have:
 - Chronology: optional `created` / `destroyed`
 - Relationships: `whereabouts` 
 
-### `organization`
+### `group`
 
 Typical organization pages (e.g. factions, noble houses, mystery cults) have:
 
@@ -144,7 +149,7 @@ Typical organization pages (e.g. factions, noble houses, mystery cults) have:
 - Chronology: optional `created` / `destroyed`
 - Relationships: `partOf` and/or `whereabouts`
 
-### `item`
+### `object`
 
 Typical item/treasure pages (mostly under campaign treasure folders) have:
 
@@ -157,7 +162,7 @@ Typical item/treasure pages (mostly under campaign treasure folders) have:
 
 Event pages (e.g. historical battles or wars) typically have:
 
-- Classification: optional `typeOf` (e.g. `war`), `timelineDescriptor`
+- Classification: optional `typeOf` (e.g. `war`)
 - Chronology: `DR`, optional `DR_end`
 - Relationships: `whereabouts` for main location, optional `partOf` for larger conflicts
 
@@ -180,9 +185,9 @@ Authorial campaign stories typically have:
 
 Purpose: record structured map locations in the persistent `Metadata:map:v1` block. The block is required for waterways, roads, and settlements and optional for other places; the machine-readable required-place-type list lives with the other linter category declarations in [[Note Categorization]].
 
-The supported model has only single-hex locations and two-ended features. Every location entry has `map` and `locator`; it may also have `role` or `feature`. `geometry`, `hex`, `sourceHex`, and `outletHex` are not part of the model. A coordinate in `13.07.F16` form always uses `map: world`, and coordinates remain strings.
+The supported model has only single-hex locations and two-ended features. Every location entry has `map` and `locator`; it may also have `role` or `feature`. A coordinate in `13.07.F16` form always uses `map: world`, and coordinates remain strings.
 
-When positions are unknown, use the appropriate typed location entries and leave only their `locator` values blank. Do not use `status: missing` with `locations: []`. A blank optional `feature` is valid.
+When positions are unknown, use the appropriate typed location entries and leave only their `locator` values blank. A blank optional `feature` is valid.
 
 Waterways have two directionally meaningful entries:
 
@@ -279,7 +284,7 @@ Each whereabout change is generated by following a chain from `location` to the 
 
 Whereabouts formatting can be complicated. Some general patterns/tips:
 - `alias` and `linkText` can be used to generate simply display tweaks: a ship moored at a port could use `linkText: "moored at"` to generate a whereabouts "moored at (location)". These are fairly simple to use and have obvious meanings, as they always replace the location and prepositions for that whereabout. If `linkText` doesn't display, it might be because the standard displayDefaults for that page do not display prepositions, in this case setting format to `<name:q>` can fix the problem. 
-- `startFilter` and `format` are less frequently used. `startFilter` replaces the location chain when this whereabout is the start of chain; `format` replaces the name formatting for this whereabout everywhere. Start formatting is most commonly used for complex whereabouts to reduce information or avoid annoying chains (for example, a person imprisoned in the Mirror of Soul Trapping on Vindristjarna might want a startFormat: 2 to avoid displaying Vindristjarna's full location). `format` is frequently used to add a preposition to `wLastKnown` and `wLastNoDate`, which by default don't include prepositions. These are complementary: `startFormat` only affects location chain filtering; `format` only affects name display
+- `startFilter` controls which locations appear when a chain starts at this entry. For example, `startFilter: "2"` can shorten the location chain for someone imprisoned in the Mirror of Soul Trapping aboard Vindristjarna. `format` controls how the location name appears at any point in a chain. It can add a preposition to `wLastKnown` and `wLastNoDate`.
 - `displayDefaults` can be used if needed for complex overrides, but are rarely required and should be avoided unless needed. 
 
 ### Whereabouts Examples 
@@ -317,14 +322,6 @@ whereabouts:
 whereabouts:
   - {type: away, start: 1748-06-03, end: 1748-12-14, linkText: camped near, location: Tokra, format: "<name:q>"}
 ```
-
-### Deprecated Behavior 
-
-Some behavior that does not conform to the above requirements is still supported by code, including:
-
-- Location specified as place/region, concatenated into a location string.
-- Heuristic splitting of `location` strings on capital letters to continue a chain when the exact target note is missing; prefer real targets/aliases instead.
-- Place pages with no `whereabouts` but with `partOf` are treated as `{type: home, location: <partOf>}` (kept for backward compatibility; avoid adding new).
 
 ## Affiliations Specification
 
@@ -431,13 +428,6 @@ affiliations:
 affiliations: [{org: Temple of the Sibyl , title: temple steward, type: member}]
 ```
 
-### Deprecated Behavior
-
-Some behavior that does not fully conform to the above requirements is still supported by code, including:
-
-- leaderOf frontmatter, which is converted into type: leader affiliations based on its place entries and reignStart date. New notes should prefer writing affiliations directly.
-- Legacy per‑line aNoDate / aPast / aPastWithStart / aCurrent keys, which are retained for backwards compatibility; treat them as shorthand for format / formatPast / formatCurrent when editing older notes.
-
 ## CampaignInfo Specification
 
 Use `campaignInfo` to record when and how a campaign interacted with a subject. These entries drive “Met by X on Y in Z” header lines and can reference specific session notes. Use `knownTo` for party awareness.
@@ -452,7 +442,6 @@ The following object fields are used to define a campaignInfo entry; see Derived
 
 The following object fields are used for display formatting; see CampaignInfo Formatting, below:
 - `format`: per‑entry display override for this campaignInfo record. Acts as a replacement for the default `wParty` template for this entry.
-- `wParty`: synonym for `format`, kept for backwards compatibility, but `format` is preferred. 
 
 #### Minimal vs. Displayable Entries
 
@@ -522,12 +511,8 @@ campaignInfo:
 
 ## Date Formats
 
-Date handling is centralized in `DateManager`. Currently, most dates are assumed to be DR dates, input as number or strings, in `YYYY`, `YYYY-MM`, or `YYYY-MM-DD` formats.  There is the potential for `DateManager` to handle non-DR dates, but this is not yet implemented cleanly. 
+Write a DR date to the precision the source supports. Use `YYYY` for a year, `YYYY-MM` for a month, or `YYYY-MM-DD` for a day. The calendar preserves that precision when displaying events. See [[Calendar Events]] for dates in other reckonings, day-of-year notation, and inline date display.
 
-Normalization: `normalizeDate(value, isEnd)` returns `{display, sort, year, days, isHiddenDate}` using DR as the base calendar. Numeric years default to Jan 1 for starts and Dec 31 for ends; month-level strings default to the last day of the month for starts and the first day for ends. Sentinel years `0001`/`9999` are hidden but usable for ranges; see below. 
+`born` or `created` gives a subject’s start date. `died` or `destroyed` gives its end date. For an event without these fields, use `DR` for its date and `DR_end` for the inclusive end of a span. `pageTargetDate` supplies a page-specific reference date for date-sensitive headers and queries.
 
-Page dates: `born/created` set the start date; `died/destroyed` set the end date. For event pages, `DR`/`DR_end` act as start/end when no born/created/destroyed dates exist. `pageTargetDate` overrides the “current date”; otherwise Calendarium/Fantasy Calendar supplies it.
-
-Display and math: DR display uses `Month Day, Year` (e.g., “December 9th, 1748”). Age/length calculations use the `days` delta between normalized dates, with `0001`/`9999` omitted from display. 
-
-Special dates: `0001` and `9999` are treated as special dates. They are never displayed, and treated as "before all possible dates" and "after all possible dates", respectively. The `0001` date is useful for people who are definitely dead in modern campaigns but don't have an assigned date of death; the `9999` date is useful for away whereabouts to imply "at a temporary location at all future times". 
+`0001` and `9999` are hidden sentinel years used as open date boundaries. For example, `died: 0001` can record a person known to have died long ago when the year is unknown. An away whereabouts entry with `end: 9999` can record an indefinite stay.

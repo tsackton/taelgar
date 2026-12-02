@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T10:32:05-04:00"
 lintVersion: "3.5"
-tags: [creature, status/check/mike, status/check/lint]
+tags: [creature, status/check/mike]
 name: Undead
 dm_owner: joint
 dm_notes: none
@@ -9,7 +9,7 @@ POV: modern
 ---
 # Undead
 
-%% setting status/check/mike in case you have other notes or thoughts to add, or suggestions for other categories/headings to include %%
+%%  status/check/mike -> in case you have other notes or thoughts to add, or suggestions for other categories/headings to include %%
 
 Across Taelgar, in all cultures and among diverse peoples, there are myths, warnings, and lore about undead. Technically described as a transformation of a sentient creature in scholarly lore, undeath is a curse to ward off, and, much more rarely, a goal to seek. 
 
@@ -19,7 +19,7 @@ As undeath has major implications for the fate of souls, most religions have som
 
 From a scholarly, theological point of view, there is a major distinction between the lesser corporeal undead, the incorporeal undead, and the greater corporeal undead, having to do with the nature of souls. 
 
-All sentient beings possess a [[Metaphysics of Souls|soul]], made of [[soulstuff]] and gifted by the [[Divine Presence]], whether directly or indirectly; in all known religious texts, it is understood that this soul seeks to return to the divine after death. Many [[Traditions around Death|religious traditions]] aim to ease this journey, which requires the soul to enter the [[Land of the Dead]], and navigate through that place to reach the [[Divine Realms]]. 
+Nearly all sentient beings possess a [[Metaphysics of Souls|soul]], made of [[soulstuff]], in many cases gifted by the [[Divine Presence]], whether directly or indirectly. In all known religious texts among humans and other peoples who believe their souls to be a gift from a creator divinity, it is understood that this soul seeks to return to the divine after death. Many [[Traditions around Death|religious traditions]] aim to ease this journey, which requires the soul to enter the [[Land of the Dead]], and navigate through that place to reach the [[Divine Realms]]. 
 
 ### Lesser Corporeal Undead 
 
@@ -55,7 +55,8 @@ A few other notes:
 - Lesser corporeal undead (e.g., skeletons, zombies and the like) which are basically animated objects and in some ways not that different from any other "animate something" spell. Though most cultures see these as at least morally questionable, there is certainly space for a culture where animating the dead is much more normal, and necromancers don't have to be inherently evil (one could imagine a necromancer that plays more as strange than evil). To the extent these undead have intelligence, it has nothing to do with the dead person, it is created by the magic that animates them; they don't have souls. Some of these -- most introduced so far -- are created with a mindless desire to destroy life, and that tends to define some types, like ghouls/ghasts. But this isn't required, metaphysically. These undead often serve a master, but aren't required to.
 - Incorporeal undead (e.g., specters, wraiths, ghosts, etc) are by definition the trapped souls of things that died but are prevented from leaving to the [[Land of the Dead]]. They are often created by more powerful undead when they kill something (e.g. the numerous statblocks that create a specter on death). They are also associated with curses, violent deaths, and similar things. The plague hauntings, for example, are mostly incorporeal undead. These are also good models for "haunted spirits on a battlefield" type things. 
 - Greater undead (e.g. mummy lords, liches, vampires, Grash) are generally speaking the result of someone who makes a conscious choice to work to become undead and so never actually "died", just passed from life to undeath. [[Grash]], [[Apollyon]], and [[Malach]] are obvious examples here. These are typically corporeal, but it isn't obvious this is required by the metaphysics (but note there aren't really traditional high-CR incorporeal undead in D&D).
-- Vampires are a bit of a special case. They are cool villains but otherwise don't quite match the vibe of the rest of the undead in Taelgar. So far, the only vampire canonically introduced in game is [[Rhodar von Glauer]], who is tied to [[Ursk]]. This could raise the possibility of a very different metaphysics, either tied to Urskan magic somehow, or perhaps best thought of as an alternate kind of lichdom. Though I don't think we should rule out "transmissible vampirism" entirely yet. 
+- Vampires are a bit of a special case. They are cool villains but otherwise don't quite match the vibe of the rest of the undead in Taelgar. So far, the only vampires canonically introduced in game are [[Rhodar von Glauer]], who is tied to [[Ursk]], and the other vampires and vampire spawn encountered at [[Shadowkeep]] in [[Session 96 (DuFr)]]. This could raise the possibility of a very different metaphysics, either tied to Urskan magic somehow, or perhaps best thought of as an alternate kind of lichdom. Though I don't think we should rule out "transmissible vampirism" entirely yet. 
+
 
 (2) On the topic of necromancy, I think there is an important distinction between mindless corporeal undead (skeletons, zombies) which don't affect the soul at all, and things like ghosts, specters, wraiths which represent a trapped soul unable to reach the [[Land of the Dead]]. Plenty of people would see the former as a violation and evil, and I would imagine that cremation and/or burial on sacred ground would be commonly seen as a way to prevent that. However, the soul and the gods don't necessarily care - this is just human superstition around death. The latter has nothing really to do with the treatment of the body, at least not metaphysically.
 
@@ -67,35 +68,10 @@ A few other notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Undead, language: unknown}
+- {name: Undead, language: Common}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern scholarly and popular understandings of undeath, with retrospective examples of Sembaran uprisings and Grash's horde.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added the explicit name and minimal persistent name metadata; the ordinary English name needs no pronunciation.
-- Added `POV: modern` and a temporal-coverage statement for the reference article and its retrospective folklore.
-- Corrected the missing article in “during the rule,” the missing preposition in “different from,” subject–verb agreement in “someone who makes,” two capitalization errors, “at least,” and “normal. Maybe.”
-
-### Validated judgments
-- This is an overview of a creature category and its transformations, not a playable-species article; the Halflings format comparison does not apply.
-- The local evidence was reviewed without changing `dm_notes`; any private recovery remains outside this shared report.
-- Preserved `status/check/mike` and the unresolved vampire and Ghesyn development choices.
-
-### Open findings
-
-- [ ] **Warning — correctness.cross_note_conflict:** The first paragraph under “Undeath and the Soul” begins “All sentient beings possess a soul ... gifted by the Divine Presence, whether directly or indirectly,” and describes the divine destination as universal. [[Metaphysics of Creatures#True Species]] and [[Creature Rules in Taelgar#Metaphysics of Souls]] distinguish gifted soulstuff, accreted soulstuff, and creatures without Taelgarian souls; the former explicitly says standard religious accounts reflect the perspective of the gifted-soul species. Clarify that this paragraph states that religious understanding, rather than universal creature metaphysics. A bounded candidate for its first two sentences is: “Among humans and the peoples whose souls are understood as gifts of their gods, religious teaching holds that the [[Metaphysics of Souls|soul]] seeks to return to the divine after death. Many [[Traditions around Death|religious traditions]] aim to ease its journey through the [[Land of the Dead]] to the [[Divine Realms]].” Confirm the intended theological scope before replacing the present universal claim; do not silently impose one metaphysics on every creature.
-
-- [ ] **Warning — correctness.cross_note_conflict:** The vampire bullet in the shared “DM Notes” says that Rhodar is “the only vampire canonically introduced in game.” [[Session 96 (DuFr)#Scouting]] and its “Distractions and Rituals” transcript explicitly include additional vampires and vampire spawn at Shadowkeep, corroborated by [[Shadowkeep]]. Replace only that obsolete sentence with: “Vampires introduced in play include [[Rhodar von Glauer]], who is tied to [[Ursk]], and the other vampires and vampire spawn encountered at [[Shadowkeep]] in [[Session 96 (DuFr)]].” Retain the following uncertainty about vampire origins and transmissibility; these encounters do not settle those questions.
-
-- [ ] **Suggestion — editorial.shared_material_redundant:** The first three bullets in “DM Notes” item (1), and the opening soul-versus-body contrast in item (2), substantially repeat the visible “Undeath and the Soul” taxonomy. Consolidate those repeated definitions into a pointer to the public section, while retaining the distinct D&D examples and mechanical guidance, the qualifications and possible cultural exceptions, and the unresolved vampire and Ghesyn discussion. A copy-ready introductory pointer is: “Use the three categories in [[Undead#Undeath and the Soul|Undeath and the Soul]] when adapting undead for play. The notes below retain additional mechanical guidance and unresolved design questions.” This is a bounded organization proposal; no hidden material was promoted or removed.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Into the Desert (Session 19-25)/Kharsan/Mechanics]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Shadowkeep - DM Notes]]
-%%^End%%
