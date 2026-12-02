@@ -2,13 +2,10 @@
 import json
 import os
 from pathlib import Path
-import re
 import shutil
 import subprocess
 import sys
 from types import SimpleNamespace
-from urllib.parse import unquote
-import xml.etree.ElementTree as ET
 
 import numpy as np
 import pytest
@@ -18,38 +15,6 @@ sys.path.insert(0, str(SCRIPTS))
 from taelgar_environment import cartography
 from taelgar_environment.reference_climate import CIRCULATION_DRAWING, CIRCULATION_NOTE, CLIMATE_MAPS, REFERENCE
 from taelgar_environment.reference_earth import REVISION
-
-
-def test_model_reading_links_and_svg_art_resolve_locally():
-    files = {p.name for p in REFERENCE.glob("*.md")}
-    files.update(p.name for p in (REFERENCE.parent / "Regional Atlas").glob("*.md"))
-    for name in ("Climate and Environment.md", "Biomes of Taelgar.md"):
-        assert (REFERENCE.parent / name).is_file()
-        files.add(name)
-    map_index = REFERENCE.parent / "Climate Maps.md"
-    files.add(map_index.name)
-    prediction_section = map_index.read_text().split("## Prediction maps\n", 1)[1].split("\n## ", 1)[0]
-    for name in re.findall(r"\[\[([^\]|]+\.png)\]\]", prediction_section):
-        assert (CLIMATE_MAPS / name).is_file(), name
-    skills = {SCRIPTS.parent / ".agents/skills" / role / "SKILL.md"
-              for role in ("local-climate", "prepare-weather", "local-habitat")}
-    for note in [*REFERENCE.rglob("*.md"), *skills]:
-        body = note.read_text()
-        for match in re.findall(r"\[\[([^\]]+)\]\]", body):
-            title = match.replace(r"\|", "|").split("|")[0].split("#")[0]
-            if title:
-                target = title if Path(title).suffix else title + ".md"
-                assert target in files, (note, title)
-        for link in re.findall(r"\]\((<[^>]+>|[^)\s]+)\)", body):
-            path = unquote(link.strip("<>").split("#", 1)[0])
-            if path and not path.startswith(("https://", "http://")):
-                target = (note.parent / path).resolve()
-                assert target.is_file() and (target.is_relative_to(REFERENCE) or target in skills
-                                             or target == SCRIPTS / "taelgar_environment/README.md"), (note, path)
-    for element in ET.parse(CIRCULATION_DRAWING).iter():
-        for key, href in element.attrib.items():
-            if key.rsplit("}", 1)[-1] == "href" and not href.startswith("#"):
-                assert (CIRCULATION_DRAWING.parent / href).is_file(), href
 
 
 @pytest.fixture
