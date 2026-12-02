@@ -92,7 +92,7 @@ For a new computer, follow the [climate setup guide](_scripts/taelgar_environmen
 
 | Skill | What it does | Example use case |
 | --- | --- | --- |
-| [local-environment](.agents/skills/local-environment/SKILL.md) | Builds a site reading from the physical model and checks it against local evidence. Covers geography, seasonal climate with representative temperatures and rainfall, habitat and water, plausible human uses, and two complementary Earth parallels by default. | `local-environment hex 10.08.I.21` |
+| [local-environment](.agents/skills/local-environment/SKILL.md) | Builds a site reading from the physical model and checks it against local evidence. Gives the hex, latitude, and distances to mapped water, plus seasonal climate, habitat and water, plausible human uses, and two Earth parallels from different regions by default. | `local-environment hex 10.08.I.21` |
 | [prepare-weather](.agents/skills/prepare-weather/SKILL.md) | Prepares or continues dated weather under an explicit local assumption when needed. A weather review gives the seasonal baseline, preceding weather and incoming system. Can focus on impacts on travel or work. | “Show how the last few days upstream affect today’s crossing, then give me tomorrow’s weather.” |
 
 ## Design, illustrations, and assets
