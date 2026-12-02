@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/ai]
+tags: [person]
 species: human
 gender: female
 title: Earl of High Tyrn
@@ -16,7 +16,7 @@ POV: 1720s
 > [!taelgar-header]
 > (human, she/her, lives in Marwick)
 
-Rhiannon de Vaux is the Earl of High Tyrn in eastern [[Addermarch]], based at [[Marwick]].
+Rhiannon de Vaux is the Earl of High Tyrn in eastern [[Addermarch]], based at [[Marwick]]. She is well enough liked, but is sometimes seen as stern and cynical. 
 
 %%^Metadata:names:v1%%
 - {"name": "Rhiannon de Vaux", "language": "unknown", "pronunciation": "ree-AN-on de VOH", "status": "documented"}
