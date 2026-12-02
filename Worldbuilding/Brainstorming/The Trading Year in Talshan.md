@@ -36,7 +36,7 @@ The warm current runs west between Cape Odrava and southern Irrla, then turns no
 | Southern Passage Islands to Talshan, about 520 miles | East-southeast outward and west-northwest home. A southerly serves both courses, though a shift to southeast puts the wind nearly ahead on the outward leg and well behind on the way home. Autumn westerlies and northwesterlies make the sailing to Talshan easy and the same ship’s return to the islands difficult. |
 | Talshan to Svolhas, about 380 miles | Northeast from the cape to southeastern Irrla. In summer a loaded ship would have to sail close to a strong east wind and steer farther east to allow for the westward current. The reciprocal voyage southwest from Svolhas has wind and current in its favor. Autumn westerlies open the northeastward leg. A northwesterly gives a crosswind in either direction. |
 
-%% The map in [[Trading in the Green Sea#Commercial Geography]] shows a June–July peninsula-to-Svolhas route. With strong summer easterlies reaching Irrla, that itinerary would need a local break in the easterlies or a particularly capable ship. This working calendar puts regular eastbound sailings to Svolhas in autumn. %%
+%% The map in [[Trading in the Green Sea#Commercial Geography]] shows the ordinary sailing season for each direction. %%
 
 ## Who trades in Talshan over the year
 

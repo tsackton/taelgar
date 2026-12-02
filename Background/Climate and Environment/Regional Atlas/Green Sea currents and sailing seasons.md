@@ -88,7 +88,7 @@ Skaerhem's shallow banks and channels support cod-like fisheries. Farther offsho
 
 %% Model and source notes:
 - [[Green Sea Campaign Intro#A Tour of the Green Sea]] places the ports and the shoals. [[The Trading Year in Talshan#The coast and the crossings]] gives the working seasonal winds and bearings.
-- The route map in [[Trading in the Green Sea#Commercial Geography]] shows a June–July crossing from the cape to Svolhas. That leg would require a break in the easterlies or a ship that sails well to windward. The same note’s [[Trading in the Green Sea#5. Talshan, the southern coast, Medju, and Irrla|adopted crossing season]] puts regular departures from Talshan in autumn.
+- The route map in [[Trading in the Green Sea#Commercial Geography]] shows the summer crossing from Svolhas to Talshan and the autumn crossing from Talshan to Svolhas.
 - The circulation chart sketches broader or deeper summer export as a possibility. See [[Climate and Weather Constraints#Green Sea, Skaerhem and Ursk]] for the sailing and growing-season constraints.
 - [[Western Gulf]] preserves Ishara Venn's unconfirmed report of [[Elemental Plane of Water]] connections in rare deep canyons. A connection bringing nutrients into sunlit water could sustain a particularly rich feeding ground.
 - [[Green Sea]] describes the green tint; [[Session 60 (DuFr)]] records the eastern circuit.
