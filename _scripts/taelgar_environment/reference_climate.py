@@ -14,8 +14,9 @@ CIRCULATION_NOTE = "Regional circulation lookup.md"
 CIRCULATION_DRAWING = Path(__file__).with_name("Prediction circulation areas.svg")
 BACKGROUND = "Continental background"
 EVIDENCE_GUIDANCE = (
-    "The local-climate skill interprets the physical mechanisms at this site. "
-    "Numerical climate tables in this packet describe Earth."
+    "The regional label locates the point on a sketched circulation diagram. Use the atlas, "
+    "landforms and upwind terrain to place any climate boundary. Numerical tables in this packet "
+    "describe Earth. A sample filtered for rainfall assumes that rainfall regime."
 )
 
 
@@ -209,7 +210,8 @@ class ClimateReference:
         elif sample["conditioned"] is not None and not sample["conditioned"]["n_cells"]:
             status = "No Earth cells match the regional rainfall criterion. The table uses the geographic comparison."
         elif selected == "conditioned":
-            status = "Earth sample conditioned on the regional rainfall pattern."
+            status = ("This Earth group was selected to fit the sketched region's rainfall pattern. "
+                      "Its values illustrate conditions if that pattern reaches the site.")
         else:
             status = "Earth cells selected by geography. The regional account supplies the Taelgar seasonal context."
         result["numerical_status"] = status

@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # Calendar Events
 
 Turn on **Enable campaign calendar** in the Taelgarverse settings and run **Taelgarverse: Open campaign calendar**. Select a date to see its events and sky details. Event titles link to their source notes.
@@ -28,7 +25,25 @@ Both forms can coexist on a note. If an explicit `once` entry describes the same
 
 A year such as `1749` or a month such as `"1749-07"` appears under **Dates with limited precision** in each matching month. A span with imprecise endpoints appears under **Ongoing** on days it certainly covers. A single event known only to the month gets one entry in that month's list.
 
-Use **Sessions** to show sessions for a campaign. Under **Additional events**, select births, deaths, creations and foundings, destructions, or dated list entries. These switches apply to the open calendar view. See [[taelgar-events]] for timeline options, inline dates and calendar conversions. [[Date Review]] lists date errors with links to their source.
+Use **Sessions** to show sessions for a campaign. Under **Additional events**, select births, deaths, creations and foundings, destructions, or dated list entries. These switches apply to the open calendar view. See [[taelgar-events]] for timeline options. [[Date Review]] lists date errors with links to their source.
+
+## Displaying inline dates
+
+Write the date in its source calendar, then put the display options immediately after the closing parenthesis, as in `(DN:: Nayan 192-11-01){as=DR format=long}`. Use either option on its own, or separate the two with a space.
+
+- `as=` selects the calendar the reader sees. Use an ID from [[Calendar Definitions.json]], such as `DR`, `CY`, or `DN`. Omit `as` to keep the source calendar.
+- `format=short` (the default) abbreviates month names. `format=long` spells them out. Calendars with numeric months look the same in both formats.
+
+| Write in the note | Reader sees |
+| --- | --- |
+| `(DR:: 1748-03-17)` | Mar 17, 1748 DR |
+| `(DR:: 1748-03-17){format=long}` | March 17, 1748 DR |
+| `(DR:: 1748-03-17){as=CY}` | CY 5881-01-01 |
+| `(DN:: Nayan 192-11-01){as=DR format=long}` | November 16, 1749 DR |
+
+For a range, put the options on each endpoint you want to convert. For example, `(DR:: 1748-03-17){as=CY} to (DR_end:: 1748-03-20){as=CY}` displays as **CY 5881-01-01 to CY 5881-01-04**. If the target calendar has no coverage for a date, the reader sees the source date and a notice, as in **CY 3902 (DR unavailable)**.
+
+The options control how the date appears in prose. A dated list entry still uses its source date for the calendar and timeline. In Obsidian Live Preview, move the cursor into the displayed date to edit the markup.
 
 ## Annual events
 

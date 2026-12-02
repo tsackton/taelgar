@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # `taelgar-events`
 
 Use `taelgar-events` in Obsidian or on the website to render a chronological table with **Date**, **Event**, and **File** columns.
@@ -62,7 +59,7 @@ A Markdown list item contributes a row when it contains a date field keyed by a 
 
 Recognized qualifiers such as `fall:` and `morning:` appear in the date label and help order events. Double parentheses around an inline date field record uncertainty.
 
-Dates in ordinary prose display in place. For example, `(DR:: 1748-03-17){as=CY format=long}` renders as (DR:: 1748-03-17){as=CY format=long}. Use `short` or `long` for the format.
+Dates in ordinary prose display in place. For example, `(DR:: 1748-03-17){as=CY format=long}` renders as (DR:: 1748-03-17){as=CY format=long}. See [[Calendar Events#Displaying inline dates|Displaying inline dates]] for both options, their defaults, and examples with ranges.
 
 An unknown calendar or a range written with two start fields, such as `(DR:: 1700) - (DR:: 1703)`, sends the entry to [[Date Review]]. Correcting the source updates the timeline.
 
@@ -71,3 +68,5 @@ The block skips its own source note and notes under `Worldbuilding`, underscore-
 ## Migrating an old timeline
 
 The `get_EventsTable` DataviewJS view has been retired. When migrating a saved query, copy its `yearStart` and `yearEnd`. To carry over births, deaths, and travel from `includeAll: true`, set `includeLifecycle: true` and `includeTravel: true`. Generation of party-meeting rows from `campaignInfo` was specific to the old view.
+
+ 

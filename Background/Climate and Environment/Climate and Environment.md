@@ -50,7 +50,7 @@ For the habitats a traveler might find, see [[Biomes of Taelgar]]. For accounts 
 
 ## Using the atlas
 
-The climate, habitat and weather skills use these same regional accounts. [[Point prediction]] explains how they combine a location on the map with seasonal winds and Earth observations to estimate temperatures and rain. The map shows rough terrain but cannot distinguish a smooth plateau from a low basin. Where that difference matters, the regional account supplies the known geography.
+The climate, habitat and weather skills use these same regional accounts. [[Point prediction]] explains how they combine a location on the map with seasonal winds and Earth observations to estimate temperatures and rain. Large stretches of Taelgar have only been partly drawn. A smooth-looking interior may be a plateau, and a blank space between rivers may contain an unmapped watershed. Where the regional account settles the geography, use it. Where it leaves a consequential choice open, give the conditions the possibilities share and explain what would change under each. See [[Point prediction#When the geography is undecided]].
 
 [[Climate by Place]] records what we’ve established about a place or region, such as how long the rains usually last around Nayahar. [[Weather in Play]] records what people experienced on particular dates. To pick up a journey next session, find its last played entry and follow the link to the saved forecast if there is one. [[Climate and Weather Constraints]] preserves the evidence and decisions that shaped the original model.
 

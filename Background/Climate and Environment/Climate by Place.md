@@ -20,6 +20,8 @@ These are the seasons, landscapes and local exceptions established in the vault 
 
 %% Sources: [[Dunmar]], [[The Dunmari Monsoon]], and the DM's rulings on the sequence, terrain and vegetation recorded in [[Climate and Weather Constraints#Dunmar and the Chataans]]. The timing in the journey account is specific to DR 1748. %%
 
+**Lower Hara.** [[The Dunmari Monsoon]] places [[Askandi]] deep in the Yuvanti rain shadow. Rain on the Tokra plains can send the first Hara flood downstream before local rain reaches the fields. The DM describes the surrounding country as arid grassland tending toward semidesert.
+
 **Chataans and the Shrev.** Nevos-facing slopes of the Chataans get summer monsoon rain. Across the divide at [[Alta Tonaro]], winter rains water the dry foothills and summer thunderstorms are rare. Along and south of the [[Shrev]], tropical hardwoods grow in jungle country.
 
 **Illoria.** [[Illoria]] is warm and subtropical. Its local rainfall calendar is open.
@@ -32,7 +34,9 @@ These are the seasons, landscapes and local exceptions established in the vault 
 
 %% Sources: [[Climate and Weather Constraints#Chardon, Apporia and the western forests]] records the western-forest ruling, including the limits of the summer magic. %%
 
-**Mawakel, Tawir and Blackwater.** The [[Mawakel Peninsula]] has wet, windy exposures and milder, sheltered country. The [[Tawir Forest]] is lush and often foggy. In the [[Blackwater Fens]], winters are long, cold and wet, and summers short and cool.
+**Mawakel, Tawir and Blackwater.** On the [[Mawakel Peninsula]], the western and northern coasts have milder winters. Pine-covered hills separate the coast from the Sulqat valley. Heavy snow is common in the interior and east, especially on higher ground. At the inland site 10.06.G.08, the DM expects winter precipitation to fall as snow and estimates the elevation at roughly 5,000 feet. %% Source: December 2026 nearby-hex retest, hex 02. The height is provisional and applies to this site. %% The [[Tawir Forest]] is lush and often foggy. In the [[Blackwater Fens]], winters are long, cold and wet, and summers short and cool.
+
+**Southwestern subtropical coast.** The DM rules out an arid desert climate at 15.05.H.03. The local vegetation, including the possibility of mangroves, is undecided. %% Source: the December 2026 climate skill review, hex 33. %%
 
 **Fiatara, Voltara and the Erbalta plains.** The highest Fiatara summits retain glaciers and heavy snow through summer. Around [[Voltara]] the steppe supports farming. Lowland winters are cold and relatively dry, with thaws that often break up the snow cover. Farther into the [[Erbalta Plains]], grazing country is dry and farms depend on rivers or irrigation.
 
@@ -44,7 +48,7 @@ These are the seasons, landscapes and local exceptions established in the vault 
 
 **Sembara and Tyrwingha.** The Sembaran lowlands have four distinct seasons, warm humid summers and productive temperate farmland. More precipitation falls in spring and summer. The Green Sea moderates the shore, and winters in [[Tyrwingha]] are comparatively mild. In [[Addermarch]] the lowlands have warm to hot humid summers and relatively little winter snow. The higher ground is cooler and snowier.
 
-**Ardlas and Breva.** [[Ardlas]] has short mild summers, when most of its rain falls, and frosty dry spells in winter. Around [[Breva]], bitter winters bring lasting snow.
+**Ardlas and Breva.** [[Ardlas]] has short mild summers, when most of its rain falls, and frosty dry spells in winter. Around [[Breva]], bitter winters bring lasting snow. In the Sembaran highlands the DM describes forested plateau ground at several thousand feet with a cold winter and long-lasting snow. The southern Sentinel spur, upper [[Berze|Bērze]] country and [[Wistel]] foothills sampled in the review are also substantially elevated. %% Source: DM terrain rulings in the December 2026 climate skill review, hexes 23, 28, 57 and 72. %%
 
 **Aurbez and Andonne.** Spring rain waters the grazing country. Summers bring hot dry spells, ash on easterly winds and occasional severe thunderstorms. In a particularly cold winter the slow upper Aursen can freeze. The swift Douren stays open even then. [[Aurbez and the Andonne]]
 
@@ -55,6 +59,10 @@ These are the seasons, landscapes and local exceptions established in the vault 
 ## Green Sea shores and passages
 
 **Western Gulf, Tollen and Vostok.** The [[Western Gulf]] is relatively sheltered from storms and stays open in winter. Tollen and the lower Volta have comparatively mild winters and warm summers. The Vostok interior has bitter winters on a cold, dry plateau. [[Western Cymea]] has mild winters and warm summers.
+
+**Northern steppe.** The [[Far North]] includes cold, open country east of the Sentinels and north of Vostok. The DM confirms open steppe in this region and leaves its northeastern extent and the woodland boundary undecided.
+
+**Cape Odrava and Irrla.** The DM describes timbered hills with nearby rice paddies on lower ground in the cape region, and substantial maritime influence on Irrla. The local rainfall calendars remain open. %% Source: the December 2026 climate skill review, hexes 11 and 49. %%
 
 **Skaerhem and Ursk.** [[Skaerhem]] has a stormy maritime climate. [[Pyhlla]] has frequent winter snow cover and its rivers regularly freeze. Winter snowfall on [[Vetta]] is generally modest. [[Ursk]] has long, cold, snowy winters and a late thaw. Its short summers are warm enough for hardy grain in the valleys. Some sea ice reaches parts of the coast, while harbors generally retain open water.
 
@@ -67,6 +75,8 @@ These are the seasons, landscapes and local exceptions established in the vault 
 ## Southern mainland and Orekatu
 
 **Great Desert and Drankor coast.** The Great Desert's interior is persistently arid. Near [[Drankor]], tropical heat and humidity sustain the [[Awakened Jungle]]. The wettest months on this mainland coast are open.
+
+**Great Desert margins.** In the DM’s review, the desert lies farther east and south than the inland site at 16.15.A.21. The shore at 17.20.D.22 receives plenty of rain. Its vegetation and the intervening limits of the desert remain open. The southern Garamjala cliffs likewise separate extremely arid plateau from tropical rainforest coast along a course that is partly undecided. %% Source: the December 2026 climate skill review, hexes 04, 34 and 36. %%
 
 **Orekatu.** Rain is dependable year-round in [[Orekatu]]'s inhabited jungle lowlands.
 

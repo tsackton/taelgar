@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [background, religion/fivesiblings, status/check/lint]
+tags: [background, religion/fivesiblings]
 typeOf: holiday
 calendarEvents:
   - { annual: { calendar: DN, start: YR-01-01 } }

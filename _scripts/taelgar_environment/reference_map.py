@@ -62,6 +62,7 @@ def map_evidence(atlas, x, y, *, cover=False):
     approximate = {key: site[key] for key in ("latitude_deg", "coast_miles", "river_miles", "lake_miles",
                                               "relief", "map_resolution_miles")}
     approximate.update(coast_orientation=direction, coast_orientation_note=direction_note,
+                       relief_note="Ink density on the topography layer. Use mapped landforms and atlas descriptions for height and terrain.",
                        exposure=exposure, diagram_xy=diagram_at(x, y))
     step = atlas.metadata["resolution_native_px"]
     col, row = int(x // step), int(y // step)

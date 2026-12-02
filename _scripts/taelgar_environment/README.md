@@ -68,4 +68,6 @@ python _scripts/predict_climate.py --place Darba --season-map both
 python _scripts/predict_climate.py --earth-point 29.95 -90.07 --month 1 7
 ```
 
+With `--season-map` the helper also returns a local terrain sheet with each marker centered in 240 miles of physical geography. Open it to see the shapes of the hills, mountains and river corridors. It always hides vegetation. The automatic Earth lookup groups cells by geography and sometimes rainfall. For the monthly medians, middle 80% and elevation checks, add `--sample-details`. Use `--compare-earth LAT LON` to inspect a particular land cell alongside a Taelgar site.
+
 Use `--vegetation` to reveal the drawn cover after a blind habitat reading.

@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # Campaign Registry
 
 linterAudienceSpecialValues:: "all", "none"

@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T09:04:07-04:00"
 lintVersion: "3.5"
 displayDefaults: {dPastHasStart: "Seen on <startdate>"}
-tags: [event, status/check/lint]
+tags: [event]
 typeOf: vision
 DR: 1749-01-26
 timelineDescriptor: Dunmari Frontier Campaign

@@ -71,8 +71,8 @@ def describe_map(geo, locator=None):
              f"{site['river_miles']:g} mi and the nearest lake {site['lake_miles']:g} mi. "
              f"The sampling grid resolves about {site['map_resolution_miles']:.1f} mi.",
              f"The local cell contains {', '.join(k for k, v in direct['feature_ink_in_cell'].items() if v) or 'no'} "
-             f"feature marks. Hill and mountain symbols give a terrain roughness score of {site['relief']:g} "
-             "in a neighborhood about 60 miles across. Scores run from 0 (little or no ink) to 1 (densely drawn, rugged terrain)."]
+             "feature marks. Use the shape and position of the drawn hills, peaks and divides "
+             "to interpret the terrain. Sparse marks can occur on a high plateau."]
     if site["coast_orientation"]:
         lines.append(f"At 50–150 km the {site['coast_orientation']} quadrant faces the sea with mainland opposite.")
     else:
@@ -88,10 +88,10 @@ def describe_map(geo, locator=None):
     return lines
 
 
-def describe(result, months):
+def describe(result, months, sample_details=False):
     geo, circulation = result["map"], result["circulation"]
     lines = [f"## {result['label']}", "", *describe_map(geo, result.get("locator")), "",
-             f"**{circulation['system']}** ({circulation['status']})."]
+             f"**Circulation chart lookup** · {circulation['system']} ({circulation['status']})."]
     if circulation["status"] == "transition":
         lines.append("The point is near or between sketched areas. The Earth comparison uses geography alone.")
     for name, record in circulation["systems"].items():
@@ -106,13 +106,29 @@ def describe(result, months):
     if data is None:
         lines += ["", result["numerical_status"]]
         return "\n".join(lines)
-    lines += ["", "### Comparable Earth climates", "", result["numerical_status"]]
+    lines += ["", "### Automatic Earth sample", "", result["numerical_status"]]
     if any(m in (3, 4, 5, 9, 10, 11) for m in months):
         lines.append("The circulation accounts describe summer and winter. The Earth data also cover the intervening months.")
     names = {"geography": "Geography", "directional": "Coast orientation", "conditioned": "Seasonal rainfall match"}
     selection = result["earth_comparison"]
     if selection:
         target = data[selection]
+        lines += ["", f"{target['n_cells']:,} Earth grid cells in {target['n_clusters']} geographic groups. "
+                  "Each column summarizes its own set of measurements across those cells. The three medians "
+                  "can come from different places. " + target["criteria"]]
+        if selection == "conditioned":
+            lines.append("The lookup assumed the regional rainfall pattern when choosing these cells. "
+                         "Use the geography-only group to see how much that assumption matters.")
+        if not sample_details:
+            lines.extend(target["flags"])
+            lines += ["", "Earth medians (daily high / low and monthly precipitation):"]
+            for m in months:
+                row = target["months"][m - 1]
+                lines.append(f"- {calendar.month_name[m]}: {temperature(row['high_c']['median'])} / "
+                             f"{temperature(row['low_c']['median'])} °F, {round(row['precip_mm']['median'])} mm.")
+            lines += ["", "Use --sample-details for the spread, other selection rules and height comparisons.",
+                      " · ".join(f"[{s['title']}]({s['url']})" for s in data["sources"])]
+            return "\n".join(lines)
         lines += ["", "| Earth month | Mean daily high °F | Mean daily low °F | Mean precipitation mm/month |",
                   "| --- | ---: | ---: | ---: |"]
         for m in months:
@@ -122,8 +138,6 @@ def describe(result, months):
         lines += ["", f"Medians and middle 80% across {target['n_cells']:,} Earth cells in "
                   f"{target['n_clusters']} geographic groups. Each cell contributes its {data['period']} "
                   "monthly average. " + " ".join(target["flags"])]
-        examples = [f"{e['place']} ({e['place_distance_km']:g} km from sampled cell)" for e in target["examples"]]
-        lines += ["", "Representative cells near " + " · ".join(examples) + "."]
     lines += ["", "**How Earth cells were selected**", ""]
     for key, label in names.items():
         group = data.get(key)
@@ -155,7 +169,7 @@ def describe(result, months):
     return "\n".join(line.rstrip() for line in lines)
 
 
-def review_page(results, months, independent=(), seasonal_map=None):
+def review_page(results, months, independent=(), seasonal_map=None, terrain_map=None):
     """A portable point-review sheet with the actual working drawing behind the samples."""
     import base64
     import xml.etree.ElementTree as ET
@@ -212,18 +226,20 @@ table{border-collapse:collapse}th,td{padding:.4rem;text-align:left;border-bottom
         if group and group["weak"]:
             assessment += "<br><em>Limited Earth comparison</em>"
         rows.append(f"<tr><th>{i}. {label}</th>{''.join(cells)}<td>{assessment}</td></tr>")
-        body = describe(result, months).split("\n", 2)[-1]
+        body = describe(result, months, sample_details=True).split("\n", 2)[-1]
         details.append(f"<details><summary>{i}. {label}</summary>"
                        f"{markdown.markdown(body, extensions=['tables'])}</details>")
     drawing = ET.tostring(svg, encoding="unicode")
     seasonal_figure = ""
-    if seasonal_map:
-        encoded = base64.b64encode(seasonal_map.read_bytes()).decode("ascii")
-        seasonal_figure = (f'<figure><img style="width:100%" alt="Marked seasonal circulation" '
-                           f'src="data:image/png;base64,{encoded}"></figure>')
-    table_title = "Earth comparisons at a glance" if show_months else "Map and circulation"
-    table_note = ("Each month gives Earth median daily highs and lows (°F) and monthly precipitation (mm). "
-                  "Open a point for the range across Earth cells." if show_months else
+    for path, caption in ((seasonal_map, "Marked seasonal circulation"), (terrain_map, "Local terrain with vegetation hidden")):
+        if path:
+            encoded = base64.b64encode(path.read_bytes()).decode("ascii")
+            seasonal_figure += (f'<figure><img style="max-width:100%" alt="{caption}" '
+                                f'src="data:image/png;base64,{encoded}"><figcaption>{caption}</figcaption></figure>')
+    table_title = "Automatic Earth samples by Taelgar location" if show_months else "Map and circulation"
+    table_note = ("Each column gives Earth medians for the geography and rainfall filters used at that location. "
+                  "The high, low and rainfall can each come from a different cell. "
+                  "Open a point for the filters and spread." if show_months else
                   "Open a point for mapped rivers, lakes, relief and seasonal circulation.")
     return f"""<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Taelgar climate evidence</title>
@@ -232,9 +248,9 @@ h1,h2{{font-family:Georgia,serif;line-height:1.2}}table{{border-collapse:collaps
 details{{margin:1rem 0;border-bottom:1px solid #c2d0ca;padding:.5rem 0}}summary{{cursor:pointer;font-weight:650}}
 svg{{max-width:100%;height:auto}}em{{color:#795024}}.scroll{{overflow-x:auto}}@media(max-width:600px){{body{{padding:.75rem;font-size:15px}}th,td{{padding:.4rem}}details{{overflow-x:auto}}}}</style>
 <main><h1>Evidence for the local-climate skill</h1><p>{escape(EVIDENCE_GUIDANCE)}</p>{seasonal_figure}
-<h2>{table_title}</h2><p>{table_note}</p>
+<details{' open' if not show_months else ''}><summary>{table_title}</summary><p>{table_note}</p>
 <div class="scroll"><table><thead><tr><th>Taelgar point</th>{headings}<th>Taelgar circulation</th></tr></thead>
-<tbody>{''.join(rows)}</tbody></table></div>
+<tbody>{''.join(rows)}</tbody></table></div></details>
 <details><summary>See the geographic lookup outlines on the summer chart</summary>
 <p>Solid outlines are provisional areas of seasonal circulation. Dashed outlines mark regional magical influences.
 The chart covers part of the native basemap. Points beyond its frame receive the continental background.</p>{drawing}</details>
@@ -258,7 +274,9 @@ def main():
     parser.add_argument("--vegetation", action="store_true", help="Reveal mapped cover after a blind prediction")
     parser.add_argument("--map-only", action="store_true", help="Read the Taelgar map and circulation without loading Earth data")
     parser.add_argument("--season-map", choices=("summer", "winter", "both"),
-                        help="Render and report a temporary marked PNG of the northern seasonal circulation")
+                        help="Render temporary marked PNGs of seasonal circulation and local physical terrain")
+    parser.add_argument("--sample-details", action="store_true",
+                        help="Show raw Earth sample tables and selection details in the text report")
     parser.add_argument("--compare-earth", type=float, nargs=2, metavar=("LAT", "LON"), action="append",
                         default=[], help="Add an independently chosen Earth grid cell to the evidence (repeatable)")
     output = parser.add_mutually_exclusive_group()
@@ -284,11 +302,12 @@ def main():
                 if locator:
                     result["locator"] = locator
                 results.append({**result, "label": label})
-        seasonal_map = None
+        seasonal_map = terrain_map = None
         if args.season_map:
-            from taelgar_environment.seasonal_maps import marked_seasonal_map
+            from taelgar_environment.seasonal_maps import local_terrain_map, marked_seasonal_map
 
             seasonal_map = marked_seasonal_map(CLIMATE_MAPS, results, args.season_map)
+            terrain_map = local_terrain_map(atlas, results)
         if args.json:
             if args.earth_point is not None:
                 payload = comparisons if args.compare_earth else comparisons[0]
@@ -296,18 +315,20 @@ def main():
                 payload = {"product": "climate_evidence_collection", "sites": results, "earth_points": comparisons}
                 if seasonal_map:
                     payload["seasonal_map"] = str(seasonal_map)
+                    payload["terrain_map"] = str(terrain_map)
             else:
                 payload = results if args.route or args.spot_checks else results[0]
             print(json.dumps(payload, indent=2, ensure_ascii=False, allow_nan=False))
         elif args.html:
-            print(review_page(results, args.month, comparisons, seasonal_map))
+            print(review_page(results, args.month, comparisons, seasonal_map, terrain_map))
         else:
             if results:
                 print("# Evidence for the local-climate skill\n")
                 if seasonal_map:
                     print(f"Marked circulation map: {seasonal_map}\n")
+                    print(f"Local terrain map: {terrain_map}\n")
                 print(EVIDENCE_GUIDANCE + "\n")
-                print("\n\n".join(describe(r, args.month) for r in results))
+                print("\n\n".join(describe(r, args.month, args.sample_details) for r in results))
             if comparisons:
                 print("\n" if results else "# Earth grid normals\n")
                 print("\n\n".join(describe_earth(r, args.month) for r in comparisons))

@@ -14,6 +14,31 @@ PAGE_SIZE = (1900, 1640)
 INK = "#173845"
 
 
+def local_terrain_map(atlas, results):
+    """Show the physical map around each marker at a common, legible scale."""
+    columns = min(3, len(results))
+    rows = (len(results) + columns - 1) // columns
+    width, height = 400, 320
+    sheet = Image.new("RGB", (width * columns, (height + 48) * rows), "white")
+    draw = ImageDraw.Draw(sheet)
+    font = ImageFont.load_default(size=16)
+    span_miles = round(width * atlas.miles_per_pixel)
+    for index, result in enumerate(results):
+        point = result["map"]["point"]
+        x, y = point["x"], point["y"]
+        left = index % columns * width
+        top = index // columns * (height + 48)
+        crop = atlas.crop((x - width / 2, y - height / 2, x + width / 2, y + height / 2), vegetation=False)
+        sheet.paste(crop, (left, top))
+        cx, cy = left + width // 2, top + height // 2
+        for radius, color in ((10, "white"), (8, "#ab342a")):
+            draw.ellipse((cx - radius, cy - radius, cx + radius, cy + radius), outline=color, width=2)
+        label = result.get("locator") or point.get("hex") or result["label"]
+        draw.text((left + 8, top + height + 2), f"{index + 1}. {label}", fill=INK, font=font)
+        draw.text((left + 8, top + height + 23), f"North up · {span_miles} miles across · vegetation hidden", fill=INK, font=font)
+    return save_map(sheet, "taelgar-terrain-")
+
+
 def marked_seasonal_map(maps_folder, results, season):
     seasons = ("summer", "winter") if season == "both" else (season,)
     width, height = PAGE_SIZE
@@ -60,7 +85,11 @@ def marked_seasonal_map(maps_folder, results, season):
     for row, line in enumerate(lines):
         draw.text((30, height + 8 + row * 40), line, font=font, fill=INK)
 
-    with NamedTemporaryFile(prefix="taelgar-circulation-", suffix=".png", delete=False) as output:
+    return save_map(sheet, "taelgar-circulation-")
+
+
+def save_map(sheet, prefix):
+    with NamedTemporaryFile(prefix=prefix, suffix=".png", delete=False) as output:
         path = Path(output.name)
         try:
             sheet.save(output, format="PNG")
