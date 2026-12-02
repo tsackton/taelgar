@@ -17,84 +17,6 @@
     ],
     "labels": [
       [
-        368,
-        370,
-        "Mawar",
-        14
-      ],
-      [
-        500,
-        348,
-        "Fiatara",
-        14
-      ],
-      [
-        507,
-        420,
-        "Voltara",
-        13
-      ],
-      [
-        555,
-        386,
-        "Erbalta",
-        13
-      ],
-      [
-        452,
-        419,
-        "Tawir",
-        13
-      ],
-      [
-        483,
-        495,
-        "Valandros",
-        13
-      ],
-      [
-        443,
-        601,
-        "Chardon",
-        14
-      ],
-      [
-        537,
-        569,
-        "Elderwood",
-        13
-      ],
-      [
-        529,
-        474,
-        "Crimson",
-        12
-      ],
-      [
-        348,
-        492,
-        "Coastlands",
-        12
-      ],
-      [
-        357,
-        665,
-        "Apporia",
-        13
-      ],
-      [
-        466,
-        851,
-        "NEVOS SEA",
-        15
-      ],
-      [
-        425,
-        323,
-        "Slate Sea",
-        13
-      ],
-      [
         190,
         182,
         "Passing northern storms",
@@ -193,24 +115,24 @@
       },
       {
         "indices": [
-          28
+          6
         ]
       },
       {
         "indices": [
-          29
+          7
         ],
         "text": "H"
       },
       {
         "indices": [
-          30
+          8
         ],
         "text": "Western ocean"
       },
       {
         "indices": [
-          31
+          9
         ],
         "text": "high"
       },
@@ -251,38 +173,26 @@
       },
       {
         "indices": [
-          32
+          10
         ]
       },
       {
         "indices": [
-          33
+          11
         ],
         "text": "L"
       },
       {
         "indices": [
-          34
+          12
         ],
         "text": "Monsoon"
       },
       {
         "indices": [
-          35
+          13
         ],
         "text": "trough"
-      },
-      {
-        "indices": [
-          59
-        ],
-        "path_prefix": "M542,774 L515,749"
-      },
-      {
-        "indices": [
-          60
-        ],
-        "text": "Darba gap"
       }
     ]
   },
@@ -448,24 +358,24 @@
       },
       {
         "indices": [
-          32
+          10
         ]
       },
       {
         "indices": [
-          33
+          11
         ],
         "text": "H"
       },
       {
         "indices": [
-          34
+          12
         ],
         "text": "Western ocean"
       },
       {
         "indices": [
-          35
+          13
         ],
         "text": "high"
       }
@@ -519,16 +429,16 @@
     ],
     "points": [
       [
-        529,
-        737
+        509,
+        733
       ],
       [
-        695,
-        747
+        604,
+        710
       ],
       [
-        790,
-        899
+        653,
+        712
       ]
     ],
     "notes": [
@@ -711,16 +621,16 @@
     ],
     "points": [
       [
-        670,
-        951
+        527,
+        874
       ],
       [
-        837,
-        1108
+        779,
+        962
       ],
       [
-        1180,
-        890
+        1262,
+        996
       ]
     ],
     "notes": [
@@ -731,11 +641,11 @@
     "footer": "Dashed purple arrows: illustrative maritime incursions. Orekatu is separate and is not located or assigned a calendar here.",
     "arrows": [
       {
-        "points": "M940,1240 C916,1205 889,1182 863,1163",
+        "points": "M710,1038 C724,1009 745,978 765,958",
         "dashed": true
       },
       {
-        "points": "M488,1005 C516,967 550,937 595,920",
+        "points": "M450,920 C478,902 516,879 548,866",
         "dashed": true
       }
     ]
@@ -753,16 +663,16 @@
     ],
     "points": [
       [
-        670,
-        951
+        527,
+        874
       ],
       [
-        837,
-        1108
+        779,
+        962
       ],
       [
-        1180,
-        890
+        1262,
+        996
       ]
     ],
     "notes": [
@@ -773,7 +683,7 @@
     "footer": "Dashed purple arrows: illustrative maritime incursions. Orekatu is separate and is not located or assigned a calendar here.",
     "arrows": [
       {
-        "points": "M940,1240 C916,1205 889,1182 863,1163",
+        "points": "M710,1038 C724,1009 745,978 765,958",
         "dashed": true
       }
     ]
@@ -802,38 +712,6 @@
       [
         991,
         522
-      ]
-    ],
-    "labels": [
-      [
-        475,
-        575,
-        "Chardon"
-      ],
-      [
-        557,
-        479,
-        "Sentinels"
-      ],
-      [
-        693,
-        489,
-        "Sembara"
-      ],
-      [
-        690,
-        630,
-        "Maseau–Mostreve"
-      ],
-      [
-        875,
-        640,
-        "Cymea"
-      ],
-      [
-        972,
-        596,
-        "Green Sea"
       ]
     ],
     "centers": [

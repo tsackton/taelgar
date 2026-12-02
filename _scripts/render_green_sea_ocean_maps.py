@@ -82,9 +82,6 @@ def basin():
             if n.get(attr) in colors:n.set(attr,colors[n.get(attr)])
     def label(x,y,v,size=13,c='muted',anchor='middle'):
         t(vp,x,y,v,size,c,anchor,2.7)
-    for x,y,v in [(835,365,'Sembara'),(910,295,'Vostok'),(1030,312,'Skaerhem'),(1260,330,'Ursk'),(950,540,'Cymea'),(1340,560,'Irrla'),(1510,865,'Medju'),(1820,570,'Eastern Isles'),(1820,615,'Outer Ocean')]:label(x,y,v)
-    label(830,420,'Tollen',11,anchor='start');label(837,513,'Western Gulf',10)
-    label(1280,754,'Cape Odrava',11)
     label(1510,305,'Cold northern inflow',15,'cold')
     label(1210,397,'Coastal branch',11,'cold')
     label(1450,490,'Shared offshore return',15,'water')
@@ -95,7 +92,6 @@ def basin():
     label(1080,560,'Warm branch',11,'warm');label(1080,576,'turns north',11,'warm')
     label(1820,375,'Northern exchange',10,'cold');label(1820,390,'through / beneath isles',9,'cold')
     label(1770,520,'Eastern exits',10,'water');label(1785,726,'Southern exchange',10,'warm')
-    label(1500,585,'GREEN SEA',19)
     g.append(vp)
     e(g,'rect',x=55,y=160,width=1590,height=938,fill='none',stroke='#dce3e7')
     rows=[('Winter and spring','Northern westerly intervals assist eastward surface flow. Winter mixing replenishes nutrients; increasing light supports spring growth.'),
