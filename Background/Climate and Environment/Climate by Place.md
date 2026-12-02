@@ -122,9 +122,9 @@ The [[Erbalta Plains]] are dry grazing country. Farms depend on rivers or irriga
 
 ## Far eastern mainland coast
 
-The ocean-facing coastal plain beyond the mountains near Medju receives plenty of rain. The DM leaves its vegetation open.
+The climate and vegetation of the far eastern mainland coast remain open. The DM’s working impression is that desert conditions are unlikely along this shore.
 
-%% Sources: [[Eastern Green Sea]] describes the far eastern coast. The rainfall ruling is in [[Climate skill review feedback]]. %%
+%% Sources: [[Eastern Green Sea]] describes the far eastern coast. The earlier [[Climate skill review feedback]] suggested a rainy coast. The DM’s later clarification leaves rainfall open. %%
 
 ## Far North
 
