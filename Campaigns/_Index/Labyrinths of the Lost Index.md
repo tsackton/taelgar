@@ -8,6 +8,7 @@ playStatus: finished
 canon: canonical
 continuity: [main]
 campaignDirectory: Campaigns/One Shots/Labyrinths of the Lost
+dmNotesPaths: ["_dm_notes/_Labyrinth of the Lost"]
 sessionBundleDirectory: _sessions/lablost
 notePattern: Labyrinths of the Lost - Session {session}.md
 defaultTemplate: lablost-template.md

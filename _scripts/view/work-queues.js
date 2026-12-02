@@ -161,7 +161,7 @@ function build(registry) {
     };
     return Promise.all(Array.from({length: Math.min(6, candidates.length)}, readNext)).then(() =>
         dv.view("_scripts/view/review-queue", {
-            id: queue, rows, columns: config.columns.map(([key, label]) => ({key, label})),
+            id: queue, rows, excludeGames: queue === "cleanup", columns: config.columns.map(([key, label]) => ({key, label})),
             filters: config.filters.map(([key, title]) => ({key, label: title, options: key === "tasks"
                 ? config.tags.map(tag => ({value: label[tag], label: label[tag]})) : undefined})),
             detailsKey: queue === "gameupdate" ? "coverage" : undefined,

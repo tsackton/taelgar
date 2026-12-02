@@ -8,6 +8,7 @@ playStatus: finished
 canon: canonical
 continuity: [main]
 campaignDirectory: Campaigns/One Shots/Into the Chasm
+dmNotesPaths: ["_dm_notes/_Into the Chasm"]
 sessionBundleDirectory: _sessions/into-the-chasm
 notePattern: Into the Chasm - Episode {session_padded}.md
 defaultTemplate: into-the-chasm-template.md

@@ -8,6 +8,7 @@ playStatus: active
 canon: canonical
 continuity: [main]
 campaignDirectory: Campaigns/Great Library Campaign
+dmNotesPaths: ["_dm_notes/_Great Library"]
 sessionBundleDirectory: _sessions/great-library
 notePattern: Session Notes/Great Library Session Notes - Arc {session}.md
 campaignPage: Campaigns/Great Library Campaign/Great Library Campaign.md

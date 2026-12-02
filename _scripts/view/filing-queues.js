@@ -25,9 +25,48 @@ for (const file of files) {
 
 if (mode === "wip") {
     rows.sort((a, b) => collate(a.folder, b.folder) || collate(a.name, b.name));
-    if (rows.length) dv.list(rows.map(link));
-    else dv.paragraph("No notes are tagged as work in progress.");
-    return;
+    return displayFinishing("list", visible => [visible.map(link)], "No notes are tagged as work in progress.");
+}
+
+function displayFinishing(method, argsFor, emptyText) {
+    if (!rows.length) {
+        dv.paragraph(emptyText);
+        return;
+    }
+    const helpers = {};
+    return dv.view("_scripts/view/review-dm-filter", helpers).then(() => {
+        const filter = helpers.forRows?.(rows);
+        if (!filter) return dv[method](...argsFor(rows));
+
+        const doc = dv.container.ownerDocument;
+        const controls = dv.container.appendChild(doc.createElement("div"));
+        controls.style.marginBottom = ".8em";
+        const storageKey = `taelgar-review:${vault.getName()}:${mode}:excludeGames`;
+        let storage, saved;
+        try {
+            storage = doc.defaultView?.sessionStorage;
+            saved = storage?.getItem(storageKey);
+        } catch (_) { /* Preferences are optional. */ }
+        const select = filter.select(controls, saved);
+        const output = dv.container.appendChild(doc.createElement("div"));
+        let resultView;
+        const component = {addChild: child => {
+            resultView = child;
+            return dv.component.addChild(child);
+        }};
+        function render() {
+            try { storage?.setItem(storageKey, select.value); } catch (_) {}
+            // Dataview registers a fresh list or table component on every render.
+            if (resultView) dv.component.removeChild(resultView);
+            resultView = undefined;
+            output.replaceChildren();
+            const visible = rows.filter(row => filter.includes(row, select.value));
+            if (visible.length) return dv.api[method](...argsFor(visible), output, component, dv.currentFilePath);
+            dv.paragraph("No notes match this filter.", {container: output});
+        }
+        select.addEventListener("change", () => { void render(); });
+        return render();
+    });
 }
 
 const byTarget = new Map(rows.map(row => [row.path, row]));
@@ -100,10 +139,9 @@ function display(registry) {
     }
     if (mode === "stubs") {
         rows.sort((a, b) => b.backlinks - a.backlinks || collate(a.name, b.name));
-        if (rows.length) dv.table(["Stub", "Folder", "Backlinks", "Linked campaigns (source notes)"],
-            rows.map(row => [link(row), row.folder, row.backlinks, row.campaignCounts.join(", ") || "—"]));
-        else dv.paragraph("No notes are tagged as stubs.");
-        return;
+        return displayFinishing("table", visible => [["Stub", "Folder", "Backlinks", "Linked campaigns (source notes)"],
+            visible.map(row => [link(row), row.folder, row.backlinks, row.campaignCounts.join(", ") || "—"])],
+        "No notes are tagged as stubs.");
     }
     return dv.view("_scripts/view/review-queue", {id: "staging", rows, detailsKey: "details",
         order: {key: "backlinks", label: "Most backlinks"},

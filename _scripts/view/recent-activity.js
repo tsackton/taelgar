@@ -66,7 +66,7 @@ function render(git) {
     }
     columns.push(["statuses", "Open status"]);
     return dv.view("_scripts/view/review-queue", {
-        id: created ? "recent-created" : "recent-modified", rows, filters,
+        id: created ? "recent-created" : "recent-modified", rows, filters, excludeGames: true,
         columns: columns.map(([key, label]) => ({key, label})),
         order: {key: "timestamp", label: "Newest first"},
         emptyText: "No matching notes in the last 90 days.",

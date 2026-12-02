@@ -7,6 +7,7 @@ format: one-shot
 playStatus: finished
 canon: noncanonical
 continuity: [main]
+dmNotesPaths: ["_dm_notes/Tollen One Shot - The Haunted Clocktower.md"]
 recordings: none
 name: The Haunted Clocktower
 ---

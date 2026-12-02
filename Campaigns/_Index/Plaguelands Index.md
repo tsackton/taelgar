@@ -7,6 +7,7 @@ format: campaign
 playStatus: abandoned
 canon: noncanonical
 continuity: [main]
+dmNotesPaths: ["_dm_notes/_Plaguelands"]
 recordings: none
 name: The Plaguelands Campaign
 ---

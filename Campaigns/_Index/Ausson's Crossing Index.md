@@ -8,6 +8,7 @@ playStatus: finished
 canon: selective
 canonNote: The setting, major NPCs, broad plot and three PCs are canonical, though the sessions were not recorded and are not well documented so canon is limited by memory and documentation. The fourth PC was reused for Cleenseau and was canonically absent from this adventure.
 continuity: [main]
+dmNotesPaths: ["_dm_notes/_Ausson's Crossing"]
 recordings: none
 name: The Murder at Ausson's Crossing
 ---

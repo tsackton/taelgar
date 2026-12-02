@@ -9,6 +9,7 @@ canon: canonical
 canonNote: Oskar and Riswynn are canonical. The inventory leaves the status of some guest characters open.
 continuity: [main]
 campaignDirectory: Campaigns/One Shots/Oskar's Adventures
+dmNotesPaths: ["_dm_notes/_Riswynn and Oskar"]
 notePattern: Oskar's Adventures - Session {session_padded}.md
 campaignPage: Campaigns/One Shots/Oskar's Adventures/Oskar in Tharn Todor.md
 partyPage: People/PCs/Other PCs/Oskar's Companions/Oskar's Companions.md

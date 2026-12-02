@@ -7,6 +7,7 @@ format: one-shot
 playStatus: finished
 canon: noncanonical
 continuity: [main]
+dmNotesPaths: ["_dm_notes/_Whitesparrow Trouble"]
 recordings: none
 name: Informatics One Shot
 ---

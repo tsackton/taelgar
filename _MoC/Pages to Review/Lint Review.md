@@ -241,26 +241,31 @@ field("name", "Name or alias");
 field("text", "Finding text or rule");
 field("sort", "Sort", [["severity", "Severity, then fewest findings"], ["fewest", "Fewest findings"], ["backlinks", "Most backlinks"], ["name", "Name"]], "severity");
 field("size", "Rows", [["10", "10"], ["25", "25"], ["50", "50"]], "10");
-const versionRows = () => rows.filter(r => fields.version.value === "all" || (fields.version.value === "current" ? r.current : !r.current));
+const gameHelpers = {};
+await dv.view("_scripts/view/review-dm-filter", gameHelpers);
+const gameFilter = gameHelpers.forRows?.(rows, r => r.p.file.path);
+if (gameFilter) fields.excludeGames = gameFilter.select(controls, saved.excludeGames);
 const queueMatch = (r, key) => key === "all" ? true : key === "problems" ? !!r.problem :
     key === "errors" ? r.findings.some(f => f.severity === "error") : r.findings.some(f => f.category === key);
-const count = key => versionRows().filter(r => queueMatch(r, key)).length;
 for (const [key, label] of [["all", "All notes"], ["errors", "With errors"], ["names", "Names only"], ["coverage", "Missing information"], ["conflicts", "Conflicts / chronology"], ["other", "Editorial / other"], ["problems", "Inspect report"]]) {
-    card(label, key === "names" ? versionRows().filter(r => !r.problem && r.findings.length && r.findings.every(f => f.category === "names")).length : count(key),
+    card(label, 0,
         () => fields.queue.value === key && (key !== "names" || fields.only.value === "only"),
         () => { fields.queue.value = key; fields.only.value = key === "names" ? "only" : "any"; fields.severity.value = ""; });
     cardButtons[cardButtons.length - 1].key = key;
 }
 const rank = r => Math.max(0, ...r.findings.map(f => ({error: 3, warning: 2, suggestion: 1}[f.severity] || 0)));
 function render() {
+    const scoped = rows.filter(r => (!gameFilter || gameFilter.includes(r, fields.excludeGames.value))
+        && (fields.version.value === "all" || (fields.version.value === "current" ? r.current : !r.current)));
     for (const c of cardButtons) c.button.querySelector("strong").textContent = fmt(c.key === "names"
-        ? versionRows().filter(r => !r.problem && r.findings.length && r.findings.every(f => f.category === "names")).length : count(c.key));
+        ? scoped.filter(r => !r.problem && r.findings.length && r.findings.every(f => f.category === "names")).length
+        : scoped.filter(r => queueMatch(r, c.key)).length);
     const key = fields.queue.value;
     const query = fields.text.value.trim().toLocaleLowerCase();
     const selectedFinding = f => (!fields.severity.value || f.severity === fields.severity.value)
         && (key === "errors" ? f.severity === "error" : ["all", "problems"].includes(key) || f.category === key)
         && (!query || (f.rule + " " + f.text).toLocaleLowerCase().includes(query));
-    const filtered = versionRows().filter(r => within(r.p, fields.folder.value) && nameMatches(r.p, fields.name.value)
+    const filtered = scoped.filter(r => within(r.p, fields.folder.value) && nameMatches(r.p, fields.name.value)
         && queueMatch(r, key)
         && ((!fields.severity.value && !query && ["all", "problems"].includes(key)) || r.findings.some(selectedFinding))
         && (fields.only.value !== "only" || (!r.problem && r.findings.length > 0 && r.findings.every(f =>
@@ -269,7 +274,7 @@ function render() {
     filtered.sort((a, b) => (fields.sort.value === "severity" ? rank(b) - rank(a) || a.findings.length - b.findings.length :
         fields.sort.value === "fewest" ? a.findings.length - b.findings.length :
         fields.sort.value === "backlinks" ? backlinks(b.p) - backlinks(a.p) : 0) || byName(a, b));
-    summary.textContent = `${fmt(rows.length)} tagged notes · ${fmt(versionRows().length)} in selected version scope. Cards count notes before folder, search, and severity filters; categories can overlap. Every expanded row shows all its findings.`;
+    summary.textContent = `${fmt(rows.length)} tagged notes · ${fmt(scoped.length)} after version and game filters. Cards count notes before folder, search, and severity filters; categories can overlap. Every expanded row shows all its findings.`;
     const body = table(["Note", "Folder", "Findings", "Decision preview"]);
     for (const r of paginate(filtered)) {
         const tr = make("tr", body);

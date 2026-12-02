@@ -85,6 +85,7 @@ for (const filter of filters) {
     }));
     select(filter.key, filter.label, counted, filter.defaultValue, filter.required);
 }
+let gameFilter;
 select("topFolder", "Top-level folder", optionsFor(rows.map(folderOf)));
 const orders = [{value:"name", label:"Name"}, {value:"folder", label:"Folder, then name"}];
 if (input.order) orders.unshift({value:"newest", label:input.order.label});
@@ -106,6 +107,7 @@ const searchable = rows.map(row => searchFields.flatMap(key => list(row[key]).ma
 function render() {
     const words = state.search.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     const chosen = rows.filter((row, i) =>
+        (!gameFilter || gameFilter.includes(row, state.excludeGames)) &&
         (!state.topFolder || folderOf(row) === state.topFolder) &&
         filters.every(f => !state[f.key] || list(row[f.key]).some(v => String(v) === state[f.key])) &&
         words.every(word => searchable[i].includes(word)));
@@ -153,4 +155,17 @@ reset.addEventListener("click", () => {
     for (const {key,control,fallback} of selectors) state[key] = control.value = fallback;
     restart();
 });
+if (input.excludeGames) {
+    const helpers = {};
+    return dv.view("_scripts/view/review-dm-filter", helpers).then(() => {
+        gameFilter = helpers.forRows?.(rows);
+        if (gameFilter) {
+            const control = gameFilter.select(controls, saved.excludeGames);
+            state.excludeGames = control.value;
+            selectors.push({key: "excludeGames", control, fallback: ""});
+            control.addEventListener("change", () => { state.excludeGames = control.value; restart(); });
+        }
+        render();
+    });
+}
 render();

@@ -35,7 +35,8 @@ function fixture() {
         vault: {getMarkdownFiles: () => [...files.values()], getAbstractFileByPath: p => files.get(p),
             adapter: {read: async () => JSON.stringify({first: "Campaigns/_Index/One.md", second: "Campaigns/_Index/Two.md"})}},
         metadataCache: {resolvedLinks: links, getFileCache: file => ({frontmatter: records.get(file.path)})}},
-        view: (_name, data) => {result.queue = data;}, paragraph: msg => {result.message = msg;},
+        view: async (name, data) => {if (name === "_scripts/view/review-queue") result.queue = data;},
+        paragraph: msg => {result.message = msg;},
         fileLink: (p, embed, title) => ({path: p, label: title}), table: (_, rows) => {result.table = rows;},
         list: rows => {result.list = rows;}};
     return {dv, result, a, b, c, d};

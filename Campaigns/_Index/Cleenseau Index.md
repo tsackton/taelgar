@@ -8,6 +8,7 @@ playStatus: active
 canon: canonical
 continuity: [main]
 campaignDirectory: Campaigns/Cleenseau Campaign
+dmNotesPaths: ["_dm_notes/_Cleenseau"]
 sessionBundleDirectory: _sessions/cleenseau
 notePattern: Sessions/Cleenseau - Session {session_padded}.md
 defaultTemplate: cleenseau-template.md

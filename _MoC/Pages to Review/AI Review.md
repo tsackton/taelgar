@@ -189,6 +189,10 @@ const flags = [...new Set(rows.flatMap(r => r.flags))].sort();
 field("flag", "Other status", [["", "Any other status"], ["none", "No other status tags"], ...flags.map(t => [t, t.replace(/^status\//, "")])]);
 field("sort", "Sort", [["shortest", "Shortest article"], ["backlinks", "Most backlinks"], ["name", "Name"], ["modified", "Recently modified"]], "shortest");
 field("size", "Rows", [["10", "10"], ["25", "25"], ["50", "50"]], "10");
+const gameHelpers = {};
+await dv.view("_scripts/view/review-dm-filter", gameHelpers);
+const gameFilter = gameHelpers.forRows?.(rows, r => r.p.file.path);
+if (gameFilter) fields.excludeGames = gameFilter.select(controls, saved.excludeGames);
 const areaMatches = folder => fields.area.value === "all" || fields.area.value === vaultArea(folder);
 const queueMatch = (r, key) => key === "all" || (key === "lint" ? r.lint : key === "no-lint" ? !r.lint : key === "unreadable" ? r.unreadable : !r.unreadable && r.words <= 250);
 for (const [key, label] of [["all", "Awaiting AI review"], ["no-lint", "No open lint tag"], ["lint", "Open lint too"], ["short", "Short articles"], ["unreadable", "Unreadable notes"]]) {
@@ -313,7 +317,7 @@ function render() {
     clearTimeout(pendingLoad);
     if (fields.folder.value && !areaMatches(fields.folder.value)) fields.folder.value = "";
     for (const opt of fields.folder.options) opt.hidden = opt.disabled = !!opt.value && !areaMatches(opt.value);
-    const scoped = rows.filter(r => areaMatches(r.folder));
+    const scoped = rows.filter(r => areaMatches(r.folder) && (!gameFilter || gameFilter.includes(r, fields.excludeGames.value)));
     for (const c of cardButtons) c.button.querySelector("strong").textContent = fmt(scoped.filter(r => queueMatch(r, c.key)).length);
     const filtered = scoped.filter(r => queueMatch(r, fields.queue.value) && (!fields.folder.value || r.folder === fields.folder.value) && nameMatches(r.p, fields.name.value)
         && (!fields.flag.value || (fields.flag.value === "none" ? !r.flags.length : r.flags.includes(fields.flag.value))));
@@ -321,7 +325,7 @@ function render() {
     filtered.sort((a, b) => (fields.sort.value === "shortest" ? (a.words ?? Infinity) - (b.words ?? Infinity) :
         fields.sort.value === "backlinks" ? backlinks(b.p) - backlinks(a.p) :
         fields.sort.value === "modified" ? millis(b.p.file.mtime) - millis(a.p.file.mtime) : 0) || byName(a, b));
-    summary.textContent = `${fmt(rows.length)} tagged notes · ${fmt(scoped.length)} in the selected area. Cards count notes before other filters. Word counts are approximate visible article text; modified dates describe file edits, not when AI review began.`;
+    summary.textContent = `${fmt(rows.length)} tagged notes · ${fmt(scoped.length)} after area and game filters. Cards count notes before other filters. Word counts are approximate visible article text; modified dates describe file edits, not when AI review began.`;
     const body = table(["Note", "Folder", "Changes since review opened", "Other review flags", "Backlinks"]);
     for (const r of paginate(filtered)) {
         const tr = make("tr", body);

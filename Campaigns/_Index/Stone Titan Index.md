@@ -8,6 +8,7 @@ playStatus: finished
 canon: selective
 canonNote: The basic Stone Titan incident is tentatively retained. The PCs and the details of their adventure are likely not. The adventure was run in DR 1580. Later canon discussions consider the Sentinel Range War and the First Hobgoblin War in Sembara.
 continuity: [main]
+dmNotesPaths: ["_dm_notes/_Stone Titan Attacks"]
 recordings: sessions/recordings/_nc-stone-titan
 name: The Stone Titan Adventure
 ---

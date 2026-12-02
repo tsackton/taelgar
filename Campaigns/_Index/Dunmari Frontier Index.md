@@ -8,6 +8,7 @@ playStatus: finished
 canon: canonical
 continuity: [main]
 campaignDirectory: Campaigns/Dunmari Frontier Campaign
+dmNotesPaths: ["_DM_/_Dunmari Frontier", "_dm_notes/_Dunmar Frontier"]
 sessionBundleDirectory: _sessions/dunmar-frontier
 notePattern: Session Notes/Dunmar Frontier - Session {session_padded}.md
 defaultTemplate: dunmar-frontier-template.md

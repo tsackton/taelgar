@@ -1,3 +1,6 @@
+---
+tags: [status/check/ai]
+---
 # Campaign Registry
 
 linterAudienceSpecialValues:: "all", "none"
@@ -11,6 +14,8 @@ Each key in `_sessions/campaign-registry.json` is a campaign ID. Its value is th
 Use the lowercase ID anywhere authored data identifies a campaign, including session-note `campaign`, entries in `knownTo`, the `campaign` inside `campaignInfo`, and campaign blocks such as `%%^Campaign:dufr%%`. The `none` block remains reserved for DM material. Game-update tags use the same IDs. The positive semantics of `audience` remain open.
 
 Index notes record `name`, `description`, `dm`, `canon`, and `continuity`. Set `campaignDirectory`, `partyPage`, `sessionBundleDirectory` and `notePattern` when applicable. Session-note patterns are relative to the campaign directory. Set `defaultTemplate` only for an override. The absence of a session bundle directory is valid.
+
+Set `dmNotesPaths` to a list of vault-relative DM prep folders or individual Markdown files. The **Exclude games** filter on review pages matches these paths to the campaign’s `dm`. Local paths apply on devices that have those files.
 
 ## Session bundles and notes
 

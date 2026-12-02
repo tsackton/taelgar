@@ -8,6 +8,7 @@ playStatus: active
 canon: canonical
 continuity: [main]
 campaignDirectory: Campaigns/Addermarch Campaign
+dmNotesPaths: ["_dm_notes/_Addermarch"]
 sessionBundleDirectory: _sessions/addermarch
 notePattern: Addermarch - Session {session_padded}.md
 campaignPage: Campaigns/Addermarch Campaign/Addermarch Campaign.md

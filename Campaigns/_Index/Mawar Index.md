@@ -8,6 +8,7 @@ playStatus: finished
 canon: canonical
 continuity: [main]
 campaignDirectory: Campaigns/Mawar Adventures
+dmNotesPaths: ["_DM_/_Mawar Confederacy", "_dm_notes/Mawar Ep 5 - Intro Draft.md"]
 sessionBundleDirectory: _sessions/mawar
 notePattern: Episodes/Mawar Adventures Episode {session_padded}.md
 defaultTemplate: mawar-template.md

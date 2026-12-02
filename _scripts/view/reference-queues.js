@@ -107,7 +107,7 @@ function dmQueue() {
         rows.push({...note(file, fm), area, group, issues, owner: owner.show, attestation: notes.show});
     }
     return dv.view("_scripts/view/review-queue", {
-        id: "dm-metadata", rows,
+        id: "dm-metadata", rows, excludeGames: true,
         columns: [{key: "owner", label: "DM owner"}, {key: "attestation", label: "DM notes"}, {key: "issues", label: "To review"}],
         filters: [{key: "area", label: "Vault area", options: options(["Reference", "Campaigns", "Primary Sources", "Worldbuilding"]), defaultValue: "Reference"},
             {key: "group", label: "Field state", options: options(["Fields to review", "Blank owner", "Blank attestation",
