@@ -1738,9 +1738,9 @@ module TaelgarNoteLint
         add(findings, "metadata.map_world_locator", "error", "required",
             "Use a finite on-map x/y point or a quoted world square for #{map.inspect}.", line: line)
       end
-      if entry.key?("importance") && !%w[world regional local detail].include?(entry["importance"])
+      if entry.key?("importance") && !%w[world continent regional realm local detail].include?(entry["importance"])
         add(findings, "metadata.map_importance", "error", "required",
-            "Map importance must be world, regional, local, or detail.", line: line)
+            "Map importance must be world, continent, regional, realm, local, or detail.", line: line)
       end
       if entry.key?("symbol")
         symbols = %w[auto square open-square diagonal-square crossed-square dot triangle gate]
@@ -1753,7 +1753,14 @@ module TaelgarNoteLint
         label = entry["label"]
         label_node = map_field_node(node, "label")
         valid = (label == true && locator_kind) ||
-          (map_fields?(label, %w[at]) && map_v2_locator_kind(label["at"], map_field_node(label_node, "at"), map))
+          (map_fields?(label, %w[at angle]) && map_v2_locator_kind(label["at"], map_field_node(label_node, "at"), map))
+        if valid && label.is_a?(Hash) && label.key?("angle")
+          angle = label["angle"]
+          unless angle.is_a?(Numeric) && angle.between?(-90, 90)
+            add(findings, "metadata.map_label", "error", "required",
+                "Label angle must be a number between -90 and 90 degrees.", line: line)
+          end
+        end
         unless valid
           add(findings, "metadata.map_label", "error", "required",
               "A map label needs a locator or its own label.at position.", line: line)

@@ -239,14 +239,17 @@ def _v2_locators(data, node, place_type):
             raise ValueError("Expected a unique map name")
         locator = _locator(entry["locator"], _field_node(entry_node, "locator"), map_id) if entry.get("locator") is not None else None
         found[map_id] = locator
-        if entry.get("importance", "local") not in ("world", "regional", "local", "detail"):
+        if entry.get("importance", "local") not in ("world", "continent", "regional", "realm", "local", "detail"):
             raise ValueError("Invalid map importance")
         if "symbol" in entry and (entry["symbol"] not in _MAP_SYMBOLS or not isinstance(locator, tuple)):
             raise ValueError("Map symbol requires an exact locator")
         if "label" in entry:
             label_value = entry["label"]
-            if isinstance(label_value, dict) and set(label_value) == {"at"}:
+            if _fields(label_value, ("at", "angle")) and "at" in label_value:
                 _locator(label_value["at"], _field_node(_field_node(entry_node, "label"), "at"), map_id)
+                angle = label_value.get("angle", 0)
+                if type(angle) not in (int, float) or not -90 <= angle <= 90:
+                    raise ValueError("Label angle must be a number between -90 and 90 degrees")
             elif label_value is not True or locator is None:
                 raise ValueError("Map label requires a position")
         if "endpoints" in entry:
