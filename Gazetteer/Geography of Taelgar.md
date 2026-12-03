@@ -40,27 +40,13 @@ To ease worldbuilding, Taelgar is divided up into 15 regions, listed approximate
 10. the [[Northern Green Sea]], dominated by mighty northern forests, and home to the mysterious land of [[Ursk]]
 11. the [[Western Green Sea]], where the [[Skaerhem|Skaer Islands]] are, as well as the [[Cymean Peninsula]] and other descendant civilizations of Drankor
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-taelgar
-image: [[world-map-regions-new.png]] 
-bounds: 
-- [0,0]
-- [5156.7, 6636.233]
-height: 600px  
-lat: 3333
-long: 3000
+source: assets/world-map-regions-native.map.json
+height: 600px
 minZoom: -3
 maxZoom: 2
-defaultZoom: -2
-unit: miles 
-scale: 1
-calibration:
-  milesPerPixel: 1.1900826446280992
-  imageSize: [7200, 4536]
-  imageSha256: 0240203fcb6588b34c4d4799e0af63a98f78c0b4c623efaa5444745923f07867
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 
 Finally, there are four mostly uncharted regions, with little factual information:

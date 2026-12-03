@@ -28,28 +28,15 @@ POV: modern
 {intro text}
 ## Map
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-taelgar
-image: [[region-northwest-coast.png]] 
-bounds: 
-- [0,0]
-- [2374, 2680]
-height: 700px  
+source: assets/maps/current-world-map.map.json
+crop: {x: 2390, y: 2573, width: 2680, height: 2374}
+height: 700px
 width: 900px
-lat: 911
-long: 1500
 minZoom: -2
 maxZoom: 0
-defaultZoom: -1
-unit: miles 
-scale: 0.6
-calibration:
-  milesPerPixel: 1.1900826446280992
-  imageSize: [1340, 1187]
-  imageSha256: b70115e8d291d334e540318d388e81317929c18bbf2149855b4e87b42cc0a20f
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 ## Topography and Major Features
 _See more: [[Mawakel Peninsula]], [[Mawar Mountains]], [[Tawir Forest]], [[Erbalta Plains]], [[Slate Sea]]

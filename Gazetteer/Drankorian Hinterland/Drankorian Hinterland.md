@@ -30,28 +30,15 @@ POV: modern
 ## Map
 
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-drankor
-image: [[region-drankorian-hinterland.png]] 
-bounds: 
-- [0,0]
-- [2232, 4429]
-height: 600px  
+source: assets/maps/current-world-map.map.json
+crop: {x: 4472, y: 7068, width: 4429, height: 2232}
+height: 600px
 width: 1100px
-lat: 1122
-long: 2122
 minZoom: -2
 maxZoom: 0
-defaultZoom: -2
-unit: miles 
-scale: 1
-calibration:
-  milesPerPixel: 0.5950413223140496
-  imageSize: [4429, 2232]
-  imageSha256: fd72c6130b8b0dd39ee89af3e40b2d1d0c68714bc8ea578c86305db53c65173e
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 
 ## Topography and Major Features

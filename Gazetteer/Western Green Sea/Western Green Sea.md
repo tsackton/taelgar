@@ -30,28 +30,15 @@ The halfling story of the western [[Green Sea]] is one of mariners and sailors, 
 ## Map
 
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-taelgar
-image: [[region-west-green-sea.png]] 
-bounds: 
-- [0,0]
-- [3220,1753]
-height: 600px  
+source: assets/maps/current-world-map.map.json
+crop: {x: 7210, y: 3985, width: 1753, height: 3220}
+height: 600px
 width: 500px
-lat: 1900
-long: 800
 minZoom: -2
 maxZoom: 0
-defaultZoom: -2
-unit: miles 
-scale: 0.5
-calibration:
-  milesPerPixel: 0.5950413223140496
-  imageSize: [1753, 3220]
-  imageSha256: d4f27c12509c7b2673a68ae272622686c752f5ffa56ef090c719d1b8d877699a
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 
 ## Topography and Major Features

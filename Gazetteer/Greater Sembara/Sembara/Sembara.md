@@ -46,24 +46,13 @@ Many Sembarans point to the story of Anne's attempt to use a geas against her tw
 
 ## Map
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-sembara
-image: [[[sembara-regions.png]]] 
-bounds: 
-- [0,0]
-- [2468, 2308]
+source: assets/sembara-regions.map.json
 height: 900px
-lat: 1200
-long: 1200
 minZoom: -1
 maxZoom: 3
-defaultZoom: 0
-unit: miles 
-scale: 0.5
-calibration:
-  milesPerPixel: 0.5950413223140496
-  imageSize: [2308, 2468]
-  imageSha256: d9f0f94036483065b5a15e86afdc84c2f7bb2704b81abb4a3ca4b8532dda8913
 ```
 
 %%^Campaign:None%%

@@ -16,28 +16,15 @@ POV: modern
 
 Even among the halflings, few reliable tales come from the northern reaches of the great [[Sentinel Range]]. This is a wild and unpeopled land, haunted by the scars of the [[Great War]], and spoken of uncertainly, in hushed tones even among the adventurous. What stories do drift south speak of vast pine forests, uninhabitable bogs, and the tall mountain peaks of the [[Sentinel Range#Northern Sentinels|northern Sentinels]], painting a picture of a rugged and beautiful, but inhospitable and dangerous, landscape. 
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-taelgar
-image: [[north-sentinels-map.png]]
-bounds: 
-- [0,0]
-- [2503, 2188]
-height: 500px  
+source: assets/maps/current-world-map.map.json
+crop: {x: 4441, y: 2379, width: 2083, height: 1905}
+height: 500px
 width: 500px
-lat: 1250
-long: 1150
 minZoom: -2
 maxZoom: 0
-defaultZoom: -2
-unit: miles 
-scale: 0.5
-calibration:
-  milesPerPixel: 1.1900826446280992
-  imageSize: [1042, 953]
-  imageSha256: b8e21a1131ebb11c744bee81311c2b92b1301ce00db4d49ca02453f1be9f726f
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 
 

@@ -29,28 +29,15 @@ The Upper Istaros is a land of mystery and danger, settled only at its fringes, 
 ## Map
 
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-taelgar
-image: [[upper-istaros-region-map.png]] 
-bounds: 
-- [0,0]
-- [1693, 2013]
-height: 700px  
+source: assets/maps/current-world-map.map.json
+crop: {x: 5549, y: 5612, width: 2013, height: 1693}
+height: 700px
 width: 700px
-lat: 911
-long: 1100
 minZoom: -2
 maxZoom: 0
-defaultZoom: -1
-unit: miles 
-scale: 0.5
-calibration:
-  milesPerPixel: 0.5950413223140496
-  imageSize: [2013, 1693]
-  imageSha256: b71779d4949a66e122f9e9efdda42bbb297da6f57655eaa9f7376e07c8674153
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 ## Topography and Major Features
 _See more: [[Istaros Watershed]]_

@@ -28,28 +28,15 @@ POV: modern
 {intro text}
 ## Map
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-taelgar
-image: [[region-central-highlands.png]] 
-bounds: 
-- [0,0]
-- [2930, 1876]
-height: 700px  
+source: assets/maps/current-world-map.map.json
+crop: {x: 4218, y: 3888, width: 1876, height: 2930}
+height: 700px
 width: 500px
-lat: 1500
-long: 900
 minZoom: -2
 maxZoom: 0
-defaultZoom: -2
-unit: miles 
-scale: 1
-calibration:
-  milesPerPixel: 0.5950413223140496
-  imageSize: [1876, 2930]
-  imageSha256: f20a346a93b9807c766a46a6e5f264dc116b51867d27e97d9e3b2f3bc3f4c961
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 
 ## Topography and Major Features

@@ -20,28 +20,15 @@ POV: modern
 Greater Sembara is an ancient land blessed with mild weather, ample rain, and rich fertile soil. Largely unchanged by the upheavals of the [[Great War]], farmers plant winter wheat and summer millet and soybeans largely as they have for thousands of years. The rolling hills and fertile river valleys are dotted with small cities and prosperous market towns, and halflings traders ply the roads and waterways. This is a land defined by its rivers: the [[Kem]], [[Volta]], [[Teft]], [[Semb]], [[Wisford]], and [[Enst]] in particular. 
 ## Map
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-taelgar
-image: [[sembara-region-map.png]] 
-bounds: 
-- [0,0]
-- [2503, 2188]
-height: 700px  
+source: assets/maps/current-world-map.map.json
+crop: {x: 5524, y: 3627, width: 2192, height: 2507}
+height: 700px
 width: 700px
-lat: 911
-long: 1100
 minZoom: -2
 maxZoom: 0
-defaultZoom: -1
-unit: miles 
-scale: 0.5
-calibration:
-  milesPerPixel: 0.5950413223140496
-  imageSize: [2192, 2507]
-  imageSha256: 8014e04aafa8314022cfe5a017ddeda9e2d55666eb0abb502150373d02eee5db
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 
 ## Topography and Major Features

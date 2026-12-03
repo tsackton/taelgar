@@ -17,28 +17,15 @@ POV: modern
 The northern coastline of the [[Green Sea]] is a strange place, where even halfling traders rarely go. The land of [[Ursk]] is unwelcoming even to halflings, and few have traveled its roads and rivers. North of [[Ursk]] is a cold land of mighty forests and rivers, rushing in the brief summer but frozen during the long winter. Our reports come from the few halfling travelers and traders who brave the cold. 
 ## Map
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: region-map-taelgar
-image: [[north-green-sea-region.png]] 
-bounds: 
-- [0,0]
-- [1423,3341]
-height: 400px  
+source: assets/maps/current-world-map.map.json
+crop: {x: 6801, y: 3351, width: 3378, height: 1435}
+height: 400px
 width: 900px
-lat: 697
-long: 1700
 minZoom: -2
 maxZoom: 0
-defaultZoom: -2
-unit: miles 
-scale: 0.5
-calibration:
-  milesPerPixel: 0.793388429752066
-  imageSize: [2534, 1076]
-  imageSha256: 4bb3154966e59f9d6494cc5e97f8b6734bfa9a84abcbd412120f7cd94ec34e56
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 
 ## Topography and Major Features
