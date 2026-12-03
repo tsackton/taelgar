@@ -1,4 +1,5 @@
 ---
+tags: [status/check/ai]
 linterVersion: "3.5"
 dmNotesReviewVersion: "3.4"
 nameReviewVersion: "3.4"
@@ -445,7 +446,7 @@ The following remain deliberately unsettled and are not universal lint requireme
 
 - positive campaign semantics for `audience`;
 - a replacement for long historical `whereabouts` lists;
-- a registry and location model for regional maps beyond the supported single-hex and two-end cases;
+- a registry and location model for regional maps beyond the supported single-location and two-end cases;
 - whether significant shared DM material needs an authored frontmatter field;
 - a queryable development-priority scale; and
 - bounded relationship propagation beyond direct freshness links.

@@ -1161,21 +1161,21 @@ class ValidateTaelgarNoteTest < Minitest::Test
       "waterway" => <<~BLOCK.chomp,
         %%^Metadata:map:v1%%
         locations:
-          - {role: source, feature: , map: world, locator: "13.07.F16"}
-          - {role: outlet, feature: Gulf of Chardon, map: world, locator: "13.07.C18"}
+          - {role: source, feature: , map: world, locator: "13.07.15"}
+          - {role: outlet, feature: Gulf of Chardon, map: world, locator: "13.07.20"}
         %%^End%%
       BLOCK
       "road" => <<~BLOCK.chomp,
         %%^Metadata:map:v1%%
         locations:
-          - {feature: Chardon, map: world, locator: "13.07.F16"}
-          - {feature: Tollen, map: world, locator: "13.07.C18"}
+          - {feature: Chardon, map: world, locator: "13.07.15"}
+          - {feature: Tollen, map: world, locator: "13.07.20"}
         %%^End%%
       BLOCK
       "settlement" => <<~BLOCK.chomp
         %%^Metadata:map:v1%%
         locations:
-          - {map: world, locator: "13.07.F16"}
+          - {map: world, locator: "13.07.15"}
         %%^End%%
       BLOCK
     }
@@ -1203,15 +1203,35 @@ class ValidateTaelgarNoteTest < Minitest::Test
     assert_equal TaelgarNoteLint.map_block_template("settlement"), finding.dig("details", "candidate")
   end
 
-  def test_world_hex_locator_requires_world_map
+  def test_world_square_locator_requires_world_map
     root = make_vault
     validator = TaelgarNoteLint::Validator.new(root: root, check_links: false)
     report = validator.validate_text(
       "Gazetteer/Test Road.md",
-      "---\ntags: [place]\ntypeOf: road\n---\n%%^Metadata:map:v1%%\nlocations:\n  - {feature: Chardon, map: regional, locator: 13.07.F16}\n  - {feature: Tollen, map: world, locator: 13.07.C18}\n%%^End%%\n# Test Road\n"
+      "---\ntags: [place]\ntypeOf: road\n---\n%%^Metadata:map:v1%%\nlocations:\n  - {feature: Chardon, map: regional, locator: 13.07.15}\n  - {feature: Tollen, map: world, locator: 13.07.20}\n%%^End%%\n# Test Road\n"
     )
 
-    assert_includes rule_ids(report), "metadata.map_world_hex_mismatch"
+    assert_includes rule_ids(report), "metadata.map_world_grid_mismatch"
+  end
+
+  def test_world_locators_accept_only_square_address_strings_and_preserve_unknown_positions
+    validator = TaelgarNoteLint::Validator.new(root: make_vault, check_links: false)
+    check = lambda do |value|
+      report = validator.validate_text(
+        "Gazetteer/Test.md",
+        "---\ntags: [place]\ntypeOf: settlement\n---\n# Test\n\n%%^Metadata:map:v1%%\nlocations:\n  - {map: world, locator: #{value}}\n%%^End%%\n"
+      )
+      rule_ids(report)
+    end
+    %w[001.001 360.360/33 01.01.00/03 36.36.99].each do |value|
+      refute_includes check.call(value.to_json), "metadata.map_world_locator"
+    end
+    %w[000.001 360.361 00.01.00 37.36.99 01.01.00/40 15.14 13.07.F16].each do |value|
+      assert_includes check.call(value.to_json), "metadata.map_world_locator"
+    end
+    assert_includes check.call("101.123"), "metadata.map_world_locator"
+    refute_includes check.call(""), "metadata.map_world_locator"
+    assert_includes check.call(""), "metadata.map_location_missing"
   end
 
   def test_map_profile_shapes_and_required_map_field_are_validated
@@ -1220,19 +1240,19 @@ class ValidateTaelgarNoteTest < Minitest::Test
 
     road = validator.validate_text(
       "Gazetteer/Test Road.md",
-      "---\ntags: [place]\ntypeOf: road\n---\n%%^Metadata:map:v1%%\nlocations:\n  - {feature: Chardon, map: world, locator: 13.07.F16}\n%%^End%%\n# Test Road\n"
+      "---\ntags: [place]\ntypeOf: road\n---\n%%^Metadata:map:v1%%\nlocations:\n  - {feature: Chardon, map: world, locator: 13.07.15}\n%%^End%%\n# Test Road\n"
     )
     assert_includes rule_ids(road), "metadata.map_profile_shape"
 
     waterway = validator.validate_text(
       "Gazetteer/Test River.md",
-      "---\ntags: [place]\ntypeOf: waterway\n---\n%%^Metadata:map:v1%%\nlocations:\n  - {role: source, feature: , map: world, locator: 13.07.F16}\n  - {role: source, feature: , map: world, locator: 13.07.C18}\n%%^End%%\n# Test River\n"
+      "---\ntags: [place]\ntypeOf: waterway\n---\n%%^Metadata:map:v1%%\nlocations:\n  - {role: source, feature: , map: world, locator: 13.07.15}\n  - {role: source, feature: , map: world, locator: 13.07.20}\n%%^End%%\n# Test River\n"
     )
     assert_includes rule_ids(waterway), "metadata.map_profile_shape"
 
     settlement = validator.validate_text(
       "Gazetteer/Test Settlement.md",
-      "---\ntags: [place]\ntypeOf: settlement\n---\n%%^Metadata:map:v1%%\nlocations:\n  - {locator: 13.07.F16}\n%%^End%%\n# Test Settlement\n"
+      "---\ntags: [place]\ntypeOf: settlement\n---\n%%^Metadata:map:v1%%\nlocations:\n  - {locator: 13.07.15}\n%%^End%%\n# Test Settlement\n"
     )
     assert_includes rule_ids(settlement), "metadata.map_required_field"
   end

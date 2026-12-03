@@ -1,3 +1,6 @@
+---
+tags: [status/check/ai]
+---
 # `taelgar-map`
 
 Use a `taelgar-map` block to embed an interactive map in Obsidian and on the Taelgarverse website. Use a version 2 manifest for artwork registered to the Taelgar world map, or an image-and-bounds block for a standalone map with its own coordinate scale.
@@ -38,7 +41,7 @@ See [[Green Sea Campaign Intro#Welcome to the Green Sea|the Green Sea campaign m
 | `height`, `width` | Set the embedded size. The defaults are `650px` and `100%`. |
 | `minZoom`, `maxZoom` | Bound zoom. The defaults are `-4` and `6`. |
 | `fitBounds` | Fits the view to the available image or crop on load by default. Set `false` to start at the configured minimum zoom. |
-| `grid` | Set `grid: {visible: true}` to show the adaptive block and hex grid on load. Use `showCoordinates: false` inside `grid` to hide coordinate readouts. |
+| `grid` | Set `grid: {visible: true}` to show the adaptive square grid on load. Use `showCoordinates: false` inside `grid` to hide coordinate readouts. |
 
 Set a crop with a rectangle in original Photoshop pixels. X increases to the right and Y increases downward. The viewer intersects that rectangle with the exported image. A crop completely outside the export produces an error.
 
@@ -46,12 +49,12 @@ Set a crop with a rectangle in original Photoshop pixels. X increases to the rig
 crop: {x: 5000, y: 7000, width: 1200, height: 900}
 ```
 
-You can also use inclusive hex references. Quote both values and use the same depth for slash references. In dotted notation, `16.10` starts at `16.10.A.01`, and `16.10.I.24` is the last hex in that block.
+You can also crop to inclusive square endpoints. Quote both addresses. For a whole atlas box, specify its first and last square. This example covers atlas box 15.14.
 
 ```yaml
 crop:
-  topLeft: "16.10"
-  bottomRight: "17.12.I.24"
+  topLeft: "15.14.00"
+  bottomRight: "15.14.99"
 ```
 
 ### Add layers and edit in Obsidian
@@ -73,7 +76,7 @@ height: 600px
 ```
 ````
 
-For a calibrated standalone map, provide `calibration.hexMiles` and `calibration.hexPixels` for the same distance across opposite hex sides. `hexPixels` uses original image pixels. Set `calibration.imageSize` to the image’s original `[width, height]`, and optionally set `calibration.imageSha256` to verify the source image. If the supplied size or hash fails verification, the map still displays and measurement is disabled. An explicit calibration reports miles and takes precedence over the legacy `scale` and `unit` fields. A block with no calibration, scale, or unit reports map units. See [[World of Taelgar|Map of Taelgar]] for a calibrated example.
+For a calibrated standalone map, set `calibration.milesPerPixel` to the distance in miles represented by one original image pixel. Set `calibration.imageSize` to the image’s original `[width, height]`, and optionally set `calibration.imageSha256` to verify the source image. Measurement requires two positive integer dimensions. If the supplied fingerprint fails verification, the image still displays with its ruler disabled. An explicit calibration reports miles and takes precedence over the legacy `scale` and `unit` fields. A block with no calibration, scale, or unit reports map units. See [[Geography of Taelgar]] for a calibrated standalone map.
 
 ## Measure and sketch
 

@@ -49,7 +49,15 @@ module TaelgarNoteLint
     knownTo excludePublish audience dm_owner dm_notes POV
   ].freeze
 
-  WORLD_HEX_PATTERN = /\A\d{2}\.\d{2}\.[A-Z]\d{2}\z/
+  def self.world_square?(locator)
+    return false unless locator.is_a?(String)
+    if (global = /\A(\d{3})\.(\d{3})(?:\/[0-3]{2})?\z/.match(locator))
+      return global.captures.all? { |axis| axis.to_i.between?(1, 360) }
+    end
+    atlas = /\A(\d{2})\.(\d{2})\.\d{2}(?:\/[0-3]{2})?\z/.match(locator)
+    atlas && atlas.captures.all? { |axis| axis.to_i.between?(1, 36) }
+  end
+
   METADATA_BLOCK_PATTERN = /%%\^Metadata:(names|map)(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%/m
   POV_NOTES_BLOCK_PATTERN = /%%\^povNotes(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%/m
   LEGACY_ARTICLE_BLOCK_PATTERN = /%%\^Metadata:article(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%/m
@@ -1647,9 +1655,15 @@ module TaelgarNoteLint
           add(findings, "metadata.map_required_field", "error", "required",
               "Map location #{index + 1} is missing map.", line: line)
         end
-        if entry["locator"].to_s.match?(WORLD_HEX_PATTERN) && entry["map"].to_s != "world"
-          add(findings, "metadata.map_world_hex_mismatch", "error", "required",
-              "A 13.07.F16-style locator always belongs to map: world.", line: line)
+        locator = entry["locator"]
+        next if locator.nil? || locator == ""
+
+        if entry["map"] == "world" && !TaelgarNoteLint.world_square?(locator)
+          add(findings, "metadata.map_world_locator", "error", "required",
+              "Use a quoted world square such as \"002.002\" or \"01.01.11\", optionally followed by /rc (digits 0–3).", line: line)
+        elsif entry["map"] != "world" && TaelgarNoteLint.world_square?(locator)
+          add(findings, "metadata.map_world_grid_mismatch", "error", "required",
+              "World square addresses belong to map: world.", line: line)
         end
       end
 

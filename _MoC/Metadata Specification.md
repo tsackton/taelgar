@@ -1,3 +1,6 @@
+---
+tags: [status/check/ai]
+---
 # Metadata Specification
 *last update: Dec 1st 2026*
 
@@ -185,7 +188,7 @@ Authorial campaign stories typically have:
 
 Purpose: record structured map locations in the persistent `Metadata:map:v1` block. The block is required for waterways, roads, and settlements and optional for other places; the machine-readable required-place-type list lives with the other linter category declarations in [[Note Categorization]].
 
-The supported model has only single-hex locations and two-ended features. Every location entry has `map` and `locator`; it may also have `role` or `feature`. A coordinate in `13.07.F16` form always uses `map: world`, and coordinates remain strings.
+World locations use one square for a place or one square for each endpoint of a feature. Each entry has `map` and `locator`, with optional `role` and `feature`. With `map: world`, quote the locator. For example, `"002.002"` and `"01.01.11"` identify the same 40-pixel square. An optional suffix such as `/03` selects a 10-pixel subdivision. Each square gives an approximate location. Historical locators await individual correction from the source map.
 
 When positions are unknown, use the appropriate typed location entries and leave only their `locator` values blank. A blank optional `feature` is valid.
 
@@ -209,7 +212,7 @@ locations:
 %%^End%%
 ```
 
-Settlements and other single-hex features have one entry:
+Settlements and other single-location features have one entry:
 
 ```yaml
 %%^Metadata:map:v1%%
