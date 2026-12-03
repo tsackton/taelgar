@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/wip, status/check/lint]
+tags: [place, status/wip, status/check/lint, status/check/ai]
 typeOf: region
 name: Central Highlands
 whereabouts:
@@ -44,8 +44,7 @@ defaultZoom: -2
 unit: miles 
 scale: 1
 calibration:
-  hexMiles: 24
-  hexPixels: 40.333333333333336
+  milesPerPixel: 0.5950413223140496
   imageSize: [1876, 2930]
   imageSha256: f20a346a93b9807c766a46a6e5f264dc116b51867d27e97d9e3b2f3bc3f4c961
 draw: false

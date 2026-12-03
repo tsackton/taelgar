@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/ai]
 typeOf: region
 name: Northern Sentinels
 whereabouts:
@@ -32,8 +32,7 @@ defaultZoom: -2
 unit: miles 
 scale: 0.5
 calibration:
-  hexMiles: 24
-  hexPixels: 20.166666666666668
+  milesPerPixel: 1.1900826446280992
   imageSize: [1042, 953]
   imageSha256: b8e21a1131ebb11c744bee81311c2b92b1301ce00db4d49ca02453f1be9f726f
 draw: false

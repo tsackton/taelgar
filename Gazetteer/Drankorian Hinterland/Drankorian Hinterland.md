@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/wip, status/check/lint]
+tags: [place, status/wip, status/check/lint, status/check/ai]
 typeOf: region
 name: Drankorian Hinterland
 whereabouts:
@@ -46,8 +46,7 @@ defaultZoom: -2
 unit: miles 
 scale: 1
 calibration:
-  hexMiles: 24
-  hexPixels: 40.333333333333336
+  milesPerPixel: 0.5950413223140496
   imageSize: [4429, 2232]
   imageSha256: fd72c6130b8b0dd39ee89af3e40b2d1d0c68714bc8ea578c86305db53c65173e
 draw: false

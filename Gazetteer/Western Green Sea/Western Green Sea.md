@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/wip, status/check/lint]
+tags: [place, status/wip, status/check/lint, status/check/ai]
 typeOf: region
 name: Western Green Sea
 whereabouts:
@@ -46,8 +46,7 @@ defaultZoom: -2
 unit: miles 
 scale: 0.5
 calibration:
-  hexMiles: 24
-  hexPixels: 40.333333333333336
+  milesPerPixel: 0.5950413223140496
   imageSize: [1753, 3220]
   imageSha256: d4f27c12509c7b2673a68ae272622686c752f5ffa56ef090c719d1b8d877699a
 draw: false

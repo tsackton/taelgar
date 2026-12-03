@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
 displayDefaults: {ruledBy: "Ruled by: <name> <((since )startDate())>"}
-tags: [place, status/review, status/check/lint]
+tags: [place, status/review, status/check/lint, status/check/ai]
 typeOf: realm
 typeOfAlias: monarchy
 name: Sembara
@@ -61,8 +61,7 @@ defaultZoom: 0
 unit: miles 
 scale: 0.5
 calibration:
-  hexMiles: 24
-  hexPixels: 40.333333333333336
+  milesPerPixel: 0.5950413223140496
   imageSize: [2308, 2468]
   imageSha256: d9f0f94036483065b5a15e86afdc84c2f7bb2704b81abb4a3ca4b8532dda8913
 ```

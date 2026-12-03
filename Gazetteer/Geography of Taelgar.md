@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T12:23:59-04:00"
 lintVersion: "3.5"
-tags: [background, status/check/lint]
+tags: [background, status/check/lint, status/check/ai]
 name: The World of Taelgar
 dm_owner: none
 dm_notes: none
@@ -55,8 +55,7 @@ defaultZoom: -2
 unit: miles 
 scale: 1
 calibration:
-  hexMiles: 24
-  hexPixels: 20.166666666666668
+  milesPerPixel: 1.1900826446280992
   imageSize: [7200, 4536]
   imageSha256: 0240203fcb6588b34c4d4799e0af63a98f78c0b4c623efaa5444745923f07867
 draw: false

@@ -2,7 +2,7 @@
 lintedAt: "2026-09-05T16:06:33-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/wip]
+tags: [place, status/wip, status/check/ai]
 typeOf: region
 name: Greater Sembara
 pronunciation: "sem-BAH-rah"
@@ -36,8 +36,7 @@ defaultZoom: -1
 unit: miles 
 scale: 0.5
 calibration:
-  hexMiles: 24
-  hexPixels: 40.333333333333336
+  milesPerPixel: 0.5950413223140496
   imageSize: [2192, 2507]
   imageSha256: 8014e04aafa8314022cfe5a017ddeda9e2d55666eb0abb502150373d02eee5db
 draw: false

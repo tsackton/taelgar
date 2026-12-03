@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/wip, status/check/lint]
+tags: [place, status/wip, status/check/lint, status/check/ai]
 typeOf: region
 name: Northern Green Sea
 whereabouts:
@@ -33,8 +33,7 @@ defaultZoom: -2
 unit: miles 
 scale: 0.5
 calibration:
-  hexMiles: 24
-  hexPixels: 30.250000000000004
+  milesPerPixel: 0.793388429752066
   imageSize: [2534, 1076]
   imageSha256: 4bb3154966e59f9d6494cc5e97f8b6734bfa9a84abcbd412120f7cd94ec34e56
 draw: false

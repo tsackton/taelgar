@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place, status/wip]
+tags: [place, status/wip, status/check/ai]
 typeOf: region
 name: Northwest Coast
 whereabouts:
@@ -44,8 +44,7 @@ defaultZoom: -1
 unit: miles 
 scale: 0.6
 calibration:
-  hexMiles: 24
-  hexPixels: 20.166666666666668
+  milesPerPixel: 1.1900826446280992
   imageSize: [1340, 1187]
   imageSha256: b70115e8d291d334e540318d388e81317929c18bbf2149855b4e87b42cc0a20f
 draw: false
