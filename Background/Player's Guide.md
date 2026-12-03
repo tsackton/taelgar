@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T11:22:11-04:00"
 lintVersion: "3.5"
-tags: [meta, status/check/mike]
+tags: [meta, status/check/mike, status/check/ai]
 name: "Player's Guide"
 dm_owner: joint
 dm_notes: none
@@ -22,28 +22,15 @@ Taelgar is a world of good and evil, where valiant heroes strive against the for
 
 The lands best known to scholars of northwestern Taelgar stretch roughly 2,500 miles from the great city of [[Chardon]] in the west to the shores and islands of the [[Green Sea]] in the east. 
 
-```taelgar-map 
+```taelgar-map
+version: 2
 id: player-guide-world-map
-image: [[taelgar-world-map.png]] 
-bounds: 
-- [0,0]
-- [5156.7, 6636.233]
-height: 600px  
-lat: 3333
-long: 3000
-minZoom: -3
+source: assets/maps/taelgar-mapv4-clean.map.json
+crop:
+  topLeft: "065.060"
+  bottomRight: "236.312"
+height: 600px
 maxZoom: 2
-defaultZoom: -2
-unit: miles 
-scale: 1
-calibration:
-  hexMiles: 24
-  hexPixels: 40.333333333333336
-  imageSize: [11329, 9419]
-  imageSha256: 900916f3d14b8a55a57fc0d220a9a0f69d62d4c89d9a124afe3a92712f43981a
-draw: false
-darkMode: false
-markerTag: location-source
 ```
 
 This is a world of old roads, young empires, fortified frontiers, and mountain kingdoms, where the scars of old wars still touch the land and heroes are needed to defend against evil. Settled regions include: 

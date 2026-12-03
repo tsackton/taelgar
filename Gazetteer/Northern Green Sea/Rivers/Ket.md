@@ -14,7 +14,7 @@ POV: modern
 > [!taelgar-header]
 > (river, in Northern Green Sea)
 
-The Ket is the most significant river of the [[Great Northern Forest]], flowing over 1500 miles from its source on the eastern slopes of the [[Svinjo Mountains]], east to the [[Green Sea]]. For most of its length, the Ket cuts through vast, uncharted stretches of taiga, dominated by dense pine and spruce forests, interspersed with birch groves. The river’s valley is home to countless species of boreal wildlife, including elk, wolves, and bears. In the summer, migratory birds flock to its banks, feeding on the abundant fish and insects, while the winter brings stark stillness, with thick snow blanketing the region.
+The Ket is the most significant river of the [[Great Northern Forest]], flowing over 1500 miles from its source on the eastern slopes of the [[Svinjo Mountains]], east to the [[Green Sea]]. For most of its length, the Ket cuts through vast, uncharted stretches of taiga, dominated by dense pine and spruce forests. The river valley supports a diverse boreal ecosystem. The river’s valley is home to countless species of boreal wildlife, including elk, wolves, and bears. In the summer, migratory birds flock to its banks, feeding on the abundant fish and insects, while the winter brings stark stillness, with thick snow blanketing the region.
 
 > [!image|right]
 > ![[ket-landscape.webp|400]]
