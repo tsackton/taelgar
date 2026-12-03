@@ -33,7 +33,7 @@ def local_terrain_map(atlas, results):
         cx, cy = left + width // 2, top + height // 2
         for radius, color in ((10, "white"), (8, "#ab342a")):
             draw.ellipse((cx - radius, cy - radius, cx + radius, cy + radius), outline=color, width=2)
-        label = result.get("locator") or point.get("hex") or result["label"]
+        label = point["grid"]["global"]
         draw.text((left + 8, top + height + 2), f"{index + 1}. {label}", fill=INK, font=font)
         draw.text((left + 8, top + height + 23), f"North up · {span_miles} miles across · vegetation hidden", fill=INK, font=font)
     return save_map(sheet, "taelgar-terrain-")
@@ -47,15 +47,15 @@ def marked_seasonal_map(maps_folder, results, season):
     occupied = []
     for number, result in enumerate(results, 1):
         point = result["map"]["point"]
-        locator = result.get("locator") or point["hex"] or f"({point['x']:g}, {point['y']:g})"
+        locator = point["grid"]["global"]
         label = result["label"]
-        entry = f"{number}. {label}" if label == locator else f"{number}. {label} · {locator}"
+        entry = f"{number}. {label}" if label in point["grid"].values() else f"{number}. {label} · {locator}"
         coords = result["map"]["approximate"]["diagram_xy"]
         if coords is None:
             entry += " (outside the continental chart)"
         else:
             x, y = coords[0] + FRAME_X, coords[1] + FRAME_Y
-            # Keep close route stops individually legible while anchoring each leader at its hex.
+            # Keep close route stops individually legible while anchoring each leader at its point.
             bx, by = x + 18, y - 18
             while any(abs(bx - px) < 34 and abs(by - py) < 34 for px, py in occupied):
                 by += 36

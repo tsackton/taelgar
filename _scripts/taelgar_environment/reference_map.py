@@ -52,7 +52,7 @@ def map_evidence(atlas, x, y, *, cover=False):
     unknown = dict.fromkeys(("elevation_m", "slope_aspect", "barrier_height_m",
                              "river_discharge", "soil_drainage", "sea_temperature_c"))
     if atlas is None:
-        return {"status": "unavailable", "point": {"x": x, "y": y, "hex": None},
+        return {"status": "unavailable", "point": {"x": x, "y": y, "grid": None},
                 "direct": {}, "approximate": {}, "unknown": unknown, "sources": [],
                 "reason": "MapV4 basemap unavailable. Set TAELGAR_MAP_PSB to the layered master."}
     site = atlas.site(x, y, vegetation=cover)
@@ -74,7 +74,7 @@ def map_evidence(atlas, x, y, *, cover=False):
             name: bool(atlas._layers[layer][row, col] >= 8) for name, layer in COVER_LAYERS.items()
         }
         approximate["cover_in_neighborhood"] = {name: site[layer] for name, layer in COVER_LAYERS.items()}
-    sources = [atlas.metadata["source"], "MapV4 hex grid and latitude graticule", "1780 × 1376 seasonal diagram background"]
-    return {"status": "ok", "point": {"x": x, "y": y, "hex": site["hex"]}, "direct": direct,
+    sources = [atlas.metadata["source"], "MapV4 square grid and latitude graticule", "1780 × 1376 seasonal diagram background"]
+    return {"status": "ok", "point": {"x": x, "y": y, "grid": site["grid"]}, "direct": direct,
             "approximate": approximate, "unknown": unknown,
             "sources": sources}

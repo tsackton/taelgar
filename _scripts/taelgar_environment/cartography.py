@@ -52,44 +52,51 @@ def _coordinates():
     spec = importlib.util.spec_from_file_location("environment_core_coordinates", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
+    if not hasattr(module, "point_for_square") or "milesPerPixel" not in module.GEOMETRY:
+        raise RuntimeError(f"Update the taelgarverse-core checkout at {root} to use the shared square grid.")
     return module
 
 
-def point_for_hex(ref):
-    """Return the native canvas center, including the core's supported subdivisions."""
-    left, top, right, bottom = _coordinates().hex_range_bounds(ref, ref)
-    return ((left + right) / 2, (top + bottom) / 2)
+def point_for_square(locator):
+    return _coordinates().point_for_square(locator)
+
+
+def square_at(x, y, *, fine=False):
+    return _coordinates().square_at(x, y, fine=fine)
 
 
 GAZETTEER = VAULT / "Gazetteer"
 
 
+def _frontmatter(lines, loader):
+    if next(lines, "").strip() != "---":
+        return {}
+    header = []
+    for line in lines:
+        if line.strip() in ("---", "..."):
+            break
+        header.append(line)
+    else:
+        return {}
+    try:
+        metadata = yaml.load("".join(header), Loader=loader)
+    except yaml.YAMLError:
+        return {}  # One malformed note should not suppress valid aliases elsewhere.
+    return metadata if isinstance(metadata, dict) else {}
+
+
 def _note_names(path):
     """Look only at frontmatter when resolving a display name or alias."""
     with path.open(encoding="utf-8-sig") as handle:
-        if handle.readline().strip() != "---":
-            return []
-        header = []
-        for line in handle:
-            if line.strip() in ("---", "..."):
-                break
-            header.append(line)
-        else:
-            return []
-    try:
-        metadata = yaml.load("".join(header), Loader=yaml.BaseLoader)
-    except yaml.YAMLError:
-        return []  # One malformed note should not suppress valid aliases elsewhere.
-    if not isinstance(metadata, dict):
-        return []
+        metadata = _frontmatter(handle, yaml.BaseLoader)
     aliases = metadata.get("aliases", [])
     if not isinstance(aliases, list):
         aliases = [aliases]
     return [v.casefold() for v in [metadata.get("name"), *aliases] if isinstance(v, str)]
 
 
-def place_locator(name, gazetteer=None):
-    """Read the world-map locator from the named Gazetteer note."""
+def place_point(name, gazetteer=None):
+    """Return the note name, native point and optional square used to locate it."""
     root = GAZETTEER if gazetteer is None else gazetteer
     wanted = name.strip().casefold()
     notes = sorted(root.rglob("*.md"))
@@ -98,52 +105,42 @@ def place_locator(name, gazetteer=None):
     if not matches:
         matches = [p for p in notes if wanted in _note_names(p)]
     if not matches:
-        raise ValueError(f"No Gazetteer place named {name!r}. Supply its note name, a hex, or map coordinates.")
+        raise ValueError(f"No Gazetteer place named {name!r}. Supply its note name, a square address or native X/Y.")
     if len(matches) > 1:
         paths = ", ".join(p.relative_to(root).with_suffix("").as_posix() for p in matches)
         raise ValueError(f"Ambiguous place {name!r}. Use a Gazetteer-relative name: {paths}.")
     note = matches[0]
-    blocks = re.findall(r"^%%\^Metadata:map:v1%%[ \t]*\n(.*?)^%%\^End%%[ \t]*$", note.read_text(encoding="utf-8"),
+    text = note.read_text(encoding="utf-8-sig")
+    frontmatter = _frontmatter(iter(text.splitlines(keepends=True)), yaml.SafeLoader)
+    saved = frontmatter.get("mapLocation")
+    if isinstance(saved, dict):
+        point = saved.get("x"), saved.get("y")
+        if all(type(value) in (int, float) for value in point):
+            try:
+                square_at(*point)  # Validate against the shared native canvas.
+            except ValueError:
+                pass
+            else:
+                return note.stem, point, None
+    blocks = re.findall(r"^%%\^Metadata:map:v1%%[ \t]*\n(.*?)^%%\^End%%[ \t]*$", text,
                         flags=re.MULTILINE | re.DOTALL)
-    if len(blocks) != 1:
-        raise ValueError(f"{note.stem} needs one Metadata:map:v1 block. Supply a hex or map coordinates.")
-    try:
-        metadata = yaml.safe_load(blocks[0])
-    except yaml.YAMLError:
-        raise ValueError(f"Cannot read the map metadata in {note.name}.") from None
-    locations = metadata.get("locations") if isinstance(metadata, dict) else None
-    if not isinstance(locations, list) or len(locations) != 1:
-        raise ValueError(f"{note.stem} does not identify a single location. Supply a specific hex or map coordinates.")
-    entry = locations[0]
-    locator = entry.get("locator") if isinstance(entry, dict) and entry.get("map") == "world" else None
-    if not isinstance(locator, str) or not locator.strip():
-        raise ValueError(f"{note.stem} has no usable world-map locator. Supply a hex or map coordinates.")
-    return note.stem, locator
-
-
-def hex_at(x, y):
-    """Nearest 24-mile hex using the core viewer's lexicographic edge tie rule."""
-    geometry = _coordinates().GEOMETRY
-    ox, oy = geometry["origin"]
-    aq, ar = geometry["axialOrigin"]
-    pixels = geometry["hexPixels"]
-    step_x = math.sqrt(3) * pixels / 2
-    fq = (x - ox) / step_x
-    fr = (y - oy) / pixels - fq / 2
-    q0, r0 = math.floor(fq), math.floor(fr)
-    best = None
-    distance = math.inf
-    for q in range(q0 - 1, q0 + 3):
-        for r in range(r0 - 1, r0 + 3):
-            d = (q * step_x + ox - x) ** 2 + ((r + q / 2) * pixels + oy - y) ** 2
-            if d < distance - 1e-7:
-                best, distance = (q + aq, r + ar), d
-    q, r = best
-    row = r + math.ceil(q / 2)
-    if q < 0 or row < 0:
-        return None
-    letter = chr(65 + q % 18 // 6 * 3 + row % 12 // 4)
-    return f"{row // 12 + 1:02d}.{q // 18 + 1:02d}.{letter}.{(q % 6) * 4 + row % 4 + 1:02d}"
+    if len(blocks) == 1:
+        try:
+            metadata = yaml.safe_load(blocks[0])
+        except yaml.YAMLError:
+            metadata = None
+        entries = metadata.get("locations") if isinstance(metadata, dict) else None
+        if isinstance(entries, list) and len(entries) == 1:
+            entry = entries[0]
+            if isinstance(entry, dict) and entry.get("map") == "world" and not entry.get("role"):
+                locator = entry.get("locator")
+                if isinstance(locator, str):
+                    locator = locator.strip()
+                    try:
+                        return note.stem, point_for_square(locator), locator
+                    except ValueError:
+                        pass
+    raise ValueError(f"{note.stem} has no usable single world-map location. Supply --grid ADDRESS or --point X Y.")
 
 
 def _get_layer(document, path):
@@ -220,13 +217,7 @@ def _extract(source):
     arrays["land"] = _land_mask(layers["coast"], size, native)
     # Enclosed lake shorelines and filled lake polygons both count as open water.
     arrays["lake_water"] = binary_fill_holes(arrays["lake"] >= 32).astype(np.uint8) * 255
-    equator = _get_layer(document, "latitude/lat-major/equator")
-    north = _get_layer(document, "latitude/lat-15-deg/deg-15N")
-    zero_y = (equator.top + equator.bottom) / 2
-    fifteen_y = (north.top + north.bottom) / 2
-    if fifteen_y >= zero_y:
-        raise ValueError("Unexpected latitude graticule")
-    return arrays, {"native_size": native, "equator_y": zero_y, "pixels_per_degree": (zero_y-fifteen_y)/15}
+    return arrays, {"native_size": native}
 
 
 class MapAtlas:
@@ -243,8 +234,7 @@ class MapAtlas:
 
     @cached_property
     def miles_per_pixel(self):
-        grid = _coordinates().GEOMETRY
-        return grid["hexMiles"] / grid["hexPixels"]
+        return _coordinates().GEOMETRY["milesPerPixel"]
 
     def _source_cache(self, cache_dir):
         directory = Path(cache_dir).expanduser() if cache_dir else local_path("env_cache", LOCAL / "terrain")
@@ -308,8 +298,8 @@ class MapAtlas:
         inland = bool(self._layers["land"][row,col])
         lake = bool(self._layers["lake_water"][row,col])
         answer = {
-            "x": x, "y": y, "hex": hex_at(x,y),
-            "latitude_deg": round((self.metadata["equator_y"]-y)/self.metadata["pixels_per_degree"], 2),
+            "x": x, "y": y, "grid": square_at(x, y),
+            "latitude_deg": round(_coordinates().latitude_at_y(y), 2),
             "land": inland and not lake, "surface": "lake" if lake else ("land" if inland else "sea"),
             "coast_miles": self._distance("coast",x,y),
             "river_miles": self._distance("river",x,y),

@@ -5,28 +5,39 @@ import calendar
 from html import escape
 import json
 import math
+import re
 import sys
 
-from taelgar_environment.cartography import MapAtlas, place_locator, point_for_hex
+from taelgar_environment.cartography import MapAtlas, place_point, point_for_square, square_at
 from taelgar_environment.reference_climate import (
     CIRCULATION_DRAWING, CLIMATE_MAPS, ClimateReference, EVIDENCE_GUIDANCE, earth_points,
 )
 
 
+def route_stop(stop):
+    stop = stop.strip()
+    fields = stop.split(",")
+    if len(fields) == 2:
+        try:
+            x, y = map(float, fields)
+        except ValueError:
+            pass  # A place name can contain a comma.
+        else:
+            return stop, (x, y), None
+    if re.match(r"\d+\.\d", stop):
+        return stop, point_for_square(stop), stop
+    return place_point(stop)
+
+
 def locations(args):
-    if args.spot_checks:
-        # Labels are for navigation. Only coordinates enter the geographic lookup.
-        return [place_locator("Darba"), place_locator("Tokra"),
-                ("Unnamed point on the southern mainland", (4950, 7860)),
-                ("Western Green Sea hinterland", (6100, 5300)),
-                ("Unnamed interior point", (9165, 7420))]
     if args.point is not None:
-        return [("Map point", args.point)]
-    if args.hex:
-        return [(args.hex, args.hex)]
-    if args.place:
-        return [place_locator(args.place)]
-    return [(p, p) if p[:1].isdigit() else place_locator(p) for p in args.route]
+        return [("Map point", args.point, None)]
+    if args.grid is not None:
+        locator = args.grid.strip()
+        return [(locator, point_for_square(locator), locator)]
+    if args.place is not None:
+        return [place_point(args.place)]
+    return [route_stop(stop) for stop in args.route]
 
 
 def temperature(value):
@@ -64,8 +75,11 @@ def describe_map(geo, locator=None):
     direct, site, point = geo["direct"], geo["approximate"], geo["point"]
     lat = site["latitude_deg"]
     surface = site['exposure']['site_landmass'] if direct['surface'] == 'land' else direct['surface']
-    lines = [f"Hex {locator or point['hex'] or 'outside the named grid'} · {abs(lat):g}°{'N' if lat >= 0 else 'S'} · "
-             f"native pixel ({point['x']:g}, {point['y']:g}).", "",
+    grid = point["grid"]
+    x, y = (str(point[axis]).removesuffix(".0") for axis in ("x", "y"))
+    position = "square center at native point" if locator else "exact native point"
+    lines = [f"Square {grid['global']} ({grid['atlas']}) · {abs(lat):g}°{'N' if lat >= 0 else 'S'} · "
+             f"{position} ({x}, {y}).", "",
              f"The point lies on mapped {surface}. "
              f"The nearest drawn coast is {site['coast_miles']:g} mi away, the nearest river "
              f"{site['river_miles']:g} mi and the nearest lake {site['lake_miles']:g} mi. "
@@ -260,13 +274,14 @@ The chart covers part of the native basemap. Points beyond its frame receive the
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     loc = parser.add_mutually_exclusive_group(required=True)
-    loc.add_argument("--place")
-    loc.add_argument("--hex")
-    loc.add_argument("--point", type=float, nargs=2, metavar=("X", "Y"))
+    loc.add_argument("--place", help="Read a named Gazetteer place with a usable map position")
+    loc.add_argument("--grid", metavar="ADDRESS",
+                     help="Sample a square center in RRR.CCC or RR.CC.rc form, optionally followed by /rc")
+    loc.add_argument("--point", type=float, nargs=2, metavar=("X", "Y"), help="Read an exact native map point")
     loc.add_argument("--earth-point", type=float, nargs=2, metavar=("LAT", "LON"),
                      help="Read the WorldClim cell at supplied Earth coordinates")
-    loc.add_argument("--route", nargs="+", metavar="PLACE_OR_HEX")
-    loc.add_argument("--spot-checks", action="store_true")
+    loc.add_argument("--route", nargs="+", metavar="STOP",
+                     help="Gazetteer names, square addresses or X,Y native points in travel order")
     parser.add_argument("--month", nargs="+", type=int, choices=range(1, 13), metavar="1..12",
                         default=[1, 7], help="Months to show in the text report (default January and July)")
     parser.add_argument("--elevation", type=float, nargs=2, metavar=("LOW_M", "HIGH_M"),
@@ -281,7 +296,7 @@ def main():
                         default=[], help="Add an independently chosen Earth grid cell to the evidence (repeatable)")
     output = parser.add_mutually_exclusive_group()
     output.add_argument("--json", action="store_true", help="All months, sample provenance and map evidence")
-    output.add_argument("--html", action="store_true", help="Write a self-contained spot-check page to stdout")
+    output.add_argument("--html", action="store_true", help="Write a self-contained evidence report to stdout")
     args = parser.parse_args()
     try:
         if args.earth_point is not None and (args.vegetation or args.elevation or args.map_only or args.season_map):
@@ -294,13 +309,14 @@ def main():
         comparisons = earth_points(earth_coords)
         results = []
         if args.earth_point is None:
+            sites = locations(args)
             model, atlas = ClimateReference(), MapAtlas()
-            for label, location in locations(args):
-                locator = location if isinstance(location, str) else None
-                x, y = point_for_hex(locator) if locator else location
+            for label, (x, y), locator in sites:
                 result = model.evidence(atlas, x, y, args.elevation, cover=args.vegetation, include_earth=not args.map_only)
                 if locator:
                     result["locator"] = locator
+                    if "/" in locator:
+                        result["map"]["point"]["grid"] = square_at(x, y, fine=True)
                 results.append({**result, "label": label})
         seasonal_map = terrain_map = None
         if args.season_map:
@@ -317,7 +333,7 @@ def main():
                     payload["seasonal_map"] = str(seasonal_map)
                     payload["terrain_map"] = str(terrain_map)
             else:
-                payload = results if args.route or args.spot_checks else results[0]
+                payload = results if args.route else results[0]
             print(json.dumps(payload, indent=2, ensure_ascii=False, allow_nan=False))
         elif args.html:
             print(review_page(results, args.month, comparisons, seasonal_map, terrain_map))

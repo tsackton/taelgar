@@ -1,6 +1,7 @@
 """Verify regional map exposure without opening the private Photoshop master."""
 from pathlib import Path
 import sys
+from types import SimpleNamespace
 
 import numpy as np
 import pytest
@@ -9,30 +10,60 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from taelgar_environment import cartography
 
 
-def test_place_queries_follow_the_note_and_ignore_prose(tmp_path):
+@pytest.fixture
+def place_coordinates(monkeypatch):
+    def point_for_square(locator):
+        points = {"002.002": (60, 60), "01.01.11/23": (75, 65)}
+        if locator not in points:
+            raise ValueError("Invalid square")
+        return points[locator]
+
+    def square_at(x, y, fine=False):
+        if not (0 <= x < 14400 and 0 <= y < 14400):
+            raise ValueError("Point outside map")
+        return {"global": "002.002", "atlas": "01.01.11"}
+
+    monkeypatch.setattr(cartography, "_coordinates",
+                        lambda: SimpleNamespace(point_for_square=point_for_square, square_at=square_at))
+
+
+def test_place_queries_follow_the_note_and_ignore_prose(tmp_path, place_coordinates):
     note = tmp_path / "Test Town.md"
     original = ("---\nname: Other spelling\naliases: [Old name]\n---\n"
-                "The text mentions 01.01.A01.\n%%^Metadata:map:v1%%\n"
-                "locations:\n  - {map: world, locator: 12.08.C23}\n%%^End%%\n")
+                "The text mentions 010.010.\n%%^Metadata:map:v1%%\n"
+                "locations:\n  - {map: world, locator: '002.002'}\n%%^End%%\n")
     note.write_text(original)
     for name in (" test town ", "OTHER SPELLING", "Old name"):
-        assert cartography.place_locator(name, tmp_path) == ("Test Town", "12.08.C23")
-    note.write_text(original.replace("12.08.C23", "15.08.C17/2"))
-    assert cartography.place_locator("Test Town", tmp_path)[1] == "15.08.C17/2"
-    for entry in ("", "15.08.C17}\n  - {map: world, locator: 12.08.C23"):
-        note.write_text(original.replace("12.08.C23", entry))
-        with pytest.raises(ValueError, match="specific hex|Supply a hex"):
-            cartography.place_locator("Test Town", tmp_path)
+        assert cartography.place_point(name, tmp_path) == ("Test Town", (60, 60), "002.002")
+    note.write_text(original.replace("002.002", "01.01.11/23"))
+    assert cartography.place_point("Test Town", tmp_path) == ("Test Town", (75, 65), "01.01.11/23")
+    for entry in ("", "'12.08.C23'", "'002.002'}\n  - {map: world, locator: '01.01.11/23'"):
+        note.write_text(original.replace("'002.002'", entry))
+        with pytest.raises(ValueError, match="Supply --grid ADDRESS or --point X Y"):
+            cartography.place_point("Test Town", tmp_path)
 
 
-def test_duplicate_place_names_require_a_specific_note(tmp_path):
+@pytest.mark.parametrize("pin,expected", [
+    ("{x: 56.5, y: 57.25}", ("Town", (56.5, 57.25), None)),
+    ("{x: 14400, y: 0}", ("Town", (60, 60), "002.002")),
+    ("{x: 56.5, y: true}", ("Town", (60, 60), "002.002")),
+    ("{x: .nan, y: 23.5}", ("Town", (60, 60), "002.002")),
+])
+def test_place_prefers_a_valid_native_pin(tmp_path, place_coordinates, pin, expected):
+    (tmp_path / "Town.md").write_text(
+        f"---\nmapLocation: {pin}\n---\n"
+        "%%^Metadata:map:v1%%\nlocations: [{map: world, locator: '002.002'}]\n%%^End%%\n")
+    assert cartography.place_point("Town", tmp_path) == expected
+
+
+def test_duplicate_place_names_require_a_specific_note(tmp_path, place_coordinates):
     for district in ("East", "West"):
         (tmp_path / district).mkdir()
         (tmp_path / district / "Town.md").write_text(
-            "%%^Metadata:map:v1%%\nlocations: [{map: world, locator: 12.08.C23}]\n%%^End%%\n")
+            "%%^Metadata:map:v1%%\nlocations: [{map: world, locator: '002.002'}]\n%%^End%%\n")
     with pytest.raises(ValueError, match="Ambiguous"):
-        cartography.place_locator("town", tmp_path)
-    assert cartography.place_locator("West/Town", tmp_path)[1] == "12.08.C23"
+        cartography.place_point("town", tmp_path)
+    assert cartography.place_point("West/Town", tmp_path)[1] == (60, 60)
 
 
 def atlas_from_layers(land, lakes):

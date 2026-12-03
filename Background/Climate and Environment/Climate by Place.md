@@ -10,7 +10,7 @@ POV: modern
 
 These are the seasons, landscapes and local exceptions established in the vault or by the DM. Give each place its own heading. File each observation under the place it describes and cite the passage or DM ruling that supports it. For a habitat seen on a journey, give the stretch traveled and the date if known. Attribute an account of customary conditions to the person who gave it. [[Weather in Play]] records individual storms. [[Agriculture and Seasonal Landscapes]] records how people use the land and water. The [[Climate and Environment#Find a region|Regional Atlas]] explains regional patterns.
 
-Follow the terrain when applying a ruling. An elevation estimate in an inland valley also helps describe the country upstream. A descent to the coast or a divide between basins can change the outlook. Reserve hex addresses for features that would otherwise be hard to find, such as an important unmapped oasis.
+Follow the terrain when applying a ruling. An elevation estimate in an inland valley also helps describe the country upstream. A descent to the coast or a divide between basins can change the outlook. Reserve square addresses for features that would otherwise be hard to find, such as an important unmapped oasis.
 
 ## Addermarch
 

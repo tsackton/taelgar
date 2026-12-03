@@ -27,7 +27,8 @@ class MapSample:
                           "NW": sector(), "SE": sector()}
 
     def site(self, x, y, vegetation=False):
-        sample = {"hex": "01.01.A.01", "surface": self.surface, "latitude_deg": 30.0, "coast_miles": 8,
+        sample = {"grid": {"global": "001.001", "atlas": "01.01.00"},
+                  "surface": self.surface, "latitude_deg": 30.0, "coast_miles": 8,
                   "river_miles": 0, "lake_miles": 40, "relief": 0.4, "map_resolution_miles": 2.4,
                   "elevation_m": 1234}
         if vegetation:

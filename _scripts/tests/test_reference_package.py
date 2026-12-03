@@ -26,16 +26,16 @@ def live_master(tmp_path, monkeypatch):
     monkeypatch.setenv("TAELGAR_MAP_PSB", str(master))
     monkeypatch.setenv("TAELGAR_ENV_CACHE", str(cache))
     monkeypatch.setattr(cartography, "_coordinates",
-                        lambda: SimpleNamespace(GEOMETRY={"hexMiles": 24, "hexPixels": 40}))
+                        lambda: SimpleNamespace(GEOMETRY={"milesPerPixel": 0.6}))
     reads = []
     def extract(path):
         reads.append(path)
-        layers = {name: np.zeros((16, 16), dtype=np.uint8) for name in cartography.CHANNELS}
+        layers = {name: np.zeros((20, 20), dtype=np.uint8) for name in cartography.CHANNELS}
         for feature in ("coast", "river", "lake"):
             layers[feature][0, 0] = 255
-        layers["land"] = np.full((16, 16), 255, dtype=np.uint8)
-        layers["lake_water"] = np.zeros((16, 16), dtype=np.uint8)
-        return layers, {"native_size": [64, 64], "equator_y": 56, "pixels_per_degree": 32 / 27}
+        layers["land"] = np.full((20, 20), 255, dtype=np.uint8)
+        layers["lake_water"] = np.zeros((20, 20), dtype=np.uint8)
+        return layers, {"native_size": [80, 80]}
     monkeypatch.setattr(cartography, "_extract", extract)
     return master, cache, reads
 
@@ -76,7 +76,7 @@ def test_interrupted_cache_write_leaves_no_partial_entry(live_master, monkeypatc
             cartography.MapAtlas()
     assert not list(cache.iterdir())
     atlas = cartography.MapAtlas()
-    assert atlas.cache_path.is_file() and atlas.width == 64
+    assert atlas.cache_path.is_file() and atlas.width == 80
 
 
 def test_master_edited_during_extraction_is_retried_on_next_query(live_master, monkeypatch):
@@ -116,14 +116,30 @@ def test_cli_uses_place_metadata_and_external_master_cache_in_isolation(tmp_path
     gazetteer.mkdir()
     (gazetteer / "Test locality.md").write_text(
         "---\nname: Test locality\n---\n# Test locality\n\n%%^Metadata:map:v1%%\nlocations:\n"
-        "  - {map: world, locator: '01.01.A.01'}\n%%^End%%\n")
+        "  - {map: world, locator: '01.01.11'}\n%%^End%%\n")
+    (gazetteer / "Pinned locality.md").write_text("---\nmapLocation: {x: 60.250123, y: 60.5}\n---\n")
+    (gazetteer / "Unresolved locality.md").write_text(
+        "%%^Metadata:map:v1%%\nlocations: [{map: world, locator: '01.01.A.01'}]\n%%^End%%\n")
     core = tmp_path / "core"
     grid = core / "scripts/map-export/map_coordinates.py"
     grid.parent.mkdir(parents=True)
-    grid.write_text("GEOMETRY = {'origin': [24, 24], 'axialOrigin': [0, 0], 'hexPixels': 40, 'hexMiles': 24}\n"
-                    "def hex_range_bounds(a, b):\n"
-                    "    assert a == b == '01.01.A.01'\n"
-                    "    return (4, 4, 44, 44)\n")
+    grid.write_text("""GEOMETRY = {'milesPerPixel': 0.6}
+
+def point_for_square(locator):
+    if locator in ('002.002', '01.01.11'):
+        return 60, 60
+    if locator == '002.002/21':
+        return 55, 65
+    raise ValueError('Invalid square')
+
+def square_at(x, y, fine=False):
+    assert 40 <= x < 80 and 40 <= y < 80
+    suffix = '/21' if fine else ''
+    return {'global': '002.002'+suffix, 'atlas': '01.01.11'+suffix}
+
+def latitude_at_y(y):
+    return (92-y)*27/32
+""")
     earth = tmp_path / "earth"
     earth.mkdir()
     np.savez(earth / f"{REVISION}.npz", row=[378], col=[1079], coast_km=[31], elevation_m=[200],
@@ -135,15 +151,26 @@ def test_cli_uses_place_metadata_and_external_master_cache_in_isolation(tmp_path
         return subprocess.run([sys.executable, scripts / "predict_climate.py", *args],
                               cwd=tmp_path, env=env, capture_output=True, text=True)
 
-    output = query("--route", "Test locality", "01.01.A.01", "--json")
+    output = query("--route", "Test locality", "002.002", "01.01.11", "60, 60", "Pinned locality", "--json")
     assert output.returncode == 0, output.stderr
-    point, hex_point = json.loads(output.stdout)
-    assert point["label"] == "Test locality" and point["map"] == hex_point["map"]
+    point, global_square, atlas_square, native, pinned = json.loads(output.stdout)
+    assert point["label"] == "Test locality"
+    assert point["map"] == global_square["map"] == atlas_square["map"] == native["map"]
+    assert point["map"]["point"] == {"x": 60, "y": 60, "grid": {"global": "002.002", "atlas": "01.01.11"}}
+    assert native["map"]["approximate"]["latitude_deg"] == 27
+    assert pinned["map"]["point"]["x"] == 60.250123 and pinned["map"]["point"]["y"] == 60.5
     assert master.name in point["map"]["sources"]
     assert point["earth"]["geography"]["months"][0]["high_c"]["median"] == 20
+    output = query("--grid", "002.002/21", "--map-only")
+    assert output.returncode == 0 and "Square 002.002/21 (01.01.11/21)" in output.stdout, output.stderr
+    output = query("--place", "Unresolved locality", "--map-only")
+    assert output.returncode == 1 and "Supply --grid ADDRESS or --point X Y" in output.stderr
     output = query("--place", "Test locality", "--map-only", "--html")
     assert output.returncode == 0 and "data:image/png;base64," in output.stdout, output.stderr
     assert "Test locality" in output.stdout and len(list(cache.glob("*.npz"))) == 1
+    assert "square center at native point (60, 60)" in output.stdout
+    output = query("--place", "Pinned locality", "--map-only")
+    assert output.returncode == 0 and "exact native point (60.250123, 60.5)" in output.stdout, output.stderr
     env["TAELGAR_MAP_PSB"] = str(tmp_path / "requested-but-missing.psb")
     output = query("--place", "Test locality", "--map-only")
     assert output.returncode and env["TAELGAR_MAP_PSB"] in output.stderr

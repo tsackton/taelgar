@@ -8,7 +8,6 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from taelgar_environment import reference_climate as climate
-from taelgar_environment.cartography import point_for_hex
 from taelgar_environment.reference_map import diagram_at
 
 
@@ -48,41 +47,43 @@ def test_no_regime_is_forced_at_a_boundary_or_beyond_the_drawing():
     assert reference.circulation(None)["status"] == "outside circulation diagram"
 
 
+# Retain the same native sampling points across grid migrations.
 @pytest.mark.parametrize(("site", "region"), [
-    pytest.param("10.07.F.13", "Northern western storm coast", id="windward-Tawir"),
-    pytest.param("10.08.G.10", "Western mountain rain shadow", id="leeward-Erbalta"),
-    pytest.param("14.10.B.08", "Sentinel highlands", id="southern-Sentinel-spur"),
-    pytest.param("16.11.A.11", "Sheltered Garamjala plateau", id="between-Kharja-and-Istaros"),
-    pytest.param("15.09.F.12", "Nevos monsoon margin", id="Askandi-basin"),
-    pytest.param("18.16.D.16", "Great Desert interior", id="inland-Great-Desert"),
-    pytest.param("15.16.B.02", "Southern Green Sea", id="Zingra-coastal-wetland"),
-    pytest.param("19.11.E.17", "Humid tropical coast", id="lower-Istaros-mouth"),
+    pytest.param((4069.4988897111725, 4640.5), "Northern western storm coast", id="windward-Tawir"),
+    pytest.param((4866.242261192856, 4380.5), "Western mountain rain shadow", id="leeward-Erbalta"),
+    pytest.param((5662.985632674539, 6520.5), "Sentinel highlands", id="southern-Sentinel-spur"),
+    pytest.param((6321.164939550713, 7300.5), "Sheltered Garamjala plateau", id="between-Kharja-and-Istaros"),
+    pytest.param((5281.9344550093865, 7180.5), "Nevos monsoon margin", id="Askandi-basin"),
+    pytest.param((9681.343506234334, 8280.5), "Great Desert interior", id="inland-Great-Desert"),
+    pytest.param((9369.574360871937, 6940.5), "Southern Green Sea", id="Zingra-coastal-wetland"),
+    pytest.param((6598.293068761733, 8820.5), "Humid tropical coast", id="lower-Istaros-mouth"),
 ])
 def test_region_at_established_geographic_controls(site, region):
-    result = climate.ClimateReference().circulation(diagram_at(*point_for_hex(site)))
+    result = climate.ClimateReference().circulation(diagram_at(*site))
     assert result["system"] == region
 
 
 @pytest.mark.parametrize(("site", "excluded"), [
-    pytest.param("08.08.H.23", "Sentinel highlands", id="Blackwater-lowlands"),
-    pytest.param("15.16.B.02", "Great Desert interior", id="Zingra-wetlands"),
-    pytest.param("16.15.A.21", "Great Desert interior", id="undecided-northern-desert-approach"),
-    pytest.param("21.11.D.02", "Humid tropical coast", id="open-Sea-of-Storms"),
+    pytest.param((4970.165309646988, 3600.5), "Sentinel highlands", id="Blackwater-lowlands"),
+    pytest.param((9369.574360871937, 6940.5), "Great Desert interior", id="Zingra-wetlands"),
+    pytest.param((8919.241150904028, 7200.5), "Great Desert interior", id="undecided-northern-desert-approach"),
+    pytest.param((6459.729004156223, 9660.5), "Humid tropical coast", id="open-Sea-of-Storms"),
 ])
 def test_region_stays_clear_of_known_exclusions(site, excluded):
-    result = climate.ClimateReference().circulation(diagram_at(*point_for_hex(site)))
+    result = climate.ClimateReference().circulation(diagram_at(*site))
     assert excluded not in result["systems"]
 
 
 def test_enchanted_moisture_reaches_lakeside_woods_and_spares_open_chasa_valley():
     reference = climate.ClimateReference()
-    for site, forest in (("11.07.I.15", True), ("13.08.D.17", True), ("13.07.G.02", False)):
-        result = reference.circulation(diagram_at(*point_for_hex(site)))
+    for site, forest in (((4277.344986619438, 5200.5), True), ((4727.678196587346, 5780.5), True),
+                         ((4173.421938165305, 5820.5), False)):
+        result = reference.circulation(diagram_at(*site))
         assert ("Enchanted forest moisture" in result["departures"]) == forest
 
 
 def test_undecided_southern_escarpment_offers_both_exposures():
-    result = climate.ClimateReference().circulation(diagram_at(*point_for_hex("18.11.C.19")))
+    result = climate.ClimateReference().circulation(diagram_at(6390.446971853467, 8580.5))
     assert result["status"] == "transition"
     assert {"Sheltered Garamjala plateau", "Humid tropical coast"} <= result["systems"].keys()
 

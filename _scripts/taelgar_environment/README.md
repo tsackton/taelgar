@@ -7,7 +7,7 @@ Open the [climate maps index](<../../Background/Climate and Environment/Climate 
 | What you want to do | What you need |
 | --- | --- |
 | Read the maps and model | The vault, including its assets |
-| Gather Taelgar point or route evidence | The Python environment below, the layered MapV4 Photoshop master and the shared grid from [taelgarverse-core](https://github.com/msackton/taelgarverse-core) |
+| Gather Taelgar point or route evidence | The Python environment below, the layered MapV4 Photoshop master and the shared square grid from [taelgarverse-core](https://github.com/msackton/taelgarverse-core) |
 | Include Earth comparisons | Fetch the Earth sources once, as described below |
 | Republish the seven prediction PNGs | The Python environment, the layered master, Inkscape and the SVGs already in the vault |
 
@@ -61,10 +61,13 @@ The older five-episode illustrations have a separate Node builder. To regenerate
 
 ## Gather evidence
 
-Named queries read the world-map locator in the Gazetteer note. For an unnamed site use a hex or native map coordinates. The helper reports latitude, distances to mapped water, relief marks, coastal exposure, regional circulation and Earth observations.
+Use `--grid` to sample the center of a square. Global `002.002` and atlas `01.01.11` both sample native `(60, 60)`. Either takes a fine-square suffix such as `/21`, with the row and column digits running from 0 to 3. Use `--point X Y` to sample exact native map coordinates. `--route` accepts a mix of square addresses, `X,Y` points and Gazetteer names in travel order. Quote names and coordinate pairs containing spaces.
+
+`--place` uses a valid `mapLocation.x` and `.y` saved in the Gazetteer note when available. It can also use a single world-map square locator in the note's `Metadata:map:v1` block. For a place without a usable position, supply a confirmed square or native point. The helper reports latitude, distances to mapped water, relief marks, coastal exposure, regional circulation and Earth observations.
 
 ```sh
-python _scripts/predict_climate.py --place Darba --season-map both
+python _scripts/predict_climate.py --grid 117.125 --season-map both
+python _scripts/predict_climate.py --route 117.125 12.13.75 "5034, 4786" --map-only
 python _scripts/predict_climate.py --earth-point 29.95 -90.07 --month 1 7
 ```
 
