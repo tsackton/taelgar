@@ -10,10 +10,9 @@ dm_owner: tim
 ```taelgar-map
 version: 2
 id: world-of-taelgar
-source: assets/maps/taelgar-mapv4-clean.map.json
+source: assets/maps/current-world-map.map.json
 crop:
   topLeft: "065.060"
   bottomRight: "236.312"
-height: 900px
 maxZoom: 2
 ```

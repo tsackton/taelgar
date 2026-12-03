@@ -25,11 +25,10 @@ The lands best known to scholars of northwestern Taelgar stretch roughly 2,500 m
 ```taelgar-map
 version: 2
 id: player-guide-world-map
-source: assets/maps/taelgar-mapv4-clean.map.json
+source: assets/maps/current-world-map.map.json
 crop:
   topLeft: "065.060"
   bottomRight: "236.312"
-height: 600px
 maxZoom: 2
 ```
 
