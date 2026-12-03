@@ -323,9 +323,9 @@ Multiple undated `home` entries can validly encode an origin and a current home:
 
 ### Map metadata
 
-`Metadata:map:v1` follows [[Metadata Specification#Map Metadata Specification]]. Its required place types are declared by `linterMapRequiredPlaceTypes` in [[Note Categorization]].
+`Metadata:map:v2` follows [[Metadata Specification#Map Metadata Specification]]. Its required place types are declared by `linterMapRequiredPlaceTypes` in [[Note Categorization]].
 
-The linter validates the adopted block shape and required entry types. On re-lint, it removes redundant `geometry`, converts legacy position keys to equivalent `locator` entries when that can be done without guessing, and replaces legacy empty placeholders with the appropriate typed form. When positions are unknown, it leaves only the required `locator` values blank; each blank locator remains an open `metadata.map_location_missing` finding until a human supplies it. A blank optional `feature` is not a finding.
+Validate one block and one entry per map, native pins or quoted world squares, supported importance and symbols, label anchors, and the endpoint structure for roads and waterways. Unknown geographic positions may be omitted, including on a label-only feature. A symbol requires an exact pin. Retain the v1 checks on existing v1 blocks. Migration to v2 is a separate authoring action.
 
 ### POV metadata and comment placement
 

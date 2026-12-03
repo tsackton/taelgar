@@ -105,7 +105,7 @@ test("embeds, persistent blocks, generated headers, and metadata", () => {
         ["[[Map]]", "![[Map]]"], ["![[Map|100]]", "![[Map|200]]"],
         ["![[Note#A]]", "![[Note#B]]"], ["![Map](one.jpg)", "![Map](two.jpg)"],
     ]) assert.ok(compare(a, b).badges.includes("Embeds"), b);
-    for (const name of ["Metadata:map:v1", "povNotes:v1", "Lint"]) {
+    for (const name of ["Metadata:map:v1", "Metadata:map:v2", "povNotes:v1", "Lint"]) {
         const block = text => "# N\n\n%%^" + name + "%%\n" + text + "\n%%^End%%\n";
         assert.equal(compare(block("old"), block("new")).verdict, name);
     }

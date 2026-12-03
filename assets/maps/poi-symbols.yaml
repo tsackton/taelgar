@@ -1,0 +1,11 @@
+default:
+  world: triangle
+  regional: triangle
+  local: triangle
+  detail: triangle
+byType:
+  settlement:
+    world: square
+    regional: square
+    local: dot
+    detail: dot

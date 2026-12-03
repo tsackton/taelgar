@@ -115,11 +115,19 @@ def test_cli_uses_place_metadata_and_external_master_cache_in_isolation(tmp_path
     gazetteer = tmp_path / "Gazetteer"
     gazetteer.mkdir()
     (gazetteer / "Test locality.md").write_text(
-        "---\nname: Test locality\n---\n# Test locality\n\n%%^Metadata:map:v1%%\nlocations:\n"
+        "---\nname: Test locality\n---\n# Test locality\n\n%%^Metadata:map:v2%%\nlocations:\n"
         "  - {map: world, locator: '01.01.11'}\n%%^End%%\n")
-    (gazetteer / "Pinned locality.md").write_text("---\nmapLocation: {x: 60.250123, y: 60.5}\n---\n")
+    pinned_note = "%%^Metadata:map:v2%%\nlocations: [{map: world, locator: {x: 60.250123, y: 60.5}}]\n%%^End%%\n"
+    (gazetteer / "Pinned locality.md").write_text(pinned_note)
+    (gazetteer / "Legacy locality.md").write_text(
+        "%%^Metadata:map:v1%%\nlocations: [{map: world, locator: '01.01.11'}]\n%%^End%%\n")
     (gazetteer / "Unresolved locality.md").write_text(
         "%%^Metadata:map:v1%%\nlocations: [{map: world, locator: '01.01.A.01'}]\n%%^End%%\n")
+    (gazetteer / "Endpoint-only road.md").write_text(
+        "---\ntypeOf: road\n---\n\n%%^Metadata:map:v2%%\nlocations:\n"
+        "  - map: world\n    endpoints: [{feature: Test locality, locator: {x: 60, y: 60}}, {}]\n%%^End%%\n")
+    (gazetteer / "Mixed versions.md").write_text(
+        "%%^Metadata:map:v1%%\nlocations: [{map: world, locator: '01.01.11'}]\n%%^End%%\n\n" + pinned_note)
     core = tmp_path / "core"
     grid = core / "scripts/map-export/map_coordinates.py"
     grid.parent.mkdir(parents=True)
@@ -151,11 +159,11 @@ def latitude_at_y(y):
         return subprocess.run([sys.executable, scripts / "predict_climate.py", *args],
                               cwd=tmp_path, env=env, capture_output=True, text=True)
 
-    output = query("--route", "Test locality", "002.002", "01.01.11", "60, 60", "Pinned locality", "--json")
+    output = query("--route", "Test locality", "Legacy locality", "002.002", "01.01.11", "60, 60", "Pinned locality", "--json")
     assert output.returncode == 0, output.stderr
-    point, global_square, atlas_square, native, pinned = json.loads(output.stdout)
+    point, legacy, global_square, atlas_square, native, pinned = json.loads(output.stdout)
     assert point["label"] == "Test locality"
-    assert point["map"] == global_square["map"] == atlas_square["map"] == native["map"]
+    assert point["map"] == legacy["map"] == global_square["map"] == atlas_square["map"] == native["map"]
     assert point["map"]["point"] == {"x": 60, "y": 60, "grid": {"global": "002.002", "atlas": "01.01.11"}}
     assert native["map"]["approximate"]["latitude_deg"] == 27
     assert pinned["map"]["point"]["x"] == 60.250123 and pinned["map"]["point"]["y"] == 60.5
@@ -163,8 +171,10 @@ def latitude_at_y(y):
     assert point["earth"]["geography"]["months"][0]["high_c"]["median"] == 20
     output = query("--grid", "002.002/21", "--map-only")
     assert output.returncode == 0 and "Square 002.002/21 (01.01.11/21)" in output.stdout, output.stderr
-    output = query("--place", "Unresolved locality", "--map-only")
-    assert output.returncode == 1 and "Supply --grid ADDRESS or --point X Y" in output.stderr
+    for unresolved in ("Unresolved locality", "Endpoint-only road", "Mixed versions"):
+        output = query("--place", unresolved, "--json")
+        assert output.returncode == 1 and "Supply --grid ADDRESS or --point X Y" in output.stderr
+        assert not output.stdout
     output = query("--place", "Test locality", "--map-only", "--html")
     assert output.returncode == 0 and "data:image/png;base64," in output.stdout, output.stderr
     assert "Test locality" in output.stdout and len(list(cache.glob("*.npz"))) == 1

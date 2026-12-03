@@ -166,24 +166,18 @@ module TaelgarNoteLint
   end
 
   def map_block_template(type)
-    locations = case type.to_s
-                when "waterway"
-                  [
-                    "  - {role: source, feature: , map: world, locator: }",
-                    "  - {role: outlet, feature: , map: world, locator: }"
-                  ]
-                when "road"
-                  [
-                    "  - {feature: , map: world, locator: }",
-                    "  - {feature: , map: world, locator: }"
-                  ]
-                when "settlement"
-                  ["  - {map: world, locator: }"]
-                else
-                  return nil
-                end
+    entry = case type.to_s
+            when "waterway"
+              ["    endpoints:", "      - {role: source}", "      - {role: outlet}"]
+            when "road"
+              ["    endpoints:", "      - {}", "      - {}"]
+            when "settlement"
+              []
+            else
+              return nil
+            end
 
-    "%%^Metadata:map:v1%%\nlocations:\n#{locations.join("\n")}\n%%^End%%"
+    ["%%^Metadata:map:v2%%", "locations:", "  - map: world", *entry, "%%^End%%"].join("\n")
   end
 
   def decode_utf8(path)
@@ -1381,7 +1375,8 @@ module TaelgarNoteLint
               "Only one Metadata:#{kind} block is allowed.", line: entries[1][1])
         end
         payload, line, version, _start_offset, _end_offset = entries.first
-        if version != "1"
+        supported_versions = kind == "map" ? %w[1 2] : %w[1]
+        unless supported_versions.include?(version)
           rule = version.nil? ? "metadata.legacy_#{kind}_marker" : "metadata.invalid_#{kind}_version"
           severity = version.nil? ? "suggestion" : "error"
           add(findings, rule, severity, version.nil? ? "recommended" : "required",
@@ -1390,7 +1385,11 @@ module TaelgarNoteLint
               line: line, provisional: version.nil?)
         end
         begin
-          data = TaelgarNoteLint.yaml_load(payload)
+          if kind == "map" && version == "2"
+            data, map_node = read_map_yaml_v2(payload)
+          else
+            data = TaelgarNoteLint.yaml_load(payload)
+          end
         rescue Psych::Exception => error
           add(findings, "metadata.invalid_#{kind}_yaml", "error", "required",
               "Metadata:#{kind} block is not valid YAML: #{error.message.lines.first.to_s.strip}",
@@ -1402,7 +1401,12 @@ module TaelgarNoteLint
         end
         case kind
         when "names" then validate_name_block(note, data, findings, line)
-        when "map" then validate_map_block(note, data, findings, line)
+        when "map"
+          if version == "2"
+            validate_map_block_v2(note, data, map_node, findings, line)
+          elsif version == "1" || version.nil?
+            validate_map_block(note, data, findings, line)
+          end
         end
       end
 
@@ -1460,7 +1464,7 @@ module TaelgarNoteLint
 
       if map_required?(note) && blocks["map"].empty?
         add(findings, "metadata.map_missing", "error", "required",
-            "Waterways, roads, and settlements require a Metadata:map:v1 block; add the typed skeleton and leave only its position fields blank.",
+            "Waterways, roads, and settlements require a Metadata:map block. Use the v2 skeleton and fill only supported positions.",
             line: note.field_line("typeOf") || 1,
             details: map_template_details(note))
       end
@@ -1626,6 +1630,169 @@ module TaelgarNoteLint
       nil
     end
 
+    def read_map_yaml_v2(payload)
+      documents = Psych.parse_stream(payload).children
+      map_yaml_error("use one YAML document") if documents.length > 1
+      document = documents.first
+      return [nil, nil] unless document
+
+      map_yaml_error("YAML directives are unsupported") unless document.version.empty? && document.tag_directives.empty?
+      [decode_map_yaml_v2(document.root), document.root]
+    end
+
+    def map_yaml_error(message)
+      raise Psych::SyntaxError.new(nil, 1, 1, 0, message, "")
+    end
+
+    def decode_map_yaml_v2(node)
+      map_yaml_error("explicit YAML tags are unsupported") if node.respond_to?(:tag) && node.tag
+      case node
+      when Psych::Nodes::Mapping
+        node.children.each_slice(2).each_with_object({}) do |(key, value), fields|
+          map_yaml_error("use scalar mapping keys") unless key.is_a?(Psych::Nodes::Scalar)
+          name = decode_map_yaml_v2(key)
+          map_yaml_error("use distinct mapping keys") if fields.key?(name)
+          fields[name] = decode_map_yaml_v2(value)
+        end
+      when Psych::Nodes::Sequence
+        node.children.map { |child| decode_map_yaml_v2(child) }
+      when Psych::Nodes::Scalar
+        node.plain ? map_yaml_scalar_v2(node.value) : node.value
+      when Psych::Nodes::Alias
+        map_yaml_error("YAML aliases are unsupported")
+      end
+    end
+
+    def map_yaml_scalar_v2(value)
+      case value
+      when "", "~", "null", "Null", "NULL" then nil
+      when "true", "True", "TRUE" then true
+      when "false", "False", "FALSE" then false
+      when /\A[-+]?[0-9]+\z/ then value.to_i(10)
+      when /\A0x[0-9a-fA-F]+\z/ then value.to_i(16)
+      when /\A0o[0-7]+\z/ then value[2..-1].to_i(8)
+      when /\A[-+]?(?:\.[0-9]+|[0-9]+(?:\.[0-9]*)?)(?:[eE][-+]?[0-9]+)?\z/
+        value.sub(/\.(?=[eE]|\z)/, ".0").to_f
+      when /\A[-+]?\.(?:inf|Inf|INF)\z/ then value.start_with?("-") ? -Float::INFINITY : Float::INFINITY
+      when ".nan", ".NaN", ".NAN" then Float::NAN
+      else value
+      end
+    end
+
+    def map_field_node(node, key)
+      return unless node.is_a?(Psych::Nodes::Mapping)
+
+      node.children.each_slice(2).find { |field, _value| field.value == key }&.last
+    end
+
+    def map_fields?(value, fields)
+      value.is_a?(Hash) && (value.keys - fields).empty?
+    end
+
+    def map_v2_locator_kind(value, node, map)
+      if value.is_a?(Hash) && value.keys.sort_by(&:to_s) == %w[x y] &&
+         value.values.all? { |axis| (axis.is_a?(Integer) || axis.is_a?(Float)) && axis.finite? && axis >= 0 }
+        return :point if map != "world" || value.values.all? { |axis| axis < 14_400 }
+      elsif map == "world" && node.is_a?(Psych::Nodes::Scalar) &&
+            [Psych::Nodes::Scalar::SINGLE_QUOTED, Psych::Nodes::Scalar::DOUBLE_QUOTED].include?(node.style) &&
+            TaelgarNoteLint.world_square?(value)
+        return :square
+      end
+      nil
+    end
+
+    def validate_map_block_v2(note, data, node, findings, line)
+      unless map_fields?(data, %w[locations]) && data["locations"].is_a?(Array) && !data["locations"].empty?
+        add(findings, "metadata.map_shape", "error", "required",
+            "Metadata:map:v2 requires a nonempty locations list.", line: line)
+        return
+      end
+
+      seen = {}
+      location_nodes = map_field_node(node, "locations").children
+      data["locations"].each_with_index do |entry, index|
+        unless map_fields?(entry, %w[map locator importance symbol label endpoints])
+          add(findings, "metadata.map_shape", "error", "required",
+              "Map location #{index + 1} must be a dictionary of supported fields.", line: line)
+          next
+        end
+        map = entry["map"]
+        if !map.is_a?(String) || map.empty? || map != map.strip
+          add(findings, "metadata.map_required_field", "error", "required",
+              "Map location #{index + 1} requires a map name.", line: line)
+          next
+        end
+        if seen[map]
+          add(findings, "metadata.map_duplicate_map", "error", "required",
+              "Only one location entry is allowed for #{map.inspect}.", line: line)
+        end
+        seen[map] = true
+        validate_map_entry_v2(note, entry, location_nodes[index], findings, line)
+      end
+    end
+
+    def validate_map_entry_v2(note, entry, node, findings, line)
+      map = entry["map"]
+      locator_kind = map_v2_locator_kind(entry["locator"], map_field_node(node, "locator"), map)
+      if !entry["locator"].nil? && !locator_kind
+        add(findings, "metadata.map_world_locator", "error", "required",
+            "Use a finite on-map x/y point or a quoted world square for #{map.inspect}.", line: line)
+      end
+      if entry.key?("importance") && !%w[world regional local detail].include?(entry["importance"])
+        add(findings, "metadata.map_importance", "error", "required",
+            "Map importance must be world, regional, local, or detail.", line: line)
+      end
+      if entry.key?("symbol")
+        symbols = %w[auto square open-square diagonal-square crossed-square dot triangle gate]
+        if !symbols.include?(entry["symbol"]) || locator_kind != :point
+          add(findings, "metadata.map_symbol", "error", "required",
+              "A map symbol needs a known symbol name or auto and an exact locator.", line: line)
+        end
+      end
+      if entry.key?("label")
+        label = entry["label"]
+        label_node = map_field_node(node, "label")
+        valid = (label == true && locator_kind) ||
+          (map_fields?(label, %w[at]) && map_v2_locator_kind(label["at"], map_field_node(label_node, "at"), map))
+        unless valid
+          add(findings, "metadata.map_label", "error", "required",
+              "A map label needs a locator or its own label.at position.", line: line)
+        end
+      end
+      if entry.key?("endpoints")
+        validate_map_endpoints_v2(note, entry["endpoints"], map_field_node(node, "endpoints"), map, findings, line)
+      end
+    end
+
+    def validate_map_endpoints_v2(note, endpoints, node, map, findings, line)
+      unless endpoints.is_a?(Array) && endpoints.length == 2 &&
+             endpoints.all? { |endpoint| map_fields?(endpoint, %w[role feature locator]) }
+        add(findings, "metadata.map_profile_shape", "error", "required",
+            "Use two map endpoint dictionaries.", line: line)
+        return
+      end
+      roles = endpoints.map { |endpoint| endpoint["role"] }
+      road = endpoints.none? { |endpoint| endpoint.key?("role") }
+      river = roles.include?("source") && roles.include?("outlet")
+      type = note.data["typeOf"]
+      unless (road || river) && (type != "road" || road) && (type != "waterway" || river)
+        add(findings, "metadata.map_profile_shape", "error", "required",
+            "Use unordered road endpoints or one source and one outlet for a waterway.", line: line)
+      end
+      endpoints.each_with_index do |endpoint, index|
+        feature = endpoint["feature"]
+        if endpoint.key?("feature") && (!feature.is_a?(String) || feature.strip.empty?)
+          add(findings, "metadata.map_endpoint_feature", "error", "required",
+              "An endpoint feature must name a place.", line: line)
+        end
+        locator_node = map_field_node(node.children[index], "locator")
+        if !endpoint["locator"].nil? && !map_v2_locator_kind(endpoint["locator"], locator_node, map)
+          add(findings, "metadata.map_endpoint_locator", "error", "required",
+              "An endpoint locator needs a finite on-map x/y point or a quoted world square.", line: line)
+        end
+      end
+    end
+
     def validate_map_block(note, data, findings, line)
       unless data.is_a?(Hash)
         add(findings, "metadata.map_shape", "error", "required",
@@ -1646,7 +1813,7 @@ module TaelgarNoteLint
             details: map_template_details(note))
       elsif locations.empty?
         add(findings, "metadata.map_location_missing", "warning", "conditional",
-            "Replace status: missing and the empty locations list with the typed map skeleton; leave only unknown position fields blank.",
+            "Replace status: missing and the empty locations list with the v2 map skeleton, and fill only supported positions.",
             line: line, provisional: true, details: map_template_details(note))
       end
 

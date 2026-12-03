@@ -63,7 +63,7 @@ The older five-episode illustrations have a separate Node builder. To regenerate
 
 Use `--grid` to sample the center of a square. Global `002.002` and atlas `01.01.11` both sample native `(60, 60)`. Either takes a fine-square suffix such as `/21`, with the row and column digits running from 0 to 3. Use `--point X Y` to sample exact native map coordinates. `--route` accepts a mix of square addresses, `X,Y` points and Gazetteer names in travel order. Quote names and coordinate pairs containing spaces.
 
-`--place` uses a valid `mapLocation.x` and `.y` saved in the Gazetteer note when available. It can also use a single world-map square locator in the note's `Metadata:map:v1` block. For a place without a usable position, supply a confirmed square or native point. The helper reports latitude, distances to mapped water, relief marks, coastal exposure, regional circulation and Earth observations.
+`--place` uses the world entry's exact native coordinates or the center of its square locator in the Gazetteer note's `Metadata:map:v2` block. It also accepts a single current world square from a legacy v1 place entry. For a place without a usable locator, supply a confirmed square or native point. The helper reports latitude, distances to mapped water, relief marks, coastal exposure, regional circulation and Earth observations.
 
 ```sh
 python _scripts/predict_climate.py --grid 117.125 --season-map both

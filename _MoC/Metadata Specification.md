@@ -186,40 +186,61 @@ Authorial campaign stories typically have:
 
 ## Map Metadata Specification
 
-Purpose: record structured map locations in the persistent `Metadata:map:v1` block. The block is required for waterways, roads, and settlements and optional for other places; the machine-readable required-place-type list lives with the other linter category declarations in [[Note Categorization]].
+Use one persistent `Metadata:map:v2` block per place note, following the article and immediately before the Lint block when present. The block is required for the place types declared by `linterMapRequiredPlaceTypes` in [[Note Categorization]]. Its `locations` list has at most one entry for each map. Write a single YAML document using plain values, mappings and lists. Use `true` for a visible label and quote square addresses. Omit YAML directives, tags and aliases.
 
-World locations use one square for a place or one square for each endpoint of a feature. Each entry has `map` and `locator`, with optional `role` and `feature`. With `map: world`, quote the locator. For example, `"002.002"` and `"01.01.11"` identify the same 40-pixel square. An optional suffix such as `/03` selects a 10-pixel subdivision. Each square gives an approximate location. Historical locators await individual correction from the source map.
+Each entry names its `map`. On the world map, `locator` is either an exact native Photoshop pixel, with X increasing east and Y increasing south, or a quoted square. `"002.002"` and `"01.01.11"` identify the same 40-pixel square. Add a suffix such as `/03` to select a 10-pixel square. Omit `locator` or leave its value blank when the geographic position is unknown.
 
-When positions are unknown, use the appropriate typed location entries and leave only their `locator` values blank. A blank optional `feature` is valid.
-
-Waterways have two directionally meaningful entries:
+**Exact town pin.** The symbol and label are independently optional. A place with just a locator can be queried by name but draws nothing.
 
 ```yaml
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: , map: world, locator: }
+  - map: world
+    locator: {x: 5724, y: 7665}
+    importance: regional
+    symbol: auto
+    label: true
 %%^End%%
 ```
 
-Roads have two unordered endpoints. They do not use `start` and `end` roles because either direction would be arbitrary; `feature` can optionally name a city or other feature at each endpoint:
+**Approximate place.** This name is drawn near the center of its square. The saved geographic location retains the precision of the square.
 
 ```yaml
-%%^Metadata:map:v1%%
 locations:
-  - {feature: , map: world, locator: }
-  - {feature: , map: world, locator: }
-%%^End%%
+  - {map: world, locator: "192.144", label: true}
 ```
 
-Settlements and other single-location features have one entry:
+**Forest or other named feature.** A separate label anchor gives the name a position on the map. It supplies no position for geographic or climate queries. A place may also have both a geographic locator and an independent label anchor.
 
 ```yaml
-%%^Metadata:map:v1%%
 locations:
-  - {map: world, locator: }
-%%^End%%
+  - {map: world, label: {at: "20.15.14"}, importance: regional}
 ```
+
+**Waterways and roads.** When recorded, a waterway has a source and an outlet. A road has two unordered endpoints without roles. An endpoint can identify a feature, a position, or both. The feature identifies a connection. The endpoint’s own locator gives its surveyed position, even when the named feature’s pin lies elsewhere. Omit unknown fields.
+
+```yaml
+# Waterway
+locations:
+  - map: world
+    endpoints:
+      - {role: source, feature: Spring, locator: "192.144/03"}
+      - {role: outlet, locator: {x: 5900, y: 7800}}
+    label: {at: "194.146"}
+```
+
+```yaml
+# Road
+locations:
+  - map: world
+    endpoints:
+      - {feature: First Town}
+      - {feature: Second Town, locator: {x: 5820, y: 7770}}
+```
+
+`importance` accepts `world`, `regional`, `local` (default), or `detail`. It controls the visibility threshold and label priority. Exact pins can use `symbol: auto` or an explicit `square`, `open-square`, `diagonal-square`, `crossed-square`, `dot`, `triangle`, or `gate`. The vault’s `assets/maps/poi-symbols.yaml` sets the automatic symbol by place type and importance. The font and collision layout belong to the shared viewer.
+
+Existing v1 blocks can still supply named route connections and a valid quoted square. An old grid address needs a human-supplied position on MapV4. New placements use v2. The retired frontmatter `mapLocation` field is ignored.
 
 ## Whereabouts Specification
 

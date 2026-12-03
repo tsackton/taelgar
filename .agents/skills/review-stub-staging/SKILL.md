@@ -64,7 +64,7 @@ The vault prefers `gender` with header-derived default pronouns; add `pronouns` 
 
 Establish `tags: [place, ...]`, a supported `typeOf` from the live place classification in [[Note Categorization]], and a supported location or geographic context. Use `whereabouts` for a documented containing place; use `typeOfAlias` or other classification fields only when supported and appropriate. Do not apply person requirements such as species, human ancestry, gender, or mandatory `knownTo` to places.
 
-Check type-specific requirements in the live categorization and metadata specifications, including `linterMapRequiredPlaceTypes` and `Metadata:map:v1` when applicable. Preserve existing map metadata. Add a new `Metadata:map:v1` section only when supported locators are known; omit the section when none are known, rather than creating blank locator entries or inventing coordinates or geometry. Missing locators do not block base-page completion, even for a place type that requires map metadata under the full linter; surface that remaining gap during review without claiming a clean lint. This check does not authorize full linting or unrelated map conversion.
+Check type-specific requirements in the live categorization and metadata specifications, including `linterMapRequiredPlaceTypes`. Preserve existing map blocks. Add a new `Metadata:map:v2` block only for a supported locator, named route connection or explicitly requested label. Omit the block when none is known. Missing positions do not block base-page completion. Surface any remaining required-block gap during review. Full linting and migration of existing records are separate tasks.
 
 ### Name language and pronunciation (both categories)
 

@@ -1092,23 +1092,27 @@ class ValidateTaelgarNoteTest < Minitest::Test
     validator = TaelgarNoteLint::Validator.new(root: root, check_links: false)
     expected = {
       "waterway" => <<~BLOCK.chomp,
-        %%^Metadata:map:v1%%
+        %%^Metadata:map:v2%%
         locations:
-          - {role: source, feature: , map: world, locator: }
-          - {role: outlet, feature: , map: world, locator: }
+          - map: world
+            endpoints:
+              - {role: source}
+              - {role: outlet}
         %%^End%%
       BLOCK
       "road" => <<~BLOCK.chomp,
-        %%^Metadata:map:v1%%
+        %%^Metadata:map:v2%%
         locations:
-          - {feature: , map: world, locator: }
-          - {feature: , map: world, locator: }
+          - map: world
+            endpoints:
+              - {}
+              - {}
         %%^End%%
       BLOCK
       "settlement" => <<~BLOCK.chomp
-        %%^Metadata:map:v1%%
+        %%^Metadata:map:v2%%
         locations:
-          - {map: world, locator: }
+          - map: world
         %%^End%%
       BLOCK
     }
@@ -1126,31 +1130,30 @@ class ValidateTaelgarNoteTest < Minitest::Test
     end
   end
 
-  def test_typed_map_skeletons_remain_open_until_positions_are_filled
-    root = make_vault
-    validator = TaelgarNoteLint::Validator.new(root: root, check_links: false)
-    cases = {
-      "waterway" => [
-        TaelgarNoteLint.map_block_template("waterway"),
-        %w[source.locator outlet.locator]
-      ],
-      "road" => [
-        TaelgarNoteLint.map_block_template("road"),
-        ["endpoint 1.locator", "endpoint 2.locator"]
-      ],
-      "settlement" => [TaelgarNoteLint.map_block_template("settlement"), %w[locator]]
-    }
-
-    cases.each do |type, (block, missing_fields)|
+  def test_v2_map_skeletons_allow_positions_to_be_omitted
+    validator = TaelgarNoteLint::Validator.new(root: make_vault, check_links: false)
+    %w[waterway road settlement].each do |type|
+      block = TaelgarNoteLint.map_block_template(type)
       report = validator.validate_text(
         "Gazetteer/Test.md",
         "---\ntags: [place]\ntypeOf: #{type}\n---\n# Test\n\n#{block}\n"
       )
-      finding = report.fetch("findings").find { |item| item["ruleId"] == "metadata.map_location_missing" }
+      refute rule_ids(report).any? { |id| id.start_with?("metadata.map_", "metadata.invalid_map_") }
+    end
+  end
 
-      refute_nil finding
-      assert_equal missing_fields, finding.dig("details", "missingFields")
-      refute_includes rule_ids(report), "metadata.map_geometry_missing"
+  def test_shared_map_locator_contract
+    # Mirrored in taelgarverse-core/tests/fixtures for its standalone CI.
+    fixtures = JSON.parse(File.read(File.join(__dir__, "tests", "fixtures", "map-locator-records.json")))
+    validator = TaelgarNoteLint::Validator.new(root: make_vault, check_links: false)
+    fixtures.each do |fixture|
+      next if fixture["lint"] == "skip"
+
+      text = fixture.fetch("source")
+      text = "---\ntags: [place]\ntypeOf: region\n---\n#{text}" unless text.start_with?("---")
+      report = validator.validate_text("Gazetteer/Test.md", text)
+      ids = rule_ids(report).select { |id| id.match?(/\Ametadata\.(?:map_|invalid_map_|duplicate_map_)/) }
+      assert_equal fixture["lint"] == "valid", ids.empty?, "#{fixture['name']}: #{ids.join(', ')}"
     end
   end
 

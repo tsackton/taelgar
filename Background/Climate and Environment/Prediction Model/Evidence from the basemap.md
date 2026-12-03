@@ -6,7 +6,7 @@ POV: modern
 ---
 # Evidence from the basemap
 
-The native MapV4 canvas is 14,400 × 14,400 pixels, north up. Each 40-pixel main square spans 24 miles. Each 10-pixel fine square spans 6 miles. The gridded and grid-free exports use the same coordinates. The helper reads the live Photoshop master and caches its coast, lake, river, relief and optional vegetation layers in four-pixel cells, about 2.4 miles across. The next query rebuilds the cache after the master changes. Named queries use a valid native `mapLocation` pin or the center of a square in the Gazetteer note's `Metadata:map:v1` block.
+The native MapV4 canvas is 14,400 × 14,400 pixels, north up. Each 40-pixel main square spans 24 miles. Each 10-pixel fine square spans 6 miles. The gridded and grid-free exports use the same coordinates. The helper reads the live Photoshop master and caches its coast, lake, river, relief and optional vegetation layers in four-pixel cells, about 2.4 miles across. The next query rebuilds the cache after the master changes. Named queries use the world locator in the Gazetteer note’s map block. A v2 pin selects an exact native pixel. A quoted world square in v1 or v2 selects its center.
 
 Map coverage varies across Taelgar and by feature. An accurate coastline can border country where the relief and rivers have barely been drawn. Use a blank area as evidence of absence only when coverage of that feature at that scale is known. Otherwise describe what the region establishes and leave local ridges, channels and cover open. Distances reported by the helper end at the nearest **mapped** feature.
 

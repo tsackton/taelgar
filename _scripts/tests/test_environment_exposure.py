@@ -1,10 +1,12 @@
 """Verify regional map exposure without opening the private Photoshop master."""
+import json
 from pathlib import Path
 import sys
 from types import SimpleNamespace
 
 import numpy as np
 import pytest
+import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from taelgar_environment import cartography
@@ -43,17 +45,30 @@ def test_place_queries_follow_the_note_and_ignore_prose(tmp_path, place_coordina
             cartography.place_point("Test Town", tmp_path)
 
 
-@pytest.mark.parametrize("pin,expected", [
-    ("{x: 56.5, y: 57.25}", ("Town", (56.5, 57.25), None)),
-    ("{x: 14400, y: 0}", ("Town", (60, 60), "002.002")),
-    ("{x: 56.5, y: true}", ("Town", (60, 60), "002.002")),
-    ("{x: .nan, y: 23.5}", ("Town", (60, 60), "002.002")),
-])
-def test_place_prefers_a_valid_native_pin(tmp_path, place_coordinates, pin, expected):
-    (tmp_path / "Town.md").write_text(
-        f"---\nmapLocation: {pin}\n---\n"
-        "%%^Metadata:map:v1%%\nlocations: [{map: world, locator: '002.002'}]\n%%^End%%\n")
-    assert cartography.place_point("Town", tmp_path) == expected
+# Mirrored in taelgarverse-core/tests/fixtures for its standalone CI.
+_MAP_RECORDS = json.loads((Path(__file__).parent / "fixtures" / "map-locator-records.json").read_text())
+
+
+@pytest.mark.parametrize("case", _MAP_RECORDS, ids=lambda case: case["name"])
+def test_world_locator_contract(tmp_path, place_coordinates, case):
+    source = case["source"]
+    (tmp_path / "Town.md").write_text(source)
+    place_type = cartography._frontmatter(iter(source.splitlines(keepends=True)), yaml.BaseLoader).get("typeOf")
+    if case["lint"] == "valid":
+        locator = case.get("worldLocator")
+        if isinstance(locator, dict):
+            locator = locator["x"], locator["y"]
+        assert cartography._world_locator(source, place_type) == locator
+    else:
+        with pytest.raises((ValueError, yaml.YAMLError)):
+            cartography._world_locator(source, place_type)
+    if "climatePoint" not in case:
+        with pytest.raises(ValueError, match="Supply --grid ADDRESS or --point X Y"):
+            cartography.place_point("Town", tmp_path)
+        return
+    locator = case.get("worldLocator")
+    square = locator if isinstance(locator, str) else None
+    assert cartography.place_point("Town", tmp_path) == ("Town", tuple(case["climatePoint"]), square)
 
 
 def test_duplicate_place_names_require_a_specific_note(tmp_path, place_coordinates):
