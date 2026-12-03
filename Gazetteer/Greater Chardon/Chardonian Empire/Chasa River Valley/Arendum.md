@@ -29,9 +29,16 @@ Border town and timber capital of the Elderwood province. Built on the destroyed
 
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 12.08.C23}
+  - map: world
+    locator: {x: 4530, y: 5702}
+    importance: regional
+    symbol: auto
+    label: true
+# Previous Metadata:map:v1 YAML
+# locations:
+#   - {map: world, locator: 12.08.C23}
 %%^End%%
 
 %%^Metadata:names:v1%%

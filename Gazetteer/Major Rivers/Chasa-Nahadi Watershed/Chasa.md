@@ -43,8 +43,16 @@ Temporal coverage: broadly modern. The article describes the river's enduring co
 - {name: Chasa, role: primary name, language: Old Northros, pronunciation: CHA-sa, meaning: holy, derivedFrom: Qadis, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel foothills, map: world, locator: 12.08.D22}
-  - {role: outlet, feature: Gulf of Chardon, map: world, locator: 13.07.B01}
+  - map: world
+    importance: regional
+    label: {at: {x: 4251, y: 5761}, angle: -16}
+    endpoints:
+      - {role: source, feature: Sentinel foothills}
+      - {role: outlet, feature: Gulf of Chardon}
+# Previous Metadata:map:v1 YAML
+# locations:
+#   - {role: source, feature: Sentinel foothills, map: world, locator: 12.08.D22}
+#   - {role: outlet, feature: Gulf of Chardon, map: world, locator: 13.07.B01}
 %%^End%%

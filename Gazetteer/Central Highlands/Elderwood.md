@@ -31,6 +31,13 @@ The forest's broad, low foothills have mild, rainy winters. Summer brings region
 Temporal coverage: broadly modern forest geography, climate, and settlement, with the former connection to Ainumarya as historical context; no narrower speaking position is required by the visible account.
 %%^End%%
 
+%%^Metadata:map:v2%%
+locations:
+  - map: world
+    importance: continent
+    label: {at: "149.117/22"}
+%%^End%%
+
 %%^Lint%%
 ## Taelgar note lint
 
