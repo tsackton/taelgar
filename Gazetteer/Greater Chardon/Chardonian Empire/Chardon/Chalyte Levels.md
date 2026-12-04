@@ -22,7 +22,7 @@ The Chalyte Levels is the low-lying riverbank area, nestled between the western 
 Precinct XVIII is entirely congruent with the traditional boundaries of the Chalyte Levels.
 
 %%^Metadata:names:v1%%
-- {name: "Chalyte Levels", role: "primary", language: "unknown", pronunciation: "CHAY-lite LEV-uhlz",  status: "documented"}
+- {name: Chalyte Levels, role: primary, language: Common, pronunciation: CHAY-lite, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

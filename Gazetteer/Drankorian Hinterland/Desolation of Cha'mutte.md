@@ -32,7 +32,7 @@ DM notes/brainstorming:  [[Desolation of Cha'mutte Brainstorming]]
 
 
 %%^Metadata:names:v1%%
-- {name: "Desolation of Cha'mutte", role: primary, language: unknown, pronunciation: desolation of shah-MUTT, notes: "The pronunciation of Cha'mutte is documented in [[Cha'mutte]]; the descriptive words are read ordinarily.", status: documented}
+- {name: Desolation of Cha'mutte, role: primary, language: Common, pronunciation: shah-MUTT, notes: "Pronunciation recorded in [[Cha'mutte]].", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

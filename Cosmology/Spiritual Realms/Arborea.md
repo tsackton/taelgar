@@ -31,7 +31,7 @@ These claims are supported by the [[Session 34 (DuFr)|experiences]] of the [[Dun
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Arborea, language: unknown, pronunciation: ar-BOR-ee-ah, status: documented}
+- {name: Arborea, language: Common, pronunciation: ar-BOR-ee-ah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

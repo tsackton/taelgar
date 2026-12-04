@@ -29,7 +29,7 @@ Several Great Library adventures touched on this, most notably:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Chalyte Hills, language: unknown, pronunciation: CHAY-lite hills, status: documented}
+- {name: Chalyte Hills, language: Common, pronunciation: CHAY-lite, status: documented}
 - {name: North Hills, role: alias, language: Common, status: documented}
 %%^End%%
 

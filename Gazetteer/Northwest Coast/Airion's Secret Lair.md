@@ -25,7 +25,7 @@ A hidden stronghold built by [[Airion|Airion the Mistspeaker]] at the summit of 
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Airion's Secret Lair", language: unknown, pronunciation: AIR-ee-onz SEE-krit LAIR, status: documented}
+- {name: Airion's Secret Lair, language: Common, pronunciation: AIR-ee-on, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
