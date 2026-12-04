@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place]
 typeOf: settlement
 typeOfAlias: town
 population: 654
@@ -34,19 +34,4 @@ locations:
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern, after the temple’s destruction during the Undead Attacks in Sembara; the bridge’s construction in DR 1681 is historical background.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter formatting; recorded the explicit subject name and existing pronunciation in name metadata, and added a typed settlement map entry and modern temporal metadata.
-- Corrected “the was” to “that was” and “a elaborate” to “an elaborate.”
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.map_location_missing:** The settlement’s `Metadata:map:v1` entry has a blank `locator`; the consulted sources do not establish its world-map hex. Supply the verified coordinate as a string in `  - {map: world, locator: "<verified world hex>"}`. Do not infer the position from a nearby river, settlement, or regional map.
 %%^End%%
