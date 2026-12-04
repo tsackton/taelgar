@@ -25,8 +25,7 @@ other than location, no real details exist; would almost certainly have been cre
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Barony of Estrive", "language": "unknown"}
-- {"name": "Estrive", "language": "unknown", "role": "name component", "pronunciation": "ess-TREEV", "status": "documented"}
+- {name: Barony of Estrive, language: Sembaran, pronunciation: ess-TREEV, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

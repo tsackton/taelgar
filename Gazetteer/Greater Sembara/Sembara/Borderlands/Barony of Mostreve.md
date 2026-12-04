@@ -20,7 +20,7 @@ POV: modern
 Mostrevé is one of several small border baronies south of the [[Enst]]. It was founded by [[Cece I]] in the aftermath of the [[Third Hobgoblin War (Sembara)|hobgoblin wars]] in land that was historically part of the [[Barony of Vaubonne]].
 
 %%^Metadata:names:v1%%
-- {"name": "Barony of Mostrevé", "language": "unknown", "pronunciation": "moh-strev-AY", "status": "documented"}
+- {name: Barony of Mostrevé, language: Sembaran, pronunciation: moh-strev-AY, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

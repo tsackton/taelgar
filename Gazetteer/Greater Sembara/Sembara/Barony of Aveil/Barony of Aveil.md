@@ -87,7 +87,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Barony of Aveil", "language": "unknown", "pronunciation": "Ah-veh-eel", "status": "documented"}
+- {name: Barony of Aveil, language: Sembaran, pronunciation: Ah-veh-eel, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

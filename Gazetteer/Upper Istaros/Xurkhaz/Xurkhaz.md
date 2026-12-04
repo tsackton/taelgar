@@ -74,7 +74,7 @@ Common "fort" types: solider, blacksmith, sergeant
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Xurkhaz, language: unknown, pronunciation: ZURK-kaz, meaning: Land of the Peaceful Sun, status: documented}
+- {name: Xurkhaz, language: Free Orcish, pronunciation: ZURK-kaz, meaning: Land of the Peaceful Sun, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

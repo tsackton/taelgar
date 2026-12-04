@@ -26,7 +26,7 @@ The largest and strongest of these, and Brimskarda's chief fortress, is [[Isenbo
 %%SECRET[v2:d7d9b96541f7c58948511e5d50b40afe]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Kaldhalla", "language": "unknown", "pronunciation": "KAHL-hal-lah", "status": "documented"}
+- {name: Kaldhalla, language: Giant, pronunciation: KAHL-hal-lah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

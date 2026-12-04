@@ -21,7 +21,7 @@ The smallest of the three shires that owe allegiance to the Earl of the Mostreve
 The largest settlement is around the fortified castle of [[Ravignac]], on high ground with a commanding view over the [[Clavert]] river valley to the north.
 
 %%^Metadata:names:v1%%
-- {"name": "Bramshire", "language": "unknown", "pronunciation": "BRAM-shur", "status": "documented"}
+- {name: Bramshire, language: Addermarian, pronunciation: BRAM-shur, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

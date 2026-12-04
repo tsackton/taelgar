@@ -31,8 +31,7 @@ When [[Cece I]] restored this region after the victories of the [[Radiant Allian
 Today, the barony is a mix of ancient families who trace their lineage back before the hobgoblin occupation, and newcomers from [[Embry]] and the [[Duchy of Sembara]], mostly, eager for land-grants and opportunities. Tensions arise occasionally, although the ancient families are outnumbered and out of power, and mostly are resigned to the new barony.
 
 %%^Metadata:names:v1%%
-- {"name":"Barony of Vaubonne","role":"primary","language":"unknown","notes":"The formal title uses the short name Vaubonne."}
-- {"name":"Vaubonne","role":"short name","language":"unknown","pronunciation":"Voh-bun","status":"documented"}
+- {name: Barony of Vaubonne, role: primary, language: Sembaran, pronunciation: Voh-bun, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

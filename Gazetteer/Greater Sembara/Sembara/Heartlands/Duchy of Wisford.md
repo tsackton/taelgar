@@ -24,7 +24,7 @@ Needs a vibes-based update based on in-game info from Cleenseau. Minimal canonic
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Duchy of Wisford", "language": "unknown", "pronunciation": "DUH-chee of Wis-ford", "status": "documented", "notes": "Uses the accepted Wis-ford pronunciation in [[Wisford]] with the ordinary English title Duchy of; the source does not establish the name’s language."}
+- {name: Duchy of Wisford, language: Sembaran, pronunciation: Wis-ford, status: documented, notes: "Pronunciation recorded in [[Wisford]]."}
 %%^End%%
 
 %%^povNotes:v1%%

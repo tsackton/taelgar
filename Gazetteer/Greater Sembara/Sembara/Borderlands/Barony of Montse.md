@@ -20,7 +20,7 @@ POV: modern
 A barony south of the [[Enst]], just west of [[Fellburn]], it was founded by [[Cece I]] after the land was reclaimed from [[Hobgoblins|hobgoblins]] during the [[Third Hobgoblin War (Sembara)|hobgoblin wars]]. Historically, it was part of the much larger [[Barony of Vaubonne]].
 
 %%^Metadata:names:v1%%
-- {"name": "Barony of Montsé", "language": "unknown", "pronunciation": "Mohn-say", "status": "documented", "notes": "The accepted frontmatter pronunciation records the Montsé component; Barony of is an ordinary English title."}
+- {name: Barony of Montsé, language: Sembaran, pronunciation: Mohn-say, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

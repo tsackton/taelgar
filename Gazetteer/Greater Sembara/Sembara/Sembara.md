@@ -73,7 +73,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Sembara, language: unknown, pronunciation: sem-BAH-rah, status: documented, notes: "Explicit pronunciation of the Sembara component recorded in the frontmatter of [[Greater Sembara]]; the name's source language is not established."}
+- {name: Sembara, language: Sembaran, pronunciation: sem-BAH-rah, status: documented, notes: "Pronunciation recorded in [[Greater Sembara]]."}
 %%^End%%
 
 %%^povNotes:v1%%

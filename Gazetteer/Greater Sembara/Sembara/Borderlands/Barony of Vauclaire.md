@@ -21,7 +21,7 @@ The Barony of Vauclaire is one of the small realms of the [[Borderlands]], a cha
 %% [[Vahaiya's Story]] and related files include an  NPC named [[Remille Vauclaire]] (surname overlap; potential hook).%%
 
 %%^Metadata:names:v1%%
-- {"name": "Barony of Vauclaire", "language": "unknown", "pronunciation": "Voh-klair", "status": "documented"}
+- {name: Barony of Vauclaire, language: Sembaran, pronunciation: Voh-klair, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

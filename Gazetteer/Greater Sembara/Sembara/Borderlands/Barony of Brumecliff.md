@@ -19,8 +19,7 @@ POV: modern
 Brumecliff is one of several small border baronies south of the [[Enst]]. It was founded by [[Cece I]] in the aftermath of the [[Third Hobgoblin War (Sembara)|hobgoblin wars]] in land that was historically part of the [[Barony of Vaubonne]].
 
 %%^Metadata:names:v1%%
-- {"name":"Barony of Brumecliff","role":"primary","language":"unknown","notes":"The formal title uses the short name Brumecliff."}
-- {"name":"Brumecliff","role":"short name","language":"unknown","pronunciation":"Broom-cliff","status":"documented"}
+- {name: Barony of Brumecliff, role: primary, language: Sembaran, pronunciation: Broom-cliff, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
