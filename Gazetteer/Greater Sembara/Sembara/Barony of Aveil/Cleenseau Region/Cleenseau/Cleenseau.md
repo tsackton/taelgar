@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-09-29T18:22:03-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/errors, status/check/mike]
 typeOf: settlement
 typeOfAlias: town
 population: 1189
@@ -16,6 +16,14 @@ POV: modern
 *(Klen-sew)*
 > [!taelgar-header]
 > (town, in Manor of Cleenseau)
+
+%% @Mike -> distances are wrong per the registered maps, up to you to decide what to do about it.
+Errors in this note:
+- [[Beury]] — 6 miles listed, about 8 miles by road.
+- [[Rinburg]] — 60 miles listed, about 75 miles along the Great South Road.
+- [[Dunfry]] — 110 miles listed, about 144 miles along the road drawn on the wider Sembara map.
+- [[Fellburn]] — 160 miles listed, about 178 miles along the Great South Road via Rinburg.
+%%
 
 Cleenseau is a small market town of twelve hundred souls, nestled on the north bank of the River Enst. Situated at a major crossing of the river, it is a natural gathering place and trade crossroads. The reason for the town’s existence, and most important feature, is the massive stone bridge over the River Enst, the [[Cleenseau Bridge]]. Built a thousand years ago by the Drankorians (or perhaps, even longer ago by the giants, some scholars say), it is wide enough for eight oxen; it spans the 1200 feet of the Enst in ten graceful arches.
 

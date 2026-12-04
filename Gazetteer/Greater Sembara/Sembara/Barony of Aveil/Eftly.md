@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/error, status/check/mike]
+tags: [place, status/check/lint, status/check/errors, status/check/mike]
 typeOf: settlement
 typeOfAlias: village
 destroyed: 1720-01-07
@@ -15,7 +15,12 @@ POV: 1720s
 > [!taelgar-header]
 > (village, in Barony of Aveil)
 
-%% @Mike distances are wrong per the Barony of Aveil world map registration %%
+%% @Mike -> distances are wrong per the registered maps, up to you to decide what to do about it.
+Errors in this note:
+- [[Essenmer]] — 9 miles listed, about 13 miles by road.
+- [[Rinburg]] — 21 miles in the list and about 20 miles in the opening. The mapped road is about 32 miles.
+- [[Cleenseau]] — 39 miles listed, about 43 miles by road.
+%%
 
 A small sheepherding village along the Great South Road between [[Rinburg]] and [[Dallet]], about 20 miles from [[Rinburg]]. It was depopulated during the [[Undead Attacks in Sembara]].
 

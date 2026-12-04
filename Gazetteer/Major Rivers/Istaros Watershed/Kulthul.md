@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lin]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Kulthul
@@ -51,7 +51,7 @@ Temporal coverage: broadly modern reference geography; no narrower temporal read
 
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `kool-TOOL` in `Metadata:names:v1`. The existing naming comment identifies this form as Orcish. Proposal uses the Turkic analogue for Orcish in [[Languages]]: u approximated as oo, a sounded l, final stress, and th provisionally adapted as t rather than the English dental sound. Exact treatment of th and the in-world phonology require confirmation. If accepted, copy the accepted primary pronunciation to frontmatter and mark the entry `documented`; preserve uncertainty until that decision.
 
-- [ ] **Warning — metadata.map_location_missing:** Supply verified world-map locators in the existing typed `locations` entries; the reviewed evidence does not establish their positions. Preserve the endpoint roles and do not infer hexes from prose distances.
+- [x] **Warning — metadata.map_location_missing:** Supply verified world-map locators in the existing typed `locations` entries; the reviewed evidence does not establish their positions. Preserve the endpoint roles and do not infer hexes from prose distances.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary comment beginning “note: the Kulthul is the orcish name” gives one specific public-safe naming statement. Consider adopting only: “Kulthul is the Orcish name of this river.” This would clarify the name’s cultural use. The possible Dunmari and other names are explicitly unconfirmed and should remain an editorial naming question; do not invent additional forms. This is an adoption proposal from a noncanonical shared comment.
 %%^End%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai, status/check/errors, status/check/mike]
 typeOf: settlement
 typeOfAlias: free city
 population: 2341
@@ -16,6 +16,13 @@ POV: 1720s
 *(Rin-burg)*
 > [!taelgar-header]
 > (free city, in Barony of Aveil)
+
+%% @Mike -> distances are wrong per the registered maps, up to you to decide what to do about it.
+Errors in this note:
+- [[Fellburn]] — 95 miles listed, about 103 miles along the Great South Road.
+- [[Cleenseau]] — 60 miles listed, also given as sixty miles in the opening. The mapped road is about 75 miles.
+- [[Dallet]] — 40 miles listed, about 52 miles by road.
+%%
 
 A trading town at the head of navigation of the [[Enst]]. A busy ferry crosses the river here, and it is the only place to cross the Enst until [[Cleenseau]], sixty miles further west. The landscape around Rinburg is pastoral fields and farms, and there is much good sheep pasture within two days ride. Rinburg is named for [[Lake Rin]], a large lake just upriver, which is also a rich source of fish. 
 

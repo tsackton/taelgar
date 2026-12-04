@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/errors, status/check/mike]
 typeOf: settlement
 typeOfAlias: village
 population: 492
@@ -16,6 +16,13 @@ POV: 1720s
 *(BUH-ree)*
 > [!taelgar-header]
 > (village, in Manor of Beury)
+
+%% @Mike -> distances are wrong per the registered maps, up to you to decide what to do about it.
+Errors in this note:
+- [[Cleenseau]] — 5 miles in the list and 6 miles downriver in the opening. The mapped road is about 8 miles.
+- [[Rinburg]] — 55 miles listed, about 67 miles by road.
+%%
+
 
 A large farming village six miles downriver of [[Cleenseau]] and the principal (and only) village in the [[Manor of Beury]]. There are about ninety sturdy houses here, many of which predate the [[Third Hobgoblin War (Sembara)|hobgoblin wars]], although the village was abandoned for several years in the 1640s.
 
@@ -92,5 +99,5 @@ Temporal coverage: the settlement description and named current residents reflec
 - [ ] **Warning — content.internal_conflict:** The opening places Beury six miles downriver of [[Cleenseau]], while the distances list gives five miles. Confirm whether these describe different routes or one value is wrong. For a single six-mile distance, replace `* to [[Cleenseau]], 5 miles` with `* to [[Cleenseau]], 6 miles`; for different routes, label each measurement explicitly. Do not silently pick one.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The query section opens with `%%^Campaign:None%%`; the registry’s reserved private sentinel is `%%^Campaign:none%%`. Proposed one-line correction: `%%^Campaign:none%%`. Confirm that the intended private visibility is retained; the block has been preserved for human disposition.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The closing “Some color notes” comment repeats the visible inn/caravan account’s waypoint role and the dangerous road by [[East Bog]]. It also contains distinct draft judgments about relative importance, independence, and guard numbers. Remove only the duplicate waypoint material and preserve the unresolved guidance in a bounded comment, for example: `%% Editorial: consider Beury’s relative standing to Cleenseau, its independence, and the number of guards relative to its size; [[Manor of Beury]] documents the caravan-escort trade. %%` The comment’s hierarchy and comparative guard claims remain unadopted.
-- [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` block has a blank `locator`. No supported position was found in the reviewed sources. Supply the settlement’s world-map locator in `locations: [{map: world, locator: <verified locator>}]`; do not infer a coordinate from prose distances.
+- [x] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` block has a blank `locator`. No supported position was found in the reviewed sources. Supply the settlement’s world-map locator in `locations: [{map: world, locator: <verified locator>}]`; do not infer a coordinate from prose distances.
 %%^End%%

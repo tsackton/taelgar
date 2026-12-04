@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/errors, status/check/mike]
 typeOf: settlement
 typeOfAlias: village
 campaignInfo: null
@@ -17,6 +17,12 @@ POV: 1720s
 *(da-LEH)*
 > [!taelgar-header]
 > (village, in Barony of Aveil)
+
+%% @Mike -> distances are wrong per the registered maps, up to you to decide what to do about it.
+Errors in this note:
+- [[Cleenseau]] — 20 miles listed, about 23 miles by road.
+- [[Rinburg]] — 40 miles listed, about 52 miles by road.
+%%
 
 A pastoral village known for its sheep and the first village east of [[Beury]] along the [[Enst]]. It is built about 500 feet north of the main road, and has three notable buildings: the large manor house, a blacksmith, and a mill. The area east of Dallet along the [[Enst]] is good pasture, although there are no river crossings here and the area south of the [[Enst]] is largely unpopulated scrublands.
 
