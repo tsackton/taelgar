@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T12:23:59-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place]
 typeOf: settlement
 name: Camp of Horn and Feather
 whereabouts: "Twilight's Edge"
@@ -18,7 +18,7 @@ The siblings keep watch over the border and hunt the surrounding lands. Watchful
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world}
+  - {map: feywild}
 %%^End%%
 
 %%^Metadata:names:v1%%
@@ -27,18 +27,4 @@ locations:
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference description of the border camp and its customary watch, hunting, and hospitality.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter; added a typed settlement map block and broadly modern temporal metadata.
-
-### Validated judgments
-- The existing documented Common name is preserved and needs no pronunciation. [[Cleenseau - Session 34]] supports the camp's identity and hospitality; its incidental visit and recovery do not need a campaign recap in this reference note.
-
-### Open findings
-
-- [ ] **Warning — metadata.map_location_missing:** This camp is correctly classified as a settlement, so the adopted map profile requires a position. The new `Metadata:map:v1` block leaves its locator blank because neither the camp note nor [[Cleenseau - Session 34]] establishes a coordinate. Supply the supported locator in `locations: [{map: world, locator: "<supported locator>"}]`, or resolve the map representation for this Feywild site before replacing the blank; do not infer a Material Plane coordinate from approximate geography.
 %%^End%%

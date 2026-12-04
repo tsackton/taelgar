@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T12:23:59-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: village
 destroyed: 1748-08-26

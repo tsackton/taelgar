@@ -24,7 +24,7 @@ POV: modern
 The Vardell is a tributary of the [[Bollin]], flowing east from [[Khatridun]] to its confluence with the Bollin.
 
 %%^Metadata:names:v1%%
-- {"name":"Vardell","language":"unknown","pronunciation":"VAR-dell","status":"documented"}
+- {name: Vardell, language: unknown, pronunciation: VAR-dell, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

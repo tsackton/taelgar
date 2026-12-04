@@ -27,7 +27,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Carvaz", "language": "unknown", "pronunciation": "kar-VAHZ", "status": "documented"}
+- {name: Carvaz, language: Cymean, pronunciation: kar-VAHZ, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
