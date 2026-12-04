@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Barzhen
@@ -27,34 +27,18 @@ The hydrology of the [[Blackwater Fens]] is a bit complicated with several small
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Barzhen","language":"Old Northros","status":"documented","pronunciation":"bar-SHEN","notes":"The article explicitly derives the name from the old Northros word meaning heavy, slow.","meaning":"heavy, slow"}
+- {"name":"Barzhen", "language": "Old Northros", "status":"documented", "pronunciation":"bar-SHEN", "notes":"The article explicitly derives the name from the old Northros word meaning heavy, slow.","meaning":"heavy, slow"}
 %%^End%%
 
 %%^Metadata:map:v2%%
 locations:
   - map: world
     endpoints:
-      - {role: source}
-      - {role: outlet, feature: "Zarnato"}
+      - {role: source, locator: "086.123/30"}
+      - {role: outlet, feature: "Zarnato", locator: {x: 5099, y: 4125}}
+    label: {at: "094.123/02", angle: 64}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geography; no narrower speaking position is required by the visible account.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter and recorded explicit identity where previously supplied by the filename.
-- Added persistent name metadata, preserving accepted pronunciations and keeping unaccepted readings proposed.
-- Added required typed map entries, leaving unsupported locators blank.
-- Recorded POV: modern and concise temporal coverage in persistent metadata.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.map_location_missing:** The required source and outlet map entries have blank locators. Supply verified world-map coordinates in the existing `Metadata:map:v1` entries; no endpoint coordinate for these positions was established, and none was inferred from regional geography.
 %%^End%%
