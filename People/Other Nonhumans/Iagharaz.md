@@ -31,7 +31,7 @@ Significantly more detail in Wazir backstory notes, but with a lot of uncertaint
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Iagharaz","language":"unknown","pronunciation":"aya-gar-az","status":"documented"}
+- {name: Iagharaz, language: Draconic, pronunciation: aya-gar-az, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

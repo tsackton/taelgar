@@ -32,7 +32,7 @@ Had possessed the [[Chalice of the Runepriest]], but sold it to [[Riswynn]] for 
 %%SECRET[v2:8693ced3e0a83fb4fd474b0fc4ae7635]%%
 
 %%^Metadata:names:v1%%
-- {name: Galen, language: unknown, pronunciation: GAY-len, notes: "Based on a cautious spelling reading; the subject's name language is not established.", status: documented}
+- {name: Galen, language: Chardonian, pronunciation: GAY-len, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

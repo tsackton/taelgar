@@ -24,7 +24,7 @@ Gaius Devarro was a Chardonian metaphysical cosmologist, widely recognized as th
 Gaius wrote widely on many planar topics, including on [[Limbo]], [[Ley Lines]], [[Echo Realms]], and the broader structure of the [[Multiverse]]. His works include [[On Minds and Chaos]] and [[An Exploration of Magical Connections Between the Planes]].
 
 %%^Metadata:names:v1%%
-- {"name": "Gaius Devarro", "language": "unknown", "pronunciation": "GUY-oos deh-VAHR-roh", "notes": "Proposal using the Latinate naming preference for Chardon in [[Languages]]: Gaius with hard g, ai as eye, and final us as oos; Devarro with v retained, doubled r, and penultimate stress. The retained v follows an Italian-influenced reading. The exact name language and in-world vowel quantities are unrecorded.", "status": "documented"}
+- {name: Gaius Devarro, language: Drankorian, pronunciation: GUY-oos deh-VAHR-roh, notes: Gaius has a hard g. Say ai as in eye and final us as oos. In Devarro pronounce the v as in vine. Double the r and stress the second syllable., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

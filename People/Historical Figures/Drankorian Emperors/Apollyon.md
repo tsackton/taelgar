@@ -35,7 +35,7 @@ Originally allied with [[Cha'mutte]], Apollyon later became his enemy. During th
 %%
 
 %%^Metadata:names:v1%%
-- {name: Apollyon, language: unknown, pronunciation: ah-pol-LEE-on, status: documented}
+- {name: Apollyon, language: Drankorian, pronunciation: ah-pol-LEE-on, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

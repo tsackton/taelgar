@@ -32,7 +32,7 @@ Zimkala is a Stoneborn messenger from the settlements and villages of the [[Sent
 %%SECRET[v2:1a384c7291ac8925ef7601a0b3f37ca9]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Zimkala", "language": "unknown", "pronunciation": "zeem-KAH-lah", "status": "documented"}
+- {name: Zimkala, language: Stoneborn, pronunciation: zeem-KAH-lah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -37,7 +37,7 @@ Mother/matriarch. Tried to keep Dag's lycanthropy secret once she learned of it.
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Fallthra Hardstone", language: "unknown", pronunciation: "FAHL-thrah", status: "documented"}
+- {name: Fallthra Hardstone, language: Dwarvish, pronunciation: FAHL-thrah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

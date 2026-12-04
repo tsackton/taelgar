@@ -28,7 +28,7 @@ Kallipseis is an ancient Drankorian dwarven wizard, gardener, and fungal researc
 When the 27th House began to collapse in DR 1740, Kallipseis transformed herself into a fungal golem. Her new body, shaped like a dwarven woman but made from fungi and lichens, sat up and looked upon the lifeless dwarven corpse that had previously held her soul. She consulted a book filled with long lists of six-digit numbers and disappeared. She is now, one presumes, somewhere in the Multiverse attempting to reestablish the [[Arithrimos Lamperum]].
 
 %%^Metadata:names:v1%%
-- {name: Kallipseis, language: unknown, pronunciation: kah-LIP-sees, notes: 'Explicit pronunciation recorded in [[_dm_notes/The 27th Room - DM Notes#Kallipseis, the Gardener]].', status: documented}
+- {name: Kallipseis, language: Drankorian, pronunciation: kah-LIP-sees, notes: 'Explicit pronunciation recorded in [[_dm_notes/The 27th Room - DM Notes#Kallipseis, the Gardener]].', status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

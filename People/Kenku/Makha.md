@@ -45,7 +45,7 @@ sortBy: [type]
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Makha", "language": "unknown", "pronunciation": "MAH-kah", "status": "documented"}
+- {name: Makha, language: Kenku, pronunciation: MAH-kah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

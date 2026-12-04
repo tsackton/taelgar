@@ -56,7 +56,7 @@ Her sister is eager to go with her -- Aygul has always been the type who would h
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Aygul", "language": "unknown", "pronunciation": "EYE-gool", "status": "documented"}
+- {name: Aygul, language: Orcish, pronunciation: EYE-gool, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
