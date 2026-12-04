@@ -5,12 +5,14 @@ tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: town
 name: Suhaya
+pronunciation: suh-HAY-yah
 whereabouts: Mawar Confederacy
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Suhaya
+*(suh-HAY-yah)*
 > [!taelgar-header]
 > (town, in Mawar Confederacy)
 

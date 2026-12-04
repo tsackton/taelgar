@@ -23,7 +23,7 @@ The hills are a productive source of silver and marble.
 %% Note - should be extended on the map to stretch more clearly to the Volta, which forms a gap between these hills and the [[Draukar Hills]] %%
 
 %%^Metadata:names:v1%%
-- {"name": "Braebein", "language": "unknown", "pronunciation": "BRAY-been", "status": "documented"}
+- {name: Braebein, language: Sembaran, pronunciation: BRAY-been, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

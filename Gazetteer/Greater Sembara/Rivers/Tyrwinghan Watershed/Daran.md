@@ -6,6 +6,7 @@ tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Daran
+pronunciation: DAR-an
 whereabouts:
   - {type: primary, location: Tyrwingha}
   - {type: secondary, location: Tyrwinghan Watershed, startFilter: "1"}
@@ -14,6 +15,7 @@ dm_notes: none
 POV: modern
 ---
 # The Daran
+*(DAR-an)*
 > [!taelgar-header]
 > (river, in Tyrwingha / Tyrwinghan Watershed)
 

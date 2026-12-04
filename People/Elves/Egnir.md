@@ -8,6 +8,7 @@ gender: male
 image: "[[egnir-small.webp]]"
 name: Égnir
 aliases: [Égnir]
+pronunciation: AY-nyeer
 whereabouts:
   - {type: home, end: 1749-02-11, location: Orenlas}
   - {type: away, start: 1749-02-11, end: 9999, location: Vindristjarna}
@@ -17,6 +18,7 @@ dm_notes: important
 POV: 1749
 ---
 # Égnir
+*(AY-nyeer)*
 > [!taelgar-header]
 > (elf, he/him, ka 37)
  

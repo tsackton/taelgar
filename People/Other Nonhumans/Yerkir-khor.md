@@ -4,12 +4,14 @@ lintVersion: "3.5"
 tags: [person, status/check/lint]
 species: elemental
 name: Yerkir-khor
+pronunciation: YER-keer KHOR
 knownTo: [mawar]
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Yerkir-khor
+*(YER-keer KHOR)*
 > [!taelgar-header]
 > (elemental)
 

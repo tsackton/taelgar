@@ -7,12 +7,14 @@ typeOf: topographical feature
 typeOfAlias: line of hills
 name: Chalyte Hills
 aliases: [North Hills]
+pronunciation: CHAY-lite
 whereabouts: Erbalta Plains
 dm_owner: none
 dm_notes: none
 POV: 1749
 ---
 # The Chalyte Hills
+*(CHAY-lite)*
 > [!taelgar-header]
 > (line of hills, in Erbalta Plains)
 

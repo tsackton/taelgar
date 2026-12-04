@@ -49,7 +49,7 @@ Lots of discussions in email and Discord that could be pulled in here; nothing d
 %%
 
 %%^Metadata:names:v1%%
-- {name: Cymea, language: unknown, pronunciation: sigh-ME-ah, status: documented}
+- {name: Cymea, language: Cymean, pronunciation: sigh-ME-ah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

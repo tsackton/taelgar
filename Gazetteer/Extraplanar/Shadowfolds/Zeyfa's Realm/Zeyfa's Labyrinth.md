@@ -26,7 +26,7 @@ Zeyfa's Labyrinth is an icebound maze inside [[Zeyfa's Realm]], associated with 
 %% probably more could be said %%
 
 %%^Metadata:names:v1%%
-- {name: "Zeyfa's Labyrinth", language: unknown, pronunciation: "ZAY-fahz LAB-uh-rinth", status: documented}
+- {name: Zeyfa's Labyrinth, language: Common, pronunciation: ZAY-fah, status: documented, notes: "Pronunciation recorded in [[Zeyfa]]."}
 %%^End%%
 
 %%^povNotes:v1%%

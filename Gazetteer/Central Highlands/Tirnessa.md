@@ -34,7 +34,7 @@ See also: [[Haunted Elven Ruins - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Tirnessa, language: unknown, pronunciation: TEER-ness-ah, status: documented}
+- {name: Tirnessa, language: Elvish, pronunciation: TEER-ness-ah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

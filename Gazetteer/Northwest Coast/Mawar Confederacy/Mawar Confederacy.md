@@ -6,12 +6,14 @@ typeOf: realm
 campaignInfo: null
 name: Mawar Confederacy
 aliases: [Mawaran, Mawar]
+pronunciation: mah-WAHR
 whereabouts: Mawakel Peninsula
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Mawar Confederacy
+*(mah-WAHR)*
 > [!taelgar-header]
 > (realm, in Mawakel Peninsula)
 

@@ -5,6 +5,7 @@ tags: [place]
 typeOf: realm
 ancestry: dwarven
 name: Fahnukan
+pronunciation: FAH-noo-kahn
 whereabouts:
   - {type: primary, location: Labkhan}
   - {type: secondary, location: Northern Sentinels}
@@ -13,6 +14,7 @@ dm_notes: none
 POV: modern
 ---
 # Fahnukan
+*(FAH-noo-kahn)*
 > [!taelgar-header]
 > (realm, in Labkhan / Northern Sentinels)
 

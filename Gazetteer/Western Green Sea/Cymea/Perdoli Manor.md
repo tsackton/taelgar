@@ -45,7 +45,7 @@ In the 1690s, a group of pirates and bandits fleeing the beginnings of Tollender
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Perdoli Manor", "language": "unknown", "pronunciation": "pehr-DOH-lee MAN-er", "status": "documented", "notes": "Perdoli retains this note’s accepted frontmatter pronunciation pehr-DOH-lee, also recorded in Labyrinths of the Lost - Session 1; Manor uses its ordinary English reading."}
+- {name: Perdoli Manor, language: Cymean, pronunciation: pehr-DOH-lee, status: documented, notes: The pronunciation also appears in Labyrinths of the Lost - Session 1.}
 %%^End%%
 
 %%^povNotes:v1%%

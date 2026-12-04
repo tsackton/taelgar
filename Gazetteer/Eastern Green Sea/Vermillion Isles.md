@@ -39,7 +39,7 @@ Overall climate is maybe vaguely like Portugal or even Azores, but locally Vermi
 
 %%^Metadata:names:v1%%
 - {name: Vermillion Isles, language: unknown}
-- {name: Chasoka, role: alias, language: unknown, pronunciation: SHA-soh-kah, notes: Pronunciation recorded in the article text., status: documented}
+- {name: Chasoka, role: alias, language: Kenku, pronunciation: SHA-soh-kah, notes: Pronunciation recorded in the article text., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

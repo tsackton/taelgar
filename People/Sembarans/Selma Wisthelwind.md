@@ -32,7 +32,7 @@ POV: 1720
 Selma bought [[The Fox's Flagon]] for cash in DR 1712 and appears to enjoy running the inn as a form of retirement. From what exactly is not clear. She has always been a bit of an outsider in town and is one of the few people who keeps the old [[Kestavo]] religion of [[Zimkova]].
 
 %%^Metadata:names:v1%%
-* {name: Selma Wisthelwind, role: primary, language: Sembaran, pronunciation: SELL-mah WISS-thel-wind, status: documented, notes: "She adopted this name after moving to Sembara. Her earlier Zimkovan name is not recorded; it is unclear whether she no longer remembers it or chooses not to reveal it."}
+- {name: Selma Wisthelwind, role: primary, language: Sembaran, pronunciation: SELL-mah WISS-thel-wind, status: documented, notes: "She adopted this name after moving to Sembara. Her earlier Zimkovan name is not recorded; it is unclear whether she no longer remembers it or chooses not to reveal it."}
 %%^End%%
 
 %%^povNotes:v1%%

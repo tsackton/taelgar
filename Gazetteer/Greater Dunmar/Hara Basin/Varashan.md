@@ -23,7 +23,7 @@ The Varashan are the arid plains in the upper [[Hara Watershed]], north of the c
 During the seasonal monsoon, the lands burst to life, with small intermittent rivers springing awake and lush grass growing quickly. The land supports herds of antelope, axe beaks, and wild horses, which in turn are hunted by lions, wild dogs, and other more exotic predators.
 
 %%^Metadata:names:v1%%
-- {"name": "Varashan", "language": "unknown", "pronunciation": "vah-RAH-shahn", "status": "documented"}
+- {name: Varashan, language: Dunmari, pronunciation: vah-RAH-shahn, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

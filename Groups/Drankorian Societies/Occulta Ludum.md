@@ -6,11 +6,13 @@ tags: [group, status/check/lint]
 typeOf: magical society
 ancestry: Drankorian
 name: Occulta Ludum
+pronunciation: ok-KOOL-tah LOO-doom
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Occulta Ludum
+*(ok-KOOL-tah LOO-doom)*
 > [!taelgar-header]
 > (Drankorian magical society)
 

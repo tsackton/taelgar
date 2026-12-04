@@ -23,7 +23,7 @@ It is known for two things: as a guerilla redoubt used by Sembarans during the [
 During the [[Undead Attacks in Sembara]] the caves in the Aveil Ridge were haunted by hundreds of zombies that took several months to clear out.
 
 %%^Metadata:names:v1%%
-- {"name":"Aveil Ridge","language":"unknown","pronunciation":"Ah-vayl Ridge","status":"documented"}
+- {name: Aveil Ridge, language: Sembaran, pronunciation: Ah-vayl, status: documented, notes: The ridge’s header gives Ah-vayl.}
 %%^End%%
 
 %%^povNotes:v1%%

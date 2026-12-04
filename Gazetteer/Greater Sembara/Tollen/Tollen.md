@@ -6,12 +6,14 @@ typeOf: settlement
 typeOfAlias: city
 name: Free City of Tollen
 aliases: [Free City of Tollen, Tollen, Tollender, Tollish]
+pronunciation: TOL-en
 whereabouts: Western Green Sea
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Free City of Tollen
+*(TOL-en)*
 > [!taelgar-header]
 > (city, in Western Green Sea)
 

@@ -3,11 +3,13 @@ lintedAt: "2026-10-19T00:14:58-04:00"
 lintVersion: "3.5"
 tags: [group]
 name: Concordia Pyrae
+pronunciation: kon-KOR-dee-ah PIE-ray
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Concordia Pyrae
+*(kon-KOR-dee-ah PIE-ray)*
 > [!taelgar-header]
 
 

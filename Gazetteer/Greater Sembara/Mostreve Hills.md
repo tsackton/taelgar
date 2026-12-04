@@ -74,7 +74,7 @@ The basic layout of the Mostreve Hills:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Mostreve Hills", "language": "unknown", "pronunciation": "mohs-TRE-vuh or mohs-tre-vay", "status": "documented"}
+- {name: Mostreve Hills, language: Sembaran, pronunciation: mohs-TRE-vuh or mohs-tre-vay, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

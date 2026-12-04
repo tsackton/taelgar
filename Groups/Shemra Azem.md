@@ -4,12 +4,14 @@ lintVersion: "3.5"
 tags: [group, status/gameupdate/grli, status/check/lint]
 typeOf: unknown
 name: Shemra Azem
+pronunciation: SHEM-rah ah-ZEM
 whereabouts: Cairn Dor
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Shemra Azem
+*(SHEM-rah ah-ZEM)*
 > [!taelgar-header]
 
 The Shemra Azem, also known as the sleepless, are a mysterious group, spoken of in rumors and legends as the ever‑vigilant army associated with legends of [[Yeshara]], the wolf queen. 

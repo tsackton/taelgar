@@ -26,7 +26,7 @@ Not canon; brainstorming only. Possible etymologies:
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Draukar Hills","language":"unknown","pronunciation":"DROW-kar","status":"documented"}
+- {name: Draukar Hills, language: Zimkovan, pronunciation: DROW-kar, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

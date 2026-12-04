@@ -20,7 +20,7 @@ POV: modern
 A line of hills and a few short mountains that runs along the western coast of Cymea. Rich veins of silver were once mined from these hills, but the accessible deposits were exhausted long ago.
 
 %%^Metadata:names:v1%%
-- {"name": "Plataca Hills", "language": "unknown", "pronunciation": "PLAH-tah-kah", "status": "documented"}
+- {name: Plataca Hills, language: Cymean, pronunciation: PLAH-tah-kah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

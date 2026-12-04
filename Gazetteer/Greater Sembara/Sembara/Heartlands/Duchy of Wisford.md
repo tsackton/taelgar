@@ -6,12 +6,14 @@ typeOf: realm
 typeOfAlias: duchy
 campaignInfo: null
 name: Duchy of Wisford
+pronunciation: Wis-ford
 whereabouts: Sembara
 dm_owner: mike
 dm_notes: important
 POV: modern
 ---
 # The Duchy of Wisford
+*(Wis-ford)*
 > [!taelgar-header]
 > (duchy, in Sembara)
 

@@ -23,8 +23,7 @@ POV: modern
 A caravanserai at the crossroads of the [[Stoneway]] and the [[Tokra-Darba Road]]. It is often a busy place with travelers, and a good place to collect information. One of the larger caravanserai between [[Tokra]] and [[Songara]] along the [[Stoneway]], with what amounts to a small village around the caravanserai structure itself. During the months after the monsoon, when the grass in the surrounding plains is lush, it grows to a few hundred people or more, but empties out during the heat of summer.
 
 %%^Metadata:names:v1%%
-- {name: Melavan Caravanserai, role: primary, language: unknown, status: documented, notes: "The authored naming comment treats Melavan and its possible meaning, gathering place, as tentative; no etymology is adopted here."}
-- {name: Melavan, role: name component, language: unknown, pronunciation: MEH-lah-vahn, status: documented}
+- {name: Melavan Caravanserai, role: primary, language: Dunmari, status: documented, notes: The naming comment suggests Melavan may mean gathering place., pronunciation: MEH-lah-vahn}
 %%^End%%
 
 %%^povNotes:v1%%

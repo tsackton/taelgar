@@ -4,12 +4,14 @@ lintVersion: "3.5"
 tags: [place, status/check/ai]
 typeOf: region
 name: Chasa River Valley
+pronunciation: CHA-sa
 whereabouts: Chardonian Empire
 dm_owner: tim
 dm_notes: color
 POV: 1748
 ---
 # The Chasa River Valley
+*(CHA-sa)*
 > [!taelgar-header]
 > (region, in Chardonian Empire)
 

@@ -6,12 +6,14 @@ typeOf: material
 subTypeOf: magic
 typeOfAlias: mineral
 name: Chalyte
+pronunciation: CHAY-lite
 knownTo: [dufr, grli]
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Chalyte
+*(CHAY-lite)*
 > [!taelgar-header]
 > (magic mineral)
 

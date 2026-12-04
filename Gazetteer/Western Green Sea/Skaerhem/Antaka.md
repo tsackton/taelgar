@@ -24,7 +24,7 @@ see [[Volcanoes]] for a bit of brainstorming / context
 %%
 
 %%^Metadata:names:v1%%
-- {name: Antaka, language: unknown, pronunciation: AHN-tah-kah, status: documented}
+- {name: Antaka, language: Skaegish, pronunciation: AHN-tah-kah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

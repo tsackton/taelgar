@@ -6,6 +6,7 @@ typeOf: topographical feature
 typeOfAlias: mountain range
 name: Maerwyn Mountains
 aliases: [Maerwyn, Maerwyns]
+pronunciation: MAIR-win
 whereabouts:
   - {type: home, location: Mostreve Hills}
 dm_owner: joint
@@ -13,6 +14,7 @@ dm_notes: none
 POV: modern
 ---
 # The Maerwyn Mountains
+*(MAIR-win)*
 > [!taelgar-header]
 > (mountain range, in Mostreve Hills)
 
@@ -28,9 +30,9 @@ also might be called Maerwyn Ridge in some contexts
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Maerwyn Mountains", "language": "unknown", "pronunciation": "MAIR-win MOUN-tinz", "status": "documented", "notes": "The Maerwyn component is explicitly pronounced MAIR-win in [[Maerwyn Garrison]]; Mountains uses its ordinary English reading. The naming comment describes this as a form used via Sembaran, but the compound language is not independently established."}
-- {"name": "Maerwyn", "role": "source form", "language": "Tyrwinghan", "meaning": "White Mountains", "status": "inferred", "notes": "The local name-origin comment records this language and meaning; the provisional naming discussion in [[2026-07-30 - Mountain Names and Geographic Boundaries]] also associates the Maerwyns with the White Mountains. This records naming context rather than independent confirmation of an etymology."}
-- {"name": "White Mountains", "role": "translated", "language": "Common", "derivedFrom": "Maerwyn", "status": "inferred", "notes": "Common rendering recorded in the local name-origin comment. That comment also mentions Maerwyn Ridge as a possible contextual form, without settling it."}
+- {name: Maerwyn Mountains, language: Tyrwinghan, pronunciation: MAIR-win, status: documented, notes: "[[Maerwyn Garrison]] records MAIR-win. The naming comment gives the full form via Sembaran."}
+- {name: Maerwyn, role: source form, language: Tyrwinghan, meaning: White Mountains, status: inferred, notes: "The local name-origin comment records this language and meaning; the provisional naming discussion in [[2026-07-30 - Mountain Names and Geographic Boundaries]] also associates the Maerwyns with the White Mountains. This records naming context rather than independent confirmation of an etymology."}
+- {name: White Mountains, role: translated, language: Common, derivedFrom: Maerwyn, status: inferred, notes: "Common rendering recorded in the local name-origin comment. That comment also mentions Maerwyn Ridge as a possible contextual form, without settling it."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -30,7 +30,7 @@ The vibe is kind of ancient grandeur slightly falling into decay, as traffic shi
 
 
 %%^Metadata:names:v1%%
-- {name: Thordûn, language: unknown, pronunciation: THOR-doon, meaning: the Western Door, status: documented}
+- {name: Thordûn, language: Dwarvish, pronunciation: THOR-doon, meaning: the Western Door, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

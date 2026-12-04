@@ -27,7 +27,7 @@ Has some references in giant history for Ursk arc - check notes.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Gråstenvakt", "language": "unknown", "pronunciation": "GROH-sten-vahkt", "status": "documented"}
+- {name: Gråstenvakt, language: Giant, pronunciation: GROH-sten-vahkt, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

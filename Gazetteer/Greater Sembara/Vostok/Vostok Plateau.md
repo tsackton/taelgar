@@ -5,12 +5,14 @@ tags: [place, status/check/name]
 typeOf: topographical feature
 typeOfAlias: plateau
 name: Vostok Plateau
+pronunciation: VOS-tok PLAT-oh
 whereabouts: Vostok
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Vostok Plateau
+*(VOS-tok PLAT-oh)*
 > [!taelgar-header]
 > (plateau, in Vostok)
 

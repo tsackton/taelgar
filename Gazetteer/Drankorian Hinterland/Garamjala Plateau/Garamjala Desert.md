@@ -44,8 +44,7 @@ The desert supports little life. Nonetheless, the occasional giant vulture or ba
 %%SECRET[v2:9e4ddbaf87d846dadaa7b1d65e30735a]%%
 
 %%^Metadata:names:v1%%
-- {name: Garamjala Desert, role: primary, language: unknown, pronunciation: ga-RUM-ja-la desert, status: documented, notes: "Garamjala's pronunciation is recorded in this note's frontmatter; Desert is read ordinarily."}
-- {name: Garamjala, role: alias, language: unknown, pronunciation: ga-RUM-ja-la, status: documented}
+- {name: Garamjala Desert, role: primary, language: Dunmari, pronunciation: ga-RUM-ja-la, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -27,7 +27,7 @@ Têrasiriel TEH-rah-sin-dee-el
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Lathirion Lake", language: "unknown", pronunciation: "LAH-thee-ree-on lake", status: "documented", notes: "The Lathirion component follows the accepted frontmatter pronunciation; lake uses its ordinary Common reading."}
+- {name: Lathirion Lake, language: Elvish, pronunciation: LAH-thee-ree-on, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

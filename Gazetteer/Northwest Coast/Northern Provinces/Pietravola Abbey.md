@@ -28,7 +28,7 @@ DM notes: [[Session 3 - GL - Overview]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Pietravola Abbey, language: Chardonian, pronunciation: pyeh-trah-VOH-lah, notes: status: documented}
+- {name: Pietravola Abbey, language: Chardonian, pronunciation: pyeh-trah-VOH-lah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

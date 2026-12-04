@@ -6,12 +6,14 @@ typeOf: topographical feature
 typeOfAlias: mountain range
 name: Mawar Mountains
 aliases: [Dahrat]
+pronunciation: MAH-wahr MOUN-tinz
 whereabouts: Mawakel Peninsula
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Mawar Mountains
+*(MAH-wahr MOUN-tinz)*
 > [!taelgar-header]
 > (mountain range, in Mawakel Peninsula)
 

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T00:23:09-04:00"
 lintVersion: "3.5"
-tags: [event, status/check/mike, status/gameupdate/dufr, status/check/tim]
+tags: [event, status/gameupdate/dufr]
 typeOf: war
 DR: 1590
 DR_end: 1602
@@ -34,8 +34,6 @@ See:
 - [[Cleenseau History Notes]]
 
 %%^End%%
-
-%% @check/tim : Please confirm name and pronunciation. %%
 
 %%^Metadata:names:v1%%
 - {"name": "Second Hobgoblin War (Sembara)", "language": "Common"}

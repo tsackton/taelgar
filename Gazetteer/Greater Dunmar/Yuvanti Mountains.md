@@ -27,7 +27,7 @@ probably needs a good dwarvish name - Ardith taken by former kingdom of Ardith n
 %%
 
 %%^Metadata:names:v1%%
-- {name: Yuvanti Mountains, language: unknown, pronunciation: yoo-VAHN-tee, status: documented}
+- {name: Yuvanti Mountains, language: Dunmari, pronunciation: yoo-VAHN-tee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

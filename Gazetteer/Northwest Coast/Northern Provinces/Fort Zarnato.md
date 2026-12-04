@@ -32,7 +32,7 @@ DM Notes: [[Troubled Fort - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Fort Zarnato, language: unknown, pronunciation: FORT zahr-NAH-toh, notes: from the river, status: documented}
+- {name: Fort Zarnato, language: Chardonian, pronunciation: zahr-NAH-toh, notes: "Named for the [[Zarnato]] river, which records the pronunciation.", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

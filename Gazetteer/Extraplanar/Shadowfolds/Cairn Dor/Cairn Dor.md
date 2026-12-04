@@ -5,12 +5,14 @@ displayDefaults: {defArt: ""}
 tags: [place]
 typeOf: extraplanar domain
 name: Cairn Dor
+pronunciation: KAIRN DOR
 whereabouts: Shadowfolds
 dm_owner: tim
 dm_notes: none
 POV: 1752
 ---
 # Cairn Dor
+*(KAIRN DOR)*
 > [!taelgar-header]
 > (extraplanar domain, in Shadowfolds)
 
@@ -41,7 +43,7 @@ In DR 1748, the [[Silver Tempests]] fought through the [[Lastgate Fort|old Drank
 Yeshara's fall put the realm into stasis. Most of the Silver Tempests and the freed dreamers slept from DR 1748 until DR 1752, while the native inhabitants also fell asleep. When Cairn Dor emerged from stasis, the rescued captives and the adventurers awoke, but Yeshara and the Nurim-Dor remained asleep. Their later fate, and the long-term condition of the domain, are unknown.
 
 %%^Metadata:names:v1%%
-- {name: Cairn Dor, language: unknown, pronunciation: KAIRN DOR, status: documented}
+- {name: Cairn Dor, language: Old Northros, pronunciation: KAIRN DOR, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

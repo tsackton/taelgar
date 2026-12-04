@@ -94,8 +94,8 @@ More notes from GDrive, could be old
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Vostok","language":"unknown","pronunciation":"VOS-tok","meaning":"homeland of the Vos","status":"documented","notes":"Pronunciation and meaning are recorded in the visible article. Vosic etymology and the proposed Drankorian naming history remain explicitly tentative in the opening comment."}
-- {"name":"Vosland","role":"alias","language":"unknown"}
+- {name: Vostok, language: Vosic, pronunciation: VOS-tok, meaning: homeland of the Vos, status: documented, notes: Pronunciation and meaning are recorded in the visible article. Vosic etymology and the proposed Drankorian naming history remain explicitly tentative in the opening comment.}
+- {name: Vosland, role: alias, language: unknown}
 %%^End%%
 
 %%^povNotes:v1%%

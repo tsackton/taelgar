@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T12:23:59-04:00"
 lintVersion: "3.5"
-tags: [background, status/check/lint, status/check/ai]
+tags: [background, status/check/lint]
 name: The World of Taelgar
 dm_owner: none
 dm_notes: none
@@ -47,6 +47,83 @@ source: assets/world-map-regions-native.map.json
 height: 600px
 minZoom: -3
 maxZoom: 2
+numberedMarkers:
+  - number: 1
+    at:
+      x: 3682.89
+      y: 3849.77
+    text: Northwest Coast
+  - number: 2
+    at:
+      x: 3466.62
+      y: 5555.13
+    text: Greater Chardon
+  - number: 3
+    at:
+      x: 3449.56
+      y: 7127.69
+    text: Nevos and Apporia
+  - number: 4
+    at:
+      x: 5442.83
+      y: 2989.6
+    text: Northern Sentinels
+  - number: 5
+    at:
+      x: 5191.12
+      y: 4839.73
+    text: Central Highlands
+  - number: 6
+    at:
+      x: 4986.51
+      y: 7049.49
+    text: Greater Dunmar
+  - number: 7
+    at:
+      x: 6641.63
+      y: 4806.45
+    text: Greater Sembara
+  - number: 8
+    at:
+      x: 6947.03
+      y: 6541.6
+    text: Upper Istaros
+  - number: 9
+    at:
+      x: 6632.88
+      y: 8423.43
+    text: Drankorian Hinterland
+  - number: 10
+    at:
+      x: 8960.32
+      y: 4274.95
+    text: Northern Green Sea
+  - number: 11
+    at:
+      x: 8212.17
+      y: 5477.86
+    text: Western Green Sea
+  - number: 12
+    at:
+      x: 10394.13
+      y: 5398.37
+    text: Eastern Green Sea
+  - number: 13
+    at:
+      x: 9648.81
+      y: 8619.04
+    text: Far South
+  - number: 14
+    at:
+      x: 2334.14
+      y: 4651.81
+    text: Endless Ocean
+  - number: 15
+    at:
+      x: 7514.84
+      y: 2983.68
+    text: Far North
+showKey: true
 ```
 
 Finally, there are four mostly uncharted regions, with little factual information:

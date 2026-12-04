@@ -6,12 +6,14 @@ tags: [group]
 typeOf: family
 name: Essfords
 aliases: [Essford]
+pronunciation: ESS-fordz
 whereabouts: Cleenseau
 dm_owner: mike
 dm_notes: none
 POV: modern
 ---
 # The Essfords
+*(ESS-fordz)*
 > [!taelgar-header]
 > (family)
 
