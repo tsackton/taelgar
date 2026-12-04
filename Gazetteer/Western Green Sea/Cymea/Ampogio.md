@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Ampogio
@@ -26,32 +26,18 @@ The longest river in Cymea, flowing from the [[Mistfold Mountains]], along the w
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Mistfold Mountains"}
-      - {role: outlet, feature: "Western Green Sea"}
+      - {role: source, feature: "Mistfold Mountains", locator: {x: 7327, y: 5657}}
+      - {role: outlet, feature: "Western Green Sea", locator: {x: 7609, y: 5086}}
+    label: {at: {x: 7431, y: 5473}, angle: -73}
+    importance: realm
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography and navigation; no narrower speaking position is required.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter; added the explicit subject name, persistent name metadata, and broadly modern POV interpretation.
-- Added typed source and outlet map entries; corrected “upper reaches for” to “upper reaches of.”
-
-### Validated judgments
-- The established `ahm-POH-joh` pronunciation is preserved as documented.
-- [[Freccilia]], [[Carvaz]], and [[Session 84 (DuFr)]] corroborate the river network without requiring a campaign-visit recap.
-- Confirmed local sources support the positive `dm_notes` attestation; the field is preserved.
-
-### Open findings
-
-- [ ] **Warning — metadata.map_location_missing:** The source and outlet map positions remain blank. Supply world-map `locator` values for the Mistfold Mountains source and Western Green Sea outlet; the reviewed prose establishes those features, not their exact hexes.
-
-### DM evidence
+%%
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Edge of Echoes - DM Notes]]
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Edge of Echoes - Map Key]]
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 79 - DM Notes]]
-%%^End%%
+%%

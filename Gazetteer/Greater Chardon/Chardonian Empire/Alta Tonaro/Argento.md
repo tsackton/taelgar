@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T14:23:24-04:00"
 lintVersion: "3.5"
-tags: [place, status/gameupdate/dufr, status/check/metadata]
+tags: [place, status/gameupdate/dufr]
 typeOf: settlement
 typeOfAlias: city
 name: Argento

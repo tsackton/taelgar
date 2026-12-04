@@ -23,7 +23,7 @@ The Zarnato is the largest river of the northern branch of the [[Chasa-Nahadi Wa
 The major tributaries of the Zarnato include the [[Barzhen]], the outlet of the [[Blackwater Fens]], and the [[Arqa]], a swift river that descends from the Sentinels through wooded ravines.
 
 %%^Metadata:names:v1%%
-- {"name": "Zarnato", "language": "unknown", "pronunciation": "zahr-NAH-toh", "status": "documented"}
+- {"name": "Zarnato", "language": "Chardonian", "pronunciation": "zahr-NAH-toh", "status": "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Auberonne
@@ -24,15 +24,16 @@ The major river of the [[Barony of Aveil]], it flows from near [[Veltor]] just s
 The stretch from [[Peydon]] to [[Lake Rin]] is marked by a barge trail on the western banks, where horse-drawn barges can be seen carting wood and grain to Lake Rin especially after the spring floods. 
 
 %%^Metadata:names:v1%%
-- {"name": "Auberonne", "language": "unknown", "pronunciation": "Oh-beh-ron", "status": "documented"}
+- {"name": "Auberonne", "language": "Sembaran", "pronunciation": "Oh-beh-ron", "status": "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Aveil Ridge", locator: "138.154"}
-      - {role: outlet, feature: "Lake Rin", locator: "141.155"}
+      - {role: source, feature: "Aveil Ridge", locator: {x: 6131, y: 5463}}
+      - {role: outlet, feature: "Lake Rin", locator: {x: 6190, y: 5585}}
+    label: {at: {x: 6157, y: 5512}, angle: 58}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -36,8 +36,10 @@ For much of its length, the river supports a productive river valley. Orchards, 
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Darkwood", locator: "148.162"}
-      - {role: outlet, feature: "Enst", locator: "138.165"}
+      - {role: source, feature: "Darkwood", locator: {x: 6470, y: 5867}}
+      - {role: outlet, feature: "Enst", locator: {x: 6577, y: 5501}}
+    label: {at: {x: 6568, y: 5645}, angle: -54}
+    importance: regional
 %%^End%%
 
 %%^povNotes:v1%%
