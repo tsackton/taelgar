@@ -32,7 +32,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Mendin, language: unknown, pronunciation: men-DEEN, status: documented}
+- {name: Mendin, language: Mawaran, pronunciation: men-DEEN, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

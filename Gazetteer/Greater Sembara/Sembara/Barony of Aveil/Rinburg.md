@@ -79,7 +79,7 @@ The wards of Rinburg are:
 		to [[Dallet]], 40 miles
 
 %%^Metadata:names:v1%%
-- {"name": "Rinburg", "language": "unknown", "pronunciation": "Rin-burg", "status": "documented", "derivedFrom": "Lake Rin", "notes": "The article states that Rinburg is named for Lake Rin; no additional etymology is established."}
+- {name: Rinburg, language: Sembaran, pronunciation: Rin-burg, status: documented, derivedFrom: Lake Rin}
 %%^End%%
 
 %%^Metadata:map:v2%%

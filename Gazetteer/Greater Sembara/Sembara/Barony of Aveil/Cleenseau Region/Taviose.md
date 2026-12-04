@@ -47,7 +47,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Taviose", "language": "unknown", "pronunciation": "Ta-vi-ose", "status": "documented"}
+- {name: Taviose, language: Sembaran, pronunciation: Ta-vi-ose, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

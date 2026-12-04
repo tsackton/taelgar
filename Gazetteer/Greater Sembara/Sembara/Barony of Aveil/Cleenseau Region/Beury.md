@@ -69,7 +69,7 @@ _Distances:_
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Beury", "language": "unknown", "pronunciation": "BUH-ree", "status": "documented"}
+- {name: Beury, language: Sembaran, pronunciation: BUH-ree, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

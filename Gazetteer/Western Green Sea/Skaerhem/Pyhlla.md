@@ -50,7 +50,7 @@ All pilgrims to [[Vetta]] must accept the blessing of [[Kaikkea]]. This involves
 > *Coastal stone hall at sunset*
 
 %%^Metadata:names:v1%%
-- {"name": "Pyhlla", "language": "unknown", "pronunciation": "PIE-hu-lla", "status": "documented"}
+- {name: Pyhlla, language: Skaegish, pronunciation: PIE-hu-lla, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -43,7 +43,7 @@ _Distances:_
 * to [[Rinburg]], 40 miles
 
 %%^Metadata:names:v1%%
-- {"name": "Dallet", "language": "unknown", "pronunciation": "da-LEH", "status": "documented"}
+- {name: Dallet, language: Sembaran, pronunciation: da-LEH, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

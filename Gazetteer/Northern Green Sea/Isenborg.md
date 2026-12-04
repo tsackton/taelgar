@@ -54,7 +54,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Isenborg", "language": "unknown", "pronunciation": "EE-zen-borg", "status": "documented"}
+- {name: Isenborg, language: Giant, pronunciation: EE-zen-borg, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

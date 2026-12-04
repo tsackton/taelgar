@@ -36,7 +36,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Auloutte","language":"unknown","pronunciation":"OO-loot","status":"documented"}
+- {name: Auloutte, language: Sembaran, pronunciation: OO-loot, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

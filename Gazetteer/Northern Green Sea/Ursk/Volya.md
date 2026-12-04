@@ -24,7 +24,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Volya","language":"unknown","pronunciation":"VOH-leeah","status":"documented"}
+- {name: Volya, language: Urskan, pronunciation: VOH-leeah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

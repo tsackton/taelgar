@@ -50,7 +50,7 @@ Religion - NOT CANON
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Zvervinka","language":"unknown","pronunciation":"ZVEHR-veen-ka","status":"documented"}
+- {name: Zvervinka, language: Urskan, pronunciation: ZVEHR-veen-ka, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

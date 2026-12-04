@@ -29,7 +29,7 @@ The city is known for strange goods from the north, including furs, hide, and mo
 %%SECRET[v2:ab7df98e62e50d5881146c2a6a3d9761]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Zakat", "language": "unknown", "pronunciation": "zuh-KAHT", "status": "documented"}
+- {name: Zakat, language: Urskan, pronunciation: zuh-KAHT, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

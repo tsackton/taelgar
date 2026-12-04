@@ -27,7 +27,7 @@ After an unexpected fall of hunting orcs, Justas and Finnan, you are wintering i
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Dravnieki","language":"unknown","pronunciation":"DRAHV-nyeh-kee","status":"documented"}
+- {name: Dravnieki, language: Zimkovan, pronunciation: DRAHV-nyeh-kee, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

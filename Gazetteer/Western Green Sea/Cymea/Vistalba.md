@@ -21,7 +21,7 @@ Vistalba is a notable market town in [[Western Cymea]], a trading port on the [[
 The town has declined from that earlier prosperity, leaving it with a run-down, lost-in-the-past character. Even so, its old harbor remains a fine and safe port, and it looks to investment from Tollen to revive its fortunes.
 
 %%^Metadata:names:v1%%
-- {name: Vistalba, language: unknown, pronunciation: VEESS-tahl-bah, status: documented}
+- {name: Vistalba, language: Cymean, pronunciation: VEESS-tahl-bah, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

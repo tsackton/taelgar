@@ -19,7 +19,7 @@ POV: modern
 %% major castle in hobgoblin wars, since 1650s victory a town has grown up in the sheltered valley below the castle %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ravignac", "language": "unknown", "pronunciation": "RAH-veen-yak", "status": "documented"}
+- {name: Ravignac, language: Addermarian, pronunciation: RAH-veen-yak, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

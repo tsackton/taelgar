@@ -22,7 +22,7 @@ A small river town in the Duchy of Wisford along the [[Enst]], it is about 20 mi
 %% No information really made up, this is basically just a place because I needed a town past Fellburn %%
 
 %%^Metadata:names:v1%%
-- {"name": "Stavenford", "language": "unknown", "pronunciation": "Staven-ford", "status": "documented"}
+- {name: Stavenford, language: Sembaran, pronunciation: Staven-ford, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

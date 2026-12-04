@@ -19,7 +19,7 @@ POV: modern
 Redes is a small fishing village on the coast of [[Western Cymea]], just south of [[Lunacosta]]. 
 
 %%^Metadata:names:v1%%
-- {name: Redes, language: unknown, pronunciation: REH-des, status: documented}
+- {name: Redes, language: Cymean, pronunciation: REH-des, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -21,7 +21,7 @@ Lunacosta is a coastal market town in [[Western Cymea]], located at the mouth of
 The town is modest but active by local standards, with inns and markets that draw farmers, fishers, sailors, and visitors from the surrounding countryside.
 
 %%^Metadata:names:v1%%
-- {"name": "Lunacosta", "language": "unknown", "pronunciation": "LOO-nah-koh-stah", "status": "documented"}
+- {name: Lunacosta, language: Cymean, pronunciation: LOO-nah-koh-stah, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -27,7 +27,7 @@ There is a large dwarven community here, mostly [[Ferrystones]], who specialize 
 In DR 1720, the Temple to the Night Queen was destroyed on suspicion of harboring necromancies, in response to the [[Undead Attacks in Sembara]]. The temple was never rebuilt, and the small community in the old town ruins has dispersed to Aslain or moved south to [[Rinburg]].
 
 %%^Metadata:names:v1%%
-- {"name": "Aslain", "language": "unknown", "pronunciation": "Ahz-lane", "status": "documented"}
+- {name: Aslain, language: Sembaran, pronunciation: Ahz-lane, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

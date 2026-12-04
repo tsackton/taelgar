@@ -69,7 +69,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Asineau", "language": "unknown", "pronunciation": "Ah-zee-noh", "status": "documented"}
+- {name: Asineau, language: Sembaran, pronunciation: Ah-zee-noh, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

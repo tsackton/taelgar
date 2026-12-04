@@ -26,7 +26,7 @@ Its grain and cattle help supply nearby villages, including Clawyn. A dyer also 
 %% Trefor is trans %%
 
 %%^Metadata:names:v1%%
-- {"name":"Nefyn","language":"unknown","pronunciation":"NEV-yin","status":"documented"}
+- {name: Nefyn, language: Tyrwinghan, pronunciation: NEV-yin, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

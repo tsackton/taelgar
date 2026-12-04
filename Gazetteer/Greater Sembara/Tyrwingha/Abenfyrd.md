@@ -27,7 +27,7 @@ This festival does attract some people from other nearby villages, and the fair 
 There is a large temple to the Wanderer here, which occasionally receives pilgrims, miracle workers, and others seeking the Wanderer's blessing.
 
 %%^Metadata:names:v1%%
-- {"name": "Abenfyrd", "language": "unknown", "pronunciation": "AY-ben-veered", "status": "documented"}
+- {name: Abenfyrd, language: Tyrwinghan, pronunciation: AY-ben-veered, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

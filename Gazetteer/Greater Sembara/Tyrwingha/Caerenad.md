@@ -23,7 +23,7 @@ The earl of the Enad Circuit keeps a fortified seasonal residence here, where th
 The [[Enad]] runs below a low hill crowned by the earl’s residence; in clear nights the pool below the slope mirrors the moon.
 
 %%^Metadata:names:v1%%
-- {"name":"Caerenad","language":"unknown","pronunciation":"KAI-re-nad","status":"documented"}
+- {name: Caerenad, language: Tyrwinghan, pronunciation: KAI-re-nad, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

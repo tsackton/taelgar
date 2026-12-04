@@ -38,7 +38,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Valit", "language": "unknown", "pronunciation": "Val-le", "status": "documented"}
+- {name: Valit, language: Sembaran, pronunciation: Val-le, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

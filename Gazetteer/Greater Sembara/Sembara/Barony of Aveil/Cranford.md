@@ -24,7 +24,7 @@ The most prominent building is the large manor house with an elaborate garden, b
 %% Roleplaying vibe notes: small place, but bustling enough with travelers that it often feels like someone new is in town; tollhouse complex and the various officials and people of the tollhouse are important but not really made up; the kind of place that has markets every couple of days with some nearby merchants; has to be the kind of place someone might try to buy poison on the side, for example, but not so big that it wouldn't be noticed or that they'd get away it with %%
 
 %%^Metadata:names:v1%%
-- {"name":"Cranford","language":"unknown","pronunciation":"Cran-ford","status":"documented"}
+- {name: Cranford, language: Sembaran, pronunciation: Cran-ford, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

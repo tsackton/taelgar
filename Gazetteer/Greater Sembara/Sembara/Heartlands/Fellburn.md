@@ -21,7 +21,7 @@ POV: modern
 A populous and fortified town along the [[Enst]], it was historically the "second city" of the Enst, smaller than [[Rinburg]]. However, since the [[Third Hobgoblin War (Sembara)|hobgoblin wars]], Fellburn has grown substantially and has overtaken [[Rinburg]] to become the largest city along the Enst.
 
 %%^Metadata:names:v1%%
-- {"name":"Fellburn","language":"unknown","pronunciation":"Fell-burn","status":"documented"}
+- {name: Fellburn, language: Sembaran, pronunciation: Fell-burn, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

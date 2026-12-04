@@ -29,7 +29,7 @@ The city is known for strange goods from the north, including furs, hide, and mo
 %%SECRET[v2:99e5d098e09a5cad3acace696f23ea07]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Praznitsky","language":"unknown","pronunciation":"PRAZ-niht-skee","status":"documented"}
+- {name: Praznitsky, language: Urskan, pronunciation: PRAZ-niht-skee, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

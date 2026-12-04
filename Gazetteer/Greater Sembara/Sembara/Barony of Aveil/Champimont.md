@@ -39,7 +39,7 @@ _Distances:_
 * to [[Essenmer]], 15 miles
 
 %%^Metadata:names:v1%%
-- {"name": "Champimont", "language": "unknown", "pronunciation": "Sham-PEE-mohn", "status": "documented"}
+- {name: Champimont, language: Sembaran, pronunciation: Sham-PEE-mohn, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

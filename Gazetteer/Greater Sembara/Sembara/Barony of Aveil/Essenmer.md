@@ -32,7 +32,7 @@ _Distances:_
 * to [[Cleenseau]], 48 miles
 
 %%^Metadata:names:v1%%
-- {"name": "Essenmer", "language": "unknown", "pronunciation": "Essen-MER", "status": "documented"}
+- {name: Essenmer, language: Sembaran, pronunciation: Essen-MER, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

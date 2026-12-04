@@ -38,7 +38,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Ganboa","language":"unknown","pronunciation":"Gan-bo-a","status":"documented"}
+- {name: Ganboa, language: Lizardling, pronunciation: Gan-bo-a, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

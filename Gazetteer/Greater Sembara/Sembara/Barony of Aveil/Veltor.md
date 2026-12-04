@@ -23,7 +23,7 @@ Veltor is an ancient fortified village at the base of the [[Aveil Ridge]], sitti
 %% Need to incorporate notes from most recent game %%
 
 %%^Metadata:names:v1%%
-- {"name": "Veltor", "language": "unknown", "pronunciation": "Vel-tor", "status": "documented"}
+- {name: Veltor, language: Sembaran, pronunciation: Vel-tor, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
