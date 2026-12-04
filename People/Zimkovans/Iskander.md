@@ -25,7 +25,7 @@ In January of DR 1730, he helped the [[Chasm Explorers]] orchestrate an escape f
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Iskander, language: unknown, pronunciation: is-KAN-der, status: documented}
+- {name: Iskander, language: Old Zimkovan, pronunciation: is-KAN-der, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

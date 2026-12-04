@@ -33,7 +33,7 @@ In January of DR 1730, she joined those [[Into the Chasm - Episode 06|evacuated 
 
 
 %%^Metadata:names:v1%%
-- {name: Kalima, language: unknown, pronunciation: kah-LEE-mah, status: documented}
+- {name: Kalima, language: Old Zimkovan, pronunciation: kah-LEE-mah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

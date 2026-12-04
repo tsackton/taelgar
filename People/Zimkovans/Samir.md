@@ -27,7 +27,7 @@ During the [[Chasm Explorers]]' [[Into the Chasm - Episode 04|stay in Melusa in 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Samir, language: unknown, pronunciation: sah-MEER, status: documented}
+- {name: Samir, language: Old Zimkovan, pronunciation: sah-MEER, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

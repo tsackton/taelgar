@@ -51,9 +51,9 @@ Yeshara cannot be killed while Cairn Dor exists, but she can be subdued. If her 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Yeshara", "language": "unknown", "pronunciation": "yeh-SHAH-rah", "status": "documented"}
-- {"name": "Wolf-Queen", "role": "title", "language": "Common", "status": "documented"}
-- {"name": "Queen of Eternal Waking", "role": "title", "language": "Common", "status": "documented"}
+- {name: Yeshara, language: Old Northros, pronunciation: yeh-SHAH-rah, status: documented}
+- {name: Wolf-Queen, role: title, language: Common, status: documented}
+- {name: Queen of Eternal Waking, role: title, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

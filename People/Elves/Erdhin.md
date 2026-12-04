@@ -24,7 +24,7 @@ POV: 1740s
 Erdhin is an elf of [[Orenlas]], who serves as an ambassador and caretaker, guiding visitors to the city during their stay in [[Erelion]].
 
 %%^Metadata:names:v1%%
-- {"name": "Erdhin", "language": "unknown", "pronunciation": "erd-HEEN", "status": "documented"}
+- {name: Erdhin, language: Elvish, pronunciation: erd-HEEN, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

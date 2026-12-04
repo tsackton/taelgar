@@ -40,7 +40,7 @@ She spent some time in the guerilla caves in the [[Aveil Ridge]] helping [[Trist
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Remille Vauclaire", "language": "unknown", "pronunciation": "Ruh-mee Voh-klair", "status": "documented"}
+- {name: Remille Vauclaire, language: Addermarian, pronunciation: Ruh-mee Voh-klair, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

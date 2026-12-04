@@ -46,7 +46,7 @@ His story was retold by the [[Dunmar Fellowship]], after they recovered the Book
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Antonius Patrius", "language": "unknown", "pronunciation": "ahn-TOH-nee-oos PAH-tree-oos", "notes": "The Drankorian cultural context points to the Classical Latin analogue in [[Languages]]: pure ah/oh/ee/oo vowels, separate i-u vowels, and tentative antepenultimate stress in each four- or three-syllable form. No name-specific pronunciation or vowel quantities are recorded.", "status": "documented"}
+- {name: Antonius Patrius, language: Drankorian, pronunciation: ahn-TOH-nee-oos PAH-tree-oos, notes: "Keep the ah, oh, ee, and oo vowels pure. Pronounce the i and u separately in both names. Stress TOH in Antonius and PAH in Patrius.", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

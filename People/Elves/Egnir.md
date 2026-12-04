@@ -29,7 +29,7 @@ Egnir is a young elf from [[Orenlas]], venturing forth from the shelter of the e
 Egnir spends most of his time tending to the elven tree growing in the center of the courtyard on [[Vindristjarna]], and can often be found in the evenings under the stars singing softly in Elvish to the gardens.
 
 %%^Metadata:names:v1%%
-- {"name": "Égnir", "language": "unknown", "pronunciation": "AY-nyeer", "status": "documented", "notes": "Pronunciation recorded in [[Dunmar Fellowship Associates]] and [[Vindristjarna Bastion Rules]]."}
+- {name: Égnir, language: Elvish, pronunciation: AY-nyeer, status: documented, notes: "Pronunciation recorded in [[Dunmar Fellowship Associates]] and [[Vindristjarna Bastion Rules]]."}
 %%^End%%
 
 %%^povNotes:v1%%

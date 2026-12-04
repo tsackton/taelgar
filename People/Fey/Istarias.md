@@ -34,7 +34,7 @@ Istarias had no idea why Serenveil sent him, other than "a favor to someone" and
 %%
 
 %%^Metadata:names:v1%%
-- {name: Istarias, language: unknown, pronunciation: iss-TAH-ree-ahs, status: documented}
+- {name: Istarias, language: Sylvan, pronunciation: iss-TAH-ree-ahs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

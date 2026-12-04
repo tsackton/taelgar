@@ -46,7 +46,7 @@ She is a sun-browned woman with red hair, typically wearing her worn but careful
 %%
 
 %%^Metadata:names:v1%%
-- {name: Marguerite la Rousse, language: unknown, pronunciation: mar-guh-REET la ROUSE, status: documented}
+- {name: Marguerite la Rousse, language: Isinguese, pronunciation: mar-guh-REET la ROUSE, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

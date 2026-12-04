@@ -114,7 +114,7 @@ Once she sees Kenzo's staff, she will immediately know these are the people to t
 > *Arheste in an earlier time, before the [[First Plague|First Plague]].*
 
 %%^Metadata:names:v1%%
-- {name: "Arheste", language: "unknown", pronunciation: "AR-hes-teh", status: "documented"}
+- {name: Arheste, language: Elvish, pronunciation: AR-hes-teh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

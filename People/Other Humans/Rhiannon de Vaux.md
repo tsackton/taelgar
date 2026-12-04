@@ -19,7 +19,7 @@ POV: 1720s
 Rhiannon de Vaux is the Earl of High Tyrn in eastern [[Addermarch]], based at [[Marwick]]. She is well enough liked, but is sometimes seen as stern and cynical. 
 
 %%^Metadata:names:v1%%
-- {"name": "Rhiannon de Vaux", "language": "unknown", "pronunciation": "ree-AN-on de VOH", "status": "documented"}
+- {name: Rhiannon de Vaux, language: Addermarian, pronunciation: ree-AN-on de VOH, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

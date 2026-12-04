@@ -25,7 +25,7 @@ In January of DR 1730, she and Khaled sheltered the [[Chasm Explorers]] when [[K
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Nura, language: unknown, pronunciation: NOO-rah, status: documented}
+- {name: Nura, language: Old Zimkovan, pronunciation: NOO-rah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

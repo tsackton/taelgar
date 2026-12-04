@@ -32,7 +32,7 @@ Itxal is an elderly lizardfolk matriarch of the Aursen Marshes, protective of he
 %%SECRET[v2:609d4574a96c2fec85fc76377828c7b3]%%
 
 %%^Metadata:names:v1%%
-- {name: Itxal, language: unknown, pronunciation: EET-shahl, status: documented}
+- {name: Itxal, language: Lizardling, pronunciation: EET-shahl, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

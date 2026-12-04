@@ -43,7 +43,7 @@ He is a stout man typically wearing immaculate woolen clothes and carrying an ir
 %%
 
 %%^Metadata:names:v1%%
-- {name: Guilhem du Pont, role: primary, language: unknown, pronunciation: GHEE-yem duh PONT, status: documented}
+- {name: Guilhem du Pont, role: primary, language: Isinguese, pronunciation: GHEE-yem duh PONT, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

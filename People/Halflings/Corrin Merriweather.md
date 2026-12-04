@@ -31,7 +31,7 @@ Shortly before the [[Cleenseau - Session 28|trial of the Heroes of Cleenseau]], 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Corrin Merriweather, language: unknown, pronunciation: KOR-in MERR-ee-weh-ther, status: documented}
+- {name: Corrin Merriweather, language: Common, pronunciation: KOR-in MERR-ee-weh-ther, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

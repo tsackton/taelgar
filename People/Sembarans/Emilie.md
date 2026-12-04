@@ -35,7 +35,7 @@ Some roleplaying and color notes from the Cleenseau session she was an NPC to in
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Emilie","language":"unknown","pronunciation":"Ay-mee-lee","status":"documented"}
+- {name: Emilie, language: Addermarian, pronunciation: Ay-mee-lee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

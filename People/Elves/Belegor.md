@@ -44,7 +44,7 @@ Belegor is a tall, ageless [[Elves|elf]], with medium length copper hair, pale s
 %%SECRET[v2:a6b7a7ec80f7df010d6371eb539d9532]%%
 
 %%^Metadata:names:v1%%
-- {name: Belegor, language: unknown, pronunciation: beh-leh-GOR, status: documented}
+- {name: Belegor, language: Elvish, pronunciation: beh-leh-GOR, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

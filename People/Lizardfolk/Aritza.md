@@ -32,7 +32,7 @@ Aritza is a lizardfolk elder, representing the people of the marshes in [[Refoun
 %%SECRET[v2:455bf216ba876a11b3d2aad6b616e3a6]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Aritza", "language": "unknown", "pronunciation": "ah-REET-sah", "status": "documented"}
+- {name: Aritza, language: Lizardling, pronunciation: ah-REET-sah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

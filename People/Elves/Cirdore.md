@@ -24,7 +24,7 @@ POV: 1749
 A poet and historian, curious to speak with outsiders. Young, and not confident in his talents yet.
 
 %%^Metadata:names:v1%%
-- {name: "Cirdore", language: "unknown", pronunciation: "KEER-doh-reh", status: "documented"}
+- {name: Cirdore, language: Elvish, pronunciation: KEER-doh-reh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

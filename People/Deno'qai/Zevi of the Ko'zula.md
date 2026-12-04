@@ -27,7 +27,7 @@ Guide who brought [[Delwath]] to the Ko’zula village and later to meet [[Arist
 He is a younger boy, maybe 14 at most, learning the hunting trade.
 
 %%^Metadata:names:v1%%
-- {name: "Zevi", language: "unknown", pronunciation: "zeh-VEE", notes: "Proposed from the Hebrew side of the Deno'qai cultural guidance in [[Languages]]: short eh, voiced v, final ee, and final stress; the Arabic alternative does not supply an equally clear v reading. The name's language is not independently established.", status: "documented"}
+- {name: Zevi, language: Deno'qai, pronunciation: zeh-VEE, notes: Use a short eh and a voiced v. Stress the final ee., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

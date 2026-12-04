@@ -28,7 +28,7 @@ POV: modern
 An elf who was active during the [[History of the Drankorian Empire|Drankorian Era]]. Participated in attempts to decipher the [[Enchiridion of the Occulta Ludum]].
 
 %%^Metadata:names:v1%%
-- {name: "Elandrial", language: "unknown", pronunciation: "eh-LAN-dree-ahl", status: "documented"}
+- {name: Elandrial, language: Elvish, pronunciation: eh-LAN-dree-ahl, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

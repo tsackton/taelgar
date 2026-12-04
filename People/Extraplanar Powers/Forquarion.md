@@ -58,7 +58,7 @@ Sources:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Forquarion, language: unknown, pronunciation: for-KWAH-ree-on, status: documented}
+- {name: Forquarion, language: Sylvan, pronunciation: for-KWAH-ree-on, status: documented}
 - {name: Forquarion the Frostbinder, role: alias, language: unknown, status: documented}
 - {name: Malquin, role: alias, language: unknown, notes: Name used by the villagers of Melusa., status: documented}
 - {name: Malquin the Vaqar, role: alias, language: unknown, notes: Name used by the villagers of Melusa., status: documented}

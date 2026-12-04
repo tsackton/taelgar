@@ -21,7 +21,7 @@ In [[Into the Chasm - Episode 04|January 1730]], a soul identifying itself as Ta
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Taquin, language: unknown, pronunciation: tah-KEEN, status: documented}
+- {name: Taquin, language: Old Zimkovan, pronunciation: tah-KEEN, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

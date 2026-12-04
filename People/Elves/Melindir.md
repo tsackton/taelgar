@@ -29,7 +29,7 @@ POV: 1740s
 Melindir is the Ambassador to [[Tollen]] for the elven lands of [[Orenlas]].
 
 %%^Metadata:names:v1%%
-- {name: Melindir, language: unknown, pronunciation: meh-LIN-deer, status: documented}
+- {name: Melindir, language: Elvish, pronunciation: meh-LIN-deer, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

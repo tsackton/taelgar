@@ -29,7 +29,7 @@ Gave her [[Jade Piece of Rai's Hand]] to [[Kenzo]] after [[Dunmar Fellowship]] d
 %% Refactor: consider if this should be written to be less DuFr specific %%
 
 %%^Metadata:names:v1%%
-- {name: "Alayah", language: "unknown", pronunciation: "ah-LAH-yah", notes: "Proposed from the Arabic side of the Deno'qai cultural guidance in [[Languages]]: ah vowels, consonantal y, silent final h, and penultimate stress; Hebrew-style final stress is also possible. The name's language is not independently established.", status: "documented"}
+- {name: Alayah, language: Deno'qai, pronunciation: ah-LAH-yah, notes: Use an ah vowel in each syllable and pronounce the y as in yes. Stress the middle syllable and leave the final h silent., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

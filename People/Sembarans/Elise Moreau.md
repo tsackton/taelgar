@@ -34,7 +34,7 @@ Elise is intended to be young, ambitious, and brave, somewhat frightened by her 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Elise Moreau", "language": "unknown", "status": "documented", "pronunciation": "eh-LEEZ moh-ROH", "notes": "Pronunciation accepted by the user; originally proposed from the French side of the Sembaran naming context documented in [[Languages]]."}
+- {name: Elise Moreau, language: Sembaran, status: documented, pronunciation: eh-LEEZ moh-ROH, notes: Pronunciation accepted by the user.}
 %%^End%%
 
 %%^povNotes:v1%%

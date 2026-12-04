@@ -32,7 +32,7 @@ Shortly before the [[Cleenseau - Session 28|trial of the Heroes of Cleenseau]], 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Primrose Merriweather, language: unknown, pronunciation: PRIM-rohz MERR-ee-weh-ther, status: documented}
+- {name: Primrose Merriweather, language: Common, pronunciation: PRIM-rohz MERR-ee-weh-ther, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

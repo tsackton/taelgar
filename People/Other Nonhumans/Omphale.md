@@ -24,7 +24,7 @@ In early DR 1720, [[Armand]] sought Omphale’s help in understanding the [[The 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Omphale, language: unknown, pronunciation: om-FAH-leh, status: documented}
+- {name: Omphale, language: Centaur, pronunciation: om-FAH-leh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

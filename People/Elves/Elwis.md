@@ -34,7 +34,7 @@ She is spending her wandering years traveling around the [[Green Sea]], trying t
 %%SECRET[v2:a63ff858568a0f60bf518ddd21422fef]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Elwis", "language": "unknown", "pronunciation": "EL-wiss", "status": "documented"}
+- {name: Elwis, language: Elvish, pronunciation: EL-wiss, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ Arendel is a boisterous and friendly member of [[Lord Soven]]'s court. He is fri
 %%SECRET[v2:4a2652b348ad97ec5271717553df12cc]%%
 
 %%^Metadata:names:v1%%
-- {name: "Arendel", language: "unknown", pronunciation: "AARON-dell", status: "documented"}
+- {name: Arendel, language: Sylvan, pronunciation: AARON-dell, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

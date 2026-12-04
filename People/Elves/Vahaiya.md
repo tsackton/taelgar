@@ -52,7 +52,7 @@ A well-connected collector of elven painting, of the 36th ka. They survived the 
 > *Vahaiya*
 
 %%^Metadata:names:v1%%
-- {name: Vahaiya, language: unknown, pronunciation: va-HAI-ya, status: documented}
+- {name: Vahaiya, language: Elvish, pronunciation: va-HAI-ya, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

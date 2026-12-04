@@ -38,7 +38,7 @@ When she was 24, in DR 1743, an evil crept out of the [[Forest of Nightmares]]: 
 She spent the next several years among the [[Vargaldi]], learning their language and customs, until joining the [[Dunmar Fellowship]].
 
 %%^Metadata:names:v1%%
-- {name: Jotha, language: unknown, pronunciation: yo-TAH, status: documented}
+- {name: Jotha, language: Deno'qai, pronunciation: yo-TAH, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

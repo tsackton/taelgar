@@ -22,7 +22,7 @@ POV: 1740s
 Aenaphos is a barge master sailing the [[Ampelion River]] in [[Emberwine]]. He is a tall man, with rust-colored skin, and pale golden hair tied back in a ponytail, with an elegant sense of style, typically dressing in silver clothes with red buttons.
 
 %%^Metadata:names:v1%%
-- {"name": "Aenaphos", "language": "unknown", "pronunciation": "AYN-ah-fohs", "status": "documented"}
+- {name: Aenaphos, language: Sylvan, pronunciation: AYN-ah-fohs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

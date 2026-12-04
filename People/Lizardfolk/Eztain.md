@@ -32,7 +32,7 @@ Eztain is a lizardfolk warrior, who serves as the representative of various liza
 %%SECRET[v2:25f4fa50464adb6fdb98109083549054]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Eztain", "language": "unknown", "pronunciation": "EHZ-tine", "status": "documented"}
+- {name: Eztain, language: Lizardling, pronunciation: EHZ-tine, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -34,7 +34,7 @@ She is a very tall, dark skinned woman, with bright red facial tattoos in place 
 %%SECRET[v2:61efdc992a5594e97fad1d2965ed91ae]%%
 
 %%^Metadata:names:v1%%
-- {name: Skalme, language: unknown, pronunciation: SKAHL-me, status: documented}
+- {name: Skalme, language: Skaegish, pronunciation: SKAHL-me, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -53,7 +53,7 @@ She is kindly and patient, of the 37th ka, spending her first leya trying to tru
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ealwen", "language": "unknown", "pronunciation": "AY-ahl-wen", "status": "documented"}
+- {name: Ealwen, language: Elvish, pronunciation: AY-ahl-wen, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

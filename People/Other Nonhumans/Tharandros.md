@@ -40,7 +40,7 @@ Tharandros stayed in Karawa for a time, but left to travel north with his herd i
 %%SECRET[v2:fb9c733c9729e8452a3014ffc0cb27d3]%%
 
 %%^Metadata:names:v1%%
-- {name: Tharandros, language: unknown, pronunciation: tha-RAN-dros, status: documented}
+- {name: Tharandros, language: Centaur, pronunciation: tha-RAN-dros, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

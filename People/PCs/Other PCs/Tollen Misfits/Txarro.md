@@ -39,7 +39,7 @@ The experience shook him. In gratitude, he promised to help these travelers howe
 This was not a popular decision with his village: the elders and his ancestors did not think it right for him to devote his talents to these strangers and not his own people. His parting was difficult, and some harsh words were said that he sometimes regrets. But for now, he continues, searching for something to give his life direction and purpose.
 
 %%^Metadata:names:v1%%
-- {"name": "Txarro", "language": "unknown", "pronunciation": "CHAH-roh", "status": "documented"}
+- {name: Txarro, language: Lizardling, pronunciation: CHAH-roh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -30,7 +30,7 @@ Ameline is a widow whose sons have left home. Her older son, Richard, was part o
 She is sharp and dedicated to her people, but the wider crisis of DR 1720 seems to overmatch her.
 
 %%^Metadata:names:v1%%
-- {"name":"Ameline Evynwood","language":"unknown","pronunciation":"Am-leen Evan-wood","status":"documented"}
+- {name: Ameline Evynwood, language: Sembaran, pronunciation: Am-leen Evan-wood, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

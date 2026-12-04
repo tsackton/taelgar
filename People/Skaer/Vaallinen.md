@@ -29,7 +29,7 @@ POV: 1740s
 Vaallinen (va-lin-en), a Skaer man with the traditional blue facial tattoos of Skaer priests, is the hakeasa (speaker to the gods) for [[Pyhlla]]. Born and raised in the region, he is locally known for his connection to the divine. 
 
 %%^Metadata:names:v1%%
-- {name: Vaallinen, language: unknown, pronunciation: "va-lin-en", status: documented}
+- {name: Vaallinen, language: Skaegish, pronunciation: va-lin-en, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

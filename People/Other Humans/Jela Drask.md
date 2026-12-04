@@ -23,7 +23,7 @@ POV: 1740s
 Jela is a wizard and member of the [[Rodnya Nivik]], based in [[Zvervinka]].
 
 %%^Metadata:names:v1%%
-- {"name": "Jela Drask", "language": "unknown", "pronunciation": "YEH-lah DRask", "status": "documented"}
+- {name: Jela Drask, language: Urskan, pronunciation: YEH-lah DRask, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

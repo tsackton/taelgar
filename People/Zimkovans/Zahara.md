@@ -28,7 +28,7 @@ When the [[Chasm Explorers]] [[Into the Chasm - Episode 06|returned to Melusa]],
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Zahara, language: unknown, pronunciation: zah-HAH-rah, status: documented}
+- {name: Zahara, language: Old Zimkovan, pronunciation: zah-HAH-rah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

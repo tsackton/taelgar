@@ -26,7 +26,7 @@ POV: 1740s
 Reliah, the twin sister of [[Samar]], is an orphaned girl who lives in the Drowned Flats in [[Hamri]]. [[Wazir]] feeds her and her sister once a week, and in turn they keep an ear to the ground for him.
 
 %%^Metadata:names:v1%%
-- {name: Reliah, language: unknown, pronunciation: reh-LEE-ah, status: documented}
+- {name: Reliah, language: Mawaran, pronunciation: reh-LEE-ah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
