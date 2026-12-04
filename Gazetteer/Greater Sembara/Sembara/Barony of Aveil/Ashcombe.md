@@ -29,7 +29,7 @@ The small village of Ashcombe is up in the Maudor Hills and is the heart of fey 
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world}
+  - {map: world, locator: {x: 6151, y: 5562}, symbol: auto, label: true}
 %%^End%%
 
 %%^povNotes:v1%%

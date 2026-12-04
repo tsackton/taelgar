@@ -43,7 +43,7 @@ heading: false
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "141.154"}
+  - {map: world, locator: {x: 6117, y: 5639}, symbol: auto, label: true}
 %%^End%%
 %% Map review. 141.154. I used the village labeled “Valit” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 
