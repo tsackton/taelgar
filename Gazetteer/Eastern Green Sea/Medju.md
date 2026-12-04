@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Medju
@@ -26,7 +26,7 @@ The great spice city in the south, the terminus of trade routes from strange lan
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "178.260"}
+  - {map: world, locator: {x: 10383, y: 7082}, symbol: auto, label: true, importance: regional}
 %%^End%%
 %% Map review. 178.260. The settlement symbol beside “Medju” on the labeled Taelgar V3 world map gives this square. %%
 
@@ -47,7 +47,7 @@ Temporal coverage: broadly modern description of the spice city and its trade ro
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The settlement map entry has no position. Supply the world-map `locator` in `Metadata:map:v1`; no supported hex was found in the reviewed material.
+- [x] **Warning — metadata.map_location_missing:** The settlement map entry has no position. Supply the world-map `locator` in `Metadata:map:v1`; no supported hex was found in the reviewed material.
 - [ ] **Warning — metadata.names_unresolved_status:** The primary name has no recorded pronunciation or established source language. Review `MEJ-oo`: this cautious spelling reading uses e as in bed, dj as j in judge, final u as oo, and tentative first-syllable stress. Accept it by copying `pronunciation: MEJ-oo` to frontmatter and changing the name entry to `status: documented`, or revise the persistent proposal.
 
 ### DM evidence

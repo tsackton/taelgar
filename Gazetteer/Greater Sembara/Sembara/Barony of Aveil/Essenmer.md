@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai, status/check/errors, status/check/mike]
+tags: [place, status/check/errors, status/check/mike]
 typeOf: settlement
 typeOfAlias: village
 population: 540
@@ -37,26 +37,9 @@ _Distances:_
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "140.155"}
+  - {map: world, locator: {x: 6182, y: 5595}, symbol: auto, label: true}
 %%^End%%
-%% Map review. 140.155. I used the labeled village symbol on the Barony of Aveil map, aligning Cleenseau and Rinburg with their world-map symbols. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern village location and travel role; no narrower changing state is described.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Recorded supported primary-name metadata without changing accepted frontmatter pronunciation; normalized frontmatter formatting.
-- Recorded the article viewpoint and concise temporal coverage in persistent metadata.
-- Added the required typed settlement map entry, leaving its unsupported locator blank for human completion.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map entry has `map: world` and a blank `locator`; no supported world-map coordinate was established by this review. Supply the verified locator in `Metadata:map:v1`, retaining the existing entry rather than adding a second one.
 %%^End%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: village
 population: 174
@@ -23,9 +23,8 @@ Windlea is a village on headwaters of the [[Leandre]], where it flows out of the
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "138.153"}
+  - {map: world, locator: {x: 6109, y: 5517}, symbol: auto, label: true}
 %%^End%%
-%% Map review. 138.153. I used the unnamed village where the Leandre emerges from Cleenseau Wood on the Barony of Aveil map, matching the article’s description. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern village geography and the nearby ancient temple; no narrower state or dated change is established.
@@ -47,5 +46,5 @@ Temporal coverage: broadly modern village geography and the nearby ancient templ
 ### Open findings
 
 - [ ] **Warning — metadata.names_unresolved_status:** The persistent primary entry proposes `WIND-lee`. The English analogue for Sembaran in [[Languages]] supports wind as the ordinary short-i noun and lea as lee, with first-syllable stress. A WINE-dlee reading would require a different intended sense of wind, which is not established; retain this as a proposal. This is an analogue-informed proposal, not established in-world phonology. Accept or revise it; if accepted, copy the complete pronunciation to frontmatter and set the entry to `status: documented`.
-- [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` block has a blank `locator`. No supported position was found in the reviewed sources. Supply the settlement’s world-map locator in `locations: [{map: world, locator: <verified locator>}]`; do not infer a coordinate from prose distances.
+- [x] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` block has a blank `locator`. No supported position was found in the reviewed sources. Supply the settlement’s world-map locator in `locations: [{map: world, locator: <verified locator>}]`; do not infer a coordinate from prose distances.
 %%^End%%
