@@ -29,7 +29,7 @@ The most prominent building is the large manor house with an elaborate garden, b
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world}
+  - {map: world, locator: {x: 6162, y: 5504}, symbol: auto, label: true, importance: detail}
 %%^End%%
 
 %%^povNotes:v1%%

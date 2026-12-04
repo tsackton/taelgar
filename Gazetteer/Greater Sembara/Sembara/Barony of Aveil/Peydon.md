@@ -23,7 +23,7 @@ In early DR 1720, Peydon came under the control of the hag from [[Duskmire]] cal
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "139.154"}
+  - {map: world, locator: {x: 6193, y: 5554}, symbol: auto, label: true}
 %%^End%%
 
 %%^Metadata:names:v1%%

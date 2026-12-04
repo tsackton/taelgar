@@ -51,7 +51,7 @@ her daughter and daughter-in-law are missing (Amelie and Anna)
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world}
+  - {map: world, locator: {x: 6184, y: 5568}, symbol: auto, label: true, importance: detail}
 %%^End%%
 
 %%^povNotes:v1%%
