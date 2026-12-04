@@ -77,7 +77,7 @@ The wards of Rinburg are:
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6209, y: 5568}, symbol: auto, label: true, importance: continent}
+  - {map: world, locator: {x: 6209, y: 5568}, symbol: auto, label: true, importance: regional}
 %%^End%%
 %% Map review. 140.156. The settlement symbol beside “Rinburg” on the labeled Taelgar V3 world map gives this square. %%
 

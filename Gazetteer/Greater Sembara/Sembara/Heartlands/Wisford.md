@@ -26,7 +26,7 @@ The largest city in the [[Duchy of Wisford]] and the traditional seat of the Duk
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6486, y: 5333}, symbol: auto, label: true, importance: continent}
+  - {map: world, locator: {x: 6486, y: 5333}, symbol: auto, label: true, importance: regional}
 %%^End%%
 %% Map review. 134.163. The settlement symbol beside “Wisford” on the labeled Taelgar V3 world map gives this square. %%
 

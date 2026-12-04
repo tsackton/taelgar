@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata, status/check/ai]
+tags: [place]
 typeOf: settlement
 typeOfAlias: city
 ancestry: Dunmari
@@ -27,9 +27,8 @@ A Dunmari city in the foothills of the [[Yuvanti Mountains]], a center of trade 
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "181.132"}
+  - {map: world, locator: {x: 5256, y: 7192}, symbol: auto, label: true, importance: realm}
 %%^End%%
-%% Map review. 181.132. Photoshop hex 15.09.F.12 centers on 180.132. The settlement symbol beside “Askandi” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern description of Askandi's location and role in trade with Nardith; no founding date is established in the article.

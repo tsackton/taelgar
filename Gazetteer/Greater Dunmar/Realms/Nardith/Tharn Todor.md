@@ -2,11 +2,10 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 ancestry: dwarven
-campaignInfo: []
 name: Tharn Todor
 whereabouts: Nardith
 dm_owner: tim
@@ -35,9 +34,8 @@ Home of [[Riswynn]]
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "182.126"}
+  - {map: world, locator: {x: 5037, y: 7278}, symbol: auto, label: true, importance: continent}
 %%^End%%
-%% Map review. 182.126. The settlement symbol beside “Tharn Todor” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a broadly modern description of Tharn Todor as Nardith's first city and capital; the article does not yet describe its founding history or later developments.
@@ -63,7 +61,7 @@ Temporal coverage: a broadly modern description of Tharn Todor as Nardith's firs
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed `THARN TOH-dor` in Metadata:names:v1. The [[Languages]] Tolkien Dwarvish analogue is the strongest available cultural guidance for this dwarven city: the proposal articulates r and retains clear o vowels, including the last syllable. The th as in thin, broad ah, and stress on the first syllable of Todor are tentative adaptations rather than adopted phonological rules. No name-specific pronunciation or unambiguous source-language statement was found, so language remains unknown. If accepted, set frontmatter `pronunciation: THARN TOH-dor` and the entry's `status: documented`; otherwise revise the persistent proposal.
 
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map entry now has `map: world`, but its locator is unknown. Supply the verified world hex in the existing entry, for example `{map: world, locator: "<verified hex>"}`; do not infer it from Nardith's regional location.
+- [x] **Warning — metadata.map_location_missing:** The required settlement map entry now has `map: world`, but its locator is unknown. Supply the verified world hex in the existing entry, for example `{map: world, locator: "<verified hex>"}`; do not infer it from Nardith's regional location.
 
 - [ ] **Warning — coverage.established_fact_missing:** The one-sentence capital description omits defining geography and foundation already established in [[Nardith]], [[Chalice of the Runepriest]], and Travok's account in [[Session 46 (DuFr)]]. Nardith calls it the kingdom's largest, sprawling underground city, home to most Nardikhun, with the Long Road leading northwest toward smaller settlements. The Chalice account and Session 46 place its construction at the chamber where refugees from Ardith found the Chalice after the Great War. Add two short paragraphs, preserving the founding account's attribution and avoiding the conflicting artifact-custody dates elsewhere: “Tharn Todor is the first city and capital of [[Nardith]], a vast, sprawling underground city in the [[Yuvanti Mountains]] and home to most of the Nardikhun. The dwarven Long Road leads northwest from the city toward the kingdom's smaller settlements in the direction of [[Darba]].” Then: “According to the founding tradition recounted by [[Travok Redpeak]], dwarven refugees fleeing [[Ardith]] after the [[Great War]] found the [[Chalice of the Runepriest]] flowing with salt water in a prepared chamber beneath the Yuvanti Mountains. Tharn Todor was built at that site.” A source pointer to [[Session 46 (DuFr)]] should accompany the second paragraph. These additions require human adoption; no article prose was changed automatically.
 

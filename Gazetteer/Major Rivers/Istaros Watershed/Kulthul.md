@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lin]
 typeOf: waterway
 typeOfAlias: river
 name: Kulthul
@@ -26,10 +26,11 @@ A meandering river that flows from the southeastern [[Sentinel Range|Sentinels]]
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Sentinel Range", locator: "164.149"}
-      - {role: outlet, feature: "Istaros", locator: "180.168"}
+      - {role: source, feature: "Sentinel Range", locator: {x: 5927, y: 6535}}
+      - {role: outlet, feature: "Istaros", locator: {x: 6712, y: 7165}}
+    label: {at: {x: 6344, y: 6900}, angle: 42}
+    importance: regional
 %%^End%%
-%% Map review. Source 164.149. I traced the western river that joins the Istaros at Uzgukhar back to its drawn mountain headwater on the Upper Istaros map. Outlet 180.168. I used the western tributary’s confluence with the Istaros beside the Uzgukhar settlement symbol on the Upper Istaros map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography; no narrower temporal reading position is required.

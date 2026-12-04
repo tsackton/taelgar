@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint, status/check/mike]
 typeOf: settlement
 typeOfAlias: lizardfolk settlement
 name: Getxo
@@ -14,6 +14,8 @@ POV: modern
 > [!taelgar-header]
 > (lizardfolk settlement, in Lake Rin)
 
+%% @Mike: confirm position %%
+
 Getxo is a small lizardfolk settlement on the reedy, marshy southwestern shore of [[Lake Rin]].
 
 %%^Metadata:names:v1%%
@@ -22,9 +24,9 @@ Getxo is a small lizardfolk settlement on the reedy, marshy southwestern shore o
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "140.155"}
+  - {map: world, locator: {x: 6198, y: 5598}, symbol: auto, label: true}
 %%^End%%
-%% Map review. 140.155. I estimated the offset from Rinburg to the symbol for Getxo on the Rinburg local map, using Lake Rin’s approximate three-mile width for scale. %%
+
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern description of the subject in the current campaign era; the article does not require a narrower temporal reading position.

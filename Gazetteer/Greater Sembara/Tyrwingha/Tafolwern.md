@@ -31,7 +31,7 @@ The city draws traders and traveling performers from across Tyrwingha and beyond
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6933, y: 5511}, symbol: auto, label: true, importance: continent}
+  - {map: world, locator: {x: 6933, y: 5511}, symbol: auto, label: true, importance: regional}
 %%^End%%
 %% Map review. 138.174. Photoshop hex 12.12.B15 centers on 139.174. The Sembara Detail Photoshop map identifies the coastal symbol east of Eskbridge as the Tyrwinghan capital. I used the corresponding world-map symbol for Tafolwern. %%
 

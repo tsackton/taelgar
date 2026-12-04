@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 ancestry: Dunmari
@@ -31,9 +31,8 @@ not sure, but definitely a big religious/ceremonial aspect and big royal adminis
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "193.119"}
+  - {map: world, locator: {x: 4768, y: 7721}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 193.119. Photoshop hex 17.08.G.01 centers on 193.120. The settlement symbol beside “Nayahar” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a pre-partition DR 1740s description of Nayahar as the Nayan administrative center and home of the Samraat court; the account does not describe the DR 1749 division of Dunmar.

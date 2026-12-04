@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/ai]
 typeOf: realm
 typeOfAlias: barony
 name: Barony of Aveil
@@ -35,7 +35,13 @@ Most of the settlement in the barony is along the eastern valleys and banks of t
 
 ## Map
 
-![[Aveil.jpg|800]]
+```taelgar-map
+version: 2
+id: barony-of-aveil
+source: assets/maps/barony-of-aveil.map.json
+grid:
+  visible: true
+```
 
 In general, despite its relatively ancient roots, [[Barony of Aveil|Aveil]] is a poor barony largely dominated by the powerful [[Duchy of Wisford]] to its west, save for the [[Cleenseau Region]], which tends to see itself as more independent and if anything, more aligned with the powerful [[Army of the West]]. [[Rinburg]], at the head of the navigation of the [[Enst]] is a wealthy and bustling market town, but as a free city, contributes little to the barony itself. Even the better farmland in the eastern [[Auberonne]] valley is not as rich as the heartlands of Sembara, and much of the land was pillaged by hobgoblins during the [[Third Hobgoblin War (Sembara)|hobgoblin wars]]. [[Veltor]] never fell, and the [[Aveil Ridge]], with its many caves, was a redoubt for Sembaran troops resisting the hobgoblins. There are several rich tin mines in the [[Aveil Ridge]], but they are controlled by the [[Duchy of Wisford]] and contribute little to the wealth of the barony.
 

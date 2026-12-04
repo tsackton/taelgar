@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "image": "barony-of-aveil.png",
+  "registrationPoints": [
+    {
+      "name": "Cleenseau Bridge",
+      "image": [
+        41,
+        1943
+      ],
+      "world": [
+        6114,
+        5650
+      ]
+    },
+    {
+      "name": "Auberonne headwater on Aveil Ridge",
+      "image": [
+        568,
+        97
+      ],
+      "world": [
+        6132,
+        5461
+      ]
+    }
+  ]
+}

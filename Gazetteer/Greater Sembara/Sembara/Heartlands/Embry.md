@@ -26,7 +26,7 @@ For all its size and power, Embry remains a rural-facing and pastoral city. Temp
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6560, y: 5198}, symbol: auto, label: true, importance: continent}
+  - {map: world, locator: {x: 6560, y: 5198}, symbol: auto, label: true, importance: regional}
 %%^End%%
 %% Map review. 130.164. The settlement symbol beside “Embry” on the labeled Taelgar V3 world map gives this square. %%
 

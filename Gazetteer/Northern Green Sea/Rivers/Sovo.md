@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Sovo
@@ -24,10 +24,10 @@ POV: modern
 locations:
   - map: world
     endpoints:
-      - {role: source}
-      - {role: outlet, feature: "Marinsk", locator: "117.243"}
+      - {role: source, locator: {x: 9600, y: 4504}}
+      - {role: outlet, feature: "Marinsk", locator: {x: 9720, y: 4657}}
+    label: {at: {x: 9648, y: 4569}, angle: 43}
 %%^End%%
-%% Map review. Outlet 117.243. I followed the river through the labeled port of Marinsk to the coast on the world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography, currently recorded only in an authored comment; no narrower temporal boundary is established.
@@ -49,7 +49,7 @@ Temporal coverage: broadly modern river geography, currently recorded only in an
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** Supply the source and outlet `locator` values in `Metadata:map:v1` from an established map reference. The typed entries are present, but no exact world hexes were established; retain the descriptive features and do not infer coordinates.
+- [x] **Warning — metadata.map_location_missing:** Supply the source and outlet `locator` values in `Metadata:map:v1` from an established map reference. The typed entries are present, but no exact world hexes were established; retain the descriptive features and do not infer coordinates.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. This may represent remembered information or another off-vault source; confirm the attestation or supply its source. The linter preserved the human value.
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace proposed **SOH-vuh** for Sovo. The regional Urksan/Russian analogue in [[Languages]] suggests hard `s` and `v`, `oh` in the stressed first syllable, and a reduced final unstressed `o` as `uh`; the stress and name language are unconfirmed. If accepted, copy `pronunciation: SOH-vuh` into frontmatter and mark the name entry `documented`, or supply the intended reading.
 - [ ] **Warning — coverage.established_fact_missing:** The only authored geography is hidden in the comment “the river that flows into the Green Sea near the 2nd easternmost trade city.” [[Marinsk]] and [[Philosopher's Information Concerning Ursk]] identify that city and establish the river through it. Add the minimal visible definition: “The Sovo is a river in [[Ursk]] that flows through [[Marinsk]] into the [[Green Sea]].” Then reconcile the provisional locator comment; do not invent headwaters or a longer course.

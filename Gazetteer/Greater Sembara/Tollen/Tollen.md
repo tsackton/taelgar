@@ -189,7 +189,7 @@ An open question is exactly to what extent Tollen controls its hinterlands. It m
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6891, y: 4810}, symbol: auto, label: true, importance: world}
+  - {map: world, locator: {x: 6891, y: 4810}, symbol: auto, label: true, importance: continent}
 %%^End%%
 %% Map review. 121.173. The settlement symbol beside “Tollen” on the labeled Taelgar V3 world map gives this square. %%
 

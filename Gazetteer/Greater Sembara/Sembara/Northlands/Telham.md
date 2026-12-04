@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 campaignInfo: null
@@ -26,9 +26,8 @@ A large coastal trading city and the most important maritime city in Sembara.
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6838, y: 5020}, symbol: auto, label: true, importance: continent}
+  - {map: world, locator: {x: 6838, y: 5020}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 126.171. The Sembara regions map shows one large coastal settlement in the Duchy of Telham at the Teft estuary. I took that symbol to be Telham. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern coastal-city description, with no narrower date established.

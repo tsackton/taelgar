@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Gowerbourne
@@ -26,7 +26,6 @@ A large market town on the [[Wistel]], known as a center of the [[Duchy of Cheim
 locations:
   - {map: world, locator: {x: 6334, y: 5340}, symbol: auto, label: true, importance: realm}
 %%^End%%
-%% Map review. 134.159. I used the red town symbol beside “Gowerbourne” on the south bank of the Wistel on the registered Sembara regions map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river-town and wool-trade description; [[El's Story]] supplies selected earlier trading context rather than a continuous history.

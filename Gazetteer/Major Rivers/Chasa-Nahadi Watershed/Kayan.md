@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Kayan
@@ -28,10 +28,11 @@ A tributary of the [[Chasa]] that flows north through the [[Elderwood]], joining
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Elderwood"}
-      - {role: outlet, feature: "Chasa", locator: "143.114"}
+      - {role: source, feature: "Elderwood", locator: {x: 4780, y: 5882}}
+      - {role: outlet, feature: "Chasa", locator: {x: 4540, y: 5697}}
+    label: {at: {x: 4717, y: 5785}, angle: 46}
+    importance: realm
 %%^End%%
-%% Map review. Outlet 143.114. I followed the labeled Kayan to the Chasa junction immediately east of Arendum’s symbol on the world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geography; no narrower speaking position is required by the visible account.

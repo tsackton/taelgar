@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Nayan
@@ -24,10 +24,12 @@ The northernmost of the three great rivers of the [[Nayan Floodplains]].
 locations:
   - map: world
     endpoints:
-      - {role: source}
-      - {role: outlet, locator: "198.116"}
+      - {role: source,  feature: Yuvanti Mountains, locator: {x: 5018, y: 7386}}
+      - {role: outlet, feature: Nevos Sea, locator: {x: 4609, y: 7890}}
+    label: {at: {x: 4724, y: 7774}, angle: -40}
+    importance: regional
 %%^End%%
-%% Map review. Outlet 198.116. I followed the northernmost of the three floodplain rivers from the labeled town of Nayahar to the Nevos Sea. %%
+
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geographic identification of the river within the Nayan Floodplains.

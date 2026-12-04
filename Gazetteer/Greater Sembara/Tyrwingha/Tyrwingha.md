@@ -71,6 +71,13 @@ heading: false
 Temporal coverage: broadly modern description of the subject in the current campaign era; the article does not require a narrower temporal reading position.
 %%^End%%
 
+%%^Metadata:map:v2%%
+locations:
+  - map: world
+    importance: continent
+    label: {at: {x: 6868, y: 5539}}
+%%^End%%
+
 %%^Lint%%
 ## Taelgar note lint
 
