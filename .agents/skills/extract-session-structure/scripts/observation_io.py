@@ -122,7 +122,7 @@ def observation_cli(key, version, validate, description):
         scene_map.check_inputs(bundle)
         raw = path.read_bytes() if path.exists() else None
         previous = json.loads(raw) if raw is not None else {}
-        fingerprint = scene_map.draft.sha(raw) if raw is not None else None
+        fingerprint = scene_map.sha(raw) if raw is not None else None
         if args.prepare:
             document = previous or dict(schemaVersion=version, provenance=provenance(bundle), observations=[])
             working = dict(previousSha256=fingerprint, document=document)

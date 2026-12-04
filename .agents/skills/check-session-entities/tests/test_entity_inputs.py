@@ -110,9 +110,9 @@ class EntityInputTests(unittest.TestCase):
         self.assertEqual(changed['document']['entities'][0]['importance'], 'cameo')
 
     def test_entity_confirmation_handles_outdated_yaml_source_sha_without_relaxing_other_readers(self):
-        data = api.scenes.draft.yaml.safe_load(self.f.f.fixture.yaml.read_bytes())
+        data = api.scenes.polished_source.yaml.safe_load(self.f.f.fixture.yaml.read_bytes())
         data['transcriptProcessing']['artifacts']['polishedMarkdown']['sha256'] = 'outdated-sha'
-        self.f.f.fixture.yaml.write_bytes(api.scenes.draft.yaml.safe_dump(data).encode('utf8'))
+        self.f.f.fixture.yaml.write_bytes(api.scenes.polished_source.yaml.safe_dump(data).encode('utf8'))
         self.change_transcript()
         challenge = self.call()
         confirmed = self.call('confirmSourceChanges', token=challenge['token'])

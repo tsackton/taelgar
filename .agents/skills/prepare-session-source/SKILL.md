@@ -1,6 +1,6 @@
 ---
 name: prepare-session-source
-description: Create a prepared Taelgar session bundle from an existing transcript, with verified source configuration, metadata, and speaker mappings. Sole owner of new bundle creation. Stops at a ready bundle; transcript processing and session-note preparation are separate requests.
+description: Create a prepared Taelgar session bundle from a transcript, authored narrative, or raw session notes. Verify source configuration, metadata, and applicable speaker mappings. Sole owner of new bundle creation. Stops at a ready bundle; transcript processing and session-note preparation are separate requests.
 ---
 
 # Prepare Session Source
@@ -8,21 +8,21 @@ description: Create a prepared Taelgar session bundle from an existing transcrip
 ## Overview
 
 Prepare the maintained step-0 session bundle for the Taelgar session pipeline.
-This skill owns bundle creation and stops at a prepared bundle. Its job is to create or update the source prep YAML and speaker mapping JSON, show them to the user for verification, and then run `python .agents/skills/prepare-session-source/scripts/prepare_source.py` only after explicit approval. Preparing a batch does not authorize transcript processing or session-note preparation. It is an independent workflow, not a stage owned by session-note-prep.
+This skill owns bundle creation and stops at a prepared bundle. Its job is to create or update the source prep YAML and any applicable speaker mapping JSON, show them to the user for verification, and then run `python .agents/skills/prepare-session-source/scripts/prepare_source.py` only after explicit approval. Preparing a batch does not authorize transcript processing or session-note preparation. It is an independent workflow, not a stage owned by session-note-prep.
 
 ## Required Context
 
 Start by gathering or inferring:
 
-- recording or transcript path, usually under `/Users/tim/Documents/RPGs/sessions/recordings/`
+- primary written source path, or the recording/transcript path, usually under `/Users/tim/Documents/RPGs/sessions/recordings/`
 - campaign ID from `_sessions/campaign-registry.json`
 - campaign bundle directory from its index note
 - session number and real-world date
 - in-world `drStart`, `drEnd`, `drStartTime`, and `drEndTime`
-
-Preserve unspecified in-world dates as blank/null. In particular, do not default a missing `drEnd` to `drStart` or require the user to settle it here when the transcript can establish it later. Full-session annotation reviews the chronology and proposes a supported end date. Never change an existing `drStart` or `drEnd` without approval of the proposed value.
 - participant roster path
-- speaker mapping strategy: existing mapping JSON, new mapping JSON, or `--interactive-speakers`
+- for transcripts, speaker mapping strategy: existing mapping JSON, new mapping JSON, or `--interactive-speakers`
+
+Preserve unspecified in-world dates as blank/null. In particular, do not default a missing `drEnd` to `drStart` or require the user to settle it here when the transcript can establish it later. Later chronology review can propose a supported end date. Never change an existing `drStart` or `drEnd` without approval of the proposed value.
 
 If the user gives only a recording directory, inspect it read-only to find the likely transcript source.
 Prefer `*.transcript.vtt` as `sourcePath` when present.
@@ -53,9 +53,13 @@ Use the latest prior session as the model for:
 - a possible `drStart` anchor when the session continues directly; leave an unknown `drEnd` blank
 
 Do not invent dates, session numbers, player identities, or in-world dates.
-Ask the user to confirm required identity or source information that cannot be inferred from the new recording path, filename, existing configs, or prior bundle manifests. In-world dates may remain unknown for the post-annotation chronology review.
+Ask the user to confirm required identity or source information that cannot be inferred from the new recording path, filename, existing configs, or prior bundle manifests. In-world dates may remain unknown for the later chronology review.
 
 Use three digits for the whole number in the folder name (more when needed). Quote point session numbers in the YAML, for example `sessionNumber: '12.10'`. Preserve the suffix verbatim: `cleenseau-012.1` and `cleenseau-012.10` identify distinct sessions.
+
+## Written sources
+
+For a written account or played email use `sourceType: narrative`. Use `raw_notes` for rough or mixed session notes. Select the primary source for `sourcePath` and register any supplements in `supplementalSources`. Reuse the campaign participant roster. For authored email turns use paragraph units where appropriate. Review the prep YAML and run the same preparation command with only `--config`. Speaker mappings, recording paths, and transcript statistics apply only to recordings. [Generate legacy recap](../generate-legacy-recap/SKILL.md) can use the resulting written bundle.
 
 ## Draft Files
 
@@ -117,7 +121,7 @@ Confirm any unmatched, new, or ambiguous speaker labels with the user.
 
 ## Verification Gate
 
-Before running `prepare_source.py`, print both full artifacts for review:
+Before running `prepare_source.py`, show the full prep YAML and any applicable speaker mapping for review:
 
 ```text
 --- <source-prep.yaml path> ---

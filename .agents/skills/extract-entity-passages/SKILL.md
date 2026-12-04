@@ -16,13 +16,12 @@ do not write replacement narrative. Read [the format](references/format.md) and
 
 Resolve the selected session YAML and its registered
 `transcriptProcessing.artifacts.polishedMarkdown`. Reuse YAML participant roles
-and source registration. The source reader in
-`../prepare-interaction-transcript/scripts/interaction_draft.py`,
-`load(session_yaml, for_draft=False, allow_unknown_dates=True)`, checks source integrity and reads turns
-without writing. It requires Python 3.9+ and PyYAML; the interaction validator
+and source registration. The shared reader in
+`../process-transcript/scripts/polished_source.py`,
+`load(session_yaml, allow_unknown_dates=True)`, verifies the registered source and its UID spans.
+It requires Python 3.9+ and PyYAML; the interaction validator
 also uses jsonschema, listed in [requirements.txt](requirements.txt).
-Do not initialize a reduction draft to extract passages. Recaps, beat narratives,
-vault biographies, and reduction labels are not substitutes for source speech.
+Copy speech and its mappings from the polished transcript.
 
 Require a current, validated v4 entity map with session importance assessed for
 every entity. Read the [importance calibration](../check-session-entities/references/importance.md).
@@ -259,9 +258,7 @@ unrelated visions, and the Mirror of Soul Trapping do not establish this flag.
 ### General cutting rules
 
 Read the complete candidate exchange before cutting. Remove irrelevant material
-as much as possible while preserving the target's meaningful interaction. Unlike
-the session-wide reduction draft, this selection need not preserve unrelated
-material about other entities.
+as much as possible while preserving the target's meaningful interaction. Omit unrelated material about other entities.
 
 For each retained stretch, ask: does this show the focal interaction, or is it
 part of its coherent narration, or indispensable to understanding it? If none,

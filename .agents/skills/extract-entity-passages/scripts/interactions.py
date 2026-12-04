@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from pathlib import Path
 import sys
 
@@ -35,7 +36,7 @@ def canonical_path(vault, relative):
 def validate_spans(bundle, interaction, start, end):
     """Check mapped source accounting, without claiming text/cut verification."""
     text = '\n'.join(interaction['lines']) + '\n'
-    header, blocks = scenes.draft.parse_polished(text)
+    header, blocks = scenes.polished_source.parse_polished(text)
     require(not header, f"{interaction['id']}: lines must begin with the original source comment")
     expected = [span for turn in bundle['turns'] for span in turn['spans']
                 if start <= bundle['positions'][span[0]] <= end]
@@ -46,7 +47,7 @@ def validate_spans(bundle, interaction, start, end):
     previous_cut = None
     for block in blocks:
         body = block['body'].strip()
-        if scenes.draft.INLINE.fullmatch(body):
+        if re.fullmatch(r'\(\([^()\n]+\)\)', body):
             require(body != previous_cut,
                     f"{interaction['id']}: combine adjacent identical cut labels and preserve their spans")
             previous_cut = body
@@ -87,7 +88,7 @@ def validate(document, vault_root=scenes.VAULT):
             'Polished transcript hash differs; review changed evidence before updating provenance')
     map_path = canonical_path(vault, inputs['entityMap']['path'])
     require(map_path == bundle['entityPath'], 'Entity map belongs to a different session')
-    require(inputs['entityMap']['sha256'] == scenes.draft.sha(map_path.read_bytes()),
+    require(inputs['entityMap']['sha256'] == scenes.sha(map_path.read_bytes()),
             'Entity map hash differs; review changed decisions before updating provenance')
     known = {row['id'] for row in mapped['entities']}
     ids, previous = set(), None

@@ -49,7 +49,7 @@ def note_refs(proposal):
 
 def load(session_yaml, vault_root=scenes.VAULT, notes=()):
     # Reuse source/UID parsing only; scenes.load does not read a scene map.
-    data = scenes.draft.yaml.safe_load(Path(session_yaml).read_bytes())
+    data = scenes.polished_source.yaml.safe_load(Path(session_yaml).read_bytes())
     bundle = (load_narrative(session_yaml, vault_root)
               if isinstance(data, dict) and data.get('sourceType') == 'narrative'
               else scenes.load(session_yaml, vault_root, allow_unknown_dates=True, allow_source_changes=True))
@@ -76,7 +76,7 @@ def load_narrative(session_yaml, vault_root):
     relative = manifest.relative_to(vault).as_posix()
     scenes.safe(vault, relative)
     raw_yaml = manifest.read_bytes()
-    data = scenes.draft.yaml.safe_load(raw_yaml)
+    data = scenes.polished_source.yaml.safe_load(raw_yaml)
     require(isinstance(data, dict) and data.get('sourceType') == 'narrative',
             'YAML sourceType must be narrative')
     registered = data.get('preparedSourcePath')
@@ -104,13 +104,12 @@ def load_narrative(session_yaml, vault_root):
         units.append((uid, text))
     require(units, 'Narrative source is empty')
     inputs = {'sessionYamlDigest': scenes.digest({k: v for k, v in data.items() if k != 'interactionExtraction'}),
-              'sources': {'preparedSourcePath': scenes.draft.sha(raw)}}
+              'sources': {'preparedSourcePath': scenes.sha(raw)}}
     return {'root': root, 'vault': vault, 'manifest': manifest, 'data': data,
             'sessionYaml': relative, 'source': source, 'narrativeUnits': units,
             'positions': positions, 'lines': lines, 'inputs': inputs,
-            'fingerprints': {manifest.relative_to(root).as_posix(): scenes.draft.sha(raw_yaml),
-                             source.relative_to(root).as_posix(): scenes.draft.sha(raw)},
-            'draft': scenes.safe(root, f'cleaned/{stem}-interactions-draft.md'),
+            'fingerprints': {manifest.relative_to(root).as_posix(): scenes.sha(raw_yaml),
+                             source.relative_to(root).as_posix(): scenes.sha(raw)},
             'mapPath': scenes.safe(root, f'cleaned/{stem}-scene-map.json')}
 
 
@@ -266,11 +265,11 @@ def save(bundle, proposal, expected=None):
         scenes.check_inputs(bundle)
         path = scenes.safe(bundle['root'], bundle['entityPath'].relative_to(bundle['root']))
         protected = {scenes.safe(bundle['root'], p) for p in bundle['fingerprints']}
-        protected.update((bundle['draft'], bundle['mapPath']))
+        protected.add(bundle['mapPath'])
         require(path not in protected, 'Entity output aliases an input')
         if path.exists():
             require(path.is_file() and path.stat().st_nlink == 1, 'Entity map must be regular, not a hard link')
-            require(expected is not None and scenes.draft.sha(path.read_bytes()) == expected,
+            require(expected is not None and scenes.sha(path.read_bytes()) == expected,
                     'Existing entity map requires its inspected --expect-sha256')
         else:
             require(expected is None, 'Expected entity map is missing')
@@ -406,12 +405,12 @@ def main():
                       'notes': bundle['inspectedNotes'], 'output': str(bundle['entityPath']),
                       'sourceChanges': source_changes(bundle, existing)
                       if existing.get('schemaVersion') in (3, SCHEMA_VERSION) else [],
-                      'mapSha256': scenes.draft.sha(raw) if raw is not None else None}
+                      'mapSha256': scenes.sha(raw) if raw is not None else None}
         elif args.command == 'confirm-sources':
             require(args.expect_input_digest == bundle['entityInputDigest'], 'Inputs changed since confirmation; inspect and confirm again')
             with scenes.lock(bundle['root']):
                 scenes.check_inputs(bundle)
-                require(scenes.draft.sha(bundle['entityPath'].read_bytes()) == args.expect_sha256,
+                require(scenes.sha(bundle['entityPath'].read_bytes()) == args.expect_sha256,
                         'Entity map changed since confirmation; inspect again')
                 document = json.loads(bundle['entityPath'].read_bytes())
                 state = review_store.current(bundle, scenes)

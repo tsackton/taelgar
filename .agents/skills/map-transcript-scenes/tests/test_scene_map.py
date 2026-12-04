@@ -85,16 +85,13 @@ class SceneMapTests(unittest.TestCase):
         self.assertEqual(view.count('[u0004–u0004]'), 1)
         self.assertNotIn('We reach the mountain shrine', view)
 
-    def test_polished_parentheses_do_not_require_draft_compatibility(self):
+    def test_polished_parentheses_are_preserved(self):
         self.source.write_text(self.source.read_text(encoding='utf-8').replace(
             'Grash greets you', 'Grash ((the guide)) greets you'), encoding='utf-8', newline='\n')
         bundle = self.load()
         original = self.source.read_bytes()
         self.assertIn('Grash ((the guide))', m.window(bundle, 'u0002', 'u0004', 'polished'))
         m.save(bundle, self.proposal)
-        with self.assertRaisesRegex(ValueError, 'reserved'):
-            m.draft.initialize(bundle)
-        self.assertFalse(bundle['draft'].exists())
         self.assertEqual(self.source.read_bytes(), original)
 
     def test_read_window_expands_combined_uids(self):
@@ -102,25 +99,6 @@ class SceneMapTests(unittest.TestCase):
         self.assertIn('[u0002–u0003]', view)
         self.assertIn('Grash greets', view)
         self.assertNotIn('Last time', view)
-
-    def test_draft_reading_and_cross_boundary_snip_fallback(self):
-        m.draft.initialize(self.bundle)
-        m.draft.snip(self.bundle, 2, 5, 'combat against Grash', ['Grash'])
-        view = m.window(self.bundle, 'u0002', 'u0005')
-        self.assertIn('((combat against Grash))', view)
-        self.assertIn('labels)) are generated', view)
-        view = m.window(self.bundle, 'u0004', 'u0004')
-        self.assertIn('showing polished source', view)
-        self.assertIn('He invites you inside', view)
-        self.assertNotIn('((combat against Grash))', view)
-
-    def test_invalid_draft_fails_auto_but_polished_remains_available(self):
-        m.draft.initialize(self.bundle)
-        path = self.bundle['draft']
-        path.write_text(path.read_text(encoding='utf-8').replace('Grash greets', 'Grash attacks'), encoding='utf-8', newline='\n')
-        with self.assertRaises(ValueError):
-            m.window(self.bundle)
-        self.assertIn('Grash greets', m.window(self.bundle, view='polished'))
 
     def test_source_kind_id_and_uid_checked(self):
         for key, value in [('kind', 'email'), ('sourceId', 'local-copy'), ('startUid', 'u9999'), ('endUid', 'u0001')]:
@@ -194,15 +172,12 @@ class SceneMapTests(unittest.TestCase):
             m.validate(self.load(), doc)
 
     def test_save_preserves_inputs_and_uses_only_one_output(self):
-        m.draft.initialize(self.bundle)
-        before_draft = self.bundle['draft'].read_bytes()
         doc = m.save(self.bundle, self.proposal)
         self.assertEqual(m.read_map(self.bundle), doc)
-        self.assertEqual(self.bundle['draft'].read_bytes(), before_draft)
         for p, raw in self.originals.items():
             self.assertEqual(p.read_bytes(), raw)
         self.assertEqual({p for p in self.root.rglob('*') if p.is_file()},
-                         set(self.originals) | {self.bundle['draft'], self.bundle['mapPath']})
+                         set(self.originals) | {self.bundle['mapPath']})
 
     def test_existing_map_and_concurrent_changes_are_preserved(self):
         m.save(self.bundle, self.proposal)
@@ -213,7 +188,7 @@ class SceneMapTests(unittest.TestCase):
                 m.save(self.bundle, self.proposal, expected)
             self.assertEqual(path.read_bytes(), original)
         self.proposal['scenes'][0]['aiSummary'] = 'Revised after reading the conversation.'
-        m.save(self.bundle, self.proposal, m.draft.sha(original))
+        m.save(self.bundle, self.proposal, m.sha(original))
         self.assertNotEqual(path.read_bytes(), original)
 
     def test_changed_input_during_write_is_rejected(self):
@@ -230,7 +205,7 @@ class SceneMapTests(unittest.TestCase):
         path.unlink()
         os.link(self.source, path)
         with self.assertRaisesRegex(m.MapError, 'hard link'):
-            m.save(self.bundle, self.proposal, m.draft.sha(path.read_bytes()))
+            m.save(self.bundle, self.proposal, m.sha(path.read_bytes()))
         self.assertEqual(self.source.read_bytes(), self.originals[self.source])
 
     def test_location_path_is_optional_but_must_resolve_when_supplied(self):
@@ -294,7 +269,7 @@ class SceneMapTests(unittest.TestCase):
                 proposal = copy.deepcopy(self.proposal)
                 proposal['scenes'][0].update(values)
                 path = self.bundle['mapPath']
-                expected = m.draft.sha(path.read_bytes()) if path.exists() else None
+                expected = m.sha(path.read_bytes()) if path.exists() else None
                 doc = m.save(self.bundle, proposal, expected)
                 self.assertEqual(m.read_map(self.bundle), doc)
                 self.assertNotIn('time', doc['scenes'][0])
@@ -401,7 +376,7 @@ class SceneMapTests(unittest.TestCase):
                 with self.subTest(confidence=confidence, status=status):
                     self.proposal['review'] = {'confidence': confidence, 'status': status}
                     path = self.bundle['mapPath']
-                    expected = m.draft.sha(path.read_bytes()) if path.exists() else None
+                    expected = m.sha(path.read_bytes()) if path.exists() else None
                     doc = m.save(self.bundle, self.proposal, expected)
                     self.assertEqual(doc['schemaVersion'], 2)
                     self.assertNotIn('splitConfidence', doc)
@@ -429,7 +404,7 @@ class SceneMapTests(unittest.TestCase):
         proposal = copy.deepcopy(self.proposal)
         del proposal['review']
         with self.assertRaisesRegex(m.MapError, 'review'):
-            m.save(self.bundle, proposal, m.draft.sha(raw))
+            m.save(self.bundle, proposal, m.sha(raw))
         self.assertEqual(self.bundle['mapPath'].read_bytes(), raw)
 
     def test_review_rejects_wrong_shapes_extra_prose_and_per_scene_scores(self):

@@ -61,14 +61,13 @@ class EntityMapTests(unittest.TestCase):
         e.save(bundle, self.proposal)
         self.assertIn('Grash ((the guide))', e.preview(bundle, e.read_map(bundle), 'e001'))
         self.assertEqual(source.read_bytes(), original)
-        self.assertFalse(bundle['draft'].exists())
         self.assertFalse(bundle['mapPath'].exists())
 
     def test_unknown_dates_allow_entities_without_relaxing_other_workflows(self):
-        data = e.scenes.draft.yaml.safe_load(self.fixture.yaml.read_bytes())
+        data = e.scenes.polished_source.yaml.safe_load(self.fixture.yaml.read_bytes())
         data['drStart'] = None
         data['drEnd'] = None
-        self.fixture.yaml.write_text(e.scenes.draft.yaml.safe_dump(data), encoding='utf-8')
+        self.fixture.yaml.write_text(e.scenes.polished_source.yaml.safe_dump(data), encoding='utf-8')
         original = self.fixture.yaml.read_bytes()
         bundle = self.load()
         document = e.save(bundle, self.proposal)
@@ -79,13 +78,13 @@ class EntityMapTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'known drStart'):
             e.scenes.load(self.fixture.yaml, self.fixture.vault)
         with self.assertRaisesRegex(ValueError, 'known drStart'):
-            e.scenes.draft.load(self.fixture.yaml)
+            e.scenes.polished_source.load(self.fixture.yaml)
         data['drStart'] = '1747-02-30'
-        self.fixture.yaml.write_text(e.scenes.draft.yaml.safe_dump(data), encoding='utf-8')
+        self.fixture.yaml.write_text(e.scenes.polished_source.yaml.safe_dump(data), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'Invalid drStart'):
             self.load()
         data.update(drStart='1747-03-02', drEnd='1747-03-01')
-        self.fixture.yaml.write_text(e.scenes.draft.yaml.safe_dump(data), encoding='utf-8')
+        self.fixture.yaml.write_text(e.scenes.polished_source.yaml.safe_dump(data), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'drEnd precedes'):
             self.load()
 
@@ -117,7 +116,7 @@ class EntityMapTests(unittest.TestCase):
         p = copy.deepcopy(self.proposal)
         p['entities'][0]['reason'] = 'Repeated identity explanation.'
         with self.assertRaisesRegex(ValueError, 'unknown fields.*reason'):
-            e.save(self.bundle, p, e.scenes.draft.sha(before))
+            e.save(self.bundle, p, e.scenes.sha(before))
         self.assertEqual(self.bundle['entityPath'].read_bytes(), before)
 
     def test_no_duplicate_ids_or_matching_two_people_to_same_page(self):
@@ -218,7 +217,7 @@ class EntityMapTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'expect-sha256'):
             e.save(self.bundle, self.proposal)
         self.assertEqual(self.bundle['entityPath'].read_bytes(), raw)
-        migrated = e.save(self.bundle, self.proposal, e.scenes.draft.sha(raw))
+        migrated = e.save(self.bundle, self.proposal, e.scenes.sha(raw))
         self.assertEqual(migrated['schemaVersion'], 4)
         self.assertNotIn('reason', migrated['entities'][0])
         self.assertEqual(migrated['entities'][0]['review'], old['entities'][0]['review'])
@@ -261,7 +260,7 @@ class EntityMapTests(unittest.TestCase):
         path.unlink()
         os.link(self.note, path)
         with self.assertRaisesRegex(ValueError, 'hard link'):
-            e.save(self.bundle, self.proposal, e.scenes.draft.sha(path.read_bytes()))
+            e.save(self.bundle, self.proposal, e.scenes.sha(path.read_bytes()))
 
     def test_invalid_kind_review_and_occurrence_order(self):
         for mutate in (

@@ -158,7 +158,7 @@ def collect(metadata):
     fingerprints = {relative(registry_path): sha(registry_path)}
     fingerprints[relative(OUTPUT / 'metadata.yaml')] = sha(OUTPUT / 'metadata.yaml')
     fingerprints[relative(roster_path)] = sha(roster_path)
-    for module in (review, review.scene_map, review.scene_map.draft):
+    for module in (review, review.scene_map, review.scene_map.polished_source):
         module_path = Path(module.__file__)
         fingerprints[relative(module_path)] = sha(module_path)
 

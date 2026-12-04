@@ -9,7 +9,6 @@ they do not decide identities or establish semantic review.
 
 ```text
 session YAML + registered polished transcript
-    ├─ optional interaction draft: conservative reading view
     ├─ scene map: place/time partition + optional AI concerns
     └─ entity map: identity, selection, session importance, and vault-link decisions
 current scene map + entity map
@@ -17,8 +16,7 @@ current scene map + entity map
     → interaction generation, review, publication [not implemented]
 ```
 
-Scene and entity mapping can run in either order. Scene mapping can read a
-validated reduction draft; entity mapping reads polished speech directly.
+Scene and entity mapping can run in either order. Both read polished speech directly.
 Neither requires beats or generated recaps. YAML owns campaign/session metadata,
 dates, PC roles, and transcript registration; do not create another manifest,
 source registry, or participant list.
@@ -27,7 +25,6 @@ Each format has one maintained definition:
 
 | Artifact | Contract | Ownership |
 | --- | --- | --- |
-| `cleaned/<stem>-interactions-draft.md` | [Draft format](../../prepare-interaction-transcript/references/format.md) | Optional reversible view; source text remains authoritative. |
 | `cleaned/<stem>-scene-map.json` | [Scene map v2](../../map-transcript-scenes/references/format.md) | Complete source partition, locations/times, shared map review, optional AI issues. |
 | `cleaned/<stem>-entity-map.json` | [Entity map v4](format.md) | Identity decisions, session importance, representative UID evidence, confidence/review, meaningful exclusions. |
 | Candidate `session.json` | [v7 schema](session.schema.json), detailed below | Projection to stdout; no final generation, registration, or publication. |

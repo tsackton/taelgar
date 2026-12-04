@@ -17,7 +17,7 @@ Follow repository branch/worktree instructions. Use `_scripts/session_bundles.py
 campaign ID and session number to locate the bundle. Verify that the directory
 exists and open its single `cleaned/*-session.yaml` manifest. Read
 its **complete polished transcript**, in order, using bounded UID windows. No scene
-map or reduction draft is required. Reuse the helper's source reader and YAML-owned
+map is required. Reuse the helper's source reader and YAML-owned
 PC roles; do not build another source registry or PC list. Preserve material time
 uncertainty in identity matches; full chronology/scene mapping is separate.
 

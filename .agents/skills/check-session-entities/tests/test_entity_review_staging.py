@@ -15,9 +15,9 @@ class StagingNoteTests(unittest.TestCase):
         self.call = self.f.call
         self.vault = self.f.f.fixture.vault
         manifest = self.f.f.fixture.yaml
-        data = api.scenes.draft.yaml.safe_load(manifest.read_bytes())
+        data = api.scenes.polished_source.yaml.safe_load(manifest.read_bytes())
         data.update(campaign='Dunmari Frontier', sessionNumber=1)
-        manifest.write_bytes(api.scenes.draft.yaml.safe_dump(data).encode('utf8'))
+        manifest.write_bytes(api.scenes.polished_source.yaml.safe_dump(data).encode('utf8'))
         bundle = self.f.f.load()
         challenge = self.call()
         self.call('confirmSourceChanges', token=challenge['token'])

@@ -230,7 +230,11 @@ class CorrectionTests(unittest.TestCase):
         self.completed()
         folder = self.root/'cleaned/beat-transcripts'
         folder.mkdir()
+        current = self.root/'cleaned/transcript-excerpts'
+        current.mkdir()
         derivatives = {
+            current/'exchange-transcript.md': 'Saved excerpt.\n',
+            current/'highlights.md': 'Chosen audio and quotes.\n',
             folder/'session-001-recap-001-transcript.md': 'Reviewed excerpt: keep until explicitly refreshed.\n',
             folder/'session-001-transcript-highlights.md': 'Selected candidate: keep its wording and order.\n',
         }

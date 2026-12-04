@@ -10,9 +10,9 @@ import sys
 from urllib.parse import quote
 
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'prepare-interaction-transcript' / 'scripts'))
-import interaction_draft as draft
-from transcript_core import atomic, lock, safe
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript' / 'scripts'))
+import polished_source
+from transcript_core import atomic, lock, open_no_follow, safe, sha
 
 VAULT = Path(__file__).resolve().parents[4]
 SCENE_TYPES = {'conversation', 'exploration', 'combat', 'travel'}
@@ -40,7 +40,7 @@ def encoded(value):
 
 
 def digest(value):
-    return draft.sha(json.dumps(value, ensure_ascii=False, sort_keys=True,
+    return sha(json.dumps(value, ensure_ascii=False, sort_keys=True,
                                separators=(',', ':'), default=str))
 
 
@@ -69,32 +69,26 @@ def validate_review(value, label='review'):
 
 
 def load(session_yaml, vault_root=VAULT, *, allow_unknown_dates=False, allow_source_changes=False):
-    bundle = draft.load(session_yaml, for_draft=False, allow_unknown_dates=allow_unknown_dates,
+    bundle = polished_source.load(session_yaml, allow_unknown_dates=allow_unknown_dates,
                         allow_source_changes=allow_source_changes)
     vault = Path(vault_root).resolve()
     require(bundle['manifest'].is_relative_to(vault), 'Session YAML must be inside the selected vault')
     session_relative = bundle['manifest'].relative_to(vault).as_posix()
     safe(vault, session_relative)
-    groups, lines = [], {}
+    lines = {}
     line = bundle['header'].count('\n') + 1
     for turn in bundle['turns']:
         for uid, _, _ in turn['spans']:
             lines.setdefault(uid, line)
         line += turn['raw'].count('\n')
-        start, end = turn['spans'][0][0], turn['spans'][-1][0]
-        if groups and start == groups[-1]['endUid']:
-            groups[-1]['endUid'] = end
-            groups[-1]['turns'].append(turn)
-        else:
-            groups.append({'startUid': start, 'endUid': end, 'turns': [turn]})
-    sources = {draft.SOURCE_ID: bundle['sourceSha256']}
+    sources = {polished_source.SOURCE_ID: bundle['sourceSha256']}
     artifacts = bundle['data']['transcriptProcessing']['artifacts']
     if artifacts.get('cleaned'):
         sources['transcriptProcessing.artifacts.cleaned'] = bundle['fingerprints'][artifacts['cleaned']['path']]
     metadata = {k: v for k, v in bundle['data'].items() if k != 'interactionExtraction'}
     inputs = {'sessionYamlDigest': digest(metadata), 'sources': sources}
     stem = bundle['manifest'].name.removesuffix('-session.yaml')
-    bundle.update(vault=vault, sessionYaml=session_relative, groups=groups, lines=lines, inputs=inputs,
+    bundle.update(vault=vault, sessionYaml=session_relative, groups=polished_source.turn_groups(bundle['turns']), lines=lines, inputs=inputs,
                   positions={uid: i for i, (uid, _, _) in enumerate(bundle['coverage'])},
                   mapPath=safe(bundle['root'], f'cleaned/{stem}-scene-map.json'))
     bundle['inputDigest'] = digest({'sessionYaml': session_relative, 'inputs': inputs})
@@ -102,12 +96,12 @@ def load(session_yaml, vault_root=VAULT, *, allow_unknown_dates=False, allow_sou
 
 
 def source(start, end):
-    return {'kind': 'transcript', 'sourceId': draft.SOURCE_ID, 'startUid': start, 'endUid': end}
+    return {'kind': 'transcript', 'sourceId': polished_source.SOURCE_ID, 'startUid': start, 'endUid': end}
 
 
 def source_bounds(bundle, value, label, boundary=True):
     object_fields(value, {'kind', 'sourceId', 'startUid', 'endUid'}, set(), label)
-    require(value['kind'] == 'transcript' and value['sourceId'] == draft.SOURCE_ID,
+    require(value['kind'] == 'transcript' and value['sourceId'] == polished_source.SOURCE_ID,
             f'{label} must reference the YAML polished transcript artifact')
     for key in ('startUid', 'endUid'):
         require(isinstance(value[key], str) and value[key] in bundle['positions'],
@@ -268,7 +262,7 @@ def build(bundle, proposal):
 
 def check_inputs(bundle):
     for relative, expected in bundle['fingerprints'].items():
-        require(draft.sha(safe(bundle['root'], relative).read_bytes()) == expected,
+        require(sha(safe(bundle['root'], relative).read_bytes()) == expected,
                 f'Input changed during mapping: {relative}')
 
 
@@ -277,11 +271,11 @@ def save(bundle, proposal, expected=None):
     with lock(bundle['root']):
         check_inputs(bundle)
         path = safe(bundle['root'], bundle['mapPath'].relative_to(bundle['root']))
-        input_paths = {safe(bundle['root'], p) for p in bundle['fingerprints']} | {bundle['draft']}
+        input_paths = {safe(bundle['root'], p) for p in bundle['fingerprints']}
         require(path not in input_paths, 'Map output aliases an input')
         if path.exists():
             require(path.is_file() and path.stat().st_nlink == 1, 'Existing map must be a regular file, not a hard link')
-            require(expected is not None and draft.sha(path.read_bytes()) == expected,
+            require(expected is not None and sha(path.read_bytes()) == expected,
                     'Existing map requires its inspected --expect-sha256; do not overwrite concurrent/human changes')
         else:
             require(expected is None, 'Expected existing map is missing')
@@ -290,37 +284,15 @@ def save(bundle, proposal, expected=None):
 
 
 def window(bundle, start_uid=None, end_uid=None, view='auto'):
-    require(view in {'auto', 'draft', 'polished'}, 'Unknown reading view')
+    require(view in {'auto', 'polished'}, 'Unknown reading view')
     start_uid = start_uid or bundle['coverage'][0][0]
     end_uid = end_uid or bundle['coverage'][-1][0]
     start, end = source_bounds(bundle, source(start_uid, end_uid), 'reading window', boundary=False)
     selected = [g for g in bundle['groups']
                 if bundle['positions'][g['endUid']] >= start and bundle['positions'][g['startUid']] <= end]
-    start, end = bundle['positions'][selected[0]['startUid']], bundle['positions'][selected[-1]['endUid']]
-    use_draft = view == 'draft' or (view == 'auto' and bundle['draft'].exists())
-    note = ''
-    if use_draft:
-        _, blocks, _ = draft.inspect_draft(bundle)
-        # Do not attribute a collapsed snip from outside the window to this scene.
-        relevant = [b for b in blocks if bundle['positions'][b['spans'][-1][0]] >= start
-                    and bundle['positions'][b['spans'][0][0]] <= end]
-        if any(bundle['positions'][b['spans'][0][0]] < start or bundle['positions'][b['spans'][-1][0]] > end
-               for b in relevant):
-            use_draft = False
-            note = 'Collapsed draft snip crosses this window; showing polished source.\n\n'
-    if not use_draft:
-        relevant = [t for group in selected for t in group['turns']]
-    # Merge adjacent turns sharing a UID so displayed endpoints are always safe.
-    rendered = []
-    for block in relevant:
-        first, last = block['spans'][0][0], block['spans'][-1][0]
-        if rendered and rendered[-1][1] == first:
-            rendered[-1][1] = last
-            rendered[-1][2] += block['body']
-        else:
-            rendered.append([first, last, block['body']])
-    label = 'draft; ((labels)) are generated' if use_draft else 'polished source'
-    return note + f'View: {label}\n\n' + ''.join(f'[{a}–{z}]\n{body}' for a, z, body in rendered)
+    return 'View: polished source\n\n' + ''.join(
+        f"[{group['startUid']}–{group['endUid']}]\n" + ''.join(turn['body'] for turn in group['turns'])
+        for group in selected)
 
 
 def read_map(bundle, path=None):
@@ -413,7 +385,7 @@ def main():
     show = sub.add_parser('show')
     show.add_argument('--start-uid')
     show.add_argument('--end-uid')
-    show.add_argument('--view', choices=['auto', 'draft', 'polished'], default='auto')
+    show.add_argument('--view', choices=['auto', 'polished'], default='auto')
     for command in ('validate', 'preview'):
         sub.add_parser(command).add_argument('--map')
     writer = sub.add_parser('save')
@@ -427,8 +399,8 @@ def main():
             result = {'sessionYaml': bundle['sessionYaml'], 'inputDigest': bundle['inputDigest'],
                       'dates': {k: str(bundle['data'][k]) for k in ('realWorldDate', 'drStart', 'drEnd')},
                       'sourceUids': len(bundle['coverage']), 'safeGroups': len(bundle['groups']),
-                      'draftAvailable': bundle['draft'].exists(), 'map': str(bundle['mapPath']),
-                      'mapSha256': draft.sha(bundle['mapPath'].read_bytes()) if bundle['mapPath'].exists() else None}
+                      'map': str(bundle['mapPath']),
+                      'mapSha256': sha(bundle['mapPath'].read_bytes()) if bundle['mapPath'].exists() else None}
         elif args.command == 'show':
             print(window(bundle, args.start_uid, args.end_uid, args.view), end='')
             return

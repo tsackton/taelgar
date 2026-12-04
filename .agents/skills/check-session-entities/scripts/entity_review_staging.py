@@ -105,8 +105,8 @@ def collisions(vault, name, scenes, note_index=None):
                     lines.append(line)
                 if not closed:
                     continue
-            data = scenes.draft.yaml.safe_load(''.join(lines))
-        except (UnicodeError, scenes.draft.yaml.YAMLError):
+            data = scenes.polished_source.yaml.safe_load(''.join(lines))
+        except (UnicodeError, scenes.polished_source.yaml.YAMLError):
             continue
         if not isinstance(data, dict):
             continue
@@ -129,6 +129,6 @@ def create(bundle, name, scenes, note_index=None):
     target = scenes.safe(bundle['vault'], relative)
     target.parent.mkdir(parents=True, exist_ok=True)
     target = scenes.safe(bundle['vault'], relative)
-    descriptor = scenes.draft.open_no_follow(target, os.O_WRONLY | os.O_CREAT | os.O_EXCL)
+    descriptor = scenes.open_no_follow(target, os.O_WRONLY | os.O_CREAT | os.O_EXCL)
     os.close(descriptor)
     return relative

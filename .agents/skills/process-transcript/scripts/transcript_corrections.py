@@ -237,6 +237,7 @@ def build(root, plan):
     dependencies = sorted({str(p.relative_to(root)) for pattern in (
         '*-scene-map.json', '*-entity-map.json', '*-interactions-draft.md',
         '*-beats.json', '*-beat-facts.json', '*-session-recap.md',
+        'transcript-excerpts/*-transcript.md', 'transcript-excerpts/highlights.md',
         'beat-transcripts/*-transcript.md', 'beat-transcripts/*-transcript-highlights.md')
         for p in (root/'cleaned').glob(pattern) if p.is_file()})
     return dict(data=data, files=changed_files, remaining=remaining, preview=dict(

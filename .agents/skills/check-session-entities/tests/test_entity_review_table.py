@@ -112,9 +112,9 @@ class EntityTableTests(unittest.TestCase):
         scripts.mkdir(exist_ok=True)
         (scripts / 'campaign-registry.json').write_text(json.dumps({'demo': 'Index.md'}), encoding='utf8')
         (scripts.parent / 'Index.md').write_text('---\nname: Demo Campaign\ncampaignDirectory: Campaigns/Demo\nnotePattern: Session {session_padded}.md\nsessionBundleDirectory: _sessions/dunmar-frontier\n---\n', encoding='utf8')
-        data = api.scenes.draft.yaml.safe_load(self.f.f.fixture.yaml.read_bytes())
+        data = api.scenes.polished_source.yaml.safe_load(self.f.f.fixture.yaml.read_bytes())
         data.update(campaign='demo', sessionNumber=1, realWorldDate='2026-05-14')
-        self.f.f.fixture.yaml.write_text(api.scenes.draft.yaml.safe_dump(data), encoding='utf8')
+        self.f.f.fixture.yaml.write_text(api.scenes.polished_source.yaml.safe_dump(data), encoding='utf8')
         # Metadata changes require explicit confirmation before continuing.
         challenge = self.call()
         self.call('confirmSourceChanges', token=challenge['token'])
