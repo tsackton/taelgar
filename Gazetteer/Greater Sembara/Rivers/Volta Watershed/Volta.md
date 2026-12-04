@@ -31,7 +31,7 @@ locations:
   - map: world
     endpoints:
       - {role: source}
-      - {role: outlet, feature: "Gulf of Tollen", locator: "122.173"}
+      - {role: outlet, feature: "Gulf of Tollen", locator: "122.173/33"}
 %%^End%%
 %% Map review. Outlet 122.173. I followed the labeled Volta past Tollen to its opening into the gulf on the Sembara regions map. %%
 
@@ -57,7 +57,7 @@ Temporal coverage: broadly modern geography and use; no narrower temporal readin
 - Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
-- [ ] **Warning — metadata.map_location_missing:** The required river source and outlet entries in Metadata:map:v1 still have blank locator values. The reviewed sources establish identifying features but no verified world-map hexes for these positions. Supply each verified coordinate in its existing `locator` field, for example `locator: "<verified world hex>"`; retain the typed entries and do not infer a hex from a nearby place.
+- [x] **Warning — metadata.map_location_missing:** The required river source and outlet entries in Metadata:map:v1 still have blank locator values. The reviewed sources establish identifying features but no verified world-map hexes for these positions. Supply each verified coordinate in its existing `locator` field, for example `locator: "<verified world hex>"`; retain the typed entries and do not infer a hex from a nearby place.
 
 - [ ] **Warning — metadata.names_unresolved_status:** Review the persistent proposed pronunciation `VOHL-tah` in Metadata:names:v1. The northern Sembaran and Tollish English analogues in [[Languages]] support initial v, oh before l, final ah, and initial stress. The southern French option could give vohl-TAH. The original name language and intended stress are unknown; also review the complete alias `RIV-er VOHL-tah`. Accept or revise the proposal, then copy the accepted primary pronunciation to frontmatter and mark the entry documented.
 

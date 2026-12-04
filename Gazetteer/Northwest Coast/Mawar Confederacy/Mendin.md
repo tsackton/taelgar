@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:55:52-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata, status/check/ai]
+tags: [place]
 typeOf: settlement
 typeOfAlias: town
 name: Mendin
@@ -28,9 +28,8 @@ Source links:
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "114.086"}
+  - {map: world, locator: {x: 3402, y: 4536}, symbol: auto, label: true, importance: realm}
 %%^End%%
-%% Map review. 114.086. Photoshop hex 10.06.E10 centers on 114.085. The settlement symbol beside “Mendin” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: Mendin, language: unknown, pronunciation: men-DEEN, status: documented}

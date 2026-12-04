@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/cleanup/text, status/check/lint]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: fortified market town
@@ -28,7 +28,6 @@ A populous and fortified town along the [[Enst]], it was historically the "secon
 locations:
   - {map: world, locator: {x: 6359, y: 5495}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 138.159. The settlement symbol beside “Fellburn” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern post-hobgoblin-war growth and regional prominence; the DR 1720 siege and succession are not yet incorporated.
@@ -52,7 +51,7 @@ Temporal coverage: broadly modern post-hobgoblin-war growth and regional promine
 - Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map block is now present, but its `map: world` entry has a blank `locator`. Supply an established map coordinate for this settlement; the typed placeholder deliberately makes no location claim.
+- [x] **Warning — metadata.map_location_missing:** The required settlement map block is now present, but its `map: world` entry has a blank `locator`. Supply an established map coordinate for this settlement; the typed placeholder deliberately makes no location claim.
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Army of the South]] establishes Fellburn as a garrison base, a defining institutional role absent from the town’s current account. Bounded candidate: “Before the undead attacks of DR 1720, Fellburn housed a garrison of the [[Army of the South]].” Keep the pre-crisis framing because the army account also records its subsequent dispersal.
 
