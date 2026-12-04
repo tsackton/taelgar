@@ -1,3 +1,4 @@
+import yaml
 import copy
 import json
 import unittest
@@ -15,9 +16,9 @@ class StagingNoteTests(unittest.TestCase):
         self.call = self.f.call
         self.vault = self.f.f.fixture.vault
         manifest = self.f.f.fixture.yaml
-        data = api.scenes.polished_source.yaml.safe_load(manifest.read_bytes())
+        data = yaml.safe_load(manifest.read_bytes())
         data.update(campaign='Dunmari Frontier', sessionNumber=1)
-        manifest.write_bytes(api.scenes.polished_source.yaml.safe_dump(data).encode('utf8'))
+        manifest.write_bytes(yaml.safe_dump(data).encode('utf8'))
         bundle = self.f.f.load()
         challenge = self.call()
         self.call('confirmSourceChanges', token=challenge['token'])
@@ -62,14 +63,14 @@ class StagingNoteTests(unittest.TestCase):
         folder.mkdir(parents=True)
         bundle = dict(self.f.f.bundle, campaignId='chasm',
                       campaignConfig={'name': 'Into the Chasm', 'sessionBundleDirectory': '_sessions/into-the-chasm'})
-        self.assertEqual(api.staging.folder(bundle, api.scenes), 'Worldbuilding/Staging/Chasm')
+        self.assertEqual(api.staging.folder(bundle), 'Worldbuilding/Staging/Chasm')
 
     def test_cached_note_identities_avoid_reopening_vault_notes(self):
         note_index = [{'path': 'People/Grash.md', 'names': ['Grash', 'The guide']}]
         with patch.object(api.staging.os, 'walk', side_effect=AssertionError('Unexpected full vault scan')):
             with patch.object(type(self.vault), 'open',
                               side_effect=AssertionError('Unexpected cached note read')):
-                self.assertEqual(api.staging.collisions(self.vault, 'New Ally', api.scenes, note_index), [])
+                self.assertEqual(api.staging.collisions(self.vault, 'New Ally', note_index), [])
         with self.assertRaisesRegex(ValueError, 'already exists'):
             self.create('the GUIDE', noteIndex=note_index)
         result = self.create(noteIndex=note_index)
@@ -118,7 +119,7 @@ class StagingNoteTests(unittest.TestCase):
         self.assertFalse((self.vault / 'Worldbuilding').exists())
 
     def test_interrupted_link_save_retains_empty_note_and_recovers_the_link(self):
-        original = api.scenes.atomic
+        original = api.core.atomic
         failed = False
         def interrupt(root, relative, data):
             nonlocal failed
@@ -126,7 +127,7 @@ class StagingNoteTests(unittest.TestCase):
                 failed = True
                 raise OSError('Interrupted link save')
             return original(root, relative, data)
-        with patch.object(api.scenes, 'atomic', interrupt):
+        with patch.object(api.core, 'atomic', interrupt):
             with self.assertRaisesRegex(ValueError, 'Created empty note'):
                 self.create()
         created = list((self.vault / 'Worldbuilding/Staging').rglob('New Ally.md'))

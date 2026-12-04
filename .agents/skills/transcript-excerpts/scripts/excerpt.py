@@ -11,22 +11,6 @@ import polished_source
 from transcript_core import atomic, lock, require, safe, sha
 
 
-def select(turns, coverage, bounds):
-    groups = polished_source.turn_groups(turns)
-    if bounds:
-        # A turn can span UIDs and consecutive speakers can share a UID.
-        # Expand to the whole connected group at both ends of the passage.
-        uid_group = {uid: i for i, group in enumerate(groups)
-                     for turn in group['turns'] for uid, _, _ in turn['spans']}
-        positions = {uid: i for i, (uid, _, _) in enumerate(coverage)}
-        start, end = bounds
-        require(start in positions and end in positions, 'Unknown source UID in requested range')
-        require(positions[start] <= positions[end], 'Reversed UID range')
-        groups = groups[uid_group[start]:uid_group[end] + 1]
-    text = ''.join(turn['raw'] for group in groups for turn in group['turns'])
-    return groups[0]['startUid'], groups[-1]['endUid'], text
-
-
 def save(bundle, name, content, expected):
     require(re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', name), 'Use a short lowercase name with optional hyphens')
     relative = f'cleaned/transcript-excerpts/{name}-transcript.md'
@@ -64,14 +48,15 @@ def main():
         newline = '\n'
         if args.session_yaml:
             bundle = polished_source.load(args.session_yaml, allow_unknown_dates=True)
-            turns, coverage = bundle['turns'], bundle['coverage']
         else:
             standalone = args.transcript.read_bytes().decode('utf-8')
             if '\r\n' in standalone and '\n' not in standalone.replace('\r\n', ''):
                 newline = '\r\n'
                 standalone = standalone.replace('\r\n', '\n')
-            _, turns, coverage = polished_source.read_polished(standalone)
-        first, last, text = select(turns, coverage, args.uids)
+            bundle = polished_source.indexed_text(standalone)
+        groups = polished_source.passage_groups(bundle, *(args.uids or ()))
+        first, last = groups[0]['startUid'], groups[-1]['endUid']
+        text = ''.join(turn['raw'] for group in groups for turn in group['turns'])
         print(f'Included {first} through {last}', file=sys.stderr)
         if args.save_as:
             source_path = bundle['source'].relative_to(bundle['root']).as_posix()

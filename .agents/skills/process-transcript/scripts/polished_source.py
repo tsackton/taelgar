@@ -4,11 +4,14 @@ from __future__ import annotations
 from datetime import date
 from pathlib import Path
 import re
+from urllib.parse import quote
 
 import yaml
 
+from session_artifacts import digest, object_fields
 from transcript_core import parse_units, require, safe, sha
 
+VAULT = Path(__file__).resolve().parents[4]
 SOURCE_ID = 'transcriptProcessing.artifacts.polishedMarkdown'
 SPAN = re.compile(r'^%% ([^\n%]+) %%\n', re.M)
 PART = re.compile(r'(u\d{4,}):(\d+)-(\d+)')
@@ -72,13 +75,35 @@ def turn_groups(turns):
     return groups
 
 
-def load(session_yaml, *, allow_unknown_dates=False, allow_source_changes=False):
-    """Read shared sources; source-change inspection is a read-only entity opt-in."""
+def indexed_text(text):
+    """Index source order, linked turns and original line numbers once per transcript."""
+    header, turns, mapped = read_polished(text)
+    groups = turn_groups(turns)
+    lines, group_index = {}, {}
+    line = header.count('\n') + 1
+    for i, group in enumerate(groups):
+        for turn in group['turns']:
+            for uid, _, _ in turn['spans']:
+                lines.setdefault(uid, line)
+                group_index[uid] = i
+            line += turn['raw'].count('\n')
+    return {'header': header, 'turns': turns, 'coverage': mapped, 'groups': groups,
+            'positions': {uid: i for i, (uid, _, _) in enumerate(mapped)},
+            'groupIndex': group_index, 'lines': lines}
+
+
+def load(session_yaml, vault_root=None, *, allow_unknown_dates=False, allow_source_changes=False):
+    """Load the registered source and its index. A vault root also binds it to its session identity."""
     manifest = Path(session_yaml).absolute()
     require(manifest.name.endswith('-session.yaml') and manifest.parent.name == 'cleaned',
             'Expected cleaned/<stem>-session.yaml inside a session bundle')
     root = manifest.parent.parent.resolve()
     manifest = safe(root, 'cleaned/' + manifest.name)
+    if vault_root is not None:
+        vault = Path(vault_root).resolve()
+        require(manifest.is_relative_to(vault), 'Session YAML must be inside the selected vault')
+        session_relative = manifest.relative_to(vault).as_posix()
+        safe(vault, session_relative)
     manifest_bytes = manifest.read_bytes()
     try:
         data = yaml.safe_load(manifest_bytes)
@@ -103,18 +128,79 @@ def load(session_yaml, *, allow_unknown_dates=False, allow_source_changes=False)
     source = safe(root, artifact['path'])
     require(source.is_file(), f'YAML polished transcript cannot be located: {source}')
     source_bytes = source.read_bytes()
-    require(allow_source_changes or not artifact.get('sha256') or sha(source_bytes) == artifact['sha256'], 'Polished transcript differs from its YAML fingerprint')
-    header, turns, mapped = read_polished(source_bytes.decode('utf-8'))
+    source_sha = sha(source_bytes)
+    require(allow_source_changes or not artifact.get('sha256') or source_sha == artifact['sha256'], 'Polished transcript differs from its YAML fingerprint')
+    bundle = indexed_text(source_bytes.decode('utf-8'))
     # Strengthen coverage against retained cleaned text when registered. It is never edited.
-    fingerprints = {manifest.relative_to(root).as_posix(): sha(manifest_bytes), artifact['path']: sha(source_bytes)}
+    fingerprints = {manifest.relative_to(root).as_posix(): sha(manifest_bytes), artifact['path']: source_sha}
     cleaned = artifacts.get('cleaned')
     if cleaned:
         path = safe(root, cleaned['path'])
         raw = path.read_bytes()
-        require(allow_source_changes or not cleaned.get('sha256') or sha(raw) == cleaned['sha256'], 'Cleaned transcript differs from its YAML fingerprint')
+        cleaned_sha = sha(raw)
+        require(allow_source_changes or not cleaned.get('sha256') or cleaned_sha == cleaned['sha256'], 'Cleaned transcript differs from its YAML fingerprint')
         units = parse_units(raw.decode('utf-8'))
-        require(mapped == [(u['uid'], 0, len(u['text'])) for u in units], 'Polished mapping does not completely cover cleaned UIDs')
-        fingerprints[cleaned['path']] = sha(raw)
-    return {'root': root, 'manifest': manifest, 'data': data, 'source': source,
-            'header': header, 'turns': turns, 'fingerprints': fingerprints, 'coverage': mapped,
-            'sourceSha256': sha(source_bytes)}
+        require(bundle['coverage'] == [(u['uid'], 0, len(u['text'])) for u in units], 'Polished mapping does not completely cover cleaned UIDs')
+        fingerprints[cleaned['path']] = cleaned_sha
+    bundle.update(root=root, manifest=manifest, data=data, source=source,
+                  fingerprints=fingerprints, sourceSha256=source_sha)
+    if vault_root is not None:
+        sources = {SOURCE_ID: source_sha}
+        if cleaned:
+            sources['transcriptProcessing.artifacts.cleaned'] = fingerprints[cleaned['path']]
+        metadata = {k: v for k, v in data.items() if k != 'interactionExtraction'}
+        inputs = {'sessionYamlDigest': digest(metadata), 'sources': sources}
+        bundle.update(vault=vault, sessionYaml=session_relative, inputs=inputs,
+                      inputDigest=digest({'sessionYaml': session_relative, 'inputs': inputs}))
+    return bundle
+
+
+def source(start, end):
+    return {'kind': 'transcript', 'sourceId': SOURCE_ID, 'startUid': start, 'endUid': end}
+
+
+def _uid_bounds(bundle, first, last, label):
+    positions = bundle['positions']
+    for key, uid in (('startUid', first), ('endUid', last)):
+        require(isinstance(uid, str) and uid in positions, f'{label} has unknown {key}: {uid}')
+    require(positions[first] <= positions[last], f'{label} range is reversed')
+    return positions[first], positions[last]
+
+
+def evidence_bounds(bundle, first, last, label):
+    """Require a saved range to include both complete endpoint groups."""
+    bounds = _uid_bounds(bundle, first, last, label)
+    index, groups = bundle['groupIndex'], bundle['groups']
+    require(groups[index[first]]['startUid'] == first and groups[index[last]]['endUid'] == last,
+            f'{label} boundary splits a polished turn or shared UID group')
+    return bounds
+
+
+def source_bounds(bundle, value, label):
+    object_fields(value, {'kind', 'sourceId', 'startUid', 'endUid'}, set(), label)
+    require(value['kind'] == 'transcript' and value['sourceId'] == SOURCE_ID,
+            f'{label} must reference the YAML polished transcript artifact')
+    return evidence_bounds(bundle, value['startUid'], value['endUid'], label)
+
+
+def passage_groups(bundle, first=None, last=None):
+    """Read whole turns, expanding either requested endpoint when speakers share a UID."""
+    groups, index = bundle['groups'], bundle['groupIndex']
+    first = groups[0]['startUid'] if first is None else first
+    last = groups[-1]['endUid'] if last is None else last
+    _uid_bounds(bundle, first, last, 'reading window')
+    return groups[index[first]:index[last] + 1]
+
+
+def window(bundle, start_uid=None, end_uid=None, view='auto'):
+    require(view in {'auto', 'polished'}, 'Unknown reading view')
+    selected = passage_groups(bundle, start_uid, end_uid)
+    return 'View: polished source\n\n' + ''.join(
+        f"[{group['startUid']}–{group['endUid']}]\n" + ''.join(turn['body'] for turn in group['turns'])
+        for group in selected)
+
+
+def source_link(bundle, ref):
+    label = f"{ref['startUid']}–{ref['endUid']}"
+    line = bundle['lines'][ref['startUid']]
+    return f"[{label}](<{quote(str(bundle['source']), safe='/')}:{line}>)"

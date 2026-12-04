@@ -37,10 +37,10 @@ class InteractionTests(unittest.TestCase):
         self.document = {
             'schemaVersion': 1, 'sessionYaml': bundle['sessionYaml'],
             'inputs': {
-                'transcript': {'sourceId': m.scenes.polished_source.SOURCE_ID,
+                'transcript': {'sourceId': m.polished_source.SOURCE_ID,
                                'sha256': bundle['sourceSha256']},
                 'entityMap': {'path': bundle['entityPath'].relative_to(self.vault).as_posix(),
-                              'sha256': m.scenes.sha(bundle['entityPath'].read_bytes())}},
+                              'sha256': m.sha(bundle['entityPath'].read_bytes())}},
             'interactions': [{
                 'id': 'i001', 'title': 'Grash welcomes the party',
                 'entities': [{'id': 'e001', 'role': 'star', 'action': 'interacted'}],
@@ -63,7 +63,7 @@ class InteractionTests(unittest.TestCase):
         self.assertEqual(result['interactions'], 1)
         self.assertIn('not established', result['semanticReview'])
         self.assertEqual(before, {p: p.read_bytes() for p in paths})
-        self.assertFalse(self.fixture.bundle['mapPath'].exists())
+        self.assertFalse(self.fixture.scene_path.exists())
         # Local star status did not change the map's supporting session importance.
         self.assertEqual(json.loads(paths[-1].read_bytes())['entities'][0]['importance'], 'supporting')
 
@@ -105,7 +105,7 @@ class InteractionTests(unittest.TestCase):
         second.pop('note')
         mapped['entities'].append(second)
         bundle['entityPath'].write_text(json.dumps(mapped), encoding='utf-8')
-        self.document['inputs']['entityMap']['sha256'] = m.scenes.sha(bundle['entityPath'].read_bytes())
+        self.document['inputs']['entityMap']['sha256'] = m.sha(bundle['entityPath'].read_bytes())
         self.document['interactions'][0]['entities'].append(
             {'id': 'e002', 'role': 'star', 'action': 'mentioned'})
         self.validate()

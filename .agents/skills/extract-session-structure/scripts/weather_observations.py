@@ -9,7 +9,8 @@ import yaml
 
 sys.dont_write_bytecode = True
 import observation_io as observations
-from observation_io import open_bundle, provenance, require, safe, scene_map
+from session_artifacts import object_fields, string
+from observation_io import open_bundle, provenance, require, safe
 
 KEY = 'weather-observations'
 VERSION = '0.1-weather-observations'
@@ -22,31 +23,30 @@ def output_path(manifest, directory):
 
 def validate(bundle, document):
     observations.validate_header(bundle, document, KEY, VERSION)
-    groups = observations.evidence_groups(bundle)
     seen = set()
     for row in document['observations']:
-        scene_map.object_fields(row, {'id', 'date', 'place', 'weather', 'evidence', 'review'},
-                                {'note', 'forecastDay'}, 'weather observation')
+        object_fields(row, {'id', 'date', 'place', 'weather', 'evidence', 'review'},
+                      {'note', 'forecastDay'}, 'weather observation')
         ident = row['id']
         require(isinstance(ident, str) and re.fullmatch(r'w[0-9]+', ident) and ident not in seen,
                 'Weather IDs must be unique w IDs')
         seen.add(ident)
         for field in ('date', 'place', 'weather', 'note'):
             if field in row:
-                scene_map.string(row[field], f'{ident} {field}')
+                string(row[field], f'{ident} {field}')
         require(row['review'] in ('proposed', 'accepted', 'deferred', 'declined'), f'{ident} has unknown review status')
-        observations.check_evidence(groups, row['evidence'], 'weather')
+        observations.check_evidence(bundle, row['evidence'], 'weather')
         if 'forecastDay' in row:
             day = row['forecastDay']
-            scene_map.object_fields(day, {'path', 'heading'}, {'evidence', 'dmConfirmation'}, 'forecastDay')
+            object_fields(day, {'path', 'heading'}, {'evidence', 'dmConfirmation'}, 'forecastDay')
             require(('evidence' in day) != ('dmConfirmation' in day),
                     'Forecast use needs transcript evidence or explicit DM confirmation')
             if 'evidence' in day:
-                observations.check_evidence(groups, day['evidence'], 'weather')
+                observations.check_evidence(bundle, day['evidence'], 'weather')
             else:
-                scene_map.string(day['dmConfirmation'], 'DM confirmation of forecast use')
-            scene_map.string(day['path'], 'forecast path')
-            scene_map.string(day['heading'], 'forecast day heading')
+                string(day['dmConfirmation'], 'DM confirmation of forecast use')
+            string(day['path'], 'forecast path')
+            string(day['heading'], 'forecast day heading')
             path = safe(bundle['vault'], day['path'])
             require(path.resolve().is_relative_to(bundle['vault'] / PREP) and path.is_file() and path.suffix == '.md',
                     'Forecast day must be in a saved Weather Prep episode')

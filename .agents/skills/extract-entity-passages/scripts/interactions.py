@@ -16,8 +16,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'check-session-enti
 import entity_map
 import jsonschema
 
-scenes = entity_map.scenes
-require = scenes.require
+import polished_source
+from transcript_core import require, safe, sha
 SCHEMA = Path(__file__).resolve().parents[1] / 'references/interactions.schema.json'
 
 
@@ -27,19 +27,20 @@ def validate_schema(document):
 
 
 def canonical_path(vault, relative):
-    path = scenes.safe(vault, relative)
+    path = safe(vault, relative)
     require(path.relative_to(vault).as_posix() == relative,
             f'Expected canonical vault-relative path: {relative}')
     return path
 
 
-def validate_spans(bundle, interaction, start, end):
+def validate_spans(bundle, interaction):
     """Check mapped source accounting, without claiming text/cut verification."""
     text = '\n'.join(interaction['lines']) + '\n'
-    header, blocks = scenes.polished_source.parse_polished(text)
+    header, blocks = polished_source.parse_polished(text)
     require(not header, f"{interaction['id']}: lines must begin with the original source comment")
-    expected = [span for turn in bundle['turns'] for span in turn['spans']
-                if start <= bundle['positions'][span[0]] <= end]
+    ref = interaction['source']
+    groups = polished_source.passage_groups(bundle, ref['startUid'], ref['endUid'])
+    expected = [span for group in groups for turn in group['turns'] for span in turn['spans']]
     actual = [span for block in blocks for span in block['spans']]
     require(actual == expected,
             f"{interaction['id']}: lines source spans differ from the original range")
@@ -73,7 +74,7 @@ def review_context(bundle, start, end):
     return {'before': before[-5:], 'after': after[:5]}
 
 
-def validate(document, vault_root=scenes.VAULT):
+def validate(document, vault_root=polished_source.VAULT):
     validate_schema(document)
     vault = Path(vault_root).resolve()
     manifest = canonical_path(vault, document['sessionYaml'])
@@ -88,7 +89,7 @@ def validate(document, vault_root=scenes.VAULT):
             'Polished transcript hash differs; review changed evidence before updating provenance')
     map_path = canonical_path(vault, inputs['entityMap']['path'])
     require(map_path == bundle['entityPath'], 'Entity map belongs to a different session')
-    require(inputs['entityMap']['sha256'] == scenes.sha(map_path.read_bytes()),
+    require(inputs['entityMap']['sha256'] == sha(map_path.read_bytes()),
             'Entity map hash differs; review changed decisions before updating provenance')
     known = {row['id'] for row in mapped['entities']}
     ids, previous = set(), None
@@ -100,11 +101,11 @@ def validate(document, vault_root=scenes.VAULT):
                 f"{row['id']}: duplicate entity ID")
         require(set(participants) <= known,
                 f"{row['id']}: unknown entity IDs: {sorted(set(participants) - known)}")
-        source = scenes.source(row['source']['startUid'], row['source']['endUid'])
-        bounds = scenes.source_bounds(bundle, source, row['id'])
+        ref = row['source']
+        bounds = polished_source.evidence_bounds(bundle, ref['startUid'], ref['endUid'], row['id'])
         require(previous is None or previous <= bounds, 'Interactions are not in source order')
         previous = bounds
-        validate_spans(bundle, row, *bounds)
+        validate_spans(bundle, row)
         require(row['reviewContext'] == review_context(bundle, *bounds),
                 f"{row['id']}: reviewContext differs from the five adjacent original text lines")
     return {
@@ -121,12 +122,12 @@ def main():
     sub = parser.add_subparsers(dest='command', required=True)
     check = sub.add_parser('validate')
     check.add_argument('path', type=Path)
-    check.add_argument('--vault-root', type=Path, default=scenes.VAULT)
+    check.add_argument('--vault-root', type=Path, default=polished_source.VAULT)
     context = sub.add_parser('context', help='Print reviewContext for one source range without writing')
     context.add_argument('--session-yaml', required=True)
     context.add_argument('--start-uid', required=True)
     context.add_argument('--end-uid', required=True)
-    context.add_argument('--vault-root', type=Path, default=scenes.VAULT)
+    context.add_argument('--vault-root', type=Path, default=polished_source.VAULT)
     args = parser.parse_args()
     try:
         if args.command == 'context':
@@ -135,7 +136,7 @@ def main():
             mapped = entity_map.read_map(bundle)
             require(mapped['schemaVersion'] == 4 and 'narrativeUnits' not in bundle,
                     'Review context requires a current v4 transcript entity map')
-            bounds = scenes.source_bounds(bundle, scenes.source(args.start_uid, args.end_uid), 'source')
+            bounds = polished_source.evidence_bounds(bundle, args.start_uid, args.end_uid, 'source')
             result = review_context(bundle, *bounds)
         else:
             document = json.loads(args.path.read_text(encoding='utf-8'))

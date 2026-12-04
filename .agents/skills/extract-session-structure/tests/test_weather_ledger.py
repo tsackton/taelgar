@@ -62,6 +62,7 @@ class WeatherLedgerTest(unittest.TestCase):
                       sourceSha256=hashlib.sha256(transcript.read_bytes()).hexdigest(),
                       sessionYaml=str(self.manifest.relative_to(self.vault)),
                       fingerprints={str(self.manifest.relative_to(root)): hashlib.sha256(self.manifest.read_bytes()).hexdigest()},
+                      positions={'u01': 0}, groupIndex={'u01': 0},
                       groups=[dict(startUid='u01', endUid='u01', turns=[dict(body=transcript.read_text())])])
         evidence = dict(startUid='u01', endUid='u01', quote='The shutters are covered in snow.')
         row = dict(self.row, date='Arrival day', place='inn', weather='Snow covered the shutters.',

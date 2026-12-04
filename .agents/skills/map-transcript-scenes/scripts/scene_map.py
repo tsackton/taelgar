@@ -12,103 +12,26 @@ from urllib.parse import quote
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript' / 'scripts'))
 import polished_source
-from transcript_core import atomic, lock, open_no_follow, safe, sha
+from polished_source import VAULT, source, source_bounds, source_link, window
+from session_artifacts import cell, check_inputs, encoded, object_fields, string, validate_review
+from transcript_core import PipelineError as MapError, atomic, lock, require, safe, sha
 
-VAULT = Path(__file__).resolve().parents[4]
+
 SCENE_TYPES = {'conversation', 'exploration', 'combat', 'travel'}
 CONTEXT_KINDS = {'recap', 'loreDiscussion', 'tableChatter'}
-CONFIDENCE_RATINGS = {'high', 'medium', 'low'}
-REVIEW_STATUSES = {'unreviewed', 'automatedReviewed', 'humanReviewed'}
 SCHEMA_VERSION = 2
 
 
-class MapError(ValueError):
-    pass
-
-
-def require(condition, message):
-    if not condition:
-        raise MapError(message)
-
-
-def encoded(value):
-    return (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
-
-
-def digest(value):
-    return sha(json.dumps(value, ensure_ascii=False, sort_keys=True,
-                               separators=(',', ':'), default=str))
-
-
-def object_fields(value, required, optional, label):
-    require(isinstance(value, dict), f'{label} must be an object')
-    require(required <= value.keys(), f'{label} missing fields: {sorted(required - value.keys())}')
-    require(value.keys() <= required | optional,
-            f'{label} has unknown fields: {sorted(value.keys() - required - optional)}')
-
-
-def string(value, label, limit=None, nullable=False):
-    if value is None and nullable:
-        return
-    require(isinstance(value, str) and value.strip() and '\n' not in value and '\r' not in value,
-            f'{label} must be nonempty single-line text')
-    if limit:
-        require(len(value.split()) <= limit, f'{label} exceeds {limit} words')
-
-
-def validate_review(value, label='review'):
-    object_fields(value, {'confidence', 'status'}, set(), label)
-    require(isinstance(value['confidence'], str) and value['confidence'] in CONFIDENCE_RATINGS,
-            f'{label} has unknown confidence')
-    require(isinstance(value['status'], str) and value['status'] in REVIEW_STATUSES,
-            f'{label} has unknown review status')
+def map_path(bundle):
+    stem = bundle['manifest'].name.removesuffix('-session.yaml')
+    return safe(bundle['root'], f'cleaned/{stem}-scene-map.json')
 
 
 def load(session_yaml, vault_root=VAULT, *, allow_unknown_dates=False, allow_source_changes=False):
-    bundle = polished_source.load(session_yaml, allow_unknown_dates=allow_unknown_dates,
-                        allow_source_changes=allow_source_changes)
-    vault = Path(vault_root).resolve()
-    require(bundle['manifest'].is_relative_to(vault), 'Session YAML must be inside the selected vault')
-    session_relative = bundle['manifest'].relative_to(vault).as_posix()
-    safe(vault, session_relative)
-    lines = {}
-    line = bundle['header'].count('\n') + 1
-    for turn in bundle['turns']:
-        for uid, _, _ in turn['spans']:
-            lines.setdefault(uid, line)
-        line += turn['raw'].count('\n')
-    sources = {polished_source.SOURCE_ID: bundle['sourceSha256']}
-    artifacts = bundle['data']['transcriptProcessing']['artifacts']
-    if artifacts.get('cleaned'):
-        sources['transcriptProcessing.artifacts.cleaned'] = bundle['fingerprints'][artifacts['cleaned']['path']]
-    metadata = {k: v for k, v in bundle['data'].items() if k != 'interactionExtraction'}
-    inputs = {'sessionYamlDigest': digest(metadata), 'sources': sources}
-    stem = bundle['manifest'].name.removesuffix('-session.yaml')
-    bundle.update(vault=vault, sessionYaml=session_relative, groups=polished_source.turn_groups(bundle['turns']), lines=lines, inputs=inputs,
-                  positions={uid: i for i, (uid, _, _) in enumerate(bundle['coverage'])},
-                  mapPath=safe(bundle['root'], f'cleaned/{stem}-scene-map.json'))
-    bundle['inputDigest'] = digest({'sessionYaml': session_relative, 'inputs': inputs})
+    bundle = polished_source.load(session_yaml, vault_root, allow_unknown_dates=allow_unknown_dates,
+                                  allow_source_changes=allow_source_changes)
+    bundle['mapPath'] = map_path(bundle)
     return bundle
-
-
-def source(start, end):
-    return {'kind': 'transcript', 'sourceId': polished_source.SOURCE_ID, 'startUid': start, 'endUid': end}
-
-
-def source_bounds(bundle, value, label, boundary=True):
-    object_fields(value, {'kind', 'sourceId', 'startUid', 'endUid'}, set(), label)
-    require(value['kind'] == 'transcript' and value['sourceId'] == polished_source.SOURCE_ID,
-            f'{label} must reference the YAML polished transcript artifact')
-    for key in ('startUid', 'endUid'):
-        require(isinstance(value[key], str) and value[key] in bundle['positions'],
-                f'{label} has unknown {key}: {value[key]}')
-    start, end = (bundle['positions'][value[k]] for k in ('startUid', 'endUid'))
-    require(start <= end, f'{label} range is reversed')
-    if boundary:
-        require(value['startUid'] in {g['startUid'] for g in bundle['groups']}
-                and value['endUid'] in {g['endUid'] for g in bundle['groups']},
-                f'{label} boundary splits a polished turn or shared UID group')
-    return start, end
 
 
 def date_value(value, label):
@@ -200,12 +123,6 @@ def build(bundle, proposal):
     return document
 
 
-def check_inputs(bundle):
-    for relative, expected in bundle['fingerprints'].items():
-        require(sha(safe(bundle['root'], relative).read_bytes()) == expected,
-                f'Input changed during mapping: {relative}')
-
-
 def save(bundle, proposal, expected=None):
     document = build(bundle, proposal)
     with lock(bundle['root']):
@@ -223,32 +140,10 @@ def save(bundle, proposal, expected=None):
     return document
 
 
-def window(bundle, start_uid=None, end_uid=None, view='auto'):
-    require(view in {'auto', 'polished'}, 'Unknown reading view')
-    start_uid = start_uid or bundle['coverage'][0][0]
-    end_uid = end_uid or bundle['coverage'][-1][0]
-    start, end = source_bounds(bundle, source(start_uid, end_uid), 'reading window', boundary=False)
-    selected = [g for g in bundle['groups']
-                if bundle['positions'][g['endUid']] >= start and bundle['positions'][g['startUid']] <= end]
-    return 'View: polished source\n\n' + ''.join(
-        f"[{group['startUid']}–{group['endUid']}]\n" + ''.join(turn['body'] for turn in group['turns'])
-        for group in selected)
-
-
 def read_map(bundle, path=None):
     document = json.loads(Path(path or bundle['mapPath']).read_text(encoding='utf-8'))
     validate(bundle, document)
     return document
-
-
-def cell(value):
-    return str(value or '—').replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('|', '\\|').replace('\n', ' ')
-
-
-def source_link(bundle, ref):
-    label = f"{ref['startUid']}–{ref['endUid']}"
-    line = bundle['lines'][ref['startUid']]
-    return f"[{label}](<{quote(str(bundle['source']), safe='/')}:{line}>)"
 
 
 def issue_line(bundle, issue):

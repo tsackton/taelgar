@@ -33,6 +33,7 @@ class EnvironmentLedgerTest(unittest.TestCase):
                            root=root, source=transcript, sourceSha256=hashlib.sha256(transcript.read_bytes()).hexdigest(),
                            sessionYaml=str(self.manifest.relative_to(vault)),
                            fingerprints={str(self.manifest.relative_to(root)): hashlib.sha256(self.manifest.read_bytes()).hexdigest()},
+                           positions={'u01': 0}, groupIndex={'u01': 0},
                            groups=[dict(startUid='u01', endUid='u01', turns=[dict(body=narration)])])
         evidence = dict(startUid='u01', endUid='u01', quote=narration)
         common = dict(place='Valley', basis='observed', evidence=[evidence], review='accepted')

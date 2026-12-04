@@ -9,7 +9,8 @@ import yaml
 
 sys.dont_write_bytecode = True
 import observation_io as observations
-from observation_io import open_bundle, provenance, require, scene_map
+from session_artifacts import object_fields, string
+from observation_io import open_bundle, provenance, require
 
 KEY = 'environment-observations'
 VERSION = '0.1-environment-observations'
@@ -29,11 +30,10 @@ def destination(kind):
 
 def validate(bundle, document):
     observations.validate_header(bundle, document, KEY, VERSION)
-    groups = observations.evidence_groups(bundle)
     seen = set()
     for row in document['observations']:
-        scene_map.object_fields(row, {'id', 'place', 'kind', 'basis', 'description', 'evidence', 'review'},
-                                {'date', 'attribution', 'note'}, 'environment observation')
+        object_fields(row, {'id', 'place', 'kind', 'basis', 'description', 'evidence', 'review'},
+                      {'date', 'attribution', 'note'}, 'environment observation')
         ident = row['id']
         require(isinstance(ident, str) and re.fullmatch(r'e[0-9]+', ident) and ident not in seen,
                 'Environment IDs must be unique e IDs')
@@ -48,8 +48,8 @@ def validate(bundle, document):
                 f'{ident} has unknown review status')
         for field in ('place', 'description', 'date', 'attribution', 'note'):
             if field in row:
-                scene_map.string(row[field], f'{ident} {field}')
-        observations.check_evidence(groups, row['evidence'], 'environment')
+                string(row[field], f'{ident} {field}')
+        observations.check_evidence(bundle, row['evidence'], 'environment')
 
 
 def load_environment(manifest):

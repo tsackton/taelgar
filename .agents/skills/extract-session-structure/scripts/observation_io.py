@@ -8,19 +8,18 @@ import sys
 import yaml
 
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'map-transcript-scenes/scripts'))
-import scene_map
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript/scripts'))
+import polished_source
+import session_artifacts as artifacts
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
 from session_bundles import session_identity, session_number
-from transcript_core import atomic, current_hash, lock, safe
-
-require = scene_map.require
+from transcript_core import atomic, current_hash, lock, require, safe, sha
 
 
 def open_bundle(manifest):
     manifest = manifest.resolve()
-    identity = session_identity(manifest, vault=scene_map.VAULT)
-    bundle = scene_map.load(manifest, vault_root=scene_map.VAULT, allow_unknown_dates=True)
+    identity = session_identity(manifest, vault=polished_source.VAULT)
+    bundle = polished_source.load(manifest, vault_root=polished_source.VAULT, allow_unknown_dates=True)
     bundle['sessionIdentity'] = identity
     return bundle
 
@@ -39,12 +38,12 @@ def output_path(manifest, directory, key):
 
 def validate_header(bundle, document, key, version):
     label = key.split('-')[0]
-    scene_map.object_fields(document, {'schemaVersion', 'provenance', 'observations'},
+    artifacts.object_fields(document, {'schemaVersion', 'provenance', 'observations'},
                             {'sessionNote', 'limitations'}, key)
     require(document['schemaVersion'] == version, f'Unsupported {label} observation format')
     require(document['provenance'] == provenance(bundle), f'Stale source for {key}')
     if 'sessionNote' in document:
-        scene_map.string(document['sessionNote'], 'sessionNote')
+        artifacts.string(document['sessionNote'], 'sessionNote')
         path = safe(bundle['vault'], document['sessionNote'])
         require(path.is_file() and path.suffix == '.md', f'Missing {label} session note')
         with path.open(encoding='utf-8-sig') as note:
@@ -64,24 +63,22 @@ def validate_header(bundle, document, key, version):
                 (fields.get('campaign'), session_number(fields.get('sessionNumber'))) == bundle['sessionIdentity'],
                 f'{label.capitalize()} session note refers to a different campaign or session')
     if 'limitations' in document:
-        scene_map.string(document['limitations'], f'{label} limitations')
+        artifacts.string(document['limitations'], f'{label} limitations')
     require(isinstance(document['observations'], list), f'{label.capitalize()} observations must be a list')
 
 
-def evidence_groups(bundle):
-    return {(g['startUid'], g['endUid']): g['turns'] for g in bundle['groups']}
-
-
-def check_evidence(groups, items, label):
+def check_evidence(bundle, items, label):
     require(isinstance(items, list) and items, f'{label.capitalize()} needs exact transcript evidence')
     for item in items:
-        scene_map.object_fields(item, {'startUid', 'endUid', 'quote'}, set(), f'{label} evidence')
+        artifacts.object_fields(item, {'startUid', 'endUid', 'quote'}, set(), f'{label} evidence')
         for field in ('startUid', 'endUid'):
-            scene_map.string(item[field], field)
-        turns = groups.get((item['startUid'], item['endUid']))
-        require(turns, f'Cite one whole polished UID group per {label} quote')
+            artifacts.string(item[field], field)
+        first, last = item['startUid'], item['endUid']
+        polished_source.evidence_bounds(bundle, first, last, f'{label} quote')
+        group = bundle['groups'][bundle['groupIndex'][first]]
+        require(group['endUid'] == last, f'Cite one whole polished UID group per {label} quote')
         excerpt = item['quote']
-        require(isinstance(excerpt, str) and excerpt.strip() and any(excerpt in t['body'] for t in turns),
+        require(isinstance(excerpt, str) and excerpt.strip() and any(excerpt in t['body'] for t in group['turns']),
                 f"{label.capitalize()} quote missing from {item['startUid']}–{item['endUid']}")
 
 
@@ -119,10 +116,10 @@ def observation_cli(key, version, validate, description):
     path = output_path(manifest, directory, key)
     require(path not in {bundle['root'] / rel for rel in bundle['fingerprints']}, f'{label.capitalize()} output aliases source')
     with lock(bundle['root']):
-        scene_map.check_inputs(bundle)
+        artifacts.check_inputs(bundle)
         raw = path.read_bytes() if path.exists() else None
         previous = json.loads(raw) if raw is not None else {}
-        fingerprint = scene_map.sha(raw) if raw is not None else None
+        fingerprint = sha(raw) if raw is not None else None
         if args.prepare:
             document = previous or dict(schemaVersion=version, provenance=provenance(bundle), observations=[])
             working = dict(previousSha256=fingerprint, document=document)
@@ -133,7 +130,7 @@ def observation_cli(key, version, validate, description):
         draft = json.loads(args.save.read_bytes())
         document = draft['document']
         validate(bundle, document)
-        data = scene_map.encoded(document)
+        data = artifacts.encoded(document)
         if raw == data:
             return
         require(draft['previousSha256'] == fingerprint, f'{label.capitalize()} observations changed. Inspect the latest file.')

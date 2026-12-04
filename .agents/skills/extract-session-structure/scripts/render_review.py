@@ -12,8 +12,9 @@ import sys
 from urllib.parse import quote
 
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'map-transcript-scenes/scripts'))
-import scene_map
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript/scripts'))
+import polished_source
+import session_artifacts as artifacts
 import environment_observations as environment
 import weather_observations as weather
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
@@ -21,7 +22,7 @@ from session_bundles import session_identity
 
 from transcript_core import atomic, current_hash, lock, parse_units, safe, seconds
 
-VAULT = scene_map.VAULT
+VAULT = polished_source.VAULT
 OBSERVATIONS = ((weather, 'Weather in Play'), (environment, 'Climate, biome and human use'))
 
 WATCHES = {'dawn', 'morning', 'midday', 'afternoon', 'dusk', 'midnight'}
@@ -54,7 +55,7 @@ def file_hash(path):
 
 def read_sources(manifest, input_dir, time_path):
     identity = session_identity(manifest, vault=VAULT)
-    bundle = scene_map.load(manifest, vault_root=VAULT, allow_unknown_dates=True)
+    bundle = polished_source.load(manifest, vault_root=VAULT, allow_unknown_dates=True)
     bundle['sessionIdentity'] = identity
     stem = manifest.name.removesuffix('-session.yaml')
     paths = {key: input_dir / f'{stem}-{key}.json' for key in VERSIONS}
@@ -156,22 +157,18 @@ def recording_time(bundle, segments, schema_version=LEGACY_SEGMENTS):
     require({unit['uid']: i for i, unit in enumerate(units)} == bundle['positions'],
             'Timed UID source differs from the polished transcript coverage')
     bounds = [tuple(round(seconds(v) * 1000) for v in unit['timing'].split('-')) for unit in units]
-    start_group = {g['startUid'] for g in bundle['groups']}
-    end_group = {g['endUid'] for g in bundle['groups']}
-    pos = bundle['positions']
     next_pos = 0
     speech, blocks = [], []
     for segment in segments:
         category = segment['category']
         start, end = (segment['source'][k] for k in ('startUid', 'endUid'))
-        require(category in classes and start in start_group and end in end_group,
-                f"Invalid classification or boundary at {segment['id']}")
-        require(pos[start] == next_pos and pos[end] >= next_pos,
-                f"Segment gap or overlap at {segment['id']}")
-        block = bounds[next_pos:pos[end] + 1]
+        require(category in classes, f"Invalid classification at {segment['id']}")
+        first, last = polished_source.evidence_bounds(bundle, start, end, f"Segment {segment['id']}")
+        require(first == next_pos, f"Segment gap or overlap at {segment['id']}")
+        block = bounds[first:last + 1]
         speech.extend((category, begin, finish) for begin, finish in block)
         blocks.append((category, min(b for b, _ in block), max(e for _, e in block)))
-        next_pos = pos[end] + 1
+        next_pos = last + 1
     require(next_pos == len(units), 'Segments do not cover all timed speech')
     if any(bounds[i][0] < bounds[i - 1][0] for i in range(1, len(bounds))):
         result['notes'].append('Timestamp starts run backwards; clock resets or reordered sources make recording and category durations ambiguous.')
@@ -242,7 +239,7 @@ def check_rows(edit, sources, bundle):
         require(all(row[k] in WATCHES | {None} for k in ('startWatch', 'endWatch')), 'Unknown watch')
         require(row.get('clock', 'adventure') in {'adventure', 'local'}, 'Unknown clock')
         for start, end in row.get('sourceRanges', []):
-            scene_map.source_bounds(bundle, scene_map.source(start, end), 'Supplementary watch evidence')
+            polished_source.evidence_bounds(bundle, start, end, 'Supplementary watch evidence')
         dates = [date.fromisoformat(row[k]) for k in ('startDate', 'endDate') if row.get(k)]
         require(dates == sorted(dates), 'Reversed civil date range')
         if 'dateWindow' in row:
@@ -550,7 +547,7 @@ def main():
     bundle, paths, sources, fingerprints = read_sources(manifest, input_dir, time_path)
 
     with lock(bundle['root']):
-        scene_map.check_inputs(bundle)
+        artifacts.check_inputs(bundle)
         for product, _ in OBSERVATIONS:
             require(product.output_path(manifest, input_dir).exists() == (product.KEY in paths),
                     f'{product.KEY} appeared or disappeared during review')
@@ -580,7 +577,7 @@ def main():
                    'watches': [dict(row, day=watch_day(row)) for row in edit['watches']]}
         if edit.get('contextSources'):
             watches['contextSources'] = edit['contextSources']
-        products = {watch_file: scene_map.encoded(watches),
+        products = {watch_file: artifacts.encoded(watches),
                     review_file: render(bundle, paths, sources, edit, output, timing).encode()}
         expected = edit.get('previous', {})
         require(expected.keys() == previous.keys(), 'Missing previous output snapshot')

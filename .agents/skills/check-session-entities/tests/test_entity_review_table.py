@@ -1,3 +1,4 @@
+import yaml
 import copy
 import json
 import unittest
@@ -89,7 +90,7 @@ class EntityTableTests(unittest.TestCase):
 
     def test_exclusion_survives_interrupted_transaction(self):
         initial = self.call()
-        original = api.scenes.atomic
+        original = api.core.atomic
         failed = False
         def interrupt(root, relative, data):
             nonlocal failed
@@ -97,7 +98,7 @@ class EntityTableTests(unittest.TestCase):
                 failed = True
                 raise OSError('Interrupted exclusion')
             return original(root, relative, data)
-        with patch.object(api.scenes, 'atomic', interrupt):
+        with patch.object(api.core, 'atomic', interrupt):
             with self.assertRaises(OSError):
                 self.call('entityUpdate', token=initial['token'], entity='e001', action='exclude', reason='Incidental mention.')
         recovered = self.call()
@@ -112,9 +113,9 @@ class EntityTableTests(unittest.TestCase):
         scripts.mkdir(exist_ok=True)
         (scripts / 'campaign-registry.json').write_text(json.dumps({'demo': 'Index.md'}), encoding='utf8')
         (scripts.parent / 'Index.md').write_text('---\nname: Demo Campaign\ncampaignDirectory: Campaigns/Demo\nnotePattern: Session {session_padded}.md\nsessionBundleDirectory: _sessions/dunmar-frontier\n---\n', encoding='utf8')
-        data = api.scenes.polished_source.yaml.safe_load(self.f.f.fixture.yaml.read_bytes())
+        data = yaml.safe_load(self.f.f.fixture.yaml.read_bytes())
         data.update(campaign='demo', sessionNumber=1, realWorldDate='2026-05-14')
-        self.f.f.fixture.yaml.write_text(api.scenes.polished_source.yaml.safe_dump(data), encoding='utf8')
+        self.f.f.fixture.yaml.write_text(yaml.safe_dump(data), encoding='utf8')
         # Metadata changes require explicit confirmation before continuing.
         challenge = self.call()
         self.call('confirmSourceChanges', token=challenge['token'])

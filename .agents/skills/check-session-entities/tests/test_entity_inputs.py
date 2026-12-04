@@ -1,3 +1,4 @@
+import yaml
 import copy
 import json
 import os
@@ -36,7 +37,7 @@ class EntityInputTests(unittest.TestCase):
     def test_legacy_vault_hashes_are_ignored_then_removed_on_guarded_save(self):
         doc = json.loads(self.path.read_bytes())
         doc['inputs']['vaultNotes'] = {'People/Grash.md': 'obsolete-sha', 'People/No-longer-consulted.md': 'irrelevant'}
-        self.path.write_bytes(api.scenes.encoded(doc))
+        self.path.write_bytes(api.artifacts.encoded(doc))
         self.f.f.note.write_bytes(b'# Updated\n')
         before = self.path.read_bytes()
         result = self.call()
@@ -90,7 +91,7 @@ class EntityInputTests(unittest.TestCase):
     def test_confirmation_does_not_bypass_invalid_uid_evidence(self):
         doc = json.loads(self.path.read_bytes())
         doc['entities'][0]['occurrences'][0]['source']['startUid'] = 'u9999'
-        self.path.write_bytes(api.scenes.encoded(doc))
+        self.path.write_bytes(api.artifacts.encoded(doc))
         self.change_transcript()
         challenge = self.call()
         before = self.path.read_bytes()
@@ -101,25 +102,25 @@ class EntityInputTests(unittest.TestCase):
 
     def test_note_changes_during_a_guarded_write_are_allowed(self):
         result = self.call()
-        check = api.scenes.check_inputs
+        check = api.artifacts.check_inputs
         def update_note(bundle):
             self.f.f.note.write_bytes(b'# Live note edit\n')
             check(bundle)
-        with patch.object(api.scenes, 'check_inputs', update_note):
+        with patch.object(api.artifacts, 'check_inputs', update_note):
             changed = self.call('entityUpdate', token=result['token'], entity='e001', changes={'importance': 'cameo'})
         self.assertEqual(changed['document']['entities'][0]['importance'], 'cameo')
 
     def test_entity_confirmation_handles_outdated_yaml_source_sha_without_relaxing_other_readers(self):
-        data = api.scenes.polished_source.yaml.safe_load(self.f.f.fixture.yaml.read_bytes())
+        data = yaml.safe_load(self.f.f.fixture.yaml.read_bytes())
         data['transcriptProcessing']['artifacts']['polishedMarkdown']['sha256'] = 'outdated-sha'
-        self.f.f.fixture.yaml.write_bytes(api.scenes.polished_source.yaml.safe_dump(data).encode('utf8'))
+        self.f.f.fixture.yaml.write_bytes(yaml.safe_dump(data).encode('utf8'))
         self.change_transcript()
         challenge = self.call()
         confirmed = self.call('confirmSourceChanges', token=challenge['token'])
         self.assertFalse(confirmed.get('confirmationRequired'))
         self.assertFalse(self.call().get('confirmationRequired'))
         with self.assertRaisesRegex(ValueError, 'YAML fingerprint'):
-            api.scenes.load(self.f.f.fixture.yaml, self.f.f.fixture.vault)
+            api.maps.polished_source.load(self.f.f.fixture.yaml, self.f.f.fixture.vault)
 
     def test_cli_inspection_and_confirmation_use_current_digest_and_expected_map_hash(self):
         self.change_transcript()

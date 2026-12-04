@@ -79,7 +79,7 @@ class EnvironmentObservationsTest(ObservationFixture):
             draft['observations'][0][field] = value
             with self.subTest(field=field), self.assertRaisesRegex(ValueError, error):
                 environment.validate(self.bundle, draft)
-        for field, value, error in [('endUid', 'u0001', 'whole polished UID group'),
+        for field, value, error in [('endUid', 'u0001', 'splits a polished turn or shared UID group'),
                                     ('endUid', ['u0002'], 'endUid must be nonempty single-line text'),
                                     ('quote', 'barley', 'quote missing')]:
             draft = deepcopy(self.doc)

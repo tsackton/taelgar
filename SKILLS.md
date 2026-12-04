@@ -12,7 +12,7 @@ Session tools look up campaign IDs in `_sessions/campaign-registry.json` and use
 
 ## Session preparation
 
-For a recorded session, the core sequence is **transcribe-session → prepare-session-source → process-transcript**. Use **correct-transcript** for later targeted fixes. **session-note-prep** continues from transcript cleanup to the entity map and extracted exchanges. Written-source recap requests go to **generate-legacy-recap**. Start at the step that matches the material you already have. Each step has its own scope and approvals; requesting one does not automatically request the rest.
+For a recorded session, the core sequence is **transcribe-session → prepare-session-source → process-transcript**. Use **correct-transcript** for later targeted fixes. **session-note-prep** continues from transcript cleanup to the entity map and extracted exchanges. Written-source recap requests go to **generate-legacy-recap**. Start at the step that matches the material you already have. Each step has its own scope and approvals; requesting one does not automatically request the rest. Excerpts, entity review, structured extraction, and the optional scene mapper share the polished transcript reader for UID ranges and source links.
 
 Transcript processing and structured session reviews use registered numbered bundles with a single session manifest. Recaps and excerpts can also be drafted from supplied sources.
 

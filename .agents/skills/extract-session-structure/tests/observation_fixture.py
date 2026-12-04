@@ -19,7 +19,7 @@ class ObservationFixture(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.vault = Path(temp.name).resolve()
-        for target in (review, weather.scene_map):
+        for target in (review, review.polished_source):
             setting = patch.object(target, 'VAULT', self.vault)
             setting.start()
             self.addCleanup(setting.stop)

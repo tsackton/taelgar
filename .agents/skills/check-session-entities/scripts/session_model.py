@@ -15,9 +15,11 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import entity_map as entities
 import jsonschema
+import polished_source
+from transcript_core import require, safe
 
-scenes = entities.scenes
-require = scenes.require
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'map-transcript-scenes/scripts'))
+
 SCHEMA = Path(__file__).resolve().parents[1] / 'references/session.schema.json'
 
 
@@ -35,15 +37,15 @@ def unique(rows, key, label):
 
 
 def span(bundle, ref):
-    a, z = scenes.source_bounds(bundle, ref, 'source')
+    a, z = polished_source.source_bounds(bundle, ref, 'source')
     return set(range(a, z + 1))
 
 
-def validate(document, vault_root=scenes.VAULT, require_coverage=False):
+def validate(document, vault_root=polished_source.VAULT, require_coverage=False):
     validate_schema(document)
     vault = Path(vault_root).resolve()
-    manifest = scenes.safe(vault, document['sessionYaml'])
-    bundle = scenes.load(manifest, vault)
+    manifest = safe(vault, document['sessionYaml'])
+    bundle = polished_source.load(manifest, vault)
     require(bundle['sessionYaml'] == document['sessionYaml'], 'Noncanonical sessionYaml path')
     played = unique(document.get('scenes', []), 'index', 'scene index')
     contexts = unique(document.get('contextBlocks', []), 'index', 'context index')
@@ -54,7 +56,7 @@ def validate(document, vault_root=scenes.VAULT, require_coverage=False):
         require(list(collection) == sorted(collection), f'{label} indexes must be ordered')
         last = -1
         for row in collection.values():
-            a, z = scenes.source_bounds(bundle, row['source'], label)
+            a, z = polished_source.source_bounds(bundle, row['source'], label)
             require(a > last, f'{label} ranges overlap or are out of order')
             last = z
             own = set(range(a, z + 1))
@@ -94,10 +96,9 @@ def validate(document, vault_root=scenes.VAULT, require_coverage=False):
             require(q['id'] not in quotes, 'Duplicate quote ID')
             own = span(bundle, q['source'])
             require(own <= allowed, 'Quote outside interaction anchors')
-            a, z = min(own), max(own)
-            turns = [t for g in bundle['groups']
-                     if bundle['positions'][g['startUid']] >= a and bundle['positions'][g['endUid']] <= z
-                     for t in g['turns']]
+            ref = q['source']
+            groups = polished_source.passage_groups(bundle, ref['startUid'], ref['endUid'])
+            turns = (turn for group in groups for turn in group['turns'])
             original = ''.join(t['body'] for t in turns)
             require(q['text'] in original, 'Quote is not verbatim polished source text')
             quotes[q['id']] = row['entity']
@@ -113,11 +114,13 @@ def validate(document, vault_root=scenes.VAULT, require_coverage=False):
             'semanticReview': 'not established by validation', 'publicationReady': False}
 
 
-def project(session_yaml, vault_root=scenes.VAULT):
+def project(session_yaml, vault_root=polished_source.VAULT):
     """Project identity decisions and source structure, without inventing interactions."""
     bundle = entities.load(session_yaml, vault_root)
     mapped = entities.read_map(bundle)
-    scene_doc = scenes.read_map(bundle)
+    # Only this projection reads an authored scene map.
+    import scene_map
+    scene_doc = scene_map.read_map(bundle, scene_map.map_path(bundle))
     doc = {'schemaVersion': 7, 'sessionYaml': bundle['sessionYaml'],
            'scenes': copy.deepcopy(scene_doc['scenes']), 'sceneReview': copy.deepcopy(scene_doc['review']),
            'contextBlocks': [dict(index=i, **copy.deepcopy(row)) for i, row in

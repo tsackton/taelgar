@@ -29,6 +29,7 @@ class RecordingTimeTest(unittest.TestCase):
                     data=dict(transcriptProcessing=dict(artifacts={artifact: {'path': 'timed.md'}})),
                     fingerprints={'timed.md': hashlib.sha256(raw).hexdigest()},
                     positions={uid: index for index, (uid, _) in enumerate(rows)},
+                    groupIndex={uid: index for index, (uid, _) in enumerate(rows)},
                     groups=[dict(startUid=uid, endUid=uid) for uid, _ in rows])
 
     def render(self, bundle, timing):
@@ -100,12 +101,13 @@ class RecordingTimeTest(unittest.TestCase):
         bundle = self.bundle([('u0001', '00:00:00.000-00:00:01.000'),
                               ('u0004', '00:00:02.000-00:00:03.000'),
                               ('u0010', '00:00:04.000-00:00:05.000')])
+        bundle['groupIndex'] = {'u0001': 0, 'u0004': 0, 'u0010': 1}
         bundle['groups'] = [dict(startUid='u0001', endUid='u0004'),
                             dict(startUid='u0010', endUid='u0010')]
         timing = review.recording_time(bundle, [segment('s1', 'combat', 'u0001', 'u0004'),
                                                 segment('s2', 'gameplay', 'u0010', 'u0010')])
         self.assertEqual(sum(timing['speaking'].values()), 3000)
-        with self.assertRaisesRegex(ValueError, 'Invalid classification or boundary'):
+        with self.assertRaisesRegex(ValueError, 'splits a polished turn or shared UID group'):
             review.recording_time(bundle, [segment('s1', 'combat', 'u0001', 'u0001')])
 
     def test_prepared_fallback_ignores_polished_character_offsets(self):

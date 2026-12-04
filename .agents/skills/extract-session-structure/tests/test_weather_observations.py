@@ -68,7 +68,7 @@ class PlayedWeatherTest(ObservationFixture):
         weather.validate(self.bundle, self.doc)
         cite = self.row['evidence'][0]
         cite['endUid'] = 'u0001'
-        with self.assertRaisesRegex(ValueError, 'whole polished UID group'):
+        with self.assertRaisesRegex(ValueError, 'splits a polished turn or shared UID group'):
             weather.validate(self.bundle, self.doc)
         cite['endUid'] = 'u0002'
         cite['quote'] = 'elaborate paraphrase'

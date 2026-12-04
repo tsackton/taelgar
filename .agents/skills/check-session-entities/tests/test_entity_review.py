@@ -26,7 +26,7 @@ class EntityReviewTests(unittest.TestCase):
         return api.dispatch({'sessionYaml': self.yaml, 'command': command, **fields}, self.f.fixture.vault)
 
     def test_inspect_does_not_write_and_evidence_is_uid_bound(self):
-        reader = api.scenes.polished_source
+        reader = api.maps.polished_source
         with patch.object(reader, 'read_polished', wraps=reader.read_polished) as read:
             result = self.call()
         read.assert_called_once()
@@ -76,7 +76,7 @@ class EntityReviewTests(unittest.TestCase):
 
     def test_interrupted_write_is_recovered_once(self):
         result = self.call()
-        original = api.scenes.atomic
+        original = api.core.atomic
         failed = False
         def interrupt(root, relative, data):
             nonlocal failed
@@ -84,7 +84,7 @@ class EntityReviewTests(unittest.TestCase):
                 failed = True
                 raise OSError('Simulated interruption')
             return original(root, relative, data)
-        with patch.object(api.scenes, 'atomic', interrupt):
+        with patch.object(api.core, 'atomic', interrupt):
             with self.assertRaisesRegex(OSError, 'interruption'):
                 self.call('entityUpdate', token=result['token'], entity='e001', changes={'status': 'humanReviewed'})
         recovered = self.call()

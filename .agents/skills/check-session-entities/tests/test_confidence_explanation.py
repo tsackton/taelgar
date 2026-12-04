@@ -35,7 +35,7 @@ class ConfidenceExplanationTests(unittest.TestCase):
         proposal['entities'][0]['review']['confidence'] = 'medium'
         document = api.maps.build(self.f.f.load(), proposal)
         bundle = self.f.f.bundle
-        api.scenes.atomic(bundle['root'], bundle['entityPath'].relative_to(bundle['root']), api.scenes.encoded(document))
+        api.core.atomic(bundle['root'], bundle['entityPath'].relative_to(bundle['root']), api.artifacts.encoded(document))
         self.assertNotIn('confidenceExplanation', self.call()['document']['entities'][0])
         self.save(proposal)
         proposal['entities'][0]['importance'] = 'star'
@@ -56,7 +56,7 @@ class ConfidenceExplanationTests(unittest.TestCase):
         proposal = copy.deepcopy(self.f.f.proposal)
         proposal['entities'][0]['review']['confidence'] = 'medium'
         bundle = self.f.f.bundle
-        api.scenes.atomic(bundle['root'], bundle['entityPath'].relative_to(bundle['root']), api.scenes.encoded(api.maps.build(self.f.f.load(), proposal)))
+        api.core.atomic(bundle['root'], bundle['entityPath'].relative_to(bundle['root']), api.artifacts.encoded(api.maps.build(self.f.f.load(), proposal)))
         result = self.call()
         result = self.call('entityUpdate', token=result['token'], entity='e001', changes={'status': 'humanReviewed'})
         proposal['entities'][0]['review']['status'] = 'humanReviewed'

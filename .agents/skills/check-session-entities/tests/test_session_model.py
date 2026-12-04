@@ -33,7 +33,7 @@ class SessionModelTests(unittest.TestCase):
                                       enumerate(self.f.proposal['contextBlocks'], 1)],
                     'entities': [{'id': 'e1', 'kind': 'divine', 'label': 'The old king'}],
                     'interactions': [{'id': 'i1', 'entity': 'e1', 'contexts': [2], 'interaction': 'mentioned',
-                                      'passages': [{'source': m.scenes.source('u0006', 'u0006')}]}]}
+                                      'passages': [{'source': m.polished_source.source('u0006', 'u0006')}]}]}
 
     def check(self, doc=None, complete=True):
         return m.validate(self.doc if doc is None else doc, self.f.vault, require_coverage=complete)
@@ -58,7 +58,7 @@ class SessionModelTests(unittest.TestCase):
     def test_direct_divine_encounter_is_allowed_with_played_scene(self):
         self.doc['interactions'][0].update(scenes=[1], interaction='interacted')
         del self.doc['interactions'][0]['contexts']
-        self.doc['interactions'][0]['passages'][0]['source'] = m.scenes.source('u0002', 'u0004')
+        self.doc['interactions'][0]['passages'][0]['source'] = m.polished_source.source('u0002', 'u0004')
         self.check()
 
     def test_requires_at_least_one_valid_anchor(self):
@@ -74,7 +74,7 @@ class SessionModelTests(unittest.TestCase):
         for mutation in (
             lambda d: d['contextBlocks'][1].update(index=1),
             lambda d: d['scenes'].append(copy.deepcopy(d['scenes'][0])),
-            lambda d: d['contextBlocks'][1].update(source=m.scenes.source('u0005', 'u0006')),
+            lambda d: d['contextBlocks'][1].update(source=m.polished_source.source('u0005', 'u0006')),
         ):
             doc = copy.deepcopy(self.doc)
             mutation(doc)
@@ -82,7 +82,7 @@ class SessionModelTests(unittest.TestCase):
                 self.check(doc)
 
     def test_passage_cannot_cross_unreferenced_scenes_or_split_turn(self):
-        for ref in (m.scenes.source('u0002', 'u0004'), m.scenes.source('u0003', 'u0003')):
+        for ref in (m.polished_source.source('u0002', 'u0004'), m.polished_source.source('u0003', 'u0003')):
             doc = copy.deepcopy(self.doc)
             doc['interactions'][0]['passages'][0]['source'] = ref
             with self.assertRaises(ValueError):
@@ -91,7 +91,7 @@ class SessionModelTests(unittest.TestCase):
     def test_verbatim_quotes_and_featured_quote_ownership(self):
         row = self.doc['interactions'][0]
         row['quotes'] = [{'id': 'q1', 'type': 'whole', 'text': 'the old king also used this hall.',
-                          'source': m.scenes.source('u0006', 'u0006')}]
+                          'source': m.polished_source.source('u0006', 'u0006')}]
         self.doc['entities'][0]['aiSuggestedFeaturedQuotes'] = ['q1']
         self.check()
         row['quotes'][0]['text'] = 'The old king personally greets you.'
@@ -148,7 +148,7 @@ class SessionModelTests(unittest.TestCase):
             self.check()
         self.doc['interactions'][0]['entity'] = 'e1'
         self.doc['interactions'][0]['quotes'] = [{'id': 'q1', 'type': 'whole', 'text': 'We reach the mountain shrine.',
-                                                'source': m.scenes.source('u0005', 'u0005')}]
+                                                'source': m.polished_source.source('u0005', 'u0005')}]
         with self.assertRaisesRegex(ValueError, 'outside interaction'):
             self.check()
 
@@ -162,13 +162,13 @@ class SessionModelTests(unittest.TestCase):
             'importance': 'cameo',
             'identifiedLater': True,
             'confidenceExplanation': 'The name and source passage uniquely identify this divine being.',
-            'occurrences': [{'source': m.scenes.source('u0006', 'u0006')}],
+            'occurrences': [{'source': m.polished_source.source('u0006', 'u0006')}],
             'review': {'confidence': 'high', 'status': 'unreviewed'}}]})
         # Entities can be completed first; projection separately requires scenes.
         with self.assertRaises(FileNotFoundError):
             m.project(self.f.yaml, self.f.vault)
         self.f.proposal['scenes'][0].update(timeStart='After breakfast', timeEnd='Before noon')
-        m.scenes.save(self.f.bundle, self.f.proposal)
+        fixture.m.save(self.f.bundle, self.f.proposal)
         before = {p: p.read_bytes() for p in self.f.root.rglob('*') if p.is_file()}
         doc = m.project(self.f.yaml, self.f.vault)
         self.assertEqual(doc['entities'][0]['kind'], 'divine')
@@ -190,7 +190,7 @@ class SessionModelTests(unittest.TestCase):
         self.assertEqual(m.project(self.f.yaml, self.f.vault), doc)
         scene_path = self.f.bundle['mapPath']
         scene_doc = json.loads(scene_path.read_text(encoding='utf-8'))
-        scene_path.write_bytes(m.scenes.encoded(dict(scene_doc, schemaVersion=1)))
+        scene_path.write_bytes(fixture.m.encoded(dict(scene_doc, schemaVersion=1)))
         with self.assertRaisesRegex(ValueError, 'Unsupported scene-map version'):
             m.project(self.f.yaml, self.f.vault)
         scene_doc['inputs']['sessionYamlDigest'] = 'stale'
@@ -203,7 +203,7 @@ class SessionModelTests(unittest.TestCase):
         label = 'Gräsh Δ'
         proposal = {'entities': [{'id': 'e1', 'kind': 'npc', 'label': label,
                      'importance': 'supporting',
-                     'occurrences': [{'source': m.scenes.source('u0002', 'u0004')}],
+                     'occurrences': [{'source': m.polished_source.source('u0002', 'u0004')}],
                      'review': {'confidence': 'high', 'status': 'unreviewed'}}]}
         proposal_path = self.f.root / 'proposal.json'
         proposal_path.write_text(json.dumps(proposal, ensure_ascii=False), encoding='utf-8')

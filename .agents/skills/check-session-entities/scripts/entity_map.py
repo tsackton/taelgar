@@ -12,17 +12,20 @@ from urllib.parse import quote
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript' / 'scripts'))
+import yaml
+import polished_source
+import session_artifacts as artifacts
+import transcript_core as core
 import entity_review_store as review_store
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'map-transcript-scenes' / 'scripts'))
-import scene_map as scenes
 
-require = scenes.require
-fields = scenes.object_fields
-string = scenes.string
+require = core.require
+fields = artifacts.object_fields
+string = artifacts.string
 KINDS = {'npc', 'divine', 'item', 'organization'}
 IMPORTANCE = ('star', 'supporting', 'cameo')
-CONFIDENCE = scenes.CONFIDENCE_RATINGS
-STATUS = scenes.REVIEW_STATUSES
+CONFIDENCE = artifacts.CONFIDENCE_RATINGS
+STATUS = artifacts.REVIEW_STATUSES
 SCHEMA_VERSION = 4
 
 
@@ -33,7 +36,7 @@ def note_path(bundle, value):
             and '..' not in relative.parts, 'Note must be a vault-relative path')
     require(not any(p.startswith(('.', '_')) for p in relative.parts),
             'Private/support paths cannot be entity evidence or targets')
-    path = scenes.safe(bundle['vault'], value)
+    path = core.safe(bundle['vault'], value)
     require(path.suffix == '.md' and path.is_file(), f'Note does not exist: {value}')
     return path
 
@@ -55,17 +58,20 @@ def inspected_notes(bundle, notes):
     return paths
 
 
-def load(session_yaml, vault_root=scenes.VAULT, notes=()):
-    # Reuse source/UID parsing only; scenes.load does not read a scene map.
-    data = scenes.polished_source.yaml.safe_load(Path(session_yaml).read_bytes())
+def entity_path(bundle):
+    stem = bundle['manifest'].name.removesuffix('-session.yaml')
+    return core.safe(bundle['root'], f'cleaned/{stem}-entity-map.json')
+
+
+def load(session_yaml, vault_root=polished_source.VAULT, notes=()):
+    data = yaml.safe_load(Path(session_yaml).read_bytes())
     bundle = (load_narrative(session_yaml, vault_root)
               if isinstance(data, dict) and data.get('sourceType') == 'narrative'
-              else scenes.load(session_yaml, vault_root, allow_unknown_dates=True, allow_source_changes=True))
+              else polished_source.load(session_yaml, vault_root, allow_unknown_dates=True, allow_source_changes=True))
     inputs = {'sessionInputs': bundle['inputs']}
-    stem = bundle['manifest'].name.removesuffix('-session.yaml')
     bundle.update(entityInputs=inputs, inspectedNotes=inspected_notes(bundle, notes),
-                  entityPath=scenes.safe(bundle['root'], f'cleaned/{stem}-entity-map.json'))
-    bundle['entityInputDigest'] = scenes.digest({'sessionYaml': bundle['sessionYaml'], 'inputs': inputs})
+                  entityPath=entity_path(bundle))
+    bundle['entityInputDigest'] = artifacts.digest({'sessionYaml': bundle['sessionYaml'], 'inputs': inputs})
     return bundle
 
 
@@ -75,12 +81,12 @@ def load_narrative(session_yaml, vault_root):
     require(manifest.name.endswith('-session.yaml') and manifest.parent.name == 'cleaned',
             'Expected cleaned/<stem>-session.yaml inside a session bundle')
     root, vault = manifest.parent.parent.resolve(), Path(vault_root).resolve()
-    manifest = scenes.safe(root, 'cleaned/' + manifest.name)
+    manifest = core.safe(root, 'cleaned/' + manifest.name)
     require(manifest.is_relative_to(vault), 'Session YAML must be inside the selected vault')
     relative = manifest.relative_to(vault).as_posix()
-    scenes.safe(vault, relative)
+    core.safe(vault, relative)
     raw_yaml = manifest.read_bytes()
-    data = scenes.polished_source.yaml.safe_load(raw_yaml)
+    data = yaml.safe_load(raw_yaml)
     require(isinstance(data, dict) and data.get('sourceType') == 'narrative',
             'YAML sourceType must be narrative')
     registered = data.get('preparedSourcePath')
@@ -93,7 +99,7 @@ def load_narrative(session_yaml, vault_root):
         expected = (root.name, 'cleaned', f'{stem}-source-prepared.md')
         require(path.parts[-3:] == expected, 'Unexpected legacy preparedSourcePath')
         path = Path('cleaned') / path.name
-    source = scenes.safe(root, path.as_posix())
+    source = core.safe(root, path.as_posix())
     require(source != manifest and source.suffix == '.md', 'Invalid narrative source path')
     raw = source.read_bytes()
     units, positions, lines = [], {}, {}
@@ -107,19 +113,18 @@ def load_narrative(session_yaml, vault_root):
         positions[uid], lines[uid] = len(units), line
         units.append((uid, text))
     require(units, 'Narrative source is empty')
-    inputs = {'sessionYamlDigest': scenes.digest({k: v for k, v in data.items() if k != 'interactionExtraction'}),
-              'sources': {'preparedSourcePath': scenes.sha(raw)}}
+    inputs = {'sessionYamlDigest': artifacts.digest({k: v for k, v in data.items() if k != 'interactionExtraction'}),
+              'sources': {'preparedSourcePath': core.sha(raw)}}
     return {'root': root, 'vault': vault, 'manifest': manifest, 'data': data,
             'sessionYaml': relative, 'source': source, 'narrativeUnits': units,
             'positions': positions, 'lines': lines, 'inputs': inputs,
-            'fingerprints': {manifest.relative_to(root).as_posix(): scenes.sha(raw_yaml),
-                             source.relative_to(root).as_posix(): scenes.sha(raw)},
-            'mapPath': scenes.safe(root, f'cleaned/{stem}-scene-map.json')}
+            'fingerprints': {manifest.relative_to(root).as_posix(): core.sha(raw_yaml),
+                             source.relative_to(root).as_posix(): core.sha(raw)}}
 
 
 def source_bounds(bundle, value, label):
     if 'narrativeUnits' not in bundle:
-        return scenes.source_bounds(bundle, value, label)
+        return polished_source.source_bounds(bundle, value, label)
     fields(value, {'kind', 'sourceId', 'startUid', 'endUid'}, set(), label)
     require(value['kind'] == 'narrative' and value['sourceId'] == 'preparedSourcePath',
             f'{label} must reference the YAML prepared narrative')
@@ -133,7 +138,7 @@ def source_bounds(bundle, value, label):
 
 def window(bundle, start_uid, end_uid):
     if 'narrativeUnits' not in bundle:
-        return scenes.window(bundle, start_uid, end_uid, 'polished')
+        return polished_source.window(bundle, start_uid, end_uid, 'polished')
     ref = {'kind': 'narrative', 'sourceId': 'preparedSourcePath',
            'startUid': start_uid, 'endUid': end_uid}
     start, end = source_bounds(bundle, ref, 'reading window')
@@ -181,8 +186,8 @@ def acknowledge_sources(bundle, document, state):
     before = copy.deepcopy(document)
     document['inputs'] = copy.deepcopy(bundle['entityInputs'])
     validate(bundle, document)
-    scenes.check_inputs(bundle)
-    review_store.commit(bundle, scenes, before, document, state, 'human', 'confirmSourceChanges',
+    artifacts.check_inputs(bundle)
+    review_store.commit(bundle, before, document, state, 'human', 'confirmSourceChanges',
                         reason='Human confirmed continuing with the current transcript/session inputs.')
     return document
 
@@ -191,7 +196,7 @@ def validate(bundle, document):
     fields(document, {'schemaVersion', 'sessionYaml', 'inputs', 'entities'},
            {'exclusions', 'evidenceNotes'}, 'entity map')
     if type(document['schemaVersion']) is int and document['schemaVersion'] == 2:
-        raise scenes.MapError('Entity-map v2 needs explicit removal of entity reasons, exclusion occurrence arrays, session importance assessment, and a guarded version 4 save')
+        raise core.PipelineError('Entity-map v2 needs explicit removal of entity reasons, exclusion occurrence arrays, session importance assessment, and a guarded version 4 save')
     require(type(document['schemaVersion']) is int and document['schemaVersion'] in (3, SCHEMA_VERSION),
             'Unsupported entity-map version; recheck legacy decisions and save as version 4')
     rated = document['schemaVersion'] == SCHEMA_VERSION
@@ -229,7 +234,7 @@ def validate(bundle, document):
             require(bool(row.get('note')), 'Later identification requires a chosen note')
         if 'confidenceExplanation' in row:
             string(row['confidenceExplanation'], 'confidenceExplanation', limit=40)
-        scenes.validate_review(row['review'])
+        artifacts.validate_review(row['review'])
         confidence, status = row['review']['confidence'], row['review']['status']
         if 'note' in row:
             string(row['note'], 'note', nullable=True)
@@ -265,15 +270,15 @@ def build(bundle, proposal):
 
 def save(bundle, proposal, expected=None):
     document = build(bundle, proposal)
-    with scenes.lock(bundle['root']):
-        scenes.check_inputs(bundle)
-        path = scenes.safe(bundle['root'], bundle['entityPath'].relative_to(bundle['root']))
-        protected = {scenes.safe(bundle['root'], p) for p in bundle['fingerprints']}
-        protected.add(bundle['mapPath'])
+    with core.lock(bundle['root']):
+        artifacts.check_inputs(bundle)
+        path = entity_path(bundle)
+        require(path == bundle['entityPath'], 'Entity output must be the session entity map')
+        protected = {core.safe(bundle['root'], p) for p in bundle['fingerprints']}
         require(path not in protected, 'Entity output aliases an input')
         if path.exists():
             require(path.is_file() and path.stat().st_nlink == 1, 'Entity map must be regular, not a hard link')
-            require(expected is not None and scenes.sha(path.read_bytes()) == expected,
+            require(expected is not None and core.sha(path.read_bytes()) == expected,
                     'Existing entity map requires its inspected --expect-sha256')
         else:
             require(expected is None, 'Expected entity map is missing')
@@ -286,11 +291,11 @@ def save(bundle, proposal, expected=None):
             if row['review']['confidence'] in ('medium', 'low') and not row.get('confidenceExplanation'):
                 require(previous.get(row['id']) == row or previous.get(row['id'], {}).get('review', {}).get('status') == 'humanReviewed',
                         'New or changed medium/low-confidence decisions require confidenceExplanation; preserve unchanged legacy records instead of inventing a rationale')
-        review_store.protect_human(before, document, scenes)
+        review_store.protect_human(before, document)
         if review_store.review_path(bundle).exists():
-            require('transaction' not in review_store.read(bundle, scenes),
+            require('transaction' not in review_store.read(bundle),
                     'Interrupted entity review; run the review helper inspect to recover before regeneration')
-            state = review_store.current(bundle, scenes)
+            state = review_store.current(bundle)
             for archived in state.get('excludedRecords', []):
                 require(archived['exclusion'] in document.get('exclusions', [])
                         and not any(r['id'] == archived['record']['id'] for r in document['entities']),
@@ -298,9 +303,9 @@ def save(bundle, proposal, expected=None):
             removed = {event['entity'] for event in state['history'] if event['action'] == 'remove'}
             require(not removed.intersection(row['id'] for row in document['entities']),
                     'Do not recreate human-removed entity IDs; reconcile removal feedback first')
-            review_store.commit(bundle, scenes, before, document, state, 'agent', 'regenerate')
+            review_store.commit(bundle, before, document, state, 'agent', 'regenerate')
         else:
-            scenes.atomic(bundle['root'], path.relative_to(bundle['root']), scenes.encoded(document))
+            core.atomic(bundle['root'], path.relative_to(bundle['root']), artifacts.encoded(document))
     return document
 
 
@@ -326,7 +331,7 @@ def preview(bundle, document, entity_id=None, kind=None, importance=None):
     if importance is not None:
         require(importance in IMPORTANCE, 'Unknown importance filter')
         rows = [r for r in rows if r.get('importance') == importance]
-    cell = scenes.cell
+    cell = artifacts.cell
     out = ['# Session entity check', '',
            f"{result['entities']} entities; {result['matched']} vault matches; "
            f"{len(result['reviewPriority'])} review priorities. Structural validation does not establish semantic review.", '']
@@ -345,7 +350,7 @@ def preview(bundle, document, entity_id=None, kind=None, importance=None):
         if row.get('identifiedLater'):
             match += ' — identified later'
         refs = row['occurrences']
-        evidence = ', '.join(scenes.source_link(bundle, r['source']) for r in refs)
+        evidence = ', '.join(polished_source.source_link(bundle, r['source']) for r in refs)
         label = cell(row['label'])
         if row.get('examinedInMirrorOfPast'):
             label += ' — Mirror of the Past: examined'
@@ -362,12 +367,12 @@ def preview(bundle, document, entity_id=None, kind=None, importance=None):
         for row in rows:
             for item in row['occurrences']:
                 ref = item['source']
-                out.extend(['', f"**Source** — {scenes.source_link(bundle, ref)}", '',
+                out.extend(['', f"**Source** — {polished_source.source_link(bundle, ref)}", '',
                             '````text', window(bundle, ref['startUid'], ref['endUid']).rstrip(), '````', ''])
     if not entity_id and kind is None and importance is None and document.get('exclusions'):
         out.extend(['', '## Excluded candidates', ''])
         for row in document['exclusions']:
-            evidence = ', '.join(scenes.source_link(bundle, item['source']) for item in row['occurrences'])
+            evidence = ', '.join(polished_source.source_link(bundle, item['source']) for item in row['occurrences'])
             out.append(f"- **{cell(row['label'])}**: {cell(row['reason'])} — {evidence}")
     return '\n'.join(out) + '\n'
 
@@ -409,15 +414,15 @@ def main():
                       'notes': bundle['inspectedNotes'], 'output': str(bundle['entityPath']),
                       'sourceChanges': source_changes(bundle, existing)
                       if existing.get('schemaVersion') in (3, SCHEMA_VERSION) else [],
-                      'mapSha256': scenes.sha(raw) if raw is not None else None}
+                      'mapSha256': core.sha(raw) if raw is not None else None}
         elif args.command == 'confirm-sources':
             require(args.expect_input_digest == bundle['entityInputDigest'], 'Inputs changed since confirmation; inspect and confirm again')
-            with scenes.lock(bundle['root']):
-                scenes.check_inputs(bundle)
-                require(scenes.sha(bundle['entityPath'].read_bytes()) == args.expect_sha256,
+            with core.lock(bundle['root']):
+                artifacts.check_inputs(bundle)
+                require(core.sha(bundle['entityPath'].read_bytes()) == args.expect_sha256,
                         'Entity map changed since confirmation; inspect again')
                 document = json.loads(bundle['entityPath'].read_bytes())
-                state = review_store.current(bundle, scenes)
+                state = review_store.current(bundle)
                 result = validate(bundle, acknowledge_sources(bundle, document, state))
         elif args.command == 'show':
             print(window(bundle, args.start_uid, args.end_uid), end='')

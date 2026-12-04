@@ -1,3 +1,4 @@
+import yaml
 import copy
 import importlib.util
 import os
@@ -17,14 +18,15 @@ def module(name, path):
 
 
 e = module('entity_map', BASE / 'check-session-entities/scripts/entity_map.py')
-fixtures = module('scene_fixtures', BASE / 'map-transcript-scenes/tests/test_scene_map.py')
+fixtures = module('polished_fixtures', BASE / 'process-transcript/tests/polished_fixture.py')
 
 
 class EntityMapTests(unittest.TestCase):
     def setUp(self):
-        self.fixture = fixtures.SceneMapTests()
+        self.fixture = fixtures.PolishedFixture()
         self.fixture.setUp()
         self.addCleanup(self.fixture.doCleanups)
+        self.scene_path = self.fixture.yaml.with_name('demo-scene-map.json')
         f = self.fixture
         self.note = f.vault / 'People/Grash.md'
         self.note.parent.mkdir()
@@ -33,8 +35,8 @@ class EntityMapTests(unittest.TestCase):
         self.proposal = {'entities': [{
             'id': 'e001', 'kind': 'npc', 'label': 'Grash', 'note': 'People/Grash.md',
             'importance': 'supporting',
-            'occurrences': [{'source': e.scenes.source('u0001', 'u0001')},
-                            {'source': e.scenes.source('u0002', 'u0004')}],
+            'occurrences': [{'source': e.polished_source.source('u0001', 'u0001')},
+                            {'source': e.polished_source.source('u0002', 'u0004')}],
             'review': {'confidence': 'high', 'status': 'unreviewed'}}]}
 
     def load(self, notes=('People/Grash.md',)):
@@ -46,7 +48,7 @@ class EntityMapTests(unittest.TestCase):
     def test_works_from_polished_source_without_scene_map(self):
         doc = self.document()
         self.assertEqual(e.validate(self.bundle, doc)['entities'], 1)
-        self.assertFalse(self.bundle['mapPath'].exists())
+        self.assertFalse(self.scene_path.exists())
         self.assertEqual(doc['schemaVersion'], 4)
         self.assertNotIn('sceneMapSha256', doc['inputs'])
         self.assertNotIn('pcs', doc)
@@ -61,13 +63,13 @@ class EntityMapTests(unittest.TestCase):
         e.save(bundle, self.proposal)
         self.assertIn('Grash ((the guide))', e.preview(bundle, e.read_map(bundle), 'e001'))
         self.assertEqual(source.read_bytes(), original)
-        self.assertFalse(bundle['mapPath'].exists())
+        self.assertFalse(self.scene_path.exists())
 
     def test_unknown_dates_allow_entities_without_relaxing_other_workflows(self):
-        data = e.scenes.polished_source.yaml.safe_load(self.fixture.yaml.read_bytes())
+        data = yaml.safe_load(self.fixture.yaml.read_bytes())
         data['drStart'] = None
         data['drEnd'] = None
-        self.fixture.yaml.write_text(e.scenes.polished_source.yaml.safe_dump(data), encoding='utf-8')
+        self.fixture.yaml.write_text(yaml.safe_dump(data), encoding='utf-8')
         original = self.fixture.yaml.read_bytes()
         bundle = self.load()
         document = e.save(bundle, self.proposal)
@@ -76,28 +78,28 @@ class EntityMapTests(unittest.TestCase):
         self.assertEqual(self.fixture.yaml.read_bytes(), original)
         self.assertIn('Grash', e.preview(bundle, document))
         with self.assertRaisesRegex(ValueError, 'known drStart'):
-            e.scenes.load(self.fixture.yaml, self.fixture.vault)
+            e.polished_source.load(self.fixture.yaml, self.fixture.vault)
         with self.assertRaisesRegex(ValueError, 'known drStart'):
-            e.scenes.polished_source.load(self.fixture.yaml)
+            e.polished_source.load(self.fixture.yaml)
         data['drStart'] = '1747-02-30'
-        self.fixture.yaml.write_text(e.scenes.polished_source.yaml.safe_dump(data), encoding='utf-8')
+        self.fixture.yaml.write_text(yaml.safe_dump(data), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'Invalid drStart'):
             self.load()
         data.update(drStart='1747-03-02', drEnd='1747-03-01')
-        self.fixture.yaml.write_text(e.scenes.polished_source.yaml.safe_dump(data), encoding='utf-8')
+        self.fixture.yaml.write_text(yaml.safe_dump(data), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'drEnd precedes'):
             self.load()
 
     def test_evidence_can_cross_prospective_scene_and_context_boundaries(self):
         doc = self.document()
-        doc['entities'][0]['occurrences'] = [{'source': e.scenes.source('u0001', 'u0006')}]
+        doc['entities'][0]['occurrences'] = [{'source': e.polished_source.source('u0001', 'u0006')}]
         self.assertEqual(e.validate(self.bundle, doc)['entities'], 1)
 
     def test_partial_turn_unknown_and_reversed_ranges_rejected(self):
         for start, end in [('u0003', 'u0004'), ('u0002', 'u0002'),
                            ('u0004', 'u0002'), ('u0009', 'u0009')]:
             doc = self.document()
-            doc['entities'][0]['occurrences'] = [{'source': e.scenes.source(start, end)}]
+            doc['entities'][0]['occurrences'] = [{'source': e.polished_source.source(start, end)}]
             with self.assertRaises(ValueError):
                 e.validate(self.bundle, doc)
 
@@ -116,7 +118,7 @@ class EntityMapTests(unittest.TestCase):
         p = copy.deepcopy(self.proposal)
         p['entities'][0]['reason'] = 'Repeated identity explanation.'
         with self.assertRaisesRegex(ValueError, 'unknown fields.*reason'):
-            e.save(self.bundle, p, e.scenes.sha(before))
+            e.save(self.bundle, p, e.core.sha(before))
         self.assertEqual(self.bundle['entityPath'].read_bytes(), before)
 
     def test_no_duplicate_ids_or_matching_two_people_to_same_page(self):
@@ -173,7 +175,7 @@ class EntityMapTests(unittest.TestCase):
 
     def test_scene_maps_are_not_read_or_fingerprinted(self):
         doc = self.document()
-        scene_path = self.bundle['mapPath']
+        scene_path = self.scene_path
         scene_path.write_text('not even JSON', encoding='utf-8')
         self.assertEqual(self.bundle['entityInputDigest'], self.load()['entityInputDigest'])
         e.save(self.bundle, self.proposal)
@@ -182,6 +184,12 @@ class EntityMapTests(unittest.TestCase):
         self.assertIn('Grash', e.preview(self.load(), doc))
         scene_path.unlink()
         self.assertEqual(e.read_map(self.load()), doc)
+
+    def test_entity_writer_rejects_a_redirected_output(self):
+        self.bundle['entityPath'] = self.scene_path
+        with self.assertRaisesRegex(ValueError, 'session entity map'):
+            e.save(self.bundle, self.proposal)
+        self.assertFalse(self.scene_path.exists())
 
     def test_source_and_yaml_changes_invalidate_review_and_save(self):
         for path, suffix in [(self.fixture.source, '\n'),
@@ -210,14 +218,14 @@ class EntityMapTests(unittest.TestCase):
         old = self.document()
         old['schemaVersion'] = 2
         old['entities'][0]['reason'] = 'Former v2 explanation.'
-        raw = e.scenes.encoded(old)
+        raw = e.artifacts.encoded(old)
         self.bundle['entityPath'].write_bytes(raw)
         with self.assertRaisesRegex(ValueError, 'explicit removal of entity reasons'):
             e.read_map(self.bundle)
         with self.assertRaisesRegex(ValueError, 'expect-sha256'):
             e.save(self.bundle, self.proposal)
         self.assertEqual(self.bundle['entityPath'].read_bytes(), raw)
-        migrated = e.save(self.bundle, self.proposal, e.scenes.sha(raw))
+        migrated = e.save(self.bundle, self.proposal, e.core.sha(raw))
         self.assertEqual(migrated['schemaVersion'], 4)
         self.assertNotIn('reason', migrated['entities'][0])
         self.assertEqual(migrated['entities'][0]['review'], old['entities'][0]['review'])
@@ -241,7 +249,7 @@ class EntityMapTests(unittest.TestCase):
         after = {p for p in self.fixture.vault.rglob('*') if p.is_file()}
         self.assertEqual(after - before.keys(), {self.bundle['entityPath']})
         self.assertEqual(e.read_map(self.bundle)['entities'], self.proposal['entities'])
-        self.assertFalse(self.bundle['mapPath'].exists())
+        self.assertFalse(self.scene_path.exists())
 
     def test_concurrent_output_and_unsafe_paths_rejected(self):
         e.save(self.bundle, self.proposal)
@@ -260,7 +268,7 @@ class EntityMapTests(unittest.TestCase):
         path.unlink()
         os.link(self.note, path)
         with self.assertRaisesRegex(ValueError, 'hard link'):
-            e.save(self.bundle, self.proposal, e.scenes.sha(path.read_bytes()))
+            e.save(self.bundle, self.proposal, e.core.sha(path.read_bytes()))
 
     def test_invalid_kind_review_and_occurrence_order(self):
         for mutate in (
@@ -279,7 +287,7 @@ class EntityMapTests(unittest.TestCase):
     def test_exclusions_have_occurrences_and_do_not_partition_transcript(self):
         doc = self.document()
         doc['exclusions'] = [{'label': 'Routine gold', 'reason': 'Ordinary treasure.',
-                              'occurrences': [{'source': e.scenes.source('u0005', 'u0005')}]}]
+                              'occurrences': [{'source': e.polished_source.source('u0005', 'u0005')}]}]
         self.assertEqual(e.validate(self.bundle, doc)['exclusions'], 1)
         self.assertIn('Excluded candidates', e.preview(self.bundle, doc))
         self.assertIn('Ordinary treasure.', e.preview(self.bundle, doc))
@@ -287,15 +295,15 @@ class EntityMapTests(unittest.TestCase):
         del missing_reason['exclusions'][0]['reason']
         with self.assertRaisesRegex(ValueError, 'missing fields.*reason'):
             e.validate(self.bundle, missing_reason)
-        doc['exclusions'][0]['occurrences'][0]['source'] = e.scenes.source('u0003', 'u0003')
+        doc['exclusions'][0]['occurrences'][0]['source'] = e.polished_source.source('u0003', 'u0003')
         with self.assertRaisesRegex(ValueError, 'splits a polished turn'):
             e.validate(self.bundle, doc)
 
     def test_multiple_exclusion_occurrences_roundtrip_and_all_appear_in_preview(self):
         proposal = copy.deepcopy(self.proposal)
         proposal['exclusions'] = [{'label': 'Routine equipment', 'reason': 'Ordinary gear use.',
-            'occurrences': [{'source': e.scenes.source('u0001', 'u0001')},
-                            {'source': e.scenes.source('u0005', 'u0005')}]}]
+            'occurrences': [{'source': e.polished_source.source('u0001', 'u0001')},
+                            {'source': e.polished_source.source('u0005', 'u0005')}]}]
         document = e.save(self.bundle, proposal)
         self.assertEqual(e.read_map(self.load())['exclusions'], proposal['exclusions'])
         preview = e.preview(self.bundle, document)
@@ -305,12 +313,12 @@ class EntityMapTests(unittest.TestCase):
         self.assertNotIn('source', document['exclusions'][0])
 
     def test_exclusion_occurrences_reject_empty_reversed_duplicate_and_old_shape(self):
-        first = {'source': e.scenes.source('u0001', 'u0001')}
-        last = {'source': e.scenes.source('u0005', 'u0005')}
+        first = {'source': e.polished_source.source('u0001', 'u0001')}
+        last = {'source': e.polished_source.source('u0005', 'u0005')}
         for refs in ([], None, [last, first], [first, first],
-                     [{'source': e.scenes.source('u0002', 'u0004')},
-                      {'source': e.scenes.source('u0004', 'u0005')}],
-                     [{'source': e.scenes.source('u9999', 'u9999')}]):
+                     [{'source': e.polished_source.source('u0002', 'u0004')},
+                      {'source': e.polished_source.source('u0004', 'u0005')}],
+                     [{'source': e.polished_source.source('u9999', 'u9999')}]):
             with self.subTest(occurrences=refs):
                 doc = self.document()
                 doc['exclusions'] = [{'label': 'Routine equipment', 'reason': 'Ordinary gear use.',
