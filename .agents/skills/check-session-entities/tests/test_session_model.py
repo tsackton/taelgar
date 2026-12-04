@@ -190,19 +190,9 @@ class SessionModelTests(unittest.TestCase):
         self.assertEqual(m.project(self.f.yaml, self.f.vault), doc)
         scene_path = self.f.bundle['mapPath']
         scene_doc = json.loads(scene_path.read_text(encoding='utf-8'))
-        scene_doc['schemaVersion'] = 1
-        del scene_doc['review']
-        scene_doc['scenes'][0].pop('timeStart')
-        scene_doc['scenes'][0].pop('timeEnd')
-        scene_path.write_text(json.dumps(scene_doc), encoding='utf-8')
-        legacy_projection = m.project(self.f.yaml, self.f.vault)
-        self.assertNotIn('sceneReview', legacy_projection)
-        scene_doc['scenes'][0]['time'] = 'After breakfast through noon'
-        scene_path.write_text(json.dumps(scene_doc), encoding='utf-8')
-        before_legacy = scene_path.read_bytes()
-        with self.assertRaisesRegex(ValueError, 'Legacy scene.time needs evidence-based'):
+        scene_path.write_bytes(m.scenes.encoded(dict(scene_doc, schemaVersion=1)))
+        with self.assertRaisesRegex(ValueError, 'Unsupported scene-map version'):
             m.project(self.f.yaml, self.f.vault)
-        self.assertEqual(scene_path.read_bytes(), before_legacy)
         scene_doc['inputs']['sessionYamlDigest'] = 'stale'
         scene_path.write_text(json.dumps(scene_doc), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'Map inputs changed'):

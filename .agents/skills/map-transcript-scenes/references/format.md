@@ -137,18 +137,6 @@ division. A few defensible extra scenes need not lower confidence. Review values
 are caller attestations; write guards protect inputs and output versions, not
 the truth of review claims.
 
-Version 1 maps remain readable, including their legacy scene `time` and optional
-`splitConfidence`. New scene records use only `timeStart` and `timeEnd`.
-They have no shared review; validation reports `review: null` and preview says
-“not recorded”. An old rating does not establish any review status. An intentional
-revision must author the shared review after checking evidence and save as v2
-with the normal input/output guards. Version 1's `findings` and `dateValidation`
-remain readable; previews surface recorded concerns without positive date
-assessments or rewriting the file. On revision, consolidate substantive concerns
-into `issues` and discard obsolete pass statements. Recheck original speech to
-assign separate time endpoints; do not copy or automatically split the old narrative time span.
-Never invent values just to migrate a file.
-
 ## Reading, review, and downstream use
 
 `inspect` reports input metadata and the current map hash without writing.
@@ -160,7 +148,7 @@ the skill's **Review presentation** section: one row per saved scene with place,
 start, and end context, even when some values are unknown; AI summaries are optional.
 Each endpoint can combine date and time. If every scene has the same supported
 start/end date, state it above the table and show separate Start time / End time
-columns. Legacy previews retain the unsplit text in a clearly labeled column.
+columns.
 Do not compress multiple scenes into a narrative group or rely on tool output
 alone to deliver the table. `save --proposal - --expect-input-digest DIGEST` validates and
 writes the default map from stdin. Use the input digest from the initial `inspect`

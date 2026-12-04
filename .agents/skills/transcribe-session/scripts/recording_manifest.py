@@ -4,13 +4,11 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import math
 import os
 import re
 import sys
-import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Sequence
@@ -19,6 +17,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
 from audio_tools import MediaBackend, MediaToolError, probe_duration, resolve_probe_backend
+from transcription_io import atomic_write_text as write_utf8, sha256_file
 from workspace_paths import resolve_transcription_output
 
 
@@ -431,26 +430,9 @@ def parse_finite_number(value: Any, label: str) -> float:
     return parsed
 
 
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
 def atomic_write_text(path: Path, content: str) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    descriptor, raw_temp = tempfile.mkstemp(
-        dir=path.parent, prefix=f".{path.name}.", suffix=".tmp"
-    )
-    os.close(descriptor)
-    temp_path = Path(raw_temp)
-    try:
-        temp_path.write_text(content, encoding="utf-8")
-        os.replace(temp_path, path)
-    finally:
-        temp_path.unlink(missing_ok=True)
+    # Recording manifests have historically used platform-native line endings.
+    write_utf8(path, content.replace("\n", os.linesep))
 
 
 if __name__ == "__main__":

@@ -142,8 +142,7 @@ Review objects contain `confidence: high | medium | low` and
 whole decision rather than separate field scores. Automated review is a distinct
 semantic pass; human review requires an actual decision on that record. Projection
 can carry entity review values and scene-map review without establishing overall
-final-output review. Legacy scene maps lacking review do not acquire `sceneReview`
-through projection.
+final-output review. The v2 scene map supplies the projected `sceneReview`.
 
 ### Interactions
 
@@ -212,14 +211,11 @@ python3 -B .agents/skills/check-session-entities/scripts/session_model.py valida
 ```
 
 Both commands are **read-only**, printing JSON to stdout. `project` requires
-current scene and entity maps, preserves scene indexes, entity identities, and
+a v2 scene map and a current entity map, preserves scene indexes, entity identities, and
 assessed session importance,
 adds indexed contextual blocks, and checks full coverage. It does not fabricate
 interactions, summaries, quotes, aggregate visited locations, or aggregate final review.
 Explicit redirection can save a candidate but does not register it in YAML.
-Legacy scene maps containing single `time` descriptions remain readable, but
-projection stops until their endpoints are assigned from source evidence. It does
-not silently drop the description or invent a start/end conversion.
 
 Without `--require-coverage`, validation accepts partial candidates and reports
 unaccounted UIDs. With the flag it requires complete scene/context coverage.

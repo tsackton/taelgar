@@ -27,6 +27,7 @@ from audio_tools import (
     prepare_clip_source,
     resolve_clip_backend,
 )
+from transcription_io import atomic_write_bytes, atomic_write_text, sha256_file
 from workspace_paths import resolve_transcription_output
 
 try:
@@ -1126,34 +1127,6 @@ def sha256_json(value: Any) -> str:
 
 def sha256_text(value: str) -> str:
     return hashlib.sha256(value.encode("utf-8")).hexdigest()
-
-
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
-def make_temp_path(directory: Path, prefix: str, suffix: str) -> Path:
-    descriptor, raw_path = tempfile.mkstemp(dir=directory, prefix=prefix, suffix=suffix)
-    os.close(descriptor)
-    return Path(raw_path)
-
-
-def atomic_write_text(path: Path, content: str) -> None:
-    atomic_write_bytes(path, content.encode("utf-8"))
-
-
-def atomic_write_bytes(path: Path, content: bytes) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temp_path = make_temp_path(path.parent, f".{path.name}.", ".tmp")
-    try:
-        temp_path.write_bytes(content)
-        os.replace(temp_path, path)
-    finally:
-        temp_path.unlink(missing_ok=True)
 
 
 def replace_directory(source: Path, destination: Path, *, force: bool) -> None:

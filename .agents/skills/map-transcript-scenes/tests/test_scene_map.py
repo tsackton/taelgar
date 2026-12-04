@@ -287,19 +287,17 @@ class SceneMapTests(unittest.TestCase):
         with self.assertRaisesRegex(m.MapError, 'unknown fields.*time'):
             m.validate(self.bundle, doc)
 
-    def test_legacy_time_remains_verbatim_without_synthesized_endpoints(self):
+    def test_read_and_preview_reject_v1_without_modifying_the_map(self):
         doc = self.document()
         doc['schemaVersion'] = 1
         del doc['review']
-        doc['scenes'][0]['time'] = 'After dinner through an eight-hour rest'
+        doc['scenes'][0]['time'] = 'After breakfast'
         raw = m.encoded(doc)
         self.bundle['mapPath'].write_bytes(raw)
-        self.assertEqual(m.read_map(self.bundle), doc)
-        text = m.preview(self.bundle, doc)
-        self.assertIn('Date/Time (legacy)', text)
-        self.assertIn('After dinner through an eight-hour rest', text)
-        self.assertNotIn('timeStart', doc['scenes'][0])
-        self.assertNotIn('timeEnd', doc['scenes'][0])
+        with self.assertRaisesRegex(m.MapError, 'Unsupported scene-map version'):
+            m.read_map(self.bundle)
+        with self.assertRaisesRegex(m.MapError, 'Unsupported scene-map version'):
+            m.preview(self.bundle, doc)
         self.assertEqual(self.bundle['mapPath'].read_bytes(), raw)
 
     def test_issues_can_be_omitted_without_creating_a_date_assessment(self):
@@ -344,32 +342,6 @@ class SceneMapTests(unittest.TestCase):
                     m.save(self.bundle, proposal)
                 self.assertFalse(self.bundle['mapPath'].exists())
 
-    def test_legacy_concerns_remain_visible_without_positive_assessments_or_writes(self):
-        doc = self.document()
-        doc['schemaVersion'] = 1
-        del doc['review']
-        doc['findings'] = [{'kind': 'dateConflict', 'source': m.source('u0002', 'u0004'),
-                            'yamlFields': ['drStart'], 'reason': 'The spoken current date differs.'}]
-        doc['dateValidation'] = {'result': 'conflict', 'reason': 'Former date assessment.',
-                                 'evidence': [m.source('u0002', 'u0004')]}
-        raw = m.encoded(doc)
-        self.bundle['mapPath'].write_bytes(raw)
-        self.assertEqual(m.read_map(self.bundle), doc)
-        text = m.preview(self.bundle, doc)
-        self.assertIn('The spoken current date differs.', text)
-        self.assertIn('drStart', text)
-        self.assertNotIn('Former date assessment.', text)
-        self.assertEqual(self.bundle['mapPath'].read_bytes(), raw)
-        doc['findings'] = []
-        doc['dateValidation'] = {'result': 'consistent', 'reason': 'Old compatible timeline.',
-                                 'evidence': [m.source('u0002', 'u0004')]}
-        self.assertEqual(m.validate(self.bundle, doc)['issues'], [])
-        self.assertNotIn('Old compatible timeline.', m.preview(self.bundle, doc))
-        doc['dateValidation'] = {'result': 'insufficientEvidence',
-            'reason': 'Uncertain travel may exceed YAML drEnd.', 'evidence': []}
-        issues = m.validate(self.bundle, doc)['issues']
-        self.assertEqual(issues, [{'description': 'Uncertain travel may exceed YAML drEnd.'}])
-
     def test_map_review_roundtrips_all_shared_values_and_previews_once(self):
         for confidence in ('high', 'medium', 'low'):
             for status in ('unreviewed', 'automatedReviewed', 'humanReviewed'):
@@ -386,26 +358,6 @@ class SceneMapTests(unittest.TestCase):
                     self.assertEqual(text.count('Scene map review:'), 1)
                     self.assertIn(f'**{confidence} / {status}**', text)
                     self.assertLess(text.index('Scene map review:'), text.index('| Scene / context |'))
-
-    def test_legacy_maps_stay_readable_without_inventing_review(self):
-        for old_confidence in (None, {'rating': 'high', 'reason': 'A former boundary assessment.'}):
-            doc = self.document()
-            doc['schemaVersion'] = 1
-            del doc['review']
-            if old_confidence:
-                doc['splitConfidence'] = old_confidence
-            raw = m.encoded(doc)
-            self.bundle['mapPath'].write_bytes(raw)
-            self.assertIsNone(m.validate(self.bundle, doc)['review'])
-            self.assertNotIn('review', doc)
-            self.assertIn('**not recorded**', m.preview(self.bundle, doc))
-            self.assertEqual(m.read_map(self.bundle), doc)
-            self.assertEqual(self.bundle['mapPath'].read_bytes(), raw)
-        proposal = copy.deepcopy(self.proposal)
-        del proposal['review']
-        with self.assertRaisesRegex(m.MapError, 'review'):
-            m.save(self.bundle, proposal, m.sha(raw))
-        self.assertEqual(self.bundle['mapPath'].read_bytes(), raw)
 
     def test_review_rejects_wrong_shapes_extra_prose_and_per_scene_scores(self):
         for value in (None, 'high', {}, {'confidence': 'high'}, {'status': 'unreviewed'},

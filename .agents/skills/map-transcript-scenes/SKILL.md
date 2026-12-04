@@ -101,8 +101,7 @@ Use text so relative or approximate endpoints remain possible. Carry supported
 anchors through continuous play: “after breakfast”, “late morning”, or “afternoon to evening” can
 help without an exact hour. Mark estimates as such and widen uncertain spans.
 Never divide recording time into invented in-world times. Exact hours need evidence.
-Do not copy one known endpoint to the other or mechanically split a legacy `time`
-description. Reopen source evidence to assign endpoints; preserve unknowns.
+Use the source evidence for each endpoint and leave the other unknown when only one is supported.
 
 A compatible single-day timeline can support one date on several scenes without
 a spoken calendar date. In longer sessions, locate individual scenes by evidence;
@@ -170,11 +169,9 @@ python3 -B HELPER --session-yaml YAML preview
 
 Use the initial inspection digest, not one regenerated to bypass changed inputs.
 For an intentional revision, inspect/read the existing map, preserve unrelated
-decisions, and add `--expect-sha256 HASH` with its inspected byte hash. New/revised
-saves use version 2 and require map review; `issues` remains optional. Version 1
-remains readable; missing review displays “not recorded”. Do not invent review
-values or infer a status from an old split-confidence rating. The helper validates
-and rechecks inputs under lock. Consumers
+decisions, and add `--expect-sha256 HASH` with its inspected byte hash. The helper reads and
+writes version 2 maps, requires a map-level review, and accepts optional `issues`.
+It rechecks inputs under lock. Consumers
 using scene/context indexes must bind to the map revision; entity UID references
 remain independent. See [pipeline integration](../check-session-entities/references/pipeline-model.md).
 

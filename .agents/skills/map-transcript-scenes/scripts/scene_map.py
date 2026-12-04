@@ -17,10 +17,6 @@ from transcript_core import atomic, lock, open_no_follow, safe, sha
 VAULT = Path(__file__).resolve().parents[4]
 SCENE_TYPES = {'conversation', 'exploration', 'combat', 'travel'}
 CONTEXT_KINDS = {'recap', 'loreDiscussion', 'tableChatter'}
-LEGACY_FINDING_KINDS = {'boundary', 'context', 'location', 'dateConflict'}
-YAML_TIME_FIELDS = {'drStart', 'drEnd', 'drStartTime', 'drEndTime'}
-YAML_DATE_FIELDS = YAML_TIME_FIELDS | {'realWorldDate'}
-LEGACY_DATE_RESULTS = {'consistent', 'conflict', 'insufficientEvidence'}
 CONFIDENCE_RATINGS = {'high', 'medium', 'low'}
 REVIEW_STATUSES = {'unreviewed', 'automatedReviewed', 'humanReviewed'}
 SCHEMA_VERSION = 2
@@ -141,68 +137,13 @@ def validate_issues(bundle, issues):
     return issues
 
 
-def legacy_issues(bundle, document):
-    """Read v1 concerns without writing a migration or retaining positive assessments."""
-    findings = document.get('findings', [])
-    require(isinstance(findings, list), 'Legacy findings must be an array')
-    issues = []
-    for finding in findings:
-        object_fields(finding, {'kind', 'source', 'reason'}, {'yamlFields'}, 'legacy finding')
-        require(isinstance(finding['kind'], str) and finding['kind'] in LEGACY_FINDING_KINDS,
-                'Unknown legacy finding kind')
-        source_bounds(bundle, finding['source'], 'legacy finding.source')
-        string(finding['reason'], 'legacy finding.reason')
-        prefix = finding['kind']
-        if finding['kind'] == 'dateConflict':
-            fields = finding.get('yamlFields')
-            require(isinstance(fields, list) and fields
-                    and all(isinstance(k, str) and k in YAML_DATE_FIELDS for k in fields),
-                    'Legacy dateConflict must identify affected YAML date/time fields')
-            require(len(fields) == len(set(fields)), 'yamlFields must not contain duplicates')
-            prefix = 'Date concern (' + ', '.join(fields) + ')'
-        else:
-            require('yamlFields' not in finding, 'yamlFields applies only to legacy dateConflict')
-        issues.append({'description': prefix + ': ' + finding['reason'],
-                       'evidence': [finding['source']]})
-    if 'dateValidation' in document:
-        old = document['dateValidation']
-        object_fields(old, {'result', 'reason', 'evidence'}, set(), 'legacy dateValidation')
-        require(isinstance(old['result'], str) and old['result'] in LEGACY_DATE_RESULTS,
-                'Unknown legacy dateValidation result')
-        string(old['reason'], 'legacy dateValidation.reason')
-        require(isinstance(old['evidence'], list), 'Legacy date evidence must be an array')
-        for ref in old['evidence']:
-            source_bounds(bundle, ref, 'legacy date evidence')
-        require(old['result'] == 'insufficientEvidence' or old['evidence'],
-                'Legacy consistent/conflict assessment requires evidence')
-        require(any(f['kind'] == 'dateConflict' for f in findings) == (old['result'] == 'conflict'),
-                'Legacy date assessment must agree with its findings')
-        if old['result'] == 'insufficientEvidence':
-            issue = {'description': old['reason']}
-            if old['evidence']:
-                issue['evidence'] = old['evidence']
-            issues.append(issue)
-    return validate_issues(bundle, issues)
-
-
 def validate(bundle, document):
-    object_fields(document, {'schemaVersion', 'sessionYaml', 'inputs', 'scenes', 'contextBlocks'},
-                  {'issues', 'review', 'findings', 'dateValidation', 'splitConfidence'}, 'map')
-    require(type(document['schemaVersion']) is int and document['schemaVersion'] in (1, SCHEMA_VERSION),
-            'Unsupported scene-map version')
-    if document['schemaVersion'] == SCHEMA_VERSION:
-        object_fields(document, {'schemaVersion', 'sessionYaml', 'inputs', 'scenes', 'contextBlocks',
-                                'review'}, {'issues'}, 'map')
-        validate_review(document['review'])
-    else:
-        object_fields(document, {'schemaVersion', 'sessionYaml', 'inputs', 'scenes', 'contextBlocks'},
-                      {'findings', 'dateValidation', 'splitConfidence'}, 'legacy map')
-        if 'splitConfidence' in document:
-            legacy = document['splitConfidence']
-            object_fields(legacy, {'rating', 'reason'}, set(), 'legacy splitConfidence')
-            require(isinstance(legacy['rating'], str) and legacy['rating'] in CONFIDENCE_RATINGS,
-                    'Unknown legacy splitConfidence rating')
-            string(legacy['reason'], 'legacy splitConfidence.reason')
+    require(isinstance(document, dict), 'map must be an object')
+    version = document.get('schemaVersion')
+    require(type(version) is int and version == SCHEMA_VERSION, 'Unsupported scene-map version')
+    object_fields(document, {'schemaVersion', 'sessionYaml', 'inputs', 'scenes', 'contextBlocks', 'review'},
+                  {'issues'}, 'map')
+    validate_review(document['review'])
     require(document['sessionYaml'] == bundle['sessionYaml'], 'Map belongs to a different session YAML')
     require(document['inputs'] == bundle['inputs'], 'Map inputs changed; recheck the map against current sources/YAML')
     intervals = []
@@ -213,15 +154,15 @@ def validate(bundle, document):
         for n, row in enumerate(rows):
             label = f'{collection}[{n}]'
             if collection == 'scenes':
-                time_fields = {'time'} if document['schemaVersion'] == 1 else {'timeStart', 'timeEnd'}
                 object_fields(row, {'index', 'source'},
-                              {'type', 'location', 'locationDetail', 'dateStart', 'dateEnd', 'aiSummary'} | time_fields, label)
+                              {'type', 'location', 'locationDetail', 'dateStart', 'dateEnd',
+                               'timeStart', 'timeEnd', 'aiSummary'}, label)
                 require(type(row['index']) is int and row['index'] > last_index,
                         'Scene indexes must be positive, unique and increasing')
                 last_index = row['index']
                 if 'type' in row:
                     require(isinstance(row['type'], str) and row['type'] in SCENE_TYPES, f'{label} has unknown scene type')
-                for key in ('location', 'locationDetail', *sorted(time_fields)):
+                for key in ('location', 'locationDetail', 'timeStart', 'timeEnd'):
                     if key in row:
                         string(row[key], f'{label}.{key}', nullable=True)
                 if row.get('location'):
@@ -245,11 +186,10 @@ def validate(bundle, document):
         require(start == cursor, f'Source coverage gap or overlap before {label}')
         cursor = end + 1
     require(cursor == len(bundle['coverage']), 'Source coverage incomplete at end of transcript')
-    issues = (legacy_issues(bundle, document) if document['schemaVersion'] == 1
-              else validate_issues(bundle, document.get('issues', [])))
+    issues = validate_issues(bundle, document.get('issues', []))
     return {'coverage': 'complete', 'sourceUids': len(bundle['coverage']),
             'scenes': len(document['scenes']), 'contextBlocks': len(document['contextBlocks']),
-            'review': document.get('review'), 'issues': issues, 'semanticReview': 'not established by validation'}
+            'review': document['review'], 'issues': issues, 'semanticReview': 'not established by validation'}
 
 
 def build(bundle, proposal):
@@ -330,21 +270,12 @@ def preview(bundle, document):
                 for k in ('drStart', 'drEnd', 'drStartTime', 'drEndTime')
                 if bundle['data'].get(k) is not None) + '.')
     review = result['review']
-    review_text = (f"**{review['confidence']} / {review['status']}**" if review
-                   else '**not recorded** (legacy map)')
-    text.extend(['', f'Scene map review: {review_text}.'])
-    legacy_times = document['schemaVersion'] == 1
-    dates = [row.get('dateStart') for row in document['scenes']]
-    common_date = dates[0] if dates and dates[0] and all(
-        row.get('dateStart') == dates[0] and (row.get('dateEnd') == dates[0]
-            or (legacy_times and row.get('dateEnd') is None))
-        for row in document['scenes']) else None
+    text.extend(['', f"Scene map review: **{review['confidence']} / {review['status']}**."])
+    dates = {row.get(key) for row in document['scenes'] for key in ('dateStart', 'dateEnd')}
+    common_date = dates.pop() if len(dates) == 1 else None
     if common_date:
         text.extend(['', f'Played scenes: {common_date}.'])
-    if legacy_times:
-        time_headings = ['Time (legacy)' if common_date else 'Date/Time (legacy)']
-    else:
-        time_headings = ['Start time', 'End time'] if common_date else ['Start', 'End']
+    time_headings = ['Start time', 'End time'] if common_date else ['Start', 'End']
     headings = ['Scene / context', 'Source UIDs', 'Type', 'Place', *time_headings, 'AI summary']
     text.extend(['', '| ' + ' | '.join(headings) + ' |',
                  '| ' + ' | '.join('---' for _ in headings) + ' |'])
@@ -352,14 +283,9 @@ def preview(bundle, document):
     for row in sorted(rows, key=lambda r: bundle['positions'][r['source']['startUid']]):
         ref = row['source']
         label = f"Scene {row['index']}" if 'index' in row else row['kind']
-        if legacy_times:
-            dates = [] if common_date else list(dict.fromkeys(
-                row[k] for k in ('dateStart', 'dateEnd') if row.get(k)))
-            timing = [', '.join([*dates, *([row['time']] if row.get('time') else [])])]
-        else:
-            timing = [', '.join(filter(None, (
-                None if common_date else row.get('date' + endpoint), row.get('time' + endpoint))))
-                for endpoint in ('Start', 'End')]
+        timing = [', '.join(filter(None, (
+            None if common_date else row.get('date' + endpoint), row.get('time' + endpoint))))
+            for endpoint in ('Start', 'End')]
         location = []
         if row.get('location'):
             path = bundle['vault'] / row['location']

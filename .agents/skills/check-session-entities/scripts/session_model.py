@@ -118,17 +118,13 @@ def project(session_yaml, vault_root=scenes.VAULT):
     bundle = entities.load(session_yaml, vault_root)
     mapped = entities.read_map(bundle)
     scene_doc = scenes.read_map(bundle)
-    require(all('time' not in row for row in scene_doc['scenes']),
-            'Legacy scene.time needs evidence-based timeStart/timeEnd assignment before v7 projection')
     doc = {'schemaVersion': 7, 'sessionYaml': bundle['sessionYaml'],
-           'scenes': copy.deepcopy(scene_doc['scenes']),
+           'scenes': copy.deepcopy(scene_doc['scenes']), 'sceneReview': copy.deepcopy(scene_doc['review']),
            'contextBlocks': [dict(index=i, **copy.deepcopy(row)) for i, row in
                              enumerate(scene_doc['contextBlocks'], 1)],
            'entities': [{k: copy.deepcopy(row[k]) for k in
                          ('id', 'kind', 'label', 'importance', 'examinedInMirrorOfPast', 'note', 'review') if k in row}
                         for row in mapped['entities']]}
-    if 'review' in scene_doc:
-        doc['sceneReview'] = copy.deepcopy(scene_doc['review'])
     # Aggregate location review is separate; do not imply acceptance by deduplicating scene links.
     # Per-entity status is carried, but it cannot establish final output review/currentness.
     validate(doc, vault_root, require_coverage=True)
