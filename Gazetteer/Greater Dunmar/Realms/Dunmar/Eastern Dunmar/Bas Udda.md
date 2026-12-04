@@ -2,16 +2,18 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: village
 name: Bas Udda
+pronunciation: "buhs OOD-dah"
 whereabouts: Eastern Dunmar
 dm_owner: tim
 dm_notes: color
 POV: modern
 ---
 # Bas Udda
+*(buhs OOD-dah)*
 > [!taelgar-header]
 > (village, in Eastern Dunmar)
 
@@ -29,12 +31,11 @@ After the rains, in the winter of DR 1748, people began to rebuild, as refugees 
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "174.143"}
+  - {map: world, locator: {x: 5690, y: 6956}, symbol: auto, label: true, importance: realm}
 %%^End%%
-%% Map review. 174.143. The settlement symbol beside “Bas Udda” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Bas Udda", "language": "unknown", "pronunciation": "buhs OOD-dah", "notes": "Proposed using the Dunmari cultural context and the Hindi or other Indo-Iranian (Persian) analogues in [[Languages]]: Hindi-oriented short central a in Bas, u as in put in Udda, a held doubled d, and open final ah, with tentative first-syllable emphasis in Udda. A Persian-oriented adaptation could use a longer oo and final emphasis. The name language, vowel lengths, and exact in-world stress are not established.", "status": "proposed"}
+- {"name": "Bas Udda", "language": "Dunmari", "pronunciation": "buhs OOD-dah", "status": "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -57,8 +58,8 @@ Temporal coverage: broadly modern geography and agriculture, with dated accounts
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The settlement requires a world-map locator, but no supported hex coordinate was found in the reviewed evidence. Supply the actual coordinate in `locations: [{map: world, locator: <verified coordinate>}]`; the typed blank is retained until a human supplies it.
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `buhs OOD-dah` in the name block. [[Languages]] gives Dunmari a Hindi or other Indo-Iranian (Persian) analogue; the preferred Hindi-oriented adaptation uses short central a in “Bas”, u as in “put” in “Udda”, doubled d, open final ah and tentative first-syllable emphasis in “Udda”. A Persian-oriented adaptation could use a longer oo and final emphasis. The place’s name language, vowel lengths and in-world stress are not established, so the language remains `unknown` and the pronunciation remains proposed. Accept it by setting `pronunciation: buhs OOD-dah` in frontmatter and changing the entry to `status: documented`, or supply the intended form and language.
+- [x] **Warning — metadata.map_location_missing:** The settlement requires a world-map locator, but no supported hex coordinate was found in the reviewed evidence. Supply the actual coordinate in `locations: [{map: world, locator: <verified coordinate>}]`; the typed blank is retained until a human supplies it.
+- [x] **Warning — metadata.names_unresolved_status:** Review the proposed `buhs OOD-dah` in the name block. [[Languages]] gives Dunmari a Hindi or other Indo-Iranian (Persian) analogue; the preferred Hindi-oriented adaptation uses short central a in “Bas”, u as in “put” in “Udda”, doubled d, open final ah and tentative first-syllable emphasis in “Udda”. A Persian-oriented adaptation could use a longer oo and final emphasis. The place’s name language, vowel lengths and in-world stress are not established, so the language remains `unknown` and the pronunciation remains proposed. Accept it by setting `pronunciation: buhs OOD-dah` in frontmatter and changing the entry to `status: documented`, or supply the intended form and language.
 - [ ] **Warning — correctness.cross_note_conflict:** Reconcile “Only the Temple of the Siblings survived the destruction even partially intact” with [[Session 19 (DuFr)]], which on April 29, 1748 records a few buildings still standing and calls the temple one of the more intact buildings. The finalized Session 19 facts also retain a few nearby roofs. If that observed state is adopted, use: “The Temple of the Siblings and a few nearby buildings remained standing amid the ruins.” Otherwise explain the intended distinction. The claim and its date block were preserved, with a nearby comment recording the discrepancy.
 
 ### DM evidence

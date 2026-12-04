@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Aursen
@@ -88,8 +88,10 @@ The Aursen starts in the foothills of the [[Sentinel Range]], fed by snowmelt as
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Sentinel Range", locator: "155.144"}
-      - {role: outlet, feature: "Andonne", locator: "154.150"}
+      - {role: source, feature: "Sentinel Range", locator: {x: 5726, y: 6172}}
+      - {role: outlet, feature: "Andonne", locator: {x: 5968, y: 6142}}
+    label: {at: {x: 5862, y: 6171}, angle: -22}
+    importance: realm
 %%^End%%
 %% Map review. Source 155.144. I followed the labeled Aursen on the Upper Istaros map upstream to the western end of the drawn headwater in the Sentinels. Outlet 154.150. I used the confluence with the south-flowing Masance on the Upper Istaros map, where the Andonne begins. %%
 
@@ -111,7 +113,7 @@ Temporal coverage: broadly modern river geography and lizardfolk settlement, wit
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The source and outlet `locator` values remain blank in the required map block. The reviewed direct sources do not establish verified world-map coordinates. Fill each existing typed entry with its verified coordinate as a quoted string; retain its source/outlet role and do not infer a hex from the broader whereabouts.
+- [x] **Warning — metadata.map_location_missing:** The source and outlet `locator` values remain blank in the required map block. The reviewed direct sources do not establish verified world-map coordinates. Fill each existing typed entry with its verified coordinate as a quoted string; retain its source/outlet role and do not infer a hex from the broader whereabouts.
 
 - [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `OR-sen` in the persistent name block. A cautious spelling-based proposal: au as aw/or, first-syllable stress, s as in sun, and a reduced final en. The target and direct geographical and session sources do not establish the name language or an accepted pronunciation, so no particular language analogue can securely control this reading. Accept or revise the proposal; if accepted, copy the complete value into frontmatter and mark the existing entry `documented`.
 

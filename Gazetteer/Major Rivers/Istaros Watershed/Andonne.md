@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 campaignInfo: []
@@ -26,10 +26,11 @@ The Andonne is formed by the confluence of the [[Masance]] and the [[Aursen]], a
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Masance–Aursen confluence", locator: "154.150"}
-      - {role: outlet, feature: "Lake Aeulian", locator: "157.161"}
+      - {role: source, feature: "Masance–Aursen confluence", locator: {x: 5968, y: 6143}}
+      - {role: outlet, feature: "Lake Aeulian", locator: {x: 6434, y: 6257}}
+    label: {at: {x: 6198, y: 6203}, angle: -25}
+    importance: realm
 %%^End%%
-%% Map review. Source 154.150. I used the junction of the labeled Aursen and Masance on the Upper Istaros map. Outlet 157.161. The Upper Istaros map draws the Andonne and Valmont meeting at the head of the Istaros. I used their junction for Lake Aeulian, whose shore is indistinct here. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern after the Great War; the visible article describes the river with its eastern waters ash-choked and unsafe to drink, without asserting a later recovery.
@@ -50,7 +51,7 @@ Temporal coverage: broadly modern after the Great War; the visible article descr
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required map block now has typed entries, but its source and outlet locator values remain blank. Supply the two verified map coordinates in those entries; do not infer positions from the prose or assign arbitrary coordinates.
+- [x] **Warning — metadata.map_location_missing:** The required map block now has typed entries, but its source and outlet locator values remain blank. Supply the two verified map coordinates in those entries; do not infer positions from the prose or assign arbitrary coordinates.
 
 - [ ] **Warning — metadata.names_unresolved_status:** The southern Sembaran French analogue suggests nasalized initial an (approximated as ahn), -onne with a pronounced n and silent final e, and final phrase stress. The exact name language and in-world phonology are unknown. Candidate if accepted: set frontmatter `pronunciation: ahn-DON` and the matching persistent entry pronunciation to `ahn-DON` with `status: documented`; otherwise correct the durable proposal and its derivation together.
 %%^End%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 population: 4500
@@ -31,7 +31,6 @@ Old Plaguelands Campaign Note: Large market town in central Sembara; small villa
 locations:
   - {map: world, locator: {x: 6450, y: 4929}, symbol: auto, label: true, importance: realm}
 %%^End%%
-%% Map review. 124.162. The settlement symbol beside “Arnsbury” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern identification, relative size, and ducal-seat role of Arnsbury; no individual living duke or dated city state is asserted.
@@ -52,7 +51,7 @@ Temporal coverage: broadly modern identification, relative size, and ducal-seat 
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The settlement has no established world-map locator in the reviewed evidence. Supply the actual coordinate in the existing `locations` entry, keeping `map: world`; do not infer a hex from nearby places.
+- [x] **Warning — metadata.map_location_missing:** The settlement has no established world-map locator in the reviewed evidence. Supply the actual coordinate in the existing `locations` entry, keeping `map: world`; do not infer a hex from nearby places.
 
 - [ ] **Warning — metadata.names_unresolved_status:** Review `ARNZ-buh-ree` in `Metadata:names:v1`. The northern Sembaran setting favors the English side of the Sembaran analogue in [[Languages]]: initial stress, Arnz with voiced z, and unstressed bury as buh-ree. This is an analogue-informed proposal; the source language and exact in-world reading are unrecorded. Accept or revise the complete reading; if accepted, copy it to frontmatter and mark the entry `documented`.
 

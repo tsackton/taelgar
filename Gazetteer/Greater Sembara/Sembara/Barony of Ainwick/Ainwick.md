@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: town
 name: Ainwick
@@ -20,7 +20,6 @@ A town in western Sembara, on the upper reaches of the River Wistel. This is an 
 locations:
   - {map: world, locator: {x: 6097, y: 5338}, symbol: auto, label: true, importance: realm}
 %%^End%%
-%% Map review. 134.153. The town symbol beside “Ainwick” on the registered Sembara regions map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {"name": "Ainwick", "language": "unknown", "pronunciation": "AYN-wik", "status": "proposed", "notes": "Preferred proposal from the English analogue available for Sembaran in [[Languages]]: ai as in rain, pronounced w in wick, short i, hard k, and initial stress. A French-influenced reading could instead nasalize Ain and use an ee-like final vowel; the name’s language and exact phonology are not established."}

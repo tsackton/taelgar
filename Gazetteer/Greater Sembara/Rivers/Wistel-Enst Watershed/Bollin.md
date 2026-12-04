@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Bollin
@@ -32,8 +32,10 @@ A major river in [[Ardlas]] and western [[Sembara]] that joins the [[Wistel]] ne
 locations:
   - map: world
     endpoints:
-      - {role: source}
-      - {role: outlet, feature: "Wistel", locator: "134.153"}
+      - {role: source, feature: "Sentinel Range", locator: {x: 5696, y: 4833}}
+      - {role: outlet, feature: "Wistel", locator: {x: 6124, y: 5334}}
+    label: {at: {x: 5912, y: 5087}, angle: 36}
+    importance: realm
 %%^End%%
 %% Map review. Outlet 134.153. I used the confluence just east of the Ainwick symbol on the Sembara regions map, matching the article’s description of the Bollin joining the Wistel. %%
 
@@ -55,7 +57,7 @@ Temporal coverage: broadly modern; the article describes the drainage system in 
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required map block now has typed entries, but its source and outlet locator values remain blank. Supply the two verified map coordinates in those entries; do not infer positions from the prose or assign arbitrary coordinates.
+- [x] **Warning — metadata.map_location_missing:** The required map block now has typed entries, but its source and outlet locator values remain blank. Supply the two verified map coordinates in those entries; do not infer positions from the prose or assign arbitrary coordinates.
 
 - [ ] **Warning — metadata.names_unresolved_status:** The northern Sembaran English analogue suggests initial stress, short o, a single l sound, and a reduced second syllable. This is an analogue-informed proposal; the name language is not established. Candidate if accepted: set frontmatter `pronunciation: BOLL-in` and the matching persistent entry pronunciation to `BOLL-in` with `status: documented`; otherwise correct the durable proposal and its derivation together.
 %%^End%%
