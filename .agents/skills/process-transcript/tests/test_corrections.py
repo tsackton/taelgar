@@ -226,7 +226,7 @@ class CorrectionTests(unittest.TestCase):
         self.assertEqual(result['status']['issues'],0)
         self.assertEqual(self.turns()[0]['text'],'Here is Beryl.')
 
-    def test_word_speaker_and_display_corrections_flag_excerpt_derivatives_without_writing(self):
+    def test_word_speaker_and_display_corrections_flag_derivatives_without_writing(self):
         self.completed()
         folder = self.root/'cleaned/beat-transcripts'
         folder.mkdir()
@@ -238,6 +238,13 @@ class CorrectionTests(unittest.TestCase):
             folder/'session-001-recap-001-transcript.md': 'Reviewed excerpt: keep until explicitly refreshed.\n',
             folder/'session-001-transcript-highlights.md': 'Selected candidate: keep its wording and order.\n',
         }
+        for suffix in ('interactions.json', 'segments.json', 'combat.json', 'time-markers.json',
+                       'location-markers.json', 'weather-observations.json', 'environment-observations.json',
+                       'structured-data-review.md', 'time-watches.json', 'scene-map.json', 'entity-map.json',
+                       'beats.json', 'beat-facts.json', 'interactions-draft.md', 'session-recap.md'):
+            derivatives[self.root/'cleaned'/('session-001-' + suffix)] = 'Retain this derivative.\n'
+        for name in ('structured-data-review.md', 'time-watches.json'):
+            derivatives[self.root/'cleaned'/name] = 'Retain this older output.\n'
         for path, text in derivatives.items():
             path.write_text(text)
         unrelated = folder/'personal-notes.md'

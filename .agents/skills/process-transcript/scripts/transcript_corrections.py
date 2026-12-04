@@ -236,6 +236,10 @@ def build(root, plan):
                    for p, value in changed_files.items())
     dependencies = sorted({str(p.relative_to(root)) for pattern in (
         '*-scene-map.json', '*-entity-map.json', '*-interactions-draft.md',
+        '*-interactions.json', '*-segments.json', '*-combat.json',
+        '*-time-markers.json', '*-location-markers.json', '*-weather-observations.json',
+        '*-environment-observations.json', '*-structured-data-review.md', '*-time-watches.json',
+        'structured-data-review.md', 'time-watches.json',
         '*-beats.json', '*-beat-facts.json', '*-session-recap.md',
         'transcript-excerpts/*-transcript.md', 'transcript-excerpts/highlights.md',
         'beat-transcripts/*-transcript.md', 'beat-transcripts/*-transcript-highlights.md')

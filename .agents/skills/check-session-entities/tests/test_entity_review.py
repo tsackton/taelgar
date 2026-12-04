@@ -26,7 +26,10 @@ class EntityReviewTests(unittest.TestCase):
         return api.dispatch({'sessionYaml': self.yaml, 'command': command, **fields}, self.f.fixture.vault)
 
     def test_inspect_does_not_write_and_evidence_is_uid_bound(self):
-        result = self.call()
+        reader = api.scenes.polished_source
+        with patch.object(reader, 'read_polished', wraps=reader.read_polished) as read:
+            result = self.call()
+        read.assert_called_once()
         self.assertFalse(api.store.review_path(self.f.bundle).exists())
         self.assertEqual(result['document']['entities'][0]['review']['status'], 'unreviewed')
         evidence = self.call('evidence', entity='e001', mapSha256=result['token']['mapSha256'])

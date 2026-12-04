@@ -1,5 +1,6 @@
 from copy import deepcopy
 import json
+from pathlib import PureWindowsPath
 import unittest
 
 from observation_fixture import ObservationFixture
@@ -22,6 +23,12 @@ class PlayedWeatherTest(ObservationFixture):
         self.doc = dict(schemaVersion=weather.VERSION, sessionNote='Session One.md',
                         provenance=weather.provenance(self.bundle), observations=[self.row])
         self.path = weather.output_path(self.manifest, self.manifest.parent)
+
+    def test_windows_paths_use_the_registered_portable_fingerprints(self):
+        windows = dict(self.bundle)
+        for key in ('manifest', 'source', 'root', 'vault'):
+            windows[key] = PureWindowsPath('C:/vault') / self.bundle[key].relative_to(self.vault)
+        self.assertEqual(weather.provenance(windows), self.doc['provenance'])
 
     def save(self, draft, *review_args):
         self.draft_file.write_text(json.dumps(draft))

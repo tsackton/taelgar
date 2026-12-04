@@ -28,7 +28,7 @@ def open_bundle(manifest):
 def provenance(bundle):
     manifest = bundle['manifest']
     return dict(sessionId=manifest.name.removesuffix('-session.yaml'), sessionYaml=bundle['sessionYaml'],
-                sessionYamlSha256=bundle['fingerprints'][str(manifest.relative_to(bundle['root']))],
+                sessionYamlSha256=bundle['fingerprints'][manifest.relative_to(bundle['root']).as_posix()],
                 transcriptPath=bundle['source'].relative_to(bundle['vault']).as_posix(),
                 transcriptSha256=bundle['sourceSha256'])
 

@@ -91,12 +91,10 @@ application and run scoped `git diff --check`.
 Finalized inputs remain finalized with updated fingerprints. A portable review
 remains open while questions remain; when its last question is resolved, normal
 finalization removes temporary review/processing files. Original and prepared
-sources are never written. Cleanup, speakers, and display changes do not trigger
-new scene, beat, recap, or annotation work. `downstreamToInspect` lists existing
-derivatives that may need separate review, including recap excerpts and highlight
-candidate files under `cleaned/transcript-excerpts/` and historical `cleaned/beat-transcripts/`. Report these as potentially
-stale after a correction, including a speaker-only or display-label correction.
-The list is conservative: it does not assert every listed passage changed.
+sources are never written. After wording, speaker, or display corrections, report
+the existing files in `downstreamToInspect` as potentially stale. These include
+entity maps and interactions, structured extractions and their review, saved
+excerpts and highlights, and older scene, beat, and recap products.
 Do not regenerate excerpts or alter selected highlights automatically; use
 [transcript-excerpts](../transcript-excerpts/SKILL.md) for an authorized refresh.
 

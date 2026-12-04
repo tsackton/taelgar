@@ -47,19 +47,23 @@ def note_refs(proposal):
     return paths
 
 
+def inspected_notes(bundle, notes):
+    # Vault notes are live references, not versioned processing inputs.
+    paths = sorted(set(notes))
+    for path in paths:
+        note_path(bundle, path)
+    return paths
+
+
 def load(session_yaml, vault_root=scenes.VAULT, notes=()):
     # Reuse source/UID parsing only; scenes.load does not read a scene map.
     data = scenes.polished_source.yaml.safe_load(Path(session_yaml).read_bytes())
     bundle = (load_narrative(session_yaml, vault_root)
               if isinstance(data, dict) and data.get('sourceType') == 'narrative'
               else scenes.load(session_yaml, vault_root, allow_unknown_dates=True, allow_source_changes=True))
-    # Vault notes are live references, not versioned processing inputs.
-    inspected_notes = sorted(set(notes))
-    for path in inspected_notes:
-        note_path(bundle, path)
     inputs = {'sessionInputs': bundle['inputs']}
     stem = bundle['manifest'].name.removesuffix('-session.yaml')
-    bundle.update(entityInputs=inputs, inspectedNotes=inspected_notes,
+    bundle.update(entityInputs=inputs, inspectedNotes=inspected_notes(bundle, notes),
                   entityPath=scenes.safe(bundle['root'], f'cleaned/{stem}-entity-map.json'))
     bundle['entityInputDigest'] = scenes.digest({'sessionYaml': bundle['sessionYaml'], 'inputs': inputs})
     return bundle
