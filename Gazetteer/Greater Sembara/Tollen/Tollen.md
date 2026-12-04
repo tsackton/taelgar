@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T06:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Free City of Tollen
@@ -66,7 +66,7 @@ The guildhalls of Tollen are also notable, with several richer guilds constructi
 Other landmarks could include a theater, government palace, major clock tower, other temples, and some weirder stuff like a strange dark tower associated with a lost god 
 %%
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Places in Tollen
 ```taelgar-index
 type: whereabouts
@@ -184,14 +184,14 @@ An open question is exactly to what extent Tollen controls its hinterlands. It m
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Free City of Tollen, role: primary, language: unknown, pronunciation: free SIT-ee uhv TOL-en, status: proposed, notes: "Analogue-informed proposal using the Tollish guidance in [[Languages]]: English with Germanic or Slavic loan words. The city-name component has initial stress, short o before doubled ll, one l sound, and unstressed final en; Free City of uses ordinary English pronunciation. Neither an accepted pronunciation nor the language of the complete name is established."}
+- {name: Free City of Tollen, role: primary, language: Tollish, pronunciation: TOL-en, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
 locations:
   - {map: world, locator: {x: 6891, y: 4810}, symbol: auto, label: true, importance: continent}
 %%^End%%
-%% Map review. 121.173. The settlement symbol beside “Tollen” on the labeled Taelgar V3 world map gives this square. %%
+
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern city reference with selected ancient history; the complete seventeen-ward layout is established for the DR 1740s, while the dates of some recent urban expansions remain uncertain.
@@ -214,11 +214,11 @@ Temporal coverage: broadly modern city reference with selected ancient history; 
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required single-location map block is present, but its `locator` is blank. [[Map of Tollen]] supplies an urban layout rather than a verified world-map hex. Fill the existing `map: world` entry with the verified coordinate; none has been guessed.
+- [x] **Warning — metadata.map_location_missing:** The required single-location map block is present, but its `locator` is blank. [[Map of Tollen]] supplies an urban layout rather than a verified world-map hex. Fill the existing `map: world` entry with the verified coordinate; none has been guessed.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent primary entry proposes `free SIT-ee uhv TOL-en` for Free City of Tollen. No accepted city pronunciation is established in the reviewed sources. The matched Tollish guidance in [[Languages]] uses an English analogue with Germanic or Slavic loan words; the proposal uses initial stress, a short o before doubled ll, one l sound, and an unstressed final en for Tollen, with ordinary English pronunciation for Free City of. This analogue does not establish exact in-world phonology or the language of the complete name. Accept or correct the complete reading; if accepted, copy it into frontmatter and mark the existing entry `documented`.
+- [x] **Warning — metadata.names_unresolved_status:** The persistent primary entry proposes `free SIT-ee uhv TOL-en` for Free City of Tollen. No accepted city pronunciation is established in the reviewed sources. The matched Tollish guidance in [[Languages]] uses an English analogue with Germanic or Slavic loan words; the proposal uses initial stress, a short o before doubled ll, one l sound, and an unstressed final en for Tollen, with ordinary English pronunciation for Free City of. This analogue does not establish exact in-world phonology or the language of the complete name. Accept or correct the complete reading; if accepted, copy it into frontmatter and mark the existing entry `documented`.
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The opening sentinel above the generated “Places in Tollen” table is `%%^Campaign:None%%`. The canonical private sentinel is `%%^Campaign:none%%`. Replace only that opening marker, retaining the table and its closing `%%^End%%` in place. Because marker interpretation can affect publication, this is a human proposal; no visibility structure has been changed automatically.
+- [x] **Suggestion — syntax.noncanonical_campaign_block:** The opening sentinel above the generated “Places in Tollen” table is `%%^Campaign:None%%`. The canonical private sentinel is `%%^Campaign:none%%`. Replace only that opening marker, retaining the table and its closing `%%^End%%` in place. Because marker interpretation can affect publication, this is a human proposal; no visibility structure has been changed automatically.
 
 - [ ] **Warning — coverage.established_fact_missing:** “Governance and Laws” states only that goods for sale are heavily taxed, and the following shared comment leaves guild and halfling treatment unresolved. [[Trading in the Green Sea#Tollen and the guild network]] now provides the missing qualification that explains the guilds' protected commercial position. Candidate: “Guild-affiliated importers pay much lower customs duties than independent outside traders. Halfling merchants are normally treated as guild-affiliated. Once properly imported, goods may be sold freely in the city's markets, subject to market fees.” Reconcile the older fiscal questions in the comment with this adopted account; exact rates and the treatment of individual dockside deals remain unspecified.
 

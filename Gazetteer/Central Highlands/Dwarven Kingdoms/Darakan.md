@@ -29,7 +29,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Darakan, language: unknown, pronunciation: DAH-rah-kahn, status: dcoumented}
+- {name: Darakan, language: unknown, pronunciation: DAH-rah-kahn, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place]
 typeOf: settlement
 typeOfAlias: city
 ancestry: elven
@@ -50,9 +50,8 @@ Erelion contains many hidden and unexpected gardens, often with unusual magic. A
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "148.185"}
+  - {map: world, locator: {x: 7399, y: 5878}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 148.185. I used the lone city symbol in the forest labeled Orenlas on the Sembara regions map. The symbol itself has no city name. %%
 
 %%^Metadata:names:v1%%
 - {"name": "Erelion", "role": "primary", "language": "Elvish", "pronunciation": "air-LEE-on", "status": "documented"}
@@ -62,25 +61,7 @@ locations:
 Temporal coverage: broadly modern city description with ancient origins; [[Session 87 (DuFr)]] corroborates the gardens, gates and Elder Tree in DR 1749 without requiring a narrower city snapshot.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter ordering and collection formatting.
-- Added supported persistent name and temporal-viewpoint metadata.
-- Added the required settlement map skeleton; the unknown locator remains blank.
-- Corrected “path part,” “vistors,” “heigh,” and “honer,” and closed the parenthetical phrase before “spend.”
-
-### Validated judgments
-- [[Orenlas]] and [[Session 87 (DuFr)]] corroborate the city’s broad reference account; the claim of oldest continuous occupation remains attributed to elves.
-- The accepted frontmatter pronunciation is preserved. Confirmed local source matches support the existing positive `dm_notes` attestation.
-- The local-only SECRET block was reviewed and preserved; any recovery candidate is confined to structured private output.
-
-### Open findings
-
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map block now has its typed entry, but `locator` is blank. Supply the verified world-map coordinate in that entry; the reviewed prose and sources do not establish one, so no coordinate has been guessed.
-
-### DM evidence
+%%
 - [[_DM_/_Dunmari Frontier/Campaign Outline - Arcs and Levels]]
 - [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/Limbo/Nantucket Planning]]
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Orenlas - DM Notes]]
@@ -89,4 +70,4 @@ Temporal coverage: broadly modern city description with ancient origins; [[Sessi
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 78 - DM Notes]]
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 81 - DM Notes]]
 - [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 84 - DM Notes]]
-%%^End%%
+%%
