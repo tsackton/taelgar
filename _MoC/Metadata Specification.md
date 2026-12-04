@@ -238,9 +238,9 @@ locations:
       - {feature: Second Town, locator: {x: 5820, y: 7770}}
 ```
 
-`importance` accepts `world`, `continent`, `regional`, `realm`, `local` (default), or `detail`. It controls the visibility threshold and label priority. The world overview shows world-important pins. Place names first appear at continent scale. A separately positioned label can include an angle in degrees, such as `label: {at: "20.15.14", angle: -25}`. Angles range from −90° to +90°, clockwise from horizontal. Omitting the angle gives a horizontal name.
+`importance` accepts `world`, `continent`, `regional`, `realm`, `local` (default), or `detail`. It controls the visibility threshold and label priority. With the default style, the world overview shows world-important pins and place names first appear at continent scale. A separately positioned label can include an angle in degrees, such as `label: {at: "20.15.14", angle: -25}`. Angles range from −90° to +90°, clockwise from horizontal. Omitting the angle gives a horizontal name.
 
-Exact pins can use `symbol: auto` or an explicit `square`, `open-square`, `diagonal-square`, `crossed-square`, `dot`, `triangle`, or `gate`. The vault’s `assets/maps/poi-symbols.yaml` sets the automatic symbol by place type and importance. The font and collision layout belong to the shared viewer.
+Exact pins can use `symbol: auto` or an explicit `square`, `open-square`, `diagonal-square`, `crossed-square`, `dot`, `triangle`, or `gate`. The vault’s `assets/maps/map-style.yaml` sets the automatic symbol by place type and importance, along with label fonts, halos, visibility and spacing.
 
 Existing v1 blocks can still supply named route connections and a valid quoted square. An old grid address needs a human-supplied position on MapV4. New placements use v2. The retired frontmatter `mapLocation` field is ignored.
 
