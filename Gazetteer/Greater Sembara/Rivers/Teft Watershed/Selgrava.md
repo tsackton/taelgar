@@ -21,7 +21,7 @@ POV: modern
 The Selgrava is a small river in [[Breva]] that joins the [[Teft]]. It is the first river to join the Teft south of the [[Great Chasm]], and the forests around the confluence with the Teft are home to the [[Vejo Vaikai]].
 
 %%^Metadata:names:v1%%
-- {"name": "Selgrava", "language": "unknown", "pronunciation": "SELL-grah-vah", "status": "documented"}
+- {name: Selgrava, language: Zimkovan, pronunciation: SELL-grah-vah, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

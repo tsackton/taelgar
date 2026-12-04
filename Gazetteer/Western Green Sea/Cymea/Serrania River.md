@@ -23,7 +23,7 @@ The Serrania River is a rushing, rocky river in [[Western Cymea]], flowing from 
 [[Lunacosta]] stands at the river's mouth, where the Serrania reaches the coast and forms a useful harbor.
 
 %%^Metadata:names:v1%%
-- {name: Serranía River, language: unknown, pronunciation: Seh-rrah-nee-ah, status: documented}
+- {name: Serranía River, language: Cymean, pronunciation: Seh-rrah-nee-ah, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

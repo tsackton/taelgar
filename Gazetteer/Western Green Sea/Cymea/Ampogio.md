@@ -19,7 +19,7 @@ POV: modern
 The longest river in Cymea, flowing from the [[Mistfold Mountains]], along the western edge of the rocky interior, until it reaches the [[Western Green Sea]]. The upper reaches of the Ampogio are unnavigable, marked by frequent waterfalls as it cascades through the karst landscapes of interior Cymea. Below the confluence with the [[Carvaz]], the Ampogio slows and widens until it drains into the [[Western Green Sea]].
 
 %%^Metadata:names:v1%%
-- {name: Ampogio, language: unknown, pronunciation: ahm-POH-joh, status: documented}
+- {name: Ampogio, language: Cymean, pronunciation: ahm-POH-joh, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

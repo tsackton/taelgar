@@ -20,7 +20,7 @@ POV: modern
 The Daran is a small river of [[Tyrwingha]]. Rising in the [[Tyrwinghan Hills]], it flows north to join the [[Aben]] upstream of [[Tafolwern]].
 
 %%^Metadata:names:v1%%
-- {"name":"Daran","language":"unknown","pronunciation":"DAR-an","status":"documented","notes":"The Daran component is recorded as DAR-an within the accepted pronunciation of [[Daran Garrison]]. The river-name language is not separately established."}
+- {name: Daran, language: Tyrwinghan, pronunciation: DAR-an, status: documented, notes: "The Daran component is recorded as DAR-an within the accepted pronunciation of [[Daran Garrison]]."}
 %%^End%%
 
 %%^Metadata:map:v2%%

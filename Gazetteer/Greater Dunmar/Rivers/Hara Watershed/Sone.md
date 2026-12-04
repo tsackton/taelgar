@@ -19,7 +19,7 @@ POV: modern
 The Sone is a broad, winding river that flows about 380 miles east from its source in the [[Chataan Mountains]], across the [[Songara Plains]], to its confluence with the [[Hara]]. During the drier months, from November to April, the Sone is a slow, sluggish river. Its outflow increases dramatically during the monsoon, fed by the rains that fall on the [[Songara Plains]].
 
 %%^Metadata:names:v1%%
-- {name: Sone, role: primary, language: unknown, pronunciation: SO-nay, status: documented}
+- {name: Sone, role: primary, language: Dunmari, pronunciation: SO-nay, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

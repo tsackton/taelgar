@@ -20,7 +20,7 @@ POV: modern
 The Rhewin is the westernmost of the principal rivers of the [[Tyrwinghan Watershed]], flowing through western [[Tyrwingha]]. The [[Enad]] brook joins the Rhewin just north of the [[Tyrwinghan Road]], near [[Caerenad]].
 
 %%^Metadata:names:v1%%
-- {"name": "Rhewin", "language": "unknown", "pronunciation": "RHEH-win", "status": "documented"}
+- {name: Rhewin, language: Tyrwinghan, pronunciation: RHEH-win, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

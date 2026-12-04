@@ -19,7 +19,7 @@ POV: modern
 The Sukal is a meandering river that flows from the [[Copper Hills]] east, joining the [[Hara]] on the arid [[Sukal Plains]]. During the dry winter months, the Sukal is often little more than a trickle, but when the monsoon rains fall on the [[Darba Highlands]] it bursts to life.
 
 %%^Metadata:names:v1%%
-- {name: Sukal, language: unknown, pronunciation: su-KAHL, status: documented}
+- {name: Sukal, language: Dunmari, pronunciation: su-KAHL, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

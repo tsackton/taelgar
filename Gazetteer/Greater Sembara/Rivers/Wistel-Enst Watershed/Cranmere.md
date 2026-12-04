@@ -25,7 +25,7 @@ A rushing river that leaves the [[Aveil Ridge]] and flows south and west until i
 The river descends very steeply from the ridge, and it runs unusually cold. The currents and footing are treacherous, and the depth shifts unexpectedly from season to season. Fording the river is considered somewhat foolhardy and is rarely done. The only bridge is at the town of [[Cranford]], which has grown in prominence as the areas east of the Cranmère have been settled.
 
 %%^Metadata:names:v1%%
-- {"name": "Cranmère", "language": "unknown", "pronunciation": "Krahn-mehr", "status": "documented"}
+- {name: Cranmère, language: Sembaran, pronunciation: Krahn-mehr, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

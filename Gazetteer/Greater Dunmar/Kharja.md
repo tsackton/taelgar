@@ -23,7 +23,7 @@ The now mostly dry riverbed that flows past [[Kharsan]], eventually joining with
 %%SECRET[v2:e1bc298ce4b40c43c3ae18a559d59fe4]%%
 
 %%^Metadata:names:v1%%
-- {name: Kharja, language: unknown, pronunciation: KHAAr-jaa, status: documented}
+- {name: Kharja, language: Dunmari, pronunciation: KHAAr-jaa, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

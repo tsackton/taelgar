@@ -19,7 +19,7 @@ POV: modern
 A swift-flowing river that runs from the mountains near [[Vedmakov]] until it joins the [[Beyil]] near the village of [[Volya]]. A road runs parallel to the Leis for much of its length, but the river itself is unnavigable, except when frozen in the depths of winter.
 
 %%^Metadata:names:v1%%
-- {"name":"Leis","language":"unknown","pronunciation":"LEE-is","status":"documented"}
+- {name: Leis, language: Urskan, pronunciation: LEE-is, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

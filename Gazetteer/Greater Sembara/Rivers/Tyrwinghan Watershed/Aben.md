@@ -24,9 +24,7 @@ The largest river in Tyrwingha, it runs out of the [[Maerwyn Mountains|Maerwyns]
 The Aben runs for about a hundred miles through the Tyrwinghan countryside before the [[Trellyn]] joins it thirty miles south-west of [[Tafolwern]].
 
 %%^Metadata:names:v1%%
-- {"name": "Aben", "language": "unknown", "pronunciation": "AY-ben", "status": "documented"}
-- {"name": "Aben River", "language": "unknown", "role": "alias", "notes": "Alias combines the accepted primary Aben form with ordinary English River."}
-- {"name": "River Aben", "language": "unknown", "role": "alias", "notes": "Alias combines ordinary English River with the accepted primary Aben form."}
+- {name: Aben, language: Tyrwinghan, pronunciation: AY-ben, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

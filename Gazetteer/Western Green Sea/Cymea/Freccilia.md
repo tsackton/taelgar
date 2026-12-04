@@ -23,7 +23,7 @@ The Freccilia is the location of the [[Elemental Forge]], which is located in a 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Freccilia","language":"unknown","pronunciation":"FREH-chee-lah","status":"documented"}
+- {name: Freccilia, language: Cymean, pronunciation: FREH-chee-lah, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -21,7 +21,7 @@ POV: modern
 A small river that flows south from the Elderwood, joining the [[Yeraad]] on the southern outskirts of the [[Elderwood]].
 
 %%^Metadata:names:v1%%
-- {name: Kayzad, language: unknown, pronunciation: KAY-zahd, status: documented}
+- {name: Kayzad, language: Deno'qai, pronunciation: KAY-zahd, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

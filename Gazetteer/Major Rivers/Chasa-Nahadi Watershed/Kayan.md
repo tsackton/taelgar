@@ -21,7 +21,7 @@ POV: modern
 A tributary of the [[Chasa]] that flows north through the [[Elderwood]], joining the [[Chasa]] near [[Arendum]].
 
 %%^Metadata:names:v1%%
-- {"name":"Kayan","language":"unknown","status":"documented","pronunciation":"KAH-yan"}
+- {name: Kayan, language: Deno'qai, status: documented, pronunciation: KAH-yan}
 %%^End%%
 
 %%^Metadata:map:v2%%

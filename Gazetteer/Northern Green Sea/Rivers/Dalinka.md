@@ -19,7 +19,7 @@ POV: modern
 A river that flows from the [[Yengorza Mountains]] to the [[Green Sea]]. The Dalinka river valley is a fertile agricultural area, centered on the city of [[Yamgov]].
 
 %%^Metadata:names:v1%%
-- {name: Dalinka, language: unknown, pronunciation: DAH-link-ah, status: documented}
+- {name: Dalinka, language: Urskan, pronunciation: DAH-link-ah, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -29,7 +29,7 @@ Probably doesn't belong in this note (rather in the Sentinels note) but I think 
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Thandar", language: "unknown", pronunciation: "TAHN-dur", status: "documented"}
+- {name: Thandar, language: Dunmari, pronunciation: TAHN-dur, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

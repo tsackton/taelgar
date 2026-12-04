@@ -20,7 +20,7 @@ POV: modern
 The Silírë is the easternmost of the three rivers that feed [[Lathirion Lake]]. Together with the [[Naithale|Naithalë]] and the [[Velasse|Velassë]], its waters form the [[Thalurien|Thalúrien]] downstream of the lake.
 
 %%^Metadata:names:v1%%
-- {"name":"Silírë","language":"unknown","status":"documented","pronunciation":"see-LEER-eh"}
+- {name: Silírë, language: Elvish, status: documented, pronunciation: see-LEER-eh}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -22,7 +22,7 @@ POV: modern
 A small river that runs from the [[Cleenseau Wood]] to the [[Auberonne]] in the [[Barony of Aveil]]. It is not navigable, and tends to be rocky and shallow.
 
 %%^Metadata:names:v1%%
-- {"name": "Leandre", "language": "unknown", "pronunciation": "Leh-ahn-dray", "status": "documented"}
+- {name: Leandre, language: Sembaran, pronunciation: Leh-ahn-dray, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

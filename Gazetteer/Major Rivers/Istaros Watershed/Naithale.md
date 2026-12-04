@@ -26,9 +26,9 @@ For many years after the Great War, the red dragon [[Vraedhul]] had a lair in th
 This river is well-known in Tyrwingha, where it is called the Arianrith and often spoken of with fear. Few who see its waters are said to return. Isinguese sources refer to it as the Nimrata, although today the elves speak of it more often than any others.
 
 %%^Metadata:names:v1%%
-- {name: "Naithalë", language: "unknown", pronunciation: "NY-thah-lay", status: "documented"}
-- {name: "Arianrith", role: "alias", language: "unknown", status: "documented", notes: "The name used in Tyrwingha, where the river is spoken of with fear."}
-- {name: "Nimrata", role: "alias", language: "unknown", status: "documented", notes: "The name used in Isinguese sources."}
+- {name: Naithalë, language: Elvish, pronunciation: NY-thah-lay, status: documented}
+- {name: Arianrith, role: alias, language: unknown, status: documented, notes: "The name used in Tyrwingha, where the river is spoken of with fear."}
+- {name: Nimrata, role: alias, language: unknown, status: documented, notes: The name used in Isinguese sources.}
 %%^End%%
 
 %%^Metadata:map:v2%%

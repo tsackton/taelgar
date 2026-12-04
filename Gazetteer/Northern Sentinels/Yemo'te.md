@@ -25,7 +25,7 @@ The site of the Battle of Yemo'te, where Midri and K'onisati fell silent, protec
 %%SECRET[v2:b630f1b5e765def4374cb00c76204d80]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Yemo'te", "language": "unknown", "pronunciation": "yeh-moh-TEH", "status": "documented"}
+- {name: Yemo'te, language: Deno'qai, pronunciation: yeh-moh-TEH, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
