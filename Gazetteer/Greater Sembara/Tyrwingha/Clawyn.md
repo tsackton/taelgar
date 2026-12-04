@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: village
@@ -43,9 +43,9 @@ The [[Ellis Crowther|Crowther]] [[Llew Crowther|twins]] come from another vineya
 - {"name": "Clawyn", "language": "unknown", "pronunciation": "CLOW-in", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

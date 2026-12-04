@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: trading city
@@ -32,10 +32,11 @@ The city is known for strange goods from the north, including furs, hide, and mo
 - {"name":"Praznitsky","language":"unknown","pronunciation":"PRAZ-niht-skee","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "112.246"}
 %%^End%%
+%% Map review. 112.246. The settlement symbol beside “Prazknistky” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography; no narrower temporal anchor is established for the visible description.

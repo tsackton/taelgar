@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Nayan
@@ -20,11 +20,14 @@ The northernmost of the three great rivers of the [[Nayan Floodplains]].
 - {name: Nayan, language: unknown, pronunciation: NYE-ann, notes: "Proposed transfer of the Nayan component from the accepted pronunciation in [[Marathu]] (NYE-ann muh-RAH-too); the river-specific pronunciation and name language are not documented.", status: proposed}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: , map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, locator: "198.116"}
 %%^End%%
+%% Map review. Outlet 198.116. I followed the northernmost of the three floodplain rivers from the labeled town of Nayahar to the Nevos Sea. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geographic identification of the river within the Nayan Floodplains.

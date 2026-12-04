@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Naithalë
@@ -31,11 +31,14 @@ This river is well-known in Tyrwingha, where it is called the Arianrith and ofte
 - {name: "Nimrata", role: "alias", language: "unknown", status: "documented", notes: "The name used in Isinguese sources."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: "Mostreve Hills", map: world, locator: }
-  - {role: outlet, feature: "Lathirion Lake", map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Mostreve Hills"}
+      - {role: outlet, feature: "Lathirion Lake", locator: "151.179"}
 %%^End%%
+%% Map review. Outlet 151.179. The Upper Istaros map shows the western and central streams merging just north of Lathirion Lake. I used their shared entry into the lake. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; the article describes the drainage system in its current-era geographic reference role, with no narrower speaking position required.

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Carvaz
@@ -18,10 +18,12 @@ POV: modern
 
 The Carvaz is a river in [[Cymea]] and an eastern tributary of the [[Ampogio]]. 
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Ampogio, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Ampogio"}
 %%^End%%
 
 %%^Metadata:names:v1%%

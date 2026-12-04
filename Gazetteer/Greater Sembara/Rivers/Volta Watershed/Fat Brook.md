@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: brook
 name: Fat Brook
@@ -25,10 +25,12 @@ A small river flowing south into the [[Volta]], through [[Tollen]], channeled an
 - {"name":"Fat Brook","language":"unknown","notes":"The existing shared comment offers derivation from Skaer Vattenbrok (tidal waters); this naming context awaits human adoption in the public account."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Volta, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Volta"}
 %%^End%%
 
 %%^povNotes:v1%%

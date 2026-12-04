@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:55:52-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: town
 name: Suhaya
@@ -16,9 +16,9 @@ POV: modern
 
 Suhaya is the largest town at the mouth of the [[Sulqat]] River. It is a busy port for the [[Mawar Confederacy]], sustained by salmon runs and river trade to the interior.
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 09.06.B17}
+  - {map: world, locator: "101.082"}
 %%^End%%
 
 %%^Metadata:names:v1%%

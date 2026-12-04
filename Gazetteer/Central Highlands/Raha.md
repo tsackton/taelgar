@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T12:50:50-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 ancestry: "Deno'qai"
@@ -36,9 +36,9 @@ The people of Raha are wary of outsiders, but friendly once they decide you are 
 
 There is no inn or tavern here, but travelers who meet the approval of the village can sleep in the great hall, and several villagers brew beer they’d be happy to sell. Rations can be obtained from the butcher or in trade from Hakar. There is also a tanner/leatherworker in the village, a not-very-skilled blacksmith, and a few of the soldiers have some skill in repairing basic items. Finally, an old woman collects herbs and other things from the forest and brews concoctions: many common potions can be obtained from her.  
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 10.08.I21 }
+  - {map: world, locator: "117.124"}
 %%^End%%
 
 %%^Metadata:names:v1%%

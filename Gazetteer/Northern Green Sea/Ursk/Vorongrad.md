@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Vorongrad
@@ -15,9 +15,9 @@ POV: modern
 > (city, in Ursk)
 
 A fortified city built on rocky cliffs in the eastern part of [[Ursk]]; the primary port of call for the Urskan Navy.
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^Metadata:names:v1%%

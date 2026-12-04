@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Yeraad
@@ -30,10 +30,12 @@ most tributaries are not yet named. probably could use a watershed pages at some
 - {name: Yeraad, role: primary, language: Old Northros, pronunciation:  yeh-RAHD, meaning: Green River, status: documented, notes: name from ancient Northros for "Green"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: 13.08.I14}
-  - {role: outlet, feature: Emerald Bay, map: world, locator: 14.06.I24}
+  - map: world
+    endpoints:
+      - {role: source, locator: "154.123"}
+      - {role: outlet, feature: "Emerald Bay", locator: "168.093"}
 %%^End%%
 
 %%^povNotes:v1%%

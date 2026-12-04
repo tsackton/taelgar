@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Silírë
@@ -23,11 +23,14 @@ The Silírë is the easternmost of the three rivers that feed [[Lathirion Lake]]
 - {"name":"Silírë","language":"unknown","status":"documented","pronunciation":"see-LEER-eh"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Lathirion Lake, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, locator: "150.185"}
+      - {role: outlet, feature: "Lathirion Lake", locator: "152.179"}
 %%^End%%
+%% Map review. Source 150.185. I followed the easternmost stream feeding Lathirion Lake on the Upper Istaros map to the end of its drawn headwater. Outlet 152.179. I used the point where the easternmost stream enters Lathirion Lake on the Upper Istaros map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geography; no narrower speaking position is required by the visible account.

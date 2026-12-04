@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 name: Medju
@@ -24,10 +24,11 @@ The great spice city in the south, the terminus of trade routes from strange lan
 - {name: Medju, language: unknown, pronunciation: MEJ-oo, status: proposed, notes: "Cautious spelling-based proposal: first-syllable stress, e as in bed, dj as j in judge, and final u as oo; no source language or recorded pronunciation is established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "178.260"}
 %%^End%%
+%% Map review. 178.260. The settlement symbol beside “Medju” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern description of the spice city and its trade role, as reported by Green Sea sailors; no narrower speaking position is established.

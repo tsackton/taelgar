@@ -2,7 +2,7 @@
 lintedAt: "2026-08-23T23:55:52-04:00"
 lintVersion: "3.5"
 displayDefaults: {startStatus: settled, endStatus: abandoned, dPastHasStart: "<start:u> <startDate>, <end> <endDate>"}
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 ancestry: bullywug
@@ -30,9 +30,9 @@ With limited food, its people started raiding Chardonian cattle from the [[Fort 
 [[Blackwater Fens - DM Notes]]
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 10.08.H17}
+  - {map: world, locator: "113.123"}
 %%^End%%
 
 %%^Metadata:names:v1%%

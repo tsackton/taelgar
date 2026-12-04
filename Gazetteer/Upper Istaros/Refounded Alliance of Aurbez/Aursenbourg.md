@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: market town
 name: Aursenbourg
@@ -22,10 +22,11 @@ Aursenbourg is a walled market town where the [[Maseau - Dunmar Road]] crosses t
 - {"name": "Aursen's Crossing", "role": "historical", "language": "unknown", "pronunciation": "OR-senz KROSS-ing", "notes": "The earlier village name is documented in this note. Proposed reading retains the Aursen component of the primary proposal, adds possessive z, and reads Crossing as ordinary English; this mixed displayed form does not establish its in-world source language.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "156.146"}
 %%^End%%
+%% Map review. 156.146. I used the crossing of the Maseau–Dunmar road and the labeled Aursen on the Upper Istaros map. The article places the town at that bridge. %%
 
 %%^povNotes:v1%%
 Temporal coverage: the modern market town after the DR 1732 bridge replaced the ferry; the earlier village is described retrospectively.

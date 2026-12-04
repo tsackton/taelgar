@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: trading post
 name: Volya
@@ -18,10 +18,11 @@ POV: modern
 
 A small walled village and trading post at the confluence of the [[Leis]] and the [[Beyil]] rivers.
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "110.245"}
 %%^End%%
+%% Map review. 110.245. Session 95 places Volya where the party turned west from the Zvervinka road towards Vedmakov. I used the unlabeled settlement at that road junction beside the Beyil–Leis confluence on the world map. %%
 
 %%^Metadata:names:v1%%
 - {"name":"Volya","language":"unknown","pronunciation":"VOH-leeah","status":"documented"}

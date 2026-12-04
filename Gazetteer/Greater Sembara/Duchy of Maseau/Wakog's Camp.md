@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: null}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: fortified camp
@@ -25,9 +25,9 @@ A temporary camp established by [[Wakog]] in the badlands between [[Cleenseau]] 
 - {"name": "Wakog's Camp", "language": "unknown", "pronunciation": "WAH-kogz kamp", "status": "proposed", "notes": "Complete possessive-name proposal using the still-proposed WAH-kog in [[Wakog]], with English possessive z and ordinary camp. The personal name has initial stress, ah, hard g, and short o; its source language remains unknown."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

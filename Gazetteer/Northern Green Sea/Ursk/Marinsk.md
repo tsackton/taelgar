@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 name: Marinsk
@@ -26,10 +26,11 @@ Meta/DM notes and campaign interactions:
 - DM notes indicate this is the "cultural" city but don't add anything about what that might mean.
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "117.243"}
 %%^End%%
+%% Map review. 117.243. The settlement symbol beside “Marinsk” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {"name":"Marinsk","language":"unknown","pronunciation":"muh-REENSK","status":"proposed","notes":"Proposed using the Russian analogue for Urskan in [[Languages]] as a cultural guide: reduce unstressed a toward uh, read stressed i as ee, and retain the final nsk cluster. The name's specific language and stress are unrecorded."}

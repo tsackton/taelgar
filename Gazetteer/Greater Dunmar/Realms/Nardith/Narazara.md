@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {endStatus: Abandoned in}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 ancestry: dwarven
@@ -27,9 +27,9 @@ A small mountain village on the upper slopes of the [[Yuvanti Mountains]] that r
 - {name: Narazara, language: unknown, pronunciation: "NAH-rah-zah-rah", notes: "Cautious spelling-based proposal: four syllables, open ah vowels, voiced z, and initial stress. The village is dwarven, but no source explicitly identifies the language or pronunciation of this name, so the Dwarvish analogue alone does not establish a name-language assignment.", status: proposed}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

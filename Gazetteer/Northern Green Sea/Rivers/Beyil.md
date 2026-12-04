@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Beyil
@@ -22,11 +22,14 @@ The Beyil, from the Urskan word for "White", is a slow, winding river that flows
 - {"name":"Beyil","language":"Urskan","pronunciation":"BEY-eel","meaning":"White","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Yengorza Mountains, map: world, locator: }
-  - {role: outlet, feature: Green Sea, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Yengorza Mountains", locator: "106.242"}
+      - {role: outlet, feature: "Green Sea", locator: "113.246"}
 %%^End%%
+%% Map review. Source 106.242. I traced the northern branch upstream from the Leis confluence near Volya to its drawn headwater in the mountains. Outlet 113.246. I followed the river downstream from the Leis confluence near Volya to the coast beside labeled Praznitsky. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography; no narrower temporal anchor is established for the visible description.

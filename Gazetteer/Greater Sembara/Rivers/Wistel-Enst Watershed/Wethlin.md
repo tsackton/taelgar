@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [status/check/name, place, status/check/lint]
+tags: [status/check/name, place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Wethlin
@@ -25,10 +25,12 @@ The Wethlin is a tributary of the [[Bollin]], joining the river near its headwat
 - {name: "Wethlin", language: "unknown", pronunciation: "WETH-lin", status: "proposed", notes: "Regional northern Sembaran English analogue: initial stress, short e, voiceless th, and short i in the final syllable. No established name language or exact pronunciation is recorded."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: "Bollin", map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Bollin"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Selgrava
@@ -24,10 +24,12 @@ The Selgrava is a small river in [[Breva]] that joins the [[Teft]]. It is the fi
 - {"name": "Selgrava", "language": "unknown", "pronunciation": "SELL-grah-vah", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"role": "source", "feature": "Breva", "map": "world", "locator": "10.10.G.23"}
-  - {"role": "outlet", "feature": "Teft", "map": "world", "locator": "10.11.B.02"}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Breva", locator: "111.155"}
+      - {role: outlet, feature: "Teft", locator: "114.156"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: market town
 name: Lynthia
@@ -22,10 +22,11 @@ Lynthia is a growing market town on the southeastern shore of [[Lake Rin]], near
 - {name: Lynthia, language: Sembaran, pronunciation: LIN-thee-ah, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "140.156"}
 %%^End%%
+%% Map review. 140.156. I estimated the offset from Rinburg to the symbol for Lynthia on the Rinburg local map, using Lake Rin’s approximate three-mile width for scale. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geography and ferry service, with no narrower snapshot established.

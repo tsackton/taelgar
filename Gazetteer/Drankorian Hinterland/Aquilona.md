@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Aquilona
@@ -20,9 +20,9 @@ Aquilona was a small city in the [[Drankorian Empire]]. Though known from names 
 - {"name": "Aquilona", "language": "unknown", "pronunciation": "ah-KWEE-loh-nah", "notes": "Proposed from the Drankorian cultural context and the Classical Latin analogue in [[Languages]]: qu is kw, vowels are kept separate, and stress is antepenultimate assuming short penultimate o. A long o would yield ah-kwee-LOH-nah; name-specific language and vowel quantities are not established.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

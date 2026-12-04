@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Chemelle
@@ -22,10 +22,12 @@ The Chemelle is a tributary of the [[Wistel]] that flows south from the [[Aine H
 - {"name":"Chemelle","language":"unknown","pronunciation":"shuh-MELL","status":"proposed","notes":"Proposed from the French side of the Sembaran analogues in [[Languages]], regional guidance for southern Sembara: ch as sh, initial unstressed e as uh, and elle as ell with final e silent. The name language and exact in-world pronunciation remain unconfirmed."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Aine Hills, map: world, locator: 11.10.I15}
-  - {role: outlet, feature: Wistel, map: world, locator: 12.10.G22}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Aine Hills", locator: "131.154"}
+      - {role: outlet, feature: "Wistel", locator: "134.155"}
 %%^End%%
 
 %%^povNotes:v1%%

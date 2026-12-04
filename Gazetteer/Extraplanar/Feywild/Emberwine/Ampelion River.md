@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T12:23:59-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Ampelion River
@@ -19,10 +19,12 @@ The Ampelion River, also known as the Revelwater or the Everpouring Draught, is 
 
 %%SECRET[v2:b1e2ffc5d24fe42d922ad4f8531d5a0d]%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: , map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet}
 %%^End%%
 
 %%^Metadata:names:v1%%

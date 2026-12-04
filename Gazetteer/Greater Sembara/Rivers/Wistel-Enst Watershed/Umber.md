@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Umber
@@ -31,10 +31,12 @@ This river is near the main action in Addermarch campaign and I have some future
 - {"name": "Umber", "language": "unknown", "notes": "Named for its murky brownish water, colored by forest silt, as stated in the article."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Westcliff, map: world, locator: 12.11.C23}
-  - {role: outlet, feature: Velan, map: world, locator: 12.11.F03}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Westcliff", locator: "143.160"}
+      - {role: outlet, feature: "Velan", locator: "143.161"}
 %%^End%%
 
 %%^povNotes:v1%%

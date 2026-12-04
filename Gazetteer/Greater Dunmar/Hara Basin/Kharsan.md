@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {dPast: ""}
-tags: [place, status/gameupdate/dufr, status/check/lint]
+tags: [place, status/gameupdate/dufr, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 ancestry: Dunmari
@@ -41,10 +41,11 @@ Although of varying sizes and designs, all share some common architectural featu
 - {name: Kharsan, language: unknown, pronunciation: KHUR-sun, status: proposed, notes: "No explicit name-specific pronunciation or source language was found. The Dunmari setting supplies the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]. Preferred Hindi-informed reading: kh is an aspirated k, both written a vowels are short uh, r/s/n are sounded, with tentative first-syllable stress. A Persian-informed alternative would use a throaty kh and could favor a final ah vowel and final stress. Exact in-world vowel values and stress remain unsettled."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "176.151"}
 %%^End%%
+%% Map review. 176.151. The settlement symbol beside “Kharsan” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a modern description of the surviving ruins, treating Grash's rule retrospectively after his DR 1749 defeat; the visible account does not yet incorporate the January 1749 change to the orc warren.

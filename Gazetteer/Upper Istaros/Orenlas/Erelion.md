@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 ancestry: elven
@@ -48,10 +48,11 @@ Erelion contains many hidden and unexpected gardens, often with unusual magic. A
 
 %%SECRET[v2:5ceeb5d0c6a43ab3ba93d4c283371b24]%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "148.185"}
 %%^End%%
+%% Map review. 148.185. I used the lone city symbol in the forest labeled Orenlas on the Sembara regions map. The symbol itself has no city name. %%
 
 %%^Metadata:names:v1%%
 - {"name": "Erelion", "role": "primary", "language": "Elvish", "pronunciation": "air-LEE-on", "status": "documented"}

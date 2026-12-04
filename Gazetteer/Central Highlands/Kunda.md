@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: village
 ancestry: stoneborn
@@ -19,10 +19,11 @@ POV: modern
 
 %% Drikod village %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "164.145"}
 %%^End%%
+%% Map review. 164.145. The settlement symbol beside “Kunda” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: Kunda, language: unknown, pronunciation: KOON-dah, status: proposed, notes: "Proposal informed by the Stoneborn analogue to Xhosan in Languages: pure u as oo and a as ah, retained n and d, and penultimate stress. The name's language and exact in-world phonology are not established."}

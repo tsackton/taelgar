@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:55:52-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 name: Aibard
@@ -22,9 +22,9 @@ The largest village on the [[Sulqat]] river, in the interior of the [[Mawakel Pe
 - {name: Aibard, language: Mawaran, pronunciation: eye-BAHRD,  status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 10.06.D23}
+  - {map: world, locator: {x: 3506, y: 4392}, symbol: auto, label: true}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Daran
@@ -23,10 +23,12 @@ The Daran is a small river of [[Tyrwingha]]. Rising in the [[Tyrwinghan Hills]],
 - {"name":"Daran","language":"unknown","pronunciation":"DAR-an","status":"documented","notes":"The Daran component is recorded as DAR-an within the accepted pronunciation of [[Daran Garrison]]. The river-name language is not separately established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Tyrwinghan Hills, map: world, locator: 12.12.C02}
-  - {role: outlet, feature: Aben, map: world, locator: 12.12.C01}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Tyrwinghan Hills", locator: "142.172"}
+      - {role: outlet, feature: "Aben", locator: "141.172"}
 %%^End%%
 
 %%^povNotes:v1%%

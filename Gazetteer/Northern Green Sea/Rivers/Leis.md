@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Leis
@@ -22,11 +22,14 @@ A swift-flowing river that runs from the mountains near [[Vedmakov]] until it jo
 - {"name":"Leis","language":"unknown","pronunciation":"LEE-is","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: mountains near Vedmakov, map: world, locator: }
-  - {role: outlet, feature: Beyil near Volya, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "mountains near Vedmakov", locator: "112.239"}
+      - {role: outlet, feature: "Beyil near Volya", locator: "111.245"}
 %%^End%%
+%% Map review. Source 112.239. Vedmakov’s article places the city at the headwaters of the Leis. I used its labeled world-map symbol to approximate the source. Outlet 111.245. I used the confluence where the river running beside the road from Vedmakov meets the south-flowing Beyil. Session 95 identifies the junction as Volya. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography and travel conditions; no narrower temporal boundary is established.

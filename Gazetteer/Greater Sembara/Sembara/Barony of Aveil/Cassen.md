@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: village
 population: 35
@@ -23,10 +23,11 @@ The zombies apparently wandered north towards [[Cleenseau Wood]], and the villag
 - {"name": "Cassen", "language": "unknown", "pronunciation": "KASS-en", "status": "proposed", "notes": "[[Languages]] gives Sembaran French and English analogues. The preferred English adaptation uses hard c, short a, ss as s, and initial stress; a French-influenced alternative would be kah-SAHN with a nasal final vowel. No accepted village pronunciation or uniquely established name language was found, so this choice remains proposed."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "141.154"}
 %%^End%%
+%% Map review. 141.154. The article places Cassen on the road between Dallet and Champimont. I used the midpoint between their labeled symbols on the Barony of Aveil map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1720 snapshot shortly after the January undead attacks; the surviving population and immediate fear are not a claim about later recovery.

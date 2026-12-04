@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T18:00:33-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/mike]
+tags: [place, status/check/mike, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 name: Tafolwern
@@ -29,10 +29,11 @@ The city draws traders and traveling performers from across Tyrwingha and beyond
 
 %% @check/mike: the location below puts Tafolwern anywhere from 0 to 10-15 miles from the ocean. The world map is ambigious because it uses very large icons for cities. Plausibly it could be B.10 instead of B.15, which puts it about a hex from the ocean (~20-25 miles). I don't know what your vibe here is, but it is worth a bit of thought. I could imagine a situation more like e.g. Rome where the main port and the capital are fairly distinct, or more like London where the city is the port (e.g. the Tollen or Chardon model). %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 12.12.B15}
+  - {map: world, locator: {x: 6933, y: 5511}, symbol: auto, label: true, importance: continent}
 %%^End%%
+%% Map review. 138.174. Photoshop hex 12.12.B15 centers on 139.174. The Sembara Detail Photoshop map identifies the coastal symbol east of Eskbridge as the Tyrwinghan capital. I used the corresponding world-map symbol for Tafolwern. %%
 
 %%^Metadata:names:v1%%
 - {name: Tafolwern, language: Tyrwinghan, pronunciation: Tav-ol-WERN, status: documented}

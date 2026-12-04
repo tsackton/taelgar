@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: fortified market town
@@ -24,10 +24,11 @@ A populous and fortified town along the [[Enst]], it was historically the "secon
 - {"name":"Fellburn","language":"unknown","pronunciation":"Fell-burn","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: {x: 6359, y: 5495}, symbol: auto, label: true, importance: regional}
 %%^End%%
+%% Map review. 138.159. The settlement symbol beside “Fellburn” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern post-hobgoblin-war growth and regional prominence; the DR 1720 siege and succession are not yet incorporated.

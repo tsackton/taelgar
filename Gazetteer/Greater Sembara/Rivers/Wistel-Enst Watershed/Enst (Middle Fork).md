@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Enst (Middle Fork)
@@ -23,10 +23,12 @@ One of the three rivers (the others being the [[Enst (South Fork)|South Fork]] a
 - {"name":"Enst (Middle Fork)","language":"unknown","pronunciation":"ENST (MID-ul fork)","status":"proposed","notes":"Proposed using the English side of the Sembaran analogues in [[Languages]]: Enst is one syllable with short e and the full nst cluster; Middle Fork has its ordinary English reading. The name language and exact pronunciation remain unconfirmed."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: 13.10.A01}
-  - {role: outlet, feature: Enst, map: world, locator: 13.10.D09}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "145.141"}
+      - {role: outlet, feature: "Enst", locator: "145.148"}
 %%^End%%
 
 %%^povNotes:v1%%

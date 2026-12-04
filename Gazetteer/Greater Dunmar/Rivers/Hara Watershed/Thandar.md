@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Thandar
@@ -32,11 +32,14 @@ Probably doesn't belong in this note (rather in the Sentinels note) but I think 
 - {name: "Thandar", language: "unknown", pronunciation: "TAHN-dur", status: "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: }
-  - {role: outlet, feature: Hara, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "164.139"}
+      - {role: outlet, feature: "Hara", locator: "169.132"}
 %%^End%%
+%% Map review. Source 164.139. I traced the eastern tributary entering the Hara upstream of Tokra back to its headwater in the Sentinels, following the sequence in the Hara article. Outlet 169.132. I used the junction of the eastern tributary with the Hara upstream of labeled Tokra. The Hara article places the Thandar on this stretch. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography; the article describes the course, terrain, and confluence without an established narrower historical state.

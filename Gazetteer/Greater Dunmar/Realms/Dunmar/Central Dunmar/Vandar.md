@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: village
@@ -24,9 +24,9 @@ An abandoned mining village in the [[Copper Hills]]. The village is set in the h
 - {name: Vandar, role: primary, language: unknown, pronunciation: van-DAR, status: proposed, notes: "Regional proposal informed by the Persian option in the Dunmari guidance in [[Languages]]: retain v, n, and d, read both a vowels as the short a in cat, and stress the final syllable. A Hindi-oriented reading could instead reduce the vowels and favor the first syllable. The name's language and exact in-world phonology are not established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: village
 name: Houille
@@ -24,10 +24,11 @@ A small village along the [[Auberonne]], south of [[Aslain]] and across the rive
 - {"name": "Houille", "language": "unknown", "pronunciation": "oo-yee", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "139.155"}
 %%^End%%
+%% Map review. 139.155. The article places Houille across the Auberonne from Peydon. I used the opposite bank at the labeled Peydon symbol on the Barony of Aveil map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geographic identification of the village; the article does not describe its changing market arrangements.

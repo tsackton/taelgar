@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 name: Wickerley
@@ -20,9 +20,9 @@ Wickerley is a small, poor village in the [[Duchy of Telham]], about two days’
 - {name: Wickerley, language: Sembaran, pronunciation: WICK-er-lee, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

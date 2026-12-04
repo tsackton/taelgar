@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T16:50:31-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/metadata, status/check/lint]
+tags: [place, status/cleanup/metadata, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 destroyed: 1555
@@ -25,9 +25,9 @@ A former city in the [[Chasa]] river valley, destroyed during the [[Blood Years]
 - {name: Kin-Aska, role: primary, language: unknown, pronunciation: kin-AHS-kah, status: proposed, notes: Cautious clear-vowel reading; the mixed Northros and Drankorian context does not establish one source language.}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

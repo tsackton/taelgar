@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Darba
@@ -51,9 +51,9 @@ heading: false
 - {name: Darba, language: unknown, pronunciation: DAR-bah, notes: "Cautious two-syllable spelling-based proposal: d and r as written, with ah vowels and first-syllable stress; the name's source language and an accepted pronunciation are not established in the reviewed sources.", status: proposed}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 15.08.C.17}
+  - {map: world, locator: "177.113"}
 %%^End%%
 
 %%^povNotes:v1%%

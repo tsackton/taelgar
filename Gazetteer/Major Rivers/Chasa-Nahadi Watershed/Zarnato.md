@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Zarnato
@@ -26,11 +26,14 @@ The major tributaries of the Zarnato include the [[Barzhen]], the outlet of the 
 - {"name": "Zarnato", "language": "unknown", "pronunciation": "zahr-NAH-toh", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Lake Valandros, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Lake Valandros", locator: "124.108"}
 %%^End%%
+%% Map review. Outlet 124.108. I used the river entering the northeastern tip of the labeled Lake Valandros on the world map, matching the outlet feature in the old block. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography; no narrower dated state is required by the visible account.

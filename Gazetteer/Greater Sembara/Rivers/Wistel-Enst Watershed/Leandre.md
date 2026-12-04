@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Leandre
@@ -25,11 +25,14 @@ A small river that runs from the [[Cleenseau Wood]] to the [[Auberonne]] in the 
 - {"name": "Leandre", "language": "unknown", "pronunciation": "Leh-ahn-dray", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Cleenseau Wood, map: world, locator: }
-  - {role: outlet, feature: Auberonne, map: world, locator: 12.10.H19}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Cleenseau Wood", locator: "138.153"}
+      - {role: outlet, feature: "Auberonne", locator: "139.154"}
 %%^End%%
+%% Map review. Source 138.153. I used the headwater at the forest edge beside the probable Windlea symbol on the Barony of Aveil map. The exact spring inside Cleenseau Wood is uncertain. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography; no narrower temporal reading position is required.

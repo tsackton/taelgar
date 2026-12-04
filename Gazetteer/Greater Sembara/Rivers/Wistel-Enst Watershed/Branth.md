@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Branth
@@ -23,10 +23,12 @@ The Branth is a short upland river flowing west from the ridge country between [
 - {name: "Branth", language: "unknown", pronunciation: "BRANTH", status: "proposed", notes: "Addermarch regional Sembaran English analogue: one syllable with short a and final voiceless th; the name language and exact in-world phonology remain unrecorded."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: "Aure", map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Aure"}
 %%^End%%
 
 %%^povNotes:v1%%

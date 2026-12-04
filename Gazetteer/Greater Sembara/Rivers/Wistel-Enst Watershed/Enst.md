@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {linkText: "on", defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Enst
@@ -30,10 +30,12 @@ There are ferries at [[Rinburg]], [[Fellburn]], and [[Stavenford]], amongst othe
 - {name: "Enst", language: "unknown", pronunciation: "ENST", status: "proposed", notes: "Inferred from the documented ENST-bayn in [[Enstbain]], retaining its short e and final nst cluster; the river name itself has no accepted recorded pronunciation."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: "Three Fingers", map: world, locator: }
-  - {role: outlet, feature: "Ozabal", map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Three Fingers"}
+      - {role: outlet, feature: "Ozabal"}
 %%^End%%
 
 %%^povNotes:v1%%

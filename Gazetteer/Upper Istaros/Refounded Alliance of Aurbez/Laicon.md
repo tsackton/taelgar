@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 name: Laicon
@@ -18,9 +18,9 @@ A small village that grew up around [[Ausson's Crossing]], a large inn, in the l
 
 %% See [[Ardith Mining]] for some background on this. Also note the details in the [[Ausson's Crossing]] page.  %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^Metadata:names:v1%%

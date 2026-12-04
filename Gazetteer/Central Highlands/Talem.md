@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 name: Talem
@@ -26,9 +26,9 @@ For many years, the [[Bek'eni]] lived, unbeknownst to them, under the sway of th
 - {name: Talem, role: primary, language: "Deno'qai", pronunciation: TAH-lem, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

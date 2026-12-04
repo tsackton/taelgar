@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Brunebeck
@@ -25,10 +25,12 @@ The Brunebeck is a tributary of the [[Wistel]], joining the river at [[Wisford]]
 - {"name":"Brunebeck","language":"unknown","status":"proposed","pronunciation":"BROON-bek","notes":"Proposal using the French and English Sembaran analogues in [[Languages]]: one-syllable Brune with an oo approximation to French rounded u, followed by English beck, with initial stress. An English-strand BRUHN-bek reading is possible; exact language and phonology are unestablished."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: 12.11.E13}
-  - {role: outlet, feature: Wistel, map: world, locator: 12.11.D10}
+  - map: world
+    endpoints:
+      - {role: source, locator: "137.164"}
+      - {role: outlet, feature: "Wistel", locator: "134.163"}
 %%^End%%
 
 %%^povNotes:v1%%

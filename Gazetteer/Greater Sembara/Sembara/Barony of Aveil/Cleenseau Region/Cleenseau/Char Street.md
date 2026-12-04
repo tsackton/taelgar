@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: road
 name: Char Street
 whereabouts: Cleenseau
@@ -18,11 +18,14 @@ Char Street is a narrow dirt track along the inside of [[Cleenseau|Cleenseau's]]
 - {"name": "Char Street", "language": "unknown"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
-  - {map: world, locator: }
+  - map: world
+    endpoints:
+      - {locator: "141.153"}
+      - {locator: "141.153"}
 %%^End%%
+%% Map review. 141.153. The article puts this lane along Cleenseau’s southeastern wall. I used the square of the walled town on the Cleenseau region map for both ends. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography and institutions.

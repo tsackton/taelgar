@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:55:52-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: town
 population: 3500
@@ -95,10 +95,11 @@ Edward, local chicken farmer and friend of Trok. He is tall and skinny, 30's. Ru
 Marty, a beach bum. Short and stocky, great bushy hair and beard, piercing proud eyes. Many piercings. Marty was born into a prominent local family but is now an outcast living on the beach. He was a rebellious youth, shipped out as a teen with some "merchants" who turned out to be mercenaries or maybe just pirates, narrowly escaped, joined a criminal gang to survive for a while in a nearby coastal city, and later returned to Hamri, hoping to be welcomed by his family, but they rejected him. He subsists on what the ocean offers, or what he can beg or maybe steal, and fraternizes with the local lowlifes.  Trok and Marty sometimes work salvage together, and often smoke gatza on the beach late at night, each seeking their own solace.
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "107.081"}
 %%^End%%
+%% Map review. 107.081. The settlement symbol beside “Hamri” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: Hamri, language: unknown, pronunciation: HAM-ree, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}

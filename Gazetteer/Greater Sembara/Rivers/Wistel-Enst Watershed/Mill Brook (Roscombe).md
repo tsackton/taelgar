@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: brook
 name: Mill Brook
@@ -23,10 +23,12 @@ The Mill Brook is a rushing brook that flows past [[Roscombe]] from the northwes
 - {"name":"Mill Brook","language":"Common","status":"inferred","notes":"Transparent written-out place name under the Common naming convention in [[Languages]]."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Velan, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Velan"}
 %%^End%%
 
 %%^povNotes:v1%%

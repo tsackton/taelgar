@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: trading city
@@ -32,10 +32,11 @@ The city is known for strange goods from the north, including furs, hide, and mo
 - {"name": "Zakat", "language": "unknown", "pronunciation": "zuh-KAHT", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "116.233"}
 %%^End%%
+%% Map review. 116.233. The settlement symbol beside “Zakat” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern description of the restricted foreign trading port and its trade; no narrower change in access or city state is established.

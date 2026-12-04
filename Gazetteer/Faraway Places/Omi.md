@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: underwater city
 ancestry: merfolk
@@ -52,9 +52,9 @@ Relevant sources: [[Western Ocean]], [[Merfolk]], [[Ballad of the Jade Garden]],
 - {name: Omi, language: unknown, pronunciation: OH-mee, notes: "Proposed from the Merfolk naming guidance in [[Languages]], which has no fixed analogue but notes Classical or Japanese patterns with alternating consonant and vowel syllables: two syllables, pure o and i vowels, and a tentative first-syllable stress. No accepted pronunciation or exact source language is recorded.", status: proposed}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

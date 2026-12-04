@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Nahadi
@@ -50,11 +50,16 @@ Irrigation ditches and simple norias lift water onto terraced vineyards (produci
 - {"name":"Nahadi","language":"Old Northros","pronunciation":"nah-HAH-dee","status":"documented","meaning":"mighty river"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Lake Valandros, map: world, locator: }
-  - {role: outlet, feature: Metium, map: world, locator: 13.07.A24}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Lake Valandros", locator: "135.102"}
+      - {role: outlet, feature: "Metium", locator: "148.098"}
+    label: {at: {x: 3962, y: 5571}, angle: -82}
+    importance: regional
 %%^End%%
+%% Map review. Source 135.102. I used the southern opening of Lake Valandros, where the labeled Nahadi leaves the lake on the V3 world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography, navigation, and trade role; the older name derivation is not dated.

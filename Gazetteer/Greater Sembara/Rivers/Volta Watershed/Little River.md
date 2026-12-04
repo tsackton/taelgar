@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Little River
@@ -22,10 +22,12 @@ The Little River is a minor watercourse, now channeled into a canal, that flows 
 - {"name": "Little River", "language": "Common"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"role": "source", "feature": "", "map": "world", "locator": ""}
-  - {"role": "outlet", "feature": "Volta", "map": "world", "locator": ""}
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Volta"}
 %%^End%%
 
 %%^povNotes:v1%%

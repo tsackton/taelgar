@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Clavert
@@ -23,10 +23,12 @@ The Clavert flows north from the flanks of [[Westcliff]] to the [[Enst]].
 - {"name":"Clavert","language":"unknown","status":"proposed","pronunciation":"klah-VEHR","notes":"Preferred French-strand Sembaran analogue proposal in [[Languages]]: kl, ah, open e, final prominence and silent final t. An English-strand KLA-vurt reading with sounded t is possible; exact language and phonology are unestablished."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Westcliff, map: world, locator: 12.11.C15}
-  - {role: outlet, feature: Enst, map: world, locator: 12.11.E07}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Westcliff", locator: "143.159"}
+      - {role: outlet, feature: "Enst", locator: "139.162"}
 %%^End%%
 
 %%^povNotes:v1%%

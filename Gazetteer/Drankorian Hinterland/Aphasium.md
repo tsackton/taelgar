@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: town
 name: Aphasium
@@ -20,9 +20,9 @@ Aphasium was a prosperous town in the [[Drankorian Empire]], not far from the ca
 - {name: Aphasium, language: Drankorian, pronunciation: ah-FAH-see-um, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

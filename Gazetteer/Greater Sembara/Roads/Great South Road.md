@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {linkText: "on"}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: road
 name: Great South Road
 whereabouts: Greater Sembara
@@ -22,11 +22,14 @@ It is in remarkably good repair, and for much of its length it is paved with wid
 - {"name":"Great South Road","language":"unknown"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: Tollen, map: world, locator: }
-  - {feature: , map: world, locator: }
+  - map: world
+    endpoints:
+      - {feature: "Tollen", locator: "121.173"}
+      - {}
 %%^End%%
+%% Map review. End 1 121.173. I used the Tollen symbol where the road reaches the Volta on the Sembara regions map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern surviving route and reported road condition, with the pre-Great-War continuation to Drankor treated as historical.

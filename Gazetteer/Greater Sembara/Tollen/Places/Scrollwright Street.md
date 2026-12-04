@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T06:59:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: road
 typeOfAlias: street
 name: Scrollwright Street
@@ -21,11 +21,14 @@ A major thoroughfare linking [[Magus Street]] and the [[University of Tollen]] t
 - {"name": "Scrollwright Street", "language": "Common"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: , map: world, locator: }
-  - {feature: , map: world, locator: }
+  - map: world
+    endpoints:
+      - {locator: "121.173"}
+      - {locator: "121.173"}
 %%^End%%
+%% Map review. 121.173. The article places both ends within Tollen. I used the city’s world-map symbol for both ends at this scale. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography and use; no narrower temporal reading position is required by the article.

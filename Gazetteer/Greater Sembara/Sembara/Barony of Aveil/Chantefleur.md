@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: fishing village
 population: 390
@@ -19,10 +19,11 @@ Chantefleur is a fishing settlement on the north shore of [[Lake Rin]], near the
 - {"name":"Chantefleur","language":"unknown","pronunciation":"shahnt-FLUHR","status":"proposed","notes":"Proposed from the French analogue for southern Sembaran place names in [[Languages]]: ch as sh, nasal an approximated ahn, t retained before fleur, and rounded eur approximated uhr with final-phrase stress. The name language and exact in-world phonology are not established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "140.156"}
 %%^End%%
+%% Map review. 140.156. I estimated the offset from Rinburg to the symbol for Chantefleur on the Rinburg local map, using Lake Rin’s approximate three-mile width for scale. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; describes the settlement, docks, and ferry service without a narrower supported date.

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 ancestry: dwarven
@@ -34,9 +34,9 @@ GL Arc 3 notes (campaign):
 - {name: Tumukhar, language: unknown, pronunciation: TOO-moo-khar, status: proposed, notes: "Tentative dwarf-context proposal using the Tolkien Dwarvish analogue in Languages: both u vowels as oo, kh as the throaty ch in loch, final ar as in far, and tentative initial stress. The exact name language and in-world stress rule are not established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

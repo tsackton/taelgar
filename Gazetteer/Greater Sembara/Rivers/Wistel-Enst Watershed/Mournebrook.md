@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: brook
 name: Mournebrook
@@ -22,10 +22,12 @@ POV: modern
 
 The Mournebrook flows northeast out of the [[Shadowmere]]—a haunted swamp on the western edge of the [[Darkwood]]—to join the [[Aure]] a little north of where that river exits the forest. In the southern [[Addermarch|Addermarian]] frontier it is treated as a boundary as much as a watercourse, and few willingly cross it.
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Shadowmere, map: world, locator: 13.11.A24}
-  - {role: outlet, feature: Aure, map: world, locator: 13.11.D07}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Shadowmere", locator: "148.160"}
+      - {role: outlet, feature: "Aure", locator: "147.162"}
 %%^End%%
 
 %%^Metadata:names:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: steading
 ancestry: frost giant
@@ -48,9 +48,9 @@ Many of the frost giants of Isenborg live in the palace itself, in spacious quar
 
 %%SECRET[v2:e65f57fd677dcdae256af5d9b3d776c8]%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^Metadata:names:v1%%

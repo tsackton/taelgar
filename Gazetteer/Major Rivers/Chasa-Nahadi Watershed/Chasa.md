@@ -47,12 +47,8 @@ Temporal coverage: broadly modern. The article describes the river's enduring co
 locations:
   - map: world
     importance: regional
-    label: {at: {x: 4251, y: 5761}, angle: -16}
     endpoints:
-      - {role: source, feature: Sentinel foothills}
-      - {role: outlet, feature: Gulf of Chardon}
-# Previous Metadata:map:v1 YAML
-# locations:
-#   - {role: source, feature: Sentinel foothills, map: world, locator: 12.08.D22}
-#   - {role: outlet, feature: Gulf of Chardon, map: world, locator: 13.07.B01}
+      - {role: source, feature: confluence, locator: "134.119"}
+      - {role: outlet, feature: Gulf of Chardon, locator: {x: 3748, y: 5954}}
+    label: {at: {x: 4273, y: 5750}, angle: -29}
 %%^End%%

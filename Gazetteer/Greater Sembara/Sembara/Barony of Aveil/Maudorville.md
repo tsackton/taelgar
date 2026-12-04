@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [status/cleanup/text, place, status/check/lint]
+tags: [status/cleanup/text, place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 population: 448
@@ -49,9 +49,9 @@ her daughter and daughter-in-law are missing (Amelie and Anna)
 - {"name": "Maudorville", "language": "unknown", "pronunciation": "moh-dor-VEEL", "status": "proposed", "notes": "The French analogue within Sembaran in [[Languages]] supports au as oh, ville as veel, a light r, and final phrase stress. English MAW-dor-vil is a possible alternative under Sembaran’s other analogue, but the French-shaped ville ending favors the stated proposal; the source language is not explicitly attested. Exact in-world pronunciation remains unconfirmed."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

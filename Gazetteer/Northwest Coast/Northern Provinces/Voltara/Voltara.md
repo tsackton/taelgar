@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/gameupdate/grli, status/check/lint]
+tags: [place, status/cleanup/text, status/gameupdate/grli, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 campaignInfo: []
@@ -67,10 +67,11 @@ The Ruby Flask
 
 The premier lodging in Voltara. Can stay in private rooms with more modest food for 4 gp a day, or in a whole wing with servants and suites for 15 gp per day. Both prices include food, drink, rooms; the more expensive option includes servants as well. A three-story marble villa near the baths. Known for its wines and smoked meats. Run by a thin, prim and proper older human man, Decius Prixima.
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "110.114"}
 %%^End%%
+%% Map review. 110.114. The settlement symbol beside “Voltara” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: Voltara, language: unknown, pronunciation: vol-TAH-rah, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}

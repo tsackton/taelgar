@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:55:52-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: town
 name: Mendin
@@ -26,10 +26,11 @@ Source links:
 - [[Mawar Adventures Episode 02]]
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 10.06.E10}
+  - {map: world, locator: "114.086"}
 %%^End%%
+%% Map review. 114.086. Photoshop hex 10.06.E10 centers on 114.085. The settlement symbol beside “Mendin” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: Mendin, language: unknown, pronunciation: men-DEEN, status: documented}

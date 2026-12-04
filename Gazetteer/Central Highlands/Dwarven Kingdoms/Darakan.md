@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 ancestry: dwarven
@@ -23,10 +23,11 @@ Darakan is set high in the mountains, split between the upper levels on the surf
 
 Home to clan Highkeep, including [[Seeker]] and [[Frankar]].
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "130.138"}
 %%^End%%
+%% Map review. 130.138. The town symbol beside “Darakan” on the registered Sembara regions map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: Darakan, language: unknown, pronunciation: DAH-rah-kahn, status: dcoumented}

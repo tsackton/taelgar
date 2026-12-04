@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T06:59:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: road
 typeOfAlias: street
 name: Inkspell Lane
@@ -21,11 +21,14 @@ Inkspell Lane is a street in [[Southbridge]] that forms the center of [[Tollen]]
 - {"name":"Inkspell Lane","language":"unknown"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: , map: world, locator: }
-  - {feature: , map: world, locator: }
+  - map: world
+    endpoints:
+      - {locator: "121.173"}
+      - {locator: "121.173"}
 %%^End%%
+%% Map review. 121.173. The article places this street within Southbridge in Tollen. I used Tollen’s world-map symbol for both ends at this scale. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern Tollen tattoo trade and street use; no dated change to the lane is established.

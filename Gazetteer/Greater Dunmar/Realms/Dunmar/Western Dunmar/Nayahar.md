@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 ancestry: Dunmari
@@ -29,10 +29,11 @@ not sure, but definitely a big religious/ceremonial aspect and big royal adminis
 - {"name": "Nayahar", "language": "unknown", "pronunciation": "nuh-YAH-hur", "notes": "Proposed from the Dunmari cultural context and the Hindi option in the Hindi or other Indo-Iranian (Persian) guidance in [[Languages]]: consonantal y, audible h, reduced initial and final a vowels, an open middle ah vowel, and middle-syllable emphasis as a reading aid. A Persian-informed reading could keep fuller a vowels or different stress; the name's specific language, vowel lengths, and in-world stress are unconfirmed.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 17.08.G.01}
+  - {map: world, locator: "193.119"}
 %%^End%%
+%% Map review. 193.119. Photoshop hex 17.08.G.01 centers on 193.120. The settlement symbol beside “Nayahar” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a pre-partition DR 1740s description of Nayahar as the Nayan administrative center and home of the Samraat court; the account does not describe the DR 1749 division of Dunmar.

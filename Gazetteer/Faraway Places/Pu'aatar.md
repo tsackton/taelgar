@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
 displayDefaults: {wOriginU: "<ancestry:Ua> <typeof>, location unknown", wCurrent: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: mythical city
 ancestry: null
@@ -26,9 +26,9 @@ DM notes / sources
 - {name: "Pu'aatar", language: unknown, pronunciation: poo-AH-tar, status: proposed, notes: "Cautious spelling-based proposal: u as oo, aa as a sustained ah, the apostrophe as a syllable break, and stress on the middle syllable. No source language, adopted rule, analogue, or accepted pronunciation is established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

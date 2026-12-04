@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 destroyed: 1720-01-10
@@ -21,9 +21,9 @@ A small village near [[Fellburn]], it was deserted during the [[Undead Attacks i
 - {"name":"Orbas","language":"unknown","pronunciation":"or-BAH","status":"proposed","notes":"French-informed southern Sembaran proposal under [[Languages]]: open o before r, a as ah, silent final s, and final-group prominence. An English-like OR-buhs is also possible; the name-specific language and sound rules are not documented."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

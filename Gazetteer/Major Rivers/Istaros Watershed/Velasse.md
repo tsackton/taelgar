@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Velassë
@@ -26,11 +26,14 @@ It is said to mean "veiled river" in Elvish and legend says that no mortal can c
 - {"name": "Velonere", "language": "Isinguese", "pronunciation": "vuh-loh-NEHR", "status": "proposed", "notes": "The article explicitly identifies this as the Isinguese form. Proposal uses the northern French option of the Isinguese analogue in [[Languages]]: initial e reduced, o as oh, final ere as ehr with silent final e, and final emphasis. The Spanish option would instead suggest veh-loh-NEH-reh; exact in-world phonology is unestablished.", "role": "historical"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"role": "source", "feature": "Orenlas", "map": "world", "locator": ""}
-  - {"role": "outlet", "feature": "Lathirion Lake", "map": "world", "locator": ""}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Orenlas"}
+      - {role: outlet, feature: "Lathirion Lake", locator: "151.179"}
 %%^End%%
+%% Map review. Outlet 151.179. The Upper Istaros map shows the western and central streams merging just north of Lathirion Lake. I used their shared entry into the lake. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography, with attributed Elvish and Isinguese legends as retrospective background.

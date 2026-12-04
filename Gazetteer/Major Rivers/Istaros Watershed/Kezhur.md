@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/name, status/check/lint]
+tags: [place, status/check/name, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Kezhur
@@ -32,10 +32,12 @@ No strong preference was expressed for the Xurkhaz names.
 - {name: Kezhur, role: primary, language: Free Orcish, pronunciation: keh-ZHOOR, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Istaros, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Istaros"}
 %%^End%%
 
 %%^povNotes:v1%%

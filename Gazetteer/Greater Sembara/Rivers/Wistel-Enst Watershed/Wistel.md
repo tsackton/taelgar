@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Wistel
@@ -31,10 +31,12 @@ Major tributaries include:
 - {"name": "Wistel", "language": "unknown", "pronunciation": "WISS-tuhl", "status": "proposed", "notes": "Uses the English option of the Sembaran analogue in [[Languages]] and the spelling: initial w, short i, pronounced st, reduced final el, and initial stress. The southern French option could instead give wees-TELL, with a full ee and final stress. The name language and intended reading remain unestablished."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"role": "source", "feature": "Sentinel Range", "map": "world", "locator": "12.10.A02"}
-  - {"role": "outlet", "feature": "Western Gulf", "map": "world", "locator": "12.11.G.10"}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "134.141"}
+      - {role: outlet, feature: "Western Gulf", locator: "134.168"}
 %%^End%%
 
 %%^povNotes:v1%%

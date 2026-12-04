@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: fortified town
 name: Eskbridge
@@ -20,10 +20,11 @@ A fortified market town along the [[Enst]]. There is a bridge over the river her
 - {"name": "Eskbridge", "language": "unknown", "pronunciation": "ESK-brij", "status": "proposed", "notes": "Proposal using the English strand of the Sembaran analogue in [[Languages]]: Esk has short e as in desk, and bridge uses its ordinary English consonants and short i. Initial stress is proposed; neither the language of this name nor exact in-world phonology is recorded."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: {x: 6608, y: 5464}, symbol: auto, label: true, importance: realm}
 %%^End%%
+%% Map review. 137.166. The town symbol beside “Eskbridge” on the registered Sembara regions map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; the article describes the place in its current-era reference role, with no narrower speaking position required by the visible account.

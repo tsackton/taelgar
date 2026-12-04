@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [status/cleanup/text, place, status/check/lint]
+tags: [status/cleanup/text, place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: logging village
 population: 237
@@ -27,9 +27,9 @@ The small village of Ashcombe is up in the Maudor Hills and is the heart of fey 
 - {"name": "Ashcombe", "language": "unknown", "pronunciation": "ASH-kuhm", "status": "proposed", "notes": "The English component ash and the English place-name ending combe support ASH-kuhm, with sh, a reduced final vowel, and silent final e, under the Sembaran English analogue in [[Languages]]. The source language is not explicitly recorded. Exact in-world pronunciation remains unconfirmed."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Silverflood
@@ -24,10 +24,12 @@ In the late DR 1600s, traces of [[chalyte]] were [[Reports on Chalyte in Alta To
 - {"name":"Silverflood","language":"unknown"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: foothills north of the Chataan Mountains, map: world, locator: }
-  - {role: outlet, feature: , map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "foothills north of the Chataan Mountains"}
+      - {role: outlet}
 %%^End%%
 
 %%^povNotes:v1%%

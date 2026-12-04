@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {linkText: "on", ltPlace: "on"}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: road
 name: Tokra-Darba Road
 whereabouts: Dunmar
@@ -28,11 +28,14 @@ also several points of interest in onenote that could be added
 - {name: Tokra-Darba Road, language: unknown, pronunciation: "TOHK-rah DAHR-bah rohd", status: proposed, notes: "Tentative place-name components informed by the Hindi option of the Dunmari analogue in [[Languages]]: o as oh, a as ah, k-r kept distinct, and ordinary d/r/b consonants; English Road as rohd. Initial stress is a reading aid. The Persian alternative and exact in-world vowel lengths, consonant articulation, stress and source language are unestablished."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: Melavan Caravanserai, map: world, locator: }
-  - {feature: Darba-Songara Road, map: world, locator: }
+  - map: world
+    endpoints:
+      - {feature: "Melavan Caravanserai", locator: "171.127"}
+      - {feature: "Darba-Songara Road", locator: "175.119"}
 %%^End%%
+%% Map review. End 1 171.127. I used the eastern end of the minor track from the Copper Hills, where it joins the main road northwest of labeled Tokra. The caravanserai itself has no symbol. End 2 175.119. I used the western end of the same track, where it meets the Darba–Songara road northeast of Darba on the world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern route, travel conditions and waystations; seasonal descriptions recur annually rather than describing one campaign journey.

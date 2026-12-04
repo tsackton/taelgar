@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-09-28T23:44:57-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text]
+tags: [place, status/cleanup/text, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Adderfell
@@ -35,9 +35,9 @@ Major features of the city include:
 - *Brandy Production*. Much of the economy of Adderfell is driven by the three major merchant houses that, under license from the Earl, produce the famous apple brandy of Addermarch and control the brandy trade: House Caford, House Aedmor, and House Rawley. The warehouses, distilleries, and cellars of these brandy houses are all based in Adderfell, adjacent to the docks, where barrels are loaded onto ships for transport downriver to Eskbridge and beyond. 
 - *Halflings and the Winter Market*. The roads of Addermarch, excepting the old Drankorian provincial road from Eskbridge to Addermarch, are relatively poor, and rain, mud, and snow in the higher elevations make travel unpleasant and difficult from December to April. Many wandering halfling caravans have thus begun spending a large part of this time in settled camps on the outskirts of Adderfell. They usually arrive in late November or December, and stay until the mud season ends between mid-March and late April, selling trade goods and the like and spending the cooler and rainier parts of winter off the roads, which turn to mud. When the first traveling groups arrive, they set up a Winter Market on the outskirts of the city, along the lake, which is typically a big and exciting event, celebrated with feasts and performances. %% TO DO: check Mos Numena holidays for possible tie ins%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 12.11.F12}
+  - {map: world, locator: {x: 6482, y: 5760}, symbol: auto, label: true, importance: regional}
 %%^End%%
 
 %%^Metadata:names:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-09-28T23:44:57-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 name: Brantor
@@ -18,9 +18,9 @@ POV: modern
 
 A small village about a half-day's walk from [[Roscombe]], notable primarily as the home of [[Caradoc]]. 
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 12.11.C23}
+  - {map: world, locator: "143.160"}
 %%^End%%
 
 %%^Metadata:names:v1%%

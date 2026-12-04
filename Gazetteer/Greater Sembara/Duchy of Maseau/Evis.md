@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: fortified town
@@ -36,9 +36,9 @@ Armed with letters of recommendation from the March and Lilibet, and a broad fam
 - {"name": "Evis", "language": "unknown", "pronunciation": "ay-VEE", "status": "proposed", "notes": "Proposed from the French analogues for southern Sembaran and northern Isinguese in [[Languages]], appropriate regional guidance for Maseau: initial e as ay, v retained, i as ee, silent final s, and final-syllable stress. The name language and whether the final s is sounded are unconfirmed."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

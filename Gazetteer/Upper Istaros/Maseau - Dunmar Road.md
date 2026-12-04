@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/mike, status/check/lint]
+tags: [place, status/check/mike, status/check/lint, status/check/metadata]
 typeOf: road
 name: Maseau - Dunmar Road
 dm_owner: none
@@ -28,10 +28,12 @@ Shortly after the crossing of the Aursen is the crossroads where a small inn sta
 
 After another 120 miles through the mountain valleys, the road rises sharply over several days to the high pass itself, and then begins the descent into [[Dunmar]].
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: Cassons, map: world, locator: }
-  - {feature: high pass over the Sentinel Range, map: world, locator: }
+  - map: world
+    endpoints:
+      - {feature: "Cassons"}
+      - {feature: "high pass over the Sentinel Range"}
 %%^End%%
 
 %%^Metadata:names:v1%%

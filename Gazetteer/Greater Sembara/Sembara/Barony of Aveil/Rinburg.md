@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: free city
 population: 2341
@@ -75,10 +75,11 @@ The wards of Rinburg are:
 - {"name": "Rinburg", "language": "unknown", "pronunciation": "Rin-burg", "status": "documented", "derivedFrom": "Lake Rin", "notes": "The article states that Rinburg is named for Lake Rin; no additional etymology is established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: {x: 6209, y: 5568}, symbol: auto, label: true, importance: continent}
 %%^End%%
+%% Map review. 140.156. The settlement symbol beside “Rinburg” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: an early-1720s account of Rinburg under Lord Mayor Alaric Benec, with the DR 1648 refounding and earlier destruction treated retrospectively; the bounds of Alaric's tenure are not established.

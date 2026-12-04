@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T15:25:54-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Castrella
@@ -32,9 +32,9 @@ The most significant feature of Castrella is the Grand Promenade, a stretch of q
 this is supposed to feel a little like a version of the Italian port cities, e.g. Genoa or similar. It is past its prime in a lot of ways, with Chardon now the dominant port and Castrella not a naval power anymore. And it is decidedly less magical than Chardon - nothing like the Windcallers. but there is still a kind of elegance and pride, though to outsiders it might look a bit tired. 
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 14.06.D01}
+  - {map: world, locator: "157.084"}
 %%^End%%
 
 %%^Metadata:names:v1%%

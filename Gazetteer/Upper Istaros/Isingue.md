@@ -2,7 +2,7 @@
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
 displayDefaults: {endStatus: "Consumed by Cha'mutte's plague in", wOrigin: "<primary:UA> <ancestry> <typeof:UA> <home:1q>, once part of <origin:rA>", wPastHome: "<end> <target>", dPast: ""}
-tags: [place, testcase, status/gameupdate/dufr, status/check/lint]
+tags: [place, testcase, status/gameupdate/dufr, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 ancestry: Isinguer
@@ -58,9 +58,9 @@ Temporal coverage: DR 1720s to early DR 1749. The visible article describes the 
 - {name: Isingue, role: primary, language: Isinguese, pronunciation: ease-en-GAY or is-en-GAY, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 14.11.F21}
+  - {map: world, locator: "165.166"}
 %%^End%%
 
 %%^Lint%%

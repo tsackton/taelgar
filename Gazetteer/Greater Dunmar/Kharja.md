@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 subTypeOf: null
 typeOfAlias: intermittent river
@@ -26,10 +26,12 @@ The now mostly dry riverbed that flows past [[Kharsan]], eventually joining with
 - {name: Kharja, language: unknown, pronunciation: KHAAr-jaa, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: , map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet}
 %%^End%%
 
 %%^povNotes:v1%%

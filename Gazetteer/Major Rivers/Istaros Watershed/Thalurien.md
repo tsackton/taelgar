@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Thalúrien
@@ -30,11 +30,14 @@ In ancient elvish lore, the Thalúrien was the water of purity, thought, and the
 - {"name":"Taloraine","role":"historical","language":"Isinguese","pronunciation":"tah-loh-REN","status":"proposed","notes":"The article records this as the Isinguese name. Pronunciation proposal uses the northern French strand of the Isinguese analogue in [[Languages]]: a as ah, o as oh, aine as en and silent final e, with final prominence. The southern Spanish option could give tah-loh-RAI-neh; neither establishes exact in-world phonology."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Lathirion Lake, map: world, locator: }
-  - {role: outlet, feature: Istaros, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Lathirion Lake", locator: "154.176"}
+      - {role: outlet, feature: "Istaros", locator: "165.166"}
 %%^End%%
+%% Map review. Source 154.176. I used the southern outflow of Lathirion Lake on the Upper Istaros map. Outlet 165.166. I followed the stream draining Lathirion Lake to its junction with the Istaros beside the symbol for ruined Isingue. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography, with the former Isinguese name and poetic associations presented as history.

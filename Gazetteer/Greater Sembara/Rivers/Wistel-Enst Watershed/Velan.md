@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Velan
@@ -31,10 +31,12 @@ This river is near the main action in Addermarch campaign and I have some future
 - {"name": "Velan", "language": "unknown", "pronunciation": "VEH-luhn", "status": "proposed", "notes": "Uses the English option of the Sembaran analogue, which [[Languages]] says is prevalent in Addermarch: initial stress, e as eh, and reduced final an as uhn. The name language is unestablished; a French-style veh-LAHN is an alternative."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"role": "source", "feature": "Westcliff", "map": "world", "locator": "13.11.A.17"}
-  - {"role": "outlet", "feature": "Aure", "map": "world", "locator": "12.11.F.16"}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Westcliff", locator: "145.160"}
+      - {role: outlet, feature: "Aure", locator: "144.164"}
 %%^End%%
 
 %%^povNotes:v1%%

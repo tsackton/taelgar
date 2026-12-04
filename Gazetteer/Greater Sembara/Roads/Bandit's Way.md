@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: road
 typeOfAlias: section
 name: "Bandit's Way"
@@ -21,11 +21,14 @@ Bandit's Way is the name for the stretch of the [[Great South Road]] that passes
 - {name: "Bandit's Way", language: "Common", status: "inferred", notes: "Plain-English descriptive road name; no pronunciation guide is needed."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: "Evis", map: world, locator: }
-  - {feature: "Cleenseau", map: world, locator: }
+  - map: world
+    endpoints:
+      - {feature: "Evis"}
+      - {feature: "Cleenseau", locator: "141.153"}
 %%^End%%
+%% Map review. End 2 141.153. I used the Cleenseau symbol where the road crosses the Enst and turns south on the Sembara regions map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern after the Great War; the article describes the road with its former inns and waystations in disrepair, without requiring a narrower campaign-era snapshot.

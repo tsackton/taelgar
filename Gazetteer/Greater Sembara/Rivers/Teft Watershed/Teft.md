@@ -2,7 +2,7 @@
 lintedAt: "2026-09-05T16:06:33-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Teft
@@ -37,10 +37,12 @@ Feywild ideas and notes:
 
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: 10.10.B18}
-  - {role: outlet, feature: Western Gulf, map: world, locator: 11.11.H20}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "114.144"}
+      - {role: outlet, feature: "Western Gulf", locator: "128.170"}
 %%^End%%
 
 %%^Metadata:names:v1%%

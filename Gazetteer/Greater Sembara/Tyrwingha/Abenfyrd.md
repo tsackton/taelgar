@@ -30,9 +30,9 @@ There is a large temple to the Wanderer here, which occasionally receives pilgri
 - {"name": "Abenfyrd", "language": "unknown", "pronunciation": "AY-ben-veered", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

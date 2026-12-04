@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: market town
 name: Ruthin
@@ -24,9 +24,9 @@ A moderately sized market town about a half day's walk east of the [[Trellyn]]. 
 - {"name": "Ruthin", "language": "unknown", "pronunciation": "RITH-in", "status": "proposed", "notes": "The Welsh analogue for Tyrwinghan in [[Languages]] supports initial stress, Welsh u approximated as short i, th as in thin, and a second short-i syllable. RITH-in approximates the Welsh rh without requiring a special phonetic alphabet. The actual in-world name language and phonology are not explicitly recorded, so this is an analogue-informed proposal."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

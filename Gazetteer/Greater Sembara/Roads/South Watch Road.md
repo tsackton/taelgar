@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: road
 name: South Watch Road
 whereabouts: Sembara
@@ -19,11 +19,14 @@ A new road, built during the reign of [[Cece I]] to connect [[Dunfry]] and the [
 - {"name": "South Watch Road", "language": "Common"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"feature": "Dunfry", "map": "world", "locator": ""}
-  - {"feature": "Fellburn", "map": "world", "locator": ""}
+  - map: world
+    endpoints:
+      - {feature: "Dunfry", locator: "141.148"}
+      - {feature: "Fellburn", locator: "138.159"}
 %%^End%%
+%% Map review. End 1 141.148. I used the Dunfry town symbol at the western end of the road on the Sembara regions map. End 2 138.159. I used the Fellburn town symbol at the eastern end of the road on the Sembara regions map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern road and garrison use after construction during Cece I’s reign; the construction is historical background.

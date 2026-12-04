@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Sukal
@@ -22,10 +22,12 @@ The Sukal is a meandering river that flows from the [[Copper Hills]] east, joini
 - {name: Sukal, language: unknown, pronunciation: su-KAHL, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Copper Hills, map: world, locator: }
-  - {role: outlet, feature: Hara, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Copper Hills"}
+      - {role: outlet, feature: "Hara"}
 %%^End%%
 
 %%^povNotes:v1%%

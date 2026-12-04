@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Rindle
@@ -23,10 +23,12 @@ A tributary of the [[Wistel]], with a confluence west of [[Gowerbourne]].
 - {"name": "Rindle", "language": "unknown", "pronunciation": "RIN-dul", "status": "proposed", "notes": "The English-form local tributary names in [[Wistel]], including Ashwell Brook and Holling Brook, favor the English option in the Sembaran analogue in [[Languages]]: initial stress, short i as in pin, and dle as dul with an unstressed vowel. The source language and exact pronunciation remain unestablished."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Wisford, map: world, locator: "12.10.G.24"}
-  - {role: outlet, feature: Wistel, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Wisford", locator: "136.155"}
+      - {role: outlet, feature: "Wistel"}
 %%^End%%
 
 %%^povNotes:v1%%

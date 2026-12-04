@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Sulqat
@@ -18,10 +18,12 @@ POV: modern
 
 The Sulqat is a cold, rushing river, mostly unnavigable, that flows northeast from the [[Mawar Mountains]] to the [[Slate Sea]], past the city of [[Suhaya]]. The salmon runs on the Sulqat are a major source of food and income for the people of the [[Mawar Confederacy]].
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Mawar Mountains, map: world, locator: 10.06.H17}
-  - {role: outlet, feature: Slate Sea, map: world, locator: 10.06.A20}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Mawar Mountains", locator: "113.092"}
+      - {role: outlet, feature: "Slate Sea", locator: "112.082"}
 %%^End%%
 
 %%^Metadata:names:v1%%

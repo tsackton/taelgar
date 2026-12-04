@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-09-05T16:06:33-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Bērze
@@ -21,10 +21,12 @@ POV: modern
 
 A swift-flowing mountain river that joins the [[Teft]] just west of the [[Great Chasm]]. It flows south from the [[Sentinel Range|Sentinels]].
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: 10.10.D03}
-  - {role: outlet, feature: Teft, map: world, locator: 10.10.E09}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "111.146"}
+      - {role: outlet, feature: "Teft", locator: "113.148"}
 %%^End%%
 
 %%^Metadata:names:v1%%

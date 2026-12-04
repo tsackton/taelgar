@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Aure
@@ -32,10 +32,12 @@ For much of its length, the river supports a productive river valley. Orchards, 
 - {"name":"Aure","language":"unknown","status":"proposed","pronunciation":"OR","notes":"One-syllable proposal using the English strand of the Sembaran analogue in [[Languages]], especially its Addermarch usage: au as aw, sounded r, silent final e. Exact name language and phonology remain unestablished."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Darkwood, map: world, locator: 13.11.D08}
-  - {role: outlet, feature: Enst, map: world, locator: 12.11.E18}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Darkwood", locator: "148.162"}
+      - {role: outlet, feature: "Enst", locator: "138.165"}
 %%^End%%
 
 %%^povNotes:v1%%

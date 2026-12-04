@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: trading spot
 name: Rocky Ford
@@ -27,9 +27,9 @@ The vibe was frontier town/rough justice/slightly crooked place with a "river bo
 - {name: Rocky Ford, language: unknown}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

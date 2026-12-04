@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T12:50:50-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 name: Luminatia
@@ -18,9 +18,9 @@ POV: "1749"
 
 A small village near [[Lake Valandros]].
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 12.07.D14}
+  - {map: world, locator: "134.102"}
 %%^End%%
 
 %%^Metadata:names:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: village
 ancestry: lizardfolk
@@ -41,10 +41,11 @@ heading: false
 - {"name":"Ganboa","language":"unknown","pronunciation":"Gan-bo-a","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "141.154"}
 %%^End%%
+%% Map review. 141.154. I used the village labeled “Ganboa” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; describes the village and its usual regional relations, without dating individual residents or claiming continuous coverage of their lives.

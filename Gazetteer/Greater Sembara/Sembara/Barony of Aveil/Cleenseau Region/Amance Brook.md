@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: brook
 name: Amance Brook
@@ -26,11 +26,14 @@ POV: modern
 - {"name": "Amance Brook", "language": "unknown", "pronunciation": "ah-MAHNSS BROOK", "notes": "Proposed from the French strand of the regional Sembaran analogue in [[Languages]] for Amance, plus the ordinary English word Brook: initial a as ah, an as a nasal ah vowel (N marks nasalization, not a separate n), c before e as s, and silent final e. The name-specific source language and exact in-world phonology are unestablished.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Cleenseau Wood, map: world, locator: }
-  - {role: outlet, feature: Enst, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Cleenseau Wood"}
+      - {role: outlet, feature: "Enst", locator: "141.153"}
 %%^End%%
+%% Map review. Outlet 141.153. The Cleenseau region map shows the brook entering the Enst beside Aulout, corresponding to the confluence in the Auloutte article. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern description of the subject in the current campaign era; the article does not require a narrower temporal reading position.

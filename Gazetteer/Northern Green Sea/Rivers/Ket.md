@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/ai, status/check/lint]
+tags: [place, status/check/ai, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Ket
@@ -30,11 +30,14 @@ The most significant settlement on the Ket is the [[Ursk|Urskan]] city of [[Zver
 A dangerous place - white dragons often lair on the northern shore, and in the winter ice worms use it as a road. 
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Svinjo Mountains, map: world, locator: }
-  - {role: outlet, feature: Green Sea, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Svinjo Mountains"}
+      - {role: outlet, feature: "Green Sea", locator: "106.248"}
 %%^End%%
+%% Map review. Outlet 106.248. I traced the lower Ket from the labeled town of Zvervinka to its mouth on the world map. %%
 
 %%^Metadata:names:v1%%
 - {"name":"Ket","language":"unknown","pronunciation":"KET","status":"proposed","notes":"Cautious spelling-based proposal: one syllable, hard k, short e as in set, final t. No source establishes the name's language or pronunciation."}

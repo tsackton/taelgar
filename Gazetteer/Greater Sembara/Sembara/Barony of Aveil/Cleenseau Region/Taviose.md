@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, testcase, status/check/lint]
+tags: [place, testcase, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: village
 population: 30
@@ -50,10 +50,11 @@ heading: false
 - {"name": "Taviose", "language": "unknown", "pronunciation": "Ta-vi-ose", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "141.153"}
 %%^End%%
+%% Map review. 141.153. I used the village labeled “Taviose” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 
 %%^povNotes:v1%%
 Temporal coverage: an early DR 1720 village portrait with the late-1719 attacks and their aftermath in a dated block; the resident list precedes the established spring-1720 moves to Asineau.

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T12:50:50-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Zar
@@ -22,10 +22,12 @@ One of the major rivers of the [[Coastlands]], rising from the [[Beacon Hills]] 
 - {name: Zar, role: primary, language: Old Northros, pronunciation: ZAR, meaning: boundary, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Beacon Hills, map: world, locator: "12.07.A23"}
-  - {role: outlet, feature: Gulf of Chardon, map: world, locator: "12.06.I11"}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Beacon Hills", locator: "135.098"}
+      - {role: outlet, feature: "Gulf of Chardon", locator: "143.091"}
 %%^End%%
 
 %%^povNotes:v1%%

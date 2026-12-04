@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: fortified town
 name: Enford
@@ -24,10 +24,11 @@ An important garrison town on the south banks of the [[Enst (North Fork)|North F
 Otherwise not much has been invented although it will eventually be a key place in the Cleenseau campaign so be cautious about putting lots of stuff here
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: {x: 5832, y: 5729}, symbol: auto, label: true, importance: realm}
 %%^End%%
+%% Map review. 144.146. I matched the town symbol beside “Enford” on the Sembara Detail Photoshop map to the world symbol using Dunmore, Rinburg and Cleenseau as landmarks. %%
 
 %%^Metadata:names:v1%%
 - {"name": "Enford", "language": "unknown", "pronunciation": "EN-ford", "status": "proposed", "notes": "Preferred proposal from the English analogue available for Sembaran in [[Languages]]: short e, pronounced n, ordinary English ford with final d, and initial stress. French influence could nasalize En and weaken the final consonant; the name’s language and exact phonology are not established."}

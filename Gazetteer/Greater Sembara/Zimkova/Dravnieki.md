@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T06:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 name: Dravnieki
@@ -30,9 +30,9 @@ After an unexpected fall of hunting orcs, Justas and Finnan, you are wintering i
 - {"name":"Dravnieki","language":"unknown","pronunciation":"DRAHV-nyeh-kee","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

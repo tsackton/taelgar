@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 name: Songara
@@ -24,10 +24,11 @@ Songara's economy is based on trade, but it has seen its wealth and power dimini
 - {"name": "Songara", "language": "unknown", "pronunciation": "sohn-GAH-rah", "notes": "Proposal from the Dunmari cultural context and the Hindi or Persian analogue in [[Languages]], favoring a Hindi-informed reading: o is oh, ng is the voiced cluster in finger, g is hard, and the two a vowels are rendered ah. Stress and vowel lengths are tentative; a Persian-informed adaptation could stress the final syllable. The name's own language is not explicitly attested.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "167.122"}
 %%^End%%
+%% Map review. 167.122. The settlement symbol beside “Songara” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geography and economic role, with historical background; the DR 1749 war and division of Dunmar are not incorporated.

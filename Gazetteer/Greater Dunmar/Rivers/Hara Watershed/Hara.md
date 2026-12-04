@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Hara
@@ -54,11 +54,14 @@ Real world: Indus River Valley, Brahmaputra River Basin, general area of the [In
 - {name: Hara, language: Dunmari, pronunciation: HAH-rah, notes: "Documented in [[Hara Watershed]] for the river-name form.", status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: , map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, locator: "163.133"}
+      - {role: outlet}
 %%^End%%
+%% Map review. Source 163.133. I followed the Hara north from labeled Tokra to the end of the river drawn in the Sentinel foothills on the world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern, describing the post-Great-War river and its seasonal flow; earlier courses are historical, and the present course beyond the Hara Gorge remains uncertain.

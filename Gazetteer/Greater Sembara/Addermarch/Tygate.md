@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: market town
 name: Tygate
@@ -28,7 +28,7 @@ Temporal coverage: broadly modern.
 - {name: Tygate, role: primary, language: Addermarian, pronunciation: TY-gayt, meaning: dwelling near a road or entrance, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "13.11.D07"}
+  - {map: world, locator: "147.162"}
 %%^End%%

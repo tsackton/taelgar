@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Arqa
@@ -32,10 +32,12 @@ This is the river that joins the [[Zarnato]] from the Sentinels, south of the co
 - {"name":"Arqa","language":"Old Northros","pronunciation":"ar-KAH","status":"documented","meaning":"hidden"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: }
-  - {role: outlet, feature: Zarnato, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range"}
+      - {role: outlet, feature: "Zarnato"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 name: Paisa
@@ -23,9 +23,9 @@ Birthplace of [[Scordith]], who lived here until age six before being sent to a 
 
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^Metadata:names:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: road
 typeOfAlias: street
 name: Market Road
@@ -18,11 +18,14 @@ Market Road is a paved street in [[Cleenseau]], connecting the [[Market Gate (Cl
 - {name: Market Road, language: Common, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: Market Gate (Cleenseau), map: world, locator: }
-  - {feature: North Gate of Cleenseau, map: world, locator: }
+  - map: world
+    endpoints:
+      - {feature: "Market Gate (Cleenseau)", locator: "141.153"}
+      - {feature: "North Gate of Cleenseau", locator: "141.153"}
 %%^End%%
+%% Map review. 141.153. The article puts both gates inside Cleenseau. I used the square of the walled town on the Cleenseau region map for both ends. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern description of the subject in the current campaign era; the article does not require a narrower temporal reading position.

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Aursen
@@ -84,11 +84,14 @@ The Aursen starts in the foothills of the [[Sentinel Range]], fed by snowmelt as
 - {"name": "Aursen", "language": "unknown", "pronunciation": "OR-sen", "status": "proposed", "notes": "A cautious spelling-based proposal: au as aw/or, first-syllable stress, s as in sun, and a reduced final en. The target and direct geographical and session sources do not establish the name language or an accepted pronunciation, so no particular language analogue can securely control this reading."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: }
-  - {role: outlet, feature: Andonne, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "155.144"}
+      - {role: outlet, feature: "Andonne", locator: "154.150"}
 %%^End%%
+%% Map review. Source 155.144. I followed the labeled Aursen on the Upper Istaros map upstream to the western end of the drawn headwater in the Sentinels. Outlet 154.150. I used the confluence with the south-flowing Masance on the Upper Istaros map, where the Andonne begins. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography and lizardfolk settlement, with the welcome given to early refugees as historical background; the entry does not describe a particular wartime state.

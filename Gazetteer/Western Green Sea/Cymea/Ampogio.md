@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Ampogio
@@ -22,10 +22,12 @@ The longest river in Cymea, flowing from the [[Mistfold Mountains]], along the w
 - {name: Ampogio, language: unknown, pronunciation: ahm-POH-joh, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Mistfold Mountains, map: world, locator: }
-  - {role: outlet, feature: Western Green Sea, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Mistfold Mountains"}
+      - {role: outlet, feature: "Western Green Sea"}
 %%^End%%
 
 %%^povNotes:v1%%

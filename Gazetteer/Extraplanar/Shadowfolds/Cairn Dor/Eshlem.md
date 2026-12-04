@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T12:23:59-04:00"
 lintVersion: "3.5"
-tags: [place, status/gameupdate/grli, status/check/lint]
+tags: [place, status/gameupdate/grli, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 ancestry: "Yo'nari"
@@ -25,9 +25,9 @@ Nightly customs are intended to delay sleep rather than welcome it. Bonfires, dr
 - {"name": "Eshlem", "language": "unknown", "pronunciation": "ESH-lem", "notes": "Proposed using the Northros/Semitic naming context recorded in [[Yo'nari]] and [[Languages]], with Hebrew/Arabic comparators for Deno'qai: sh is read as sh and e as short eh; the initial stress is tentative. Eshlem's exact historical language and in-world phonology are not established.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [status/check/name, place, status/check/lint]
+tags: [status/check/name, place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Cambril
@@ -25,10 +25,12 @@ The Cambril is a fast flowing tributary of the [[Bollin]] that runs through gorg
 - {"name": "Cambril", "language": "unknown", "pronunciation": "KAM-bril", "status": "proposed", "notes": "Tentative English-influenced reading using the northern option in the Sembaran guidance in [[Languages]]: hard c as k, short a, a sounded final l, and initial stress. The actual name language is not established; the existing discussion of possible Old Zimkovan river names does not establish this name’s origin."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: 11.10.C18}
-  - {role: outlet, feature: Bollin, map: world, locator: 11.10.F22}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "130.144"}
+      - {role: outlet, feature: "Bollin", locator: "130.150"}
 %%^End%%
 
 %%^povNotes:v1%%

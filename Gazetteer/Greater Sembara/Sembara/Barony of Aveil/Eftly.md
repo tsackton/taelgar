@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: village
 destroyed: 1720-01-07
@@ -31,10 +31,11 @@ _Distances:_
 - {"name": "Eftly", "language": "unknown", "pronunciation": "EFT-lee", "status": "proposed", "notes": "The English analogue for Sembaran in [[Languages]] supports short e, the written ft cluster, and final ly as lee, with first-syllable stress. No explicit pronunciation or stronger name-language rule was found. Exact in-world pronunciation remains unconfirmed."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "140.155"}
 %%^End%%
+%% Map review. 140.155. I used the labeled village symbol on the Barony of Aveil map, aligning Cleenseau and Rinburg with their world-map symbols. %%
 
 %%^povNotes:v1%%
 Temporal coverage: the ruined village after the January DR 1720 undead attacks, with its former travel accommodations treated retrospectively; the temple’s later collapse is corroborated by the January 16 background scene.

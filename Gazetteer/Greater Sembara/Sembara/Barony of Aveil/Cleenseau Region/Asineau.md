@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: fishing village
 population: 311
@@ -72,10 +72,11 @@ heading: false
 - {"name": "Asineau", "language": "unknown", "pronunciation": "Ah-zee-noh", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "141.154"}
 %%^End%%
+%% Map review. 141.154. I used the village labeled “Asineau” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a January DR 1720 village snapshot just after Lorin Valbert's departure, before Robin's later stewardship and the spring rebuilding; the article has not incorporated those later changes.

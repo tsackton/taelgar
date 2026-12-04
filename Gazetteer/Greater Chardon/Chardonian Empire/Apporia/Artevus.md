@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T11:35:40-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: town
 population: 850
@@ -21,9 +21,9 @@ Artevus is a small coastal town in northern [[Portalia]], primarily a minor mark
 
 The docks and the market square, with the nearby temple of the [[Mos Numena]], are the most notable local landmarks. A few quiet inns and taverns line the edge of the market square, near the docks, but are rarely busy.
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 14.06.D23}
+  - {map: world, locator: {x: 3491, y: 6340}, symbol: auto, label: true}
 %%^End%%
 
 %%^Metadata:names:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Mirmir
@@ -18,10 +18,12 @@ POV: modern
 
 A river that flows from the hilly interior of the [[Mawakel Peninsula]], past the port town of [[Hamri]], to the [[Endless Ocean]].
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, map: world, locator: 09.06.C21}
-  - {role: outlet, feature: Endless Ocean, map: world, locator: 09.06.C16}
+  - map: world
+    endpoints:
+      - {role: source, locator: "105.083"}
+      - {role: outlet, feature: "Endless Ocean", locator: "108.081"}
 %%^End%%
 
 %%^Metadata:names:v1%%

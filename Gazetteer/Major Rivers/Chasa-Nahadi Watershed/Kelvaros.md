@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Kelvaros
@@ -26,10 +26,12 @@ The name derives from the Drankorian word for "torrent".
 - {"name": "Kelvaros", "language": "Drankorian", "pronunciation": "KEHL-va-ross", "meaning": "torrent", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Pykolon Lake, map: world, locator: }
-  - {role: outlet, feature: Snake River, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Pykolon Lake"}
+      - {role: outlet, feature: "Snake River"}
 %%^End%%
 
 %%^povNotes:v1%%

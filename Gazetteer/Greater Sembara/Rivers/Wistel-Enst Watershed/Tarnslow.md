@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Tarnslow
@@ -23,10 +23,12 @@ The Tarnslow is a tributary of the [[Wistel]], meandering north and west from th
 - {name: Tarnslow, language: Sembaran, pronunciation: TARN-sloh, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Cleenseau Wood, map: world, locator: }
-  - {role: outlet, feature: Wistel, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Cleenseau Wood"}
+      - {role: outlet, feature: "Wistel"}
 %%^End%%
 
 %%^povNotes:v1%%

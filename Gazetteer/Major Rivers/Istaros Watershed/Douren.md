@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Douren
@@ -21,11 +21,14 @@ The Douren starts in the high southern peaks of the [[Sentinel Range]] as many s
 - {"name": "Douren", "language": "unknown", "pronunciation": "DOOR-en", "status": "proposed", "notes": "Cautious spelling-based proposal: ou read as oo, two syllables, and first-syllable stress. No reviewed source establishes the river name’s language, an accepted pronunciation, or a name-specific language rule."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: }
-  - {role: outlet, feature: , map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "159.144"}
+      - {role: outlet, locator: "155.148"}
 %%^End%%
+%% Map review. Source 159.144. I traced the southern branch labeled Douren on the Upper Istaros map back to its mountain headwater. Outlet 155.148. I traced the labeled Douren downstream to its junction with the Aursen on the Upper Istaros map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography; no narrower temporal reading position is required.

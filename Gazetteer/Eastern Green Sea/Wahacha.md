@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: port town
@@ -46,9 +46,9 @@ Halflings have good relationships with kenku, can introduce
 several kenku have vanished, including **Nahto** and **Skoda**, who have
 
 %%
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^Metadata:names:v1%%

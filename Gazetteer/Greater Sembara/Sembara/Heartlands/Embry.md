@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 campaignInfo: null
@@ -24,10 +24,11 @@ For all its size and power, Embry remains a rural-facing and pastoral city. Temp
 - {"name": "Embry", "language": "unknown", "pronunciation": "EM-bree", "status": "proposed", "notes": "Preferred proposal using the English strand of the Sembaran analogue in [[Languages]]: short initial e as in them, audible mb, final y as ee, and initial stress. The French strand could instead give a nasal initial vowel and later prominence (approximately ahm-BREE). The name language and exact in-world phonology are not established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: {x: 6560, y: 5198}, symbol: auto, label: true, importance: continent}
 %%^End%%
+%% Map review. 130.164. The settlement symbol beside “Embry” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; the article describes the place in its current-era reference role, with no narrower speaking position required by the visible account.

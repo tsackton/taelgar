@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
 displayDefaults: {linkText: "on"}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: road
 name: South Dunmar Road
 whereabouts: Upper Istaros
@@ -22,11 +22,14 @@ A major trade road that departs from the [[Maseau - Dunmar Road]] just south of 
 - {"name": "South Dunmar Road", "language": "unknown", "pronunciation": "south DUN-mar road", "status": "proposed", "notes": "Complete-name proposal combines ordinary English South and Road with the documented DUN-mar in [[Dunmar]]: initial stress, u as in sun, and the recorded mar syllable. The full road name's language and accepted pronunciation are not established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: Maseau - Dunmar Road junction, map: world, locator: }
-  - {feature: Karawa, map: world, locator: }
+  - map: world
+    endpoints:
+      - {feature: "Maseau - Dunmar Road junction", locator: "157.145"}
+      - {feature: "Karawa", locator: "173.141"}
 %%^End%%
+%% Map review. End 1 157.145. I used the fork in the road immediately south of the Aursen crossing on the Upper Istaros map. End 2 173.141. I used the labeled Karawa symbol at the southern end of the road on the world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography of the road; its construction history remains unresolved.

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:55:52-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 ancestry: lizardfolk
@@ -30,9 +30,9 @@ Source links:
 - [[Mawar Ep 4 - DM Notes]]
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 09.05.C10}
+  - {map: world, locator: "106.065"}
 %%^End%%
 
 %%^Metadata:names:v1%%

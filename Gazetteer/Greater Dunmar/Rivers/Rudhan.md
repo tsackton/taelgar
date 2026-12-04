@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Rudhan
@@ -27,11 +27,14 @@ The Rudhan’s valley hosts a chain of small villages, often seasonally settled,
 - {"name": "Rudhan", "language": "Dunmari", "pronunciation": "RUDH-un", "status": "documented", "notes": "Dunmari attribution and pronunciation accepted through human name review. The pronunciation follows the Hindi-informed Dunmari analogue in [[Languages]]: first u short as in put, dh an aspirated/breathy d rather than English th, final a reduced to uh, and first-syllable stress."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Rudhan Heights, map: world, locator: }
-  - {role: outlet, feature: Nevos Sea, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Rudhan Heights"}
+      - {role: outlet, feature: "Nevos Sea", locator: "177.113"}
 %%^End%%
+%% Map review. Outlet 177.113. I used the world-map symbol for Darba as an estimate of the nearby estuary. The article places Darba at its mouth and the small estuary is indistinct on this map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography, seasonal flow, settlement, and crossings, with historical context for Darba's Drankorian harbor.

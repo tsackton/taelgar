@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/name, status/check/lint]
+tags: [place, status/check/name, status/check/lint, status/check/metadata]
 typeOf: settlement
 subTypeOf: null
 typeOfAlias: ruined city
@@ -37,9 +37,9 @@ Not decided which is correct. Option (1) makes the most sense if this is a pre-R
 - {name: Azrathûn, language: Dwarvish, pronunciation: AZ-rah-thoon, status: documented, notes: "The shared planning block preserves two undecided Dwarvish etymologies; neither meaning is adopted here."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: town
 name: Dunfry
@@ -20,10 +20,11 @@ A fortified settlement along the southern part of the [[Western Wall of Sembara]
 - {"name": "Dunfry", "language": "unknown", "pronunciation": "DUN-fry", "status": "proposed", "notes": "Preferred proposal using the English strand of the Sembaran analogue in [[Languages]]: Dun rhymes with done, final fry with sky, and initial stress. The French strand could favor a rounded u, final ee, and later prominence. Neither the name language nor exact in-world phonology is established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: {x: 5899, y: 5611}, symbol: auto, label: true}
 %%^End%%
+%% Map review. 141.148. The town symbol beside “Dunfry” on the registered Sembara regions map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; the article describes the place in its current-era reference role, with no narrower speaking position required by the visible account.

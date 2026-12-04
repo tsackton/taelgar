@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: town
 created: 1652
@@ -30,10 +30,11 @@ In DR 1720, the Temple to the Night Queen was destroyed on suspicion of harborin
 - {"name": "Aslain", "language": "unknown", "pronunciation": "Ahz-lane", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "139.155"}
 %%^End%%
+%% Map review. 139.155. I used the labeled village symbol on the Barony of Aveil map, aligning Cleenseau and Rinburg with their world-map symbols. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern town description with a dated account of the Night Queen temple’s destruction in DR 1720; the contradictory undated temple wording still requires human revision.

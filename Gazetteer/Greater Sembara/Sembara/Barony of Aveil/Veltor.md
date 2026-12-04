@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: fortified village
 created: 1121
@@ -26,10 +26,11 @@ Veltor is an ancient fortified village at the base of the [[Aveil Ridge]], sitti
 - {"name": "Veltor", "language": "unknown", "pronunciation": "Vel-tor", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "137.154"}
 %%^End%%
+%% Map review. 137.154. I used the labeled village symbol on the Barony of Aveil map, aligning Cleenseau and Rinburg with their world-map symbols. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern village location and role as the baronial seat; the article does not identify a particular ruler or claim a continuous political history.

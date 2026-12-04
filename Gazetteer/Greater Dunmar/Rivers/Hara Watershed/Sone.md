@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Sone
@@ -22,10 +22,12 @@ The Sone is a broad, winding river that flows about 380 miles east from its sour
 - {name: Sone, role: primary, language: unknown, pronunciation: SO-nay, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Chataan Mountains, map: world, locator: }
-  - {role: outlet, feature: Hara, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Chataan Mountains"}
+      - {role: outlet, feature: "Hara"}
 %%^End%%
 
 %%^povNotes:v1%%

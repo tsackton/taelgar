@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: fortified town
 name: Dunmore
@@ -33,10 +33,11 @@ in Clee game has a very similar to vibe as Dunfry - army place, mostly important
 - {"name": "Dunmore", "language": "unknown", "pronunciation": "DUN-mor", "status": "proposed", "notes": "Proposal using the English strand of the Sembaran analogue in [[Languages]]: Dun rhymes with done, more uses its ordinary English vowel, and stress falls initially. The name language and exact in-world phonology are not established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: {x: 5908, y: 5390}, symbol: auto, label: true}
 %%^End%%
+%% Map review. 135.148. The settlement symbol beside “Dunmore” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; the article describes the place in its current-era reference role, with no narrower speaking position required by the visible account.

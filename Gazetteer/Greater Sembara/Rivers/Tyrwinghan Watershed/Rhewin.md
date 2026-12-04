@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Rhewin
@@ -23,10 +23,12 @@ The Rhewin is the westernmost of the principal rivers of the [[Tyrwinghan Waters
 - {"name": "Rhewin", "language": "unknown", "pronunciation": "RHEH-win", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Mostreve Hills, map: world, locator: "12.11.H.12"}
-  - {role: outlet, feature: Western Gulf, map: world, locator: "12.11.H.21"}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Mostreve Hills", locator: "140.168"}
+      - {role: outlet, feature: "Western Gulf", locator: "137.171"}
 %%^End%%
 
 %%^povNotes:v1%%

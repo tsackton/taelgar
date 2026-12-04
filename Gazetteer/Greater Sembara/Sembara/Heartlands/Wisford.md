@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 campaignInfo: null
@@ -24,10 +24,11 @@ The largest city in the [[Duchy of Wisford]] and the traditional seat of the Duk
 - {"name": "Wisford", "language": "unknown", "pronunciation": "Wis-ford", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: {x: 6486, y: 5333}, symbol: auto, label: true, importance: continent}
 %%^End%%
+%% Map review. 134.163. The settlement symbol beside “Wisford” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern city layout, transport connections, and institutional ducal seat; the island-origin tradition is attributed rather than dated.

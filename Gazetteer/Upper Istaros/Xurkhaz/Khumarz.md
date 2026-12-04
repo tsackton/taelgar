@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
 displayDefaults: {dPast: "<ancestry:UA> <subtypeof:UA> <typeof:UA> <current:3Frq>, <end:U> by [[Grash]] on <enddate>", wPastHome: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: town
 ancestry: orc
@@ -26,9 +26,9 @@ Khumarz is a fortified border town that serves as a vital outpost for the kingdo
 - {"name": "Khumarz", "language": "unknown", "pronunciation": "khoo-MARZ", "notes": "Proposed from the Orcish cultural context and Turkic analogue in [[Languages]]: kh is approximated as a back-of-throat fricative, u as oo, a as open ah, r and voiced z are retained, and stress is final. Turkic does not define one exact spelling system, and the name-specific source language is not established.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

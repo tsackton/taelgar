@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [status/check/name, place]
+tags: [status/check/name, place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Vardell
@@ -27,10 +27,12 @@ The Vardell is a tributary of the [[Bollin]], flowing east from [[Khatridun]] to
 - {"name":"Vardell","language":"unknown","pronunciation":"VAR-dell","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Khatridun, map: world, locator: 11.10.B16}
-  - {role: outlet, feature: Bollin, map: world, locator: 11.10.E03}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Khatridun", locator: "128.143"}
+      - {role: outlet, feature: "Bollin", locator: "127.146"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/name]
+tags: [place, status/check/name, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Asqara River
@@ -16,10 +16,12 @@ POV: modern
 
 The Asqara is a minor river that flows from the [[Mawar Mountains]] to the [[Slate Sea]].
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Mawar Mountains, map: world, locator: 10.07.B05}
-  - {role: outlet, feature: Slate Sea, map: world, locator: 10.07.A19}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Mawar Mountains", locator: "113.095"}
+      - {role: outlet, feature: "Slate Sea", locator: "111.098"}
 %%^End%%
 
 %%^Metadata:names:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Barzhen
@@ -30,10 +30,12 @@ The hydrology of the [[Blackwater Fens]] is a bit complicated with several small
 - {"name":"Barzhen","language":"Old Northros","status":"documented","pronunciation":"bar-SHEN","notes":"The article explicitly derives the name from the old Northros word meaning heavy, slow.","meaning":"heavy, slow"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Zarnato, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Zarnato"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 name: Yamgov
@@ -26,10 +26,11 @@ Meta/DM notes and campaign interactions:
 - Source note: [[Dalinka|Dalinka River]] entry; Philosopher’s memorandum on Ursk’s cities (hinterland attitudes, Okolov focus elsewhere).
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "112.233"}
 %%^End%%
+%% Map review. 112.233. The settlement symbol beside “Yamgov” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {"name":"Yamgov","language":"unknown","pronunciation":"YAHM-guhf","status":"proposed","notes":"Proposed using the Russian analogue for Urskan in [[Languages]] as a cultural guide: initial y is consonantal, a is ah, g is hard, unstressed o reduces toward uh, and final v devoices to f. First-syllable stress is provisional; the name's specific language and pronunciation are unrecorded."}

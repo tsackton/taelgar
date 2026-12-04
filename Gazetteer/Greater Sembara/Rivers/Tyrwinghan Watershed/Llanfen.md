@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Llanfen
@@ -23,10 +23,12 @@ The Llanfen is the easternmost of the principal rivers of [[Tyrwingha]], flowing
 - {"name":"Llanfen","language":"unknown","status":"documented","pronunciation":"HLAN-ven"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Mostreve Hills, map: world, locator: 12.12.C17}
-  - {role: outlet, feature: Western Gulf, map: world, locator: 12.12.E07}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Mostreve Hills", locator: "141.175"}
+      - {role: outlet, feature: "Western Gulf", locator: "139.178"}
 %%^End%%
 
 %%^povNotes:v1%%

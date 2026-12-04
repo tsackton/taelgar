@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: town
 name: Drogoloth
@@ -20,9 +20,9 @@ Drogoloth is a mining town in [[Xurkhaz]], on the western bank of the [[Istaros]
 - {name: Drogoloth, language: Free Orcish, pronunciation: droh-goh-LOHT, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

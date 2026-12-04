@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Enst (North Fork)
@@ -23,10 +23,12 @@ One of the three rivers (the others being the [[Enst (South Fork)|South Fork]] a
 - {"name": "Enst (North Fork)", "language": "unknown", "pronunciation": "ENST north fork", "status": "proposed", "notes": "Proposal uses the English option in the Sembaran language guidance in [[Languages]]: short e, the complete nst consonant cluster, and ordinary English north fork. No source records the accepted Enst pronunciation or the compound name’s language."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: 12.10.C07}
-  - {role: outlet, feature: Enst, map: world, locator: 13.10.D13}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "143.142"}
+      - {role: outlet, feature: "Enst", locator: "145.148"}
 %%^End%%
 
 %%^povNotes:v1%%

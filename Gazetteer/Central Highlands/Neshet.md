@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/cleanup/metadata, status/check/lint]
+tags: [place, status/cleanup/metadata, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 name: Neshet
@@ -42,9 +42,9 @@ The village, more than other places in the Elderwood, has collected refugees who
 - {name: Neshet, role: primary, language: "Deno'qai", pronunciation: neh-SHET, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

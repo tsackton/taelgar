@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 campaignInfo: []
@@ -22,11 +22,14 @@ The Andonne is formed by the confluence of the [[Masance]] and the [[Aursen]], a
 - {name: "Andonne", language: "unknown", pronunciation: "ahn-DON", status: "proposed", notes: "Southern Sembaran regional French analogue: nasalized initial an approximated by ahn, final -onne as on with a pronounced n and silent final e, and final phrase stress. The name language and exact in-world phonology are unknown."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: "Masance\u2013Aursen confluence", map: world, locator: }
-  - {role: outlet, feature: "Lake Aeulian", map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Masance–Aursen confluence", locator: "154.150"}
+      - {role: outlet, feature: "Lake Aeulian", locator: "157.161"}
 %%^End%%
+%% Map review. Source 154.150. I used the junction of the labeled Aursen and Masance on the Upper Istaros map. Outlet 157.161. The Upper Istaros map draws the Andonne and Valmont meeting at the head of the Istaros. I used their junction for Lake Aeulian, whose shore is indistinct here. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern after the Great War; the visible article describes the river with its eastern waters ash-choked and unsafe to drink, without asserting a later recovery.

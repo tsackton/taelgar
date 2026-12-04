@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/name, status/check/lint]
+tags: [place, status/check/name, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Snake River
@@ -24,10 +24,12 @@ Just north of [[Lake Valandros]] it joins the [[Zarnato]]. Major tributaries inc
 - {"name": "Snake River", "language": "Common"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"role": "source", "feature": "", "map": "world", "locator": ""}
-  - {"role": "outlet", "feature": "Zarnato", "map": "world", "locator": ""}
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Zarnato"}
 %%^End%%
 
 %%^povNotes:v1%%

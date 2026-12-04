@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: brook
 name: Carnbrook
@@ -25,10 +25,12 @@ A small brook that flows through [[Tollen]] in culverts.
 - {"name": "Carnbrook", "language": "unknown", "pronunciation": "KARN-brook", "status": "proposed", "notes": "The Tollish English analogue in [[Languages]] favors initial stress, hard c, ar as in car, and brook with the vowel of book. The shared noncanonical comment proposes derivation from Skaer Kvernabok, meaning Mill Brook, and associates it with early milling and an ambiguously worded original boundary; these historical claims remain for human adoption. The accepted source language and pronunciation are not established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Volta, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Volta"}
 %%^End%%
 
 %%^povNotes:v1%%

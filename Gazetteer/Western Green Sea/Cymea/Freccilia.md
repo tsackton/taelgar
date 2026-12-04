@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Freccilia
@@ -26,10 +26,12 @@ The Freccilia is the location of the [[Elemental Forge]], which is located in a 
 - {"name":"Freccilia","language":"unknown","pronunciation":"FREH-chee-lah","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Mistfold Mountains, map: world, locator: }
-  - {role: outlet, feature: Ampogio, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Mistfold Mountains"}
+      - {role: outlet, feature: "Ampogio"}
 %%^End%%
 
 %%^povNotes:v1%%

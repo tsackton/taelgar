@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/mike]
+tags: [place, status/check/mike, status/check/metadata]
 typeOf: waterway
 typeOfAlias: brook
 name: Enad
@@ -30,10 +30,12 @@ The Enad is a small brook of northwestern [[Tyrwingha]]. It joins the [[Rhewin]]
 - {name: Enad, language: Tyrwinghan, pronunciation: EH-nad, status: documented, notes: "Pronunciation follows the Welsh analogue for Tyrwinghan in [[Languages]]: two syllables with penultimate stress, short e and a, and a voiced final d."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: "12.12.H.09"}
-  - {role: outlet, feature: Rhewin, map: world, locator: "12.12.H.14"}
+  - map: world
+    endpoints:
+      - {role: source, locator: "137.184"}
+      - {role: outlet, feature: "Rhewin", locator: "138.185"}
 %%^End%%
 
 %%^povNotes:v1%%

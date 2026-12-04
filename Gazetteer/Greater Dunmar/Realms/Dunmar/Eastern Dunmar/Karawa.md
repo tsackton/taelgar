@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: town
 name: Karawa
@@ -47,9 +47,9 @@ The fields: To the southeast of town, some small scale agriculture provides a bi
 - {"name": "Karawa", "language": "unknown", "pronunciation": "kuh-RAH-wah", "notes": "Proposed Hindi-oriented reading from the Dunmari cultural context and [[Languages]]: reduced initial a, a tapped r, open ah vowels, and w near the v/w sound; penultimate prominence and vowel lengths are unconfirmed. The name language is not explicitly established.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 15.10.B.01}
+  - {map: world, locator: "173.141"}
 %%^End%%
 
 %%^povNotes:v1%%

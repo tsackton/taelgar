@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: mining village
 name: Beldor
@@ -20,9 +20,9 @@ A small village in the hills about a day and a half walk north of [[Veltor]], it
 - {"name": "Beldor", "language": "unknown", "pronunciation": "bel-DOR", "notes": "Proposed from the French strand of the regional Sembaran analogue in [[Languages]]: e as in belle, audible l and d, rounded open o, final r, and final-syllable emphasis. The name-specific language and exact in-world phonology are unestablished.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

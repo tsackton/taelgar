@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T12:50:50-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: market town
 population: 762
@@ -50,9 +50,9 @@ The central plaza contains a well and fountain, and supports daily local trade, 
 > 
 > ***The Toad.*** A slightly run down alehouse, also on the market square. Known for music but a bit seedy. Run by Rhys Dafydd *(REES DAV-ith)*, an older man who's lived here forever and knows all the stories, but doesn't really put much effort into maintenance and has no (living) children (won't talk about family). 
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 12.11.C23 }
+  - {map: world, locator: "143.160"}
 %%^End%%
 
 %%^Metadata:names:v1%%

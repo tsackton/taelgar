@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: ruined city
 name: Drankor
@@ -22,10 +22,11 @@ Drankor is a ruined city near the mouth of the [[Istaros]], once the heart of th
 - {name: Drankor, role: primary, language: Drankorian, pronunciation: DRAN-kor, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "218.163"}
 %%^End%%
+%% Map review. 218.163. The settlement symbol beside “Drankor” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern description of Drankor as a ruined city after the First Plague; it does not yet describe the outcome of the DR 1749 confrontation with Apollyon.

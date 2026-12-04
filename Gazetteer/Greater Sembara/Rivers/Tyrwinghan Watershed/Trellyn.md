@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Trellyn
@@ -23,10 +23,12 @@ A small river that originates in the [[Tyrwinghan Hills]] and joins the [[Aben]]
 - {name: Trellyn, role: primary, language: Tyrwinghan, pronunciation: TRELL-yin, status: documented, notes: Recorded pronunciation; Tyrwinghan uses a Welsh real-world analogue.}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Tyrwinghan Hills, map: world, locator: 12.12.C.09}
-  - {role: outlet, feature: Aben, map: world, locator: 12.12.B.08}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Tyrwinghan Hills", locator: "141.173"}
+      - {role: outlet, feature: "Aben", locator: "140.173"}
 %%^End%%
 
 %%^povNotes:v1%%

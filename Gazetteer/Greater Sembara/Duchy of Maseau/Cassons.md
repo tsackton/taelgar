@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: fortified border town
 name: Cassons
@@ -20,9 +20,9 @@ The main town in southern [[Duchy of Maseau|Maseau]] is the border fort of Casso
 - {"name": "Cassons", "language": "unknown", "pronunciation": "kah-SOHN", "status": "proposed", "notes": "Proposed from the French analogues for southern Sembaran and northern Isinguese in [[Languages]], appropriate regional guidance for Maseau: hard c, a as ah, and final ons as a nasal oh sound without a pronounced s. The exact name language and nasal realization remain unconfirmed."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

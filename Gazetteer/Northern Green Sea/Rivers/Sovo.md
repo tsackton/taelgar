@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Sovo
@@ -20,11 +20,14 @@ POV: modern
 - {"name":"Sovo","language":"unknown","pronunciation":"SOH-vuh","status":"proposed","notes":"Proposal uses the regional Urksan/Russian analogue in [[Languages]]: hard s and v, stressed first o as oh, and reduced unstressed final o as uh. Initial stress is tentative; neither the name language nor exact in-world pronunciation is established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Marinsk, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Marinsk", locator: "117.243"}
 %%^End%%
+%% Map review. Outlet 117.243. I followed the river through the labeled port of Marinsk to the coast on the world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography, currently recorded only in an authored comment; no narrower temporal boundary is established.

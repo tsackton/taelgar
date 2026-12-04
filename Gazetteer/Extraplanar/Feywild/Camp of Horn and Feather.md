@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T12:23:59-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 name: Camp of Horn and Feather
 whereabouts: "Twilight's Edge"
@@ -16,9 +16,9 @@ The Camp of Horn and Feather is a lightly fortified fey encampment on a ridge at
 The siblings keep watch over the border and hunt the surrounding lands. Watchfulness mingles with wild hospitality here: visitors may be challenged for their credentials, then drawn into feasting, tall tales, dances, and extravagant wagers around the bonfire.
 
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^Metadata:names:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T15:25:54-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 population: 5300
@@ -27,9 +27,9 @@ Nevium is a bustling port city and the provincial capital of [[Portalia]], built
 
 Nevium is a prosperous city. In addition to the productive fisheries, and alchemical ingredients and other marsh products, the city benefits tremendously from the nearby [[Old Chardon Canal]]. The [[Windcallers]], who guide ships through the canal, are based here. Nevium is also where tax revenues from canal transits are collected, which provide significant wealth to the city, and support a large official Chardonian governmental presence.
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 14.06.H13}
+  - {map: world, locator: "161.091"}
 %%^End%%
 
 %%^Metadata:names:v1%%

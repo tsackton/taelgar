@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Tokra
@@ -101,9 +101,9 @@ The horse herders and traders descended from the Dharajun rulers remain prominen
 - {name: Tokra, language: unknown, pronunciation: "TOHK-raa", status: proposed, notes: "The source language is not established. The Dunmari cultural context supplies the Hindi or other Indo-Iranian (Persian) guidance in [[Languages]]; this Hindi-leaning proposal retains unaspirated t and k, reads o as oh and final a as ah, and uses a tapped r. Initial prominence and vowel lengths are tentative; no exact in-world phonology or etymology is established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 15.09.E.05}
+  - {map: world, locator: "173.131"}
 %%^End%%
 
 %%^povNotes:v1%%

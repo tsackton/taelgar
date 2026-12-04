@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Chaudi
@@ -22,11 +22,14 @@ The Chaudi is a large river that flows southwest from the [[Yuvanti Mountains]] 
 - {"name": "Chaudi", "language": "unknown", "pronunciation": "CHOW-dee", "status": "proposed", "notes": "Cautious spelling proposal: ch as in church, au as ow in cow, final di as dee, and first-syllable stress. No source establishes the name language or an accepted reading; the regional Drankorian and Dunmari analogues do not by themselves identify this name’s origin."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Yuvanti Mountains, map: world, locator: }
-  - {role: outlet, feature: Sea of Storms, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Yuvanti Mountains"}
+      - {role: outlet, feature: "Sea of Storms", locator: "221.123"}
 %%^End%%
+%% Map review. Outlet 221.123. I traced the river labeled Chaudi on the V3 world map to its delta on the western shore of the Sea of Storms. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geographic reference; the visible article identifies the river’s course without dating its formation or adopting the hidden historical possibilities.

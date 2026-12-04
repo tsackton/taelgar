@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: road
 name: Aveil Road
 pronunciation: ah-veh-EEL road
@@ -19,10 +19,12 @@ The Aveil Road runs north from the tin-mining town of [[Selestat|Sélestat]], on
 - {name: Aveil Road, role: primary, language: Sembaran, pronunciation: ah-veh-EEL road, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: Selestat, map: world, locator: }
-  - {feature: Wistel, map: world, locator: }
+  - map: world
+    endpoints:
+      - {feature: "Selestat"}
+      - {feature: "Wistel"}
 %%^End%%
 
 %%^povNotes:v1%%

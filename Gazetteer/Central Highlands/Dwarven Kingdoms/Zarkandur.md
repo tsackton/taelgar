@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 ancestry: dwarven
@@ -69,9 +69,9 @@ Almost any artisan or crafter can be found here, including magic shops specializ
 - {name: City of Gems, role: epithet, language: unknown, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

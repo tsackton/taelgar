@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {linkText: "on", ltPlace: "on", defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: road
 name: Stoneway
 whereabouts: Dunmar
@@ -26,10 +26,12 @@ About halfway between Tokra and Karawa, a three-mile segment of an old Drankoria
 [[Seeker]] built [[Session 33 (DuFr)|an earthen berm along these ruins]], to make access easier, so Dunmari can use it as a mini-oasis.
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {feature: Chardon, map: world, locator: 13.07.B09}
-  - {feature: Isingue, map: world, locator: 14.11.F21}
+  - map: world
+    endpoints:
+      - {feature: "Chardon", locator: "149.096"}
+      - {feature: "Isingue", locator: "165.166"}
 %%^End%%
 
 %%^Metadata:names:v1%%

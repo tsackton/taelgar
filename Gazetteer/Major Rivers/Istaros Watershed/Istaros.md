@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place, status/gameupdate/dufr]
+tags: [place, status/gameupdate/dufr, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Istaros
@@ -57,10 +57,12 @@ The Istaros has many names. To the original Drankorians, the refugees from [[Hka
 - {name: Mahar, language: Dunmari, pronunciation: mah-HAHR, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Lake Aeulian, map: world, locator: 14.11.D01}
-  - {role: outlet, feature: Sea of Storms, map: world, locator: 19.11.E17}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Lake Aeulian", locator: "157.161"}
+      - {role: outlet, feature: "Sea of Storms", locator: "221.165"}
 %%^End%%
 
 %%^povNotes:v1%%

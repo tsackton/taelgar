@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Serranía River
@@ -26,10 +26,12 @@ The Serrania River is a rushing, rocky river in [[Western Cymea]], flowing from 
 - {name: Serranía River, language: unknown, pronunciation: Seh-rrah-nee-ah, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Plataca Hills, map: world, locator: }
-  - {role: outlet, feature: Western Gulf, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Plataca Hills"}
+      - {role: outlet, feature: "Western Gulf"}
 %%^End%%
 
 %%^povNotes:v1%%

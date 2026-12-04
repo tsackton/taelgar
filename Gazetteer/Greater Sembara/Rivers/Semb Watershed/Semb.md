@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Semb
@@ -26,10 +26,12 @@ A major river that flows from the [[Sentinel Range|Sentinels]] to the [[Western 
 - {"name": "Semb", "language": "Sembaran", "status": "documented", "pronunciation": "SEMB", "notes": "English-strand Sembaran analogue in [[Languages]]: short e, audible final mb, one syllable."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Lake Derwent, map: world, locator: 11.10.D21}
-  - {role: outlet, feature: Western Gulf, map: world, locator: 11.11.I08}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Lake Derwent", locator: "121.150"}
+      - {role: outlet, feature: "Western Gulf", locator: "132.167"}
 %%^End%%
 
 %%^povNotes:v1%%

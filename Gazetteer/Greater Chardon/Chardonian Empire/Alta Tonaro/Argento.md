@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T14:23:24-04:00"
 lintVersion: "3.5"
-tags: [place, status/gameupdate/dufr]
+tags: [place, status/gameupdate/dufr, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Argento
@@ -21,9 +21,9 @@ POV: 1740s
 
 Argento is the largest city, and provincial capital, of [[Alta Tonaro]]. Founded during the boom years of chalyte mining in the northern [[Chataan Mountains]], its fortunes have declined significantly over the past two generations. Now, its economy depends largely on a few productive silver mines.
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 15.08.A05}
+  - {map: world, locator: {x: 4407, y: 6725}, symbol: auto, label: true, importance: realm}
 %%^End%%
 
 %%^Metadata:names:v1%%

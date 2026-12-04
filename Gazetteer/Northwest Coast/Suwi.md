@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/metadata]
+tags: [place, status/cleanup/metadata, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 campaignInfo:
@@ -28,9 +28,9 @@ See: [[Great Library Session Notes - Arc 4]]
 Minimal details invented - was just the staging point for running a published adventure from Where Evil Lies
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 09.07.H21}
+  - {map: world, locator: "101.109"}
 %%^End%%
 
 %%^Metadata:names:v1%%

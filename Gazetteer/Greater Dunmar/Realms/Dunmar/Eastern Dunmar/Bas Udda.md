@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: village
 name: Bas Udda
@@ -27,10 +27,11 @@ In the summer of DR 1748, the village of Bas Udda was destroyed during the [[Sum
 After the rains, in the winter of DR 1748, people began to rebuild, as refugees returned to their homes and land. Although there was much destruction, a new village is now beginning to rise from the ashes of the old. 
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "174.143"}
 %%^End%%
+%% Map review. 174.143. The settlement symbol beside “Bas Udda” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {"name": "Bas Udda", "language": "unknown", "pronunciation": "buhs OOD-dah", "notes": "Proposed using the Dunmari cultural context and the Hindi or other Indo-Iranian (Persian) analogues in [[Languages]]: Hindi-oriented short central a in Bas, u as in put in Udda, a held doubled d, and open final ah, with tentative first-syllable emphasis in Udda. A Persian-oriented adaptation could use a longer oo and final emphasis. The name language, vowel lengths, and exact in-world stress are not established.", "status": "proposed"}

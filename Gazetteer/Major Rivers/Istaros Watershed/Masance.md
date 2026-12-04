@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint]
+tags: [place, status/cleanup/text, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Masance
@@ -23,11 +23,14 @@ The Masance flows south, and is rocky and shallow.
 - {"name": "Masance", "language": "unknown", "pronunciation": "mah-SAHNS", "status": "proposed", "notes": "Cautious spelling-based proposal: initial ma as mah, c before e as s, final e silent, and final-syllable stress. No reviewed source establishes the river name’s language or accepted pronunciation; the spelling admits other readings."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: Andonne, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, locator: "151.148"}
+      - {role: outlet, feature: "Andonne", locator: "154.150"}
 %%^End%%
+%% Map review. Source 151.148. I traced the labeled Masance upstream to its northern headwater on the Upper Istaros map. Outlet 154.150. I used the confluence with the Aursen on the Upper Istaros map, where the Andonne begins. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography; no narrower temporal reading position is required.

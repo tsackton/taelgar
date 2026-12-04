@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: market town
 population: 971
@@ -35,10 +35,11 @@ _Distances:_
 - {"name": "Champimont", "language": "unknown", "pronunciation": "Sham-PEE-mohn", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "141.155"}
 %%^End%%
+%% Map review. 141.155. I used the labeled village symbol on the Barony of Aveil map, aligning Cleenseau and Rinburg with their world-map symbols. %%
 
 %%^povNotes:v1%%
 Temporal coverage: an early-1720s account of Champimont under Raoul Montagu; his tenure is otherwise undated, and the travel distances and surrounding geography are not a dated history.

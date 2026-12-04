@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T12:50:50-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Metium
@@ -24,9 +24,9 @@ The most notable landmark is the massive Triumphal Arch in the center of the mar
 
 The city is famous for its annual wine festival, held each autumn after the harvest. Traders and vintners from all across the region gather for a week of celebrations, competitions, and tastings. During this time, the city’s market square overflows with barrels of wine and decorated stalls, attracting both locals and travelers. 
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 13.07.A24}
+  - {map: world, locator: "148.098"}
 %%^End%%
 
 %%^Metadata:names:v1%%

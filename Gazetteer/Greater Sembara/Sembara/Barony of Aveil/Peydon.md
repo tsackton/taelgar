@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 population: 498
@@ -21,9 +21,9 @@ A manorial village along the [[Auberonne]] in [[Barony of Aveil]], it is about 1
 
 In early DR 1720, Peydon came under the control of the hag from [[Duskmire]] called the [[Midnight Lady]] after [[Emeric Daverre]] bargained away authority over the village in return for protection from the [[Undead Attacks in Sembara]]. The [[Heroes of Cleenseau]] killed her in March, and the village began recovering from her bargains and curses.
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 12.10 H.19}
+  - {map: world, locator: "139.154"}
 %%^End%%
 
 %%^Metadata:names:v1%%

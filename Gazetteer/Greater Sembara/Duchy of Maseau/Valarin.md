@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Valarin
@@ -22,9 +22,9 @@ The largest city in the [[Duchy of Maseau]] and the seat of the Duke.
 - {"name":"Valarin","language":"unknown","pronunciation":"vah-lah-RAN","status":"proposed","notes":"French-informed southern Sembaran reading using [[Languages]]: open a vowels, a nasal final -in, and final-group prominence. The particular name language and exact in-world phonology are not documented."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

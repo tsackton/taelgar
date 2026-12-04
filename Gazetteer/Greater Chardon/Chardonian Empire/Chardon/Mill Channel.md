@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T15:25:54-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 created: 1366
 typeOf: waterway
 typeOfAlias: canal
@@ -17,10 +17,12 @@ POV: modern
 
 The Mill Channel is the largest of the canals and waterworks that connects the refineries of the [[Ragwater Basin]] to the [[Chasa]], constructed in DR 1366 as the North Bank's growing paper industry drove the expansion of Chardon's waterworks. It cuts through the [[Bastion Quarter]], passing under the [[North Road|trade road]], and then exits the walls via the [[River Gate North (Chardon)|River Gate]]. From there, it loops west before veering south to reconnect with the [[Chasa]] downstream of the main port and the naval arsenal.
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Chasa, map: world, locator: 13.07.B09}
-  - {role: outlet, feature: Chasa, map: world, locator: 13.07.B09}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Chasa", locator: "149.096"}
+      - {role: outlet, feature: "Chasa", locator: "149.096"}
 %%^End%%
 
 %%^Metadata:names:v1%%

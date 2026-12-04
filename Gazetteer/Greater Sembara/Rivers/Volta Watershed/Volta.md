@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Volta
@@ -26,11 +26,14 @@ A major river that was historically a border between the [[Sembara|Sembaran]] an
 - {"name": "River Volta", "language": "unknown", "pronunciation": "RIV-er VOHL-tah", "status": "proposed", "notes": "Complete alias proposal uses ordinary English River and the same regional analogue-derived proposal as Volta. Regional English reading using the northern Sembaran and Tollish analogues in [[Languages]]: initial v, oh before l, a pronounced ah, and initial stress. A southern French-style vohl-TAH is an alternative; neither the original name language nor its intended stress is established.", "role": "alias"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"role": "source", "feature": "", "map": "world", "locator": ""}
-  - {"role": "outlet", "feature": "Gulf of Tollen", "map": "world", "locator": ""}
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Gulf of Tollen", locator: "122.173"}
 %%^End%%
+%% Map review. Outlet 122.173. I followed the labeled Volta past Tollen to its opening into the gulf on the Sembara regions map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geography and use; no narrower temporal reading position is established.

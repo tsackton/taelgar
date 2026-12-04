@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Bollin
@@ -28,11 +28,14 @@ A major river in [[Ardlas]] and western [[Sembara]] that joins the [[Wistel]] ne
 - {name: "Bollin", language: "unknown", pronunciation: "BOLL-in", status: "proposed", notes: "Regional northern Sembaran English analogue: initial stress, short o, doubled l as a single consonant, and a reduced second syllable; exact name language and pronunciation are unrecorded."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: "Wistel", map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Wistel", locator: "134.153"}
 %%^End%%
+%% Map review. Outlet 134.153. I used the confluence just east of the Ainwick symbol on the Sembara regions map, matching the article’s description of the Bollin joining the Wistel. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; the article describes the drainage system in its current-era geographic reference role, with no narrower speaking position required.

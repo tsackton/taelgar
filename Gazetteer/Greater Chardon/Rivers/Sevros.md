@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Sevros
@@ -18,10 +18,12 @@ POV: modern
 
 One of the rivers of the [[Coastlands]], rising in the [[Beacon Hills]] and flowing west to the [[Endless Ocean]].
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Beacon Hills, map: world, locator: "11.07.B03"}
-  - {role: outlet, feature: Endless Ocean, map: world, locator: "11.06.E16"}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Beacon Hills", locator: "127.094"}
+      - {role: outlet, feature: "Endless Ocean", locator: "128.086"}
 %%^End%%
 
 %%^Metadata:names:v1%%

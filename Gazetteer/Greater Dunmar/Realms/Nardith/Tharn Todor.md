@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 ancestry: dwarven
@@ -33,10 +33,11 @@ Home of [[Riswynn]]
 - {name: Tharn Todor, language: unknown, pronunciation: "THARN TOH-dor", status: proposed, notes: "Tolkien Dwarvish, the analogue in [[Languages]], informs this tentative adaptation for a dwarven city: articulate the r sounds and use clear o vowels rather than reducing the final vowel to a schwa. The th as in thin, broad ah, and first-syllable stress in Todor remain proposed choices; no name-specific language, pronunciation, or phonological rule is recorded."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "182.126"}
 %%^End%%
+%% Map review. 182.126. The settlement symbol beside “Tharn Todor” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a broadly modern description of Tharn Todor as Nardith's first city and capital; the article does not yet describe its founding history or later developments.

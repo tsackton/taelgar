@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T11:35:40-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Kedron
@@ -23,10 +23,12 @@ some details about the Great Library Apporia arc impinge on Kedron geography but
 See:  [[GL - Session 62 - DM Notes]]  and [[Great Library Session Notes - Arc 5]]
 %%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, map: world, locator: 13.05.I20}
-  - {role: outlet, feature: Castrella Bay, map: world, locator: 14.06.D01}
+  - map: world
+    endpoints:
+      - {role: source, locator: "156.077"}
+      - {role: outlet, feature: "Castrella Bay", locator: "157.084"}
 %%^End%%
 
 %%^Metadata:names:v1%%

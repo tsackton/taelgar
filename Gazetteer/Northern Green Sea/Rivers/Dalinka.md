@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Dalinka
@@ -22,11 +22,14 @@ A river that flows from the [[Yengorza Mountains]] to the [[Green Sea]]. The Dal
 - {name: Dalinka, language: unknown, pronunciation: DAH-link-ah, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Yengorza Mountains, map: world, locator: }
-  - {role: outlet, feature: Green Sea, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Yengorza Mountains"}
+      - {role: outlet, feature: "Green Sea", locator: "116.233"}
 %%^End%%
+%% Map review. Outlet 116.233. I followed the river past labeled Yamgov to its mouth beside Zakat on the world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography and agricultural use of the valley; no narrower speaking position is required.

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: village
 created: 1699
@@ -21,10 +21,11 @@ Aubrille is a village on the southern shore of [[Lake Rin]], near [[Lynthia]], i
 - {name: Aubrille, role: primary, language: Sembaran, pronunciation: oh-BREE, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "140.156"}
 %%^End%%
+%% Map review. 140.156. I estimated the offset from Rinburg to the symbol for Aubrille on the Rinburg local map, using Lake Rin’s approximate three-mile width for scale. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern village geography after its DR 1699 foundation; the unnamed lord’s youth is not anchored to a dated tenure.

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-09-28T23:44:57-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: settlement
 typeOfAlias: village
 population: 72
@@ -51,9 +51,9 @@ https://www.scottishbanner.com/2025/08/22/summer-in-the-shielings-a-long-lost-wa
 - {name: Haldrenn, language: Addermarian, pronunciation: HAL-dren, meaning: rocky ridge, notes: "Pronunciation and derivation documented in [[Adventure 5 - Fey Incursion]].", status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: 12.11.C24}
+  - {map: world, locator: "144.160"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Cranmère
@@ -28,10 +28,12 @@ The river descends very steeply from the ridge, and it runs unusually cold. The 
 - {"name": "Cranmère", "language": "unknown", "pronunciation": "Krahn-mehr", "status": "documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"role": "source", "feature": "Aveil Ridge", "map": "world", "locator": "12.10.H.17"}
-  - {"role": "outlet", "feature": "Auberonne", "map": "world", "locator": "12.10.H.14"}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Aveil Ridge", locator: "137.154"}
+      - {role: outlet, feature: "Auberonne", locator: "138.154"}
 %%^End%%
 
 %%^povNotes:v1%%

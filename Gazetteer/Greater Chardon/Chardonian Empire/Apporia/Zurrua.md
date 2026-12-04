@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T12:50:50-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Zurrua
@@ -18,10 +18,12 @@ POV: modern
 
 The Zurrua is a minor river in [[Portalia]], west of the [[Old Chardon Canal]]. It is wooded for much of its length, with several lizardfolk settlements. 
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: 14.06.E23}
-  - {role: outlet, feature: , map: world, locator: 14.06.G04}
+  - map: world
+    endpoints:
+      - {role: source, locator: "163.088"}
+      - {role: outlet, locator: "160.089"}
 %%^End%%
 
 %%^Metadata:names:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 name: Zvervinka
@@ -53,10 +53,11 @@ Religion - NOT CANON
 - {"name":"Zvervinka","language":"unknown","pronunciation":"ZVEHR-veen-ka","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: "105.244"}
 %%^End%%
+%% Map review. 105.244. The settlement symbol beside “Zvervinka” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern city geography, trade, and civic practices, corroborated by DR 1749 accounts; no narrower citywide boundary is established.

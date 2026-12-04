@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T06:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 name: Free City of Tollen
@@ -187,10 +187,11 @@ An open question is exactly to what extent Tollen controls its hinterlands. It m
 - {name: Free City of Tollen, role: primary, language: unknown, pronunciation: free SIT-ee uhv TOL-en, status: proposed, notes: "Analogue-informed proposal using the Tollish guidance in [[Languages]]: English with Germanic or Slavic loan words. The city-name component has initial stress, short o before doubled ll, one l sound, and unstressed final en; Free City of uses ordinary English pronunciation. Neither an accepted pronunciation nor the language of the complete name is established."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world, locator: {x: 6891, y: 4810}, symbol: auto, label: true, importance: world}
 %%^End%%
+%% Map review. 121.173. The settlement symbol beside “Tollen” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern city reference with selected ancient history; the complete seventeen-ward layout is established for the DR 1740s, while the dates of some recent urban expansions remain uncertain.

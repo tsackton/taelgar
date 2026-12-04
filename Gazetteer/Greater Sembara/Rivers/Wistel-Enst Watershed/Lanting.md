@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Lanting
@@ -23,10 +23,12 @@ The Lanting is a small tributary of the [[Wistel]], joining the river between [[
 - {"name": "Lanting", "language": "unknown", "pronunciation": "LAN-ting", "status": "proposed", "notes": "Uses the English option of the Sembaran analogue in [[Languages]], with the English-looking -ing ending: initial LAN has short a, t is pronounced, and final ng is one consonant. A French adaptation could nasalize an and shift emphasis to the end. The exact name language and intended reading are unestablished."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {"role": "source", "feature": "Duchy of Wisford", "map": "world", "locator": "12.11.A04"}
-  - {"role": "outlet", "feature": "Wistel", "map": "world", "locator": "12.11.A.14"}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Duchy of Wisford", locator: "136.156"}
+      - {role: outlet, feature: "Wistel", locator: "134.159"}
 %%^End%%
 
 %%^povNotes:v1%%

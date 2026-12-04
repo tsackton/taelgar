@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: town
 name: Caerenad
@@ -26,9 +26,9 @@ The [[Enad]] runs below a low hill crowned by the earl’s residence; in clear n
 - {"name":"Caerenad","language":"unknown","pronunciation":"KAI-re-nad","status":"documented"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

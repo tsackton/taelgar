@@ -2,7 +2,7 @@
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: brook
 name: Cedar Brook
@@ -21,10 +21,12 @@ POV: modern
 
 A small tributary of the [[Silverflood]], flowing north from the [[Chataan Mountains]].
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Chataan Mountains, map: world, locator: 15.08.A06}
-  - {role: outlet, feature: Silverflood, map: world, locator: 14.08.C15 }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Chataan Mountains", locator: "170.110"}
+      - {role: outlet, feature: "Silverflood", locator: "167.112"}
 %%^End%%
 
 %%^Metadata:names:v1%%

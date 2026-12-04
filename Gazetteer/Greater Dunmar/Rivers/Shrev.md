@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Shrev
@@ -23,10 +23,12 @@ For much of the reign of the [[Nayan Dynasty|Nayan Samraats]], the Shrev has ser
 
 %%SECRET[v2:0a102d5f1b9b129da71a8bd1b68c2fe1]%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Yuvanti Mountains, map: world, locator: 17.09.E06}
-  - {role: outlet, feature: Nevos Sea, map: world, locator: 17.08.F12}
+  - map: world
+    endpoints:
+      - {role: source, feature: "Yuvanti Mountains", locator: "198.131"}
+      - {role: outlet, feature: "Nevos Sea", locator: "204.116"}
 %%^End%%
 
 %%^Metadata:names:v1%%

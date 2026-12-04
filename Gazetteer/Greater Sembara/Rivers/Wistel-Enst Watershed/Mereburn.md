@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: brook
 name: Mereburn
@@ -23,10 +23,12 @@ The Mereburn is a brook flowing from the [[Aine Hills]] into the [[Wistel]], one
 - {name: Mereburn, language: Sembaran, pronunciation: MEER-burn, status: documented}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: "Aine Hills", map: world, locator: }
-  - {role: outlet, feature: "Wistel", map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Aine Hills"}
+      - {role: outlet, feature: "Wistel"}
 %%^End%%
 
 %%^povNotes:v1%%

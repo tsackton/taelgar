@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T12:23:59-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Sulmana
@@ -24,9 +24,9 @@ the home of a djinn, [[Mehrangeesa]], but no canonical details invented
 - {"name": "Sulmana", "language": "unknown", "pronunciation": "sul-MAH-nah", "notes": "Cautious spelling-based proposal: sul as in sulk, mah and nah with the vowel of father, and proposed second-syllable stress. No name-specific language, pronunciation, or stronger phonological rule is established.", "status": "proposed"}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: }
+  - {map: world}
 %%^End%%
 
 %%^povNotes:v1%%

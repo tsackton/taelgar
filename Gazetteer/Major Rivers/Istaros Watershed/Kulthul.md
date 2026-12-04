@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata, status/check/ai]
 typeOf: waterway
 typeOfAlias: river
 name: Kulthul
@@ -22,11 +22,14 @@ A meandering river that flows from the southeastern [[Sentinel Range|Sentinels]]
 - {"name": "Kulthul", "language": "Orcish", "pronunciation": "kool-TOOL", "status": "proposed", "notes": "The existing naming comment identifies this form as Orcish. Proposal uses the Turkic analogue for Orcish in [[Languages]]: u approximated as oo, a sounded l, final stress, and th provisionally adapted as t rather than the English dental sound. Exact treatment of th and the in-world phonology require confirmation."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: Sentinel Range, map: world, locator: }
-  - {role: outlet, feature: Istaros, map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source, feature: "Sentinel Range", locator: "164.149"}
+      - {role: outlet, feature: "Istaros", locator: "180.168"}
 %%^End%%
+%% Map review. Source 164.149. I traced the western river that joins the Istaros at Uzgukhar back to its drawn mountain headwater on the Upper Istaros map. Outlet 180.168. I used the western tributary’s confluence with the Istaros beside the Uzgukhar settlement symbol on the Upper Istaros map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography; no narrower temporal reading position is required.

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Enst (South Fork)
@@ -23,10 +23,12 @@ One of the three rivers (the others being the [[Enst (North Fork)|North Fork]] a
 - {name: "Enst (South Fork)", language: "unknown", pronunciation: "ENST south fork", status: "proposed", notes: "ENST is inferred from the documented ENST-bayn pronunciation in [[Enstbain]]; South Fork uses ordinary English. This component evidence does not establish an accepted pronunciation for the complete river name."}
 %%^End%%
 
-%%^Metadata:map:v1%%
+%%^Metadata:map:v2%%
 locations:
-  - {role: source, feature: , map: world, locator: }
-  - {role: outlet, feature: "Enst", map: world, locator: }
+  - map: world
+    endpoints:
+      - {role: source}
+      - {role: outlet, feature: "Enst"}
 %%^End%%
 
 %%^povNotes:v1%%
