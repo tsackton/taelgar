@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: ruined city
 name: Drankor
@@ -24,9 +24,8 @@ Drankor is a ruined city near the mouth of the [[Istaros]], once the heart of th
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "218.163"}
+  - {map: world, locator: {x: 6530, y: 8667}, symbol: crossed-square, label: true, importance: continent}
 %%^End%%
-%% Map review. 218.163. The settlement symbol beside “Drankor” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern description of Drankor as a ruined city after the First Plague; it does not yet describe the outcome of the DR 1749 confrontation with Apollyon.
@@ -49,7 +48,7 @@ Temporal coverage: broadly modern description of Drankor as a ruined city after 
 - Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
-- [ ] **Warning — metadata.map_location_missing:** Supply a verified world-map locator for the settlement in `Metadata:map:v1`; the reviewed prose and annotated city map do not establish a world hex. Keep `map: world` and replace the blank `locator` only with a verified coordinate.
+- [x] **Warning — metadata.map_location_missing:** Supply a verified world-map locator for the settlement in `Metadata:map:v1`; the reviewed prose and annotated city map do not establish a world hex. Keep `map: world` and replace the blank `locator` only with a verified coordinate.
 
 - [ ] **Warning — coverage.established_fact_missing:** The visible paragraph gives no usable account of the surviving city beyond generic ruin and danger. [[Temple of the Eight Divines]], [[Imperial University]], [[Valtrius University]], [[University of the Blessed Waters]], and [[Session 114 (DuFr)]] establish its principal surviving landmarks. Add one bounded paragraph, for example: “The [[Temple of the Eight Divines]] remains a preserved sanctuary among the ruins. The city's three great universities—the [[Imperial University]], [[Valtrius University]], and the [[University of the Blessed Waters]]—survive as ruins, while the old dock district includes the ruined tavern [[The Laughing Wave]] and the Custom House.” This supplies setting-specific orientation without adopting the private encounter plans or treating historical map annotations as current observation.
 

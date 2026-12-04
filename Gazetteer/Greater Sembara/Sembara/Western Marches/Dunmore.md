@@ -1,16 +1,18 @@
 ---
 lintedAt: "2026-10-20T01:11:18-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: fortified town
 name: Dunmore
+pronunciation: "DUN-mor"
 whereabouts: Barony of Ainwick
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Dunmore
+*(DUN-mor)*
 > [!taelgar-header]
 > (fortified town, in Barony of Ainwick)
 
@@ -27,15 +29,18 @@ Featured in the semi-canonical stone titan adventure:  [[Setup]]
 
 in Clee game has a very similar to vibe as Dunfry - army place, mostly important as a town along the wall to service the army. Nothing important made up about it that isn't in backlinks here esp the [[Army of the West]] page
 
+My old DM notes have this, FWIW, but no reason it has to be canon:
+CY 5713: The Battle of Dunmore, during which a massive stone titan of epic proportions is stopped by unlikely heroes, saving the town (1580 DE, 23rd year of the Nayan Dynasty)  
+
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Dunmore", "language": "unknown", "pronunciation": "DUN-mor", "status": "proposed", "notes": "Proposal using the English strand of the Sembaran analogue in [[Languages]]: Dun rhymes with done, more uses its ordinary English vowel, and stress falls initially. The name language and exact in-world phonology are not established."}
+- {"name": "Dunmore", "language": "Sembaran", "pronunciation": "DUN-mor", "status": "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 5908, y: 5390}, symbol: auto, label: true}
+  - {map: world, locator: {x: 5908, y: 5390}, symbol: auto, label: true, importance: realm}
 %%^End%%
 %% Map review. 135.148. The settlement symbol beside “Dunmore” on the labeled Taelgar V3 world map gives this square. %%
 
@@ -56,12 +61,10 @@ Temporal coverage: broadly modern; the article describes the place in its curren
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map entry has an unknown world-map locator. Supply the verified coordinate in `locations: [{map: world, locator: "<verified coordinate>"}]`; no position was inferred from regional prose.
+- [x] **Warning — metadata.map_location_missing:** The required settlement map entry has an unknown world-map locator. Supply the verified coordinate in `locations: [{map: world, locator: "<verified coordinate>"}]`; no position was inferred from regional prose.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the name-block pronunciation `DUN-mor`. Proposal using the English strand of the Sembaran analogue in [[Languages]]: Dun rhymes with done, more uses its ordinary English vowel, and stress falls initially. The name language and exact in-world phonology are not established. Accept the complete form in frontmatter and mark the entry `documented`, or replace it with the intended pronunciation.
+- [x] **Warning — metadata.names_unresolved_status:** Review the name-block pronunciation `DUN-mor`. Proposal using the English strand of the Sembaran analogue in [[Languages]]: Dun rhymes with done, more uses its ordinary English vowel, and stress falls initially. The name language and exact in-world phonology are not established. Accept the complete form in frontmatter and mark the entry `documented`, or replace it with the intended pronunciation.
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** The ordinary comment’s opening comparison, from “Dunmore and Dunfry share a lot of similarity” through “should have similar feel”, repeats the visible article’s garrison-support role and the two anchor towns in [[Western Wall of Sembara]]. Remove only that redundant opening passage; retain the distinct unpublished comparison and the [[Setup]] source pointer in the existing comment. This bounded split preserves the useful remainder without carrying a second statement of the public role.
 
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Player Characters/Dates - Dunmar Campaign Player Background]]
 %%^End%%

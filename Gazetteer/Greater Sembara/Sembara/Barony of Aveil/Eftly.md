@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint, status/check/error, status/check/mike]
 typeOf: settlement
 typeOfAlias: village
 destroyed: 1720-01-07
@@ -14,6 +14,8 @@ POV: 1720s
 # Eftly
 > [!taelgar-header]
 > (village, in Barony of Aveil)
+
+%% @Mike distances are wrong per the Barony of Aveil world map registration %%
 
 A small sheepherding village along the Great South Road between [[Rinburg]] and [[Dallet]], about 20 miles from [[Rinburg]]. It was depopulated during the [[Undead Attacks in Sembara]].
 
@@ -33,9 +35,8 @@ _Distances:_
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "140.155"}
+  - {map: world, locator: {x: 6169, y: 5607}, symbol: auto, label: true}
 %%^End%%
-%% Map review. 140.155. I used the labeled village symbol on the Barony of Aveil map, aligning Cleenseau and Rinburg with their world-map symbols. %%
 
 %%^povNotes:v1%%
 Temporal coverage: the ruined village after the January DR 1720 undead attacks, with its former travel accommodations treated retrospectively; the temple’s later collapse is corroborated by the January 16 background scene.
@@ -57,5 +58,5 @@ Temporal coverage: the ruined village after the January DR 1720 undead attacks, 
 ### Open findings
 
 - [ ] **Warning — metadata.names_unresolved_status:** The persistent primary entry proposes `EFT-lee`. The English analogue for Sembaran in [[Languages]] supports short e, the written ft cluster, and final ly as lee, with first-syllable stress. No explicit pronunciation or stronger name-language rule was found. This is an analogue-informed proposal, not established in-world phonology. Accept or revise it; if accepted, copy the complete pronunciation to frontmatter and set the entry to `status: documented`.
-- [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` block has a blank `locator`. No supported position was found in the reviewed sources. Supply the settlement’s world-map locator in `locations: [{map: world, locator: <verified locator>}]`; do not infer a coordinate from prose distances.
+- [x] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` block has a blank `locator`. No supported position was found in the reviewed sources. Supply the settlement’s world-map locator in `locations: [{map: world, locator: <verified locator>}]`; do not infer a coordinate from prose distances.
 %%^End%%

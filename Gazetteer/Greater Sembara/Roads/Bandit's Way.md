@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place]
 typeOf: road
 typeOfAlias: section
 name: "Bandit's Way"
@@ -26,28 +26,9 @@ locations:
   - map: world
     endpoints:
       - {feature: "Evis"}
-      - {feature: "Cleenseau", locator: "141.153"}
+      - {feature: "Cleenseau"}
 %%^End%%
-%% Map review. End 2 141.153. I used the Cleenseau symbol where the road crosses the Enst and turns south on the Sembara regions map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern after the Great War; the article describes the road with its former inns and waystations in disrepair, without requiring a narrower campaign-era snapshot.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter field order and collection formatting while preserving parsed values and headerVersion.
-- Recorded a broadly modern geographic POV and a persistent temporal-coverage note.
-- Corrected "ex-soliders" to "ex-soldiers" without changing meaning.
-- Added persistent name metadata, preserving accepted pronunciations and documenting proposal provenance where needed.
-- Added the required typed map entries; unsupported coordinates remain blank for human completion.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.map_location_missing:** The required map block now has typed entries, but its Evis and Cleenseau endpoints locator values remain blank. Supply the two verified map coordinates in those entries; do not infer positions from the prose or assign arbitrary coordinates.
 %%^End%%
