@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: fishing village
 population: 311
@@ -74,7 +74,7 @@ heading: false
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "141.154"}
+  - {map: world, locator: {x: 6120, y: 5647}, symbol: auto, label: true, importance: local}
 %%^End%%
 %% Map review. 141.154. I used the village labeled “Asineau” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 

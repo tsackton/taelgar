@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-09-29T18:22:03-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata, status/check/ai]
+tags: [place]
 typeOf: settlement
 typeOfAlias: town
 population: 1189
@@ -74,9 +74,8 @@ heading: false
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6116, y: 5640}, symbol: auto, label: true, importance: realm}
+  - {map: world, locator: {x: 6113, y: 5646}, symbol: auto, label: true, importance: realm}
 %%^End%%
-%% Map review. 141.153. Photoshop hex 12.10 I.14 centers on 142.154. The settlement symbol on the north bank of the Enst on the registered Sembara regions map gives the adopted square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern town geography and institutions, with older bridge history; the article does not track the changing guard leadership during the DR 1720 campaign.

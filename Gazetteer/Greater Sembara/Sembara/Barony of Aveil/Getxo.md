@@ -24,7 +24,7 @@ Getxo is a small lizardfolk settlement on the reedy, marshy southwestern shore o
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6198, y: 5598}, symbol: auto, label: true}
+  - {map: world, locator: {x: 6189, y: 5599}, symbol: auto, label: true}
 %%^End%%
 
 

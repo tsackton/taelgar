@@ -42,9 +42,8 @@ _Distances:_
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "141.154"}
+  - {map: world, locator: {x: 6141, y: 5625}, symbol: auto, label: true}
 %%^End%%
-%% Map review. 141.154. I used the labeled village symbol on the Barony of Aveil map, aligning Cleenseau and Rinburg with their world-map symbols. %%
 
 %%^povNotes:v1%%
 Temporal coverage: an early-1720s pastoral village account under Lady Elodie Blanchard; the visible article does not incorporate the hidden description of the January undead losses.

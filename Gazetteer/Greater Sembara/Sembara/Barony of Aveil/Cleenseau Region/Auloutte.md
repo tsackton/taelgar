@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: fishing village
 population: 102
@@ -41,7 +41,7 @@ heading: false
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "141.153"}
+  - {map: world, locator: {x: 6116, y: 5647}}
 %%^End%%
 %% Map review. 141.153. I used the village labeled “Aulout” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 

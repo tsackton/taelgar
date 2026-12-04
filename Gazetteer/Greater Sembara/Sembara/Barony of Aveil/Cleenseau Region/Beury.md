@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: village
 population: 492
@@ -67,9 +67,8 @@ _Distances:_
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "141.154"}
+  - {map: world, locator: {x: 6126, y: 5644}, symbol: auto, label: true, importance: detail}
 %%^End%%
-%% Map review. 141.154. I used the labeled village symbol on the Barony of Aveil map, aligning Cleenseau and Rinburg with their world-map symbols. %%
 
 %%^povNotes:v1%%
 Temporal coverage: the settlement description and named current residents reflect the Cleenseau campaign era around DR 1720; the older abandonment and festival origin are retrospective history.
