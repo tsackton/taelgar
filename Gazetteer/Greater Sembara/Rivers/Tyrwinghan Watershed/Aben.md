@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 campaignInfo: null
@@ -33,8 +33,10 @@ The Aben runs for about a hundred miles through the Tyrwinghan countryside befor
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Mostreve Hills", locator: "142.170"}
-      - {role: outlet, feature: "Tywynn Bay", locator: "139.174"}
+      - {role: source, feature: "Mostreve Hills", locator: {x: 6774, y: 5669}}
+      - {role: outlet, feature: "Tywynn Bay", locator: {x: 6958, y: 5506}}
+    label: {at: {x: 6862, y: 5593}, angle: -42}
+    importance: realm
 %%^End%%
 
 %%^povNotes:v1%%

@@ -31,7 +31,7 @@ POV: 1749
 A captured soldier in the army of the [[Empress of Chaos]].
 
 %%^Metadata:names:v1%%
-- {"name": "Szoltár", "language": "unknown", "pronunciation": "SOHL-tahr", "status": "documented"}
+- {name: Szoltár, language: Goblin, pronunciation: SOHL-tahr, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

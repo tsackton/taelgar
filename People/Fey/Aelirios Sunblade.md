@@ -6,7 +6,7 @@ species: fey
 gender: male
 died: 1
 name: Aelirios Sunblade
-pronunciation: Ah-ler-ee-os Sun-blade
+pronunciation: Ah-ler-ee-os
 whereabouts: Refuge of the Gossamer Veil
 knownTo: [clee]
 dm_owner: mike
@@ -14,7 +14,7 @@ dm_notes: none
 POV: modern
 ---
 # Aelirios Sunblade
-*(Ah-ler-ee-os Sun-blade)*
+*(Ah-ler-ee-os)*
 > [!taelgar-header]
 > (fey, he/him, lives in Refuge of the Gossamer Veil)
 
@@ -32,7 +32,7 @@ In the [[Cleenseau Campaign]] he is intended to be sort of a mythic forefather t
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Aelirios Sunblade", language: "unknown", pronunciation: "Ah-ler-ee-os Sun-blade", status: "documented"}
+- {name: Aelirios Sunblade, language: Sylvan, pronunciation: Ah-ler-ee-os, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

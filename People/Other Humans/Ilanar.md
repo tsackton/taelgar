@@ -25,7 +25,7 @@ Heard name as a ghost: [[Great Library Session Notes - Arc 5]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Ilanar, language: unknown, pronunciation: ee-lah-NAHR, status: documented}
+- {name: Ilanar, language: Old Northros, pronunciation: ee-lah-NAHR, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
