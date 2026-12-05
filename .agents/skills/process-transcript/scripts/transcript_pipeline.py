@@ -231,33 +231,6 @@ def status(root):
             'pending': pending, 'pendingMaterialIssues': material, 'pendingMaterialGroups': len({i.get('group', i['id']) for i in issues if i['disposition'] == 'pending'}), 'issues': len(issues), 'displaySubstitutions': substitutions, 'artifacts': state['artifacts']}
 
 
-def legacy_candidates(root, units):
-    """Read old excerpts as candidates, never as corrective authority or completion."""
-    order = {u['uid']: i for i, u in enumerate(units)}
-    candidates = []
-    for path in sorted(safe(root, 'cleaned/beat-transcripts').glob('*-transcript.md')):
-        marker = None
-        for line in path.read_text().splitlines():
-            match = re.fullmatch(r'%%\s*(u\d+)(?:-(u\d+))?\s*%%', line.strip())
-            if match:
-                marker = match.groups()
-                continue
-            if marker and line.strip():
-                turn = re.fullmatch(r'(?:\*\*)?([^:]+):(?:\*\*)?\s*(.+)', line.strip())
-                a, b = marker[0], marker[1] or marker[0]
-                if turn and a in order and b in order and order[a] <= order[b]:
-                    source = units[order[a]:order[b]+1]
-                    candidate = {'speaker': turn[1], 'text': turn[2], 'sources': [{'uid': u['uid'], 'start': 0, 'end': len(u['text'])} for u in source]}
-                    try:
-                        validate_turns([candidate], source, [])
-                        fidelity = 'words_and_speakers_match'
-                    except PipelineError:
-                        fidelity = 'requires_reconciliation'
-                    candidates.append({'path': str(path.relative_to(root)), 'fidelity': fidelity, 'turn': candidate})
-                marker = None
-    return candidates
-
-
 def make_work(root, stage, chunk_id=None):
     state, units = load(root)
     expected = expected_inputs(state, units)
@@ -275,8 +248,6 @@ def make_work(root, stage, chunk_id=None):
                'session': state['session'], 'source': source, 'context': selected(units, c, 2),
                'attributions': [a for a in state['attributions'] if a['uid'] in ids],
                'responsePath': f'{WORK}/responses/{stage}-{c["id"]}.json'}
-    if stage in {'clean', 'polish'}:
-        payload['legacyCandidates'] = [x for x in legacy_candidates(root, units) if any(s['uid'] in ids for s in x['turn']['sources'])]
     if stage == 'clean':
         payload['previousReview'] = state['cleanReviews'].get(c['id'])
         payload['existingDecisions'] = {key: value for key, value in state['humanDecisions'].items() if value['issue']['uid'] in ids}

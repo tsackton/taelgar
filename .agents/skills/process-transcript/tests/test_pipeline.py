@@ -189,12 +189,16 @@ class PipelineTests(unittest.TestCase):
     def test_prepared_bundle_end_to_end_and_idempotent_resume(self):
         raw = self.original.read_bytes()
         self.init()
+        excerpt = self.root / 'cleaned/beat-transcripts/old-transcript.md'
+        excerpt.parent.mkdir()
+        excerpt.write_bytes(b'Old excerpt with non-UTF-8 text: \xff')
         result = self.complete()
         self.assertEqual(result['status'], 'complete')
         self.assertTrue(result['outputsCurrent'])
         state = (self.root / core.STATE).read_bytes()
         self.init()
         self.assertEqual(state, (self.root / core.STATE).read_bytes())
+        self.assertEqual(excerpt.read_bytes(), b'Old excerpt with non-UTF-8 text: \xff')
         self.assertEqual(raw, self.original.read_bytes())
         payload = core.read_json(self.root / result['artifacts']['polishedJson'])
         self.assertEqual(payload['turns'][0]['text'], 'Well, well, it got denser.')

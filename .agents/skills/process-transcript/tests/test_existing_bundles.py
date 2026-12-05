@@ -57,7 +57,7 @@ class ExistingBundles(unittest.TestCase):
                 for relative,digest in before.items():
                     if relative not in managed:self.assertEqual(core.sha((root/relative).read_bytes()),digest)
                 with core.lock(root):job=core.read_json(pipeline.make_work(root,'clean')['job'])
-                if case in CASES[1:4]:self.assertTrue(job['legacyCandidates'])
+                self.assertTrue(job['source'])
                 resumed=(root/core.STATE).read_bytes()
                 with core.lock(root):pipeline.initialize(root,args)
                 self.assertEqual(resumed,(root/core.STATE).read_bytes())

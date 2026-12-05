@@ -152,14 +152,6 @@ caches beside the skill. Commands below use `HELPER` for this skill's absolute
    selection. Missing required references stop initialization before any processing
    files are written. Never rebuild a baseline to resolve a structural mismatch.
 
-3. Treat legacy polished excerpts as candidates. Jobs include overlapping excerpts
-   and whether their words/speakers match the current cleaned source. Inspect
-   differences for missed upstream corrections, obsolete content, or over-polish.
-   Resolve supported corrections in the cleaned transcript; preserve ambiguity as
-   an issue. Reuse faithful punctuation/turns where useful. Account for unlinked
-   files and overlapping excerpts without duplicating speech. Do not change recaps,
-   highlight files, or historical excerpts as a side effect.
-
 ## Clean and recover
 
 Request the next job:
@@ -227,7 +219,7 @@ work. Do not stop mid-session to ask about ASR. Complete independent work first.
 ## Polish without rewriting speech
 
 Request `work --stage polish`. The job supplies source units, context, attribution
-overlays, legacy candidates, and **unreviewed** draft turns. Read the entire range
+overlays, and **unreviewed** draft turns. Read the entire range
 and author the polished turns using [the polishing contract](references/contract.md#polish-response).
 
 - Preserve every recoverable word, repetition, hedge, false start, awkward construction,

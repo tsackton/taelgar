@@ -197,8 +197,8 @@ read corrected speakers and their source spans from the polished Markdown.
 }
 ```
 
-The illustrative offsets above are not reusable. Start with `draftTurns` or a
-faithful legacy candidate, inspect it, and author natural turns. Adjacent spans
+The illustrative offsets above are not reusable. Read the source alongside `draftTurns`
+and author natural turns. Adjacent spans
 must cover the chunk completely in original order. Each span's speaker must match
 the source or a recorded attribution overlay. Whitespace/punctuation/capitalization
 may change, but lexical words, contractions, numeric punctuation, meaningful
