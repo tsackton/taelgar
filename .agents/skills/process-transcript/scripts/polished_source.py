@@ -138,8 +138,7 @@ def load_transcript(bundle, *, allow_unknown_dates=False, allow_source_changes=F
         if cleaned:
             sources['transcriptProcessing.artifacts.cleaned'] = fingerprints[cleaned['path']]
         metadata = {k: v for k, v in data.items() if k != 'interactionExtraction'}
-        inputs = {'sessionYamlDigest': digest(metadata), 'sources': sources}
-        bundle.update(inputs=inputs, inputDigest=digest({'sessionYaml': bundle['sessionYaml'], 'inputs': inputs}))
+        bundle['inputs'] = {'sessionYamlDigest': digest(metadata), 'sources': sources}
     return bundle
 
 
@@ -180,8 +179,7 @@ def passage_groups(bundle, first=None, last=None):
     return groups[index[first]:index[last] + 1]
 
 
-def window(bundle, start_uid=None, end_uid=None, view='auto'):
-    require(view in {'auto', 'polished'}, 'Unknown reading view')
+def window(bundle, start_uid=None, end_uid=None):
     selected = passage_groups(bundle, start_uid, end_uid)
     return 'View: polished source\n\n' + ''.join(
         f"[{group['startUid']}–{group['endUid']}]\n" + ''.join(turn['body'] for turn in group['turns'])

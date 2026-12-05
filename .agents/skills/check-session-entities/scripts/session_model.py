@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
-"""Read-only v7 session validation and projection from current scene/entity maps.
-
-No interaction generation, review application, completion, or YAML registration.
-"""
+"""Validate an existing v7 session document against its registered polished transcript."""
 from __future__ import annotations
 
 import argparse
-import copy
 import json
 from pathlib import Path
 import sys
@@ -17,8 +13,6 @@ import entity_map as entities
 import jsonschema
 import polished_source
 from transcript_core import require, safe
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'map-transcript-scenes/scripts'))
 
 SCHEMA = Path(__file__).resolve().parents[1] / 'references/session.schema.json'
 
@@ -114,41 +108,16 @@ def validate(document, vault_root=polished_source.VAULT, require_coverage=False)
             'semanticReview': 'not established by validation', 'publicationReady': False}
 
 
-def project(session_yaml, vault_root=polished_source.VAULT):
-    """Project identity decisions and source structure, without inventing interactions."""
-    bundle = entities.load(session_yaml, vault_root)
-    mapped = entities.read_map(bundle)
-    # Only this projection reads an authored scene map.
-    import scene_map
-    scene_doc = scene_map.read_map(bundle, scene_map.map_path(bundle))
-    doc = {'schemaVersion': 7, 'sessionYaml': bundle['sessionYaml'],
-           'scenes': copy.deepcopy(scene_doc['scenes']), 'sceneReview': copy.deepcopy(scene_doc['review']),
-           'contextBlocks': [dict(index=i, **copy.deepcopy(row)) for i, row in
-                             enumerate(scene_doc['contextBlocks'], 1)],
-           'entities': [{k: copy.deepcopy(row[k]) for k in
-                         ('id', 'kind', 'label', 'importance', 'examinedInMirrorOfPast', 'note', 'review') if k in row}
-                        for row in mapped['entities']]}
-    # Aggregate location review is separate; do not imply acceptance by deduplicating scene links.
-    # Per-entity status is carried, but it cannot establish final output review/currentness.
-    validate(doc, vault_root, require_coverage=True)
-    return doc
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
     check = sub.add_parser('validate')
     check.add_argument('session_json')
     check.add_argument('--require-coverage', action='store_true')
-    projection = sub.add_parser('project')
-    projection.add_argument('--session-yaml', required=True)
     args = parser.parse_args()
     try:
-        if args.command == 'project':
-            result = project(args.session_yaml)
-        else:
-            doc = json.loads(Path(args.session_json).read_text(encoding='utf-8'))
-            result = validate(doc, require_coverage=args.require_coverage)
+        doc = json.loads(Path(args.session_json).read_text(encoding='utf-8'))
+        result = validate(doc, require_coverage=args.require_coverage)
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except (ValueError, OSError, KeyError, TypeError, jsonschema.ValidationError) as exc:
         parser.exit(1, f'error: {exc}\n')

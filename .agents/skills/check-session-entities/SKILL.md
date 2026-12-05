@@ -1,6 +1,6 @@
 ---
 name: check-session-entities
-description: Identify NPCs, divine beings, significant items, and organizations from a YAML-registered polished transcript or prepared narrative, without a scene map. Consult existing same-session and earlier same-campaign entity maps for context without rereading earlier transcripts. Assess session importance, check vault matches and UID evidence, preserve session-era labels, and present confidence and meaningful exclusions, with short explanations for medium/low-confidence decisions. Read durable review JSON, preserve human corrections, and support feedback resolution and skill recalibration. Preserve source files.
+description: Identify NPCs, divine beings, significant items, and organizations from a YAML-registered polished transcript or prepared narrative. Consult existing same-session and earlier same-campaign entity maps for context without rereading earlier transcripts. Assess session importance, check vault matches and UID evidence, preserve session-era labels, and present confidence and meaningful exclusions, with short explanations for medium/low-confidence decisions. Read durable review JSON, preserve human corrections, and support feedback resolution and skill recalibration. Preserve source files.
 ---
 
 # Check Session Entities
@@ -16,16 +16,14 @@ recaps, final `session.json`, or new vault notes.
 Follow repository branch/worktree instructions. Use `_scripts/session_bundles.py` with the
 campaign ID and session number to locate the bundle. Verify that the directory
 exists and open its single `cleaned/*-session.yaml` manifest. Read
-its **complete polished transcript**, in order, using bounded UID windows. No scene
-map is required. Reuse the helper's source reader and YAML-owned
+its **complete polished transcript**, in order, using bounded UID windows. Reuse the helper's source reader and YAML-owned
 PC roles; do not build another source registry or PC list. Preserve material time
-uncertainty in identity matches; full chronology/scene mapping is separate.
+uncertainty in identity matches.
 
 Unknown session dates do not block entity mapping. The shared source reader
 allows null or absent dates for this stage while retaining validation of supplied
 dates, source fingerprints, and UID coverage. Preserve the YAML's uncertainty;
-do not supply invented dates. Scene mapping and reduction retain their existing
-date requirements.
+do not supply invented dates.
 
 For `sourceType: narrative`, read the complete UID source registered by
 `preparedSourcePath` instead of a polished transcript. The helper accepts a
@@ -39,7 +37,7 @@ remaining inventory and review rules apply equally to narrative sources.
 
 A new ordinary run writes only `cleaned/<stem>-entity-map.json`. Revisions with
 existing review JSON also append the agent regeneration to that history. Transcripts, YAML,
-vault notes, drafts, scene maps, and other processing files stay read-only. Render
+vault notes, drafts, and other processing files stay read-only. Render
 review on demand; do not persist a lengthy report by default. A saved review needs
 a user request. Do not commit or push automatically.
 
@@ -47,8 +45,7 @@ Read [the map format](references/format.md) for fields and validation.
 Read [session importance](references/importance.md) for the required tiers and
 calibration cases before assigning them.
 [The review workflow](references/review-workflow.md) covers saved reviewers,
-feedback, and handoffs; [the pipeline contract](references/pipeline-model.md)
-covers v7 projection. Obsidian supports table and one-at-a-time review;
+feedback, and handoffs. Obsidian supports table and one-at-a-time review;
 `scripts/entity_review.py` owns the durable `cleaned/<stem>-entities-review.json`
 feedback and human-change history. Table review supports immediate field saves
 and reversible human exclusions; preserve the sidecar's archived excluded records
@@ -200,12 +197,12 @@ Select these kinds:
   **Mawar Episode 2 calibration:** the lizardfolk settlement south of Hamri was
   initially included as an organization with **medium** confidence because Benat
   served as its liaison. The user excluded it as a settlement; the liaison did
-  not establish a separate group identity. Place references belong to scene mapping.
+  not establish a separate group identity. Use location markers for place references.
 
 Use YAML roles to distinguish this session's PCs from entity referents; transcript
 speakers alone do not qualify. A PC from another session can be a meaningful
 referent without attending this one. Ignore player names in scheduling. Place
-matching belongs to scene mapping; there is no place entity kind.
+matching belongs to [extract-location-markers](../extract-location-markers/SKILL.md).
 
 Group by contextual identity, not matching words. Separate different people with
 the same name and distinct physical items described by one generic item page.
@@ -315,7 +312,7 @@ session's examination recalled in dialogue, mere appearance within another item'
 vision, or use of the Mirror of Soul Trapping does not qualify. Do not flag the
 Mirror of the Past itself just because it was used. Leave the flag absent when
 the event has not been established; do not infer it from an item name or lore.
-Preserve the flag in reviews and downstream projection.
+Preserve the flag in reviews and use it when extracting exchanges about the item.
 
 Record representative `occurrences`: at least one focused passage per distinct
 encounter or substantive discussion. Prefer identity-bearing speech, not entire
@@ -478,5 +475,5 @@ material questions; do not require approval of every clear match.
 Install [requirements](requirements.txt). Helpers require Python 3.9+; tests use
 Python 3.10+. Run
 `python3 -B -m unittest discover -s .agents/skills/check-session-entities/tests -v`.
-The separate `session_model.py` validates/projects v7 candidates read-only;
+The separate `session_model.py validate` checks existing v7 files against the polished transcript;
 its [contract](references/pipeline-model.md#final-sessionjson-v7) defines the limits.

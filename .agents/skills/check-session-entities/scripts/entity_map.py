@@ -125,7 +125,7 @@ def source_bounds(bundle, value, label):
 
 def window(bundle, start_uid, end_uid):
     if 'narrativeUnits' not in bundle:
-        return polished_source.window(bundle, start_uid, end_uid, 'polished')
+        return polished_source.window(bundle, start_uid, end_uid)
     ref = {'kind': 'narrative', 'sourceId': 'preparedSourcePath',
            'startUid': start_uid, 'endUid': end_uid}
     start, end = source_bounds(bundle, ref, 'reading window')

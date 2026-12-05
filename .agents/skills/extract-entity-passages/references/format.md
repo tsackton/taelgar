@@ -58,7 +58,7 @@ and reported/recap/speculative framing in the original text; there is no separat
 
 One exchange can cross geographic scene boundaries. Distinct records may overlap
 when necessary, but store a shared exchange with several stars once. There is no
-scene-map requirement, source-coverage claim, summary, quote collection, separate
+source-coverage claim, summary, quote collection, separate
 focal list, or copied entity metadata in this format. Describe the reading scope
 and unresolved limitations in chat at handoff. An empty or partial collection does
 not establish exhaustive session coverage.

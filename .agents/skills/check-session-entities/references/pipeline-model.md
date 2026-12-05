@@ -1,49 +1,13 @@
-# Session interaction pipeline and v7 model
+# Validating existing v7 session files
 
-This contract describes the implemented stages and the candidate final model.
-Interaction generation, guarded review application, Obsidian integration, and
-publication are not implemented. Helpers validate structure and protect writes;
-they do not decide identities or establish semantic review.
+Use this reference for an existing v7 `session.json`. The validator reads the
+candidate and the polished transcript registered in its session YAML. It checks
+the links between records, quoted text, and UID coverage.
 
-## Implemented stages and ownership
-
-```text
-session YAML + registered polished transcript
-    ├─ scene map: place/time partition + optional AI concerns
-    └─ entity map: identity, selection, session importance, and vault-link decisions
-current scene map + entity map
-    → read-only v7 candidate projection
-    → interaction generation, review, publication [not implemented]
-```
-
-Scene and entity mapping can run in either order. Both read polished speech directly.
-Neither requires beats or generated recaps. YAML owns campaign/session metadata,
-dates, PC roles, and transcript registration; do not create another manifest,
-source registry, or participant list.
-
-Each format has one maintained definition:
-
-| Artifact | Contract | Ownership |
-| --- | --- | --- |
-| `cleaned/<stem>-scene-map.json` | [Scene map v2](../../map-transcript-scenes/references/format.md) | Complete source partition, locations/times, shared map review, optional AI issues. |
-| `cleaned/<stem>-entity-map.json` | [Entity map v4](format.md) | Identity decisions, session importance, representative UID evidence, confidence/review, meaningful exclusions. |
-| Candidate `session.json` | [v7 schema](session.schema.json), detailed below | Projection to stdout; no final generation, registration, or publication. |
-
-Entity decisions bind to transcript/session fingerprints, not vault-note content
-SHAs or scene maps. Vault-note edits do not block processing. Changed transcript
-inputs require explicit human confirmation through the guarded entity helper;
-the acknowledgement updates recorded SHAs and preserves decisions/statuses,
-without implying semantic rechecking. Legacy vault hashes are ignored. See the
-[confirmation contract](review-workflow.md#confirm-changed-transcript-inputs).
-Scene/context indexes are revision-dependent: downstream consumers using them
-must bind to the originating scene-map hash. Scene-map validation remains its
-own guard. Hashes prove neither search completeness nor semantic correctness.
-
-Use the [entity review workflow](review-workflow.md) for saved reviews and manual
-feedback application. Helpers accept caller-authored review statuses and do not
-enforce human-decision preservation, review history, or selective reset. Agents
-must preserve stable IDs and accepted decisions and recheck changed records.
-An automated or human review must be an actual review, not a validation result.
+For current session work, see the [entity map](format.md), the
+[exchange format](../../extract-entity-passages/references/format.md), and the
+[structured extraction workflow](../../extract-session-structure/SKILL.md).
+The session YAML owns campaign metadata, dates, PC roles, and source registration.
 
 ## Source references
 
@@ -74,16 +38,14 @@ inferring visits, presence, events, or dialogue.
 
 [session.schema.json](session.schema.json) is the normative structural definition.
 [session_model.py](../scripts/session_model.py) adds source-aware checks against
-the registered transcript. Version **7** is independent of scene-map v2,
-entity-map v4, and draft v4. V3 entity maps remain readable without assessed
-importance. There is no automatic version migration.
+the registered transcript. The schema version belongs to this file format.
 
 | Root field | Required? | Purpose |
 | --- | --- | --- |
 | `schemaVersion` | Yes | Exactly `7`. |
 | `sessionYaml` | Yes | Vault-relative canonical manifest reference. |
 | `locations` | No | Deduplicated visited vault place paths, independently reviewed. |
-| `scenes` | No | Scene records using the scene-map scene fields/indexes. |
+| `scenes` | No | Indexed ranges of played material with optional dates, locations, and narrative times. |
 | `contextBlocks` | No | Indexed contextual passages retaining recap/lore/chatter framing. |
 | `entities` | No | Entity records defined below. |
 | `interactions` | No | Entity/party interactions with scene/context anchors. |
@@ -98,18 +60,13 @@ only `schemaVersion: 7` and a valid `sessionYaml` passes partial validation.
 
 ### Scene and contextual anchors
 
-Scenes retain the scene-map scene fields, including independent optional
-`timeStart` and `timeEnd` text endpoints beside `dateStart` and `dateEnd`.
-Relative/approximate wording is allowed; unknown endpoints stay absent/null.
-The single `time` field is retired. Map-level `review` projects to final
-`sceneReview`; optional AI `issues` and fingerprints stay in the scene map.
-Issues serve only to surface concerns to a reviewer; their presence does not
-change validation results, confidence, or review status.
-Final context blocks require
-`index`, `kind`, and `source`, with optional `aiSummary` of at most 25 words.
-Kinds are `recap | loreDiscussion | tableChatter`. Scene and context indexes are
-positive, ordered, and unique in **separate namespaces**. Projection assigns
-context indexes in source order.
+Scenes may include independent `timeStart` and `timeEnd` text endpoints beside
+`dateStart` and `dateEnd`. Relative or approximate wording is allowed for the
+times. Unknown endpoints may be absent or null. The single `time` field is retired.
+
+Context blocks require `index`, `kind`, and `source`, with an optional
+`aiSummary` of at most 25 words. Kinds are `recap | loreDiscussion | tableChatter`.
+Scene and context indexes are positive, ordered, and unique in separate namespaces.
 
 Ranges cannot overlap within or across those collections. Complete accounting
 means every UID belongs to one scene or context block; it does not require an
@@ -122,27 +79,22 @@ Required entity fields: `id`, `kind`, `label`. Kinds are
 
 - `note`: verified vault-relative `.md` path or null.
 - `importance`: `star | supporting | cameo`, assessed across this session relative
-  to other non-PC entities. Required in entity-map v4 and preserved by projection;
-  optional here for legacy candidates. Absence means unassessed, never cameo.
+  to other non-PC entities. Optional in v7. Absence means unassessed, never cameo.
 - `examinedInMirrorOfPast`: optional boolean, only valid on items. A positive value
   records that this specific item was examined in the Mirror of the Past during
-  the session. Projection preserves it without inferring importance, creating an
-  interaction, or treating the vision as verified history. Absence means unrecorded.
+  the session. Absence means unrecorded.
 - `aiSummary`: one entity/session overview, at most two sentences.
 - `aiSuggestedFeaturedQuotes`: IDs of that entity's existing quotes.
 - `review`: whole-record confidence and status.
 
-Intermediate `occurrences`, `names`, `candidates`, and `identifiedLater`
-remain map/review evidence. They are not extra final entity fields. Later stage
-interaction authoring must preserve session knowledge, using `knownAs` where
-helpful; projection alone does not generate those interactions.
+The entity map stores `occurrences`, `names`, `candidates`, and `identifiedLater`.
+The v7 entity schema excludes these fields. An interaction can record the
+session-era name in `knownAs`.
 
 Review objects contain `confidence: high | medium | low` and
 `status: unreviewed | automatedReviewed | humanReviewed`. Confidence covers the
-whole decision rather than separate field scores. Automated review is a distinct
-semantic pass; human review requires an actual decision on that record. Projection
-can carry entity review values and scene-map review without establishing overall
-final-output review. The v2 scene map supplies the projected `sceneReview`.
+whole decision. Automated review requires a semantic pass. Human review requires
+a decision on that record.
 
 ### Interactions
 
@@ -201,53 +153,15 @@ can select part of a turn's text, but its locator still respects whole turns/UID
 Speaker/type interpretation and sentence limits require semantic review; the
 mechanical validator does not establish them.
 
-## Validation and projection
+## Run the validator
 
-Install [requirements](../requirements.txt), then run from the vault root:
+Install the [requirements](../requirements.txt) and run from the vault root.
 
 ```bash
-python3 -B .agents/skills/check-session-entities/scripts/session_model.py project --session-yaml PATH
 python3 -B .agents/skills/check-session-entities/scripts/session_model.py validate PATH_TO_SESSION_JSON --require-coverage
 ```
 
-Both commands are **read-only**, printing JSON to stdout. `project` requires
-a v2 scene map and a current entity map, preserves scene indexes, entity identities, and
-assessed session importance,
-adds indexed contextual blocks, and checks full coverage. It does not fabricate
-interactions, summaries, quotes, aggregate visited locations, or aggregate final review.
-Explicit redirection can save a candidate but does not register it in YAML.
-
-Without `--require-coverage`, validation accepts partial candidates and reports
-unaccounted UIDs. With the flag it requires complete scene/context coverage.
-Neither mode certifies accuracy or completion. The returned
-`publicationReady: false` is a validator result, not a stored final-session field.
-
-Entity-map v3 upgrades require whole-session importance assessment for every
-entity before a guarded v4 save; missing ratings are never inferred. V2 upgrades
-also remove the retired entity `reason` field and wrap each exclusion's single
-source in an `occurrences` array. Verify inputs and preserve accepted identity
-decisions; review status must cover the expanded record. Version 1 additionally needs
-source and identity rechecking because it depended on scene maps. Adapting
-v6 final outputs requires reviewing divine classification and contextual ranges,
-preserving compatible IDs/decisions, and validating v7; changing only the version
-number is insufficient. No historical branch or extractor is a runtime dependency.
-
-## Remaining integration
-
-Final generation must consume map decisions rather than rematch everything,
-produce evidence-grounded interactions, and bind the result to input/map revisions.
-Visited-location review is independent of scene links. Safe selective review must
-handle approval, corrections, inclusion/exclusion, candidate matching, merge/split,
-deferred questions, and reruns without discarding accepted work. Approval of every
-clear record is not intended.
-
-Keep fingerprints, review evidence/history, excluded-source annotations, metadata
-concerns, and progress outside final enrichment records. There is no implemented
-processing-companion format or review-history store in these helpers. Entity-map
-exclusions describe omitted candidates; source exclusions would explain why a
-passage yielded no interaction, not form a third coverage bucket.
-
-Only after review/application and completion checks are implemented should final
-outputs be registered in YAML. Current stages never append `interactionExtraction`
-output pointers or change existing note pipelines. Use existing beats/facts/recaps
-only as optional review hints, not source registries or prerequisites.
+The command prints a JSON report. By default it accepts partial candidates and
+reports the number of unaccounted UIDs. With `--require-coverage`, every UID must
+belong to exactly one scene or context block. The report always returns
+`publicationReady: false`. Editorial review is a separate decision.

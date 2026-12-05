@@ -31,8 +31,7 @@ Keep useful source evidence even when the figure's importance remains cameo.
 
 The hierarchy is qualitative. Do not score word counts, count occurrences, reserve
 star slots, require a minimum number of stars, or impose a hard maximum. Compare
-the entire proposed inventory before finalizing. A supporting scene need not be
-an entire geographic scene-map span; scene maps remain optional.
+the entire proposed inventory before finalizing.
 
 ## Dunmari Frontier 99 calibration
 

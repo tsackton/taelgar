@@ -1,6 +1,6 @@
 ---
 name: extract-entity-passages
-description: Build interactions.json from a mapped session's polished transcript. Extract coherent exchanges with original text and marked cuts, per-exchange entity roles and actions, source provenance, and review confidence. Use for selected interaction trials or an explicitly requested session scope; scene maps are optional.
+description: Build interactions.json from a polished transcript and its current entity map. Extract coherent exchanges with original text and marked cuts, per-exchange entity roles and actions, source provenance, and review confidence. Use for selected interaction trials or an explicitly requested session scope.
 ---
 
 # Extract Entity Passages
@@ -62,37 +62,19 @@ trials remain untouched unless their conversion or replacement is requested.
 Sources, YAML, maps, vault notes, and `session.json` remain unchanged. Do not
 commit, publish, or register output in YAML automatically.
 
-## Locate candidate scenes
+## Locate candidate exchanges
 
-Read the contracts for maps actually used:
-`../check-session-entities/references/format.md` and
-`../map-transcript-scenes/references/format.md`. Validate maps with their read-only
-helpers. If the entity map is absent or stale, return to the mapping stage. If an
-optional scene map is absent or stale, use entity occurrences and original-source
-reading; do not replace fingerprints to make a map appear current.
-Reuse accepted identity decisions without rematching them.
+Start with the selected entities’ occurrence ranges in the current
+[entity map](../check-session-entities/references/format.md), or the passage the
+user identified. Read the polished transcript on both sides until the exchange
+makes sense, including unnamed speech, pronouns, and the response. Preserve
+recap and lore framing. Reuse the accepted identities.
 
-1. With known entity-to-scene links supplied by the user or an existing artifact,
-   read those scenes and boundary context first. Verify indexes against the
-   current map revision.
-2. With entity occurrences and a scene map, intersect occurrence ranges with
-   scenes/context blocks and read the containing windows.
-3. With occurrences alone, expand backward and forward to understand the complete
-   encounter or discussion, including unnamed speech and pronouns. Reading that
-   context does not mean retaining it. Searches orient reading but cannot replace
-   it: DM dialogue and unnamed appearances often lack the name.
-
-Current entity-map occurrences are representative identity evidence, not a
-complete scene-membership list. Do not add scene fields to that map. Geographic
-scene membership proves neither attendance nor centrality. Recaps and lore
-discussions remain eligible; preserve their framing.
-
-For mapped scopes, scan outside candidate windows for other names/variants and
-follow newly found discussions. For comprehensive session coverage without known
-complete membership, read the remaining source in order. Otherwise label the
-result in the handoff as selected-scene or occurrence-led extraction, not exhaustive.
-Respect an explicitly limited scene scope, expanding boundaries only as needed to
-finish the exchange. Maps should reduce reading work, not silently truncate conversations.
+Occurrences are representative identity evidence. For an entity-wide request,
+also search for name variants and read other candidate passages in context.
+For comprehensive session coverage, read the remaining transcript in order to
+catch exchanges that omit names. For a selected passage, extend the requested
+range only as needed to finish the exchange. State the scope actually read.
 
 ## Select complete moments where the entity is the focus
 
@@ -112,9 +94,6 @@ apply the [combat rules](#combat-minimal-encounter-records-meaningful-exchanges)
   journey, preparation, or battle. Preserve its question/answer, action/reaction,
   important qualification, and outcome when the source supplies them. Do not
   manufacture closure if the session ends mid-interaction.
-- A complete scene here means an intelligible focal moment, not necessarily
-  one geographic scene-map record. It can occupy part of one or cross several.
-  Do not alter map boundaries to match the extracted passage.
 - Use the shortest passage that preserves the substance and character of the
   interaction. One substantive sentence can suffice; a major negotiation may
   need many turns. Do not pad short moments or compress important exchanges to
@@ -320,8 +299,7 @@ source. The title is the only content summary. There is no `framing`, separate
 `focalEntities`, copied entity metadata, scene anchor, or v7 quote collection.
 
 Bind the document to session YAML, the registered polished-source byte hash, and
-the entity-map path and byte hash. A scene map may assist discovery, but the saved
-artifact has no scene-index dependency. Do not create another participant/source
+the entity-map path and byte hash. Do not create another participant/source
 registry. Explain reading scope and material limitations in the handoff, rather
 than adding undeclared schema fields. Empty interactions are permitted; say when
 the inspected scope yielded no meaningful exchange.

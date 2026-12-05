@@ -19,24 +19,24 @@ def module(name, path):
 
 
 m = module('session_model_v7', BASE / 'check-session-entities/scripts/session_model.py')
-fixture = module('scene_fixture_v7', BASE / 'map-transcript-scenes/tests/test_scene_map.py')
+fixture = module('polished_fixture_v7', BASE / 'process-transcript/tests/polished_fixture.py')
 
 
-class SessionModelTests(unittest.TestCase):
+class SessionModelTests(fixture.PolishedFixture):
     def setUp(self):
-        self.f = fixture.SceneMapTests()
-        self.f.setUp()
-        self.addCleanup(self.f.doCleanups)
-        self.doc = {'schemaVersion': 7, 'sessionYaml': self.f.bundle['sessionYaml'],
-                    'scenes': copy.deepcopy(self.f.proposal['scenes']),
-                    'contextBlocks': [dict(index=i, **copy.deepcopy(row)) for i, row in
-                                      enumerate(self.f.proposal['contextBlocks'], 1)],
+        super().setUp()
+        source = m.polished_source.source
+        self.doc = {'schemaVersion': 7, 'sessionYaml': self.yaml.relative_to(self.vault).as_posix(),
+                    'scenes': [{'index': 1, 'type': 'conversation', 'source': source('u0002', 'u0004')},
+                               {'index': 2, 'type': 'exploration', 'source': source('u0005', 'u0005')}],
+                    'contextBlocks': [{'index': 1, 'kind': 'recap', 'source': source('u0001', 'u0001')},
+                                      {'index': 2, 'kind': 'loreDiscussion', 'source': source('u0006', 'u0006')}],
                     'entities': [{'id': 'e1', 'kind': 'divine', 'label': 'The old king'}],
                     'interactions': [{'id': 'i1', 'entity': 'e1', 'contexts': [2], 'interaction': 'mentioned',
                                       'passages': [{'source': m.polished_source.source('u0006', 'u0006')}]}]}
 
     def check(self, doc=None, complete=True):
-        return m.validate(self.doc if doc is None else doc, self.f.vault, require_coverage=complete)
+        return m.validate(self.doc if doc is None else doc, self.vault, require_coverage=complete)
 
     def test_divine_context_only_mention_has_no_invented_scene(self):
         result = self.check()
@@ -104,7 +104,7 @@ class SessionModelTests(unittest.TestCase):
             self.check()
 
     def test_minimal_valid_candidate_does_not_claim_complete(self):
-        doc = {'schemaVersion': 7, 'sessionYaml': self.f.bundle['sessionYaml']}
+        doc = {'schemaVersion': 7, 'sessionYaml': self.doc['sessionYaml']}
         self.assertEqual(self.check(doc, complete=False)['unaccountedUids'], 6)
         with self.assertRaisesRegex(ValueError, 'coverage incomplete'):
             self.check(doc)
@@ -152,60 +152,13 @@ class SessionModelTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'outside interaction'):
             self.check()
 
-    def test_projection_preserves_divine_ids_and_context_without_writes(self):
-        note = self.f.vault / 'Gods/Eran.md'
-        note.parent.mkdir()
-        note.write_text('# Eran\nThe old king was Eran.\n', encoding='utf-8')
-        b = m.entities.load(self.f.yaml, self.f.vault, notes=['Gods/Eran.md'])
-        m.entities.save(b, {'entities': [{
-            'id': 'e1', 'kind': 'divine', 'label': 'The old king', 'note': 'Gods/Eran.md',
-            'importance': 'cameo',
-            'identifiedLater': True,
-            'confidenceExplanation': 'The name and source passage uniquely identify this divine being.',
-            'occurrences': [{'source': m.polished_source.source('u0006', 'u0006')}],
-            'review': {'confidence': 'high', 'status': 'unreviewed'}}]})
-        # Entities can be completed first; projection separately requires scenes.
-        with self.assertRaises(FileNotFoundError):
-            m.project(self.f.yaml, self.f.vault)
-        self.f.proposal['scenes'][0].update(timeStart='After breakfast', timeEnd='Before noon')
-        fixture.m.save(self.f.bundle, self.f.proposal)
-        before = {p: p.read_bytes() for p in self.f.root.rglob('*') if p.is_file()}
-        doc = m.project(self.f.yaml, self.f.vault)
-        self.assertEqual(doc['entities'][0]['kind'], 'divine')
-        self.assertEqual(doc['entities'][0]['id'], 'e1')
-        self.assertEqual(doc['entities'][0]['label'], 'The old king')
-        self.assertEqual(doc['entities'][0]['note'], 'Gods/Eran.md')
-        self.assertNotIn('identifiedLater', doc['entities'][0])
-        self.assertNotIn('confidenceExplanation', doc['entities'][0])
-        self.assertNotIn('occurrences', doc['entities'][0])
-        self.assertNotIn('interactions', doc)
-        self.assertNotIn('review', doc)
-        self.assertEqual(doc['sceneReview'], self.f.proposal['review'])
-        self.assertEqual(doc['scenes'][0]['timeStart'], 'After breakfast')
-        self.assertEqual(doc['scenes'][0]['timeEnd'], 'Before noon')
-        self.assertNotIn('time', doc['scenes'][0])
-        self.assertEqual(len(doc['contextBlocks']), 2)
-        self.assertEqual(before, {p: p.read_bytes() for p in self.f.root.rglob('*') if p.is_file()})
-        note.write_bytes(b'# Updated Eran information\n')
-        self.assertEqual(m.project(self.f.yaml, self.f.vault), doc)
-        scene_path = self.f.bundle['mapPath']
-        scene_doc = json.loads(scene_path.read_text(encoding='utf-8'))
-        scene_path.write_bytes(fixture.m.encoded(dict(scene_doc, schemaVersion=1)))
-        with self.assertRaisesRegex(ValueError, 'Unsupported scene-map version'):
-            m.project(self.f.yaml, self.f.vault)
-        scene_doc['inputs']['sessionYamlDigest'] = 'stale'
-        scene_path.write_text(json.dumps(scene_doc), encoding='utf-8')
-        with self.assertRaisesRegex(ValueError, 'Map inputs changed'):
-            m.project(self.f.yaml, self.f.vault)
-        self.assertEqual(m.entities.read_map(b)['entities'][0]['id'], 'e1')
-
     def test_cli_json_round_trip_uses_utf8_under_a_non_utf8_locale(self):
         label = 'Gräsh Δ'
         proposal = {'entities': [{'id': 'e1', 'kind': 'npc', 'label': label,
                      'importance': 'supporting',
                      'occurrences': [{'source': m.polished_source.source('u0002', 'u0004')}],
                      'review': {'confidence': 'high', 'status': 'unreviewed'}}]}
-        proposal_path = self.f.root / 'proposal.json'
+        proposal_path = self.root / 'proposal.json'
         proposal_path.write_text(json.dumps(proposal, ensure_ascii=False), encoding='utf-8')
         scripts = BASE / 'check-session-entities/scripts'
         env = dict(os.environ, PYTHONUTF8='0', PYTHONCOERCECLOCALE='0',
@@ -220,15 +173,15 @@ load = entity_map.load
 entity_map.load = lambda session_yaml, notes=(): load(session_yaml, vault, notes)
 entity_map.main()
 '''
-        digest = m.entities.load(self.f.yaml, self.f.vault)['entityInputDigest']
-        result = subprocess.run([sys.executable, '-B', '-c', save_cli, str(scripts), str(self.f.vault),
-            '--session-yaml', str(self.f.yaml), 'save', '--proposal', str(proposal_path),
+        digest = m.entities.load(self.yaml, self.vault)['entityInputDigest']
+        result = subprocess.run([sys.executable, '-B', '-c', save_cli, str(scripts), str(self.vault),
+            '--session-yaml', str(self.yaml), 'save', '--proposal', str(proposal_path),
             '--expect-input-digest', digest], env=env, capture_output=True)
         self.assertEqual(result.returncode, 0, result.stderr.decode('utf-8'))
-        saved = m.entities.read_map(m.entities.load(self.f.yaml, self.f.vault))
+        saved = m.entities.read_map(m.entities.load(self.yaml, self.vault))
         self.assertEqual(saved['entities'][0]['label'], label)
-        candidate = self.f.root / 'candidate.json'
-        candidate.write_text(json.dumps({'schemaVersion': 7, 'sessionYaml': self.f.bundle['sessionYaml'],
+        candidate = self.root / 'candidate.json'
+        candidate.write_text(json.dumps({'schemaVersion': 7, 'sessionYaml': self.doc['sessionYaml'],
                              'entities': [{'id': 'e1', 'kind': 'npc', 'label': label}]},
                              ensure_ascii=False), encoding='utf-8')
         check_cli = '''import sys
@@ -240,7 +193,7 @@ validate = session_model.validate
 session_model.validate = lambda doc, require_coverage=False: validate(doc, vault, require_coverage)
 session_model.main()
 '''
-        result = subprocess.run([sys.executable, '-B', '-c', check_cli, str(scripts), str(self.f.vault),
+        result = subprocess.run([sys.executable, '-B', '-c', check_cli, str(scripts), str(self.vault),
                                  'validate', str(candidate)], env=env, capture_output=True)
         self.assertEqual(result.returncode, 0, result.stderr.decode('utf-8'))
         self.assertEqual(json.loads(result.stdout)['entities'], 1)

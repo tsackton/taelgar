@@ -7,7 +7,7 @@ description: Classify a registered polished RPG transcript into contiguous gamep
 
 Produce **source UID range → activity category** for the entire transcript. This is a small set of activity bins, not scene extraction. Read [the segment format](references/format.md) before authoring. Use an explicitly requested output directory; otherwise write `cleaned/<stem>-segments.json` in the existing session bundle. Preserve previous trials unless their revision is requested. Do not register outputs in session YAML as part of extraction.
 
-Resolve the session's existing YAML and its registered `transcriptProcessing.artifacts.polishedMarkdown`; fingerprint both. Preserve the original source-local UIDs. Session identity + transcript revision + UID identifies a passage. A recap, reduced transcript, or existing scene map cannot replace the polished source.
+Resolve the session's existing YAML and its registered `transcriptProcessing.artifacts.polishedMarkdown`; fingerprint both. Preserve the original source-local UIDs. Session identity + transcript revision + UID identifies a passage. Use the polished source for every segment boundary.
 
 Read the complete transcript sequentially before calling classification complete, rereading any truncated output. Search can help check boundaries but cannot establish complete coverage. If the source is incomplete or part cannot be read, disclose the concrete limitation; do not fill the unread portion with guessed gameplay.
 
