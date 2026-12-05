@@ -7,6 +7,7 @@ from review_fixtures import registered_manifest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import render_review as review
+from session_bundles import session_identity
 
 
 def within(target, **extra):
@@ -33,7 +34,7 @@ class LocationContextTest(unittest.TestCase):
             dict(kind='presence', places=['room'], actors=['party'], markers=['l01'])],
             entities=[], combats=[])
         manifest = registered_manifest(self.root, 'fixture-002', 'fixture-002-session.yaml')
-        self.bundle = dict(manifest=manifest, sessionIdentity=review.session_identity(manifest),
+        self.bundle = dict(manifest=manifest, sessionIdentity=session_identity(manifest),
                            source=self.root / 'transcript.md')
 
     def render(self):
@@ -150,7 +151,7 @@ class IndividualEntityTest(unittest.TestCase):
         temporary = tempfile.TemporaryDirectory()
         self.addCleanup(temporary.cleanup)
         manifest = registered_manifest(Path(temporary.name), 'fixture-002', 'fixture-002-session.yaml')
-        self.bundle = dict(manifest=manifest, sessionIdentity=review.session_identity(manifest),
+        self.bundle = dict(manifest=manifest, sessionIdentity=session_identity(manifest),
                            source=Path('/fixture/transcript.md'))
         self.sources = {'time-markers': {'markers': []}, 'location-markers': {'places': {}, 'markers': []},
                         'entity-map': {'entities': [

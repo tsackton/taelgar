@@ -15,10 +15,9 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript/scripts'))
 import polished_source
 import session_artifacts as artifacts
+import observation_io
 import environment_observations as environment
 import weather_observations as weather
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
-from session_bundles import session_identity
 
 from transcript_core import atomic, current_hash, lock, parse_units, safe, seconds
 
@@ -54,9 +53,7 @@ def file_hash(path):
 
 
 def read_sources(manifest, input_dir, time_path):
-    identity = session_identity(manifest, vault=VAULT)
-    bundle = polished_source.load(manifest, vault_root=VAULT, allow_unknown_dates=True)
-    bundle['sessionIdentity'] = identity
+    bundle = observation_io.open_bundle(manifest, vault_root=VAULT)
     stem = manifest.name.removesuffix('-session.yaml')
     paths = {key: input_dir / f'{stem}-{key}.json' for key in VERSIONS}
     if time_path is not None:
@@ -79,7 +76,7 @@ def read_sources(manifest, input_dir, time_path):
         require(all(binding[k] == v for k, v in expected.items()),
                 f'A dependency refers to a different {key} file or revision')
 
-    expected = weather.provenance(bundle)
+    expected = observation_io.provenance(bundle)
     for key in ('time-markers', 'location-markers', 'combat', 'segments'):
         binding = sources[key]['provenance']
         require(all(binding[k] == v for k, v in expected.items()), f'Stale source for {key}')

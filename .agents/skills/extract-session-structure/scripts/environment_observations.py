@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Save place-specific climate, habitat and human-use evidence from a played session."""
-import json
 from pathlib import Path
 import re
 import sys
@@ -10,7 +9,7 @@ import yaml
 sys.dont_write_bytecode = True
 import observation_io as observations
 from session_artifacts import object_fields, string
-from observation_io import open_bundle, provenance, require
+from observation_io import require
 
 KEY = 'environment-observations'
 VERSION = '0.1-environment-observations'
@@ -53,10 +52,7 @@ def validate(bundle, document):
 
 
 def load_environment(manifest):
-    bundle = open_bundle(manifest)
-    document = json.loads(output_path(bundle['manifest'], bundle['manifest'].parent).read_bytes())
-    validate(bundle, document)
-    return bundle, document
+    return observations.load_observations(manifest, KEY, validate)
 
 
 def uid_range(item):

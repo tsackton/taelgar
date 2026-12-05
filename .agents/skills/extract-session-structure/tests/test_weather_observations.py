@@ -5,6 +5,7 @@ import unittest
 
 from observation_fixture import ObservationFixture
 import weather_observations as weather
+import observation_io
 import weather_ledger as ledger
 
 
@@ -21,14 +22,14 @@ class PlayedWeatherTest(ObservationFixture):
                         evidence=[dict(startUid='u0001', endUid='u0002', quote='you wake to sleet.'),
                                   dict(startUid='u0003', endUid='u0003', quote='Sorry, cold rain.')])
         self.doc = dict(schemaVersion=weather.VERSION, sessionNote='Session One.md',
-                        provenance=weather.provenance(self.bundle), observations=[self.row])
+                        provenance=observation_io.provenance(self.bundle), observations=[self.row])
         self.path = weather.output_path(self.manifest, self.manifest.parent)
 
     def test_windows_paths_use_the_registered_portable_fingerprints(self):
         windows = dict(self.bundle)
         for key in ('manifest', 'source', 'root', 'vault'):
             windows[key] = PureWindowsPath('C:/vault') / self.bundle[key].relative_to(self.vault)
-        self.assertEqual(weather.provenance(windows), self.doc['provenance'])
+        self.assertEqual(observation_io.provenance(windows), self.doc['provenance'])
 
     def save(self, draft, *review_args):
         self.draft_file.write_text(json.dumps(draft))

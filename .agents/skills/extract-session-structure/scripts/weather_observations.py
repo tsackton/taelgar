@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Validate and save played weather from the structured extraction's sequential read."""
-import json
 from pathlib import Path
 import re
 import sys
@@ -10,7 +9,7 @@ import yaml
 sys.dont_write_bytecode = True
 import observation_io as observations
 from session_artifacts import object_fields, string
-from observation_io import open_bundle, provenance, require, safe
+from observation_io import require, safe
 
 KEY = 'weather-observations'
 VERSION = '0.1-weather-observations'
@@ -55,10 +54,7 @@ def validate(bundle, document):
 
 
 def load_weather(manifest):
-    bundle = open_bundle(manifest)
-    document = json.loads(output_path(bundle['manifest'], bundle['manifest'].parent).read_bytes())
-    validate(bundle, document)
-    return bundle, document
+    return observations.load_observations(manifest, KEY, validate)
 
 
 def entry_line(bundle, document, row):

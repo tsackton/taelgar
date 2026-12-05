@@ -11,6 +11,7 @@ from review_fixtures import registered_manifest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import environment_ledger as ledger
 import environment_observations as environment
+import observation_io
 
 
 class EnvironmentLedgerTest(unittest.TestCase):
@@ -39,7 +40,7 @@ class EnvironmentLedgerTest(unittest.TestCase):
         common = dict(place='Valley', basis='observed', evidence=[evidence], review='accepted')
         self.rows = [dict(common, id='e01', kind='human-use', description='The villagers coppice willow.'),
                      dict(common, id='e02', kind='biome', description='A marsh borders the fields.')]
-        self.document = dict(schemaVersion=environment.VERSION, provenance=environment.provenance(self.bundle),
+        self.document = dict(schemaVersion=environment.VERSION, provenance=observation_io.provenance(self.bundle),
                              observations=self.rows)
         self.save()
 
@@ -47,7 +48,7 @@ class EnvironmentLedgerTest(unittest.TestCase):
         environment.output_path(self.manifest, self.manifest.parent).write_text(json.dumps(self.document))
 
     def transfer(self, ids, token=None):
-        with patch.object(environment, 'open_bundle', return_value=self.bundle):
+        with patch.object(observation_io, 'open_bundle', return_value=self.bundle):
             return ledger.transfer(self.manifest, ids, 'Valley', token)
 
     def test_files_to_correct_region_once_with_citation(self):

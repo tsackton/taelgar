@@ -7,6 +7,7 @@ from review_fixtures import registered_manifest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import render_review as review
+from session_bundles import session_identity
 
 
 def segment(ident, category, start, end):
@@ -24,7 +25,7 @@ class RecordingTimeTest(unittest.TestCase):
         # Real registered UID-header format, with test-owned timing/coverage.
         raw = ''.join(f'[{uid} | {timing} | DM] Speech.\n' for uid, timing in rows).encode()
         (self.root / 'timed.md').write_bytes(raw)
-        return dict(manifest=self.manifest, sessionIdentity=review.session_identity(self.manifest),
+        return dict(manifest=self.manifest, sessionIdentity=session_identity(self.manifest),
                     root=self.root, source=self.root / 'polished.md',
                     data=dict(transcriptProcessing=dict(artifacts={artifact: {'path': 'timed.md'}})),
                     fingerprints={'timed.md': hashlib.sha256(raw).hexdigest()},

@@ -16,10 +16,11 @@ from session_bundles import session_identity, session_number
 from transcript_core import atomic, current_hash, lock, require, safe, sha
 
 
-def open_bundle(manifest):
+def open_bundle(manifest, vault_root=None):
     manifest = manifest.resolve()
-    identity = session_identity(manifest, vault=polished_source.VAULT)
-    bundle = polished_source.load(manifest, vault_root=polished_source.VAULT, allow_unknown_dates=True)
+    vault = polished_source.VAULT if vault_root is None else vault_root
+    identity = session_identity(manifest, vault=vault)
+    bundle = polished_source.load(manifest, vault_root=vault, allow_unknown_dates=True)
     bundle['sessionIdentity'] = identity
     return bundle
 
@@ -34,6 +35,14 @@ def provenance(bundle):
 
 def output_path(manifest, directory, key):
     return safe(directory, manifest.name.removesuffix('-session.yaml') + '-' + key + '.json')
+
+
+def load_observations(manifest, key, validate):
+    bundle = open_bundle(manifest)
+    manifest = bundle['manifest']
+    document = json.loads(output_path(manifest, manifest.parent, key).read_bytes())
+    validate(bundle, document)
+    return bundle, document
 
 
 def validate_header(bundle, document, key, version):

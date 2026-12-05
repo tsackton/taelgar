@@ -7,6 +7,7 @@ from review_fixtures import registered_manifest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import render_review as review
+from session_bundles import session_identity
 
 
 def presence(place, markers, actors=None):
@@ -60,7 +61,7 @@ class ReviewRowsTest(unittest.TestCase):
             'combat': {'combats': []},
         }
         self.edit = dict(watches=[], locations=[], entities=[], combats=[], flags=[], dates='Unknown.')
-        self.bundle = {'manifest': manifest, 'sessionIdentity': review.session_identity(manifest, vault=vault),
+        self.bundle = {'manifest': manifest, 'sessionIdentity': session_identity(manifest, vault=vault),
                        'source': Path('/fixture/transcript.md')}
 
     @staticmethod

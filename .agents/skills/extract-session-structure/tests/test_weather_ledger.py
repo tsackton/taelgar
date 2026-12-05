@@ -10,6 +10,7 @@ from review_fixtures import registered_manifest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import weather_ledger as ledger
+import observation_io
 
 
 class WeatherLedgerTest(unittest.TestCase):
@@ -68,9 +69,9 @@ class WeatherLedgerTest(unittest.TestCase):
         row = dict(self.row, date='Arrival day', place='inn', weather='Snow covered the shutters.',
                    evidence=[evidence], forecastDay=dict(path=forecast.relative_to(self.vault).as_posix(),
                        heading='Arrival day', dmConfirmation='The DM confirmed this forecast day was used.'))
-        document = dict(schemaVersion=weather.VERSION, provenance=weather.provenance(bundle), observations=[row])
+        document = dict(schemaVersion=weather.VERSION, provenance=observation_io.provenance(bundle), observations=[row])
         weather.output_path(self.manifest, self.manifest.parent).write_text(json.dumps(document))
-        with patch.object(weather, 'open_bundle', return_value=bundle):
+        with patch.object(observation_io, 'open_bundle', return_value=bundle):
             _, additions, token = ledger.transfer(self.manifest, ['w01'])
             ledger.transfer(self.manifest, ['w01'], token)
         self.assertIn(weather.entry_line(bundle, document, row), additions[0])

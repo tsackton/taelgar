@@ -11,7 +11,7 @@ from review_fixtures import registered_manifest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import render_review as review
-import weather_observations as weather
+import observation_io
 
 
 class ObservationFixture(unittest.TestCase):
@@ -30,7 +30,7 @@ class ObservationFixture(unittest.TestCase):
         self.manifest.with_name('inn.md').write_text(self.transcript)
         self.session = self.vault / 'Session One.md'
         self.session.write_text('---\ncampaign: dufr\nsessionNumber: 1\n---\n# Session One\n')
-        self.bundle = weather.open_bundle(self.manifest)
+        self.bundle = observation_io.open_bundle(self.manifest)
         self.draft_file = self.vault / 'working.json'
 
     def cli(self, module, args):
@@ -52,7 +52,7 @@ class ObservationFixture(unittest.TestCase):
             if key in ('interactions', 'entity-map'):
                 doc['sessionYaml'] = self.bundle['sessionYaml']
             else:
-                doc['provenance'] = weather.provenance(self.bundle)
+                doc['provenance'] = observation_io.provenance(self.bundle)
             if key == 'combat':
                 doc['provenance']['segments'] = dict(bindings['segments'], schemaVersion=review.VERSIONS['segments'])
             elif key == 'interactions':
