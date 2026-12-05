@@ -2,15 +2,18 @@
 lintedAt: "2026-10-20T11:28:01-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/cleanup/metadata, status/check/lint, status/check/metadata]
+tags: [place]
 typeOf: settlement
 typeOfAlias: village
 name: Neshet
 aliases: ["Te'kula village"]
 pronunciation: neh-SHET
-whereabouts: Elderwood
+whereabouts:
+  - {type: home, end: 1722, location: Elderwood}
+  - {type: home, start: 1722, end: 1748-09-30, location: "Aasimti's demiplane"}
+  - {type: home, start: 1748-09-30, location: Elderwood}
 dm_owner: tim
-dm_notes: important
+dm_notes: none
 POV: modern
 ---
 # Neshet
@@ -18,25 +21,49 @@ POV: modern
 > [!taelgar-header]
 > (village, in Elderwood)
 
-%% could add the departure and return to metadata %%
-%% some important history still not copied over %%
+Neshet is the largest village of the [[Te'kula]], in the [[Elderwood]]. Like many Deno'qai villages, it is built around a long meeting hall, facing a clearing, with a well and a coppiced tree that is the center of [[Tanshi Worship|tanshi worship]] in the village; a small wooden altar stands beside the tree. The shrine is unusual for Deno'qai villages in being primarily devoted to the tanshi [[Aasimti]]. 
 
-Neshet is the largest village of the [[Te'kula]], in the [[Elderwood]].
+Houses sit among the surrounding woods.
 
-For many years, it was hidden from [[Mezzar|Grimbaskal]] in a demiplane created by [[Aasimti]] through a [[Jade Piece of Rai's Hand]]. It returned to the [[Material Plane]] in DR 1748, following Grimbaskal’s defeat.
+## History
 
+In (DR:: 1722), Neshet was attacked by the green dragon [[Mezzar|Grimbaskal]], after the Godcaller [[Jordo]] refused to give him the [[Jade Piece of Rai's Hand]] he had recovered from the forest a few years before. To prevent Neshet's destruction, the tanshi [[Aasimti]], aided by [[Rai]]'s magic channeled through the jade, sheltered the village in a demiplane. 
 
+For several decades, the [[Te'kula]] lived in peace in this demiplane. The approach to their territory and villages was protected by secret paths, so only those who knew and were welcomed by [[Aasimti]] could approach. Contact between the [[Te'kula]] and other peoples dwindled, but did not fully cease, during this time. 
 
+After Grimbaskal's defeat, [[Alayah]] gave the jade to [[Kenzo]] at the fallen God tree where Jordo had found it; when Kenzo carried it out of the demiplane, it collapsed, returning Neshet to the [[Material Plane]].
 
-%% DM Notes, unsorted 
-The main town/village of the Te'kula looks superficially like other Deno'qai villages -- a large wooden building/meeting room, in front of a clearing, with the tanshi tree/altar in front. But unlike other villages, there are not signs of many gods here, and the tree/altar is decorated in jade and clearly dedicated to Rai/Aasimti.
- 
-The village, more than other places in the Elderwood, has collected refugees who want to escape the world for various reasons. Time seems not to pass here -- although it does -- the cares of the outside world are far away. Over the past 15 years, the worry about Grimbaskal has faded, and few are scared now of him. But also, some debate about whether reentering the world -- even if Grimbaskal is dead -- is desirable. There is a great deal of peace and quiet now that people fear may be lost, especially given the rumors of the troubles among the other tribes and with Chardon (although some may suspect that Grimbaskal is behind a lot of this).
+- (DR:: 1722): [[Mezzar|Grimbaskal]] attacked Neshet; to protect the village, the tanshi [[Aasimti]], aided by [[Rai]]'s magic, transported the village to a demiplane
+- (DR:: 1748-09-30): Neshet returns to the [[Material Plane]] after the [[Dunmar Fellowship]] defeats [[Mezzar|Grimbaskal]]. 
 
-The main town/village of the Te'kula looks superficially like other Deno'qai villages -- a large wooden building/meeting room, in front of a clearing, with the tanshi tree/altar in front. But unlike other villages, there are not signs of many gods here, and the tree/altar is decorated in jade and clearly dedicated to Rai/Aasimti.
- 
-The village, more than other places in the Elderwood, has collected refugees who want to escape the world for various reasons. Time seems not to pass here -- although it does -- the cares of the outside world are far away. Over the past 15 years, the worry about Grimbaskal has faded, and few are scared now of him. But also, some debate about whether reentering the world -- even if Grimbaskal is dead -- is desirable. There is a great deal of peace and quiet now that people fear may be lost, especially given the rumors of the troubles among the other tribes and with Chardon (although some may suspect that Grimbaskal is behind a lot of this).
- %%
+## Culture
+
+Neshet and the [[Te'kula]] were known as a welcoming community, who gave shelter to those who needed protection, whether or not they were of the tribe. A number of Deno'qai who had fled the [[Forest of Nightmares]] settled among the [[Te'kula]], as did the elf [[Belegor]], who took refuge in Neshet after escaping Grimbaskal in (DR:: 1748). 
+
+Still, while protected in the demiplane, news from the outside was rare. Time passed, but the outside world remained far away, its concerns distant. Fear of Grimbaskal faded. 
+
+Since the return of the Te'kula territory and the village of Neshet to the [[Material Plane]], trade and contact has increased, though many Te'kula remain isolated and reticient. 
+
+%%
+### Life in the demiplane
+
+Neshet drew more refugees seeking escape from the wider world than other Elderwood settlements. Time passed there, though it felt as if it stood still and the outside world's concerns seemed far away.
+
+Fear of Grimbaskal faded over the last fifteen years of isolation. Even if he were killed, some villagers worried that returning would cost them the peace they had found. They had heard rumors of trouble among the tribes and with Chardon, and some suspected Grimbaskal was behind it.
+
+## Trade and travel before the return
+
+Trade with the other tribes had dwindled by the 1740s, though some people outside the Te'kula still knew the hidden routes. The Te'kula had grown more self-sufficient. When people who left their territory failed to return, the Te'kula suspected they were being hunted by Kifan. Grimbaskal had used that name when he posed as a forest spirit and came for the jade.
+
+See [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Grimbaskal - DM Notes|Grimbaskal - DM Notes]] for the pre-return account.
+
+## Lykos
+
+Unused Elderwood hook. Lykos is a Chardonian sorcerer who fled the Cleansed after a ritual; a unicorn helped him escape to the Elderwood, where a Te'kula scout found him and brought him to Neshet. He feared that returning to the Material Plane would let the Cleansed find him. 
+
+See [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Elderwood Arc NPCs|Elderwood Arc NPCs]] for his backstory.
+
+%%
 
 %%^Metadata:names:v1%%
 - {name: Neshet, role: primary, language: "Deno'qai", pronunciation: neh-SHET, status: documented}
@@ -44,36 +71,9 @@ The village, more than other places in the Elderwood, has collected refugees who
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world}
+  - {map: world, locator: "149.123/22"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: the present-day Material Plane setting follows the village's return in DR 1748, with its earlier magical refuge summarized retrospectively.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter and recorded the broadly modern viewpoint with the DR 1748 return as a temporal boundary.
-- Moved the existing documented name block after all article text and comments without changing its entries.
-- Added the required single-location map skeleton; its unknown locator remains blank.
-
-### Validated judgments
-- [[Session 52 (DuFr)]] and [[Te'kula]] support the defining magical refuge and the village's return to the Material Plane in DR 1748. The visible account is sufficient for this village's reference role.
-- Confirmed local-source matches support the positive `dm_notes` attestation; its value is preserved.
-- `status/cleanup/metadata` is supported while the required map position remains unresolved. The tag is preserved.
-
-### Open findings
-
-- [ ] **Warning — metadata.map_location_missing:** Neshet is a settlement and its required `Metadata:map:v1` location has no locator. The note and reviewed sources place it in the [[Elderwood]] but do not establish a single-hex coordinate. Supply the actual world-map locator in `- {map: world, locator: }`; do not infer a coordinate from the regional description.
-- [ ] **Suggestion — editorial.public_material_candidate:** The shared “DM Notes, unsorted” comment contains a developed description of the meeting hall, jade-decorated shrine, and refuge community, repeated twice. These public-safe details would give the visible village a concrete physical and social description, but their presence in a hidden comment does not establish adoption. Consider this bounded historical addition: “During its years of magical isolation, Neshet sheltered refugees seeking to escape the outside world. Its large wooden meeting hall faced a clearing with a jade-decorated shrine dedicated to [[Rai]] and [[Aasimti]].” Keep the pre-return concerns and debate about leaving isolation historical rather than presenting them as current attitudes. If adopting the public description, remove the duplicate copy and retain only distinct editorial guidance in the nonpublic comment. No promotion or reorganization has been applied.
-
-### DM evidence
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Hralgar (Session 62- )/Session 62/Bookkeeping]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Elderwood Arc NPCs]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Grimbaskal - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Campaign Notes/Pieces of Rai]]
 %%^End%%
