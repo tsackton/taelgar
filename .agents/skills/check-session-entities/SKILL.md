@@ -452,15 +452,10 @@ fresh confirmation. Unknown UIDs or broken whole-turn references still require
 evidence repair; confirmation cannot waive structural validation. The Obsidian
 reviewer offers the same explicit **Continue with current transcript** action.
 
-New saves use
-v4 and require importance on every entity. Existing v3 maps remain readable with
-importance explicitly unassessed; never fill missing tiers with a default. To
-upgrade, review the complete session and assign tiers, preserving identity
-decisions, IDs, evidence, and unchanged fields. Whole-record review must cover the
-new assessment; earlier identity approval alone does not establish that. Legacy
-v1 additionally requires source/identity rechecking; v2 also requires removing
-entity `reason` fields and wrapping each exclusion's source in an occurrence array.
-Use the inspected old map hash for any upgrade. Do not silently migrate attestations.
+Entity review requires a v4 map with an explicit importance tier on every entity.
+The helper rejects v3 maps during inspection and saving. For an intentional
+replacement of a v1 or v2 map, follow the [format reference](references/format.md).
+Preserve accepted decisions and their review history.
 
 Verify current confirmed transcript inputs, focused whole-turn evidence, identity grouping, stable
 IDs, duplicates, importance, exclusions, and all medium/low decisions. Present an entity-first

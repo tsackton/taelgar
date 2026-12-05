@@ -46,6 +46,23 @@ class EntityInputTests(unittest.TestCase):
         changed = self.call('entityUpdate', token=result['token'], entity='e001', changes={'importance': 'cameo'})
         self.assertNotIn('vaultNotes', changed['document']['inputs'])
 
+    def test_v3_is_rejected_before_review_confirmation_or_overwrite(self):
+        doc = json.loads(self.path.read_bytes())
+        doc['schemaVersion'] = 3
+        del doc['entities'][0]['importance']
+        raw = api.artifacts.encoded(doc)
+        self.path.write_bytes(raw)
+        self.change_transcript()
+        bundle = self.f.f.load()
+        review = api.store.review_path(bundle)
+        for action in (lambda: api.maps.read_map(bundle),
+                       self.call,
+                       lambda: api.maps.save(bundle, self.f.f.proposal, api.core.sha(raw))):
+            with self.assertRaisesRegex(ValueError, 'Unsupported entity-map version 3'):
+                action()
+            self.assertEqual(self.path.read_bytes(), raw)
+            self.assertFalse(review.exists())
+
     def test_transcript_change_requires_exact_confirmation_and_records_history(self):
         result = self.call()
         result = self.call('entityUpdate', token=result['token'], entity='e001', changes={'status': 'humanReviewed'})

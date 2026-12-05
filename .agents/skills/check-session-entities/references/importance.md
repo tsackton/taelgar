@@ -98,9 +98,7 @@ See the [item extraction rules](../../extract-entity-passages/SKILL.md#items-bri
 
 ## Existing maps and review
 
-V3 maps have no importance assessment. Their existing identity decisions remain
-usable, but missing importance is not `cameo`. An intentional v4 upgrade requires
-assessment of every included entity from the whole session and a guarded save.
+Assess importance from the whole session for every included entity.
 Preserve stable IDs, labels, matches, and evidence unless separately corrected.
 Do not silently transfer human approval of an identity into approval of a new
 importance judgment. Recheck the expanded whole record before its review status

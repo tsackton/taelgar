@@ -252,7 +252,7 @@ runpy.run_path(sys.argv.pop(1), run_name='__main__')
         doc = self.document()
         doc['schemaVersion'] = 1
         doc['inputs']['sceneMapSha256'] = 'old-scene-hash'
-        with self.assertRaisesRegex(ValueError, 'recheck legacy decisions'):
+        with self.assertRaisesRegex(ValueError, 'Unsupported entity-map version 1'):
             e.validate(self.bundle, doc)
 
     def test_v2_requires_explicit_removal_before_guarded_v4_save(self):

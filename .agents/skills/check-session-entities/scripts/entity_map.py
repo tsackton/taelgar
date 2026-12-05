@@ -149,7 +149,15 @@ def validate_occurrences(bundle, value, label):
         last_end = end
 
 
-def source_changes(bundle, document):
+def source_changes(bundle, document, *, allow_legacy_replacement=False):
+    version = document.get('schemaVersion') if isinstance(document, dict) else None
+    if allow_legacy_replacement and type(version) is int and version in (1, 2):
+        # These versions use the separate, hash-guarded replacement workflow.
+        return []
+    if type(version) is int and version == 2:
+        raise core.PipelineError('Entity-map v2 needs explicit removal of entity reasons, exclusion occurrence arrays, session importance assessment, and a guarded version 4 save')
+    require(type(version) is int and version == SCHEMA_VERSION,
+            f'Unsupported entity-map version {version!r}; expected {SCHEMA_VERSION}')
     inputs = document.get('inputs')
     fields(inputs, {'sessionInputs'}, {'vaultNotes'}, 'entity inputs')
     previous = inputs['sessionInputs']
@@ -182,11 +190,6 @@ def acknowledge_sources(bundle, document, state):
 def validate(bundle, document):
     fields(document, {'schemaVersion', 'sessionYaml', 'inputs', 'entities'},
            {'exclusions', 'evidenceNotes'}, 'entity map')
-    if type(document['schemaVersion']) is int and document['schemaVersion'] == 2:
-        raise core.PipelineError('Entity-map v2 needs explicit removal of entity reasons, exclusion occurrence arrays, session importance assessment, and a guarded version 4 save')
-    require(type(document['schemaVersion']) is int and document['schemaVersion'] in (3, SCHEMA_VERSION),
-            'Unsupported entity-map version; recheck legacy decisions and save as version 4')
-    rated = document['schemaVersion'] == SCHEMA_VERSION
     require(document['sessionYaml'] == bundle['sessionYaml'], 'Different session YAML')
     require(not source_changes(bundle, document),
             'Transcript/session inputs changed; obtain human confirmation and run confirm-sources before continuing')
@@ -197,9 +200,9 @@ def validate(bundle, document):
     require(isinstance(rows, list), 'entities must be an array')
     ids, matched, priorities = set(), set(), []
     for row in rows:
-        fields(row, {'id', 'kind', 'label', 'occurrences', 'review'} | ({'importance'} if rated else set()),
-               {'note', 'names', 'candidates', 'identifiedLater', 'confidenceExplanation'} |
-               ({'examinedInMirrorOfPast'} if rated else set()), 'entity')
+        fields(row, {'id', 'kind', 'label', 'importance', 'occurrences', 'review'},
+               {'note', 'names', 'candidates', 'identifiedLater', 'confidenceExplanation', 'examinedInMirrorOfPast'},
+               'entity')
         string(row['id'], 'id')
         require(re.fullmatch(r'[a-z][a-z0-9_-]*', row['id']) and row['id'] not in ids,
                 'Entity IDs must be unique stable lowercase identifiers')
@@ -209,9 +212,8 @@ def validate(bundle, document):
             require(row['kind'] == 'item', 'examinedInMirrorOfPast is only valid for items')
             require(type(row['examinedInMirrorOfPast']) is bool,
                     'examinedInMirrorOfPast must be a boolean')
-        if rated:
-            require(isinstance(row['importance'], str) and row['importance'] in IMPORTANCE,
-                    'Entity importance must be star, supporting, or cameo')
+        require(isinstance(row['importance'], str) and row['importance'] in IMPORTANCE,
+                'Entity importance must be star, supporting, or cameo')
         string(row['label'], 'label')
         text_array(row.get('names', []), 'names')
         text_array(row.get('candidates', []), 'candidates')
@@ -240,8 +242,7 @@ def validate(bundle, document):
         string(row['reason'], 'exclusion reason', limit=40)
         validate_occurrences(bundle, row['occurrences'], 'Exclusion')
     return {'entities': len(rows), 'matched': len(matched), 'reviewPriority': priorities,
-            'importanceCounts': {level: sum(r.get('importance') == level for r in rows) for level in IMPORTANCE},
-            'unassessedImportance': 0 if rated else len(rows),
+            'importanceCounts': {level: sum(r['importance'] == level for r in rows) for level in IMPORTANCE},
             'exclusions': len(excluded), 'semanticReview': 'not established by validation'}
 
 
@@ -265,14 +266,15 @@ def save(bundle, proposal, expected=None):
         require(path not in protected, 'Entity output aliases an input')
         if path.exists():
             require(path.is_file() and path.stat().st_nlink == 1, 'Entity map must be regular, not a hard link')
-            require(expected is not None and core.sha(path.read_bytes()) == expected,
+            raw = path.read_bytes()
+            require(expected is not None and core.sha(raw) == expected,
                     'Existing entity map requires its inspected --expect-sha256')
+            before = json.loads(raw)
+            require(not source_changes(bundle, before, allow_legacy_replacement=True),
+                    'Transcript/session inputs changed; obtain human confirmation and run confirm-sources before saving')
         else:
             require(expected is None, 'Expected entity map is missing')
-        before = json.loads(path.read_bytes()) if path.exists() else {'entities': []}
-        if before.get('schemaVersion') in (3, SCHEMA_VERSION):
-            require(not source_changes(bundle, before),
-                    'Transcript/session inputs changed; obtain human confirmation and run confirm-sources before saving')
+            before = {'entities': []}
         previous = {row['id']: row for row in before.get('entities', [])}
         for row in document['entities']:
             if row['review']['confidence'] in ('medium', 'low') and not row.get('confidenceExplanation'):
@@ -317,14 +319,12 @@ def preview(bundle, document, entity_id=None, kind=None, importance=None):
         rows = [r for r in rows if r['kind'] == kind]
     if importance is not None:
         require(importance in IMPORTANCE, 'Unknown importance filter')
-        rows = [r for r in rows if r.get('importance') == importance]
+        rows = [r for r in rows if r['importance'] == importance]
     cell = artifacts.cell
     out = ['# Session entity check', '',
            f"{result['entities']} entities; {result['matched']} vault matches; "
            f"{len(result['reviewPriority'])} review priorities. Structural validation does not establish semantic review.", '']
     out.extend(['Session importance: ' + ', '.join(f'{result["importanceCounts"][level]} {level}' for level in IMPORTANCE) + '.', ''])
-    if result['unassessedImportance']:
-        out.extend(['Legacy v3 map: session importance has not been assessed. Reassess before importance-guided extraction; no tiers are inferred.', ''])
     if kind is not None:
         out.extend([f'Showing {len(rows)} {kind} entities; counts above describe the full map.', ''])
     if importance is not None:
@@ -341,7 +341,7 @@ def preview(bundle, document, entity_id=None, kind=None, importance=None):
         label = cell(row['label'])
         if row.get('examinedInMirrorOfPast'):
             label += ' — Mirror of the Past: examined'
-        out.append('| ' + ' | '.join([cell(row['id']), label, row['kind'], row.get('importance', 'Not assessed'), match,
+        out.append('| ' + ' | '.join([cell(row['id']), label, row['kind'], row['importance'], match,
                    cell(row['review']['confidence'] + ' / ' + row['review']['status'] + (' — ' + row['confidenceExplanation'] if row.get('confidenceExplanation') else '')),
                    evidence]) + ' |')
     candidates = [row for row in rows if row.get('candidates')]
@@ -396,11 +396,10 @@ def main():
         bundle = load(args.session_yaml, notes=notes)
         if args.command == 'inspect':
             raw = bundle['entityPath'].read_bytes() if bundle['entityPath'].exists() else None
-            existing = json.loads(raw) if raw is not None else {}
+            changes = source_changes(bundle, json.loads(raw), allow_legacy_replacement=True) if raw is not None else []
             result = {'sessionYaml': bundle['sessionYaml'], 'inputDigest': bundle['entityInputDigest'],
                       'notes': bundle['inspectedNotes'], 'output': str(bundle['entityPath']),
-                      'sourceChanges': source_changes(bundle, existing)
-                      if existing.get('schemaVersion') in (3, SCHEMA_VERSION) else [],
+                      'sourceChanges': changes,
                       'mapSha256': core.sha(raw) if raw is not None else None}
         elif args.command == 'confirm-sources':
             require(args.expect_input_digest == bundle['entityInputDigest'], 'Inputs changed since confirmation; inspect and confirm again')

@@ -33,11 +33,12 @@ def context(request, vault):
         store.current(bundle)
     raw = bundle['entityPath'].read_bytes()
     document = json.loads(raw)
+    changes = maps.source_changes(bundle, document)
     notes = maps.note_refs(document) + request.get('notes', request.get('token', {}).get('notes', []))
     bundle['inspectedNotes'] = maps.inspected_notes(bundle, notes)
     bundle.update(campaignConfig=campaigns[campaign], campaignId=campaign, sessionNumber=number)
     # Stale sources must reach the confirmation screen before strict validation.
-    if not maps.source_changes(bundle, document):
+    if not changes:
         maps.validate(bundle, document)
     return bundle, document
 

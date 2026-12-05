@@ -25,8 +25,7 @@ Copy speech and its mappings from the polished transcript.
 
 Require a current, validated v4 entity map with session importance assessed for
 every entity. Read the [importance calibration](../check-session-entities/references/importance.md).
-Readable legacy v3 maps have no importance assessment; complete that mapping
-review before new extraction. If absent or stale, complete the separate
+If the entity map is absent or stale, complete the separate
 `../check-session-entities/SKILL.md` workflow first within the authorized scope;
 do not silently substitute an ad hoc inventory or fabricate source registration.
 Preserve unnamed labels, session-era identities, and ambiguity.

@@ -116,7 +116,7 @@ the exclusion across separate appearances. Previews show every retained range.
 
 - `sessionInputs`: shared YAML/source fingerprints, not metadata values.
 Vault notes remain referenced by `note`, `candidates`, and `evidenceNotes`; their
-content SHAs are not processing inputs. Existing v3/v4 reads tolerate legacy
+content SHAs are not processing inputs. V4 reads tolerate legacy
 `inputs.vaultNotes` but ignore its hashes, and new writes omit that property.
 Changing a vault note does not block processing or reset review status. Vault
 paths and newly selected targets still undergo validation.
@@ -153,13 +153,11 @@ Occurrence ranges guide retrieval for exchange extraction.
 The [review workflow](review-workflow.md) covers durable review JSON and agent handoffs. Guarded saves preserve whole
 human-reviewed records, reject forged new approvals, and preserve removal decisions.
 
-V3 maps remain readable without importance. Preview marks them **Not assessed**;
-validation reports `unassessedImportance` separately from `importanceCounts`.
-They are not ready for importance-guided extraction. New saves always use v4 and
-require an explicit tier on every included entity. Reassess the complete session
-before upgrading; neither defaults nor automatic migration are allowed.
+V4 requires an explicit importance tier on every included entity. Reading or
+overwriting a v3 map returns an unsupported-version error.
 
-Version 2 maps additionally require explicit removal of `entities[*].reason` and
+For a deliberate v1 or v2 replacement, assess the complete session and assign a
+tier to each entity. Version 2 also requires removing `entities[*].reason` and
 wrapping each exclusion's former `source` as `occurrences: [{source: ...}]`.
 Exclusion reasons remain required. Use the inspected old output hash and current
 input digest for a guarded v4 save. Preserve IDs and accepted identity decisions;
