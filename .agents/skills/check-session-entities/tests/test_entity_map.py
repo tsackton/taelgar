@@ -1,8 +1,10 @@
 import yaml
 import copy
 import importlib.util
+import json
 import os
 from pathlib import Path
+import subprocess
 import sys
 import unittest
 from unittest.mock import patch
@@ -61,6 +63,28 @@ class EntityMapTests(unittest.TestCase):
                 parse.assert_called_once_with(original)
                 key = manifest.relative_to(bundle['root']).as_posix()
                 self.assertEqual(bundle['fingerprints'][key], e.core.sha(original))
+
+    def test_save_cli_reads_utf8_proposals_under_a_non_utf8_locale(self):
+        self.proposal['entities'][0]['label'] = 'Gräsh Δ'
+        proposal = self.fixture.root / 'proposal.json'
+        proposal.write_text(json.dumps(self.proposal, ensure_ascii=False), encoding='utf-8')
+        env = dict(os.environ, PYTHONUTF8='0', PYTHONCOERCECLOCALE='0',
+                   LC_ALL='C', PYTHONIOENCODING='utf-8')
+        # Point the real CLI at the fixture vault before it imports its default root.
+        cli = """import runpy, sys
+from pathlib import Path
+sys.path.insert(0, sys.argv.pop(1))
+import polished_source
+polished_source.VAULT = Path(sys.argv.pop(1))
+runpy.run_path(sys.argv.pop(1), run_name='__main__')
+"""
+        result = subprocess.run([
+            sys.executable, '-B', '-c', cli, str(BASE / 'process-transcript/scripts'),
+            str(self.fixture.vault), e.__file__, '--session-yaml', str(self.fixture.yaml),
+            'save', '--proposal', str(proposal), '--expect-input-digest', self.bundle['entityInputDigest'],
+        ], env=env, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr.decode('utf-8'))
+        self.assertEqual(e.read_map(self.bundle)['entities'][0]['label'], 'Gräsh Δ')
 
     def test_works_from_polished_source_without_scene_map(self):
         doc = self.document()

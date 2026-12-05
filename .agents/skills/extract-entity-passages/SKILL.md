@@ -59,7 +59,7 @@ A request to build or save interactions authorizes the scoped derivative at
 stays in chat. Read an existing output completely and inspect its local changes;
 preserve unrelated exchanges, stable IDs, and human edits. Existing Markdown
 trials remain untouched unless their conversion or replacement is requested.
-Sources, YAML, maps, vault notes, and `session.json` remain unchanged. Do not
+Preserve the sources, YAML, maps, and vault notes. Do not
 commit, publish, or register output in YAML automatically.
 
 ## Locate candidate exchanges
@@ -296,7 +296,7 @@ blank lines and original UID/offset comments. Combine a continuous run of omitte
 do not embed newlines inside an entry or rewrap original retained prose. Outer
 source ranges respect whole turns and shared UIDs; offsets still refer to cleaned
 source. The title is the only content summary. There is no `framing`, separate
-`focalEntities`, copied entity metadata, scene anchor, or v7 quote collection.
+`focalEntities`, copied entity metadata, or scene anchor.
 
 Bind the document to session YAML, the registered polished-source byte hash, and
 the entity-map path and byte hash. Do not create another participant/source
@@ -328,10 +328,6 @@ attestation. Preserve human-reviewed records on reruns; if their evidence change
 report the conflict rather than silently replacing them. Changed agent records
 need a fresh review, not a carried-forward attestation.
 
-This artifact replaces the Markdown collection as this skill's authored output;
-it does not enrich v7 `session.json`, migrate maps, or register final output.
-The existing full-draft validator does not validate this partial collection.
-
 ## Verify and hand off
 
 Make a distinct second pass over each selected original range and its neighbors:
@@ -347,8 +343,6 @@ Make a distinct second pass over each selected original range and its neighbors:
    material. Verify descriptions of cuts against the omitted source.
 3. Compare retained text with corresponding original turns in order, including
    speakers/punctuation. Check marked omissions and whole-turn source ranges.
-   The draft reader's `match_inline` can check individual cut-bearing turns when
-   their labels fit its syntax; it is not a collection or semantic validator.
 4. Check identity, local roles/actions, recap/played-event framing, and continuity
    across cuts. Prior map review does not review the new extraction. Check the
    review confidence and conditional reason after this pass.

@@ -13,8 +13,7 @@ absolute prepared paths relocate only by the exact bundle/cleaned/prepared filen
 suffix. The passage extraction skill requires a polished transcript.
 
 Author a proposal with required `entities` (possibly empty), optional `exclusions`
-and `evidenceNotes` (vault-relative consulted note paths). No final `session.json`
-or source edits are made.
+and `evidenceNotes` (vault-relative consulted note paths).
 
 Each entity requires:
 
@@ -148,8 +147,7 @@ unclassified exclusions, which remain available in the full preview. Neither vie
 silently accepts an entity. `humanReviewed` requires actual user review; passing
 validation never sets it. Automated status is an agent attestation, not a guarantee.
 Later identifications display an explicit flag beside the chosen vault match,
-including at high confidence. `identifiedLater` is processing
-metadata retained in the map, not a new final v7 entity field.
+including at high confidence. The map records this flag as `identifiedLater`.
 
 Occurrence ranges guide retrieval for exchange extraction.
 The [review workflow](review-workflow.md) covers durable review JSON and agent handoffs. Guarded saves preserve whole

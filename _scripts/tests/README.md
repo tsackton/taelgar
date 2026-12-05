@@ -22,7 +22,7 @@ PYTHONPATH=.agents/skills/process-transcript/scripts python3 _scripts/tests/run_
 
 This runner discovers the Python, Ruby, and JavaScript tests in the first-party
 code directories and runs them in a temporary tree with the source, test
-fixtures, and the two JSON schemas used by the session and interaction validators.
+fixtures, and the JSON schema used by the interactions validator.
 The relative `PYTHONPATH` lets the transcript tests import their scripts inside
 that copy. Python needs PyYAML, Pillow, and jsonschema. Ruby and Node.js must
 be available. Use `--python`, `--ruby`, or `--node` to select runtimes.

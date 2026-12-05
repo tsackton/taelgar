@@ -9,7 +9,7 @@ Use with a polished transcript or prepared narrative in a registered numbered se
 is referred to, whether it belongs in the inventory, which vault page matches,
 and how important the entity is in this session.
 This stage does not generate interactions, quotes, biographies,
-recaps, final `session.json`, or new vault notes.
+recaps, or new vault notes.
 
 ## Inputs and boundary
 
@@ -475,5 +475,3 @@ material questions; do not require approval of every clear match.
 Install [requirements](requirements.txt). Helpers require Python 3.9+; tests use
 Python 3.10+. Run
 `python3 -B -m unittest discover -s .agents/skills/check-session-entities/tests -v`.
-The separate `session_model.py validate` checks existing v7 files against the polished transcript;
-its [contract](references/pipeline-model.md#final-sessionjson-v7) defines the limits.

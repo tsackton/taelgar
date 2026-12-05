@@ -20,7 +20,6 @@ CODE_ROOTS = (
 )
 SOURCE_SUFFIXES = {".py", ".rb", ".js", ".mjs", ".swift", ".html"}
 SCHEMA_FILES = {
-    Path(".agents/skills/check-session-entities/references/session.schema.json"),
     Path(".agents/skills/extract-entity-passages/references/interactions.schema.json"),
 }
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".pytest_cache", ".venv", "venv"}

@@ -2,8 +2,7 @@
 
 The authored artifact is `cleaned/<stem>-interactions.json` in the existing session
 bundle. [interactions.schema.json](interactions.schema.json) is the structural
-definition. It is independent of the older v7 `session.json` model. No automatic
-conversion, publication, YAML registration, or Obsidian review UI is provided.
+definition.
 
 ## Document and provenance
 
@@ -126,8 +125,6 @@ vault. `--vault-root PATH` supports isolated fixture vaults.
 
 It does not establish verbatim wording, cut appropriateness, semantic classification,
 coverage completeness, stable-ID preservation across revisions, or actual review.
-Those require the skill's source comparison and pre-edit diff. The existing draft
-reader's `match_inline` can check compatible individual cut-bearing turns, but its
-full-draft validator is not a validator for this partial collection. If literal
+Those require the skill's source comparison and pre-edit diff. If literal
 `((...))` in original speech collides with editorial cut syntax, preserve it and
 explain the distinction in chat; do not silently reinterpret or edit the source.

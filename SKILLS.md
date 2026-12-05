@@ -56,7 +56,7 @@ covers the Obsidian entity table/queue, inline review saves, reversible human ex
 explicit human creation of empty staging notes with guarded links,
 durable human-change and feedback JSON, and assisted agent handoffs. The extraction skill writes interactions v1 from the polished transcript
 and entity map, recording exchanges, cuts, and each entity’s role and action.
-A [read-only validator](.agents/skills/check-session-entities/references/pipeline-model.md) can check existing v7 session files.
+The [interactions validator](.agents/skills/extract-entity-passages/scripts/interactions.py) checks each exchange against its source spans and entity map.
 The entity Obsidian review saves edits and feedback directly; agents resolve that
 feedback explicitly through guarded helpers. Interaction review lives on each
 extracted exchange; it does not yet have an Obsidian review interface or history store.
