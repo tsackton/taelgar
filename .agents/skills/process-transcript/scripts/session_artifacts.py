@@ -1,11 +1,39 @@
 """Shared JSON, review fields and input guards for session evidence artifacts."""
 import json
+from pathlib import Path
+
+import yaml
 
 from transcript_core import require, safe, sha
 
 
 CONFIDENCE_RATINGS = {'high', 'medium', 'low'}
 REVIEW_STATUSES = {'unreviewed', 'automatedReviewed', 'humanReviewed'}
+
+
+def read_manifest(session_yaml, vault_root=None):
+    """Read and fingerprint the same manifest bytes used to select a source."""
+    manifest = Path(session_yaml).absolute()
+    require(manifest.name.endswith('-session.yaml') and manifest.parent.name == 'cleaned',
+            'Expected cleaned/<stem>-session.yaml inside a session bundle')
+    root = manifest.parent.parent.resolve()
+    manifest = safe(root, 'cleaned/' + manifest.name)
+    if vault_root is not None:
+        vault = Path(vault_root).resolve()
+        require(manifest.is_relative_to(vault), 'Session YAML must be inside the selected vault')
+        session_relative = manifest.relative_to(vault).as_posix()
+        safe(vault, session_relative)
+    manifest_bytes = manifest.read_bytes()
+    try:
+        data = yaml.safe_load(manifest_bytes)
+    except (yaml.YAMLError, ValueError) as exc:
+        raise ValueError(f'Invalid session YAML: {exc}') from exc
+    require(isinstance(data, dict), 'Session YAML must contain a mapping')
+    bundle = {'root': root, 'manifest': manifest, 'data': data,
+              'fingerprints': {manifest.relative_to(root).as_posix(): sha(manifest_bytes)}}
+    if vault_root is not None:
+        bundle.update(vault=vault, sessionYaml=session_relative)
+    return bundle
 
 
 def encoded(value):

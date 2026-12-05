@@ -13,7 +13,6 @@ from urllib.parse import quote
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript' / 'scripts'))
-import yaml
 import polished_source
 import session_artifacts as artifacts
 import transcript_core as core
@@ -64,10 +63,11 @@ def entity_path(bundle):
 
 
 def load(session_yaml, vault_root=polished_source.VAULT, notes=()):
-    data = yaml.safe_load(Path(session_yaml).read_bytes())
-    bundle = (load_narrative(session_yaml, vault_root)
-              if isinstance(data, dict) and data.get('sourceType') == 'narrative'
-              else polished_source.load(session_yaml, vault_root, allow_unknown_dates=True, allow_source_changes=True))
+    bundle = artifacts.read_manifest(session_yaml, vault_root)
+    if bundle['data'].get('sourceType') == 'narrative':
+        load_narrative(bundle)
+    else:
+        polished_source.load_transcript(bundle, allow_unknown_dates=True, allow_source_changes=True)
     inputs = {'sessionInputs': bundle['inputs']}
     bundle.update(entityInputs=inputs, inspectedNotes=inspected_notes(bundle, notes),
                   entityPath=entity_path(bundle))
@@ -75,20 +75,9 @@ def load(session_yaml, vault_root=polished_source.VAULT, notes=()):
     return bundle
 
 
-def load_narrative(session_yaml, vault_root):
-    """Read the registered prepared narrative, never guess a cleaned replacement."""
-    manifest = Path(session_yaml).absolute()
-    require(manifest.name.endswith('-session.yaml') and manifest.parent.name == 'cleaned',
-            'Expected cleaned/<stem>-session.yaml inside a session bundle')
-    root, vault = manifest.parent.parent.resolve(), Path(vault_root).resolve()
-    manifest = core.safe(root, 'cleaned/' + manifest.name)
-    require(manifest.is_relative_to(vault), 'Session YAML must be inside the selected vault')
-    relative = manifest.relative_to(vault).as_posix()
-    core.safe(vault, relative)
-    raw_yaml = manifest.read_bytes()
-    data = yaml.safe_load(raw_yaml)
-    require(isinstance(data, dict) and data.get('sourceType') == 'narrative',
-            'YAML sourceType must be narrative')
+def load_narrative(bundle):
+    """Load the registered prepared narrative into the inspected session bundle."""
+    root, manifest, data = bundle['root'], bundle['manifest'], bundle['data']
     registered = data.get('preparedSourcePath')
     string(registered, 'preparedSourcePath')
     stem = manifest.name.removesuffix('-session.yaml')
@@ -113,13 +102,11 @@ def load_narrative(session_yaml, vault_root):
         positions[uid], lines[uid] = len(units), line
         units.append((uid, text))
     require(units, 'Narrative source is empty')
+    source_sha = core.sha(raw)
     inputs = {'sessionYamlDigest': artifacts.digest({k: v for k, v in data.items() if k != 'interactionExtraction'}),
-              'sources': {'preparedSourcePath': core.sha(raw)}}
-    return {'root': root, 'vault': vault, 'manifest': manifest, 'data': data,
-            'sessionYaml': relative, 'source': source, 'narrativeUnits': units,
-            'positions': positions, 'lines': lines, 'inputs': inputs,
-            'fingerprints': {manifest.relative_to(root).as_posix(): core.sha(raw_yaml),
-                             source.relative_to(root).as_posix(): core.sha(raw)}}
+              'sources': {'preparedSourcePath': source_sha}}
+    bundle['fingerprints'][source.relative_to(root).as_posix()] = source_sha
+    bundle.update(source=source, narrativeUnits=units, positions=positions, lines=lines, inputs=inputs)
 
 
 def source_bounds(bundle, value, label):

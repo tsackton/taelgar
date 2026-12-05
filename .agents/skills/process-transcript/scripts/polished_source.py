@@ -6,9 +6,7 @@ from pathlib import Path
 import re
 from urllib.parse import quote
 
-import yaml
-
-from session_artifacts import digest, object_fields
+from session_artifacts import digest, object_fields, read_manifest
 from transcript_core import parse_units, require, safe, sha
 
 VAULT = Path(__file__).resolve().parents[4]
@@ -94,22 +92,13 @@ def indexed_text(text):
 
 def load(session_yaml, vault_root=None, *, allow_unknown_dates=False, allow_source_changes=False):
     """Load the registered source and its index. A vault root also binds it to its session identity."""
-    manifest = Path(session_yaml).absolute()
-    require(manifest.name.endswith('-session.yaml') and manifest.parent.name == 'cleaned',
-            'Expected cleaned/<stem>-session.yaml inside a session bundle')
-    root = manifest.parent.parent.resolve()
-    manifest = safe(root, 'cleaned/' + manifest.name)
-    if vault_root is not None:
-        vault = Path(vault_root).resolve()
-        require(manifest.is_relative_to(vault), 'Session YAML must be inside the selected vault')
-        session_relative = manifest.relative_to(vault).as_posix()
-        safe(vault, session_relative)
-    manifest_bytes = manifest.read_bytes()
-    try:
-        data = yaml.safe_load(manifest_bytes)
-    except (yaml.YAMLError, ValueError) as exc:
-        raise ValueError(f'Invalid session YAML: {exc}') from exc
-    require(isinstance(data, dict) and data.get('sourceType') == 'transcript', 'YAML sourceType must be transcript')
+    bundle = read_manifest(session_yaml, vault_root)
+    return load_transcript(bundle, allow_unknown_dates=allow_unknown_dates, allow_source_changes=allow_source_changes)
+
+
+def load_transcript(bundle, *, allow_unknown_dates=False, allow_source_changes=False):
+    root, data = bundle['root'], bundle['data']
+    require(data.get('sourceType') == 'transcript', 'YAML sourceType must be transcript')
     dates = {}
     for field in ('realWorldDate', 'drStart', 'drEnd'):
         if allow_unknown_dates and data.get(field) is None:
@@ -130,9 +119,10 @@ def load(session_yaml, vault_root=None, *, allow_unknown_dates=False, allow_sour
     source_bytes = source.read_bytes()
     source_sha = sha(source_bytes)
     require(allow_source_changes or not artifact.get('sha256') or source_sha == artifact['sha256'], 'Polished transcript differs from its YAML fingerprint')
-    bundle = indexed_text(source_bytes.decode('utf-8'))
+    bundle.update(indexed_text(source_bytes.decode('utf-8')))
     # Strengthen coverage against retained cleaned text when registered. It is never edited.
-    fingerprints = {manifest.relative_to(root).as_posix(): sha(manifest_bytes), artifact['path']: source_sha}
+    fingerprints = bundle['fingerprints']
+    fingerprints[artifact['path']] = source_sha
     cleaned = artifacts.get('cleaned')
     if cleaned:
         path = safe(root, cleaned['path'])
@@ -142,16 +132,14 @@ def load(session_yaml, vault_root=None, *, allow_unknown_dates=False, allow_sour
         units = parse_units(raw.decode('utf-8'))
         require(bundle['coverage'] == [(u['uid'], 0, len(u['text'])) for u in units], 'Polished mapping does not completely cover cleaned UIDs')
         fingerprints[cleaned['path']] = cleaned_sha
-    bundle.update(root=root, manifest=manifest, data=data, source=source,
-                  fingerprints=fingerprints, sourceSha256=source_sha)
-    if vault_root is not None:
+    bundle.update(source=source, sourceSha256=source_sha)
+    if 'sessionYaml' in bundle:
         sources = {SOURCE_ID: source_sha}
         if cleaned:
             sources['transcriptProcessing.artifacts.cleaned'] = fingerprints[cleaned['path']]
         metadata = {k: v for k, v in data.items() if k != 'interactionExtraction'}
         inputs = {'sessionYamlDigest': digest(metadata), 'sources': sources}
-        bundle.update(vault=vault, sessionYaml=session_relative, inputs=inputs,
-                      inputDigest=digest({'sessionYaml': session_relative, 'inputs': inputs}))
+        bundle.update(inputs=inputs, inputDigest=digest({'sessionYaml': bundle['sessionYaml'], 'inputs': inputs}))
     return bundle
 
 

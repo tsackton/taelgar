@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import patch
 
 sys.dont_write_bytecode = True
 BASE = Path(__file__).resolve().parents[2]
@@ -44,6 +45,22 @@ class EntityMapTests(unittest.TestCase):
 
     def document(self):
         return e.build(self.bundle, copy.deepcopy(self.proposal))
+
+    def test_entity_routing_reads_and_parses_the_manifest_once(self):
+        manifest = self.fixture.yaml
+        for source_type in ('transcript', 'narrative'):
+            with self.subTest(source_type=source_type):
+                if source_type == 'narrative':
+                    manifest.write_text('sourceType: narrative\npreparedSourcePath: cleaned/story.md\n')
+                    manifest.with_name('story.md').write_text('[u0001] The party arrives.\n')
+                original = manifest.read_bytes()
+                with patch.object(Path, 'read_bytes', autospec=True, side_effect=Path.read_bytes) as reads, \
+                     patch.object(yaml, 'safe_load', wraps=yaml.safe_load) as parse:
+                    bundle = self.load()
+                self.assertEqual(sum(args[0] == manifest for args, _ in reads.call_args_list), 1)
+                parse.assert_called_once_with(original)
+                key = manifest.relative_to(bundle['root']).as_posix()
+                self.assertEqual(bundle['fingerprints'][key], e.core.sha(original))
 
     def test_works_from_polished_source_without_scene_map(self):
         doc = self.document()
