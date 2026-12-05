@@ -1335,10 +1335,6 @@ def format_dr_range_inline(dr_start: str, dr_end: str) -> str:
     return f"(DR:: {start})"
 
 
-def render_scalar(value: Any) -> str:
-    return "" if value is None else str(value).strip()
-
-
 SLOT_START_RE = re.compile(r"^\s*<!--\s*SLOT:\s*(?P<name>[^>]+?)\s*-->\s*$")
 SLOT_END_RE = re.compile(r"^\s*<!--\s*/SLOT\s*-->\s*$")
 
