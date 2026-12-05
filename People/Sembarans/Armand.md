@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T09:37:56-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/mike, status/check/lint]
+tags: [person, status/check/lint]
 species: human
 ancestry: Sembaran
 born: null
@@ -12,7 +12,7 @@ whereabouts:
   - {type: away, start: 1720-01-14, location: Eftly}
   - {type: away, start: 1720-01-15, end: 1720-01-16, location: Champimont}
 knownTo: [clee]
-dm_owner: none
+dm_owner: mike
 dm_notes: none
 POV: 1720s
 ---
@@ -20,7 +20,7 @@ POV: 1720s
 > [!taelgar-header]
 > (human, Sembaran, he/him, lives in Embry)
 
-%% tagging check/mike for you to decide what dm frontmatter and status tags, if any, are appropriate. all shared notes i can find are copied below. 
+%% 
 character sheet: https://www.dndbeyond.com/characters/121475065
 %%
 

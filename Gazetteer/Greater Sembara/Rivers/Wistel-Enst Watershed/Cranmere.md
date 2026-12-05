@@ -32,8 +32,9 @@ The river descends very steeply from the ridge, and it runs unusually cold. The 
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Aveil Ridge", locator: "137.154"}
-      - {role: outlet, feature: "Auberonne", locator: "138.154"}
+      - {role: source, feature: "Aveil Ridge", locator: {x: 6167, y: 5448}}
+      - {role: outlet, feature: "Auberonne", locator: {x: 6158, y: 5506}}
+    label: {at: {x: 6171, y: 5481}, angle: -33}
 %%^End%%
 
 %%^povNotes:v1%%

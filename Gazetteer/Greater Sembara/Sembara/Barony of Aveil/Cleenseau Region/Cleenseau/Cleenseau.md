@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-09-29T18:22:03-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/errors, status/check/mike]
+tags: [place]
 typeOf: settlement
 typeOfAlias: town
 population: 1189
@@ -69,10 +69,10 @@ heading: false
 %%^End%%
 
 #### Distances and travel times
-* to [[Beury]], 6 miles (a half day on foot, or an hour or less on a good horse)
-* to [[Rinburg]], 60 miles (6 days on foot, or one and a half on a good horse), along the Great South Road
-* to [[Dunfry]], 110 miles, along the South Watch Road (10 days on foot, or three on a good horse)
-* to [[Fellburn]], 160 miles along the Great South Road (two weeks on foot, or five days on a good horse)
+* to [[Beury]], 7.5 miles (a bit more half day on foot, or an hour or a bit more on a good horse)
+* to [[Rinburg]], 75 miles (6 or 7 days on foot, or almost two on a good horse), along the Great South Road
+* to [[Dunfry]], 145 miles, along the South Watch Road (about two weeks days on foot, or four days on a good horse)
+* to [[Fellburn]], 178 miles along the Great South Road (two weeks on foot, or five days on a good horse)
 * to [[Ainwick]], 190 miles through the untracked [[Cleenseau Wood]]
 * to [[Valarin]], 130 miles along the Great South Road (two weeks on foot, or four days on a good horse, or about 10 days for the merchant caravans)
 
@@ -82,7 +82,7 @@ heading: false
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6113, y: 5646}, symbol: auto, label: true, importance: realm}
+  - {map: world, locator: {x: 6114, y: 5648}, symbol: auto, label: true, importance: realm}
 %%^End%%
 
 %%^povNotes:v1%%

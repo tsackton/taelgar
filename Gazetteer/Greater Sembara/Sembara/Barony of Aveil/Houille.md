@@ -28,7 +28,7 @@ A small village along the [[Auberonne]], south of [[Aslain]] and across the rive
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: {x: 6187, y: 5568}, symbol: auto, label: true}
+  - {map: world, locator: {x: 6183, y: 5550}, symbol: auto, label: true}
 %%^End%%
 
 %%^povNotes:v1%%

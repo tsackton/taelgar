@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/errors, status/check/mike]
+tags: [place]
 typeOf: settlement
 typeOfAlias: market town
 population: 971
@@ -17,12 +17,6 @@ POV: 1720s
 > [!taelgar-header]
 > (market town, in Barony of Aveil)
 
-%% @Mike -> distances are wrong per the registered maps, up to you to decide what to do about it.
-Errors in this note:
-- [[Rinburg]] — 27 miles listed, about 39 miles by road.
-- [[Cleenseau]] — 33 miles listed, about 36 miles by road.
-- [[Essenmer]] — 15 miles listed, about 19–20 miles by road.
-%%
 
 > [!image|figure standard]
 > ![[champimont.webp]]
@@ -33,10 +27,10 @@ Champimont is the largest town between [[Cleenseau]] and [[Rinburg]] and is know
 The current lord of the Manor of Champimont is [[Raoul Montagu]].
 
 _Distances:_
-* to [[Rinburg]], 27 miles
-* to [[Cleenseau]], 33 miles
+* to [[Rinburg]], 39 miles
+* to [[Cleenseau]], 36 miles
 * to [[Dallet]], 13 miles
-* to [[Essenmer]], 15 miles
+* to [[Essenmer]], 19 miles
 
 %%^Metadata:names:v1%%
 - {name: Champimont, language: Sembaran, pronunciation: Sham-PEE-mohn, status: documented}
