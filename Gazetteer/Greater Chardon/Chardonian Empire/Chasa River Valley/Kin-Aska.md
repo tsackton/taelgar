@@ -1,33 +1,33 @@
 ---
 lintedAt: "2026-08-23T16:50:31-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/metadata, status/check/lint, status/check/metadata]
+tags: [place, status/check/lint, status/check/ai]
 typeOf: settlement
 typeOfAlias: city
 destroyed: 1555
 name: Kin-Aska
+pronunciation: kin-AHS-kah
 whereabouts: Chasa River Valley
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Kin-Aska
+*(kin-AHS-kah)*
 > [!taelgar-header]
 > (city, in Chasa River Valley)
 
-%% confirm destroyed date with info on the wars in the west after the defeat of Cha'mutte %%
-%% confirm pre-Great-War culture here with West Coast notes%%
 %% clean up header formatting %%
 
-A former city in the [[Chasa]] river valley, destroyed during the [[Blood Years]] in the [[Battle of Kin-Aska]]. The present-day [[Arendum]] is largely built on the ruins of Kin-Aska. 
+A former city in the [[Chasa]] river valley, destroyed during the [[Blood Years]] in the [[Battle of Kin-Aska]]. Before the [[Great War]], Kin-Aska was a city-state in [[Chardon]]'s orbit with a mixed Northros and Drankorian population. The present-day [[Arendum]] is largely built on the ruins of Kin-Aska. 
 
 %%^Metadata:names:v1%%
-- {name: Kin-Aska, role: primary, language: unknown, pronunciation: kin-AHS-kah, status: proposed, notes: Cautious clear-vowel reading; the mixed Northros and Drankorian context does not establish one source language.}
+- {name: Kin-Aska, role: primary, language: Northros, pronunciation: kin-AHS-kah, status: documented, notes: "[[Battle of Kin-Aska]] records the accepted pronunciation and Northros name. The specific Northros language is unspecified."}
 %%^End%%
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world}
+  - {map: world, locator: {x: 4530, y: 5702}}
 %%^End%%
 
 %%^povNotes:v1%%

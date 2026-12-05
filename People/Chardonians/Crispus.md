@@ -1,10 +1,9 @@
 ---
 lintedAt: "2026-08-25T09:29:24-04:00"
 lintVersion: "3.5"
-tags: [person, status/cleanup/metadata]
+tags: [person, status/cleanup/text]
 species: human
 ancestry: Chardonian
-campaignInfo: []
 born: 1697
 gender: male
 title: null
@@ -24,7 +23,7 @@ POV: 1748
 > [!taelgar-header]
 > (human, Chardonian, he/him, b. 1697, lives in Chardon)
 
-%% fix header / campaign info, check secrets and clean up text %%
+%%  check secrets and clean up text %%
 
 A senior Archivist at the [[Great Library]], in charge of external mercenary contracts, with general responsibility for organizing missions to recover lost treasures for the Great Library. 
 
