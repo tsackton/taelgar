@@ -33,6 +33,14 @@ overrides:
 | David Schwartz | Core | Manual | Aurock (member) |
 | David Kong | Core | Manual | Turok (member) |
 
+## Character levels
+
+The party started at level 6 and reached level 7 after the train heist.
+
+%% Sources:
+- Tim’s play-history confirmation, December 5, 2026.
+%%
+
 ## Play history
 
 ```taelgar-session

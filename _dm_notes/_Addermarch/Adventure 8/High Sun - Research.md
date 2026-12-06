@@ -3,9 +3,21 @@ tags: [meta, ai/research]
 ---
 # High Sun
 
-%%^Campaign:none%%
 
 The working Mos Numena calendar places High Sun on **June 30 and July 1** and describes it as a civic festival inherited from Drankor, associated with the Father, and paired with Pyravela across the year. In one Sembaran proposal, young people who had reached the requisite age would come into legal adulthood together at High Sun. The Adventure 8 notes give the holiday one specific use in Roscombe. Visitors might come to town with news of a cursed sword. The local observance and the festival’s formal name are open. [[Mos Numena Feast Days]] · [[2026-06-02 - Calendars and Holidays|June 2 festival discussion]] · [[Adventure 8 Brainstorming]]
+
+## Solenna and the Sembaran observance
+
+Tim chose [[Solenna]] as the working name on December 6. The November 29 discussion put the renewal of public oaths at the center of the feast. A young person coming of age can give their own binding word for the first time. Tim and Mike also discussed restitution before fresh oaths are sworn. Mike suggested that this part of the feast might be particularly Sembaran. [[2026-11-29 - High Sun Oaths and the Origin of the Moon|November 29 discussion]]
+
+The December 6 brainstorm developed the following outline for the two days:
+
+- **From Drankor to Sembara.** Solenna falls on June 30 and July 1, opposite [[Pyravela]] in the ritual year. In Drankor it may have renewed oaths between the empire and its people, and between the people and the gods. In feudal Sembara the obligation is personal. Before a lord can receive oaths in the Father's name, they must answer to the people to whom they promised protection.
+- **June 30, the sworn peace.** Anyone under the lord's protection can safely bring a grievance, including one against the lord. The “purity of the lord” is their fitness to receive oaths once they have answered for their own. A family whose child was killed in a raid may still have a claim on the lord even if the lord did everything possible to defend them. Restitution gives the family a way to acknowledge that their community has stood by them. Grief and a claim against the killer can endure.
+- **The closing prayer.** In the proposed rite, the lord asks the assembled people to pray for them. The community addresses its patron Divine and seeks the Father's blessing through intercession. A community devoted to the Father addresses him directly. A lay temple steward can lead the prayer. A priest, if present, might help interpret an omen. [[The Father]] · [[Mos Numena#Greater Sembaran Tradition|Sembaran worship]] · [[2024-03-18 - Discord Chat with Lilairen - Mos Numena Prayer and Tyrwinghan Religion|Discussion of intercession]]
+- **An outstanding claim.** A family and a lord can give honest accounts of the same events and disagree about what protection was owed. The family might join the prayer while its claim remains open. The lord would acknowledge the dispute and undertake to answer it before someone whose judgment both sides respect. Silencing a claimant and then asking for the Father's blessing risks divine disfavor. If the breach is grave enough that the community cannot offer the prayer in good faith, the lord's reception of oaths might wait.
+- **July 1, renewal and admission.** The lord receives public oaths, and the community welcomes its new adults as people whose own word is binding. The suggestion was that their admission could go ahead even in a year when the lord's standing remained in doubt.
+- **Midsummer’s Fair.** A proposed common term across Greater Sembara for the fair that opens after the rites, sometimes continuing for several days. Fireworks could be a local fair custom. Nefyn's fair and Tarek's recollection of midsummer fireworks fit this interpretation. Their accounts leave the connection to Solenna open.
 
 ## The festival year
 
@@ -50,8 +62,18 @@ The archived player guide places two extra days of Midsummer *between* June and 
 
 The aim was a Latinate name that would sound at home beside *Viatela*, *Quintarum*, and *Pyravela*. The first suggestions were **Valorus, Aurelum, Auctorum,** and **Valorum**. Tim liked the sound of *Valorus* and *Valorum* and considered a four-syllable variant, then raised the resemblance to *valor*. Other suggestions included **Therava** and **Theravara**. The next set tried **Aestrivus, Aestivium, Aurestivus, Aestelivus,** and **Velerivus**. High Sun was still listed as needing a name on August 6. [[2026-07-26 - Holiday Names and Tentative Geography|Naming rationale]] · [[2026-07-31 - Fey Portals Miracle Holidays and Names|July candidates]] · [[2026-08-01 - High Sun Names and Miracle Holidays|August candidates and pronunciations]] · [[2026-08-06 - Staging Names Shadowfolds and Holidays|August 6 discussion]]
 
+### December 6 naming brainstorm
+
+- **Solenna** (*soh-LEN-ah*) was Tim's choice to try while writing the session. The sound suggests both *sun* and *solemnize*. Those associations helped recommend the name. Its in-world etymology remains open.
+- **Statera** (*stah-TEH-rah*) appealed to Tim, who also wrote it as *Stateria* and wanted something easier to say aloud. Latin *statera* means a balance or scales. The brainstorm suggested two possible folk explanations. A calendar keeper might point to the equal halves of the ritual year. A worshipper of the Father might point to the settling of obligations. [Lewis & Short, *statera*](https://logeion.org/statera)
+  - **Satera** (*sah-TEH-ra*) as the closest spoken variant, with *Statera* as a possible older form
+  - **Sateria** (*sah-TEER-ee-ah*) for the longer ending Tim heard in *Stateria*
+  - **Sestara** (*ses-TAH-ra*) to move the *st* sound into the middle
+  - **Tessara** (*TESS-ah-ra*) for its strong first syllable
+- **Votara** (*voh-TAH-rah*) drew on the Roman *vota publica*, or public vows. The appeal was the distance between an imperial inscription such as *VOTA* and a family's name for the feast when a child first gives their word. [University of Messina, *Vota Publica* tokens](https://dicam.unime.it/it/ricerca/ambiti-e-progetti/vota-publica-tokens-late-antique-rome-isiac-and-egyptian-cults-within-0)
+- **Valestia** (*vah-LES-tee-ah*) carried forward the four-syllable *Val-* idea from July. Stress on the second syllable softened the resemblance to *valor* and gave the name a cadence close to *Viatela* and *Pyravela*.
+
 ## A question for Roscombe
 
 **Whose word does the town agree to honor after High Sun?** Pyravela is a time when the rich serve guests at their own tables and anyone can cast a hope for a different future into the fire. A possible summer counterpart would be the day a young person can give their word in public and expect the adults who witness it to be bound by theirs in return. That reading gives the teenager, the witnesses, and the people who govern the town each a stake in the ceremony. It also gives an emperor something specific to appropriate. Whether Roscombe keeps such a rite, and what draws everyone else in for the two days, remain choices for Adventure 8.
 
-%%^End%%

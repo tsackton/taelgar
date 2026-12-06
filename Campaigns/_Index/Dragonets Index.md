@@ -38,6 +38,15 @@ overrides:
 | David Schwartz | Core | Manual | Little Tony (member) |
 | Eric Rosenbaum | Core | Manual | Zeno (member) |
 
+## Character levels
+
+The party started at level 3. In [[Dragonets - Session 02|Session 2]], they reached level 10 after entering the Wanderer through its open eye. As they flew down the shaft and the machinery came to life, the strength they had felt when they embraced the egg returned.
+
+%% Sources:
+- [Dragonet Mechanics](https://docs.google.com/document/d/1Y21b0YCmJGnP7YlRuOMe5YVQH2l-NY79pWZaCzMD9tg)
+- [Session 2 transcript](../../_sessions/dragonets/dragonets-002/cleaned/dragonets-002-transcript.md), u1583
+%%
+
 ## Play history
 
 ```taelgar-session
@@ -54,8 +63,6 @@ overrides:
     note: Tue 20:30 Eastern. Held on the evening of the Feywild finale.
 ```
 
-%%^Campaign:none%%
-
 ### November 2026 register summary
 
 | Register entry | Recorded value | Session | Source | Qualification |
@@ -65,10 +72,6 @@ overrides:
 | Latest play date | 2026-10-05 | 3 | [dragonets-003-session.yaml](../../_sessions/dragonets/dragonets-003/cleaned/dragonets-003-session.yaml) | — |
 | First in-world date | About 50 years after the Godfall | 1 | Manual | Approximate campaign setting in taelgar-2, supplied by Tim. Individual session dates are unknown. |
 | Latest in-world date | About 50 years after the Godfall | 3 | Manual | Approximate campaign setting in taelgar-2, supplied by Tim. Individual session dates are unknown. |
-
-%%^End%%
-
-%%^Campaign:none%%
 
 ### Dragonets · session log
 
@@ -88,13 +91,9 @@ The adventure begins just before the Circular Island’s annual Jubilee, **about
 |---|---|---|---|
 | 2026-08-04 | Tue 20:30 | [Taelgar: Feywild Wrap & Dragonet Session 0](https://www.google.com/calendar/event?eid=Xzc0cWoyZDlvNmwyamdiOWo4b3AzaWI5azg1MjNhYjlwNjUwazJiYTM4ZDJqaWhoZzZvb2s2ZTFtNm8gaDJxaGswMTlvZTNhdmN0a3AwZ2FyZnNsYmdAZw&ctz=America/New_York) | Dragonets session 0, on the evening of the Feywild finale. |
 
-%%^End%%
-
-%%^Campaign:none%%
 
 ## Historical register details
 
 - The campaign code was `dragon`.
 - The listed aliases were `Dragonets Campaign`, `dgnt`.
 
-%%^End%%

@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # 2026-11-29 - High Sun Oaths and the Origin of the Moon
 
 %% Source: Discord channel 1059870250440593520. Tim–Mike Discord DM. %%

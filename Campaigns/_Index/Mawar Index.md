@@ -33,6 +33,14 @@ campaign: mawar
 | Kate Sackton | Core | PC notes | [[Nerissa]] (member, party affiliation) |
 | John Leeker | Core | PC notes | [[Kaleho]] (member, party affiliation) |
 
+## Character levels
+
+All five episodes were played at level 6.
+
+%% Sources:
+- [[Campaign Inventory#Episodic Campaigns]]
+%%
+
 ## Play history
 
 ```taelgar-session

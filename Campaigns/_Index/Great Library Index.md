@@ -51,6 +51,39 @@ overrides:
 | Abigail Raiche | Other | Manual | [[Scordith]] (member, party affiliation) |
 | Nathaniel Sackton | Other | Manual | [[Oskar]] (guest, manual entry)<br>[[Stoneclaw]] (companion, manual entry) |
 
+## Character levels
+
+The early milestones follow [[Adrik]] and [[Samso]]. Some other characters advanced later.
+
+| Level | When the party reached it                                                                                                                    | Session                                                               |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| 1     | Campaign start on the road to Chardon, where Adrik and Samso met and recovered a messenger’s bag from bullywugs.                             | [[Great Library Session Notes - Arc 1#Session 0\|Session 0]]          |
+| 2     | After recovering the Flamekeeper Scroll from the kobold shrine at the Forge of Fire.                                                         | [[Great Library Session Notes - Arc 1#Session 1\|Session 1]]          |
+| 3     | After recovering Airion’s letters and notes from the crypt beneath Pietravola Abbey.                                                         | [[Great Library Session Notes - Arc 1#Session 3\|Session 3]]          |
+| 4     | After disabling the haunted statue in the Deepriver mine and recovering Thunderbrand and Coldguard.                                          | [[Great Library Session Notes - Arc 1#Session 6\|Session 6]]          |
+| 5     | After defeating the cambion beneath the Order of Twilight temple and returning to Voltara.                                                   | [[Great Library Session Notes - Arc 1#Session 13\|Session 13]]        |
+| 6     | After defeating the abominable yeti for Dinia and resting at her cave.                                                                       | [[Great Library Session Notes - Arc 1#Session 23\|Session 23]]        |
+| 7     | After clearing the manticore lair, freeing the shepherds and the prisoners held by the orc patrol, and returning to the centaurs.            | [[Great Library Session Notes - Arc 2#Session 33\|Session 33]]        |
+| 8     | After reaching Zarkandur at the end of the journey from Raha.                                                                                | [[Great Library Session Notes - Arc 3#Session 42\|Session 42]]        |
+| 9     | After defeating Morgana Stoneclaw in the ice caves beneath Vangebekkr and ending the winter curse.                                           | [[Great Library Session Notes - Arc 3#Session 50\|Session 50]]        |
+| 10    | After killing Nymthrax and claiming his hoard in the Blackwater Fens.                                                                        | [[Great Library Session Notes - Arc 4#Session 55\|Session 55]]        |
+| 11    | After defeating the beholder Vilaxes beneath Goldpeak Mines.                                                                                 | [[Great Library Session Notes - Arc 4#Session 59\|Session 59]]        |
+| 12    | After defeating the aboleth Ithu’rax in its flooded lair and freeing Dinia from its control.                                                 | [[Great Library Session Notes - Arc 4#Session 61\|Session 61]]        |
+| 13    | After defeating Yeshara’s guards at the Cleaver-Stone, locking the portal to Cairn Dor, and shutting down the soul compass.                  | [[Great Library Session Notes - Arc 5#Session 62\|Session 62]]        |
+| 14    | After waking the dreamers, defeating Yeshara, and escorting Samso’s rescued kin home to Urkabi.                                              | [[Great Library Session Notes - Arc 5#Session 63\|Session 63]]        |
+| 15    | After opening Airion’s vault, escaping Zadkai aboard Silverstorm, and delivering Airion’s astrolabe and notes to Orumei on the Plane of Air. | End of [[Great Library Session Notes - Arc 6#Session 68\|Session 68]] |
+|       |                                                                                                                                              |                                                                       |
+
+%% Sources:
+- Tim’s play-history confirmation, December 5, 2026.
+- [[Level Up Tracking]]
+- [[Great Library Session Tracking]]
+- [Dunmari Frontier Session 49 transcript](../../_sessions/dunmar-frontier/dunmari-frontier-049/cleaned/dunmari-frontier-049-transcript.md), u1216–u1220
+- [[Session 62 - Combat Encounters]]
+- [[DM Notes - Cairn Dor Combats]]
+- [[Level Planning]]
+%%
+
 ## Play history
 
 ```taelgar-session

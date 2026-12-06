@@ -31,6 +31,15 @@ campaign: lablost
 | Phil Grayson | Core | PC notes | [[Acescale]] (member, party affiliation) |
 | Sara Smith | Core | PC notes | [[Loria Underbough]] (member, party affiliation) |
 
+## Character levels
+
+The party started at level 2. In [[Labyrinths of the Lost - Session 1|Session 1]], they reached level 3 during a short rest in the smithy after breaking out of their cell at Perdoli Manor, defeating the three goblin jailers, and recovering some of their gear.
+
+%% Sources:
+- [[Labyrinths - Player Background#Online Setup]]
+- [Session 1 transcript](../../_sessions/lablost/labyrinths-of-the-lost-001/cleaned/labyrinths-of-the-lost-001-transcript.md), u0900–u0911
+%%
+
 ## Play history
 
 ```taelgar-session

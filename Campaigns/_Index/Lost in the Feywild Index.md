@@ -30,6 +30,15 @@ campaign: feywild
 | David Kong | Core | PC notes | [[Kaito Min]] (member, party affiliation) |
 | Mike Sackton | Core | PC notes | [[Edric]] (member, party affiliation)<br>[[Mossfoot]] (companion, party affiliation) |
 
+## Character levels
+
+The party was level 3 throughout.
+
+%% Sources:
+- [[Campaign Inventory#One Shots]]
+- [Session 4 transcript](../../_sessions/feywild/lost-in-the-feywild-004/cleaned/lost-in-the-feywild-004-transcript.md), u0873–u0874
+%%
+
 ## Play history
 
 ```taelgar-session

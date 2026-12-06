@@ -32,6 +32,14 @@ campaign: chasm
 | David Kong | Core | PC notes | [[Ekko]] (member, party affiliation) |
 | David Schwartz | Core | PC notes | [[Justas Rhostrin]] (member, party affiliation) |
 
+## Character levels
+
+The party was level 6 throughout.
+
+%% Sources:
+- [[Campaign Inventory#One Shots]]
+%%
+
 ## Play history
 
 ```taelgar-session

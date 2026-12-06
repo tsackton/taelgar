@@ -2,7 +2,7 @@
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [background, religion/mosnumena, status/check/mike]
+tags: [background, religion/mosnumena, status/check/mike, status/check/ai]
 name: Mos Numena Feast Days
 dm_owner: joint
 dm_notes: none
@@ -54,7 +54,7 @@ Working table of holidays in Asineau (as a placeholder/stand in for Sembara)
 | Mar 28       | Greenwake                       | Kestavan                                                     | Mother      |
 | Apr 23       | Feast of Astrela                | Drankorian  (core)                                           | Sibyl       |
 | May 18       | Placeholder Miracle             | Enst Valley                                                  | TBD         |
-| Jun 30-Jul 1 | High Sun                        | Drankorian (core)                                            | Father      |
+| Jun 30-Jul 1 | [[Solenna]]                     | Drankorian (core)                                            | Father      |
 | Jul 18       | River Fair                      | Cleenseau Regional                                           | None        |
 | Aug 21       | Miracle of the Radiant Victory  | Sembaran                                                     | Father      |
 | Sep 11       | Miracle of the Guided Wanderers | Asineau                                                      | Wyrdling    |

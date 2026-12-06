@@ -48,6 +48,14 @@ overrides:
 
 The three played episodes are documented in [[Oskar in Tharn Todor]].
 
+## Character levels
+
+All three episodes were played at level 5.
+
+%% Sources:
+- [[Campaign Inventory#Episodic Campaigns]]
+%%
+
 ## Play history
 
 ```taelgar-session

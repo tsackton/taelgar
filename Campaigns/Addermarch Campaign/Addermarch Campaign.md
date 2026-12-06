@@ -58,7 +58,7 @@ The story of the return of the fey heart stolen from the [[Thornweald]] is told 
 
 Level 1->2: after Session 2
 Level 2->3: after Session 3
-Level 3->4: after Session 9 or 10 
+Level 3->4: after Session 10 
 Level 4->5: after Session 15
 Level 5->6: after Session 23 
 

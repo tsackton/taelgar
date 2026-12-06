@@ -1,4 +1,5 @@
 ---
+tags: [status/check/ai]
 campaignType: oneshot
 description: A starter adventure and return to Taelgar for the original high school group, during the early days of COVID, set on the western border of Sembara during the Blood Years.
 dm: Tim Sackton
@@ -39,6 +40,15 @@ overrides:
 | David Schwartz | Core | Manual | Bardtholemew the Competant — Human bard |
 
 Mike and Eric each played a character. Their character names were not recorded.
+
+## Character levels
+
+Both sessions were played at level 5.
+
+%% Sources:
+- [[Campaign Inventory#One Shots]]
+- [[Overview - Stone Titan]]
+%%
 
 ## Play history
 
