@@ -1,11 +1,12 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Enst (North Fork)
 aliases: [North Fork, North Fork of the Enst]
+pronunciation: ENST north fork
 whereabouts:
   - {type: primary, location: Western Marches}
   - {type: secondary, location: Wistel-Enst Watershed}
@@ -14,13 +15,14 @@ dm_notes: none
 POV: modern
 ---
 # The Enst (North Fork)
+*(ENST north fork)*
 > [!taelgar-header]
 > (river, in Western Marches / Wistel-Enst Watershed)
 
 One of the three rivers (the others being the [[Enst (South Fork)|South Fork]] and [[Enst (Middle Fork)|Middle Fork]]) that join to form the [[Enst]].
 
 %%^Metadata:names:v1%%
-- {"name": "Enst (North Fork)", "language": "unknown", "pronunciation": "ENST north fork", "status": "proposed", "notes": "Proposal uses the English option in the Sembaran language guidance in [[Languages]]: short e, the complete nst consonant cluster, and ordinary English north fork. No source records the accepted Enst pronunciation or the compound name’s language."}
+- {name: Enst (North Fork), language: Sembaran, pronunciation: ENST north fork, status: documented, notes: North Fork is the Common descriptor.}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -33,20 +35,4 @@ locations:
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography; no narrower temporal reading position is required.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter where needed and recorded the article’s broadly modern POV with persistent temporal coverage.
-- Added an explicit subject name where absent and a persistent primary name entry.
-- Added the required two-ended map metadata from the existing mapped-river register in [[Wistel-Enst Watershed]], normalizing coordinate punctuation without changing positions.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `ENST north fork` in `Metadata:names:v1`. Proposal uses the English option in the Sembaran language guidance in [[Languages]]: short e, the complete nst consonant cluster, and ordinary English north fork. No source records the accepted Enst pronunciation or the compound name’s language. If accepted, copy the accepted primary pronunciation to frontmatter and mark the entry `documented`; preserve uncertainty until that decision.
 %%^End%%
