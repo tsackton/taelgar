@@ -10,6 +10,7 @@ gender: male
 title: Samraat
 name: Aatmaj Dasa
 aliases: [Samraat Dasa, Samraat Aatmaj Dasa, Aatmaj Dasa]
+pronunciation: "AAT-muj DAA-suh"
 affiliations:
   - {org: Aatmaji Dynasty, type: primary}
   - {org: Dunmar, start: 1385, type: leader}
@@ -19,6 +20,7 @@ dm_notes: important
 POV: modern
 ---
 # Samraat Aatmaj Dasa
+*(AAT-muj DAA-suh)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, d. 1395)
 
@@ -29,7 +31,7 @@ His tomb is among the monuments in Kharsan.
 %%SECRET[v2:f655efefe17c2c59b53dd2d7fe0c1241]%%
 
 %%^Metadata:names:v1%%
-- {name: "Aatmaj Dasa", language: "Dunmari", pronunciation: "AAT-muj DAA-suh", notes: "Proposed using the Hindi side of the Dunmari analogue in [[Languages]]: initial aa is long, t and d are dental, j is the sound in judge, and unstressed a is reduced. The Dasa vowel lengths and whether its final a is retained are uncertain; a Hindi-style final-vowel loss would give DAAS.", status: "proposed"}
+- {name: "Aatmaj Dasa", language: "Dunmari", pronunciation: "AAT-muj DAA-suh", notes: "initial aa is long, t and d are dental, j is the sound in judge, and unstressed a is reduced", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,7 +57,6 @@ Temporal coverage: a broadly modern retrospective identification of the last Aat
 
 - [ ] **Warning — correctness.cross_note_conflict:** The Dunmar affiliation starts Dasa’s rule in DR 1385, while [[Report of the Aagiri to Samraat Dasa]] addresses him as Samraat in a document Nuzkar tentatively dates to DR 1378. The report’s calculation is explicitly uncertain. Decide whether to retain `start: 1385` and clarify the report’s retrospective dating, or revise the accession date from an adopted chronology. Do not treat the primary source itself as factually wrong or silently choose a date.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation of Aatmaj Dasa: `AAT-muj DAA-suh`. The Hindi side of the Dunmari analogue in [[Languages]] supplies long initial aa, dental t/d, j as in judge, and reduced unstressed a. Dasa’s vowel lengths and final-vowel treatment are not established; Hindi-style final-vowel loss would give DAAS. The proposal is preserved in `Metadata:names:v1`; if accepted, copy it to frontmatter and mark the entry `documented`, or revise it with its derivation.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

@@ -23,7 +23,7 @@ Most settlement lies along the upper Masance and the [[Maseau - Dunmar Road]], w
 %% Lightly settled frontier ranchland, increasingly choked by ash since the [[Great War]]: see [[Upper Istaros]] and [[Aurbez and the Andonne]]. %%
 
 %%^Metadata:names:v1%%
-- {name: "Andonne Plain", role: "primary", language: "Isinguese", pronunciation: "ahn-DON PLAYN", status: "documneted"}
+- {name: "Andonne Plain", role: "primary", language: "Isinguese", pronunciation: "ahn-DON PLAYN", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

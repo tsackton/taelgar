@@ -9,6 +9,7 @@ gender: male
 title: Samraat
 name: Aatmaji Kotana
 aliases: [Samraat Kotana]
+pronunciation: "AAT-mah-jee koh-TAA-naa"
 affiliations:
   - {org: Aatmaji Dynasty, type: primary}
   - {org: Dunmar, start: 1187, end: 1250, type: leader}
@@ -18,6 +19,7 @@ dm_notes: important
 POV: modern
 ---
 # Samraat Aatmaji Kotana
+*(AAT-mah-jee koh-TAA-naa)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, d. 1250)
 
@@ -26,7 +28,7 @@ POV: modern
 Son of [[Bhishma]], second Samraat of [[Dunmar]].
 
 %%^Metadata:names:v1%%
-- {name: "Aatmaji Kotana", language: "Dunmari", pronunciation: "AAT-mah-jee koh-TAA-naa", status: "proposed", notes: "AAT-mah-jee is documented in [[Aatmaji Dynasty]]. For Kotana, prefer the Hindi side of the Hindi-or-Persian Dunmari analogue in [[Languages]]: k as in kite, a pure o, a dental t, open aa vowels, and practical emphasis on TAA. A Persian-influenced final emphasis koh-taa-NAA is an alternative. The compound remains a proposal because Kotana has no accepted pronunciation."}
+- {name: "Aatmaji Kotana", language: "Dunmari", pronunciation: "AAT-mah-jee koh-TAA-naa", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,7 +51,6 @@ Temporal coverage: a modern retrospective identification of the second Samraat; 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `AAT-mah-jee koh-TAA-naa`. AAT-mah-jee is documented in [[Aatmaji Dynasty]]. For Kotana, prefer the Hindi side of the Hindi-or-Persian Dunmari analogue in [[Languages]]: k as in kite, a pure o, a dental t, open aa vowels, and practical emphasis on TAA. A Persian-influenced final emphasis koh-taa-NAA is an alternative. The compound remains a proposal because Kotana has no accepted pronunciation. Accept or revise the persistent name entry; copy an accepted primary pronunciation to frontmatter.
 - [ ] **Warning — coverage.established_fact_missing:** [[Founding of Dunmar]] attributes to the Lakan Mystai the tradition that Kotana was the mortal child of [[Bhishma]] and [[Laka]] and the twin of [[Shakun]]; [[Bhishma]] credits his reign with the first Dunmari golden age. These are defining relationships and a historical consequence absent from the one-line article. Copy-ready addition: “In the [[Founding of Dunmar|Dunmari founding tradition]] preserved by the [[Lakan Mystai]], Kotana was the mortal child of [[Bhishma]] and [[Laka]] and the twin of the goddess [[Shakun]]. The story describes him as looking to the physical needs of the people and land. His reign is remembered as Dunmar’s first golden age of peace and prosperity.”
 
 ### DM evidence

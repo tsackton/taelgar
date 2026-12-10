@@ -23,7 +23,7 @@ POV: 1720
 Alix Degwyn is part of a new group of Tyrwinghans who have arrived in the Barony of Aveil in the aftermath of the appointment of [[Cadfael de Dufferin]] to the position of baron.
 
 %%^Metadata:names:v1%%
-- {name: "Alix Degwyn", language: "Tyrwinghan", status: "dcoumented" }
+- {name: "Alix Degwyn", language: "Tyrwinghan", status: "documented" }
 %%^End%%
 
 %%^povNotes:v1%%

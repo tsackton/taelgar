@@ -1,11 +1,12 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person, status/check/lint, status/check/mike]
 species: human
 ancestry: Mawaran
 gender: male
 name: Abelard
+pronunciation: "ab-LARD"
 whereabouts:
   - {type: home, location: Chardonian Empire}
   - {type: home, start: 1737, location: Hamri}
@@ -15,9 +16,11 @@ dm_notes: none
 POV: 1747
 ---
 # Abelard
+*(ab-LARD)*
 > [!taelgar-header]
 > (human, Mawaran, he/him)
 
+%%@ confirm pronunciation %%
 > [!image|right standard]
 > ![[abelard.webp]]
 > *Abelard*
@@ -35,7 +38,7 @@ Occasionally has been seen to cast a cantrip or two, and is probably a 1st level
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Abelard", language: "unknown", pronunciation: "ah-beh-LARD", notes: "Proposed adaptation using the Mawaran Arabic cultural guidance in [[Languages]]: full ah vowels, an eh vowel for the written e, audible b/l/r/d, and stress on the final heavy syllable. This Chardonian-born man's name language is unestablished, so a different inherited reading remains possible.", status: "proposed"}
+- {name: "Abelard", language: "Chardonian", pronunciation: "ab-LARD", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -57,6 +60,5 @@ Temporal coverage: a DR 1747 portrait of Abelard in Hamri; the relative phrase '
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The primary-name pronunciation `ah-beh-LARD` is a proposal. Proposed adaptation using the Mawaran Arabic cultural guidance in [[Languages]]: full ah vowels, an eh vowel for the written e, audible b/l/r/d, and stress on the final heavy syllable. This Chardonian-born man's name language is unestablished, so a different inherited reading remains possible. Accept it by setting the name entry to `status: documented` and adding `pronunciation: ah-beh-LARD` to frontmatter, or supply the preferred pronunciation; leave the proposal open until then.
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary comment beginning “Occasionally has been seen to cast a cantrip or two” contains a definite observation alongside a tentative game-mechanical estimate. If adopted, the bounded public addition “Abelard has occasionally been seen casting a cantrip or two.” would make his minor magical abilities available in the reference portrait. Keep the tentative mechanical estimate in the existing nonpublic comment; do not promote that estimate or reorganize the comment automatically.
 %%^End%%
