@@ -18,8 +18,9 @@ CODE_ROOTS = (
     ".agents/skills",
 )
 SOURCE_SUFFIXES = {".py", ".rb", ".js", ".mjs", ".swift", ".html"}
-SCHEMA_FILES = {
+CODE_RESOURCES = {
     Path(".agents/skills/extract-entity-passages/references/interactions.schema.json"),
+    Path("_scripts/taelgar_environment/Prediction circulation areas.svg"),
 }
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".pytest_cache", ".venv", "venv"}
 
@@ -39,7 +40,7 @@ def copy_test_tree(destination: Path) -> None:
             for name in sorted(filenames):
                 source = Path(directory) / name
                 relative = source.relative_to(ROOT)
-                if source.suffix not in SOURCE_SUFFIXES and relative not in SCHEMA_FILES and not test_fixture(relative):
+                if source.suffix not in SOURCE_SUFFIXES and relative not in CODE_RESOURCES and not test_fixture(relative):
                     continue
                 if source.is_symlink():
                     raise ValueError(f"Test inputs must not link to working data: {relative}")
@@ -54,9 +55,11 @@ def main() -> int:
     parser.add_argument("--ruby", default="ruby")
     parser.add_argument("--node", default="node")
     args = parser.parse_args()
-    env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
     with tempfile.TemporaryDirectory(prefix="taelgar-regression-") as temporary:
-        root = Path(temporary)
+        root = Path(temporary).resolve()
+        # macOS can spell the same temporary directory with /var and /private/var.
+        # Give child tests a consistent path for their own temporary vaults.
+        env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", TMPDIR=str(root.parent))
         copy_test_tree(root)
         python_tests = sorted(root.rglob("test_*.py"))
         ruby_tests = sorted(root.rglob("test_*.rb"))
@@ -64,9 +67,14 @@ def main() -> int:
         count = len(python_tests) + len(ruby_tests) + len(js_tests)
         if not count:
             raise RuntimeError("No regression tests found")
+        # Separate processes keep suites with same-named modules isolated.
+        # Give pytest exact files so nested test directories run only once.
+        python_groups = {}
+        for test in python_tests:
+            python_groups.setdefault(test.parent, []).append(str(test.relative_to(root)))
         commands = [
-            [args.python, "-m", "unittest", "discover", "-s", str(directory.relative_to(root)), "-p", "test_*.py"]
-            for directory in sorted({test.parent for test in python_tests})
+            [args.python, "-m", "pytest", "-q", *python_groups[directory]]
+            for directory in sorted(python_groups)
         ]
         commands.extend([args.ruby, str(test.relative_to(root))] for test in ruby_tests)
         commands.extend(

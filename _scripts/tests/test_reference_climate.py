@@ -10,15 +10,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from taelgar_environment import reference_climate as climate
 from taelgar_environment.reference_map import diagram_at
 
+MODEL_FIXTURE = Path(__file__).parent / "fixtures/climate"
+
 
 def test_reference_edits_change_the_rule_for_an_entire_region(tmp_path):
-    shutil.copy(climate.REFERENCE / climate.CIRCULATION_NOTE, tmp_path)
+    shutil.copy(MODEL_FIXTURE / climate.CIRCULATION_NOTE, tmp_path)
     path = tmp_path / climate.CIRCULATION_NOTE
     lines = path.read_text().splitlines()
     i = next(i for i, row in enumerate(lines) if row.startswith("| Nevos monsoon |"))
     lines[i] = lines[i].replace("summer_wet", "geography")
     path.write_text("\n".join(lines))
-    original, modified = climate.ClimateReference(), climate.ClimateReference(tmp_path)
+    original, modified = climate.ClimateReference(MODEL_FIXTURE), climate.ClimateReference(tmp_path)
     for x, y in ((4515, 7064), (4950, 7860)):
         a = original.circulation(diagram_at(x, y))
         b = modified.circulation(diagram_at(x, y))
@@ -28,7 +30,7 @@ def test_reference_edits_change_the_rule_for_an_entire_region(tmp_path):
 
 
 def test_low_western_foothills_have_winter_rain_independent_of_magic():
-    reference = climate.ClimateReference()
+    reference = climate.ClimateReference(MODEL_FIXTURE)
     c = reference.circulation(diagram_at(4720, 5653))
     assert c["systems"][c["system"]]["Earth rainfall comparison"] == "winter_wet"
     assert "Enchanted forest moisture" in c["departures"]
@@ -37,7 +39,7 @@ def test_low_western_foothills_have_winter_rain_independent_of_magic():
 
 
 def test_no_regime_is_forced_at_a_boundary_or_beyond_the_drawing():
-    reference = climate.ClimateReference()
+    reference = climate.ClimateReference(MODEL_FIXTURE)
     # Exercise the uncertainty band on the current drawing as its outlines evolve.
     _, outline = reference.areas[0]
     c = reference.circulation(outline[0])
@@ -59,7 +61,7 @@ def test_no_regime_is_forced_at_a_boundary_or_beyond_the_drawing():
     pytest.param((6598.293068761733, 8820.5), "Humid tropical coast", id="lower-Istaros-mouth"),
 ])
 def test_region_at_established_geographic_controls(site, region):
-    result = climate.ClimateReference().circulation(diagram_at(*site))
+    result = climate.ClimateReference(MODEL_FIXTURE).circulation(diagram_at(*site))
     assert result["system"] == region
 
 
@@ -70,12 +72,12 @@ def test_region_at_established_geographic_controls(site, region):
     pytest.param((6459.729004156223, 9660.5), "Humid tropical coast", id="open-Sea-of-Storms"),
 ])
 def test_region_stays_clear_of_known_exclusions(site, excluded):
-    result = climate.ClimateReference().circulation(diagram_at(*site))
+    result = climate.ClimateReference(MODEL_FIXTURE).circulation(diagram_at(*site))
     assert excluded not in result["systems"]
 
 
 def test_enchanted_moisture_reaches_lakeside_woods_and_spares_open_chasa_valley():
-    reference = climate.ClimateReference()
+    reference = climate.ClimateReference(MODEL_FIXTURE)
     for site, forest in (((4277.344986619438, 5200.5), True), ((4727.678196587346, 5780.5), True),
                          ((4173.421938165305, 5820.5), False)):
         result = reference.circulation(diagram_at(*site))
@@ -83,7 +85,7 @@ def test_enchanted_moisture_reaches_lakeside_woods_and_spares_open_chasa_valley(
 
 
 def test_undecided_southern_escarpment_offers_both_exposures():
-    result = climate.ClimateReference().circulation(diagram_at(6390.446971853467, 8580.5))
+    result = climate.ClimateReference(MODEL_FIXTURE).circulation(diagram_at(6390.446971853467, 8580.5))
     assert result["status"] == "transition"
     assert {"Sheltered Garamjala plateau", "Humid tropical coast"} <= result["systems"].keys()
 
@@ -95,7 +97,7 @@ def test_water_can_be_described_without_loading_earth_land_data(monkeypatch):
     def unexpected():
         raise AssertionError("A water query requested the land data")
     monkeypatch.setattr(climate, "ReferenceEarth", unexpected)
-    r = climate.ClimateReference().predict(None, 0, 0)
+    r = climate.ClimateReference(MODEL_FIXTURE).predict(None, 0, 0)
     assert r["estimate"] is None and r["earth"] is None
     assert "Eastern Isles storm zone" in r["circulation"]["departures"]
 
@@ -109,7 +111,7 @@ def test_map_only_skips_earth_and_requests_cover_only_on_reveal(monkeypatch):
         pytest.fail("A map-only query loaded Earth data")
     monkeypatch.setattr(climate, "map_evidence", observation)
     monkeypatch.setattr(climate, "ReferenceEarth", failed_load)
-    ref = climate.ClimateReference()
+    ref = climate.ClimateReference(MODEL_FIXTURE)
     for cover in (False, True):
         result = ref.evidence(None, 0, 0, include_earth=False, cover=cover)
         assert result["product"] == "taelgar_climate_evidence"

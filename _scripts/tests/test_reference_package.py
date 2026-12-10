@@ -9,6 +9,7 @@ from types import SimpleNamespace
 
 import numpy as np
 import pytest
+from PIL import Image
 
 SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS))
@@ -108,10 +109,10 @@ def test_cli_uses_place_metadata_and_external_master_cache_in_isolation(tmp_path
     model = tmp_path / REFERENCE.relative_to(SCRIPTS.parent)
     model.mkdir(parents=True)
     shutil.copy(CIRCULATION_DRAWING, package)
-    shutil.copy(REFERENCE / CIRCULATION_NOTE, model)
+    shutil.copy(SCRIPTS / "tests/fixtures/climate" / CIRCULATION_NOTE, model)
     maps = tmp_path / CLIMATE_MAPS.relative_to(SCRIPTS.parent)
     maps.mkdir(parents=True)
-    shutil.copy(CLIMATE_MAPS / "Continental summer circulation.png", maps)
+    Image.new("RGB", (1, 1)).save(maps / "Continental summer circulation.png")
     gazetteer = tmp_path / "Gazetteer"
     gazetteer.mkdir()
     (gazetteer / "Test locality.md").write_text(
