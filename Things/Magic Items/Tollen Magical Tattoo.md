@@ -23,7 +23,7 @@ The most common of these have simple effects: allowing the bearer to see in the 
 More elaborate designs, however, are possible with skill, time, and money.
 
 %%^Metadata:names:v1%%
-- {"name": "Tollen Magical Tattoo", "language": "unknown", "pronunciation": "TOLL-en MAJ-ih-kul ta-TOO", "status": "proposed", "notes": "Analogue-informed proposal for the place-name component using the Tollish English analogue in [[Languages]]: doubled ll supports a short o, initial stress and an unstressed en; the remaining descriptive words use ordinary English pronunciation. No complete title pronunciation or source language is recorded."}
+- {name: "Tollen Magical Tattoo", language: "unknown", pronunciation: "TOLL-en MAJ-ih-kul ta-TOO", status: "proposed", notes: "Analogue-informed proposal for the place-name component using the Tollish English analogue in [[Languages]]: doubled ll supports a short o, initial stress and an unstressed en; the remaining descriptive words use ordinary English pronunciation. No complete title pronunciation or source language is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

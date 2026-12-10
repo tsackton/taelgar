@@ -24,7 +24,7 @@ The Caloren family is one of the four oligarch families that control the [[Polit
 %%SECRET[v2:7b32cb1544058eaee55eed2fa55cd31e]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Caloren Family", "language": "unknown", "pronunciation": "kah-LOR-en", "status": "documented"}
+- {name: "Caloren Family", language: "unknown", pronunciation: "kah-LOR-en", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

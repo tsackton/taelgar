@@ -41,7 +41,7 @@ See also: [[Nymthrax's Lair - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Blackwater Fens", "language": "unknown"}
+- {name: "Blackwater Fens", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

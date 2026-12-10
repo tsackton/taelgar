@@ -17,7 +17,7 @@ POV: modern
 Fair Gate is one of the principal gates in the [[walls of Tollen]], located between [[Fairgate Outer]] and [[Fairgate Inner]].
 
 %%^Metadata:names:v1%%
-- {"name": "Fair Gate", "language": "Common"}
+- {name: "Fair Gate", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

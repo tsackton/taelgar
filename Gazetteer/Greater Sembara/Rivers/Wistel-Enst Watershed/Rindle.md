@@ -20,7 +20,7 @@ POV: modern
 A tributary of the [[Wistel]], with a confluence west of [[Gowerbourne]].
 
 %%^Metadata:names:v1%%
-- {"name": "Rindle", "language": "unknown", "pronunciation": "RIN-dul", "status": "proposed", "notes": "The English-form local tributary names in [[Wistel]], including Ashwell Brook and Holling Brook, favor the English option in the Sembaran analogue in [[Languages]]: initial stress, short i as in pin, and dle as dul with an unstressed vowel. The source language and exact pronunciation remain unestablished."}
+- {name: "Rindle", language: "unknown", pronunciation: "RIN-dul", status: "proposed", notes: "The English-form local tributary names in [[Wistel]], including Ashwell Brook and Holling Brook, favor the English option in the Sembaran analogue in [[Languages]]: initial stress, short i as in pin, and dle as dul with an unstressed vowel. The source language and exact pronunciation remain unestablished."}
 %%^End%%
 
 %%^Metadata:map:v2%%

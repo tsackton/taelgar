@@ -22,7 +22,7 @@ POV: 1719
 Matias, an older man, about 55, looking to retire.  He was Lucas Asa's bodyman and valet, as well as a guard, and stayed on by default when Lord Valbert came to the village. He is clearly sick of Lord Valbert, but has nowhere to live other than the manor. He has two grown kids in the village, but you get the sense he is somewhat estranged from them, since his wife died a few years ago.
 
 %%^Metadata:names:v1%%
-- {"name": "Matias", "language": "Sembaran", "pronunciation": "mah-TYAHSS", "status": "proposed", "notes": "The French strand of the Sembaran analogue in [[Languages]] supports an ah first vowel, a compressed ti-a as tyah, and stress on the final syllable. The proposed final s is sounded as in the French name Mathias; this spelling analogy is provisional and the English-strand mah-TEE-us remains possible."}
+- {name: "Matias", language: "Sembaran", pronunciation: "mah-TYAHSS", status: "proposed", notes: "The French strand of the Sembaran analogue in [[Languages]] supports an ah first vowel, a compressed ti-a as tyah, and stress on the final syllable. The proposed final s is sounded as in the French name Mathias; this spelling analogy is provisional and the English-strand mah-TEE-us remains possible."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -30,7 +30,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Enford", "language": "unknown", "pronunciation": "EN-ford", "status": "proposed", "notes": "Preferred proposal from the English analogue available for Sembaran in [[Languages]]: short e, pronounced n, ordinary English ford with final d, and initial stress. French influence could nasalize En and weaken the final consonant; the name’s language and exact phonology are not established."}
+- {name: "Enford", language: "unknown", pronunciation: "EN-ford", status: "proposed", notes: "Preferred proposal from the English analogue available for Sembaran in [[Languages]]: short e, pronounced n, ordinary English ford with final d, and initial stress. French influence could nasalize En and weaken the final consonant; the name’s language and exact phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

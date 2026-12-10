@@ -22,7 +22,7 @@ Obito, the Music Maker/Merchant, reflects joy, community, friendship, creativity
 In halfling religious practice, Obito reflects the idea that all interactions involve both giving and receiving, and they are the divinity that sees the joy in both sides of this exchange. 
 
 %%^Metadata:names:v1%%
-- {"name": "Obito", "language": "Halfling", "pronunciation": "oh-BEE-toh", "status": "documented"}
+- {name: "Obito", language: "Halfling", pronunciation: "oh-BEE-toh", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

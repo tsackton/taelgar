@@ -26,7 +26,7 @@ POV: modern
 An old man with a thick grey beard, a beggar who lived in the ramshackle [[Beggar's Way]] outside of [[Cleenseau]]. His body was found in the ettercap lair by [[Viepuck|Najeer]], [[Izgil Moonseeker|Izgil]], [[Robin of Abenfyrd|Robin]], and [[Celyn]]. He was believed to have been killed by spiders on or around October 14th.
 
 %%^Metadata:names:v1%%
-- {"name": "Nicholas the Beggar", "language": "Sembaran", "status": "inferred"}
+- {name: "Nicholas the Beggar", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

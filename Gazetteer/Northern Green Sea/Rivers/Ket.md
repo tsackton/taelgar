@@ -40,7 +40,7 @@ locations:
 %% Map review. Outlet 106.248. I traced the lower Ket from the labeled town of Zvervinka to its mouth on the world map. %%
 
 %%^Metadata:names:v1%%
-- {"name":"Ket","language":"unknown","pronunciation":"KET","status":"proposed","notes":"Cautious spelling-based proposal: one syllable, hard k, short e as in set, final t. No source establishes the name's language or pronunciation."}
+- {name: "Ket",language: "unknown",pronunciation: "KET",status: "proposed",notes: "Cautious spelling-based proposal: one syllable, hard k, short e as in set, final t. No source establishes the name's language or pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

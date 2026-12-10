@@ -34,7 +34,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Silversongs", "language": "unknown"}
+- {name: "Silversongs", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

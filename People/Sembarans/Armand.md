@@ -62,7 +62,7 @@ But before he reaches Rinburng, he gets pulled along a series of villages with p
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Armand","language":"Sembaran","pronunciation":"ar-MAH(n)","notes":"Proposed from the southern Sembaran French analogue in [[Languages]]: initial ar, open a in the final syllable, nasal an, and silent final d. The parenthesized n marks nasalization rather than a full final n; an English AR-mand remains a possible northern adaptation.","status":"proposed"}
+- {name: "Armand",language: "Sembaran",pronunciation: "ar-MAH(n)",notes: "Proposed from the southern Sembaran French analogue in [[Languages]]: initial ar, open a in the final syllable, nasal an, and silent final d. The parenthesized n marks nasalization rather than a full final n; an English AR-mand remains a possible northern adaptation.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

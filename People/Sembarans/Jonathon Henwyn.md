@@ -42,7 +42,7 @@ Before [[Cleenseau - Session 08]] Jonathon shared several facts and stories abou
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Jonathon Henwyn", "language": "unknown", "pronunciation": "JON-uh-thun HEN-win", "status": "proposed", "notes": "The English Sembaran analogue in [[Languages]] supports ordinary Jonathon and a provisional Henwyn reading with initial stress, short e, and wyn as win. The French alternative would alter the given-name consonants; the English-shaped spelling is the stronger cue, but the full pronunciation remains unconfirmed."}
+- {name: "Jonathon Henwyn", language: "unknown", pronunciation: "JON-uh-thun HEN-win", status: "proposed", notes: "The English Sembaran analogue in [[Languages]] supports ordinary Jonathon and a provisional Henwyn reading with initial stress, short e, and wyn as win. The French alternative would alter the given-name consonants; the English-shaped spelling is the stronger cue, but the full pronunciation remains unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

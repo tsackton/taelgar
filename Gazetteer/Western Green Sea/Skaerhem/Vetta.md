@@ -39,7 +39,7 @@ Yet, it has always been protected. It is said that the priest of the waters can 
 - (DR:: 1748-08-30): [[Urgall the Black]] and his crew are turned into undead by [[Mashtu the Corruptor]] in a ritual of corruption. 
 
 %%^Metadata:names:v1%%
-- {"name": "Vetta", "language": "unknown", "pronunciation": "VET-tah", "status": "proposed", "notes": "Proposal informed by the Finnish option in the Skaegish guidance in [[Languages]]: initial stress, short e as in vet, a held double t, and final open ah. The Norwegian option also permits an initial-stress short-e reading; exact in-world phonology and the name’s language are not documented."}
+- {name: "Vetta", language: "unknown", pronunciation: "VET-tah", status: "proposed", notes: "Proposal informed by the Finnish option in the Skaegish guidance in [[Languages]]: initial stress, short e as in vet, a held double t, and final open ah. The Norwegian option also permits an initial-stress short-e reading; exact in-world phonology and the name’s language are not documented."}
 %%^End%%
 
 %%^povNotes:v1%%

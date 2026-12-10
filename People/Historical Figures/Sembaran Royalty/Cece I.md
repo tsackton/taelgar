@@ -40,7 +40,7 @@ Some important stuff around the radiant alliance in discord
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Cece I", "role": "primary", "language": "Sembaran", "notes": "Sembaran regnal form inferred from the subject’s dynasty and realm; Cece is an ordinary English-readable personal-name form and the regnal numeral needs no separate pronunciation guide.", "status": "inferred"}
+- {name: "Cece I", role: "primary", language: "Sembaran", notes: "Sembaran regnal form inferred from the subject’s dynasty and realm; Cece is an ordinary English-readable personal-name form and the regnal numeral needs no separate pronunciation guide.", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

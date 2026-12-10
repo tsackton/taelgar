@@ -24,7 +24,7 @@ POV: 1740s
 The mystical hyena companion of [[Oskar]]. 
 
 %%^Metadata:names:v1%%
-- {"name":"Stoneclaw","language":"unknown"}
+- {name: "Stoneclaw",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ The Shrouded Archive is a hidden library, rumored to be located on the border be
 %%SECRET[v2:beb24db46a86c7b71732d372a38ca1ef]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Shrouded Archive","language":"Common","status":"inferred","notes":"Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
+- {name: "Shrouded Archive",language: "Common",status: "inferred",notes: "Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

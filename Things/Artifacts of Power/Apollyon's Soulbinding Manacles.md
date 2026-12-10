@@ -23,7 +23,7 @@ In DR 1749, the [[Dunmar Fellowship]] examined the manacles through the [[Mirror
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Apollyon's Soulbinding Manacles", "language": "unknown", "pronunciation": "ah-pol-LEE-onz SOHL-bynd-ing MAN-uh-kulz", "status": "proposed", "notes": "Complete-name proposal combines the accepted ah-pol-LEE-on pronunciation in [[Apollyon]] with the ordinary English possessive and descriptive words; the full form has not been separately accepted."}
+- {name: "Apollyon's Soulbinding Manacles", language: "unknown", pronunciation: "ah-pol-LEE-onz SOHL-bynd-ing MAN-uh-kulz", status: "proposed", notes: "Complete-name proposal combines the accepted ah-pol-LEE-on pronunciation in [[Apollyon]] with the ordinary English possessive and descriptive words; the full form has not been separately accepted."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ The flame that burns on these spear points never goes out and does not give off 
 %% simply a holy symbol / statuette enchanted with the Continual Light spell %%
 
 %%^Metadata:names:v1%%
-- {"name": "Aagir's Everlight", "language": "Common"}
+- {name: "Aagir's Everlight", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

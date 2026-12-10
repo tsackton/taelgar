@@ -23,7 +23,7 @@ POV: 1720s
 A midwife, who was tending to [[Beatrix Thorne|Béatrix Thorne]] when the [[Undead Attacks in Sembara]] broke out.
 
 %%^Metadata:names:v1%%
-- {"name": "Margaret Ashford", "language": "unknown"}
+- {name: "Margaret Ashford", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

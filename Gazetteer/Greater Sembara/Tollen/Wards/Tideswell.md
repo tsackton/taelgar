@@ -20,7 +20,7 @@ Tideswell is one of the newest wards of [[Tollen]], and like [[Fenslane]], sits 
 %% basically nothing invented %%
 
 %%^Metadata:names:v1%%
-- {"name":"Tideswell","language":"unknown"}
+- {name: "Tideswell",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

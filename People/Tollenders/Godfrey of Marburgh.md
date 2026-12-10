@@ -31,7 +31,7 @@ Godfrey grew up in a small village in [[Sembara]]. In his teenage years, it beca
 %%SECRET[v2:2883ce73b63bb83da467278222e63dc8]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Godfrey of Marburgh", "language": "unknown", "pronunciation": "GOD-free uv MAR-berg", "status": "proposed", "notes": "Proposal informed by the English branch of the Sembaran naming analogue in [[Languages]]: Godfrey retains its ordinary English reading, Mar has ar as in far, and burgh is rendered berg with hard g. The form’s language and exact local reading remain unestablished."}
+- {name: "Godfrey of Marburgh", language: "unknown", pronunciation: "GOD-free uv MAR-berg", status: "proposed", notes: "Proposal informed by the English branch of the Sembaran naming analogue in [[Languages]]: Godfrey retains its ordinary English reading, Mar has ar as in far, and burgh is rendered berg with hard g. The form’s language and exact local reading remain unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%

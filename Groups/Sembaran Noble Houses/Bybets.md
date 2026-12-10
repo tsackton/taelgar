@@ -31,8 +31,8 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Bybets", "language": "Sembaran", "pronunciation": "BY-bets", "status": "proposed", "notes": "The family form extends the accepted BY-bet surname in [[Annet Bybet]] with the ordinary plural s. That source explicitly records English derivation, not French. The full plural form is proposed rather than separately documented."}
-- {"name": "Bybet", "role": "alias", "language": "Sembaran", "pronunciation": "BY-bet", "status": "documented", "notes": "The surname pronunciation and English derivation are recorded in [[Annet Bybet]]."}
+- {name: "Bybets", language: "Sembaran", pronunciation: "BY-bets", status: "proposed", notes: "The family form extends the accepted BY-bet surname in [[Annet Bybet]] with the ordinary plural s. That source explicitly records English derivation, not French. The full plural form is proposed rather than separately documented."}
+- {name: "Bybet", role: "alias", language: "Sembaran", pronunciation: "BY-bet", status: "documented", notes: "The surname pronunciation and English derivation are recorded in [[Annet Bybet]]."}
 %%^End%%
 
 %%^povNotes:v1%%

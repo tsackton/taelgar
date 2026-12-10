@@ -25,7 +25,7 @@ The [[Silver Tempests]] recovered his arrow of aberration slaying from the caver
 %% Nothing else invented %%
 
 %%^Metadata:names:v1%%
-- {"name": "Milo Kentbrush", "language": "unknown", "status": "documented"}
+- {name: "Milo Kentbrush", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

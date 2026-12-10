@@ -24,7 +24,7 @@ POV: 1720s
 An important military leader in [[Dunfry]]. She has a tendency to work within the hierarchy and prefers following the rules and working within the chain of command.
 
 %%^Metadata:names:v1%%
-- {"name": "Symone Barbet", "language": "Sembaran", "pronunciation": "see-MOHN bar-BEH", "status": "proposed", "notes": "The French strand of the Sembaran analogue in [[Languages]] suggests y as ee, a sounded n and silent final e in Symone, and a silent final t with an open eh in Barbet. Final-syllable phrase stress gives see-MOHN bar-BEH. The English-strand sih-MOHN BAR-bet is possible; the preferred French adaptation remains proposed."}
+- {name: "Symone Barbet", language: "Sembaran", pronunciation: "see-MOHN bar-BEH", status: "proposed", notes: "The French strand of the Sembaran analogue in [[Languages]] suggests y as ee, a sounded n and silent final e in Symone, and a silent final t with an open eh in Barbet. Final-syllable phrase stress gives see-MOHN bar-BEH. The English-strand sih-MOHN BAR-bet is possible; the preferred French adaptation remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

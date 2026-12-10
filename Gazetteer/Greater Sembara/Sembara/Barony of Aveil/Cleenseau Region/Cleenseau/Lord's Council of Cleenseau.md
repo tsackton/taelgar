@@ -36,7 +36,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Lord's Council of Cleenseau", "language": "unknown", "pronunciation": "LORDZ KOWN-sil uv Klen-sew", "status": "proposed", "notes": "Complete-form proposal uses the accepted Klen-sew in [[Cleenseau]], with the ordinary English possessive Lords, Council, and of. The complete assembled form and its source language are not independently attested."}
+- {name: "Lord's Council of Cleenseau", language: "unknown", pronunciation: "LORDZ KOWN-sil uv Klen-sew", status: "proposed", notes: "Complete-form proposal uses the accepted Klen-sew in [[Cleenseau]], with the ordinary English possessive Lords, Council, and of. The complete assembled form and its source language are not independently attested."}
 %%^End%%
 
 %%^povNotes:v1%%

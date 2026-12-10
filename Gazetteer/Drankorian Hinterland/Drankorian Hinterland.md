@@ -1157,7 +1157,7 @@ _See also: [[Places in the Drankorian Hinterland]]
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Drankorian Hinterland", "language": "unknown", "pronunciation": "dran-KOR-ee-un HIN-ter-land", "status": "proposed", "notes": "The accepted stem DRAN-kor is recorded in [[Drankor]]. This proposal retains its consonants and broad vowels while cautiously adapting the adjective with stress before the ee-un ending; Hinterland uses ordinary English HIN-ter-land. The compound is a descriptive regional label with no established original language. The Drankorian analogue in [[Languages]] is Classical Latin with occasional Classical Greek loan words, within a broadly Hellenic and Romance language family. That supplies root context, not an exact rule for this mixed descriptive label; the adjective stress remains uncertain."}
+- {name: "Drankorian Hinterland", language: "unknown", pronunciation: "dran-KOR-ee-un HIN-ter-land", status: "proposed", notes: "The accepted stem DRAN-kor is recorded in [[Drankor]]. This proposal retains its consonants and broad vowels while cautiously adapting the adjective with stress before the ee-un ending; Hinterland uses ordinary English HIN-ter-land. The compound is a descriptive regional label with no established original language. The Drankorian analogue in [[Languages]] is Classical Latin with occasional Classical Greek loan words, within a broadly Hellenic and Romance language family. That supplies root context, not an exact rule for this mixed descriptive label; the adjective stress remains uncertain."}
 %%^End%%
 
 %%^povNotes:v1%%

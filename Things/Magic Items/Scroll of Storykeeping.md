@@ -34,7 +34,7 @@ With the proper rituals, these stories can be transferred from these scrolls to 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Scroll of Storykeeping", "language": "Common", "status": "inferred", "notes": "An ordinary Common descriptive name for the magical scrolls; the name does not establish the language of recorded stories."}
+- {name: "Scroll of Storykeeping", language: "Common", status: "inferred", notes: "An ordinary Common descriptive name for the magical scrolls; the name does not establish the language of recorded stories."}
 %%^End%%
 
 %%^povNotes:v1%%

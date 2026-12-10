@@ -31,7 +31,7 @@ Tulvak was on [[Vetta]] when [[Urgall the Black]] attacked in DR 1748. He was th
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Tulvak", "language": "unknown", "pronunciation": "TOOL-vahk", "status": "proposed", "notes": "Proposed from the Finnish option within the Skaegish Finnish-or-Norwegian analogue: initial stress, u as oo, a as ah, and hard final k. Norwegian-influenced u could differ; the actual name language and vowel values remain unconfirmed."}
+- {name: "Tulvak", language: "unknown", pronunciation: "TOOL-vahk", status: "proposed", notes: "Proposed from the Finnish option within the Skaegish Finnish-or-Norwegian analogue: initial stress, u as oo, a as ah, and hard final k. Norwegian-influenced u could differ; the actual name language and vowel values remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

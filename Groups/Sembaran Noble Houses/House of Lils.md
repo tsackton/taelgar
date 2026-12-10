@@ -52,7 +52,7 @@ heading: false
 %% Note: More could be invented about this house, but little needs to be. Mostly exists to group the recent Sembaran/Tyrwinghan rulers. %%
 
 %%^Metadata:names:v1%%
-- {"name": "House of Lils", "language": "unknown", "pronunciation": "HOUSE uv LILZ", "status": "proposed", "notes": "Proposed using the English component of the Sembaran French/English analogue in [[Languages]]: ordinary House of, short i in Lils, and final s voiced as z. Exact name language is unrecorded; a French-influenced LEEL with silent final s is a possible alternative."}
+- {name: "House of Lils", language: "unknown", pronunciation: "HOUSE uv LILZ", status: "proposed", notes: "Proposed using the English component of the Sembaran French/English analogue in [[Languages]]: ordinary House of, short i in Lils, and final s voiced as z. Exact name language is unrecorded; a French-influenced LEEL with silent final s is a possible alternative."}
 %%^End%%
 
 %%^povNotes:v1%%

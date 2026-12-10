@@ -19,7 +19,7 @@ An enchanted fog summoned by the druids of coast and wood, the salt [[Lizardfolk
 It lasted from 1545 until it was dismissed by the [[Grand Conclave of Mawakel|second conclave]] in 1590.
 
 %%^Metadata:names:v1%%
-- {"name": "Fog of Mawar", "language": "unknown", "pronunciation": "FOG of mah-WAHR", "status": "proposed", "notes": "The Mawar component uses the documented mah-WAHR in [[Mawar Confederacy]]; Fog of is ordinary English. This combined event-title reading is proposed because the complete title has no accepted pronunciation."}
+- {name: "Fog of Mawar", language: "unknown", pronunciation: "FOG of mah-WAHR", status: "proposed", notes: "The Mawar component uses the documented mah-WAHR in [[Mawar Confederacy]]; Fog of is ordinary English. This combined event-title reading is proposed because the complete title has no accepted pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

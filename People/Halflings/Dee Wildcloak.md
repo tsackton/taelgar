@@ -106,7 +106,7 @@ She figures she needs about 5000-7000 gp to buy or build an inn of the sort she 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Dee Wildcloak", "language": "unknown"}
+- {name: "Dee Wildcloak", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

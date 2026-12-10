@@ -21,7 +21,7 @@ There are several storage cellars in the northern and western sections which zom
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Tumbledown Farm", "language": "unknown"}
+- {name: "Tumbledown Farm", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

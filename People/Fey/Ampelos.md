@@ -20,7 +20,7 @@ A satyr, fond of humans, wine, and music.
 %% Not much invented about him, but he is a significant character in Celyn's backstory - see the backlinks %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ampelos", "language": "unknown", "pronunciation": "AM-peh-loss", "status": "proposed", "notes": "Proposed from the Greek-shaped name using the Classical Greek inspiration mentioned for Sylvan in Languages: initial stress, short a and e, and a clear final s. Sylvan has no fixed analogue or adopted exact phonology; the name language is not established."}
+- {name: "Ampelos", language: "unknown", pronunciation: "AM-peh-loss", status: "proposed", notes: "Proposed from the Greek-shaped name using the Classical Greek inspiration mentioned for Sylvan in Languages: initial stress, short a and e, and a clear final s. Sylvan has no fixed analogue or adopted exact phonology; the name language is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

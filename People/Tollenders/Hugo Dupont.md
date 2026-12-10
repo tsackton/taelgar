@@ -33,7 +33,7 @@ He is well-known in the Isinguese community, and also well connected across the 
 %%SECRET[v2:1985a4c422bf8892807ca3f1e189d0dc]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Hugo Dupont", "language": "unknown", "pronunciation": "ü-GOH dü-POHN", "notes": "Proposed from the northern French option in the Isinguese analogue in [[Languages]], selected for this French-shaped name: silent h and final t, ü for the French rounded u (ee with rounded lips), o as oh, and a nasal final on. The spelling POHN approximates that nasal vowel; avoid a hard final n. Exact name language is unrecorded.", "status": "proposed"}
+- {name: "Hugo Dupont", language: "unknown", pronunciation: "ü-GOH dü-POHN", notes: "Proposed from the northern French option in the Isinguese analogue in [[Languages]], selected for this French-shaped name: silent h and final t, ü for the French rounded u (ee with rounded lips), o as oh, and a nasal final on. The spelling POHN approximates that nasal vowel; avoid a hard final n. Exact name language is unrecorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

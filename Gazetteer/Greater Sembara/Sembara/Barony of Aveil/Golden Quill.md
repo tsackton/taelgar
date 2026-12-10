@@ -14,7 +14,7 @@ POV: modern
 An inn in [[Veltor]] frequented by law clerks, scribes, and administrative aides. Quieter than the [[Granite Mug]], with better lighting, thin ale, and ample writing surfaces.
 
 %%^Metadata:names:v1%%
-- {"name": "Golden Quill", "language": "unknown"}
+- {name: "Golden Quill", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

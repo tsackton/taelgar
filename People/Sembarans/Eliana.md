@@ -18,7 +18,7 @@ POV: 1720s
 A midwife who tends to [[Underhill]].  She is also somewhat of an herbalist with a particular focus on gender care.
 
 %%^Metadata:names:v1%%
-- {"name": "Eliana", "language": "unknown", "status": "documented"}
+- {name: "Eliana", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

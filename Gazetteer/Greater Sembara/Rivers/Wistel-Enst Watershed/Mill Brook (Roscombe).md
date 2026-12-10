@@ -20,7 +20,7 @@ POV: modern
 The Mill Brook is a rushing brook that flows past [[Roscombe]] from the northwest, turning south to pass under the road from [[Valcroix]] about a quarter‑mile from the town’s main gates, before eventually joining the [[Velan]].
 
 %%^Metadata:names:v1%%
-- {"name":"Mill Brook","language":"Common","status":"inferred","notes":"Transparent written-out place name under the Common naming convention in [[Languages]]."}
+- {name: "Mill Brook",language: "Common",status: "inferred",notes: "Transparent written-out place name under the Common naming convention in [[Languages]]."}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -22,7 +22,7 @@ In the absence of a guiding mind, it tends to collapse into an inert slurry of s
 Chaos Metal is extremely rare on the [[Material Plane]], typically occurring only in regions heavily affected by [[Limbo]] or near [[extraplanar weak point|weak points]] connected to Limbo.
 
 %%^Metadata:names:v1%%
-- {"name": "Chaos Metal", "language": "Common", "status": "inferred"}
+- {name: "Chaos Metal", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

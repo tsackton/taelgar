@@ -26,7 +26,7 @@ A reclusive druid, very rarely talks to outsiders.
 %% Invented as a potential NPC for Clee to meet, never did. Kept because I liked the picture %%
 
 %%^Metadata:names:v1%%
-- {"name": "Koldo", "language": "unknown", "pronunciation": "KOL-doh", "status": "proposed", "notes": "Proposed using the Basque analogue documented for Lizardling in Languages: two syllables, a hard k, an ld cluster, and pure o vowels. Initial stress is a tentative reader aid; neither exact in-world stress nor the name language is established."}
+- {name: "Koldo", language: "unknown", pronunciation: "KOL-doh", status: "proposed", notes: "Proposed using the Basque analogue documented for Lizardling in Languages: two syllables, a hard k, an ld cluster, and pure o vowels. Initial stress is a tentative reader aid; neither exact in-world stress nor the name language is established."}
 %%^End%%
 
 %%^povNotes:v1%%

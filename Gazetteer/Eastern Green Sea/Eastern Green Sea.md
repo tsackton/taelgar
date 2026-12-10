@@ -69,7 +69,7 @@ _See also: [[Places in the Eastern Green Sea]]_
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Eastern Green Sea","language":"Common","status":"inferred"}
+- {name: "Eastern Green Sea",language: "Common",status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -30,7 +30,7 @@ I also suspect he had no great love of Elaine and that they were basically busin
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Cynan", "language": "unknown", "pronunciation": "KUH-nan", "notes": "Proposed using the Welsh analogue for Tyrwinghan in [[Languages]]: c is hard k, first-syllable y is a schwa-like uh, a is open, and the stress is on the first syllable. This cultural analogue does not establish the name’s exact in-world phonology or language.", "status": "proposed"}
+- {name: "Cynan", language: "unknown", pronunciation: "KUH-nan", notes: "Proposed using the Welsh analogue for Tyrwinghan in [[Languages]]: c is hard k, first-syllable y is a schwa-like uh, a is open, and the stress is on the first syllable. This cultural analogue does not establish the name’s exact in-world phonology or language.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

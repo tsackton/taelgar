@@ -15,7 +15,7 @@ POV: modern
 Wenba is the tanshi of hidden paths, quiet footsteps, and unseen passage through the forest.
 
 %%^Metadata:names:v1%%
-- {"name": "Wenba", "language": "unknown", "pronunciation": "wen-BAH", "status": "proposed", "notes": "Proposed from the Hebrew/Arabic Deno'qai cultural guidance in [[Languages]], using the Hebrew option with w retained as spelled, e as eh, a as ah, and provisional final stress. The name's source language and in-world phonology are unrecorded; the Arabic option could differ in vowels and stress."}
+- {name: "Wenba", language: "unknown", pronunciation: "wen-BAH", status: "proposed", notes: "Proposed from the Hebrew/Arabic Deno'qai cultural guidance in [[Languages]], using the Hebrew option with w retained as spelled, e as eh, a as ah, and provisional final stress. The name's source language and in-world phonology are unrecorded; the Arabic option could differ in vowels and stress."}
 %%^End%%
 
 %%^povNotes:v1%%

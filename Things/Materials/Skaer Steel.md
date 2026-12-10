@@ -59,7 +59,7 @@ Example properties that can be added to armor:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Skaer Steel", "language": "unknown", "pronunciation": "SKAIR STEEL", "status": "proposed", "notes": "Proposal uses the Norwegian branch of the Skaegish guidance in [[Languages]], treating ae as an ae/æ-like vowel, retaining sk and r, with ordinary English steel. A Finnish reading could separate a and e (SKAH-ehr); no exact Skaegish phonology or accepted pronunciation is recorded."}
+- {name: "Skaer Steel", language: "unknown", pronunciation: "SKAIR STEEL", status: "proposed", notes: "Proposal uses the Norwegian branch of the Skaegish guidance in [[Languages]], treating ae as an ae/æ-like vowel, retaining sk and r, with ordinary English steel. A Finnish reading could separate a and e (SKAH-ehr); no exact Skaegish phonology or accepted pronunciation is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

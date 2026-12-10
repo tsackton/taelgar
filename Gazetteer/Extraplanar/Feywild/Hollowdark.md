@@ -21,7 +21,7 @@ A mysterious fey realm, east of the [[Sunset Gate]], ruled by an archfey known a
 %%SECRET[v2:cd1677f2a4668530bbad725ae7ef6571]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Hollowdark", "language": "unknown"}
+- {name: "Hollowdark", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

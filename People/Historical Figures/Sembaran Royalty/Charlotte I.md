@@ -30,7 +30,7 @@ An early ruler of Sembara, of the [[House of Sewick]]. She ruled from the death 
 Her eldest son, [[Hugh of Sewick]], predeceased her in the chaos of the times, but her youngest, [[Eloise|Eloise]] lived a long life.
 
 %%^Metadata:names:v1%%
-- {"name": "Charlotte I", "language": "Sembaran", "role": "regnal", "notes": "Sembaran regnal form; the ordinary personal name and regnal number do not need a separate pronunciation guide.", "status": "inferred"}
+- {name: "Charlotte I", language: "Sembaran", role: "regnal", notes: "Sembaran regnal form; the ordinary personal name and regnal number do not need a separate pronunciation guide.", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

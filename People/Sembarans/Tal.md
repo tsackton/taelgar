@@ -22,7 +22,7 @@ POV: 1710s
 An orphan and friend of [[Viepuck|Viepuck]], from [[Embry]]. He is currently working as a cabin boy and riverboat hand on the [[Semb]].
 
 %%^Metadata:names:v1%%
-- {"name": "Tal", "language": "Sembaran"}
+- {name: "Tal", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

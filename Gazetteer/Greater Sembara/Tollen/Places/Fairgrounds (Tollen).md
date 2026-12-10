@@ -17,7 +17,7 @@ POV: modern
 The Tollen Fairgrounds are a large open field north of the walls of [[Tollen]], in [[Fairgate Outer]], set aside for the use of traveling [[Halflings|halfling]] caravans. At most times of year the Fairgrounds function as common land and caravan standing‑place, but they often host impromptu markets, celebrations, and other gatherings linked to halfling travel and the wider Fairgate district.
 
 %%^Metadata:names:v1%%
-- {"name":"Tollen Fairgrounds","language":"unknown","pronunciation":"TOL-en FAIR-growndz","status":"proposed","notes":"Tollish-English-informed proposal using the matched guidance from [[Languages]]: initial stress, short o, a single l sound and unstressed en in Tollen; ordinary English Fairgrounds. The exact name language and in-world pronunciation are not established."}
+- {name: "Tollen Fairgrounds",language: "unknown",pronunciation: "TOL-en FAIR-growndz",status: "proposed",notes: "Tollish-English-informed proposal using the matched guidance from [[Languages]]: initial stress, short o, a single l sound and unstressed en in Tollen; ordinary English Fairgrounds. The exact name language and in-world pronunciation are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

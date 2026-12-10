@@ -33,7 +33,7 @@ Source links:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ovina", "language": "Dwarvish", "pronunciation": "oh-VEE-nah", "status": "documented", "notes": "The [[Languages]] guidance provides a Tolkien Dwarvish cultural analogue. This tentative adaptation uses separate o, i, and a syllables, a long ee reading of i, voiced v, and proposed penultimate stress. Ovina’s own name language is not established, so neither the adaptation nor its stress is authoritative."}
+- {name: "Ovina", language: "Dwarvish", pronunciation: "oh-VEE-nah", status: "documented", notes: "The [[Languages]] guidance provides a Tolkien Dwarvish cultural analogue. This tentative adaptation uses separate o, i, and a syllables, a long ee reading of i, voiced v, and proposed penultimate stress. Ovina’s own name language is not established, so neither the adaptation nor its stress is authoritative."}
 %%^End%%
 
 %%^povNotes:v1%%

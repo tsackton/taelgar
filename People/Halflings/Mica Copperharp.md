@@ -26,7 +26,7 @@ POV: 1749
 Mica Copperharp is a halfling sailor, formerly part of the crew of the [[Stormdancer]], who followed his wife, [[Willow Copperharp]], to join the crew of [[Vindristjarna]]. He is a comic, a joker, good with his hands and the drums, but not always the most subtle or careful with his words. He is a good brewer, and likes a mug of ale and meeting new people.
 
 %%^Metadata:names:v1%%
-- {"name": "Mica Copperharp", "language": "unknown", "pronunciation": "MY-kuh KOP-er-harp", "status": "proposed", "notes": "Proposed from the English-like display-name guidance in [[Halflings]] and the Micah spelling in [[Session 111 (DuFr)]], with the surname read as copper plus harp. If the given name is instead intended in Halfling, the provisional Igbo analogue in [[Languages]] suggests MEE-kah as an alternative; its language and accepted pronunciation are unrecorded."}
+- {name: "Mica Copperharp", language: "unknown", pronunciation: "MY-kuh KOP-er-harp", status: "proposed", notes: "Proposed from the English-like display-name guidance in [[Halflings]] and the Micah spelling in [[Session 111 (DuFr)]], with the surname read as copper plus harp. If the given name is instead intended in Halfling, the provisional Igbo analogue in [[Languages]] suggests MEE-kah as an alternative; its language and accepted pronunciation are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

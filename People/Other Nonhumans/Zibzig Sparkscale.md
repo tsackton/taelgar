@@ -48,7 +48,7 @@ Though wary of travelers and outsiders, he is often lonely and will eagerly chat
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Zibzig Sparkscale","language":"unknown","pronunciation":"ZIB-zig SPARK-skayl","notes":"Cautious spelling-based proposal: both i vowels are short, g is hard, each name element has initial stress, and Sparkscale uses the ordinary English compound sounds. No name-specific pronunciation or applicable in-world phonology is established; speaking Draconic does not establish the language of the name.","status":"proposed"}
+- {name: "Zibzig Sparkscale",language: "unknown",pronunciation: "ZIB-zig SPARK-skayl",notes: "Cautious spelling-based proposal: both i vowels are short, g is hard, each name element has initial stress, and Sparkscale uses the ordinary English compound sounds. No name-specific pronunciation or applicable in-world phonology is established; speaking Draconic does not establish the language of the name.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

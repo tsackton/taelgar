@@ -30,7 +30,7 @@ The Battle of Motanga Pass was one of the last battles of the [[Great War]], fou
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Battle of Motanga Pass", "language": "Stoneborn", "pronunciation": "BAT-uhl uhv moh-TAHNG-gah PASS", "notes": "Motanga is treated as a Stoneborn name by human decision. Its accepted reading moh-TAHNG-gah is informed by the Xhosa analogue in [[Languages]]: pure rounded o, clear ah vowels, penultimate vowel lengthening, and ng as a nasal-plus-g sound. Battle of and Pass use ordinary Common readings.", "status": "documented"}
+- {name: "Battle of Motanga Pass", language: "Stoneborn", pronunciation: "BAT-uhl uhv moh-TAHNG-gah PASS", notes: "Motanga is treated as a Stoneborn name by human decision. Its accepted reading moh-TAHNG-gah is informed by the Xhosa analogue in [[Languages]]: pure rounded o, clear ah vowels, penultimate vowel lengthening, and ng as a nasal-plus-g sound. Battle of and Pass use ordinary Common readings.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

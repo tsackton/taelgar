@@ -36,7 +36,7 @@ A storyteller and musician, with a keen eye for lore.
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Damien Montrichard","language":"unknown","pronunciation":"Dah-mee-en Mon-tree-shar","status":"documented"}
+- {name: "Damien Montrichard",language: "unknown",pronunciation: "Dah-mee-en Mon-tree-shar",status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

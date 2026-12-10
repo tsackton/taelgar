@@ -37,7 +37,7 @@ The possibility that a fairy will return to his ale cellar is the only DM plan I
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Duncan Rivers", "language": "Sembaran", "status": "inferred"}
+- {name: "Duncan Rivers", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

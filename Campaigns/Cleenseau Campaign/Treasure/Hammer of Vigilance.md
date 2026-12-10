@@ -26,7 +26,7 @@ POV: modern
 A finely crafted silver and steel warhammer with blue wrappings. It seems to anticipate danger. It was found in a secret room in the underground hobgoblin fort beneath [[Cleenseau]] and appears to be war loot from an unknown Sembaran hero, from several hundred years ago.
 
 %%^Metadata:names:v1%%
-- {"name": "Hammer of Vigilance", "language": "unknown"}
+- {name: "Hammer of Vigilance", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

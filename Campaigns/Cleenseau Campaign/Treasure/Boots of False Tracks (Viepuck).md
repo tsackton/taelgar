@@ -27,7 +27,7 @@ A well-made set of heavy boots of unknown origin, found in [[Wakog's Camp]].
 Only humanoids can wear these boots. While wearing the boots, you can choose to have them leave tracks like those of another kind of humanoid of your size.
 
 %%^Metadata:names:v1%%
-- {"name": "Boots of False Tracks", "language": "unknown"}
+- {name: "Boots of False Tracks", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

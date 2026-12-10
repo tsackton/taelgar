@@ -17,7 +17,7 @@ POV: modern
 Near the southern edge of town, a working inn, with many cramped rooms, catering to merchants, farmers, and artisans with business in town.
 
 %%^Metadata:names:v1%%
-- {"name": "The Resting Ox", "language": "unknown"}
+- {name: "The Resting Ox", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

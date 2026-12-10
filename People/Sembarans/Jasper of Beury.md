@@ -26,7 +26,7 @@ POV: 1710s
 A robber and highwayman in his youth on the stretch of the [[Great South Road]] between [[Beury]] and [[Dallet]], he was caught and fined. He has since reformed and worked as a crown messenger for many years. In the last few years he has returned to Beury for reasons he is generally silent about and has worked as hired labor as well as occasionally doing jobs for [[Erick Murtha]].
 
 %%^Metadata:names:v1%%
-- {"name": "Jasper", "language": "unknown"}
+- {name: "Jasper", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

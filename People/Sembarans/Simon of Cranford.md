@@ -27,7 +27,7 @@ The toll keeper for the [[Barony of Aveil]] in Cranford and an important figure 
 %% No details; he came up as a "town grandee" in [[Cleenseau - Session 17]] but otherwise no significant details %%
 
 %%^Metadata:names:v1%%
-- {"name": "Simon of Cranford", "language": "Sembaran", "pronunciation": "SY-mun uhv CRAN-ford", "notes": "Combines the accepted Cran-ford in [[Cranford]] with the English-style Simon and of readings from [[Languages]]; the complete name remains proposed.", "status": "proposed"}
+- {name: "Simon of Cranford", language: "Sembaran", pronunciation: "SY-mun uhv CRAN-ford", notes: "Combines the accepted Cran-ford in [[Cranford]] with the English-style Simon and of readings from [[Languages]]; the complete name remains proposed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

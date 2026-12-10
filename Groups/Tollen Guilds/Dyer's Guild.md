@@ -19,7 +19,7 @@ A powerful trade guild in [[Tollen]], known for the famous "[[Tollen Dyes|Tollen
 %% patron is The Sibyl - possibly support the Temple of the Sibyl in Tollen? %%
 
 %%^Metadata:names:v1%%
-- {"name": "Dyer's Guild", "language": "unknown"}
+- {name: "Dyer's Guild", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

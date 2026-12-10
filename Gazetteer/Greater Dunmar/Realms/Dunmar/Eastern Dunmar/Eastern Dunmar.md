@@ -22,7 +22,7 @@ Eastern Dunmar remains a highly significant religious site, however. The [[Shaku
 The densest settlement in this area, outside the villages of the [[Red Mesa]], is on the northern plains north and west of the [[Gomat|Gomat Oasis]], known as the [[Samtal]]. This region gets more rain than the [[Karawa Desert]] and supports nomadic grazing and herding, largely of sheep and goats.
 
 %%^Metadata:names:v1%%
-- {"name": "Eastern Dunmar", "role": "primary", "language": "Common"}
+- {name: "Eastern Dunmar", role: "primary", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

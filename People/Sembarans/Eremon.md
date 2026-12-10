@@ -35,7 +35,7 @@ A few notes on him - he is the one that was dreaming of the Redcap, and also who
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Eremon","language":"Sembaran","pronunciation":"eh-reh-MOH(n)","notes":"Proposed from the southern Sembaran French analogue in [[Languages]]: three syllables, e as eh, and final on as a nasal rounded vowel; emphasis falls at the end of the name group. The parenthesized n marks nasalization. An English EH-reh-mon remains possible; no accepted pronunciation is recorded.","status":"proposed"}
+- {name: "Eremon",language: "Sembaran",pronunciation: "eh-reh-MOH(n)",notes: "Proposed from the southern Sembaran French analogue in [[Languages]]: three syllables, e as eh, and final on as a nasal rounded vowel; emphasis falls at the end of the name group. The parenthesized n marks nasalization. An English EH-reh-mon remains possible; no accepted pronunciation is recorded.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

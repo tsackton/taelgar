@@ -47,8 +47,8 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Essfords", "language": "Sembaran", "pronunciation": "ESS-fordz", "status": "documented", "notes": "[[Arthur Essford]] and [[Rinault Essford]] record the accepted surname pronunciation ESS-ford in frontmatter and Sembaran in documented name entries; the family plural adds the ordinary voiced z ending."}
-- {"name": "Essford", "role": "alias", "language": "Sembaran", "pronunciation": "ESS-ford", "status": "documented", "notes": "Accepted surname component in the frontmatter of [[Arthur Essford]] and [[Rinault Essford]]."}
+- {name: "Essfords", language: "Sembaran", pronunciation: "ESS-fordz", status: "documented", notes: "[[Arthur Essford]] and [[Rinault Essford]] record the accepted surname pronunciation ESS-ford in frontmatter and Sembaran in documented name entries; the family plural adds the ordinary voiced z ending."}
+- {name: "Essford", role: "alias", language: "Sembaran", pronunciation: "ESS-ford", status: "documented", notes: "Accepted surname component in the frontmatter of [[Arthur Essford]] and [[Rinault Essford]]."}
 %%^End%%
 
 %%^povNotes:v1%%

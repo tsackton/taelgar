@@ -46,7 +46,7 @@ locations:
 %% Map review. 179.168. I used the city symbol between the Kulthul and Istaros on the Upper Istaros map, matching the two rivers named in the article. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Uzgukhar", "language": "unknown", "pronunciation": "ooz-goo-KHAR", "status": "proposed", "notes": "A cultural-pattern proposal informed by the Orcish Turkic analogue inherited by Free Orcish in [[Languages]]: u as oo, hard g, kh as a rough back-of-mouth fricative, open ah, and tentative final stress. The People of the Rainbow context supports consulting that naming pattern, but it does not prove the name language or exact in-world phonology; no accepted pronunciation was found in the city, realm, or relevant session records."}
+- {name: "Uzgukhar", language: "unknown", pronunciation: "ooz-goo-KHAR", status: "proposed", notes: "A cultural-pattern proposal informed by the Orcish Turkic analogue inherited by Free Orcish in [[Languages]]: u as oo, hard g, kh as a rough back-of-mouth fricative, open ah, and tentative final stress. The People of the Rainbow context supports consulting that naming pattern, but it does not prove the name language or exact in-world phonology; no accepted pronunciation was found in the city, realm, or relevant session records."}
 %%^End%%
 
 %%^povNotes:v1%%

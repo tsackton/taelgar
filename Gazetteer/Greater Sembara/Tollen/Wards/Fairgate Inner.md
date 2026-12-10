@@ -22,7 +22,7 @@ only very light vibes here - faces northern hinterland, so maybe some agricultur
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Fairgate Inner", "language": "Common"}
+- {name: "Fairgate Inner", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

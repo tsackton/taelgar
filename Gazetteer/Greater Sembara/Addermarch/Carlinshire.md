@@ -31,7 +31,7 @@ The [[Torvaine Forest]] is a mixed hardwood forest; the [[Umber]] cuts through i
 On the higher slopes of [[Carlinshire]] are the highland moors, divided into the lower rolling hills of the [[Stonewolds]] to the west, and the steeper, wind-swept plains of the [[Highmoor]] to the east and north on the edges of the highest peaks of the [[Mostreve Hills]]. This land is lightly settled, with only one significant town ([[Roscombe]]), though numerous tiny villages dot the moors, sustained by hardy crops, sheep, and hearty highland cattle.
 
 %%^Metadata:names:v1%%
-- {"name": "Carlinshire", "language": "unknown", "pronunciation": "CAR-lin-shur", "status": "proposed", "notes": "The English analogue for northern Sembaran and Addermarch in [[Languages]] supports hard c, short a and i, first-syllable stress, and reduced shire as shur. The French and Welsh influences on Addermarian do not establish a competing reading of this English-shaped compound. Exact in-world pronunciation remains unconfirmed."}
+- {name: "Carlinshire", language: "unknown", pronunciation: "CAR-lin-shur", status: "proposed", notes: "The English analogue for northern Sembaran and Addermarch in [[Languages]] supports hard c, short a and i, first-syllable stress, and reduced shire as shur. The French and Welsh influences on Addermarian do not establish a competing reading of this English-shaped compound. Exact in-world pronunciation remains unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

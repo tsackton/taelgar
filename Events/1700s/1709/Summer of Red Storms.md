@@ -21,7 +21,7 @@ Researched by [[Govir]] in the [[Tokra]] [[Archives]].
 %%SECRET[v2:3344afa60fbbff7bd72bfb850594b7d6]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Summer of Red Storms", "language": "unknown"}
+- {name: "Summer of Red Storms", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

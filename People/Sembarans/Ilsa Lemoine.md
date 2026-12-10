@@ -19,7 +19,7 @@ Ilsa Lemoine commanded the [[Army of the West]]. In January 1720, during the und
 %% Although never accused directly, and although it never came up in play, the theory was that she was swayed by [[Malach]] and mismanaged the army. She is no longer a general although the exact details need to be worked out and she only came up in play very loosely %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ilsa Lemoine", "language": "Sembaran", "pronunciation": "IL-sah luh-MWAHN", "notes": "Proposed using [[Languages]]: familiar IL-sah with French-style Lemoine (oi as wah, pronounced n, silent final e).", "status": "proposed"}
+- {name: "Ilsa Lemoine", language: "Sembaran", pronunciation: "IL-sah luh-MWAHN", notes: "Proposed using [[Languages]]: familiar IL-sah with French-style Lemoine (oi as wah, pronounced n, silent final e).", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

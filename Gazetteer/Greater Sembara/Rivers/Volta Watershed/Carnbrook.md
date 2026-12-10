@@ -22,7 +22,7 @@ A small brook that flows through [[Tollen]] in culverts.
 %% The name comes from the Skaer Kvernabok (Mill Brook); during the original settlement this brook was the original walls and was used as a mill stream %%
 
 %%^Metadata:names:v1%%
-- {"name": "Carnbrook", "language": "unknown", "pronunciation": "KARN-brook", "status": "proposed", "notes": "The Tollish English analogue in [[Languages]] favors initial stress, hard c, ar as in car, and brook with the vowel of book. The shared noncanonical comment proposes derivation from Skaer Kvernabok, meaning Mill Brook, and associates it with early milling and an ambiguously worded original boundary; these historical claims remain for human adoption. The accepted source language and pronunciation are not established."}
+- {name: "Carnbrook", language: "unknown", pronunciation: "KARN-brook", status: "proposed", notes: "The Tollish English analogue in [[Languages]] favors initial stress, hard c, ar as in car, and brook with the vowel of book. The shared noncanonical comment proposes derivation from Skaer Kvernabok, meaning Mill Brook, and associates it with early milling and an ambiguously worded original boundary; these historical claims remain for human adoption. The accepted source language and pronunciation are not established."}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -28,7 +28,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Dunfry Regiment", "language": "unknown", "pronunciation": "DUN-fry REJ-ih-ment", "status": "proposed", "notes": "Proposal favoring the English strand of the Sembaran analogue in [[Languages]]: Dun rhymes with done, fry with sky, initial stress, and ordinary English Regiment. The final y and stress are not documented; the French strand could instead favor a final ee and later prominence. The component [[Dunfry]] records no accepted pronunciation."}
+- {name: "Dunfry Regiment", language: "unknown", pronunciation: "DUN-fry REJ-ih-ment", status: "proposed", notes: "Proposal favoring the English strand of the Sembaran analogue in [[Languages]]: Dun rhymes with done, fry with sky, initial stress, and ordinary English Regiment. The final y and stress are not documented; the French strand could instead favor a final ee and later prominence. The component [[Dunfry]] records no accepted pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

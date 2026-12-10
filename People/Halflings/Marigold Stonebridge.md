@@ -33,7 +33,7 @@ An old, wrinkled halfling, often quiet and sleepy, but with surprising wit. The 
 She knows much of the history of The Crossroads Inn and is proud of its ancient heritage.
 
 %%^Metadata:names:v1%%
-- {"name": "Marigold Stonebridge", "language": "unknown"}
+- {name: "Marigold Stonebridge", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

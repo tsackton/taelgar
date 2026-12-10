@@ -23,7 +23,7 @@ Emmeline of Fellburn is a priest who wrote eloquently about her experience of re
 %% no time context or specific deity invented. presumably a non-trivial power level if she was important enough to be raised from the dead %%
 
 %%^Metadata:names:v1%%
-- {"name": "Emmeline", "language": "Sembaran", "pronunciation": "EM-uh-line", "notes": "English pronunciation selected by the user. 'Of Fellburn' is a geographic descriptor, not part of her name; her period and intended naming tradition are unrecorded.", "status": "documented"}
+- {name: "Emmeline", language: "Sembaran", pronunciation: "EM-uh-line", notes: "English pronunciation selected by the user. 'Of Fellburn' is a geographic descriptor, not part of her name; her period and intended naming tradition are unrecorded.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

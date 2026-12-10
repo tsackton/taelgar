@@ -96,7 +96,7 @@ Discussion and brainstorming links:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Mawaran Religion", "language": "unknown", "pronunciation": "mah-WAHR-ahn rih-LIJ-uhn", "status": "proposed", "notes": "Uses the recorded mah-WAHR reading of Mawar in [[Mawar Confederacy]], with the English adjectival ending -an and ordinary English Religion. The complete displayed form and its stress remain proposed; its language is unestablished."}
+- {name: "Mawaran Religion", language: "unknown", pronunciation: "mah-WAHR-ahn rih-LIJ-uhn", status: "proposed", notes: "Uses the recorded mah-WAHR reading of Mawar in [[Mawar Confederacy]], with the English adjectival ending -an and ordinary English Religion. The complete displayed form and its stress remain proposed; its language is unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%

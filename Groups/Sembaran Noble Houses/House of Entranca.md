@@ -17,7 +17,7 @@ POV: modern
 An ancient noble house in Sembara. Historically they claimed to trace their ancestry to [[Willibard the Dragonslayer]], a possibly mythical Sembaran knight, who was said to have slain Azaroth the Accursed, an acid-spitting dragon, said to have terrorized the [[Aine Hills]] after the [[Fall of Drankor]]. Chiefly known as the noble house of the first monarchs of Sembara, and obscure and of little importance since the [[Great War]].
 
 %%^Metadata:names:v1%%
-- {"name": "House of Entranca", "language": "unknown", "pronunciation": "HOUSE of ahn-trahn-KAH", "status": "proposed", "notes": "No recorded pronunciation was found for Entranca. This proposal uses the French strand of the Sembaran naming analogue in [[Languages]]: en and an are nasalized ahn, tr and hard c are retained, and the final syllable carries phrase stress. This is an adaptation, not established in-world phonology; an English-strand en-TRAN-kah reading is also possible."}
+- {name: "House of Entranca", language: "unknown", pronunciation: "HOUSE of ahn-trahn-KAH", status: "proposed", notes: "No recorded pronunciation was found for Entranca. This proposal uses the French strand of the Sembaran naming analogue in [[Languages]]: en and an are nasalized ahn, tr and hard c are retained, and the final syllable carries phrase stress. This is an adaptation, not established in-world phonology; an English-strand en-TRAN-kah reading is also possible."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -21,7 +21,7 @@ POV: 1748
 Mikel, the brother of [[Clara|Clara of Suwi]], was kidnapped by the [[Havoc Host]] during the [[Great Library Session Notes - Arc 4|Havoc Host raids in Suwi]]. Though the [[Silver Tempests]] destroyed the [[Aboleths|aboleth]] behind the Havoc Host attacks, Mikel's later fate is not recorded.
 
 %%^Metadata:names:v1%%
-- {"name": "Mikel", "language": "unknown", "pronunciation": "MEE-kel", "notes": "Cautious spelling-based proposal: initial m, first-syllable ee, hard k, unstressed el, and initial stress; no name-specific language or accepted pronunciation is recorded.", "status": "proposed"}
+- {name: "Mikel", language: "unknown", pronunciation: "MEE-kel", notes: "Cautious spelling-based proposal: initial m, first-syllable ee, hard k, unstressed el, and initial stress; no name-specific language or accepted pronunciation is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

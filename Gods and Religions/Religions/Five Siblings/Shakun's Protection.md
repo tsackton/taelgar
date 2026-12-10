@@ -16,7 +16,7 @@ The name for the magical protection that deters enemies of Dunmar from entering 
 %%SECRET[v2:b164dd6a3e70bf6b40f7a9d3153ab693]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Shakun's Protection", "language": "unknown", "pronunciation": "SHAH-koonz pruh-TEK-shun", "status": "proposed", "notes": "The Shakun component follows the accepted SHAH-koon in [[Shakun]] and [[Temple of Shakun]]; the possessive and Protection use ordinary English pronunciation. The complete name remains a proposal."}
+- {name: "Shakun's Protection", language: "unknown", pronunciation: "SHAH-koonz pruh-TEK-shun", status: "proposed", notes: "The Shakun component follows the accepted SHAH-koon in [[Shakun]] and [[Temple of Shakun]]; the possessive and Protection use ordinary English pronunciation. The complete name remains a proposal."}
 %%^End%%
 
 %%^povNotes:v1%%

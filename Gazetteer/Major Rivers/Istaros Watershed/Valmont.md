@@ -18,7 +18,7 @@ POV: modern
 The Valmont flows south from [[Addermarch]] and, with the [[Andonne]], is one of the primary inflows to [[Lake Aeulian]]. It largely passes through uninhabited land, and forms part of the border of the [[Darkwood]].
 
 %%^Metadata:names:v1%%
-- {"name":"Valmont","language":"unknown","pronunciation":"VAL-mont","status":"proposed","notes":"Preferred proposal using the English side of the Sembaran analogues in [[Languages]], regional guidance for Addermarch: short a, initial stress, and sounded final nt. A French-side alternative is val-MOHN, nasalizing the final vowel and omitting final consonants. The name language is unknown; human confirmation is required."}
+- {name: "Valmont",language: "unknown",pronunciation: "VAL-mont",status: "proposed",notes: "Preferred proposal using the English side of the Sembaran analogues in [[Languages]], regional guidance for Addermarch: short a, initial stress, and sounded final nt. A French-side alternative is val-MOHN, nasalizing the final vowel and omitting final consonants. The name language is unknown; human confirmation is required."}
 %%^End%%
 
 %%^Metadata:map:v2%%

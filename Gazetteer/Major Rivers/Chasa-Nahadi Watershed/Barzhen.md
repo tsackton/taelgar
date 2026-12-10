@@ -27,7 +27,7 @@ The hydrology of the [[Blackwater Fens]] is a bit complicated with several small
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Barzhen", "language": "Old Northros", "status":"documented", "pronunciation":"bar-SHEN", "notes":"The article explicitly derives the name from the old Northros word meaning heavy, slow.","meaning":"heavy, slow"}
+- {name: "Barzhen", language: "Old Northros", status: "documented", pronunciation: "bar-SHEN", notes: "The article explicitly derives the name from the old Northros word meaning heavy, slow.",meaning: "heavy, slow"}
 %%^End%%
 
 %%^Metadata:map:v2%%

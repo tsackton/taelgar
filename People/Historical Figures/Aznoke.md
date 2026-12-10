@@ -24,7 +24,7 @@ Her cosmology is rooted in lizardfolk images of flow, balance, ancestry, and ret
 Later scholars cite Aznoké because her Plane of Blossoming Currents and Plane of Still Waters resemble later speculation about the Positive and Negative Energy Planes. Her work, however, is not merely a technical classification of planes. It is a mystical account of the multiverse as a natural cycle of energy flows.
 
 %%^Metadata:names:v1%%
-- {"name": "Aznoké", "language": "Lizardling", "status": "proposed", "pronunciation": "ahs-no-KEH", "notes": "Basque-informed proposal from the Lizardling analogue in [[Languages]]: z is an s-like sibilant, k stays hard, vowels are ah/oh/eh, and the written final accent motivates final stress; exact in-world pronunciation is unrecorded."}
+- {name: "Aznoké", language: "Lizardling", status: "proposed", pronunciation: "ahs-no-KEH", notes: "Basque-informed proposal from the Lizardling analogue in [[Languages]]: z is an s-like sibilant, k stays hard, vowels are ah/oh/eh, and the written final accent motivates final stress; exact in-world pronunciation is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

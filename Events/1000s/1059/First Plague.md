@@ -28,7 +28,7 @@ The basic vibe of the two "plagues":
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "First Plague", "language": "unknown"}
+- {name: "First Plague", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

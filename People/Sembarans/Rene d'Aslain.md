@@ -20,7 +20,7 @@ POV: modern
 A nephew of [[Isabeau D'Aslain]] noted for artistic skill.
 
 %%^Metadata:names:v1%%
-- {"name": "Rene d'Aslain", "language": "unknown", "pronunciation": "ruh-NAY dahz-LANE", "status": "proposed", "notes": "The French analogue for southern Sembaran in [[Languages]] supports the René reading ruh-NAY, with a light first vowel; [[Aslain]] supplies accepted Ahz-lane for the family-name component, prefixed by d. The full name remains a proposal."}
+- {name: "Rene d'Aslain", language: "unknown", pronunciation: "ruh-NAY dahz-LANE", status: "proposed", notes: "The French analogue for southern Sembaran in [[Languages]] supports the René reading ruh-NAY, with a light first vowel; [[Aslain]] supplies accepted Ahz-lane for the family-name component, prefixed by d. The full name remains a proposal."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ The broad, flat terrain stretching from the [[Yuvanti Mountains]] west to the [[
 The city of [[Nayahar]] is the largest settlement in this region.
 
 %%^Metadata:names:v1%%
-- {"name": "Nayan Floodplains", "language": "unknown", "pronunciation": "NYE-ann FLUD-playnz", "notes": "Proposed complete form using the accepted Nayan component in [[Marathu]] (NYE-ann muh-RAH-too), followed by ordinary English floodplains; the full geographic name is not explicitly pronounced or assigned a language.", "status": "proposed"}
+- {name: "Nayan Floodplains", language: "unknown", pronunciation: "NYE-ann FLUD-playnz", notes: "Proposed complete form using the accepted Nayan component in [[Marathu]] (NYE-ann muh-RAH-too), followed by ordinary English floodplains; the full geographic name is not explicitly pronounced or assigned a language.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

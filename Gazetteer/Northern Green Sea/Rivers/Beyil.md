@@ -19,7 +19,7 @@ POV: modern
 The Beyil, from the Urskan word for "White", is a slow, winding river that flows from the [[Yengorza Mountains]] to the [[Green Sea]]. After quickly cascading from the mountains to the flat coastal plains, the Beyil becomes wide and slow, winding across the flat lowlands. In the summer months, it is navigable for much of its length by river boat, and in the winter months, once frozen, by sledge.
 
 %%^Metadata:names:v1%%
-- {"name": "Beyil", "language": "Urskan", "pronunciation": "BEY-eel", "meaning": "White", "status": "documented"}
+- {name: "Beyil", language: "Urskan", pronunciation: "BEY-eel", meaning: "White", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

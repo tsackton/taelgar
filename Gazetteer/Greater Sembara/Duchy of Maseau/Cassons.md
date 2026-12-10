@@ -17,7 +17,7 @@ POV: modern
 The main town in southern [[Duchy of Maseau|Maseau]] is the border fort of Cassons. Once an important town on the road from [[Isingue]] to [[Embry]], it is a shadow of its former self and is dotted with ruins and abandoned buildings. It is a dry and dusty place, just far enough south to get choking ash storms in the summer, and the people eke out a meager living on the proceeds from trade along the [[Maseau - Dunmar Road]] and food shipments from [[Duchy of Maseau|Maseau]], designed to encourage a defense here. In the hinterlands of Cassons a small number of ranchers have established themselves along the ruins of the [[Great South Road]], and the forts of the Marcher Lords dot the ranchlands for several days' ride south.
 
 %%^Metadata:names:v1%%
-- {"name": "Cassons", "language": "unknown", "pronunciation": "kah-SOHN", "status": "proposed", "notes": "Proposed from the French analogues for southern Sembaran and northern Isinguese in [[Languages]], appropriate regional guidance for Maseau: hard c, a as ah, and final ons as a nasal oh sound without a pronounced s. The exact name language and nasal realization remain unconfirmed."}
+- {name: "Cassons", language: "unknown", pronunciation: "kah-SOHN", status: "proposed", notes: "Proposed from the French analogues for southern Sembaran and northern Isinguese in [[Languages]], appropriate regional guidance for Maseau: hard c, a as ah, and final ons as a nasal oh sound without a pronounced s. The exact name language and nasal realization remain unconfirmed."}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -18,7 +18,7 @@ POV: modern
 Leandros of Drankor was a Drankorian natural historian who devoted his career to cataloging strange creatures both from the [[Material Plane]] and beyond. His treatise, [[On the Mysteries of the Infinite Depths]], is a major source for later accounts of the denizens of the [[Elemental Plane of Water]].
 
 %%^Metadata:names:v1%%
-- {"name": "Leandros of Drankor", "language": "Drankorian", "status": "proposed", "pronunciation": "leh-AHN-dross of DRAHN-kor", "notes": "Proposal from the Classical Latin and occasional Classical Greek analogue in [[Languages]]: the Greek-shaped Leandros retains separate e and a vowels, hard d, and an os ending; Drankor uses hard k and an unreduced final or. The connective of is the displayed English byname. Stress and vowel quantity are not recorded in-world."}
+- {name: "Leandros of Drankor", language: "Drankorian", status: "proposed", pronunciation: "leh-AHN-dross of DRAHN-kor", notes: "Proposal from the Classical Latin and occasional Classical Greek analogue in [[Languages]]: the Greek-shaped Leandros retains separate e and a vowels, hard d, and an os ending; Drankor uses hard k and an unreduced final or. The connective of is the displayed English byname. Stress and vowel quantity are not recorded in-world."}
 %%^End%%
 
 %%^povNotes:v1%%

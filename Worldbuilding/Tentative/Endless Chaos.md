@@ -22,7 +22,7 @@ So for now I have leaned into the "might not exist" vibe.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Endless Chaos", "language": "unknown"}
+- {name: "Endless Chaos", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

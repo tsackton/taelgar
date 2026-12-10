@@ -21,7 +21,7 @@ POV: modern
 A fire giant lieutenant in [[Cha'mutte]]'s army during the [[Great War]], killed by Deno'qai warriors in the Battle of Endless Dark, and bound as a ghost to bring revenge on the [[Hobgoblins]] who would not fight.
 
 %%^Metadata:names:v1%%
-- {"name": "Zegron", "language": "Giant", "pronunciation": "TSEH-grohn", "notes": "Proposed from the Old Norse analogue for Giant in [[Languages]]: first-syllable stress, z interpreted as ts, hard g, and pure e/o vowels. The initial z is unusual for a borrowed name and may instead be an adapted z sound; no exact in-world rule settles that choice.", "status": "proposed"}
+- {name: "Zegron", language: "Giant", pronunciation: "TSEH-grohn", notes: "Proposed from the Old Norse analogue for Giant in [[Languages]]: first-syllable stress, z interpreted as ts, hard g, and pure e/o vowels. The initial z is unusual for a borrowed name and may instead be an adapted z sound; no exact in-world rule settles that choice.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

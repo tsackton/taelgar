@@ -30,7 +30,7 @@ Rose is an elderly halfling woman who sails with the Wave Dancer as a musician. 
 - [[Pearl Brightmoon]], cousin by marriage
 
 %%^Metadata:names:v1%%
-- {"name": "Rose Brightmoon", "language": "unknown"}
+- {name: "Rose Brightmoon", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

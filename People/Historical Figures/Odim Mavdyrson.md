@@ -22,7 +22,7 @@ POV: modern
 A fire giant, the son of [[Mavdyr]] (who was killed in the [[Fire War]]). Sought [[Dwarves]] for revenge; killed in the process but not before seeing [[Hagrim]] turn on [[Nora Silverspark|Nora]].
 
 %%^Metadata:names:v1%%
-- {"name": "Odim Mavdyrson", "language": "unknown", "pronunciation": "OH-dim MAHV-dür-son", "notes": "Proposed using the Old Norse analogue for Giant in [[Languages]]: initial stress in each name, sounded v and r, an open a, and y as rounded ee (ü). Vowel lengths are not marked in the spelling, so the English-readable rendering and exact name language remain uncertain.", "status": "proposed"}
+- {name: "Odim Mavdyrson", language: "unknown", pronunciation: "OH-dim MAHV-dür-son", notes: "Proposed using the Old Norse analogue for Giant in [[Languages]]: initial stress in each name, sounded v and r, an open a, and y as rounded ee (ü). Vowel lengths are not marked in the spelling, so the English-readable rendering and exact name language remain uncertain.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -43,7 +43,7 @@ A formidable [[Orcs|orc]] woman in her prime, with pale green skin, Murook is us
 %%SECRET[v2:92cc5f0a1a2eb75466634bac4fc4e63e]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Murook", "language": "unknown", "pronunciation": "moo-ROOK", "status": "proposed", "notes": "Turkic-informed adaptation using the Orcish analogue in [[Languages]]: u and the nonstandard oo spelling are read as rounded oo vowels, with a sounded r, hard final k, and proposed final-syllable stress. Exact Orcish vowel length and stress are not established; the name language itself is not documented."}
+- {name: "Murook", language: "unknown", pronunciation: "moo-ROOK", status: "proposed", notes: "Turkic-informed adaptation using the Orcish analogue in [[Languages]]: u and the nonstandard oo spelling are read as rounded oo vowels, with a sounded r, hard final k, and proposed final-syllable stress. Exact Orcish vowel length and stress are not established; the name language itself is not documented."}
 %%^End%%
 
 %%^povNotes:v1%%

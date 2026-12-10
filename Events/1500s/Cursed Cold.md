@@ -25,7 +25,7 @@ See also information in [[Stories of Tyrwingha for Profit]].
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Cursed Cold", "language": "unknown"}
+- {name: "Cursed Cold", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

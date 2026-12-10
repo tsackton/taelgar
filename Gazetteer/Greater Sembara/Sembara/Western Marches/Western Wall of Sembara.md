@@ -25,7 +25,7 @@ It likely was created in at least two or three phases, and at least one of the p
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Western Wall of Sembara", "language": "unknown", "pronunciation": "WES-tern wall uv sem-BAH-rah", "status": "proposed", "notes": "Proposed complete form combines ordinary English Western Wall of with the accepted Sembara component sem-BAH-rah recorded explicitly in [[Greater Sembara]] and documented in [[Sembara]]. The complete title pronunciation remains proposed; the name’s source language is not established."}
+- {name: "Western Wall of Sembara", language: "unknown", pronunciation: "WES-tern wall uv sem-BAH-rah", status: "proposed", notes: "Proposed complete form combines ordinary English Western Wall of with the accepted Sembara component sem-BAH-rah recorded explicitly in [[Greater Sembara]] and documented in [[Sembara]]. The complete title pronunciation remains proposed; the name’s source language is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

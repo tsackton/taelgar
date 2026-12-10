@@ -25,7 +25,7 @@ POV: modern
 The eldest son of [[Eloise|Eloise]], he ruled Sembara after the [[Interregnum of 1568]]. He was a mostly ineffectual king and was partly selected as a compromise because he had no children and thus no immediate heir. He was known to be close to his husband, Alfred.
 
 %%^Metadata:names:v1%%
-- {"name": "Wisym I", "language": "Sembaran", "pronunciation": "WIZ-im the First", "notes": "Proposed using the English side of the French and English analogues for Sembaran in [[Languages]]: initial w, short i, voiced intervocalic s, an unstressed ih sound for y, and first-syllable stress. A French-influenced wee-ZEEM reading with final prominence is another possibility. The regnal I is read the First; no accepted in-world reading is recorded.", "status": "proposed"}
+- {name: "Wisym I", language: "Sembaran", pronunciation: "WIZ-im the First", notes: "Proposed using the English side of the French and English analogues for Sembaran in [[Languages]]: initial w, short i, voiced intervocalic s, an unstressed ih sound for y, and first-syllable stress. A French-influenced wee-ZEEM reading with final prominence is another possibility. The regnal I is read the First; no accepted in-world reading is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

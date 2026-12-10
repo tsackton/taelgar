@@ -26,7 +26,7 @@ Note: Anne died in 1583, presumably some months after the geas attempt in 1582.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Attempted Geas of Elaine I", "language": "unknown"}
+- {name: "Attempted Geas of Elaine I", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

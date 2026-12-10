@@ -25,7 +25,7 @@ The Veldari Family is one of the four major oligarch families controlling [[Char
 Though small, they are powerful in Chardon, and frequently act to quash rumors of bribery and shady dealings with the [[Chamber of Stamps]].
 
 %%^Metadata:names:v1%%
-- {"name": "Veldari Family", "language": "unknown", "pronunciation": "vel-DAR-ee", "status": "documented"}
+- {name: "Veldari Family", language: "unknown", pronunciation: "vel-DAR-ee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

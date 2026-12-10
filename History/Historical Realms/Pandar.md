@@ -16,7 +16,7 @@ POV: modern
 Pandar was the secretive northern kingdom ruled by [[Cha'mutte]] and used as a staging ground for his armies. Sustained almost entirely by magic, Pandar collapsed upon Cha'mutte's death.
 
 %%^Metadata:names:v1%%
-- {"name": "Pandar", "language": "unknown", "pronunciation": "PAN-dar", "notes": "Cautious spelling-based proposal: first-syllable stress, short a as in pan, and final dar; the source language is not established.", "status": "proposed"}
+- {name: "Pandar", language: "unknown", pronunciation: "PAN-dar", notes: "Cautious spelling-based proposal: first-syllable stress, short a as in pan, and final dar; the source language is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

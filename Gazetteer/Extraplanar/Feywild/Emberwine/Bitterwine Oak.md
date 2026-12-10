@@ -30,7 +30,7 @@ Those who approach the Bitterwine Oak invariably hear the call of the revel: whi
 %%SECRET[v2:eae03e404d2b217b566d0426220fa1c6]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Bitterwine Oak","language":"unknown"}
+- {name: "Bitterwine Oak",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

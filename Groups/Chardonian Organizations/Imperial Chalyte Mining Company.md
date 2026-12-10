@@ -24,7 +24,7 @@ DM notes / sources
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Imperial Chalyte Mining Company", "language": "unknown", "pronunciation": "im-PEER-ee-uhl CHAY-lite MY-ning KUM-puh-nee", "status": "proposed", "notes": "The component Chalyte is explicitly pronounced CHAY-lite in [[Chalyte Levels]] and the documented name entry in [[Chalyte Hills]]; the remaining words use ordinary English readings. This complete company-name pronunciation is proposed; its in-world language is not established."}
+- {name: "Imperial Chalyte Mining Company", language: "unknown", pronunciation: "im-PEER-ee-uhl CHAY-lite MY-ning KUM-puh-nee", status: "proposed", notes: "The component Chalyte is explicitly pronounced CHAY-lite in [[Chalyte Levels]] and the documented name entry in [[Chalyte Hills]]; the remaining words use ordinary English readings. This complete company-name pronunciation is proposed; its in-world language is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

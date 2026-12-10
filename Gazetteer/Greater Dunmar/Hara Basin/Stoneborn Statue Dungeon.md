@@ -21,7 +21,7 @@ In the plains north of [[Tokra]] is a massive statue of a stoneborn warrior, of 
 %%SECRET[v2:ce0040599961db8705becc9ad916f141]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Stoneborn Statue Dungeon", "language": "unknown"}
+- {name: "Stoneborn Statue Dungeon", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

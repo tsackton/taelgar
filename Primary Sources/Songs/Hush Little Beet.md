@@ -35,7 +35,7 @@ If from nightmares you try to flee,
 Granny claims your soul for tea.
 
 %%^Metadata:names:v1%%
-- {"name": "Hush Little Beet", "language": "Common", "status": "inferred"}
+- {name: "Hush Little Beet", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

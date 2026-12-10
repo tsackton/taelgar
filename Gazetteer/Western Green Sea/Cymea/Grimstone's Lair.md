@@ -26,7 +26,7 @@ On October 18th, 1748, the [[Labyrinth Prisoners]] descended into the lair, dest
  %%
 
 %%^Metadata:names:v1%%
-- {"name": "Grimstone's Lair", "language": "unknown", "notes": "The possessive descriptive name uses ordinary English words and needs no pronunciation guide."}
+- {name: "Grimstone's Lair", language: "unknown", notes: "The possessive descriptive name uses ordinary English words and needs no pronunciation guide."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -25,7 +25,7 @@ It was during this war that the old fortress of [[Raven's Hold]] was occupied by
 %%SECRET[v2:d5dc4e5514e005987f3b3f9424b56d9f]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Northern War", "language": "unknown"}
+- {name: "Northern War", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

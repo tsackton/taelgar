@@ -34,7 +34,7 @@ The king of Sembara in the 1740s, he is a quiet ruler and has largely maintained
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Arryn III", "role": "regnal", "language": "unknown", "pronunciation": "AR-in the Third", "notes": "The article says he was named after [[Arryn I]]. Proposed reading uses the Welsh analogue for their Tyrwinghan context in [[Languages]]: a as in father, final y as short i, and initial stress. Sembaran English AIR-in is an alternative; the exact name language is unrecorded.", "status": "proposed"}
+- {name: "Arryn III", role: "regnal", language: "unknown", pronunciation: "AR-in the Third", notes: "The article says he was named after [[Arryn I]]. Proposed reading uses the Welsh analogue for their Tyrwinghan context in [[Languages]]: a as in father, final y as short i, and initial stress. Sembaran English AIR-in is an alternative; the exact name language is unrecorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

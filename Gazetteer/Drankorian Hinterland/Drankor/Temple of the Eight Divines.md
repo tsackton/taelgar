@@ -34,7 +34,7 @@ Before Rai left to help the monks of the Awakened Soul attempt to cleanse Isingu
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Temple of the Eight Divines", "language": "unknown"}
+- {name: "Temple of the Eight Divines", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

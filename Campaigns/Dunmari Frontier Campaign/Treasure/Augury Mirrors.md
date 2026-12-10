@@ -25,7 +25,7 @@ A set of three small silver mirrors, each about 1 foot square, that can fold up,
 %%SECRET[v2:3c67a6e3062a1f9fdf396429b9f72187]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Augury Mirrors", "language": "unknown"}
+- {name: "Augury Mirrors", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

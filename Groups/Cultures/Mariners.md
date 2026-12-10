@@ -28,7 +28,7 @@ No shared endonym is invented, and it is not known whether the original communit
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Mariners", "language": "Common", "status": "inferred", "notes": "Modern scholarly exonym, possibly Chardonian. Hkaran Mariners and Ancient Mariners are fuller forms; no ancient collective endonym is established. Common is inferred for the displayed English form, not the culture's original language."}
+- {name: "Mariners", language: "Common", status: "inferred", notes: "Modern scholarly exonym, possibly Chardonian. Hkaran Mariners and Ancient Mariners are fuller forms; no ancient collective endonym is established. Common is inferred for the displayed English form, not the culture's original language."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -21,7 +21,7 @@ The Chaudi is a large river that flows southwest from the [[Yuvanti Mountains]] 
 %% this is supposed to be a mysterious distant jungle river, known more in myth than fact. some versions of dunmar history have some Samraats claiming the territory between the Chaudi and the Shrev for Dunmar, but it has never been actually settled or controlled and it mostly wild jungle. nothing else about the Chaudi is invented %%
 
 %%^Metadata:names:v1%%
-- {"name": "Chaudi", "language": "Dunmari", "pronunciation": "CHOW-dee", "status": "documented"}
+- {name: "Chaudi", language: "Dunmari", pronunciation: "CHOW-dee", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

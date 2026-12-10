@@ -26,7 +26,7 @@ heading: false
 ```
 
 %%^Metadata:names:v1%%
-- {"name": "Deepdweller Clan", "language": "Common", "status": "documented"}
+- {name: "Deepdweller Clan", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

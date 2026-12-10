@@ -26,8 +26,8 @@ Some survivors were able to retreat to the [[Lakan Monastery]], however. While [
 The [[Dwarves]], some of the last [[Dwarves]] to abandon their strongholds in the [[Sentinel Range]], and on their way to the [[Yuvanti Mountains]], stayed for a year to help rebuild [[Tokra]], and the legacy of Dwarven construction can still be seen today. The stoneborn left, but impressed with the valor and knowledge of the Lakan monks, promised to return and provide what aid they could.
 
 %%^Metadata:names:v1%%
-- {"name": "Fire War", "language": "Common"}
-- {"name": "Mavdyr's War", "language": "Common", "role": "alias"}
+- {name: "Fire War", language: "Common"}
+- {name: "Mavdyr's War", language: "Common", role: "alias"}
 %%^End%%
 
 %%^povNotes:v1%%

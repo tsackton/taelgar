@@ -29,9 +29,9 @@ Many cartographers and poets refer to the Encircling Sea, reflecting the common 
 All these names, however, are exonyms. The peoples of the Eastern Isles and other lands bordering the ocean presumably have names of their own, but these have not yet been invented.
 
 %%^Metadata:names:v1%%
-- {"name": "Outer Ocean", "language": "Common", "status": "documented", "notes": "Common name picked up from halfling sailors of the Green Sea, for whom it denotes the ocean beyond or outside that sea, as recorded in this note."}
-- {"name": "Eastern Ocean", "role": "translated", "language": "Common", "status": "inferred", "notes": "Displayed English translation of an old Drankorian scholarly label; the original label is not recorded. The translation form is treated as Common, not as evidence for the original language of the name."}
-- {"name": "Encircling Sea", "role": "alias", "language": "unknown", "status": "documented", "notes": "Used by cartographers and poets for the belief that the Endless Ocean and Outer Ocean are one body of water surrounding the known lands, as recorded in this note."}
+- {name: "Outer Ocean", language: "Common", status: "documented", notes: "Common name picked up from halfling sailors of the Green Sea, for whom it denotes the ocean beyond or outside that sea, as recorded in this note."}
+- {name: "Eastern Ocean", role: "translated", language: "Common", status: "inferred", notes: "Displayed English translation of an old Drankorian scholarly label; the original label is not recorded. The translation form is treated as Common, not as evidence for the original language of the name."}
+- {name: "Encircling Sea", role: "alias", language: "unknown", status: "documented", notes: "Used by cartographers and poets for the belief that the Endless Ocean and Outer Ocean are one body of water surrounding the known lands, as recorded in this note."}
 %%^End%%
 
 %%^povNotes:v1%%

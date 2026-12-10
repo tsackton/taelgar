@@ -27,7 +27,7 @@ Abandoned during the [[Great War]] when the dwarves here fled south in the face 
 %%SECRET[v2:a580c0e2f80deb453f67805179594dd4]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Dwarven Outpost (Raven's Hold)", "language": "unknown"}
+- {name: "Dwarven Outpost (Raven's Hold)", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

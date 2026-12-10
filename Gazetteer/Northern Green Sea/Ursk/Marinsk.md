@@ -33,7 +33,7 @@ locations:
 %% Map review. 117.243. The settlement symbol beside “Marinsk” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
-- {"name":"Marinsk","language":"unknown","pronunciation":"muh-REENSK","status":"proposed","notes":"Proposed using the Russian analogue for Urskan in [[Languages]] as a cultural guide: reduce unstressed a toward uh, read stressed i as ee, and retain the final nsk cluster. The name's specific language and stress are unrecorded."}
+- {name: "Marinsk",language: "unknown",pronunciation: "muh-REENSK",status: "proposed",notes: "Proposed using the Russian analogue for Urskan in [[Languages]] as a cultural guide: reduce unstressed a toward uh, read stressed i as ee, and retain the final nsk cluster. The name's specific language and stress are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

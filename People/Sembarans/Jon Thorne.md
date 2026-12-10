@@ -25,7 +25,7 @@ The brother of [[Gideon Thorne]] and uncle-in-law to [[Beatrix Thorne|Beatrix]] 
 * (DR:: 1720-01-05) Was briefly ill with the zombie plague, but neither he nor anyone in his household actually became zombies
 
 %%^Metadata:names:v1%%
-- {"name": "Jon Thorne", "language": "Sembaran"}
+- {name: "Jon Thorne", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

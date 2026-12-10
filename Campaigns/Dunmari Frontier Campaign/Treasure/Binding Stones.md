@@ -33,7 +33,7 @@ The five crystals are named:
 %%SECRET[v2:a91dc77a863c8891a25efb4391c03105]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Binding Stones of Amloch", "language": "Common", "status": "documented"}
+- {name: "Binding Stones of Amloch", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

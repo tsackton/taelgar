@@ -20,7 +20,7 @@ A mysterious ancient being associated with the [[Tomb of Yerkir-Khor]], an ancie
 %%SECRET[v2:f71613c778beb6f108a5d60f6b6a419f]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Yerkir-khor", "language": "Primordial", "pronunciation": "YER-keer KHOR", "notes": "The subject-name pronunciation and language are recorded in [[Tomb of Yerkir-Khor]]. Its Terran inscription gives the epithets the Undaunted, Prince of Earth, Lord of the Rock Below, and Guardian of the Crystal Skies.", "status": "documented"}
+- {name: "Yerkir-khor", language: "Primordial", pronunciation: "YER-keer KHOR", notes: "The subject-name pronunciation and language are recorded in [[Tomb of Yerkir-Khor]]. Its Terran inscription gives the epithets the Undaunted, Prince of Earth, Lord of the Rock Below, and Guardian of the Crystal Skies.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

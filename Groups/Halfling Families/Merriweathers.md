@@ -41,7 +41,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Merriweathers", "language": "unknown", "pronunciation": "MERR-ee-weh-therz", "status": "documented", "notes": "The surname pronunciation MERR-ee-weh-ther is recorded in the frontmatter of [[Primrose Merriweather]] and [[Corrin Merriweather]]; this family plural adds the ordinary voiced z ending."}
+- {name: "Merriweathers", language: "unknown", pronunciation: "MERR-ee-weh-therz", status: "documented", notes: "The surname pronunciation MERR-ee-weh-ther is recorded in the frontmatter of [[Primrose Merriweather]] and [[Corrin Merriweather]]; this family plural adds the ordinary voiced z ending."}
 %%^End%%
 
 %%^povNotes:v1%%

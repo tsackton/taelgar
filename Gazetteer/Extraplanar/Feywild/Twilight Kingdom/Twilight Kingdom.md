@@ -20,7 +20,7 @@ It is said that the Twilight Kingdom contains a "dozen dozen" homes, at least so
 It is also rumored that somewhere in the Twilight Kingdom is a strange bottomless well of darkness on a promontory, and a lord who watches the well hoping a child might emerge once again.
 
 %%^Metadata:names:v1%%
-- {"name": "Twilight Kingdom", "language": "unknown"}
+- {name: "Twilight Kingdom", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

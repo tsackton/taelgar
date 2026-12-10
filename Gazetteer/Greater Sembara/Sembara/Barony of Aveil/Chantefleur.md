@@ -16,7 +16,7 @@ POV: modern
 Chantefleur is a fishing settlement on the north shore of [[Lake Rin]], near the mouth of the [[Auberonne]]. It has the lake's largest docks and a twice-daily ferry to [[Lynthia]].
 
 %%^Metadata:names:v1%%
-- {"name":"Chantefleur","language":"unknown","pronunciation":"shahnt-FLUHR","status":"proposed","notes":"Proposed from the French analogue for southern Sembaran place names in [[Languages]]: ch as sh, nasal an approximated ahn, t retained before fleur, and rounded eur approximated uhr with final-phrase stress. The name language and exact in-world phonology are not established."}
+- {name: "Chantefleur",language: "unknown",pronunciation: "shahnt-FLUHR",status: "proposed",notes: "Proposed from the French analogue for southern Sembaran place names in [[Languages]]: ch as sh, nasal an approximated ahn, t retained before fleur, and rounded eur approximated uhr with final-phrase stress. The name language and exact in-world phonology are not established."}
 %%^End%%
 
 %%^Metadata:map:v2%%

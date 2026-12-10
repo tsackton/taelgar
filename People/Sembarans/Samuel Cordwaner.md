@@ -21,7 +21,7 @@ Samuel Cordwaner is [[Odo Cordwaner|Odo's]] younger brother and an apprentice sm
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Samuel Cordwaner", "language": "Sembaran", "pronunciation": "SAM-yoo-ul KORD-way-ner", "notes": "Proposed from the English analogue in [[Languages]]; surname matches Odo’s proposed KORD-way-ner, with uncertain vowels.", "status": "proposed"}
+- {name: "Samuel Cordwaner", language: "Sembaran", pronunciation: "SAM-yoo-ul KORD-way-ner", notes: "Proposed from the English analogue in [[Languages]]; surname matches Odo’s proposed KORD-way-ner, with uncertain vowels.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

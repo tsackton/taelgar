@@ -29,7 +29,7 @@ She has no fixed route or typical path, but is welcome in every port along the [
 %%SECRET[v2:31affff57645f243e2aae6cb594a1429]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Pippa Goodbarrow", "language": "unknown"}
+- {name: "Pippa Goodbarrow", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

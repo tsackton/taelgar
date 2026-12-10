@@ -22,7 +22,7 @@ POV: modern
 The fifth child of [[Reginald]], Gyles founded the great House of Teckberg, based in the [[Highlands]].  
 
 %%^Metadata:names:v1%%
-- {"name": "Gyles", "language": "unknown", "status": "documented"}
+- {name: "Gyles", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

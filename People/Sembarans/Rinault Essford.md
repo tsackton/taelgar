@@ -43,7 +43,7 @@ Before [[Cleenseau - Session 08]] Rinault shares some stories of his childhood:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Rinault Essford", "language": "Sembaran", "pronunciation": "ree-NOH ESS-ford", "status": "documented", "notes": "The French strand of the Sembaran analogue in [[Languages]] gives Rinault an ee vowel and au as oh, with final lt silent; Essford is treated as an English-strand compound with short e and an audible ford. This mixed Sembaran adaptation remains proposed because no adopted pronunciation was found."}
+- {name: "Rinault Essford", language: "Sembaran", pronunciation: "ree-NOH ESS-ford", status: "documented", notes: "The French strand of the Sembaran analogue in [[Languages]] gives Rinault an ee vowel and au as oh, with final lt silent; Essford is treated as an English-strand compound with short e and an audible ford. This mixed Sembaran adaptation remains proposed because no adopted pronunciation was found."}
 %%^End%%
 
 %%^povNotes:v1%%

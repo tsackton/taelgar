@@ -24,7 +24,7 @@ The third child of [[Elaine I]] and [[Cynan]], and the founder of the cadet bran
 %% No canonical information; just exists as a name in a line of succession %%
 
 %%^Metadata:names:v1%%
-- {"name": "Derik", "language": "Sembaran", "status": "inferred"}
+- {name: "Derik", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

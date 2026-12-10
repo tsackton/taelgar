@@ -17,7 +17,7 @@ POV: modern
 An elegant inn on the west side of [[Aslain]] known for attracting performers. It is a very lively place at night, and especially beloved of several of the halfling families in town.
 
 %%^Metadata:names:v1%%
-- {"name": "The Setting Sun", "language": "unknown"}
+- {name: "The Setting Sun", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

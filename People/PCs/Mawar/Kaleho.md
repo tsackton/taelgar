@@ -23,7 +23,7 @@ POV: 1740s
 Kaleho is a sailor who regularly passes through Hamri, obsessed with rumors of merfolk.
 
 %%^Metadata:names:v1%%
-- {"name": "Kaleho", "language": "unknown", "pronunciation": "kah-LEH-hoh", "notes": "Cautious spelling-based proposal with three syllables, pronounced h, open ah and eh vowels, final oh, and provisional middle-syllable stress. The available sources establish no name language or stronger naming analogue; visiting Hamri does not establish one.", "status": "proposed"}
+- {name: "Kaleho", language: "unknown", pronunciation: "kah-LEH-hoh", notes: "Cautious spelling-based proposal with three syllables, pronounced h, open ah and eh vowels, final oh, and provisional middle-syllable stress. The available sources establish no name language or stronger naming analogue; visiting Hamri does not establish one.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

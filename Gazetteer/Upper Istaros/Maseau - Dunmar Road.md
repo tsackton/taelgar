@@ -37,7 +37,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Maseau - Dunmar Road", "role": "primary", "language": "unknown", "pronunciation": "mah-ZOH DUN-mar ROHD", "status": "proposed", "notes": "Complete-name proposal combines the accepted Maseau pronunciation in [[Duchy of Maseau]] and accepted Dunmar pronunciation in [[Dunmar]] with ordinary English Road. The complete compound itself is not recorded as an accepted pronunciation, and its name language is not established."}
+- {name: "Maseau - Dunmar Road", role: "primary", language: "unknown", pronunciation: "mah-ZOH DUN-mar ROHD", status: "proposed", notes: "Complete-name proposal combines the accepted Maseau pronunciation in [[Duchy of Maseau]] and accepted Dunmar pronunciation in [[Dunmar]] with ordinary English Road. The complete compound itself is not recorded as an accepted pronunciation, and its name language is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

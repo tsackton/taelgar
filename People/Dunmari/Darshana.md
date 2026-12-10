@@ -35,7 +35,7 @@ Owner of the eponymously named caravanserai [[Darshana's Caravanserai|Darshana's
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Darshana", "language": "Dunmari", "pronunciation": "DAR-shuh-nuh", "notes": "Using the Dunmari cultural context and the Hindi-or-other-Indo-Iranian analogue in [[Languages]], this proposal prefers a Hindi-like reading: sh is one sh sound, r is lightly tapped, initial ar is open, the unstressed a vowels are short uh sounds, and the first syllable receives emphasis. The unmarked spelling does not establish vowel length or an exact in-world pronunciation; the name language is unrecorded.", "status": "documented"}
+- {name: "Darshana", language: "Dunmari", pronunciation: "DAR-shuh-nuh", notes: "Using the Dunmari cultural context and the Hindi-or-other-Indo-Iranian analogue in [[Languages]], this proposal prefers a Hindi-like reading: sh is one sh sound, r is lightly tapped, initial ar is open, the unstressed a vowels are short uh sounds, and the first syllable receives emphasis. The unmarked spelling does not establish vowel length or an exact in-world pronunciation; the name language is unrecorded.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

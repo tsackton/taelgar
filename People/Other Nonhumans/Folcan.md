@@ -21,7 +21,7 @@ Folcan is a goblin cursespitter and leader of the goblins who kidnapped and held
 When Grimstone failed to appear for the usual ritual on October 19th, the goblins fled the estate in the resulting confusion, but Folcan's fate is not recorded.
 
 %%^Metadata:names:v1%%
-- {"name":"Folcan","language":"unknown","pronunciation":"FOHL-tsawn","status":"proposed","notes":"Tentative Katonylev-based reading using the Hungarian analogue in [[Languages]]: initial stress, rounded o approximated as oh, c as ts, and a as a rounded aw. The name is not securely assigned to Katonylev, so this model and pronunciation require confirmation."}
+- {name: "Folcan",language: "unknown",pronunciation: "FOHL-tsawn",status: "proposed",notes: "Tentative Katonylev-based reading using the Hungarian analogue in [[Languages]]: initial stress, rounded o approximated as oh, c as ts, and a as a rounded aw. The name is not securely assigned to Katonylev, so this model and pronunciation require confirmation."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -25,7 +25,7 @@ POV: modern
 One of the bandits involved in the [[Attempted Poisoning of Cleenseau]]. Local to [[Cleenseau]], he fell on hard times during the winter of 1718-1719 and was recruited to banditry by [[Francois the Bandit|François]].  He was killed by an enraged Ankheg during the battle outside the bandit lair on November 3rd.
 
 %%^Metadata:names:v1%%
-- {"name": "Terry the Bandit", "language": "Sembaran"}
+- {name: "Terry the Bandit", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

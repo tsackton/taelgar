@@ -30,7 +30,7 @@ In DR 1748, this shield was [[Session 53 (DuFr)|gifted]] to [[Delwath]] by [[Eno
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Deno'qai Lynx Shield", "language": "Common", "status": "documented"}
+- {name: "Deno'qai Lynx Shield", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

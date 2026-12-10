@@ -74,7 +74,7 @@ Mostly will be happy to see elf, especially curious about where he is from and i
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Baz'aku", "language": "unknown", "pronunciation": "bahz-ah-KOO", "status": "documented"}
+- {name: "Baz'aku", language: "unknown", pronunciation: "bahz-ah-KOO", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

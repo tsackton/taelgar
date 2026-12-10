@@ -21,7 +21,7 @@ A mysterious fey realm, east of the [[Sunset Gate]], ruled by an archfey known a
 %%SECRET[v2:bf02d406cce25f78a672238d914a3ef4]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Darkfall","language":"Common","status":"inferred","notes":"Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
+- {name: "Darkfall",language: "Common",status: "inferred",notes: "Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

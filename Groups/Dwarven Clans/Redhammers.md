@@ -25,7 +25,7 @@ heading: false
 
 
 %%^Metadata:names:v1%%
-- {"name": "Redhammer Clan", "language": "Common"}
+- {name: "Redhammer Clan", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

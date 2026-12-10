@@ -27,7 +27,7 @@ A young man of 14, current heir to the kingdom. The family resemblance to [[Luba
 %%SECRET[v2:3dc08695bd6f965a905c406e251e300b]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Uzgul","language":"unknown","pronunciation":"ooz-GOOL","status":"proposed","notes":"The Turkic analogue for Orcish in [[Languages]] supports both written u vowels as oo, z as voiced z, and hard g; final stress is a cautious Turkic-informed choice. The broad analogue does not establish exact in-world phonology or the language of this name."}
+- {name: "Uzgul",language: "unknown",pronunciation: "ooz-GOOL",status: "proposed",notes: "The Turkic analogue for Orcish in [[Languages]] supports both written u vowels as oo, z as voiced z, and hard g; final stress is a cautious Turkic-informed choice. The broad analogue does not establish exact in-world phonology or the language of this name."}
 %%^End%%
 
 %%^povNotes:v1%%

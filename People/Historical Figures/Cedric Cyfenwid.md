@@ -26,7 +26,7 @@ He must have lived before the [[Refuge of the Gossamer Veil]] fell to [[Lord Umb
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Cedric Cyfenwid", "language": "Tyrwinghan", "pronunciation": "KED-rik kuh-VEN-wid", "status": "proposed", "notes": "Proposed from the Welsh analogue for Tyrwinghan in [[Languages]]: hard c in both names, f as v, an unstressed initial y in Cyfenwid, and penultimate stress in kuh-VEN-wid. KED-rik follows that spelling analogue; the familiar English SED-rik is an alternative for the given name. No accepted in-world pronunciation is recorded."}
+- {name: "Cedric Cyfenwid", language: "Tyrwinghan", pronunciation: "KED-rik kuh-VEN-wid", status: "proposed", notes: "Proposed from the Welsh analogue for Tyrwinghan in [[Languages]]: hard c in both names, f as v, an unstressed initial y in Cyfenwid, and penultimate stress in kuh-VEN-wid. KED-rik follows that spelling analogue; the familiar English SED-rik is an alternative for the given name. No accepted in-world pronunciation is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -31,8 +31,8 @@ Gadin was captured after leaving the fishing village of [[Redes]] to meet a cont
 After escaping the manor, Gadin left with old pirate maps and an eye toward the smuggling routes and hideouts they revealed.
 
 %%^Metadata:names:v1%%
-- {"name": "Gadin", "language": "unknown", "pronunciation": "GAH-deen", "notes": "The current article uses Gadin; the filename and session links also preserve Gaudin. Proposal adapts the Tolkien-Elvish cultural naming analogue in [[Languages]], with hard g, open a, clear i (ee), and first-syllable stress. The exact name language and pronunciation are unrecorded.", "status": "proposed"}
-- {"name": "Gaudin", "role": "alternate spelling", "language": "unknown", "pronunciation": "GOW-deen", "notes": "The existing alias and [[Labyrinths of the Lost - Session 1]] record this spelling. Proposal uses the Tolkien-Elvish analogue in [[Languages]], treating au as the ow in cow, with hard g, clear i (ee), and initial stress; whether this spelling has the same spoken form as Gadin requires human confirmation.", "status": "proposed"}
+- {name: "Gadin", language: "unknown", pronunciation: "GAH-deen", notes: "The current article uses Gadin; the filename and session links also preserve Gaudin. Proposal adapts the Tolkien-Elvish cultural naming analogue in [[Languages]], with hard g, open a, clear i (ee), and first-syllable stress. The exact name language and pronunciation are unrecorded.", status: "proposed"}
+- {name: "Gaudin", role: "alternate spelling", language: "unknown", pronunciation: "GOW-deen", notes: "The existing alias and [[Labyrinths of the Lost - Session 1]] record this spelling. Proposal uses the Tolkien-Elvish analogue in [[Languages]], treating au as the ow in cow, with hard g, clear i (ee), and initial stress; whether this spelling has the same spoken form as Gadin requires human confirmation.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

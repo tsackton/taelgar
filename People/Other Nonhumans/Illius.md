@@ -24,7 +24,7 @@ Illius is a [[Merfolk|merfolk]] scout. In DR 1747, they came to [[Hamri]] as par
 Aided by [[Trok]], [[Wazir]], and [[Ryu]], Illius recovered the drop of the [[Sentient Ocean]]; after the recovery, Illius swallowed the drop of the Sentient Ocean as a means of returning home, then swam away from Hamri toward the Endless Ocean. 
 
 %%^Metadata:names:v1%%
-- {"name":"Illius","language":"unknown","pronunciation":"IL-ee-us","notes":"Proposed from the classical naming tendency supplied for Merfolk in [[Languages]]: three syllables, a single l sound, initial short i and medial ee, with initial stress. The same guidance also permits Japanese-influenced names and defines no exact phonology; this is a provisional classical-style reading, not a documented language assignment.","status":"proposed"}
+- {name: "Illius",language: "unknown",pronunciation: "IL-ee-us",notes: "Proposed from the classical naming tendency supplied for Merfolk in [[Languages]]: three syllables, a single l sound, initial short i and medial ee, with initial stress. The same guidance also permits Japanese-influenced names and defines no exact phonology; this is a provisional classical-style reading, not a documented language assignment.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

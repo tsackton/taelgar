@@ -24,7 +24,7 @@ POV: 1720
 A caretaker and nurse in Essford Manor, currently caring for [[Wymar Essford]] in his illness. Previously a cook, and with an unusual connection to the Night Queen. She tends the small shrine to the Night Queen in Essford Manor while [[Eremon]] is travelling.
 
 %%^Metadata:names:v1%%
-- {"name": "Yvette", "language": "Sembaran", "status": "inferred"}
+- {name: "Yvette", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -21,8 +21,8 @@ The ruler of [[Emberwine]], known as the Master of the Revels, the Keeper of the
 %%SECRET[v2:956aafa4687103cbbdd2883f3990cb1b]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Lord Sorven", "role": "primary", "language": "unknown", "pronunciation": "lord SOR-ven", "status": "disputed", "notes": "Frontmatter and heading use Sorven; Sunwine Hall and Session 120 (DuFr) use Soven. Pronunciation is a cautious spelling-based reading, with initial personal-name stress; neither spelling nor pronunciation is accepted by this entry."}
-- {"name": "Lord Soven", "role": "alternate spelling", "language": "unknown", "pronunciation": "lord SOH-ven", "status": "proposed", "notes": "Spelling appears in Sunwine Hall and Session 120 (DuFr). Cautious spelling-based pronunciation with long o and initial personal-name stress; source language and in-world phonology are unestablished."}
+- {name: "Lord Sorven", role: "primary", language: "unknown", pronunciation: "lord SOR-ven", status: "disputed", notes: "Frontmatter and heading use Sorven; Sunwine Hall and Session 120 (DuFr) use Soven. Pronunciation is a cautious spelling-based reading, with initial personal-name stress; neither spelling nor pronunciation is accepted by this entry."}
+- {name: "Lord Soven", role: "alternate spelling", language: "unknown", pronunciation: "lord SOH-ven", status: "proposed", notes: "Spelling appears in Sunwine Hall and Session 120 (DuFr). Cautious spelling-based pronunciation with long o and initial personal-name stress; source language and in-world phonology are unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -26,7 +26,7 @@ An older man, who used to work at the [[Army Garrison of Cleenseau]] helping mai
 He is very fond of [[Emmeline Duval|Emmeline Duval's]] baking.
 
 %%^Metadata:names:v1%%
-- {"name": "Walter of Cleenseau", "language": "Sembaran", "pronunciation": "WAWL-ter uhv Klen-sew", "notes": "Combines the accepted Klen-sew in [[Cleenseau]] with the English-style Walter and of readings from [[Languages]]; the complete name remains proposed.", "status": "proposed"}
+- {name: "Walter of Cleenseau", language: "Sembaran", pronunciation: "WAWL-ter uhv Klen-sew", notes: "Combines the accepted Klen-sew in [[Cleenseau]] with the English-style Walter and of readings from [[Languages]]; the complete name remains proposed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

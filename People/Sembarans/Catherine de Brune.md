@@ -41,7 +41,7 @@ See the [[de Brunes]] page for more important context here.
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Catherine de Brune","language":"Sembaran","pronunciation":"kah-TREEN duh BROON","notes":"Proposed from the southern Sembaran French analogue in [[Languages]]: Catherine has hard k and th as t, de has a reduced vowel, and Brune has a pronounced n with silent final e. BROON is an English-readable approximation of French rounded u, made with ee tongue position and oo lips. An English KATH-er-in remains a possible Sembaran alternative.","status":"proposed"}
+- {name: "Catherine de Brune",language: "Sembaran",pronunciation: "kah-TREEN duh BROON",notes: "Proposed from the southern Sembaran French analogue in [[Languages]]: Catherine has hard k and th as t, de has a reduced vowel, and Brune has a pronounced n with silent final e. BROON is an English-readable approximation of French rounded u, made with ee tongue position and oo lips. An English KATH-er-in remains a possible Sembaran alternative.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -31,7 +31,7 @@ She grew in skill of arms and bravery during an unsettled period in late 1719, b
 
 
 %%^Metadata:names:v1%%
-- {"name": "Ysabel", "language": "Sembaran", "pronunciation": "ee-zah-BEL", "status": "proposed", "notes": "French-influenced Sembaran reading from [[Languages]]: initial y as ee, s voiced as z between vowels, and final syllable emphasis with pronounced l. An English IZ-uh-bel is possible; no pronunciation for this particular sheriff is recorded."}
+- {name: "Ysabel", language: "Sembaran", pronunciation: "ee-zah-BEL", status: "proposed", notes: "French-influenced Sembaran reading from [[Languages]]: initial y as ee, s voiced as z between vowels, and final syllable emphasis with pronounced l. An English IZ-uh-bel is possible; no pronunciation for this particular sheriff is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

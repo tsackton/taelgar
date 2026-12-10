@@ -24,7 +24,7 @@ Exact ancestry is left unclear. Based on [[West Coast History Framework]], it is
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Azzan", "language": "unknown", "pronunciation": "AZ-zahn", "notes": "Cautious spelling-based proposal: two syllables, initial stress, zz as z, and final a as ah; no naming language or adopted phonology is established.", "status": "proposed"}
+- {name: "Azzan", language: "unknown", pronunciation: "AZ-zahn", notes: "Cautious spelling-based proposal: two syllables, initial stress, zz as z, and final a as ah; no naming language or adopted phonology is established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -17,7 +17,7 @@ POV: modern
 Aquilona was a small city in the [[Drankorian Empire]]. Though known from names and sources, its location has been lost.
 
 %%^Metadata:names:v1%%
-- {"name": "Aquilona", "language": "unknown", "pronunciation": "ah-KWEE-loh-nah", "notes": "Proposed from the Drankorian cultural context and the Classical Latin analogue in [[Languages]]: qu is kw, vowels are kept separate, and stress is antepenultimate assuming short penultimate o. A long o would yield ah-kwee-LOH-nah; name-specific language and vowel quantities are not established.", "status": "proposed"}
+- {name: "Aquilona", language: "unknown", pronunciation: "ah-KWEE-loh-nah", notes: "Proposed from the Drankorian cultural context and the Classical Latin analogue in [[Languages]]: qu is kw, vowels are kept separate, and stress is antepenultimate assuming short penultimate o. A long o would yield ah-kwee-LOH-nah; name-specific language and vowel quantities are not established.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%

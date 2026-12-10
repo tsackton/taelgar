@@ -19,7 +19,7 @@ The war ended in DR 1597 when the Covenant launched a Shadow Armada against [[Ch
 The exact nature of the Umbral Covenant remains unclear.
 
 %%^Metadata:names:v1%%
-- {"name": "Umbral Covenant", "language": "unknown", "notes": "An external name in Chardonian and Apporian records. [[Letter from Chardon for Samso on the Umbral Covenant]] dates its first use to the War of the Severed Dreams and reports its later reuse in the War of the Dark Rift."}
+- {name: "Umbral Covenant", language: "unknown", notes: "An external name in Chardonian and Apporian records. [[Letter from Chardon for Samso on the Umbral Covenant]] dates its first use to the War of the Severed Dreams and reports its later reuse in the War of the Dark Rift."}
 %%^End%%
 
 %%^povNotes:v1%%

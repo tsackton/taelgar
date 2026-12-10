@@ -21,7 +21,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Vorongrad", "language": "unknown", "pronunciation": "vah-ruhn-GRAHT", "status": "proposed", "notes": "The Urskan context supplies the Russian analogue in [[Languages]]. Proposed reduced unstressed o vowels, a hard gr cluster, a full ah in the stressed final syllable, and final d devoiced to t. Final-syllable stress and the exact in-world name language remain unconfirmed."}
+- {name: "Vorongrad", language: "unknown", pronunciation: "vah-ruhn-GRAHT", status: "proposed", notes: "The Urskan context supplies the Russian analogue in [[Languages]]. Proposed reduced unstressed o vowels, a hard gr cluster, a full ah in the stressed final syllable, and final d devoiced to t. Final-syllable stress and the exact in-world name language remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

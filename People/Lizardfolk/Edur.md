@@ -25,7 +25,7 @@ POV: modern
 The brother of [[Erdu]].
 
 %%^Metadata:names:v1%%
-- {"name": "Edur", "language": "unknown", "pronunciation": "EH-door", "status": "proposed", "notes": "Proposed from the Basque analogue for Lizardling in [[Languages]]: e as eh, u as oo, d pronounced, and final r tapped; first-syllable stress is tentative because no in-world stress rule is recorded. The name language is not explicitly established."}
+- {name: "Edur", language: "unknown", pronunciation: "EH-door", status: "proposed", notes: "Proposed from the Basque analogue for Lizardling in [[Languages]]: e as eh, u as oo, d pronounced, and final r tapped; first-syllable stress is tentative because no in-world stress rule is recorded. The name language is not explicitly established."}
 %%^End%%
 
 %%^povNotes:v1%%

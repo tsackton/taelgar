@@ -33,7 +33,7 @@ This rapier shimmers with sparkles along the blade and has an elaborate hilt. It
 Once per day, the _Invisibility_ spell can be cast from the sword, targeting the wielder only. While sheathed in the matching sheath, perceiving the rapier requires a DC 25 Wisdom (Perception) check.
 
 %%^Metadata:names:v1%%
-- {"name": "Silverthorn", "language": "unknown"}
+- {name: "Silverthorn", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

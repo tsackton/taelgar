@@ -24,7 +24,7 @@ Old Plaguelands Campaign Note: Large market town in central Sembara; small villa
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Arnsbury", "language": "unknown", "pronunciation": "ARNZ-buh-ree", "status": "proposed", "notes": "The northern Sembaran setting favors the English side of the Sembaran analogue in [[Languages]]: initial stress, Arnz with voiced z, and unstressed bury as buh-ree. This is an analogue-informed proposal; the source language and exact in-world reading are unrecorded."}
+- {name: "Arnsbury", language: "unknown", pronunciation: "ARNZ-buh-ree", status: "proposed", notes: "The northern Sembaran setting favors the English side of the Sembaran analogue in [[Languages]]: initial stress, Arnz with voiced z, and unstressed bury as buh-ree. This is an analogue-informed proposal; the source language and exact in-world reading are unrecorded."}
 %%^End%%
 
 %%^Metadata:map:v2%%

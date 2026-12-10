@@ -18,7 +18,7 @@ Mithril is a rare metal valued by smiths and enchanters, said to be both easy to
 %% Minimal invented details %%
 
 %%^Metadata:names:v1%%
-- {"name": "Mithril", "language": "unknown", "pronunciation": "MITH-ril", "status": "proposed", "notes": "Cautious spelling-based proposal: th as in thin, short i in both syllables, and first-syllable stress. No established in-world source language or recorded pronunciation was found in the reviewed sources."}
+- {name: "Mithril", language: "unknown", pronunciation: "MITH-ril", status: "proposed", notes: "Cautious spelling-based proposal: th as in thin, short i in both syllables, and first-syllable stress. No established in-world source language or recorded pronunciation was found in the reviewed sources."}
 %%^End%%
 
 %%^povNotes:v1%%

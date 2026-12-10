@@ -23,7 +23,7 @@ POV: 1719
 The Lord of [[Evis]], he is known as a fair and just lord, although his two daughters are bitter rivals and his inability to choose an heir has left Evis paralyzed somewhat over the last year or two as his health has declined.
 
 %%^Metadata:names:v1%%
-- {"name": "Peyre Vayler", "language": "unknown", "pronunciation": "PEHR vay-LAY", "status": "proposed", "notes": "Provisional northern-Isinguese/French-informed reading using the regional guidance in [[Languages]]: Peyre has an eh-like vowel and a pronounced r; Vayler keeps v, reads ay as a long e-like vowel, and treats final er as ay. The name’s source language is not established, so language remains unknown; a pronounced final r or a different family reading needs human confirmation."}
+- {name: "Peyre Vayler", language: "unknown", pronunciation: "PEHR vay-LAY", status: "proposed", notes: "Provisional northern-Isinguese/French-informed reading using the regional guidance in [[Languages]]: Peyre has an eh-like vowel and a pronounced r; Vayler keeps v, reads ay as a long e-like vowel, and treats final er as ay. The name’s source language is not established, so language remains unknown; a pronounced final r or a different family reading needs human confirmation."}
 %%^End%%
 
 %%^povNotes:v1%%

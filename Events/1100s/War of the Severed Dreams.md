@@ -24,7 +24,7 @@ Potentially connected to PC backstory: [[Blue]] (see: [[Blue's Clues]])
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "War of the Severed Dreams", "language": "unknown"}
+- {name: "War of the Severed Dreams", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

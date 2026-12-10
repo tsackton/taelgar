@@ -19,7 +19,7 @@ A rumored city, perhaps home to [[Efreeti]] and [[Azer]], on the Elemental Plane
 %%SECRET[v2:00447cfcf859067fca8e50f3190664d0]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Bronzehall", "language": "unknown"}
+- {name: "Bronzehall", language: "unknown"}
 %%^End%%
 
 %%^Metadata:map:v2%%

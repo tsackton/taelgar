@@ -25,7 +25,7 @@ It is marked by the sign of an ornate silver wolf, in relief, crafted by dwarven
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"The Silver Wolf","language":"Common","status":"inferred"}
+- {name: "The Silver Wolf",language: "Common",status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

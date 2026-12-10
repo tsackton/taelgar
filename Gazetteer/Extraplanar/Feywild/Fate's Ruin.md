@@ -20,7 +20,7 @@ A fey realm west of [[Fortune's Rest]], described in [[The Lore of the Feywild]]
 %%SECRET[v2:da66d4819050891c2aa34719a032cd32]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Fate's Ruin", "language": "unknown"}
+- {name: "Fate's Ruin", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

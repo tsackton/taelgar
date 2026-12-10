@@ -19,7 +19,7 @@ An orphanage and workhouse in [[Embry]], known for rough conditions and hard wor
 %% See backlinks for what little information was made up %%
 
 %%^Metadata:names:v1%%
-- {"name": "Dock Workers Great and Honorable Charitable Home for the Lost and Wretched", "language": "unknown"}
+- {name: "Dock Workers Great and Honorable Charitable Home for the Lost and Wretched", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

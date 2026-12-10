@@ -15,7 +15,7 @@ POV: modern
 Char Street is a narrow dirt track along the inside of [[Cleenseau|Cleenseau's]] southeastern wall, lined with small food stalls and shops.
 
 %%^Metadata:names:v1%%
-- {"name": "Char Street", "language": "Common"}
+- {name: "Char Street", language: "Common"}
 %%^End%%
 
 %%^Metadata:map:v2%%

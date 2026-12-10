@@ -25,7 +25,7 @@ POV: 1748
 Taster, a brave rabbit, was briefly used as water taster and all around safety inspector by the [[Dunmar Fellowship]] during their adventures in and around [[Raven's Hold]]. Since lost, and now presumed dead.
 
 %%^Metadata:names:v1%%
-- {"name": "Taster", "language": "unknown", "notes": "Named by the Dunmar Fellowship when used to test water, as recorded in [[Session 8 (DuFr)]]."}
+- {name: "Taster", language: "unknown", notes: "Named by the Dunmar Fellowship when used to test water, as recorded in [[Session 8 (DuFr)]]."}
 %%^End%%
 
 %%^povNotes:v1%%

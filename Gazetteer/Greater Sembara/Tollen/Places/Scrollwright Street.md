@@ -18,7 +18,7 @@ POV: modern
 A major thoroughfare linking [[Magus Street]] and the [[University of Tollen]] to the temples of [[Godshome]]. Home to numerous paper sellers, printers, mapmakers, booksellers, and scroll makers, including [[Guy Marchand]].
 
 %%^Metadata:names:v1%%
-- {"name": "Scrollwright Street", "language": "Common"}
+- {name: "Scrollwright Street", language: "Common"}
 %%^End%%
 
 %%^Metadata:map:v2%%

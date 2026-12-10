@@ -17,7 +17,7 @@ POV: modern
 The spirit of warmth, both the warmth of the sun in summer and the memory of that sun in the fires of winter. Particularly likes offerings that recall the summer, such as berry preserves or pressed flowers.
 
 %%^Metadata:names:v1%%
-- {"name": "Mo'kati", "language": "unknown", "pronunciation": "moh-KAH-tee", "status": "documented"}
+- {name: "Mo'kati", language: "unknown", pronunciation: "moh-KAH-tee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

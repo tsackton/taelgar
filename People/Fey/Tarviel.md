@@ -19,7 +19,7 @@ POV: 1740s
 Tarviel is a satyr of [[Emberwine]], who can frequently be found dancing near the [[Bitterwine Oak]] portal.
 
 %%^Metadata:names:v1%%
-- {"name":"Tarviel","language":"unknown","pronunciation":"tar-VEE-el","status":"proposed","notes":"The lyrical, partly Greek-influenced Fey naming guidance in [[Languages]] suggests separating i and e as ee and eh; a is as in father, with t, r, v, and l retained as written. Medial stress is provisional; no exact name language or Sylvan phonology is established."}
+- {name: "Tarviel",language: "unknown",pronunciation: "tar-VEE-el",status: "proposed",notes: "The lyrical, partly Greek-influenced Fey naming guidance in [[Languages]] suggests separating i and e as ee and eh; a is as in father, with t, r, v, and l retained as written. Medial stress is provisional; no exact name language or Sylvan phonology is established."}
 %%^End%%
 
 %%^povNotes:v1%%

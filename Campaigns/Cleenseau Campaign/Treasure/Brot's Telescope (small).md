@@ -30,7 +30,7 @@ A clever spyglass that [[Brot Starsearcher]] gave to [[Izgil Moonseeker|Izgil]] 
 Functions as a spyglass that increases your range of vision by three times, instead of twice.
 
 %%^Metadata:names:v1%%
-- {"name": "Brot's Spyglass", "language": "Common", "status": "documented"}
+- {name: "Brot's Spyglass", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

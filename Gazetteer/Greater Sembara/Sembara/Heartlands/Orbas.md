@@ -18,7 +18,7 @@ POV: modern
 A small village near [[Fellburn]], it was deserted during the [[Undead Attacks in Sembara]].
 
 %%^Metadata:names:v1%%
-- {"name":"Orbas","language":"unknown","pronunciation":"or-BAH","status":"proposed","notes":"French-informed southern Sembaran proposal under [[Languages]]: open o before r, a as ah, silent final s, and final-group prominence. An English-like OR-buhs is also possible; the name-specific language and sound rules are not documented."}
+- {name: "Orbas",language: "unknown",pronunciation: "or-BAH",status: "proposed",notes: "French-informed southern Sembaran proposal under [[Languages]]: open o before r, a as ah, silent final s, and final-group prominence. An English-like OR-buhs is also possible; the name-specific language and sound rules are not documented."}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -28,7 +28,7 @@ Important in Sembaran history because for much of his reign he was actually a li
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Robert I", "language": "unknown"}
+- {name: "Robert I", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

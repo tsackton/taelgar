@@ -22,7 +22,7 @@ Embry is the capital city of [[Sembara]], perched on a bluff above the [[Semb]].
 For all its size and power, Embry remains a rural-facing and pastoral city. Temples to the [[Mos Numena|Eight Divines]] are prominent, but the wealth of the court and nobility rests on the harvests and sheep from their agricultural holdings in the hinterlands.
 
 %%^Metadata:names:v1%%
-- {"name": "Embry", "language": "Sembaran", "pronunciation": "EM-bree", "status": "documented"}
+- {name: "Embry", language: "Sembaran", pronunciation: "EM-bree", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -21,7 +21,7 @@ POV: 1720
 The apprentice of [[Avelina Smith]] and a talented metalworker. He died in the [[Undead Attacks in Sembara]].
 
 %%^Metadata:names:v1%%
-- {"name": "Henry Blackwell", "language": "Sembaran", "status": "inferred"}
+- {name: "Henry Blackwell", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

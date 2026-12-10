@@ -20,7 +20,7 @@ A land of perpetual afternoon light, a place of eternal warmth, where flowers al
 %%SECRET[v2:6a3261d564553d928f9b8bc3269aa872]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Everlight's Bloom","language":"unknown"}
+- {name: "Everlight's Bloom",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -20,7 +20,7 @@ An inn in [[Wahacha]], popular with sailors and other grounders, as the kenku ca
 > *Dolphin’s Rest Inn beneath red cliffs*
 
 %%^Metadata:names:v1%%
-- {"name": "Dolphin’s Rest Inn", "language": "unknown"}
+- {name: "Dolphin’s Rest Inn", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

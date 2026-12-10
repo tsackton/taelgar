@@ -29,8 +29,8 @@ He does not reveal his true name, calling himself simply Rakshasa. Whether this 
 He was last seen in a quiet thatched cottage beside a road running parallel to the sunset, watching [[Kallipseis]] escape the collapsing [[27th House]] through a polished crystal scrying sphere. He packs the sphere away, draws on his pipe, sighs, and develops a sly smile.
 
 %%^Metadata:names:v1%%
-- {"name": "Rakshasa", "language": "unknown", "pronunciation": "RAHK-shah-sah", "notes": "Self-designation; his true name is withheld and the reason for this choice is unknown. Cautious spelling-based proposal with k followed by sh, broad ah vowels, and first-syllable stress; no in-world language or adopted pronunciation is established.", "status": "proposed"}
-- {"name": "Tiger Man", "role": "alias", "language": "unknown", "status": "documented"}
+- {name: "Rakshasa", language: "unknown", pronunciation: "RAHK-shah-sah", notes: "Self-designation; his true name is withheld and the reason for this choice is unknown. Cautious spelling-based proposal with k followed by sh, broad ah vowels, and first-syllable stress; no in-world language or adopted pronunciation is established.", status: "proposed"}
+- {name: "Tiger Man", role: "alias", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

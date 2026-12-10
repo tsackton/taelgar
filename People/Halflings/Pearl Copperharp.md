@@ -26,7 +26,7 @@ POV: 1740s
 Pearl is a flirtatious woman in middle age, who has sailed with the [[Silversongs]] on the [[Emerald Song]] for many years. She is the primary cook on board, and often plays the lute with [[Harol Silversong]] in the evenings.
 
 %%^Metadata:names:v1%%
-- {"name": "Pearl Copperharp", "language": "unknown"}
+- {name: "Pearl Copperharp", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

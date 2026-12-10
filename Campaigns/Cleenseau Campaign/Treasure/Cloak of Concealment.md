@@ -27,7 +27,7 @@ _Requires Attunement_
 While you are attuned to and wearing this cloak with its hood up, Wisdom (Perception) checks made to see you have Disadvantage, and you have Advantage on Dexterity (Stealth) checks made to hide, as the cloak's color shifts to camouflage you. Pulling the hood up or down requires an action.
 
 %%^Metadata:names:v1%%
-- {"name": "Cloak of Concealment", "language": "unknown"}
+- {name: "Cloak of Concealment", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

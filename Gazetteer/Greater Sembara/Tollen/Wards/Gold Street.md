@@ -23,7 +23,7 @@ The Gold Street ward grew from the old toll gates on Gold Street, which was once
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Gold Street", "language": "Common"}
+- {name: "Gold Street", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

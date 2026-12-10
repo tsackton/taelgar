@@ -63,7 +63,7 @@ Around the campfire, in our songs, we blend,
 In Ursk, where the tales of winter never end.
 
 %%^Metadata:names:v1%%
-- {"name": "Spring's A Come", "language": "Common", "status": "inferred"}
+- {name: "Spring's A Come", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

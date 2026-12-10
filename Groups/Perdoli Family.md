@@ -26,7 +26,7 @@ They are no longer prominent in Cymea, though descendants likely survive, of cou
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Perdoli family", "language": "unknown", "pronunciation": "pehr-DOH-lee FAM-uh-lee", "status": "documented", "notes": "Perdoli retains the accepted pehr-DOH-lee in this note’s frontmatter; family uses its ordinary English pronunciation. Cymean ancestry alone does not establish the source language of the surname."}
+- {name: "Perdoli family", language: "unknown", pronunciation: "pehr-DOH-lee FAM-uh-lee", status: "documented", notes: "Perdoli retains the accepted pehr-DOH-lee in this note’s frontmatter; family uses its ordinary English pronunciation. Cymean ancestry alone does not establish the source language of the surname."}
 %%^End%%
 
 %%^povNotes:v1%%

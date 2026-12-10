@@ -25,7 +25,7 @@ Fyodar is a large, burly man with a thick beard and a ready smile. He is a membe
 He is well-connected among the city merchants and often has useful tips on where and what to buy, or sell.
 
 %%^Metadata:names:v1%%
-- {"name":"Fyodar","language":"Urksan","pronunciation":"FYOH-duhr","status":"proposed","notes":"Proposed from the Urksan naming context and the Russian analogue in Languages: initial fy suggests a softened f before yo, with first-syllable stress and the final unstressed vowel reduced to uh; the exact in-world reading is unconfirmed."}
+- {name: "Fyodar",language: "Urksan",pronunciation: "FYOH-duhr",status: "proposed",notes: "Proposed from the Urksan naming context and the Russian analogue in Languages: initial fy suggests a softened f before yo, with first-syllable stress and the final unstressed vowel reduced to uh; the exact in-world reading is unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

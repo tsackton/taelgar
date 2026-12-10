@@ -26,8 +26,8 @@ In ancient elvish lore, the Thalúrien was the water of purity, thought, and the
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Thalúrien","language":"Elvish","status":"documented","pronunciation":"THAH-loo-ree-en"}
-- {"name":"Taloraine","role":"historical","language":"Isinguese","pronunciation":"tah-loh-REN","status":"documented"}
+- {name: "Thalúrien",language: "Elvish",status: "documented",pronunciation: "THAH-loo-ree-en"}
+- {name: "Taloraine",role: "historical",language: "Isinguese",pronunciation: "tah-loh-REN",status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

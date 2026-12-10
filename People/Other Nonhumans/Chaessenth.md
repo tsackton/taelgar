@@ -22,7 +22,7 @@ Chaessenth is a young dragon turtle, who was captured very young (probably taken
 After his release, Chaessenth left for the deep western ocean. He knows songs of the [[Sentient Ocean|Wanui Teora]], evoking the stars below and the dazzling lights of the deep sea. Chaessenth formed a particular bond with [[Nerissa]], who calmed and healed him after the spear was removed and began to pick up the melody of his ocean song.
 
 %%^Metadata:names:v1%%
-- {"name": "Chaessenth", "language": "unknown", "pronunciation": "CHAY-senth", "status": "proposed", "notes": "Cautious spelling-based proposal: ch as in chair, ae as long a, ss as s, final th as in thin, and initial stress. [[Mawar Adventures Episode 04]] records speech in Draconic but establishes no name-language pronunciation rule."}
+- {name: "Chaessenth", language: "unknown", pronunciation: "CHAY-senth", status: "proposed", notes: "Cautious spelling-based proposal: ch as in chair, ae as long a, ss as s, final th as in thin, and initial stress. [[Mawar Adventures Episode 04]] records speech in Draconic but establishes no name-language pronunciation rule."}
 %%^End%%
 
 %%^povNotes:v1%%

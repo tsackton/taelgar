@@ -27,7 +27,7 @@ The second king of modern Sembara. He reigned from his father's death in DR 1462
 %% not really clear why Charlotte succeeded as his youngest but he was 38 when she was born so probably not his eldest %%
 
 %%^Metadata:names:v1%%
-- {"name": "Derik II", "role": "regnal", "language": "unknown", "status": "documented"}
+- {name: "Derik II", role: "regnal", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

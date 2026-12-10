@@ -25,7 +25,7 @@ She is the patron deity of the Dunmari [[Day of Atonement]] and the holy month o
 %% need some thought to holy symbols and mystai %%
 
 %%^Metadata:names:v1%%
-- {"name": "Sonkar", "language": "unknown", "pronunciation": "SOHN-kuhr", "status": "proposed", "notes": "Proposed from the Dunmari cultural context and the Hindi option in [[Languages]]: o as a sustained oh, a as a short central vowel, and r as a light tapped r; first-syllable emphasis is provisional. The Persian alternative could give sohn-KAR with a fuller second vowel and final stress. The name-specific language and exact in-world phonology are not recorded."}
+- {name: "Sonkar", language: "unknown", pronunciation: "SOHN-kuhr", status: "proposed", notes: "Proposed from the Dunmari cultural context and the Hindi option in [[Languages]]: o as a sustained oh, a as a short central vowel, and r as a light tapped r; first-syllable emphasis is provisional. The Persian alternative could give sohn-KAR with a fuller second vowel and final stress. The name-specific language and exact in-world phonology are not recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

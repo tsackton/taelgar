@@ -18,7 +18,7 @@ The [[Heroes of Cleenseau]] ambushed a large orc camp, led by the ogre [[Wakog]]
 %% One of several major events inspired by the lich or Umbraeth; worth documenting some of the background %%
 
 %%^Metadata:names:v1%%
-- {"name": "Battle Against Wakog", "language": "unknown", "pronunciation": "BAT-ul uh-GENST WAH-kog", "status": "proposed", "notes": "Complete event-name proposal using ordinary English Battle Against and the existing proposed WAH-kog in [[Wakog]]. The personal name uses first-syllable stress, ah then short o; its source language and pronunciation remain unconfirmed."}
+- {name: "Battle Against Wakog", language: "unknown", pronunciation: "BAT-ul uh-GENST WAH-kog", status: "proposed", notes: "Complete event-name proposal using ordinary English Battle Against and the existing proposed WAH-kog in [[Wakog]]. The personal name uses first-syllable stress, ah then short o; its source language and pronunciation remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

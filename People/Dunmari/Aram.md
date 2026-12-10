@@ -34,7 +34,7 @@ A holy warrior of [[Aagir]] in [[Havdar]]'s service, and unofficial spiritual le
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Aram", "language": "Dunmari", "pronunciation": "ah-RAHM", "notes": "Persian-informed proposal from the Dunmari analogue in [[Languages]]: two open a vowels, a light r, and final stress; vowel length and stress remain unconfirmed.", "status": "documented"}
+- {name: "Aram", language: "Dunmari", pronunciation: "ah-RAHM", notes: "Persian-informed proposal from the Dunmari analogue in [[Languages]]: two open a vowels, a light r, and final stress; vowel length and stress remain unconfirmed.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

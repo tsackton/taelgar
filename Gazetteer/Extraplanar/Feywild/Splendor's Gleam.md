@@ -20,7 +20,7 @@ Splendor's Gleam is a small fey realm in the [[Feywild]], described in [[The Lor
 %% nothing invented beyond mention in Ulfgar's book %%
 
 %%^Metadata:names:v1%%
-- {"name": "Splendor's Gleam", "language": "unknown"}
+- {name: "Splendor's Gleam", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

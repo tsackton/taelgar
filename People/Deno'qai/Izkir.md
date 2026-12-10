@@ -40,7 +40,7 @@ Izkir is a Deno'qai godcaller from the [[Highveil Forest]], associated with [[Bi
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Izkir", "language": "unknown", "pronunciation": "iz-KEER", "notes": "Using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]], this proposal prefers a Hebrew-like final stress: initial i as in bit, z as in zoo, k as in key, and final ir approximately eer with an audible r. The vowel length and exact name language are unrecorded, so this remains a proposal.", "status": "proposed"}
+- {name: "Izkir", language: "unknown", pronunciation: "iz-KEER", notes: "Using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]], this proposal prefers a Hebrew-like final stress: initial i as in bit, z as in zoo, k as in key, and final ir approximately eer with an audible r. The vowel length and exact name language are unrecorded, so this remains a proposal.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

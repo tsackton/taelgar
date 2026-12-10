@@ -32,7 +32,7 @@ She was a key participant in a more complex plot of Umbraeth's which is not capt
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Areschera", "language": "unknown", "pronunciation": "ah-res-KEH-rah", "status": "proposed", "notes": "Greek-informed proposal using the qualified Sylvan guidance in [[Languages]]: open ah vowels, short e vowels, s followed by a hard k for sch, and provisional penultimate stress. The guidance supplies no fixed Sylvan phonology or stress rule; the name language itself is not established."}
+- {name: "Areschera", language: "unknown", pronunciation: "ah-res-KEH-rah", status: "proposed", notes: "Greek-informed proposal using the qualified Sylvan guidance in [[Languages]]: open ah vowels, short e vowels, s followed by a hard k for sch, and provisional penultimate stress. The guidance supplies no fixed Sylvan phonology or stress rule; the name language itself is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

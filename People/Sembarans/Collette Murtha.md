@@ -26,7 +26,7 @@ POV: 1720s
 The steward and administrator of the temple of The Father in [[Beury]], and the cousin of [[Erick Murtha|Lord Murtha]].
 
 %%^Metadata:names:v1%%
-- {"name":"Collette Murtha","language":"Sembaran","pronunciation":"koh-LET moor-TAH", "status":"documented"}
+- {name: "Collette Murtha",language: "Sembaran",pronunciation: "koh-LET moor-TAH", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

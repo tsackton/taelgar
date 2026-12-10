@@ -20,7 +20,7 @@ POV: 1749
 Geo is one form of [[Ryu]]'s shapeshifting beast companion, a primal spirit also known as [[Turk]] in shark form and [[Blu]] in osprey form.
 
 %%^Metadata:names:v1%%
-- {"name": "Geo", "language": "unknown", "pronunciation": "JEE-oh", "status": "proposed", "notes": "Cautious spelling-based proposal with soft g, ee, then oh; no established language or stronger name-specific pronunciation evidence was found in the consulted companion and campaign sources."}
+- {name: "Geo", language: "unknown", pronunciation: "JEE-oh", status: "proposed", notes: "Cautious spelling-based proposal with soft g, ee, then oh; no established language or stronger name-specific pronunciation evidence was found in the consulted companion and campaign sources."}
 %%^End%%
 
 %%^povNotes:v1%%

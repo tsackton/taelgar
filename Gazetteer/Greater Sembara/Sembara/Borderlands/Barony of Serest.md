@@ -17,7 +17,7 @@ POV: modern
 A small barony between the [[Barony of Montse|Barony of Montsé]] and the [[Barony of Chantelierre]]. It was founded along with numerous other baronies in the borderlands in the aftermath of the [[Third Hobgoblin War (Sembara)|hobgoblin wars]] by [[Cece I]].
 
 %%^Metadata:names:v1%%
-- {"name":"Barony of Serest","language":"unknown","pronunciation":"barony of suh-REST","status":"proposed","notes":"French-informed southern Sembaran proposal under [[Languages]]: reduced initial e, open eh in the second syllable, retained final st as in French place-name clusters, and final-group prominence. An English-like SEH-rest is an alternative; the name language and final-consonant rule are unestablished."}
+- {name: "Barony of Serest",language: "unknown",pronunciation: "barony of suh-REST",status: "proposed",notes: "French-informed southern Sembaran proposal under [[Languages]]: reduced initial e, open eh in the second syllable, retained final st as in French place-name clusters, and final-group prominence. An English-like SEH-rest is an alternative; the name language and final-consonant rule are unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%

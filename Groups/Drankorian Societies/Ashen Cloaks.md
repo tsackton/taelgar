@@ -13,7 +13,7 @@ POV: modern
 The Ashen Cloaks were the name given to the agents and enforcers who carried out disappearances and killings in [[Drankor]] during [[Apollyon]]’s reign.
 
 %%^Metadata:names:v1%%
-- {"name": "Ashen Cloaks", "language": "unknown"}
+- {name: "Ashen Cloaks", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

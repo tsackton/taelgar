@@ -29,7 +29,7 @@ Azar studied the annotated books after emerging in [[Mendin]] with Airion's trea
 After Azar's defeat at [[Hamri#The Shark's Dock|Shark's Dock]], the [[Adventurers of Mawar]] searched his lair in the Splinters and recovered the books along with the brass bowl and coins.
 
 %%^Metadata:names:v1%%
-- {"name": "Airion's Research on the Elemental Plane of Water", "language": "Common", "status": "documented"}
+- {name: "Airion's Research on the Elemental Plane of Water", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

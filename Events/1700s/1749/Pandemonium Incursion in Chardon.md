@@ -23,7 +23,7 @@ The [[Kylos Market]], though, is never the same and is quietly abandoned.
 %%SECRET[v2:9b2f91360636902cb566d02fea954da1]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Pandemonium Incursion in Chardon", "language": "unknown", "pronunciation": "pan-duh-MOH-nee-um in-KUR-zhun in CHAR-din", "notes": "Chardon follows the documented CHAR-din in [[Gulf of Chardon]]; Pandemonium and the remaining English title words use their ordinary readings. The full event-name rendering is proposed, with no established title language.", "status": "proposed"}
+- {name: "Pandemonium Incursion in Chardon", language: "unknown", pronunciation: "pan-duh-MOH-nee-um in-KUR-zhun in CHAR-din", notes: "Chardon follows the documented CHAR-din in [[Gulf of Chardon]]; Pandemonium and the remaining English title words use their ordinary readings. The full event-name rendering is proposed, with no established title language.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

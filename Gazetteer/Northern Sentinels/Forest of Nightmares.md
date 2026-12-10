@@ -35,7 +35,7 @@ Also if they retreat and revisit steps, will be stuck with fighting undead too t
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Forest of Nightmares", "language": "unknown"}
+- {name: "Forest of Nightmares", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

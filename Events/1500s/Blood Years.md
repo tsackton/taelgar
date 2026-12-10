@@ -39,7 +39,7 @@ Adding some brainstorming and notes, based in large part on [[Hobgoblin Movement
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Blood Years", "language": "unknown"}
+- {name: "Blood Years", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

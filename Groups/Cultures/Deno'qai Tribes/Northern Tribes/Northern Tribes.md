@@ -26,7 +26,7 @@ The northern tribes trade frequently with the Stoneborn. Village customs and rul
 Many villages are isolated and small, but maintain contacts across the tribe through yearly gatherings; each village sends representatives. There is also a tradition of marriage outside the village, though no formalized rules for which partner moves. These customs keep connections intact across otherwise isolated small villages.
 
 %%^Metadata:names:v1%%
-- {"name": "Northern Tribes of the Deno'qai", "language": "unknown", "pronunciation": "NOR-thurn TRIBES uv thuh deh-noh-KAI", "status": "proposed", "notes": "[[Research from Kassi]] explicitly says Deno'qai rhymes with sky, establishing its final vowel. The descriptive title uses ordinary English; deh-noh-KAI proposes the remaining vowels, hard k, and final stress using the Hebrew side of the Hebrew-or-Arabic guidance in [[Languages]]. The complete pronunciation and title language remain unrecorded."}
+- {name: "Northern Tribes of the Deno'qai", language: "unknown", pronunciation: "NOR-thurn TRIBES uv thuh deh-noh-KAI", status: "proposed", notes: "[[Research from Kassi]] explicitly says Deno'qai rhymes with sky, establishing its final vowel. The descriptive title uses ordinary English; deh-noh-KAI proposes the remaining vowels, hard k, and final stress using the Hebrew side of the Hebrew-or-Arabic guidance in [[Languages]]. The complete pronunciation and title language remain unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

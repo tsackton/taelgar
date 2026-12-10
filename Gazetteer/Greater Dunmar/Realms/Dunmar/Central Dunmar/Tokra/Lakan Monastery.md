@@ -34,7 +34,7 @@ There is a small lay archive, run by [[Kassi]], which mostly contains copies of 
 %%SECRET[v2:171f8821f3ba8ea3b9521c59b962b93c]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Lakan Monastery", "language": "unknown", "pronunciation": "lah-KAHN MON-uh-stehr-ee", "notes": "Proposed using the Persian option in the Dunmari cultural guidance in [[Languages]]: Lakan has open ah vowels, sounded l/k/n consonants and final-syllable stress; Monastery uses its ordinary English reading. A Hindi-leaning LAH-kahn is an alternative. The complete name's language, vowel lengths and intended stress are not established.", "status": "proposed"}
+- {name: "Lakan Monastery", language: "unknown", pronunciation: "lah-KAHN MON-uh-stehr-ee", notes: "Proposed using the Persian option in the Dunmari cultural guidance in [[Languages]]: Lakan has open ah vowels, sounded l/k/n consonants and final-syllable stress; Monastery uses its ordinary English reading. A Hindi-leaning LAH-kahn is an alternative. The complete name's language, vowel lengths and intended stress are not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

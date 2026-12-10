@@ -62,7 +62,7 @@ Something was wrong with dinosaurs, must tell the elders.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Elazar", "language": "unknown", "pronunciation": "eh-LAH-sahr", "notes": "Proposed from the Lizardling Basque analogue in [[Languages]]: e as eh, both a vowels as ah, z as an unvoiced s, and a tapped final r; middle stress is a tentative practical choice, not an established Lizardling rule.", "status": "proposed"}
+- {name: "Elazar", language: "unknown", pronunciation: "eh-LAH-sahr", notes: "Proposed from the Lizardling Basque analogue in [[Languages]]: e as eh, both a vowels as ah, z as an unvoiced s, and a tapped final r; middle stress is a tentative practical choice, not an established Lizardling rule.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

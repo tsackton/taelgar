@@ -20,7 +20,7 @@ POV: 1740s
 Karel is a merchant who regularly travels between [[Zvervinka]] and [[Praznitsky]], bringing goods from the monster markets to the port for sale. 
 
 %%^Metadata:names:v1%%
-- {"name": "Karel", "language": "unknown", "pronunciation": "KAH-ryel", "status": "proposed", "notes": "Urskan context supplies the Russian analogue in [[Languages]]; proposed with hard k, open stressed a, and softened r before e. Initial stress is tentative rather than an established name-specific rule; the name's source language is unrecorded."}
+- {name: "Karel", language: "unknown", pronunciation: "KAH-ryel", status: "proposed", notes: "Urskan context supplies the Russian analogue in [[Languages]]; proposed with hard k, open stressed a, and softened r before e. Initial stress is tentative rather than an established name-specific rule; the name's source language is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

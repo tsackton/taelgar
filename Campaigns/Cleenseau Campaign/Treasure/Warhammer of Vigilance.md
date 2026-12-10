@@ -35,7 +35,7 @@ Additionally, by circling your hammer in a ritual that takes 10 minutes around a
 **Mental Alarm**. You are alerted by a mental ping if you are within 1 mile of the warded area. This ping awakens you if you’re asleep.
 
 %%^Metadata:names:v1%%
-- {"name": "Warhammer of Vigilance", "language": "unknown"}
+- {name: "Warhammer of Vigilance", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ A vial containing four doses was recovered from the [[Elemental Forge]] and used
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Universal Solvent", "language": "Common", "status": "inferred"}
+- {name: "Universal Solvent", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

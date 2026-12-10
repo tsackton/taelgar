@@ -34,5 +34,5 @@ And in so naming, the lord of the house looked up and saw it was so. Empty glass
 That is the moment it has been ever since. From time to time, the grandfather clock chimes and Endless Ending sends a mortal down the road. But whether that has been once or a hundred times, who can say? Despair hovers just beyond the edge of vision everywhere that Lord Ending turns his head: soon he’ll be alone in an empty, messy house; the best is well behind him now.
 
 %%^Metadata:names:v1%%
-- {"name": "The Story of a Fey Bargain Struck", "language": "Common", "status": "inferred", "notes": "Plain-English displayed title of the Rakshasa's in-world account; this does not establish the language of its original telling."}
+- {name: "The Story of a Fey Bargain Struck", language: "Common", status: "inferred", notes: "Plain-English displayed title of the Rakshasa's in-world account; this does not establish the language of its original telling."}
 %%^End%%

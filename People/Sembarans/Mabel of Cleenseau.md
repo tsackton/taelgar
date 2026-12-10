@@ -31,7 +31,7 @@ In 1720, Mabel sought guard training in [[Asineau]], reminding the party of her 
 %% Note: The reference to "nightmares of bones" is a hint that she knew there were skeletons under Cleenseau and that perhaps she might have some small magical gift; nothing came of it in the Cleenseau game though %%
 
 %%^Metadata:names:v1%%
-- {"name": "Mabel", "language": "Sembaran", "pronunciation": "MAY-buhl ov Klen-sew", "status": "documented", "notes": "Combines the ordinary English name Mabel and connective of with the accepted Klen-sew pronunciation in [[Cleenseau]]. The complete personal-name form has no recorded pronunciation and remains proposed."}
+- {name: "Mabel", language: "Sembaran", pronunciation: "MAY-buhl ov Klen-sew", status: "documented", notes: "Combines the ordinary English name Mabel and connective of with the accepted Klen-sew pronunciation in [[Cleenseau]]. The complete personal-name form has no recorded pronunciation and remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

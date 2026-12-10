@@ -17,7 +17,7 @@ POV: modern
 The Solatine Order is a largely-defunct itinerant religious order devoted to [[The Wyrdling]], formerly based out of the [[Solas Abbey]], a partially ruined monastery in the [[Chasa River Valley]].
 
 %%^Metadata:names:v1%%
-- {"name": "Solatine Order", "language": "unknown", "pronunciation": "soh-lah-TEE-neh OR-der", "status": "proposed", "notes": "Proposal informed by the Italian branch of the Chardonian analogue in [[Languages]], given the order’s Chasa River setting: pure o and a vowels, t retained, i as ee, pronounced final e, and tentative penultimate stress. Order uses ordinary English. The name’s source language and exact in-world reading remain unconfirmed; the accepted Solas Abbey pronunciation does not settle Solatine."}
+- {name: "Solatine Order", language: "unknown", pronunciation: "soh-lah-TEE-neh OR-der", status: "proposed", notes: "Proposal informed by the Italian branch of the Chardonian analogue in [[Languages]], given the order’s Chasa River setting: pure o and a vowels, t retained, i as ee, pronounced final e, and tentative penultimate stress. Order uses ordinary English. The name’s source language and exact in-world reading remain unconfirmed; the accepted Solas Abbey pronunciation does not settle Solatine."}
 %%^End%%
 
 %%^povNotes:v1%%

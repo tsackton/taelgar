@@ -21,7 +21,7 @@ POV: 1720
 A farmer's wife, killed in a zombie attack, who leaves behind a large family of eight children.
 
 %%^Metadata:names:v1%%
-- {"name": "Seraphine Harper", "language": "Sembaran", "pronunciation": "seh-rah-FEEN HAR-per", "notes": "Proposed using [[Languages]]: French-style Seraphine with i as ee and silent final e, with English-style Harper.", "status": "proposed"}
+- {name: "Seraphine Harper", language: "Sembaran", pronunciation: "seh-rah-FEEN HAR-per", notes: "Proposed using [[Languages]]: French-style Seraphine with i as ee and silent final e, with English-style Harper.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

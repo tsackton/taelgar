@@ -32,7 +32,7 @@ Kaupa serves as the informal center of the small Skaer community in Tollen, and 
 He is protective of the local Skaer and sees his role, in part, as the person who ensures that the local Skaer community thrives.
 
 %%^Metadata:names:v1%%
-- {"name": "Kaupa", "language": "unknown", "pronunciation": "KOW-pah", "notes": "Proposed from the Skaer cultural context and the Skaegish analogue in [[Languages]] (Finnish or Norwegian, with Swedish influences): prefer Finnish-style initial stress, au as ow in cow, and unaspirated k/p with final ah. Norwegian au can differ; the name's exact language and intended in-world reading remain unconfirmed.", "status": "proposed"}
+- {name: "Kaupa", language: "unknown", pronunciation: "KOW-pah", notes: "Proposed from the Skaer cultural context and the Skaegish analogue in [[Languages]] (Finnish or Norwegian, with Swedish influences): prefer Finnish-style initial stress, au as ow in cow, and unaspirated k/p with final ah. Norwegian au can differ; the name's exact language and intended in-world reading remain unconfirmed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

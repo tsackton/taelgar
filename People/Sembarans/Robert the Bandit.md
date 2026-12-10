@@ -24,7 +24,7 @@ POV: modern
 One of the bandits involved in the [[Attempted Poisoning of Cleenseau]]. He died of wounds inflicted by the enraged ankheg outside his hideout.
 
 %%^Metadata:names:v1%%
-- {"name": "Robert", "language": "Sembaran"}
+- {name: "Robert", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

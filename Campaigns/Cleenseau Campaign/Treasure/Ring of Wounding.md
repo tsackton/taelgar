@@ -26,7 +26,7 @@ _Requires Attunement_
 This ring grants the wearer the ability to cast _Inflict Wounds_ three times each day, and _Chill Touch_ at will. While attuned to this ring, the wearer's skin always feels cold to the touch. Anyone who dies while wearing this ring arises as a skeleton the next midnight.
 
 %%^Metadata:names:v1%%
-- {"name": "Ring of Wounding", "language": "unknown"}
+- {name: "Ring of Wounding", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

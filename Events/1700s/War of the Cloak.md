@@ -38,7 +38,7 @@ The war began when [[Grash]] marched east from his bases in Kharsan, aiming to d
 - (DR:: 1749-01-20): Bombardment of Uzgukhar begins at dawn. The [[Battle for Uzgukhar]]. Grash is defeated, and the war ends.
 
 %%^Metadata:names:v1%%
-- {"name": "War of the Cloak", "language": "unknown"}
+- {name: "War of the Cloak", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

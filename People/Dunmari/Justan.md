@@ -45,7 +45,7 @@ His story was heard by [[Kenzo]] and collected for the [[Order of the Awakened S
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Justan", "language": "Dunmari", "pronunciation": "jus-TAHN", "notes": "Pronunciation follows the user's recollection from play: jus as in just without the final t, final a as ah, and final-syllable stress. The user confirmed the name language as Dunmari.", "status": "documented"}
+- {name: "Justan", language: "Dunmari", pronunciation: "jus-TAHN", notes: "Pronunciation follows the user's recollection from play: jus as in just without the final t, final a as ah, and final-syllable stress. The user confirmed the name language as Dunmari.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

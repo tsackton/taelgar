@@ -27,7 +27,7 @@ minimal climatic and geographic development, except for:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Cymean Peninsula", "language": "unknown", "pronunciation": "sigh-MEE-an puh-NIN-suh-luh", "status": "proposed", "notes": "Preferred compound reading preserves the accepted sigh-ME-ah of [[Cymea]], adapting the final vowel to the adjectival -an as unstressed an; Peninsula uses ordinary Common puh-NIN-suh-luh. The full adjective and title pronunciation is not explicitly recorded and remains proposed."}
+- {name: "Cymean Peninsula", language: "unknown", pronunciation: "sigh-MEE-an puh-NIN-suh-luh", status: "proposed", notes: "Preferred compound reading preserves the accepted sigh-ME-ah of [[Cymea]], adapting the final vowel to the adjectival -an as unstressed an; Peninsula uses ordinary Common puh-NIN-suh-luh. The full adjective and title pronunciation is not explicitly recorded and remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -29,7 +29,7 @@ The face of the shield never seems to show the same sigil twice, shifting betwee
 In addition the first time the bearer takes damage each day, the shield grants the bearer 8 Temporary Hit Points. These Hit Points are granted after the damage is taken.
 
 %%^Metadata:names:v1%%
-- {"name": "Shield of False Life", "language": "unknown"}
+- {name: "Shield of False Life", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

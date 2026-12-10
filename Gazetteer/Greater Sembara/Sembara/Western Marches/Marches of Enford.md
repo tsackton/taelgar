@@ -18,7 +18,7 @@ POV: modern
 %% Some vibes and color information from the undead attacks, as some of them occurred in the marches %%
 
 %%^Metadata:names:v1%%
-- {"name": "Marches of Enford", "language": "unknown", "pronunciation": "MAR-chiz uhv EN-ford", "status": "proposed", "notes": "The English side of the Sembaran analogue in [[Languages]] supports ordinary Marches of and Enford with initial stress, short e, sounded n, and conventional ford. This is an analogue-informed complete-name proposal; the source language and exact in-world reading are unrecorded."}
+- {name: "Marches of Enford", language: "unknown", pronunciation: "MAR-chiz uhv EN-ford", status: "proposed", notes: "The English side of the Sembaran analogue in [[Languages]] supports ordinary Marches of and Enford with initial stress, short e, sounded n, and conventional ford. This is an analogue-informed complete-name proposal; the source language and exact in-world reading are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

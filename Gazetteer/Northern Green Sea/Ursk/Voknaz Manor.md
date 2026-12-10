@@ -23,7 +23,7 @@ The inner keep sits on a small artificial lake, surrounded by a permanent wall o
 > *Voknaz headquarters encircled by fire*
 
 %%^Metadata:names:v1%%
-- {"name": "Voknaz Manor", "language": "unknown", "pronunciation": "vahk-NAHS MAN-er", "status": "proposed", "notes": "Regional analogue proposal using Russian for Urksan in [[Languages]]: unstressed o reduced toward ah, final z devoiced toward s, and tentative final stress in Voknaz; Manor keeps its ordinary English reading. The name’s actual language and stress are unestablished, and regional association does not document its etymology."}
+- {name: "Voknaz Manor", language: "unknown", pronunciation: "vahk-NAHS MAN-er", status: "proposed", notes: "Regional analogue proposal using Russian for Urksan in [[Languages]]: unstressed o reduced toward ah, final z devoiced toward s, and tentative final stress in Voknaz; Manor keeps its ordinary English reading. The name’s actual language and stress are unestablished, and regional association does not document its etymology."}
 %%^End%%
 
 %%^povNotes:v1%%

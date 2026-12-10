@@ -28,7 +28,7 @@ This river is near the main action in Addermarch campaign and I have some future
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Velan", "language": "unknown", "pronunciation": "VEH-luhn", "status": "proposed", "notes": "Uses the English option of the Sembaran analogue, which [[Languages]] says is prevalent in Addermarch: initial stress, e as eh, and reduced final an as uhn. The name language is unestablished; a French-style veh-LAHN is an alternative."}
+- {name: "Velan", language: "unknown", pronunciation: "VEH-luhn", status: "proposed", notes: "Uses the English option of the Sembaran analogue, which [[Languages]] says is prevalent in Addermarch: initial stress, e as eh, and reduced final an as uhn. The name language is unestablished; a French-style veh-LAHN is an alternative."}
 %%^End%%
 
 %%^Metadata:map:v2%%

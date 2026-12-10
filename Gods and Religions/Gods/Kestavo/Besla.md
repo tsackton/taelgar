@@ -18,7 +18,7 @@ A *[[Kestavo]]* said to have come to the land in the ancient days from the [[Gre
 %% Although the sentence above is true, a kestavo page should probably have some indication of the "home" of the kestavo. Where does she live, what area does she inhabit? No canonical details exist, so invention is fine here, but she is one of the few kestavo who was widely worshipped, so something notable would make sense. Maybe the Volta or the Teft. This would also beg the question, does she still live there? %%
 
 %%^Metadata:names:v1%%
-- {"name": "Besla", "language": "unknown", "pronunciation": "BES-lah", "status": "proposed", "notes": "Proposal informed by the Maltese analogue for Old Zimkovan and the Latvian option of the Baltic Zimkovan analogue in [[Languages]], given the ancient kestavo context described in [[Zimka]]: b and s retained, e as eh, a as ah, and tentative initial/penultimate stress in this two-syllable form. The name language and exact in-world reading remain unconfirmed."}
+- {name: "Besla", language: "unknown", pronunciation: "BES-lah", status: "proposed", notes: "Proposal informed by the Maltese analogue for Old Zimkovan and the Latvian option of the Baltic Zimkovan analogue in [[Languages]], given the ancient kestavo context described in [[Zimka]]: b and s retained, e as eh, a as ah, and tentative initial/penultimate stress in this two-syllable form. The name language and exact in-world reading remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

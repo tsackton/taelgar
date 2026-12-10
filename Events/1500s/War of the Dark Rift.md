@@ -40,7 +40,7 @@ Basic outline:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "War of the Dark Rift", "language": "unknown"}
+- {name: "War of the Dark Rift", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

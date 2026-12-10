@@ -19,7 +19,7 @@ Westcliff is the long escarpment that bounds the western edge of the [[Mostreve 
 The highest peaks of the [[Mostreve Hills]] can be found here.
 
 %%^Metadata:names:v1%%
-- {"name": "Westcliff", "language": "unknown"}
+- {name: "Westcliff", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

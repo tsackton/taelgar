@@ -18,7 +18,7 @@ POV: 1740s
 Riversgate Inner is the strip of quays, warehouses, and customs houses inside the western walls, where Volta barges tie up and cargo is funneled into the city.
 
 %%^Metadata:names:v1%%
-- {"name": "Riversgate Inner", "language": "Common"}
+- {name: "Riversgate Inner", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

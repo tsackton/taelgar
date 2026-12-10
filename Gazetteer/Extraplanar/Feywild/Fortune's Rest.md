@@ -21,7 +21,7 @@ The court is set on a vast estate of rolling hills, meadows and gardens, all fil
 The [[Prince of Luck|Chanceweaver]]’s court is difficult to leave, for each way you turn a new attraction tempts you to return. Those who partake in the food and drink often find they have spent days or weeks in a daze, though the natives of the [[Feywild]] are largely resistant to this effect.
 
 %%^Metadata:names:v1%%
-- {"name": "Fortune's Rest", "language": "unknown"}
+- {name: "Fortune's Rest", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

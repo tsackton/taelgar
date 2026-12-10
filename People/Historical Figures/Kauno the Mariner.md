@@ -20,7 +20,7 @@ Kauno the Mariner was a legendary sailor in Skaer history, about whom many myths
 %% may not be a real person; could be an amalgam of many people. probably also potentially associated with the early mariner migrations? %%
 
 %%^Metadata:names:v1%%
-- {"name": "Kauno the Mariner", "language": "Skaegish", "pronunciation": "KOW-noh thuh MAIR-ih-ner", "notes": "Proposed from the Finnish branch of Skaegish's Finnish-or-Norwegian analogue, with Swedish influences, in [[Languages]]: first-syllable stress, au as the ow diphthong in cow, and a pure final o. A Norwegian reading can differ in the au vowel; the English epithet keeps its ordinary reading.", "status": "proposed"}
+- {name: "Kauno the Mariner", language: "Skaegish", pronunciation: "KOW-noh thuh MAIR-ih-ner", notes: "Proposed from the Finnish branch of Skaegish's Finnish-or-Norwegian analogue, with Swedish influences, in [[Languages]]: first-syllable stress, au as the ow diphthong in cow, and a pure final o. A Norwegian reading can differ in the au vowel; the English epithet keeps its ordinary reading.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

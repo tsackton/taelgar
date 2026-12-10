@@ -47,7 +47,7 @@ Irrigation ditches and simple norias lift water onto terraced vineyards (produci
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Nahadi","language":"Old Northros","pronunciation":"nah-HAH-dee","status":"documented","meaning":"mighty river"}
+- {name: "Nahadi",language: "Old Northros",pronunciation: "nah-HAH-dee",status: "documented",meaning: "mighty river"}
 %%^End%%
 
 %%^Metadata:map:v2%%

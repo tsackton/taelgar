@@ -21,7 +21,7 @@ The Snake River is a long, meandering river that flows east of [[Voltara]] throu
 Just north of [[Lake Valandros]] it joins the [[Zarnato]]. Major tributaries include the [[Kelvaros]] (draining [[Pykolon Lake]]) and the [[Wild River]].
 
 %%^Metadata:names:v1%%
-- {"name": "Snake River", "language": "Common"}
+- {name: "Snake River", language: "Common"}
 %%^End%%
 
 %%^Metadata:map:v2%%

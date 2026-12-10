@@ -19,7 +19,7 @@ A halfling family based in [[Aslain]] and the [[Auberonne]] river valley.
 %% No information about them; just invented as the name for a person. May have connections to the [[Merriweathers]] who are a more prominent family in the region %%
 
 %%^Metadata:names:v1%%
-- {"name": "Riverstones", "language": "unknown"}
+- {name: "Riverstones", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

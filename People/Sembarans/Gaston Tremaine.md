@@ -19,7 +19,7 @@ POV: 1720
 A young farmer who lives in the North Close. His sweetheart, [[Henry Blackwell]], was killed during the [[Undead Attacks in Sembara]] and he has not taken it well. He only survived due to the quick thinking and timely warning from the [[Heroes of Cleenseau]].
 
 %%^Metadata:names:v1%%
-- {"name": "Gaston Tremaine", "language": "Sembaran", "status": "proposed", "pronunciation": "gah-STOH(n) truh-MEN", "notes": "Proposed from the southern French analogue for Sembaran in [[Languages]]: Gaston has a nasal final on, indicated by (n), and Tremaine uses an unstressed first vowel, ai as eh, and silent final e. The English-side alternative would favor GAS-ton truh-MAYN; the southern context favors the French-style proposal, pending acceptance."}
+- {name: "Gaston Tremaine", language: "Sembaran", status: "proposed", pronunciation: "gah-STOH(n) truh-MEN", notes: "Proposed from the southern French analogue for Sembaran in [[Languages]]: Gaston has a nasal final on, indicated by (n), and Tremaine uses an unstressed first vowel, ai as eh, and silent final e. The English-side alternative would favor GAS-ton truh-MAYN; the southern context favors the French-style proposal, pending acceptance."}
 %%^End%%
 
 %%^povNotes:v1%%

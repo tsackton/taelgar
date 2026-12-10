@@ -19,7 +19,7 @@ POV: modern
 The Samtal is the Dunmari name for the northern plains that stretch from the [[Hara Basin]] east along the foothills of the [[Sentinel Range|Sentinels]], north of the [[Karawa Desert]].
 
 %%^Metadata:names:v1%%
-- {"name": "Samtal", "language": "Dunmari", "pronunciation": "SUM-tuhl", "status": "documented"}
+- {name: "Samtal", language: "Dunmari", pronunciation: "SUM-tuhl", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

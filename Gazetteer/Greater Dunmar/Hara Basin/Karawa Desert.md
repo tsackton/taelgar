@@ -16,7 +16,7 @@ POV: modern
 The land around the [[Red Mesa]] and the villages of [[Karawa]] and [[Bas Udda]] is a dry, rocky desert and scrubland. 
 
 %%^Metadata:names:v1%%
-- {"name": "Karawa Desert", "language": "unknown", "pronunciation": "kuh-RAH-wah DEH-zert", "notes": "Proposed for Karawa from its Dunmari regional naming context and the Hindi or Persian analogue in [[Languages]]. The preferred Hindi-informed reading uses an unaspirated k, a tapped r, w as a v/w-like approximant, an unstressed initial uh and fuller ah vowels; penultimate stress is tentative. Desert uses its ordinary English noun reading. The full name language and exact in-world phonology are not established.", "status": "proposed"}
+- {name: "Karawa Desert", language: "unknown", pronunciation: "kuh-RAH-wah DEH-zert", notes: "Proposed for Karawa from its Dunmari regional naming context and the Hindi or Persian analogue in [[Languages]]. The preferred Hindi-informed reading uses an unaspirated k, a tapped r, w as a v/w-like approximant, an unstressed initial uh and fuller ah vowels; penultimate stress is tentative. Desert uses its ordinary English noun reading. The full name language and exact in-world phonology are not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

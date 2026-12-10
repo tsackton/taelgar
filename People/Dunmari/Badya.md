@@ -38,7 +38,7 @@ In March 1748, helped tend to the wounded after a giant hyena attack on Karawa.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Badya", "language": "Dunmari", "pronunciation": "bud-YAA", "notes": "Hindi-informed proposal from the Dunmari analogue in [[Languages]]: a reduced first a, d followed by a y glide, and an open final aa with final emphasis; vowel length and stress remain unconfirmed.", "status": "documented"}
+- {name: "Badya", language: "Dunmari", pronunciation: "bud-YAA", notes: "Hindi-informed proposal from the Dunmari analogue in [[Languages]]: a reduced first a, d followed by a y glide, and an open final aa with final emphasis; vowel length and stress remain unconfirmed.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

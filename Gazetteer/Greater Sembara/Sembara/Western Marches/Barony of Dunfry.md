@@ -18,7 +18,7 @@ POV: modern
 The Barony of Dunfry is the southern of the two frontier baronies along the [[Western Wall of Sembara]].
 
 %%^Metadata:names:v1%%
-- {"name": "Barony of Dunfry", "language": "unknown", "pronunciation": "BAIR-uh-nee of DUN-fry", "status": "proposed", "notes": "Preferred English-analogue proposal for this western Sembaran name under [[Languages]]: ordinary Barony of, short u in Dun, final fry as in English fry, and stress on Dun. The documented French analogue for southern Sembaran could change the u and final y; exact language and in-world phonology are not established."}
+- {name: "Barony of Dunfry", language: "unknown", pronunciation: "BAIR-uh-nee of DUN-fry", status: "proposed", notes: "Preferred English-analogue proposal for this western Sembaran name under [[Languages]]: ordinary Barony of, short u in Dun, final fry as in English fry, and stress on Dun. The documented French analogue for southern Sembaran could change the u and final y; exact language and in-world phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

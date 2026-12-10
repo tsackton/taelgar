@@ -30,7 +30,7 @@ A dwarven astronomer and tinkerer known for their clever telescope designs who l
 In spring 1720, Brot and [[Diesla Starsearcher|Diesla]] moved their workshop to [[Asineau]] and became its workshop masters.
 
 %%^Metadata:names:v1%%
-- {"name": "Brot Starsearcher", "language": "unknown", "pronunciation": "BROHT STAR-ser-cher", "status": "proposed", "notes": "The [[Dwarves]] name list supplies Brot as a dwarven form, and the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses a single pure o vowel, pronounced br and final t; the transparent surname keeps its ordinary trade-tongue reading. Exact in-world phonology and the language of the complete name are unrecorded."}
+- {name: "Brot Starsearcher", language: "unknown", pronunciation: "BROHT STAR-ser-cher", status: "proposed", notes: "The [[Dwarves]] name list supplies Brot as a dwarven form, and the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses a single pure o vowel, pronounced br and final t; the transparent surname keeps its ordinary trade-tongue reading. Exact in-world phonology and the language of the complete name are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

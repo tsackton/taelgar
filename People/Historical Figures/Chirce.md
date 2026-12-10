@@ -25,7 +25,7 @@ In DR 1559, Samraat Nayan Kundar drove him from Darba in retaliation for Illoria
 %% Born before the [[Great War]]; probably killed in battle around DR 1570, though these are both uncertain for now and could have been killed as late as the Dark Rift war %%
 
 %%^Metadata:names:v1%%
-- {"name": "Chirce", "role": "primary", "language": "Illorian", "pronunciation": "KEER-cheh", "status": "documented"}
+- {name: "Chirce", role: "primary", language: "Illorian", pronunciation: "KEER-cheh", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

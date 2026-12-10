@@ -30,7 +30,7 @@ After many weeks of prayer and debate, [[Marathu]], an elder from one of the wes
 %%SECRET[v2:dfc08177ceb4c05f71afb1314ddc0ebc]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Nayan Succession Crisis", "language": "unknown", "pronunciation": "NYE-ann suk-SESH-un KRY-sis", "status": "proposed", "notes": "Nayan uses the accepted NYE-ann component in [[Marathu]] (frontmatter NYE-ann muh-RAH-too); Succession Crisis uses ordinary English. The complete event-title reading is proposed pending human acceptance."}
+- {name: "Nayan Succession Crisis", language: "unknown", pronunciation: "NYE-ann suk-SESH-un KRY-sis", status: "proposed", notes: "Nayan uses the accepted NYE-ann component in [[Marathu]] (frontmatter NYE-ann muh-RAH-too); Succession Crisis uses ordinary English. The complete event-title reading is proposed pending human acceptance."}
 %%^End%%
 
 %%^povNotes:v1%%

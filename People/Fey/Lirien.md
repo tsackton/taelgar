@@ -33,7 +33,7 @@ When the [[Dunmar Fellowship]] brought the [[Cloudspinner]] out of [[Cha'mutte]]
 %%SECRET[v2:81b46a5e1ef5743b373de32ba0038f6a]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Lirien","language":"unknown","pronunciation":"LEE-ree-en","status":"proposed","notes":"The lyrical, partly Greek-influenced Fey naming guidance in [[Languages]] suggests clear i vowels as ee and separate final e as in bet, with ordinary l, r, and n. Initial stress is provisional; no exact name language or accepted pronunciation is recorded."}
+- {name: "Lirien",language: "unknown",pronunciation: "LEE-ree-en",status: "proposed",notes: "The lyrical, partly Greek-influenced Fey naming guidance in [[Languages]] suggests clear i vowels as ee and separate final e as in bet, with ordinary l, r, and n. Initial stress is provisional; no exact name language or accepted pronunciation is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

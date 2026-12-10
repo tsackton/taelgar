@@ -35,7 +35,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Bas Udda", "language": "Dunmari", "pronunciation": "buhs OOD-dah", "status": "proposed"}
+- {name: "Bas Udda", language: "Dunmari", pronunciation: "buhs OOD-dah", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

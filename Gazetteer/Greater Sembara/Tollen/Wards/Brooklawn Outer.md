@@ -20,7 +20,7 @@ Brooklawn Outer is the out‑wall district northwest of [[Haurhill]] in [[Tollen
 The [[Little River]] marks the edge between [[Brooklawn Outer]] and [[Fairgate Outer]], where the smells of bark and urine from the vats give way to the fields and gardens.
 
 %%^Metadata:names:v1%%
-- {"name":"Brooklawn Outer","language":"unknown"}
+- {name: "Brooklawn Outer",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

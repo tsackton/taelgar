@@ -30,7 +30,7 @@ He is an older man, in his late 50s, with a graying beard, but still wiry and st
 He is devoted to his village and community and concerned about Chardonian incursions. 
 
 %%^Metadata:names:v1%%
-- {"name": "Hakar", "language": "unknown", "pronunciation": "hah-KAHR", "notes": "Using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]], this proposal prefers a Hebrew-like final stress: both a vowels as in father, plain h and k, and an audible r. The exact name language and in-world stress are unrecorded; an Arabic-informed first-stressed reading is also possible.", "status": "proposed"}
+- {name: "Hakar", language: "unknown", pronunciation: "hah-KAHR", notes: "Using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]], this proposal prefers a Hebrew-like final stress: both a vowels as in father, plain h and k, and an audible r. The exact name language and in-world stress are unrecorded; an Arabic-informed first-stressed reading is also possible.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

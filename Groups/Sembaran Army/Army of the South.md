@@ -26,7 +26,7 @@ One of the regiments is scattered across the [[Borderlands]], although various p
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Army of the South", "language": "Common", "status": "inferred", "notes": "The displayed form is an ordinary English descriptive title."}
+- {name: "Army of the South", language: "Common", status: "inferred", notes: "The displayed form is an ordinary English descriptive title."}
 %%^End%%
 
 %%^povNotes:v1%%

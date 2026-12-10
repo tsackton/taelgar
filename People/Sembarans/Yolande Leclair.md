@@ -28,7 +28,7 @@ After the [[Cleenseau - Interlude - After the Siege of Fellburn|siege of Fellbur
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Yolande Leclair", "language": "Sembaran", "pronunciation": "yoh-LAHND luh-KLAIR", "status": "documented"}
+- {name: "Yolande Leclair", language: "Sembaran", pronunciation: "yoh-LAHND luh-KLAIR", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

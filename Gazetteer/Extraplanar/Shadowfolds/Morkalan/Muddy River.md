@@ -25,7 +25,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Muddy River", "language": "unknown"}
+- {name: "Muddy River", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

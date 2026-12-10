@@ -19,7 +19,7 @@ Twilight's Edge is a small Feywild realm, ruled by [[Lord Serenveil]], the Princ
 Located on the immediate sunward side of the [[Sunset Gate]], it is a land of the setting sun, wild in places, with unsettled borders. 
 
 %%^Metadata:names:v1%%
-- {"name": "Twilight's Edge", "language": "unknown"}
+- {name: "Twilight's Edge", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

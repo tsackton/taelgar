@@ -48,7 +48,7 @@ A trail of blood was seen leaving the village, as was a set of webs, both headin
 Taking a headcount, the party is able to determine that of the 48 people living in [[Taviose]], 14 have died, 12 made it safely to [[Cleenseau]], and 19, including [[Perrin Voclain|Perrin]], [[Brot Starsearcher]], and [[Diesla Starsearcher]] made it to [[Valit]]. The remaining three are missing and presumed dragged into the forest. At least one of the three was believed to be alive, but paralyzed.
 
 %%^Metadata:names:v1%%
-- {"name": "Cleenseau Spider Attacks", "language": "unknown", "pronunciation": "KLEN-sew SPY-der uh-TAKS", "status": "proposed", "notes": "The Cleenseau component uses the accepted `Klen-sew` in [[Cleenseau]]; the remaining words use ordinary English. The full event-title rendering is newly composed and remains proposed."}
+- {name: "Cleenseau Spider Attacks", language: "unknown", pronunciation: "KLEN-sew SPY-der uh-TAKS", status: "proposed", notes: "The Cleenseau component uses the accepted `Klen-sew` in [[Cleenseau]]; the remaining words use ordinary English. The full event-title rendering is newly composed and remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

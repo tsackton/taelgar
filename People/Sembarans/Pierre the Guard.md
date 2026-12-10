@@ -24,7 +24,7 @@ Distracted another guard by pretending to lose at cards
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Pierre the Guard", "language": "Sembaran", "status": "inferred"}
+- {name: "Pierre the Guard", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

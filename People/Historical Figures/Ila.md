@@ -24,7 +24,7 @@ POV: modern
 The commander of the eastern Dunmari army in [[Tokra]] during and after the [[Northern War]]. Later involved in [[Exile of Fraternity of the Empty Moon]].
 
 %%^Metadata:names:v1%%
-- {"name": "Ila", "language": "unknown", "pronunciation": "EE-lah", "notes": "The Dunmari context uses the Hindi or Persian analogue in [[Languages]]. This proposal reads i as ee and a as ah, with two syllables and initial stress; the exact vowel lengths and stress are unrecorded, so the rendering remains proposed.", "status": "proposed"}
+- {name: "Ila", language: "unknown", pronunciation: "EE-lah", notes: "The Dunmari context uses the Hindi or Persian analogue in [[Languages]]. This proposal reads i as ee and a as ah, with two syllables and initial stress; the exact vowel lengths and stress are unrecorded, so the rendering remains proposed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

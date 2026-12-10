@@ -39,7 +39,7 @@ In DR 1747, Motua fought [[Grash]] in the [[Land of the Dead]], and was wounded,
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Motua", "language": "unknown", "pronunciation": "moh-TOO-ah", "status": "documented"}
+- {name: "Motua", language: "unknown", pronunciation: "moh-TOO-ah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -26,7 +26,7 @@ The pool leads to [[Shakun's Realm]], a demi-plane of the divine controlled by [
 %%SECRET[v2:e147121dd90252d12d9f4b45712e5683]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Shakun’s Wellspring", "language": "Common"}
+- {name: "Shakun’s Wellspring", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

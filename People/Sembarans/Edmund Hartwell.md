@@ -19,7 +19,7 @@ By April DR 1720, [[Ida Rosfeld]] had been promoted to command the Enst Regiment
 %% He was caught up in [[Malach|Malach's]] disruption of the army during the [[Undead Attacks in Sembara]] and was later demoted as part of [[Elaine II|Elaine II's]] reorganization. %%
 
 %%^Metadata:names:v1%%
-- {"name":"Edmund Hartwell","language":"Sembaran","status":"documented"}
+- {name: "Edmund Hartwell",language: "Sembaran",status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

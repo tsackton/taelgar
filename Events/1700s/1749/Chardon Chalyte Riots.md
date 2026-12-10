@@ -65,7 +65,7 @@ The settlement came through the actions of the [[Dunmar Fellowship]] to secure a
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Chardon Chalyte Riots", "language": "Common"}
+- {name: "Chardon Chalyte Riots", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

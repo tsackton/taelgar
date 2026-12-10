@@ -16,7 +16,7 @@ POV: modern
 The ancient [[Drankorian Empire|Drankorian]] road that leads north from [[Darba]], joining the [[Stoneway]] near [[Songara]].
 
 %%^Metadata:names:v1%%
-- {"name": "Darba-Songara Road", "language": "Common"}
+- {name: "Darba-Songara Road", language: "Common"}
 %%^End%%
 
 %%^Metadata:map:v2%%

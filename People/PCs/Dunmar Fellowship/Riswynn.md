@@ -32,8 +32,8 @@ POV: 1748
 - (DR:: 1748-05-05): Riswynn arrives in Tharn Todor.
 
 %%^Metadata:names:v1%%
-- {"name": "Riswynn", "language": "unknown", "pronunciation": "RISS-win", "status": "proposed", "notes": "Riswynn appears in the [[Dwarves]] female-name list. The [[Languages]] analogue is Tolkien Dwarvish: the proposal uses an articulated r, voiceless s, and consonantal w. Short i-like vowels for i and y and first-syllable stress are tentative adaptations because no name-specific vowel or stress rule is recorded."}
-- {"name": "Riswynn Brawnanvil", "role": "alias", "language": "unknown", "pronunciation": "RISS-win BRAWN-an-vil", "status": "proposed", "notes": "The full form is recorded in [[Session 6 (DuFr)]]. Riswynn follows the primary proposal; Brawnanvil follows the ordinary trade-tongue clan-name rendering described in [[Dwarves]], with English brawn and anvil. The complete form’s source language and accepted pronunciation are unrecorded."}
+- {name: "Riswynn", language: "unknown", pronunciation: "RISS-win", status: "proposed", notes: "Riswynn appears in the [[Dwarves]] female-name list. The [[Languages]] analogue is Tolkien Dwarvish: the proposal uses an articulated r, voiceless s, and consonantal w. Short i-like vowels for i and y and first-syllable stress are tentative adaptations because no name-specific vowel or stress rule is recorded."}
+- {name: "Riswynn Brawnanvil", role: "alias", language: "unknown", pronunciation: "RISS-win BRAWN-an-vil", status: "proposed", notes: "The full form is recorded in [[Session 6 (DuFr)]]. Riswynn follows the primary proposal; Brawnanvil follows the ordinary trade-tongue clan-name rendering described in [[Dwarves]], with English brawn and anvil. The complete form’s source language and accepted pronunciation are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

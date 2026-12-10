@@ -27,7 +27,7 @@ She is rumored to have spent time in Ursk, but was driven out by [[Rodnya Voknaz
 She is known for her [[Hush Little Beet|creepy lullabies]].
 
 %%^Metadata:names:v1%%
-- {"name": "Putrid Agnes", "language": "unknown", "status": "documented"}
+- {name: "Putrid Agnes", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

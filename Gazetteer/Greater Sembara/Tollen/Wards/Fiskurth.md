@@ -26,7 +26,7 @@ Name derives from old Eastros word for fish
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Fiskurth", "language": "unknown", "pronunciation": "FISS-kurth", "status": "proposed", "notes": "The existing shared DM comment says the name derives from an old Eastros word for fish; the exact language and source form are not established. Proposed current Tollish adaptation: initial FISS with short i and hard k, followed by urth with the th of thin; first-syllable stress. See [[Languages]] for Tollish and Eastros analogue guidance."}
+- {name: "Fiskurth", language: "unknown", pronunciation: "FISS-kurth", status: "proposed", notes: "The existing shared DM comment says the name derives from an old Eastros word for fish; the exact language and source form are not established. Proposed current Tollish adaptation: initial FISS with short i and hard k, followed by urth with the th of thin; first-syllable stress. See [[Languages]] for Tollish and Eastros analogue guidance."}
 %%^End%%
 
 %%^povNotes:v1%%

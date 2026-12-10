@@ -19,7 +19,7 @@ POV: modern
 The homestead of the Gastant family. It was visited by the [[Heroes of Cleenseau]] during their chase after the perpetrators of the [[Attempted Poisoning of Cleenseau]]. Later abandoned during the [[Undead Attacks in Sembara]] and now a ruin.
 
 %%^Metadata:names:v1%%
-- {"name":"Gastant Farm","language":"unknown","pronunciation":"gas-TAHN FAHRM","status":"proposed","notes":"Preferred French-analogue reading for a southern Sembaran family name, following [[Languages]]: hard g, pronounced s, final nasal an approximated ahn, silent final t, and final-syllable stress; Farm is the ordinary Common descriptor. An English GAS-tant reading is also possible; exact name language is not established."}
+- {name: "Gastant Farm",language: "unknown",pronunciation: "gas-TAHN FAHRM",status: "proposed",notes: "Preferred French-analogue reading for a southern Sembaran family name, following [[Languages]]: hard g, pronounced s, final nasal an approximated ahn, silent final t, and final-syllable stress; Farm is the ordinary Common descriptor. An English GAS-tant reading is also possible; exact name language is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -24,7 +24,7 @@ The area has substantial farmland, particularly on the fields to the west that g
 The densest settlement is clustered around the walls, and particularly the [[Fair Gate]], which sees significant traffic.
 
 %%^Metadata:names:v1%%
-- {"name":"Fairgate Outer","language":"unknown"}
+- {name: "Fairgate Outer",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

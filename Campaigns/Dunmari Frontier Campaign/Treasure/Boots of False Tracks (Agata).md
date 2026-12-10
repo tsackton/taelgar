@@ -29,7 +29,7 @@ Originally possessed and used by [[Agata]]. Taken from her by [[Wellby]] when [[
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Boots of False Tracks", "language": "unknown"}
+- {name: "Boots of False Tracks", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

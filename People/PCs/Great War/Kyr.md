@@ -30,7 +30,7 @@ Currently a being of pure thought with no material body.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Kyr", "language": "unknown", "pronunciation": "KEER", "notes": "Proposed using the Lizardling Basque analogue in [[Languages]] and Kyr’s lizardfolk context: hard k, y adapted to the pure ee vowel, and a light final r; one syllable. The name language and y spelling are not independently documented.", "status": "proposed"}
+- {name: "Kyr", language: "unknown", pronunciation: "KEER", notes: "Proposed using the Lizardling Basque analogue in [[Languages]] and Kyr’s lizardfolk context: hard k, y adapted to the pure ee vowel, and a light final r; one syllable. The name language and y spelling are not independently documented.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

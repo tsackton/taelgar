@@ -46,7 +46,7 @@ In the late fall of 1719, she lost her three children and their nursemaid to a [
 %% I have more information about her in some emails and DM notes that could be added here, mostly personality notes %%
 
 %%^Metadata:names:v1%%
-- {"name": "Rosalind Essford", "language": "Sembaran", "pronunciation": "ROZ-uh-lind ESS-ford", "notes": "Proposed from the English analogue in [[Languages]]: voiced s in Rosalind and first stress in both names; alternate Rosalind vowels remain possible.", "status": "proposed"}
+- {name: "Rosalind Essford", language: "Sembaran", pronunciation: "ROZ-uh-lind ESS-ford", notes: "Proposed from the English analogue in [[Languages]]: voiced s in Rosalind and first stress in both names; alternate Rosalind vowels remain possible.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ POV: modern
 A major river that flows from the [[Sentinel Range|Sentinels]] to the [[Western Gulf]]. It is navigable for almost its entire length and is one of the major riverways of [[Greater Sembara]].
 
 %%^Metadata:names:v1%%
-- {"name": "Semb", "language": "Sembaran", "status": "documented", "pronunciation": "SEMB", "notes": "English-strand Sembaran analogue in [[Languages]]: short e, audible final mb, one syllable."}
+- {name: "Semb", language: "Sembaran", status: "documented", pronunciation: "SEMB", notes: "English-strand Sembaran analogue in [[Languages]]: short e, audible final mb, one syllable."}
 %%^End%%
 
 %%^Metadata:map:v2%%

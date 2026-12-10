@@ -24,7 +24,7 @@ The small village of Ashcombe is up in the Maudor Hills and is the heart of fey 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ashcombe", "language": "unknown", "pronunciation": "ASH-kuhm", "status": "proposed", "notes": "The English component ash and the English place-name ending combe support ASH-kuhm, with sh, a reduced final vowel, and silent final e, under the Sembaran English analogue in [[Languages]]. The source language is not explicitly recorded. Exact in-world pronunciation remains unconfirmed."}
+- {name: "Ashcombe", language: "unknown", pronunciation: "ASH-kuhm", status: "proposed", notes: "The English component ash and the English place-name ending combe support ASH-kuhm, with sh, a reduced final vowel, and silent final e, under the Sembaran English analogue in [[Languages]]. The source language is not explicitly recorded. Exact in-world pronunciation remains unconfirmed."}
 %%^End%%
 
 %%^Metadata:map:v2%%

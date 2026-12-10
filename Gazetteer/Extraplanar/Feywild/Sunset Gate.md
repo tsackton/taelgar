@@ -25,7 +25,7 @@ Where the Sunset Gate crosses through [[Duskmire]], near the [[Darkwood]], it ha
 The northern parts of the Sunset Gate, north of the [[Evensong Spire]], are outside any particular fey domain, although the sunward side is inhabited by a number of allies of [[Archfey Ethlenn]] who are charged, among other things, to watch for mischief from the [[Lord Umbraeth|Gloomshaper]].
 
 %%^Metadata:names:v1%%
-- {"name": "Sunset Gate", "language": "unknown"}
+- {name: "Sunset Gate", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

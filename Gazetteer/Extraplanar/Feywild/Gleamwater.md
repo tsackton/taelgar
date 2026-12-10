@@ -20,7 +20,7 @@ A fey realm, described in [[The Lore of the Feywild]] as a land of golden canals
 %%SECRET[v2:851722363cf7c659e7aba2d2494dd7d7]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Gleamwater", "language": "unknown"}
+- {name: "Gleamwater", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

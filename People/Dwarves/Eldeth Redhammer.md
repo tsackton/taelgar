@@ -31,7 +31,7 @@ She is known for having idiosyncratic ideas, although in general specific idiosy
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Eldeth Redhammer", "language": "Dwarvish", "pronunciation": "EL-deth RED-ham-er", "status": "documented", "notes": "Eldeth appears in the [[Dwarves]] naming list. The accepted pronunciation uses short e vowels, initial stress, and final th as in thin; the transparent clan surname keeps its trade-tongue reading. Pronunciation confirmed by human review."}
+- {name: "Eldeth Redhammer", language: "Dwarvish", pronunciation: "EL-deth RED-ham-er", status: "documented", notes: "Eldeth appears in the [[Dwarves]] naming list. The accepted pronunciation uses short e vowels, initial stress, and final th as in thin; the transparent clan surname keeps its trade-tongue reading. Pronunciation confirmed by human review."}
 %%^End%%
 
 %%^povNotes:v1%%

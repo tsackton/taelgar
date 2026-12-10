@@ -21,7 +21,7 @@ The group includes:
 - [[Txarro]], a druid whose memories include the wild dangers around Tollen
 
 %%^Metadata:names:v1%%
-- {"name": "Tollen Misfits", "language": "unknown", "pronunciation": "TOHL-en MIS-fits", "notes": "Proposed full-name reading using the Tollish English analogue in [[Languages]]: Tollen with the vowel of toll and an unstressed final en; Misfits retains its ordinary English pronunciation. The city’s accepted pronunciation and the group-name language are not documented.", "status": "proposed"}
+- {name: "Tollen Misfits", language: "unknown", pronunciation: "TOHL-en MIS-fits", notes: "Proposed full-name reading using the Tollish English analogue in [[Languages]]: Tollen with the vowel of toll and an unstressed final en; Misfits retains its ordinary English pronunciation. The city’s accepted pronunciation and the group-name language are not documented.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

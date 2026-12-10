@@ -25,7 +25,7 @@ Adrian of Embry was the first [[Duchy of Sembara|Duke of Sembara]].
 %% AI note: Sources place Adrian's rise in DR 1142, but [[Timeline of Sembaran History]] and [[Canonical Events]] both flag the exact date or event as not fully certain. Other sources used: [[Avatus Brainstorming - Summaries]] and [[GDrive - Sembara Guide - Final Text and Comments]] %%
 
 %%^Metadata:names:v1%%
-- {"name": "Adrian of Embry", "role": "primary", "language": "unknown", "status": "inferred"}
+- {name: "Adrian of Embry", role: "primary", language: "unknown", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

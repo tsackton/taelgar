@@ -20,7 +20,7 @@ POV: modern
 The Lanting is a small tributary of the [[Wistel]], joining the river between [[Gowerbourne]] and [[Wisford]].
 
 %%^Metadata:names:v1%%
-- {"name": "Lanting", "language": "unknown", "pronunciation": "LAN-ting", "status": "proposed", "notes": "Uses the English option of the Sembaran analogue in [[Languages]], with the English-looking -ing ending: initial LAN has short a, t is pronounced, and final ng is one consonant. A French adaptation could nasalize an and shift emphasis to the end. The exact name language and intended reading are unestablished."}
+- {name: "Lanting", language: "unknown", pronunciation: "LAN-ting", status: "proposed", notes: "Uses the English option of the Sembaran analogue in [[Languages]], with the English-looking -ing ending: initial LAN has short a, t is pronounced, and final ng is one consonant. A French adaptation could nasalize an and shift emphasis to the end. The exact name language and intended reading are unestablished."}
 %%^End%%
 
 %%^Metadata:map:v2%%

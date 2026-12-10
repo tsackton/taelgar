@@ -24,7 +24,7 @@ Notes in both my email and session notes about how this played out in game; plus
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Viatela", "language": "unknown", "pronunciation": "wee-AH-teh-lah", "status": "proposed", "notes": "Analogue-informed proposal from the Drankorian calendar context in [[Mos Numena Feast Days]] and the Classical Latin analogue in [[Languages]]: consonantal v as w, distinct ee/ah/eh/ah vowels, plain t and l, and tentative antepenultimate stress assuming a short penultimate e. The holiday's origin does not establish the name's language or vowel lengths; exact in-world pronunciation remains unknown."}
+- {name: "Viatela", language: "unknown", pronunciation: "wee-AH-teh-lah", status: "proposed", notes: "Analogue-informed proposal from the Drankorian calendar context in [[Mos Numena Feast Days]] and the Classical Latin analogue in [[Languages]]: consonantal v as w, distinct ee/ah/eh/ah vowels, plain t and l, and tentative antepenultimate stress assuming a short penultimate e. The holiday's origin does not establish the name's language or vowel lengths; exact in-world pronunciation remains unknown."}
 %%^End%%
 
 %%^povNotes:v1%%

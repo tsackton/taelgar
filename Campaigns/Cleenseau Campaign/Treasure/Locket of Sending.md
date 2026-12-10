@@ -19,7 +19,7 @@ A paired pendant (one of two) used as a focus for limited distance communication
 (Details to expand: properties, activation, second locket whereabouts.)
 
 %%^Metadata:names:v1%%
-- {"name": "Locket of Sending", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Locket of Sending", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

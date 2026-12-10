@@ -23,7 +23,7 @@ A small village along the [[Auberonne]], south of [[Aslain]] and across the rive
 %% This exists only to give a location for a minor NPC, [[Piers of Houille]], to have been from. Nothing exists about it otherwise %%
 
 %%^Metadata:names:v1%%
-- {"name": "Houille", "language": "Sembaran", "pronunciation": "oo-yee", "status": "documented"}
+- {name: "Houille", language: "Sembaran", pronunciation: "oo-yee", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

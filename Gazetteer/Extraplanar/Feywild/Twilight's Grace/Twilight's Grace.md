@@ -28,7 +28,7 @@ Real world images: Michelin-starred restaurant or British upper class ball, but 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Twilight's Grace", "language": "Common", "status": "inferred", "notes": "Transparent English place name; no pronunciation is needed."}
+- {name: "Twilight's Grace", language: "Common", status: "inferred", notes: "Transparent English place name; no pronunciation is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

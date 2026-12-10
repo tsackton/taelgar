@@ -18,7 +18,7 @@ POV: modern
 %% west of [[darkwood]] %%
 
 %%^Metadata:names:v1%%
-- {"name": "Shadowmere", "language": "unknown"}
+- {name: "Shadowmere", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -32,7 +32,7 @@ Lady Eventide is often seen in ornate courtly gowns adorned with jewelry. Howeve
 %%SECRET[v2:869fc3687f0fe296baaef6cd2b8795e9]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Lady Eventide", "language": "unknown", "notes": "A plain-English title; its original in-world language is not recorded."}
+- {name: "Lady Eventide", language: "unknown", notes: "A plain-English title; its original in-world language is not recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -57,7 +57,7 @@ end (Rhewin): 12.12.H.14
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Tyrwinghan Watershed", "language": "unknown", "pronunciation": "tuhr-WING-han WAW-ter-shed", "status": "proposed", "notes": "Proposal uses the Welsh analogue for Tyrwinghan in [[Languages]]: nonfinal y approximated as uh, consonantal w, ng as in sing followed by h, ah for a, and penultimate stress in Tyrwinghan, followed by ordinary English watershed. The compound name language and exact segmentation remain unconfirmed."}
+- {name: "Tyrwinghan Watershed", language: "unknown", pronunciation: "tuhr-WING-han WAW-ter-shed", status: "proposed", notes: "Proposal uses the Welsh analogue for Tyrwinghan in [[Languages]]: nonfinal y approximated as uh, consonantal w, ng as in sing followed by h, ah for a, and penultimate stress in Tyrwinghan, followed by ordinary English watershed. The compound name language and exact segmentation remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

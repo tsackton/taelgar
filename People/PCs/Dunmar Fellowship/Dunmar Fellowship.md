@@ -58,7 +58,7 @@ Isaac: 1 (Seeker)
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Dunmar Fellowship", "language": "unknown", "pronunciation": "DUN-mar FEL-oh-ship", "status": "proposed", "notes": "The Dunmar component uses the accepted DUN-mar pronunciation in [[Dunmar]]; the ordinary English word Fellowship supplies FEL-oh-ship. The complete group-name reading is a proposal."}
+- {name: "Dunmar Fellowship", language: "unknown", pronunciation: "DUN-mar FEL-oh-ship", status: "proposed", notes: "The Dunmar component uses the accepted DUN-mar pronunciation in [[Dunmar]]; the ordinary English word Fellowship supplies FEL-oh-ship. The complete group-name reading is a proposal."}
 %%^End%%
 
 %%^povNotes:v1%%

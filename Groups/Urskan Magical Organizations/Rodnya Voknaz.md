@@ -32,7 +32,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Rodnya Voknaz", "language": "unknown", "pronunciation": "rahd-NYAH vahk-NAHS", "status": "proposed", "notes": "Proposed using the Russian analogue for Urksan in [[Languages]]: unstressed o reduced toward ah, softened n plus ya in Rodnya, retained vk/n consonants, and final z devoiced to s. Final stress in Voknaz is tentative; exact in-world phonology and the full name language remain unrecorded."}
+- {name: "Rodnya Voknaz", language: "unknown", pronunciation: "rahd-NYAH vahk-NAHS", status: "proposed", notes: "Proposed using the Russian analogue for Urksan in [[Languages]]: unstressed o reduced toward ah, softened n plus ya in Rodnya, retained vk/n consonants, and final z devoiced to s. Final stress in Voknaz is tentative; exact in-world phonology and the full name language remain unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -26,7 +26,7 @@ POV: 1720s
 The captain of [[Erick Murtha|Lord Murtha's]] household guard.
 
 %%^Metadata:names:v1%%
-- {"name": "Lionel Mortagne", "language": "Sembaran", "pronunciation": "Li-o-nel Mor-tahn-yeh", "status": "documented"}
+- {name: "Lionel Mortagne", language: "Sembaran", pronunciation: "Li-o-nel Mor-tahn-yeh", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

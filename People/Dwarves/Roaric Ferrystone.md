@@ -18,7 +18,7 @@ POV: 1720
 Roaric Ferrystone is an elderly, semi-retired blacksmith originally from the [[Ferrystones]] of [[Rinburg]] who lived in [[Beury]] for many years. In DR 1720, he helped establish a smithy in [[Asineau]] and remained there to train [[Samuel Cordwaner]].
 
 %%^Metadata:names:v1%%
-- {"name": "Roaric Ferrystone", "language": "unknown", "pronunciation": "ROH-ah-rik FAIR-ee-stohn", "notes": "Proposed using the Tolkien Dwarvish analogue in [[Languages]] for the given name: distinct o and a vowels, rhotic r, hard c, and first-syllable stress. Ferrystone retains the displayed trade-tongue clan form described in [[Dwarves]]. The exact name language, oa sequence, and stress are not documented.", "status": "proposed"}
+- {name: "Roaric Ferrystone", language: "unknown", pronunciation: "ROH-ah-rik FAIR-ee-stohn", notes: "Proposed using the Tolkien Dwarvish analogue in [[Languages]] for the given name: distinct o and a vowels, rhotic r, hard c, and first-syllable stress. Ferrystone retains the displayed trade-tongue clan form described in [[Dwarves]]. The exact name language, oa sequence, and stress are not documented.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

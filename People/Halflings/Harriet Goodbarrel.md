@@ -56,7 +56,7 @@ SORT choice(species, species, typeof)
 %%SECRET[v2:5d6a1cb74315a062cd32091937ad29c1]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Harriet Goodbarrel", "language": "unknown"}
+- {name: "Harriet Goodbarrel", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -29,7 +29,7 @@ An ancient lizardfolk kingdom in the far east.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Orekatu", "language": "Lizardling", "pronunciation": "oh-reh-KAH-too", "notes": "The Basque analogue for Lizardling in [[Languages]] guides four syllables, pure o/e/a/u vowels, a light single r, and k as k, with penultimate stress.", "status": "documented"}
+- {name: "Orekatu", language: "Lizardling", pronunciation: "oh-reh-KAH-too", notes: "The Basque analogue for Lizardling in [[Languages]] guides four syllables, pure o/e/a/u vowels, a light single r, and k as k, with penultimate stress.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ When Grimstone failed to appear for the usual ritual on October 19th, the goblin
 %% note -  [[Labyrinth Prisoners]] did not meet Ulgna directly. They first heard her name from drunk goblin guards, who complained that she did not like working for Grimstone, and later from [[Folcan]], who blamed her as cowardly and unreliable. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ulgna", "language": "unknown", "pronunciation": "OOLG-naw", "status": "proposed", "notes": "Proposed using the Hungarian analogue for Katonylev, the common Goblin creole in [[Languages]]: u as a short oo sound, hard g, rounded a, and initial stress. This is a preferred cultural-pattern reading, not proof that the name is Katonylev; other Goblin languages may use different mappings."}
+- {name: "Ulgna", language: "unknown", pronunciation: "OOLG-naw", status: "proposed", notes: "Proposed using the Hungarian analogue for Katonylev, the common Goblin creole in [[Languages]]: u as a short oo sound, hard g, rounded a, and initial stress. This is a preferred cultural-pattern reading, not proof that the name is Katonylev; other Goblin languages may use different mappings."}
 %%^End%%
 
 %%^povNotes:v1%%

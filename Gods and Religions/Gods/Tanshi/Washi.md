@@ -17,7 +17,7 @@ POV: modern
 The tanshi of the forest mice and squirrels who gather food for the long winters.
 
 %%^Metadata:names:v1%%
-- {"name": "Washi", "language": "unknown", "pronunciation": "WAH-shee", "status": "documented"}
+- {name: "Washi", language: "unknown", pronunciation: "WAH-shee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

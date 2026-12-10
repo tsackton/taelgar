@@ -33,7 +33,7 @@ POV: 1720s
 A cousin of [[Arthur Essford]] and the chamberlain of the [[Essfords|Essford]] household.
 
 %%^Metadata:names:v1%%
-- {"name":"Annet Bybet","language":"Sembaran", "status":"documented", notes: "English derivation, not French"}
+- {name: "Annet Bybet",language: "Sembaran", status: "documented", notes: "English derivation, not French"}
 %%^End%%
 
 %%^povNotes:v1%%

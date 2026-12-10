@@ -23,7 +23,7 @@ Over its long history, the Western Gulf has seen many maritime powers, from the 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Western Gulf", "language": "Common", "status": "inferred"}
+- {name: "Western Gulf", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

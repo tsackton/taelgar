@@ -30,7 +30,7 @@ The founder of the [[House of Sewick]], he established modern Sembara at the [[T
 He had five children, and was succeeded by his second son, [[Derik II]].  His third child, Matilda, inherited the Duchy of Telham, and after his reign the Sembaran royalty no longer styled themselves "Dukes of Telham".
 
 %%^Metadata:names:v1%%
-- {"name": "Derik I", "language": "unknown"}
+- {name: "Derik I", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -27,7 +27,7 @@ The only child of [[Blanche II]]. His two daughters, [[Charlotte II]] and [[Cece
 %% killed by hobgoblins, daughter died of injuries from same attack; some small set of facts in the Sembaran  timeline %%
 
 %%^Metadata:names:v1%%
-- {"name": "Arryn II", "language": "Sembaran", "pronunciation": "AIR-in thuh SEK-und", "notes": "Proposed from the English branch of Sembaran's French-and-English analogue in [[Languages]]: preferred initial AIR, unstressed y as short i, first-syllable stress, and the ordinary spoken regnal number. French-influenced vowel and stress choices remain possible; no accepted subject-specific pronunciation is recorded.", "status": "proposed"}
+- {name: "Arryn II", language: "Sembaran", pronunciation: "AIR-in thuh SEK-und", notes: "Proposed from the English branch of Sembaran's French-and-English analogue in [[Languages]]: preferred initial AIR, unstressed y as short i, first-syllable stress, and the ordinary spoken regnal number. French-influenced vowel and stress choices remain possible; no accepted subject-specific pronunciation is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

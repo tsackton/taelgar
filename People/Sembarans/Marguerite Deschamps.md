@@ -38,7 +38,7 @@ Her two assistants:  Gracien and Martine were both killed in an unlucky zombie a
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Marguerite Deschamps", "language": "Sembaran", "pronunciation": "mahr-guh-REET deh-SHAHN", "status": "documented"}
+- {name: "Marguerite Deschamps", language: "Sembaran", pronunciation: "mahr-guh-REET deh-SHAHN", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

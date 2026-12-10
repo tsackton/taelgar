@@ -33,8 +33,8 @@ Although the Vargaldi speak a language related to [[Languages#Old Zimkovan|Old Z
 %%SECRET[v2:3cd24f9e7f76cb2c114db48a9faac087]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Vargaldi", "language": "unknown", "pronunciation": "var-GAHL-dee", "status": "proposed", "notes": "Uses the Vargaldi naming guidance in [[Languages]], whose exact analogue is undefined but whose personal names show Slavic influence: hard g, both a vowels as ah, final i as ee, and provisional penultimate stress. The source language of this ethnonym and its exact stress remain unestablished."}
-- {"name": "Vargald", "role": "alternate", "language": "unknown", "pronunciation": "VAR-gahld", "status": "proposed", "notes": "The visible article records this alternate form. Proposal follows the same Slavic-influenced reading as Vargaldi, with hard g and ah vowels; initial stress is provisional for this two-syllable form."}
+- {name: "Vargaldi", language: "unknown", pronunciation: "var-GAHL-dee", status: "proposed", notes: "Uses the Vargaldi naming guidance in [[Languages]], whose exact analogue is undefined but whose personal names show Slavic influence: hard g, both a vowels as ah, final i as ee, and provisional penultimate stress. The source language of this ethnonym and its exact stress remain unestablished."}
+- {name: "Vargald", role: "alternate", language: "unknown", pronunciation: "VAR-gahld", status: "proposed", notes: "The visible article records this alternate form. Proposal follows the same Slavic-influenced reading as Vargaldi, with hard g and ah vowels; initial stress is provisional for this two-syllable form."}
 %%^End%%
 
 %%^povNotes:v1%%

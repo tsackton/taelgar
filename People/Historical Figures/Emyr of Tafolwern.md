@@ -22,7 +22,7 @@ He is best known for his treatise [[On Hidden Doors]], a polemic about temporary
 He also was a prominent critic of the [[Standard Multiversal Model]] conception of [[Echo Realms]], criticizing the idea of a source and reflected hierarchy.
 
 %%^Metadata:names:v1%%
-- {"name": "Emyr of Tafolwern", "language": "Tyrwinghan", "pronunciation": "EH-mir of Tav-ol-WERN", "notes": "Proposed using the Welsh analogue for Tyrwinghan in [[Languages]]: short initial e, first-syllable stress in Emyr, final y approximated as the short i in bit, and a tapped or trilled r. The full form preserves the accepted Tav-ol-WERN from [[Tafolwern]], even though that established place-name stress differs from the usual Welsh pattern. The exact in-world pronunciation remains unconfirmed.", "status": "proposed"}
+- {name: "Emyr of Tafolwern", language: "Tyrwinghan", pronunciation: "EH-mir of Tav-ol-WERN", notes: "Proposed using the Welsh analogue for Tyrwinghan in [[Languages]]: short initial e, first-syllable stress in Emyr, final y approximated as the short i in bit, and a tapped or trilled r. The full form preserves the accepted Tav-ol-WERN from [[Tafolwern]], even though that established place-name stress differs from the usual Welsh pattern. The exact in-world pronunciation remains unconfirmed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

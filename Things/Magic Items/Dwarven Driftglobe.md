@@ -44,7 +44,7 @@ The [[Dunmar Fellowship]] found two of these in the [[Dwarven Outpost (Raven's H
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Driftglobe", "language": "unknown"}
+- {name: "Driftglobe", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

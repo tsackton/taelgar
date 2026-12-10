@@ -28,7 +28,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Copperharps", "language": "Common", "status": "documented", "notes": "[[Languages]] explicitly names Copperharps as a Common name."}
+- {name: "Copperharps", language: "Common", status: "documented", notes: "[[Languages]] explicitly names Copperharps as a Common name."}
 %%^End%%
 
 %%^povNotes:v1%%

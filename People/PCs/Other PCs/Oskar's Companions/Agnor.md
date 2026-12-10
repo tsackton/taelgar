@@ -28,7 +28,7 @@ Agnor is a dwarven warlock from [[Tharn Todor]], who has occasionally adventured
 %%  Great Old One warlock%%
 
 %%^Metadata:names:v1%%
-- {"name":"Agnor","language":"Dwarvish","pronunciation":"AG-nor","status":"documented"}
+- {name: "Agnor",language: "Dwarvish",pronunciation: "AG-nor",status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

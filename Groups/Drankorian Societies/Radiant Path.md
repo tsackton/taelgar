@@ -15,7 +15,7 @@ The Radiant Path was a clandestine movement, originally organized by priests of 
 Most modern knowledge of the Radiant Path comes from the [[Book of Martyrs of the Radiant Path]], a hidden memorial record kept by its priests, preserving the names and brief life stories of those who vanished or were taken. It was recovered from the ruins of [[Drankor]] by the [[Dunmar Fellowship]].
 
 %%^Metadata:names:v1%%
-- {"name": "Radiant Path", "language": "Common", "status": "inferred", "notes": "The displayed form is a plain-English descriptive title; no original-language form is established in the shared article."}
+- {name: "Radiant Path", language: "Common", status: "inferred", notes: "The displayed form is a plain-English descriptive title; no original-language form is established in the shared article."}
 %%^End%%
 
 %%^povNotes:v1%%

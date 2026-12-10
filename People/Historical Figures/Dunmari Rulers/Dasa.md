@@ -29,7 +29,7 @@ His tomb is among the monuments in Kharsan.
 %%SECRET[v2:f655efefe17c2c59b53dd2d7fe0c1241]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Aatmaj Dasa", "language": "Dunmari", "pronunciation": "AAT-muj DAA-suh", "notes": "Proposed using the Hindi side of the Dunmari analogue in [[Languages]]: initial aa is long, t and d are dental, j is the sound in judge, and unstressed a is reduced. The Dasa vowel lengths and whether its final a is retained are uncertain; a Hindi-style final-vowel loss would give DAAS.", "status": "proposed"}
+- {name: "Aatmaj Dasa", language: "Dunmari", pronunciation: "AAT-muj DAA-suh", notes: "Proposed using the Hindi side of the Dunmari analogue in [[Languages]]: initial aa is long, t and d are dental, j is the sound in judge, and unstressed a is reduced. The Dasa vowel lengths and whether its final a is retained are uncertain; a Hindi-style final-vowel loss would give DAAS.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

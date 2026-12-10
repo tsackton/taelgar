@@ -30,7 +30,7 @@ Source links:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Itzal", "language": "unknown", "pronunciation": "EET-sahl", "notes": "Proposed from the Lizardling Basque analogue in [[Languages]]: i as ee, tz as a single ts affricate, a as ah, and l pronounced; initial stress is tentative because exact Lizardling stress is not established.", "status": "proposed"}
+- {name: "Itzal", language: "unknown", pronunciation: "EET-sahl", notes: "Proposed from the Lizardling Basque analogue in [[Languages]]: i as ee, tz as a single ts affricate, a as ah, and l pronounced; initial stress is tentative because exact Lizardling stress is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

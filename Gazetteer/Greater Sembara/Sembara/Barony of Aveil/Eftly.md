@@ -35,7 +35,7 @@ _Distances:_
 %% There is some color  in [[Destruction of Eftly (Email)]] %%
 
 %%^Metadata:names:v1%%
-- {"name": "Eftly", "language": "unknown", "pronunciation": "EFT-lee", "status": "proposed", "notes": "The English analogue for Sembaran in [[Languages]] supports short e, the written ft cluster, and final ly as lee, with first-syllable stress. No explicit pronunciation or stronger name-language rule was found. Exact in-world pronunciation remains unconfirmed."}
+- {name: "Eftly", language: "unknown", pronunciation: "EFT-lee", status: "proposed", notes: "The English analogue for Sembaran in [[Languages]] supports short e, the written ft cluster, and final ly as lee, with first-syllable stress. No explicit pronunciation or stronger name-language rule was found. Exact in-world pronunciation remains unconfirmed."}
 %%^End%%
 
 %%^Metadata:map:v2%%

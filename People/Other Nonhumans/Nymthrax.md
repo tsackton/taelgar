@@ -39,7 +39,7 @@ Exact history is not determined, but spent a long time collecting treasure from 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Nymthrax","language":"unknown","pronunciation":"NIM-thraks","status":"proposed","notes":"Cautious spelling-based proposal: y as the vowel in him, th as in thin, final x as ks, and first-syllable stress; no established language or pronunciation source was found."}
+- {name: "Nymthrax",language: "unknown",pronunciation: "NIM-thraks",status: "proposed",notes: "Cautious spelling-based proposal: y as the vowel in him, th as in thin, final x as ks, and first-syllable stress; no established language or pronunciation source was found."}
 %%^End%%
 
 %%^povNotes:v1%%

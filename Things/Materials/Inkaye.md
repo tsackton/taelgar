@@ -28,7 +28,7 @@ A fragment of inkaye was embedded in [[Delwath's Elven Breastplate]] after his t
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Inkaye", "language": "unknown", "pronunciation": "in-ka-yay", "status": "documented", "notes": "Umli records this as her people's name for the metal, with this pronunciation, in [[Session 82 (DuFr)]]."}
+- {name: "Inkaye", language: "unknown", pronunciation: "in-ka-yay", status: "documented", notes: "Umli records this as her people's name for the metal, with this pronunciation, in [[Session 82 (DuFr)]]."}
 %%^End%%
 
 %%^povNotes:v1%%

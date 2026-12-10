@@ -69,7 +69,7 @@ _See more: [[List of Places in the Northern Green Sea]]_
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Northern Green Sea","language":"unknown"}
+- {name: "Northern Green Sea",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

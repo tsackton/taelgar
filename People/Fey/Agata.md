@@ -67,9 +67,9 @@ Agata takes the appearance of a withered old woman, with dry, dusty skin, wearin
 
 
 %%^Metadata:names:v1%%
-- {"name": "Agata Dustmother", "language": "unknown", "pronunciation": "AH-gah-tah DUST-muth-er", "notes": "Cautious spelling-based proposal: hard g, three ah vowels with first-syllable stress, and ordinary English Dustmother. No name-specific pronunciation or name-language identification was found; Sylvan naming guidance is not a fixed phonology.", "status": "proposed"}
-- {"name": "Old Woman of the Dusts", "role": "sobriquet", "language": "unknown"}
-- {"name": "Dasoclese", "role": "historical", "language": "unknown", "pronunciation": "dah-SOH-kleez", "notes": "Used in Amberglow, as recorded in Session 67 (DuFr). Proposed Greek-patterned reading informed by the qualified Fey naming guidance in Languages: c before l is k, the ending is read kleez, with stress on SOH. The guidance is not fixed Sylvan phonology; the written final e and stress remain unconfirmed.", "status": "proposed"}
+- {name: "Agata Dustmother", language: "unknown", pronunciation: "AH-gah-tah DUST-muth-er", notes: "Cautious spelling-based proposal: hard g, three ah vowels with first-syllable stress, and ordinary English Dustmother. No name-specific pronunciation or name-language identification was found; Sylvan naming guidance is not a fixed phonology.", status: "proposed"}
+- {name: "Old Woman of the Dusts", role: "sobriquet", language: "unknown"}
+- {name: "Dasoclese", role: "historical", language: "unknown", pronunciation: "dah-SOH-kleez", notes: "Used in Amberglow, as recorded in Session 67 (DuFr). Proposed Greek-patterned reading informed by the qualified Fey naming guidance in Languages: c before l is k, the ending is read kleez, with stress on SOH. The guidance is not fixed Sylvan phonology; the written final e and stress remain unconfirmed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

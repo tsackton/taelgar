@@ -19,7 +19,7 @@ A major trade road that departs from the [[Maseau - Dunmar Road]] just south of 
 %% who actually built this road left somewhat ambiguous. maybe Stoneborn? %%
 
 %%^Metadata:names:v1%%
-- {"name": "South Dunmar Road", "language": "Common"}
+- {name: "South Dunmar Road", language: "Common"}
 %%^End%%
 
 %%^Metadata:map:v2%%

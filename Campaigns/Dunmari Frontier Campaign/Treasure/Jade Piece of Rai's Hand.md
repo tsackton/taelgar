@@ -42,7 +42,7 @@ The [[Ancient and Honorable Guild of Philosophers]] provided information about t
 %%SECRET[v2:992a3349003ec7f1b2c354244c026b27]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Jade Piece of Rai's Hand", "language": "unknown", "pronunciation": "JAYD PEES uv RYEZ HAND", "status": "proposed", "notes": "Proposal combines ordinary English words with Rai as one syllable RYE, ai as in aisle, possessive z. The Rai component is informed by the Tolkien Elvish analogue in Languages and the subject's elven context; the name's language and exact in-world pronunciation are unrecorded, so this remains proposed."}
+- {name: "Jade Piece of Rai's Hand", language: "unknown", pronunciation: "JAYD PEES uv RYEZ HAND", status: "proposed", notes: "Proposal combines ordinary English words with Rai as one syllable RYE, ai as in aisle, possessive z. The Rai component is informed by the Tolkien Elvish analogue in Languages and the subject's elven context; the name's language and exact in-world pronunciation are unrecorded, so this remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

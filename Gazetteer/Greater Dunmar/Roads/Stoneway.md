@@ -35,7 +35,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Stoneway", "language": "Dunmari", "status": "documented", "notes": "The article explicitly identifies Stoneway as the Dunmari name of the road; the displayed form uses ordinary English words and needs no pronunciation."}
+- {name: "Stoneway", language: "Dunmari", status: "documented", notes: "The article explicitly identifies Stoneway as the Dunmari name of the road; the displayed form uses ordinary English words and needs no pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

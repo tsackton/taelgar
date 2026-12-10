@@ -20,7 +20,7 @@ POV: modern
 The first wife of [[Derik III]].
 
 %%^Metadata:names:v1%%
-- {"name": "Sarabet", "language": "Sembaran", "status": "proposed", "pronunciation": "SAIR-uh-bet", "notes": "Proposal using the English side of the Sembaran analogue in [[Languages]]: Sara supplies SAIR-uh, final bet has a short e and pronounced t, with initial stress. A French-influenced sah-rah-BET is also plausible; no name-specific pronunciation establishes either reading."}
+- {name: "Sarabet", language: "Sembaran", status: "proposed", pronunciation: "SAIR-uh-bet", notes: "Proposal using the English side of the Sembaran analogue in [[Languages]]: Sara supplies SAIR-uh, final bet has a short e and pronounced t, with initial stress. A French-influenced sah-rah-BET is also plausible; no name-specific pronunciation establishes either reading."}
 %%^End%%
 
 %%^povNotes:v1%%

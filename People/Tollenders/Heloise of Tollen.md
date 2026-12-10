@@ -22,7 +22,7 @@ Heloise also popularized a folk theory that [[Arborea]] arises from the fundamen
 %% contemporary, e.g. at least after 1700, but when in 1700s not established and is flexible. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Heloise of Tollen", "language": "unknown", "pronunciation": "HEL-oh-eez uv TOL-en", "status": "proposed", "notes": "Proposal informed by the Tollish English analogue in [[Languages]]: aspirated h, initial stress, oh followed by eez, and Tollen with short o and an unstressed final syllable. The name’s own language and exact in-world pronunciation remain unestablished."}
+- {name: "Heloise of Tollen", language: "unknown", pronunciation: "HEL-oh-eez uv TOL-en", status: "proposed", notes: "Proposal informed by the Tollish English analogue in [[Languages]]: aspirated h, initial stress, oh followed by eez, and Tollen with short o and an unstressed final syllable. The name’s own language and exact in-world pronunciation remain unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%

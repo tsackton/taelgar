@@ -32,7 +32,7 @@ An elegant older woman, very precise, who runs an unmarked but well-known tattoo
 %%SECRET[v2:990a064527fbdde9055080961dfed1bf]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Cecilia Lister", "language": "unknown"}
+- {name: "Cecilia Lister", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

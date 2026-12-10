@@ -24,8 +24,8 @@ POV: 1748
 A dwarven fighter and blacksmith, summoned to aid the [[Bahrazel]] because of a debt owed for a miracle saving her life in a storm at sea.
 
 %%^Metadata:names:v1%%
-- {"name":"Merash","language":"unknown","pronunciation":"MEH-rahsh","notes":"Tentative adaptation of the Tolkien Dwarvish analogue in Languages to this dwarven name: clear eh and ah vowels, pronounced r, sh as in ship, and proposed first-syllable stress; the source language and exact phonology are unestablished.","status":"proposed"}
-- {"name":"Merash Emberfoot","role":"full name","language":"unknown","pronunciation":"MEH-rahsh EM-ber-foot","notes":"The full name is recorded in [[Session 68 (DuFr)]]. Merash follows the tentative Tolkien Dwarvish-informed proposal; Emberfoot is read as the ordinary English compound.","status":"proposed"}
+- {name: "Merash",language: "unknown",pronunciation: "MEH-rahsh",notes: "Tentative adaptation of the Tolkien Dwarvish analogue in Languages to this dwarven name: clear eh and ah vowels, pronounced r, sh as in ship, and proposed first-syllable stress; the source language and exact phonology are unestablished.",status: "proposed"}
+- {name: "Merash Emberfoot",role: "full name",language: "unknown",pronunciation: "MEH-rahsh EM-ber-foot",notes: "The full name is recorded in [[Session 68 (DuFr)]]. Merash follows the tentative Tolkien Dwarvish-informed proposal; Emberfoot is read as the ordinary English compound.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

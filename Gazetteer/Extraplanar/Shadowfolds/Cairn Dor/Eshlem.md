@@ -22,7 +22,7 @@ The people of Eshlem, known as the Nurim-Dor, are descended from the [[Yo'nari]]
 Nightly customs are intended to delay sleep rather than welcome it. Bonfires, drinking, dancing, chanting, and communal celebrations keep villagers awake, and many inhabitants accept chronic exhaustion as an ordinary condition of life.
 
 %%^Metadata:names:v1%%
-- {"name": "Eshlem", "language": "unknown", "pronunciation": "ESH-lem", "notes": "Proposed using the Northros/Semitic naming context recorded in [[Yo'nari]] and [[Languages]], with Hebrew/Arabic comparators for Deno'qai: sh is read as sh and e as short eh; the initial stress is tentative. Eshlem's exact historical language and in-world phonology are not established.", "status": "proposed"}
+- {name: "Eshlem", language: "unknown", pronunciation: "ESH-lem", notes: "Proposed using the Northros/Semitic naming context recorded in [[Yo'nari]] and [[Languages]], with Hebrew/Arabic comparators for Deno'qai: sh is read as sh and e as short eh; the initial stress is tentative. Eshlem's exact historical language and in-world phonology are not established.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%

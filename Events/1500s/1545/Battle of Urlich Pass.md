@@ -29,7 +29,7 @@ Vahaiya, elf now in [[Orenlas]], canonically fought in the Battle of Urlich Pass
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Battle of Urlich Pass", "language": "unknown", "pronunciation": "BAT-ul uv UR-likh pass", "status": "documented", "notes": "Proposed complete reading using the accepted UR-likh pass pronunciation in [[Urlich Pass]] and ordinary English Battle of; the complete event title is not separately documented."}
+- {name: "Battle of Urlich Pass", language: "unknown", pronunciation: "BAT-ul uv UR-likh pass", status: "documented", notes: "Proposed complete reading using the accepted UR-likh pass pronunciation in [[Urlich Pass]] and ordinary English Battle of; the complete event title is not separately documented."}
 %%^End%%
 
 %%^povNotes:v1%%

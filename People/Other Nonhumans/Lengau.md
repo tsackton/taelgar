@@ -21,7 +21,7 @@ POV: 1748
 The spirit of the [[Azta Lekua]], often appearing as a jaguar. Protector of the jungle, but weakened and forced to flee by [[Motua]]’s pain and rage. Reborn again and again in a new form each generation; imbued the babies [[Izzarak]] is protecting with part of his soul.
 
 %%^Metadata:names:v1%%
-- {"name": "Lengau", "language": "unknown", "pronunciation": "LEN-gow", "status": "proposed", "notes": "Cautious spelling-based proposal with two syllables, short e, hard g, au as ow in cow, and initial stress; no established name language or pronunciation rule was found."}
+- {name: "Lengau", language: "unknown", pronunciation: "LEN-gow", status: "proposed", notes: "Cautious spelling-based proposal with two syllables, short e, hard g, au as ow in cow, and initial stress; no established name language or pronunciation rule was found."}
 %%^End%%
 
 %%^povNotes:v1%%

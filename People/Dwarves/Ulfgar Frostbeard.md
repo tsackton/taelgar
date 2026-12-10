@@ -35,7 +35,7 @@ A dwarven scholar and theoretical metaphysicist, on the Faculty of Metaphysics a
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ulfgar Frostbeard", "language": "Dwarvish", "pronunciation": "OOLF-gar FROST-beerd", "notes": "Proposal informed by the Tolkien Dwarvish analogue in [[Languages]]: u is a clear oo, g is hard, a is ah, and first-syllable stress is tentative; Frostbeard is read as the ordinary English compound. Exact in-world sound rules and the name language are not established.", "status": "documented"}
+- {name: "Ulfgar Frostbeard", language: "Dwarvish", pronunciation: "OOLF-gar FROST-beerd", notes: "Proposal informed by the Tolkien Dwarvish analogue in [[Languages]]: u is a clear oo, g is hard, a is ah, and first-syllable stress is tentative; Frostbeard is read as the ordinary English compound. Exact in-world sound rules and the name language are not established.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

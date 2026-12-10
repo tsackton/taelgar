@@ -35,7 +35,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Occulta Ludum", "language": "Drankorian", "pronunciation": "ok-KOOL-tah LOO-doom", "status": "documented", "notes": "Pronunciation of the society name is explicitly recorded within the documented title pronunciation in [[Enchiridion of the Occulta Ludum]]."}
+- {name: "Occulta Ludum", language: "Drankorian", pronunciation: "ok-KOOL-tah LOO-doom", status: "documented", notes: "Pronunciation of the society name is explicitly recorded within the documented title pronunciation in [[Enchiridion of the Occulta Ludum]]."}
 %%^End%%
 
 %%^povNotes:v1%%

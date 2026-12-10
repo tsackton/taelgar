@@ -20,7 +20,7 @@ POV: modern
 A small lake at the confluence of the [[Andonne]] and the [[Valmont]], which forms the headwaters of the [[Istaros]]. Known to be very deep and, before the plagues came, said to be pure and clear.
 
 %%^Metadata:names:v1%%
-- {"name": "Lake Aeulian", "language": "unknown", "pronunciation": "ay-oo-LYAHN", "status": "documented"}
+- {name: "Lake Aeulian", language: "unknown", pronunciation: "ay-oo-LYAHN", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

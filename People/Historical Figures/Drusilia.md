@@ -23,7 +23,7 @@ POV: modern
 A Drankorian woman, presumably long dead, who at one point lived at the [[Edge of Echoes]].
 
 %%^Metadata:names:v1%%
-- {"name": "Drusilia", "language": "Drankorian", "pronunciation": "droo-SIH-lee-ah", "status": "proposed", "notes": "Classical-Latin-informed proposal from the Drankorian analogue in [[Languages]]: u is oo, s remains s, and i-a are separate vowels; the proposed short penultimate i gives antepenultimate stress. No source records the vowel lengths or exact in-world stress."}
+- {name: "Drusilia", language: "Drankorian", pronunciation: "droo-SIH-lee-ah", status: "proposed", notes: "Classical-Latin-informed proposal from the Drankorian analogue in [[Languages]]: u is oo, s remains s, and i-a are separate vowels; the proposed short penultimate i gives antepenultimate stress. No source records the vowel lengths or exact in-world stress."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ Thardrum Deepseeker was an ancient dwarven scholar who wrote about the [[Far Rea
 However, history does not record his fate beyond speculation of his dangerous interactions with Far Realms entities. After the rediscovery of his work in [[Isingue]] in the years before the [[Great War]], his presumed death during his research cast doubt on his central thesis.
 
 %%^Metadata:names:v1%%
-- {"name": "Thardrum Deepseeker", "language": "unknown", "pronunciation": "THAR-drum DEEP-see-ker", "status": "proposed", "notes": "Proposed from the Tolkien Dwarvish analogue in [[Languages]], using the familiar English rendering of Tolkien-style dwarf names: th as in thin, pronounced r, the compact drum syllable, and first-syllable stress. Deepseeker uses its transparent English compound reading. This is an analogue-informed surface reading, not a claim of established Khuzdul phonology or an established translation of the surname."}
+- {name: "Thardrum Deepseeker", language: "unknown", pronunciation: "THAR-drum DEEP-see-ker", status: "proposed", notes: "Proposed from the Tolkien Dwarvish analogue in [[Languages]], using the familiar English rendering of Tolkien-style dwarf names: th as in thin, pronounced r, the compact drum syllable, and first-syllable stress. Deepseeker uses its transparent English compound reading. This is an analogue-informed surface reading, not a claim of established Khuzdul phonology or an established translation of the surname."}
 %%^End%%
 
 %%^povNotes:v1%%

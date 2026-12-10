@@ -31,7 +31,7 @@ A victory for [[Sura]]'s army.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Battle of Tokra", "language": "Common"}
+- {name: "Battle of Tokra", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

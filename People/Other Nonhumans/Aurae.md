@@ -23,7 +23,7 @@ When they met the [[Tollen Misfits]], Aurae chose a name and left the library ca
 Their current whereabouts are unknown, though upon the destruction of the [[27th House]] they became inanimate.
 
 %%^Metadata:names:v1%%
-- {"name": "Aurae", "language": "Drankorian", "pronunciation": "OUR-ray or ARR-ray", "status": "documented", "notes": "Accepted a name when meeting the Tollen Misfits in [[Lost in the Feywild - Episode 06]]; the name language is recorded in [[Aurae's Allegories]]."}
+- {name: "Aurae", language: "Drankorian", pronunciation: "OUR-ray or ARR-ray", status: "documented", notes: "Accepted a name when meeting the Tollen Misfits in [[Lost in the Feywild - Episode 06]]; the name language is recorded in [[Aurae's Allegories]]."}
 %%^End%%
 
 %%^povNotes:v1%%

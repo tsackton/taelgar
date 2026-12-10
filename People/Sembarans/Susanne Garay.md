@@ -27,7 +27,7 @@ She wrote the letter because Viepuck was using his _disguise self_ to impersonat
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Susanne Garay", "language": "unknown", "pronunciation": "sü-ZAHN gah-REH", "status": "proposed", "notes": "Uses the southern Sembaran French analogue in [[Languages]]: s between vowels is voiced as z in Susanne, final e is silent, French u is a rounded ee vowel (ü), and Garay uses hard g and an eh-like final ay. This is an approximate analogue-based proposal, not established in-world phonology."}
+- {name: "Susanne Garay", language: "unknown", pronunciation: "sü-ZAHN gah-REH", status: "proposed", notes: "Uses the southern Sembaran French analogue in [[Languages]]: s between vowels is voiced as z in Susanne, final e is silent, French u is a rounded ee vowel (ü), and Garay uses hard g and an eh-like final ay. This is an approximate analogue-based proposal, not established in-world phonology."}
 %%^End%%
 
 %%^povNotes:v1%%

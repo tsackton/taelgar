@@ -30,7 +30,7 @@ Other sources:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Three Kin's War", "language": "Common"}
+- {name: "Three Kin's War", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

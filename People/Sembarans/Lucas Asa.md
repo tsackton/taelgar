@@ -21,7 +21,7 @@ POV: 1710s
 The heir of [[Sarabeth Asa]] and biological child of the Valbert family in Embry. He disappeared, along with his three grown children, in 1715. His father's family inherited the [[Manor of Asineau]] on his disappearance after a lengthy legal dispute, and ended up nominating a cousin, [[Lorin Valbert]], for lord.
 
 %%^Metadata:names:v1%%
-- {"name": "Lucas Asa", "language": "Sembaran", "pronunciation": "LOO-kus AY-suh", "status": "proposed", "notes": "An English-pattern reading permitted by [[Languages]] is preferred for Lucas and the Addermarian family name Asa: c is k, s remains s, and Asa has initial long a and an unstressed final vowel. French lu-KAH ah-ZAH is an alternative; the family pronunciation is unrecorded."}
+- {name: "Lucas Asa", language: "Sembaran", pronunciation: "LOO-kus AY-suh", status: "proposed", notes: "An English-pattern reading permitted by [[Languages]] is preferred for Lucas and the Addermarian family name Asa: c is k, s remains s, and Asa has initial long a and an unstressed final vowel. French lu-KAH ah-ZAH is an alternative; the family pronunciation is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

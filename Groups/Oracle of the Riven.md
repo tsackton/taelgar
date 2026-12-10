@@ -34,7 +34,7 @@ I am also envisioning the oracles as all living in Tafolwern, and perhaps at som
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Oracle of the Riven", "language": "unknown"}
+- {name: "Oracle of the Riven", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

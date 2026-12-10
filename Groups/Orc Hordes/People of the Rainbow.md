@@ -58,7 +58,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "People of the Rainbow", "language": "Common", "status": "inferred", "notes": "The transparent English display form follows the Common-name convention in [[Languages]]."}
+- {name: "People of the Rainbow", language: "Common", status: "inferred", notes: "The transparent English display form follows the Common-name convention in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

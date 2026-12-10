@@ -32,7 +32,7 @@ Kid, not yet learned his caste. Cursed by lycanthropy and cured by Delwath. As o
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Dag Hardstone", "language": "unknown", "pronunciation": "DAHG HARD-stohn", "notes": "Using the Tolkien Dwarvish analogue in Languages: an open ah vowel and hard g in Dag; the translated clan name uses ordinary English Hardstone. The exact in-world vowel is unconfirmed. Dag is a child-name form in Dwarves; this note describes him before his naming pilgrimage.", "status": "proposed"}
+- {name: "Dag Hardstone", language: "unknown", pronunciation: "DAHG HARD-stohn", notes: "Using the Tolkien Dwarvish analogue in Languages: an open ah vowel and hard g in Dag; the translated clan name uses ordinary English Hardstone. The exact in-world vowel is unconfirmed. Dag is a child-name form in Dwarves; this note describes him before his naming pilgrimage.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

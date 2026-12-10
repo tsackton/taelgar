@@ -49,7 +49,7 @@ Quartermaster - Lerry Wildheart, Corrin's younger brother, taken on as apprentic
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Wave Dancer", "language": "unknown"}
+- {name: "Wave Dancer", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -32,7 +32,7 @@ He has a nervous habit of sharpening his sword to the point of there being no ed
 %% Status note: Seems potentially complete, setting status tim to confirm %%
 
 %%^Metadata:names:v1%%
-- {"name": "Dworic", "language": "unknown", "pronunciation": "DWOH-reek", "notes": "Proposal informed by the Tolkien Dwarvish analogue in [[Languages]]: retain the dw onset, use a rounded oh vowel, clear ee for i, a hard final k for c, and initial stress. These are tentative adaptations, not adopted in-world sound rules; the name language is not established.", "status": "proposed"}
+- {name: "Dworic", language: "unknown", pronunciation: "DWOH-reek", notes: "Proposal informed by the Tolkien Dwarvish analogue in [[Languages]]: retain the dw onset, use a rounded oh vowel, clear ee for i, a hard final k for c, and initial stress. These are tentative adaptations, not adopted in-world sound rules; the name language is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

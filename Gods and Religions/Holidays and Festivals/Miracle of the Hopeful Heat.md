@@ -25,7 +25,7 @@ The painting on the wall of the temple still feels warm, sometimes, if you bring
 Recently, on this very feast day, [[El]] protected a group of villagers from zombies who were sheltering in the temple.
 
 %%^Metadata:names:v1%%
-- {"name": "Miracle of the Hopeful Heat", "language": "unknown"}
+- {name: "Miracle of the Hopeful Heat", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

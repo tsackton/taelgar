@@ -17,7 +17,7 @@ POV: modern
 The Tyrwinghan Road is a major route linking [[Tafolwern]] and [[Eskbridge]]. From Eskbridge, the road continues to [[Wisford]]. 
 
 %%^Metadata:names:v1%%
-- {"name": "Tyrwinghan Road", "language": "Common"}
+- {name: "Tyrwinghan Road", language: "Common"}
 %%^End%%
 
 %%^Metadata:map:v2%%

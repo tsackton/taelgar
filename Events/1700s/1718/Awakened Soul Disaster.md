@@ -20,7 +20,7 @@ Described, from Rai's perspective, in [[Second Dream of Rai]].
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Awakened Soul Disaster", "language": "unknown"}
+- {name: "Awakened Soul Disaster", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

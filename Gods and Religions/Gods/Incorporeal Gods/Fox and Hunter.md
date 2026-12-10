@@ -37,7 +37,7 @@ The door slowly begins to swing open…
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Fox and Hunter", "language": "unknown"}
+- {name: "Fox and Hunter", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

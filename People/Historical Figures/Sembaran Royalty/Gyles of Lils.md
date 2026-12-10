@@ -22,7 +22,7 @@ POV: modern
 A cousin of the Sembaran royal [[House of Sewick]], he lived during the reign of [[Cece I]].
 
 %%^Metadata:names:v1%%
-- {"name": "Gyles", "role": "primary", "language": "Sembaran", "pronunciation": "JILES", "notes": "Sembaran name origin inferred from the subject’s cultural setting. Proposed using the English side of the French/English Sembaran analogue in [[Languages]]: soft g before y, y as the vowel in mile, silent e, and final s as z; rhymes with miles. Exact in-world pronunciation is not recorded.", "status": "proposed"}
+- {name: "Gyles", role: "primary", language: "Sembaran", pronunciation: "JILES", notes: "Sembaran name origin inferred from the subject’s cultural setting. Proposed using the English side of the French/English Sembaran analogue in [[Languages]]: soft g before y, y as the vowel in mile, silent e, and final s as z; rhymes with miles. Exact in-world pronunciation is not recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

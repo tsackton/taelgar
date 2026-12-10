@@ -36,7 +36,7 @@ In mechanical terms, his clerics would usually be associated with the Light or O
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "The Father", "language": "unknown"}
+- {name: "The Father", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

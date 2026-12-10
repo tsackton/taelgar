@@ -24,7 +24,7 @@ The eldest son of [[Derik III]] by his first wife, [[Sarabet]]. Although he neve
 His children were: [[Bertram II]], [[Blanche I]], the twin sisters [[Elaine I]] and [[Anne]], and [[Gyles of Teckberg|Gyles]].
 
 %%^Metadata:names:v1%%
-- {"name": "Reginald", "language": "Sembaran", "status": "inferred"}
+- {name: "Reginald", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

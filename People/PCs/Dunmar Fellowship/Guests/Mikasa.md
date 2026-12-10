@@ -23,7 +23,7 @@ POV: 1748
 A fae samurai, in the [[Prince of Luck|Chanceweaver]]’s court, but from another fey realm. Helped [[Seeker]] stop the wild magic storm, in exchange for the [[Prince of Luck|Chanceweaver]]’s aid in returning home. Returned to the [[Prince of Luck|Chanceweaver]]’s court and traveled home.
 
 %%^Metadata:names:v1%%
-- {"name": "Mikasa", "language": "unknown", "pronunciation": "mee-KAH-sah", "status": "proposed", "notes": "Proposal follows the lyrical Sylvan naming guidance in [[Languages]], using its possible Classical Greek influence: i as ee, a as ah, unchanged k/s, three open syllables and medial stress. No specific language or accepted pronunciation for this name is recorded."}
+- {name: "Mikasa", language: "unknown", pronunciation: "mee-KAH-sah", status: "proposed", notes: "Proposal follows the lyrical Sylvan naming guidance in [[Languages]], using its possible Classical Greek influence: i as ee, a as ah, unchanged k/s, three open syllables and medial stress. No specific language or accepted pronunciation for this name is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

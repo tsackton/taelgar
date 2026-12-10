@@ -11,7 +11,7 @@ POV: 1748
 Vision of [[Agata]]'s dried scorpions in [[Mirror of the Past]]
 
 %%^Metadata:names:v1%%
-- {"name": "Dried Scorpion Vision", "language": "unknown"}
+- {name: "Dried Scorpion Vision", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

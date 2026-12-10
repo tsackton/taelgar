@@ -33,7 +33,7 @@ Lyle and Alton Greenleaf. Met at crossroads inn west of Tokra. Their family is h
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Greenleafs", "language": "Common", "notes": "The family-name component is documented in the Common name entry for [[Alton Greenleaf]]; the ordinary English form needs no pronunciation guide.", "status": "documented"}
+- {name: "Greenleafs", language: "Common", notes: "The family-name component is documented in the Common name entry for [[Alton Greenleaf]]; the ordinary English form needs no pronunciation guide.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

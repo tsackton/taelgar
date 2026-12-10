@@ -32,7 +32,7 @@ The gem can hold up to 3 levels of spells, and you can cast any of the spells st
 * If you are the only target of the spell, and you make your saving throw to resist it, you can use your reaction to store the spell by passing a DC 12 + level of spell arcana check
 
 %%^Metadata:names:v1%%
-- {"name": "Gem of Spell Storing", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Gem of Spell Storing", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

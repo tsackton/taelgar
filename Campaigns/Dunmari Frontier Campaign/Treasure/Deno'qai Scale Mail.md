@@ -30,7 +30,7 @@ A suit of scale mail armor, subtly designed with [[Tanshi]] motifs, and lightwei
 This armor was created during the [[Great War]] for the Deno'qai hero [[Balati]], and later [[Session 53 (DuFr)|gifted]] to [[Delwath]] of the [[Dunmar Fellowship]] while he was on a quest to free lost tanshi who had been trapped during the [[Great War]].
 
 %%^Metadata:names:v1%%
-- {"name": "Deno'qai Scale Mail", "language": "Common", "status": "documented"}
+- {name: "Deno'qai Scale Mail", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

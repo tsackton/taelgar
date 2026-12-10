@@ -19,7 +19,7 @@ The Emerald Chasm is a landmark of sorts on the [[Elemental Plane of Earth]]. It
 The chasm is associated with the [[Elementals|Dao]]. The greatest and most powerful dao supposedly have carved homes into the emerald-lined walls of the abyss.
 
 %%^Metadata:names:v1%%
-- {"name": "Emerald Chasm", "language": "unknown"}
+- {name: "Emerald Chasm", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

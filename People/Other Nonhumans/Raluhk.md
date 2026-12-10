@@ -24,7 +24,7 @@ POV: modern
 Raluhk the Orog was an orc raiding leader associated with [[Grumella's Horde]]. He used the [[Lonely Watchtower]] as a base for raids on caravans traveling toward [[Voltara]] and was killed there in DR 1747 by the [[Silver Tempests]].
 
 %%^Metadata:names:v1%%
-- {"name": "Raluhk", "language": "unknown", "pronunciation": "rah-LOOHK", "status": "proposed", "notes": "Proposed using the Orcish Turkic analogue: a as ah, u as oo, final-syllable stress, and the written h retained as a brief breath before hard k. Exact language and in-world phonology are unconfirmed."}
+- {name: "Raluhk", language: "unknown", pronunciation: "rah-LOOHK", status: "proposed", notes: "Proposed using the Orcish Turkic analogue: a as ah, u as oo, final-syllable stress, and the written h retained as a brief breath before hard k. Exact language and in-world phonology are unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

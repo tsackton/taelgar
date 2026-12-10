@@ -22,7 +22,7 @@ The region, between the swift and unnavigable [[Teft]] and the mighty [[Volta]],
 In terms of natural resources, the salt flats along the coast are a major source of wealth. In the areas north of the [[Duchy of Telham]], livestock is a major source of wealth, and cattle and sheep are raised in the more marginal lands along the borders with [[Breva]].
 
 %%^Metadata:names:v1%%
-- {"name": "Northlands", "language": "Common", "status": "inferred", "notes": "Ordinary English descriptive regional name, following the Common naming guidance in [[Languages]]."}
+- {name: "Northlands", language: "Common", status: "inferred", notes: "Ordinary English descriptive regional name, following the Common naming guidance in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -29,7 +29,7 @@ The native population of Cairn Dor is the continuation of the Yo'nari people, tr
 %% exactly whether these count as Deno'qai is unclear %%
 
 %%^Metadata:names:v1%%
-- {"name": "Yo'nari", "language": "unknown", "pronunciation": "yo-NAH-ree", "status": "documented"}
+- {name: "Yo'nari", language: "unknown", pronunciation: "yo-NAH-ree", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

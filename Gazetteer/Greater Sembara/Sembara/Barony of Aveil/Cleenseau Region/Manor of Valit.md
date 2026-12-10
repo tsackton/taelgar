@@ -25,7 +25,7 @@ Valit does not have a proper market, although buyers often come to the paper mil
 
 
 %%^Metadata:names:v1%%
-- {"name": "Manor of Valit", "language": "unknown", "pronunciation": "MAN-er uhv VAL-lee", "status": "proposed", "notes": "[[Valit]] explicitly records Val-le for the place-name component. MAN-er uhv VAL-lee is an assembled full-form proposal: ordinary English Manor of plus that recorded component, rendered VAL-lee. No reviewed source explicitly records or accepts the complete form. The name’s source language is not established; human acceptance is required before marking the complete entry documented or adding its pronunciation to frontmatter."}
+- {name: "Manor of Valit", language: "unknown", pronunciation: "MAN-er uhv VAL-lee", status: "proposed", notes: "[[Valit]] explicitly records Val-le for the place-name component. MAN-er uhv VAL-lee is an assembled full-form proposal: ordinary English Manor of plus that recorded component, rendered VAL-lee. No reviewed source explicitly records or accepts the complete form. The name’s source language is not established; human acceptance is required before marking the complete entry documented or adding its pronunciation to frontmatter."}
 %%^End%%
 
 %%^povNotes:v1%%

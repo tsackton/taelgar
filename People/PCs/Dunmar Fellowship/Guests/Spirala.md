@@ -23,7 +23,7 @@ POV: 1740s
 A fairy cleric from the fey realm of [[Shimmersong]], dedicated to light and the [[Lightdancer]]’s Summer Court. Helped [[Seeker]] with the wild magic storm and crossing [[Amberglow]], and said goodbye to [[Seeker]] at [[Lastlight Falls]].
 
 %%^Metadata:names:v1%%
-- {"name": "Spirala", "language": "unknown", "pronunciation": "spee-RAH-lah", "status": "proposed", "notes": "Fey context supplies Sylvan guidance from [[Languages]], which has no fixed analogue but mentions Classical Greek and possible Polynesian/Hawaiian inspiration. Preferred Greek-like reading retains sp, gives i an ee-like value and a an ah value; middle stress is tentative. The spelling could also invite an English SPY-rah-lah reading, but that is not an adopted rule."}
+- {name: "Spirala", language: "unknown", pronunciation: "spee-RAH-lah", status: "proposed", notes: "Fey context supplies Sylvan guidance from [[Languages]], which has no fixed analogue but mentions Classical Greek and possible Polynesian/Hawaiian inspiration. Preferred Greek-like reading retains sp, gives i an ee-like value and a an ah value; middle stress is tentative. The spelling could also invite an English SPY-rah-lah reading, but that is not an adopted rule."}
 %%^End%%
 
 %%^povNotes:v1%%

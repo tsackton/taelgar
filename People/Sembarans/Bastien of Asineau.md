@@ -18,7 +18,7 @@ POV: 1720
 Bastien is a former [[Army of the West]] soldier who came to [[Asineau]] in early May 1720 seeking work as a guard. His husband, [[Cedric]], had been killed by the undead while Bastien was away with the army. He joined Asineau's guard and hoped [[El]] could help him with his grief. [[Celyn]] spent time with him and made a point of seeing that he had what he needed.
 
 %%^Metadata:names:v1%%
-- {"name": "Bastien of Asineau", "language": "Sembaran", "status": "documented", "pronunciation": "bas-TYEH(n) uv ah-zee-NOH", "notes": "Proposed southern-Sembaran/French-style reading of Bastien from its Asineau context: final -ien has a nasal vowel, indicated by (n), with stress on the final syllable."}
+- {name: "Bastien of Asineau", language: "Sembaran", status: "documented", pronunciation: "bas-TYEH(n) uv ah-zee-NOH", notes: "Proposed southern-Sembaran/French-style reading of Bastien from its Asineau context: final -ien has a nasal vowel, indicated by (n), with stress on the final syllable."}
 %%^End%%
 
 %%^povNotes:v1%%

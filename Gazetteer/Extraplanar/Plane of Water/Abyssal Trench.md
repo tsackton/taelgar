@@ -19,7 +19,7 @@ The Abyssal Trench is a poorly characterized region of the [[Elemental Plane of 
 Many rumors exist about this place, including that it is home to massive leviathans the size of cities, and that in the farthest reaches of the dark, a vast canyon stretches from a deep ocean floor.
 
 %%^Metadata:names:v1%%
-- {"name":"Abyssal Trench","language":"Common","status":"inferred","notes":"Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
+- {name: "Abyssal Trench",language: "Common",status: "inferred",notes: "Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

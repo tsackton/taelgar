@@ -22,7 +22,7 @@ A mysterious ancient being, apparently buried in, or at least associated with, a
 %%SECRET[v2:3479da0b89440ed128845b345670e862]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Khathayi the Flametongue", "language": "unknown", "pronunciation": "kah-THAH-yee the FLAYM-tung", "notes": "Cautious spelling-based proposal: kh as k, th as in thin, broad ah vowels, final yi as yee, and stress on THAH; the descriptive English epithet is read normally. No established source language or pronunciation rule was found.", "status": "proposed"}
+- {name: "Khathayi the Flametongue", language: "unknown", pronunciation: "kah-THAH-yee the FLAYM-tung", notes: "Cautious spelling-based proposal: kh as k, th as in thin, broad ah vowels, final yi as yee, and stress on THAH; the descriptive English epithet is read normally. No established source language or pronunciation rule was found.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

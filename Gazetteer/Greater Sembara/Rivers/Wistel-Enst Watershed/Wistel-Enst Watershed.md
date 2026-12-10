@@ -170,7 +170,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Wistel–Enst Watershed","language":"unknown","pronunciation":"WISS-tel ENST WAW-ter-shed","status":"proposed","notes":"Proposed using the English side of the Sembaran analogues in [[Languages]]: Wistel has initial w, short i, and unstressed el; Enst retains its one-syllable nst cluster; watershed has its ordinary English reading. The name language and accepted river pronunciations remain unconfirmed."}
+- {name: "Wistel–Enst Watershed",language: "unknown",pronunciation: "WISS-tel ENST WAW-ter-shed",status: "proposed",notes: "Proposed using the English side of the Sembaran analogues in [[Languages]]: Wistel has initial w, short i, and unstressed el; Enst retains its one-syllable nst cluster; watershed has its ordinary English reading. The name language and accepted river pronunciations remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

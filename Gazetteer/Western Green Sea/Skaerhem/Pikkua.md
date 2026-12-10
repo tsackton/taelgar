@@ -28,7 +28,7 @@ Pikkua’s people travel widely despite the island’s small size—young sailor
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Pikkua", "language": "unknown", "pronunciation": "PIK-koo-ah", "status": "proposed", "notes": "Proposal informed by the Finnish option in the Skaegish analogues in [[Languages]]: initial stress, a short clear i, doubled k held across the syllable boundary, u as oo, and final a as ah. Skaegish also allows Norwegian with Swedish influences; neither the name language nor exact in-world phonology is established."}
+- {name: "Pikkua", language: "unknown", pronunciation: "PIK-koo-ah", status: "proposed", notes: "Proposal informed by the Finnish option in the Skaegish analogues in [[Languages]]: initial stress, a short clear i, doubled k held across the syllable boundary, u as oo, and final a as ah. Skaegish also allows Norwegian with Swedish influences; neither the name language nor exact in-world phonology is established."}
 %%^End%%
 
 %%^povNotes:v1%%

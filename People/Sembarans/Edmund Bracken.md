@@ -24,7 +24,7 @@ POV: 1720s
 The chamberlain and valet of [[Erick Murtha]].
 
 %%^Metadata:names:v1%%
-- {"name": "Edmund Bracken", "language": "Sembaran", "status": "inferred"}
+- {name: "Edmund Bracken", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

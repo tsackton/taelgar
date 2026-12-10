@@ -31,7 +31,7 @@ For much of its length, the river supports a productive river valley. Orchards, 
 %% there are several unnamed tributaries, in particular one that joins the Velan from the north and one that joins the [[Branth]] from the south, but there are also likely a large number of smaller brooks and streams that feed the rivers here %%
 
 %%^Metadata:names:v1%%
-- {"name":"Aure","language":"Addermarian","status":"documented","pronunciation":"ARE"}
+- {name: "Aure",language: "Addermarian",status: "documented",pronunciation: "ARE"}
 %%^End%%
 
 %%^Metadata:map:v2%%

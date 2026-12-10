@@ -28,7 +28,7 @@ DUBIOUS CANON FOLLOWS
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Treaty of Tyrwingha", "language": "unknown", "pronunciation": "TREE-tee of tuhr-WING-hah", "status": "proposed", "notes": "The title words are ordinary English; the Tyrwingha component is proposed from the Welsh analogue for Tyrwinghan in [[Languages]]: nonfinal y approximated by uh, consonantal w, ng as in sing followed by h, final a as ah, and penultimate stress. The segmentation and vowels are uncertain, and the complete title language is unestablished; this is an analogue-informed proposal, not accepted in-world phonology."}
+- {name: "Treaty of Tyrwingha", language: "unknown", pronunciation: "TREE-tee of tuhr-WING-hah", status: "proposed", notes: "The title words are ordinary English; the Tyrwingha component is proposed from the Welsh analogue for Tyrwinghan in [[Languages]]: nonfinal y approximated by uh, consonantal w, ng as in sing followed by h, final a as ah, and penultimate stress. The segmentation and vowels are uncertain, and the complete title language is unestablished; this is an analogue-informed proposal, not accepted in-world phonology."}
 %%^End%%
 
 %%^povNotes:v1%%

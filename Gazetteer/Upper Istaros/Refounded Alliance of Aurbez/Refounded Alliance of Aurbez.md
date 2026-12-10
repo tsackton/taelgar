@@ -94,7 +94,7 @@ This changes after [[Cece I]] and the [[Radiant Alliance]] defeat the [[Shattere
 For nearly two generations, what will become the Refounded Alliance of Aurbez grows and prospers in relative peace, and struggles to define itself. This all changes in DR 1720, when the [[War of the Ashen Horde]] breaks out. The plagueland horrors and ash demons that will later be called the Ashen Horde move far too quickly for help to reach Aurbez from the outside, even if help would come, and it falls to the local communities to band together in mutual defense to survive. With the aid of the [[Rangers]], they do, and this is the formative event that forged the modern Refounded Alliance of Aurbez.
 
 %%^Metadata:names:v1%%
-- {"name": "Refounded Alliance of Aurbez", "language": "unknown", "pronunciation": "ree-FOWN-did uh-LY-uns uv or-BEZ", "notes": "Proposed reading uses the ordinary English title and an Isinguese cultural reading of Aurbez informed by the northern French analogue in [[Languages]]: au is rounded o, r and final z are retained, and the final syllable is stressed. Neither the precise language of the displayed title nor exact in-world phonology is established.", "status": "proposed"}
+- {name: "Refounded Alliance of Aurbez", language: "unknown", pronunciation: "ree-FOWN-did uh-LY-uns uv or-BEZ", notes: "Proposed reading uses the ordinary English title and an Isinguese cultural reading of Aurbez informed by the northern French analogue in [[Languages]]: au is rounded o, r and final z are retained, and the final syllable is stressed. Neither the precise language of the displayed title nor exact in-world phonology is established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

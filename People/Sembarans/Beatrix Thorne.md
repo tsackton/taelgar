@@ -36,7 +36,7 @@ In November 1720, she married [[Gabriel Thorne]], after which she left the army 
 Her [[Gideon Thorne|father-in-law]] is the chief yeoman of [[Auloutte]].
 
 %%^Metadata:names:v1%%
-- {"name": "Béatrix Thorne", "language": "Sembaran", "status": "documented", "pronunciation": "bay-ah-TREEKS thorn", "notes": "Proposed mixed Sembaran reading using [[Languages]]: the southern French analogue gives é as ay and -trix as treeks; Thorne retains the English-side th and long or vowel with silent final e. Exact in-world pronunciation remains unrecorded."}
+- {name: "Béatrix Thorne", language: "Sembaran", status: "documented", pronunciation: "bay-ah-TREEKS thorn", notes: "Proposed mixed Sembaran reading using [[Languages]]: the southern French analogue gives é as ay and -trix as treeks; Thorne retains the English-side th and long or vowel with silent final e. Exact in-world pronunciation remains unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

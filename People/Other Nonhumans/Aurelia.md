@@ -23,7 +23,7 @@ POV: 1740s
 Aurelia is a centaur woman, originally from a migrating tribe of centaurs, who settled in [[Tollen]] in the 1730s. 
 
 %%^Metadata:names:v1%%
-- {"name":"Aurelia","language":"unknown","pronunciation":"ow-REH-lee-ah","notes":"Proposed from the qualified classical Greek naming influence for Centaur in [[Languages]]: au is treated as the classical ow diphthong and the remaining vowels as eh, ee, and ah, with proposed second-syllable stress. Centaur names are diverse; this does not establish the language or exact stress of the name.","status":"proposed"}
+- {name: "Aurelia",language: "unknown",pronunciation: "ow-REH-lee-ah",notes: "Proposed from the qualified classical Greek naming influence for Centaur in [[Languages]]: au is treated as the classical ow diphthong and the remaining vowels as eh, ee, and ah, with proposed second-syllable stress. Centaur names are diverse; this does not establish the language or exact stress of the name.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -26,7 +26,7 @@ In DR 1749, Dauðleiptr was destroyed by the [[Dunmar Fellowship]], on a quest t
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Dauðleiptr", "language": "Giant", "pronunciation": "DOWTH-lape-ter", "meaning": "Death Lightning", "status": "documented"}
+- {name: "Dauðleiptr", language: "Giant", pronunciation: "DOWTH-lape-ter", meaning: "Death Lightning", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

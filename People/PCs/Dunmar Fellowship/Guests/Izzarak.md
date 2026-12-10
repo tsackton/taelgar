@@ -23,7 +23,7 @@ POV: 1748
 A lizardfolk shaman, traveler, and guardian to two young lizardfolk babies. Came to [[Bedez]] because he was told that the babies must get to the [[Azta Lekua|Footprint of the Gods]]. Traveled with [[Kenzo]]. After helping to heal the wounds to the [[Azta Lekua|Footprint of the Gods]], decided to stay and raise the babies in the protection of the spirits of the [[Azta Lekua]]. 
 
 %%^Metadata:names:v1%%
-- {"name": "Izzarak", "language": "unknown", "pronunciation": "ee-SAH-rahk", "status": "proposed", "notes": "Lizardfolk context supplies the Lizardling Basque analogue in [[Languages]]: i is ee, a is ah, z is voiceless s, r is a light tap, and final k remains k. Middle stress is an approximation; exact name language and phonology are unconfirmed."}
+- {name: "Izzarak", language: "unknown", pronunciation: "ee-SAH-rahk", status: "proposed", notes: "Lizardfolk context supplies the Lizardling Basque analogue in [[Languages]]: i is ee, a is ah, z is voiceless s, r is a light tap, and final k remains k. Middle stress is an approximation; exact name language and phonology are unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

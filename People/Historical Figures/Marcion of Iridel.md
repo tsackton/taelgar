@@ -20,7 +20,7 @@ Marcion of Iridel was a Drankorian theological and arcane cosmologist. He wrote 
 Marcion argued that the Abyss arose from the worst impulses of humanity, drawing on the earlier argument of [[Chironides the Wanderer]].
 
 %%^Metadata:names:v1%%
-- {"name": "Marcion of Iridel", "language": "unknown", "pronunciation": "MAR-kee-on ov EE-rih-del", "notes": "The Drankorian context points to Classical Latin with Greek loans in [[Languages]]. This proposal uses hard c, separately pronounced i-o, and clear vowels; the linking word of keeps its ordinary English reading. Neither Iridel’s vowel lengths nor either component’s stress is established, so the displayed stresses remain provisional.", "status": "proposed"}
+- {name: "Marcion of Iridel", language: "unknown", pronunciation: "MAR-kee-on ov EE-rih-del", notes: "The Drankorian context points to Classical Latin with Greek loans in [[Languages]]. This proposal uses hard c, separately pronounced i-o, and clear vowels; the linking word of keeps its ordinary English reading. Neither Iridel’s vowel lengths nor either component’s stress is established, so the displayed stresses remain provisional.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -16,7 +16,7 @@ POV: modern
 A golden amulet carried by a fire cultist dedicated to a mysterious entity known as [[Khathayi|Khathayi the Flametongue]]. It was found by [[Ryu]], [[Nerissa]], and [[Ander]], who noticed that the motif on the amulet matched a symbol on [[Hiyasa's Treasure Map]] drawn near an island north of the peninsula.
 
 %%^Metadata:names:v1%%
-- {"name": "Amulet of Khathayi", "language": "Common", "status": "documented"}
+- {name: "Amulet of Khathayi", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

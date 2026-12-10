@@ -21,7 +21,7 @@ The Rust Baron, often called just the Baron, is the mysterious ruler of [[Fate's
 %%SECRET[v2:87dec89ac5de96c9d4ee14615913bbba]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Rust Baron", "language": "unknown", "notes": "A plain-English title; its original in-world language is not recorded."}
+- {name: "Rust Baron", language: "unknown", notes: "A plain-English title; its original in-world language is not recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

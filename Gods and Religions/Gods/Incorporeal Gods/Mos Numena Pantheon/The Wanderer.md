@@ -42,7 +42,7 @@ In many lands, it is traditional for [[Mos Numena]] temples to have a small room
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "The Wanderer", "language": "unknown", "notes": "Plain-English descriptive title; no pronunciation guide is needed. The source language of this divine epithet is not specified."}
+- {name: "The Wanderer", language: "unknown", notes: "Plain-English descriptive title; no pronunciation guide is needed. The source language of this divine epithet is not specified."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ A grand conclave called in 1545 between the Mawar and the salt lizardfolk, who, 
 The same conclave met again in 1590 and decided to dismiss the [[Fog of Mawar]] after word and news of the end of the [[Blood Years]] spread.
 
 %%^Metadata:names:v1%%
-- {"name": "Grand Conclave of Mawakel", "language": "Mawaran", "pronunciation": "grand KON-klayv of mah-WAH-kehl", "notes": "The Mawakel component follows the documented mah-WAH-kehl in [[Mawakel Peninsula]]; the ordinary English title words are rendered phonetically. The complete event-name pronunciation and language remain unconfirmed.", "status": "documented"}
+- {name: "Grand Conclave of Mawakel", language: "Mawaran", pronunciation: "grand KON-klayv of mah-WAH-kehl", notes: "The Mawakel component follows the documented mah-WAH-kehl in [[Mawakel Peninsula]]; the ordinary English title words are rendered phonetically. The complete event-name pronunciation and language remain unconfirmed.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

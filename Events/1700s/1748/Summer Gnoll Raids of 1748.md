@@ -23,7 +23,7 @@ In the spring and summer of DR 1748, gnoll warbands swept across [[Eastern Dunma
 %% full story is mostly captured in [[Session 39 (DuFr)]] %%
 
 %%^Metadata:names:v1%%
-- {"name": "Summer Gnoll Raids of 1748", "language": "unknown"}
+- {name: "Summer Gnoll Raids of 1748", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

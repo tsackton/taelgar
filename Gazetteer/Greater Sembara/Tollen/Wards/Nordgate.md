@@ -18,7 +18,7 @@ POV: modern
 Nordgate is a historic district of [[Tollen]], north of [[Bridgeward]] and clustered around the original north gate of the city, first extensively developed during the [[History of the Drankorian Empire|Drankorian Era]], when the first stone walls around Tollen were constructed. In the modern era it is known as a center of dwarven life, with stonecutters, smiths, and inns catering to travelers, especially dwarves from near and far. Many buildings incorporate older Drankorian foundations, giving Nordgate a layered look of brick and timber over dressed stone.
 
 %%^Metadata:names:v1%%
-- {"name": "Nordgate", "language": "unknown", "pronunciation": "NORD-gayt", "status": "proposed", "notes": "Proposed current Tollish reading using its English analogue and possible Germanic loans: Nord has an or vowel with retained rd, followed by ordinary English gate. The note identifies the old north gate but does not establish the name language or a native pronunciation; see [[Languages]]."}
+- {name: "Nordgate", language: "unknown", pronunciation: "NORD-gayt", status: "proposed", notes: "Proposed current Tollish reading using its English analogue and possible Germanic loans: Nord has an or vowel with retained rd, followed by ordinary English gate. The note identifies the old north gate but does not establish the name language or a native pronunciation; see [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

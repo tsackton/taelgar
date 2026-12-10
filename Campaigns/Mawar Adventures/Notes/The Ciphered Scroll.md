@@ -58,6 +58,6 @@ POV: 1747
 %%SECRET[v2:f22290aa3e54c35a3f29d4817ac42ada]%%
 
 %%^Metadata:names:v1%%
-- {"name": "The Ciphered Scroll", "language": "Common", "status": "inferred", "notes": "Plain-English displayed work title; this does not establish the language of the ciphered text."}
-- {"name": "The Ciphered Scroll of Azar", "role": "alias", "language": "Common", "status": "documented", "notes": "Expanded form displayed in the heading."}
+- {name: "The Ciphered Scroll", language: "Common", status: "inferred", notes: "Plain-English displayed work title; this does not establish the language of the ciphered text."}
+- {name: "The Ciphered Scroll of Azar", role: "alias", language: "Common", status: "documented", notes: "Expanded form displayed in the heading."}
 %%^End%%

@@ -24,7 +24,7 @@ ancestrally also had shipbuilding but this is mostly displaced to Battery now
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Skepwalk", "language": "unknown", "pronunciation": "SKEP-wawk", "status": "proposed", "notes": "The existing shared DM comment says the name derives from an old Eastros word for docks; the exact language and source form are not established. Proposed current Tollish adaptation: sk and short e in Skep, followed by the ordinary English reading of walk with silent l; first-syllable stress. See [[Languages]] for Tollish and Eastros analogue guidance."}
+- {name: "Skepwalk", language: "unknown", pronunciation: "SKEP-wawk", status: "proposed", notes: "The existing shared DM comment says the name derives from an old Eastros word for docks; the exact language and source form are not established. Proposed current Tollish adaptation: sk and short e in Skep, followed by the ordinary English reading of walk with silent l; first-syllable stress. See [[Languages]] for Tollish and Eastros analogue guidance."}
 %%^End%%
 
 %%^povNotes:v1%%

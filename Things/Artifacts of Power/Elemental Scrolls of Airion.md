@@ -22,7 +22,7 @@ In DR 1747, they became the subject of a long search by the [[Great Library]]. A
 %% Exactly what they do or why they are important was never decided. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Elemental Scrolls of Airion", "language": "unknown", "pronunciation": "el-uh-MEN-tul SKROHLZ uhv AIR-ee-on", "status": "proposed", "notes": "The Airion component follows the documented AIR-ee-on in [[Airion]]; the remaining words use ordinary English readings. The complete compound pronunciation remains proposed."}
+- {name: "Elemental Scrolls of Airion", language: "unknown", pronunciation: "el-uh-MEN-tul SKROHLZ uhv AIR-ee-on", status: "proposed", notes: "The Airion component follows the documented AIR-ee-on in [[Airion]]; the remaining words use ordinary English readings. The complete compound pronunciation remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

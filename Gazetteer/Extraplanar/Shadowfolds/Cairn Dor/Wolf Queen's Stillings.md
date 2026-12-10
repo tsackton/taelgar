@@ -33,8 +33,8 @@ The barrows all bear the warning, repeated in many languages: “Let no dawn ent
 %% Sources: [[Great Library Session Notes - Arc 5]], [[The Queen's Stillings]], and [[Session 63 Background]]. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Wolf Queen's Stillings", "language": "unknown"}
-- {"name": "Queen's Stillings", "role": "alias", "language": "unknown"}
+- {name: "Wolf Queen's Stillings", language: "unknown"}
+- {name: "Queen's Stillings", role: "alias", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

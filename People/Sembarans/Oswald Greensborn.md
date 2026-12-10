@@ -21,7 +21,7 @@ POV: modern
 A leader of the Rangers in the [[Barony of Vaubonne]] who also spent time in [[Adderfell]].
 
 %%^Metadata:names:v1%%
-- {"name": "Oswald Greensborn", "language": "unknown", "status": "documented"}
+- {name: "Oswald Greensborn", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

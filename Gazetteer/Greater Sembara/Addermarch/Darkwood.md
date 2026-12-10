@@ -26,7 +26,7 @@ DM notes and campaign references
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Darkwood", "language": "unknown"}
+- {name: "Darkwood", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

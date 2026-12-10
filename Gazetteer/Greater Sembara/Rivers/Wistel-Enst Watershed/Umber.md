@@ -28,7 +28,7 @@ This river is near the main action in Addermarch campaign and I have some future
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Umber", "language": "unknown", "notes": "Named for its murky brownish water, colored by forest silt, as stated in the article."}
+- {name: "Umber", language: "unknown", notes: "Named for its murky brownish water, colored by forest silt, as stated in the article."}
 %%^End%%
 
 %%^Metadata:map:v2%%

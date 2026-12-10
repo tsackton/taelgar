@@ -24,7 +24,7 @@ POV: 1740s
 Eleuha is a dryad, who was born and lives in the great jungle of [[Azta Lekua]]. She is one of the many daughters of the forest who watch over the lands, friend to the spirit of the jungle, [[Lengau]].
 
 %%^Metadata:names:v1%%
-- {"name": "Eleuha", "language": "Sylvan", "pronunciation": "eh-LEH-oo-hah", "status": "documented", "notes": "A tentative reading informed by the Classical Greek naming tendency in [[Languages]]: e as eh, eu as an eh-oo diphthong, and final a as ah; the written h is retained and stress on LEH is provisional. Sylvan has no fixed analogue, and the name language is unrecorded."}
+- {name: "Eleuha", language: "Sylvan", pronunciation: "eh-LEH-oo-hah", status: "documented", notes: "A tentative reading informed by the Classical Greek naming tendency in [[Languages]]: e as eh, eu as an eh-oo diphthong, and final a as ah; the written h is retained and stress on LEH is provisional. Sylvan has no fixed analogue, and the name language is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

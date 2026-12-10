@@ -19,7 +19,7 @@ POV: modern
 A swampy tributary of the Volta that forms the boundary between [[Fenslane]] and [[Tideswell]] in [[Tollen]]. Though now channeled, it often floods its banks, especially at high tide.
 
 %%^Metadata:names:v1%%
-- {"name": "Muddy River", "language": "Common"}
+- {name: "Muddy River", language: "Common"}
 %%^End%%
 
 %%^Metadata:map:v2%%

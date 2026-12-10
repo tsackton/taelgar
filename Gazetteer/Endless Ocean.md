@@ -26,7 +26,7 @@ Whether there are lost islands or strange lands far across the Endless Ocean is 
 %%SECRET[v2:ab75a0bf6e034ca008eb404d322ef41c]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Endless Ocean","language":"unknown"}
+- {name: "Endless Ocean",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

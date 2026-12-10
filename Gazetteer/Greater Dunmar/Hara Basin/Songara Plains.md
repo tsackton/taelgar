@@ -29,7 +29,7 @@ Session 84 Intro - Color:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Songara Plains", "language": "Dunmari", "pronunciation": "sohn-GAH-rah playnz", "status": "documented"}
+- {name: "Songara Plains", language: "Dunmari", pronunciation: "sohn-GAH-rah playnz", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

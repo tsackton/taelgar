@@ -26,7 +26,7 @@ POV: modern
 A strange creature of elemental air who was bound to the Elemental Forge in the [[Edge of Echoes]] for over 1000 years. Freed in DR 1749 by [[Dunmar Fellowship]].
 
 %%^Metadata:names:v1%%
-- {"name": "Sh’shethis", "language": "unknown", "pronunciation": "shuh-SHEH-this", "notes": "Cautious spelling-based proposal: sh in each initial cluster, a short supporting uh before the apostrophe, eh in the stressed syllable, and final th as in thin. [[Languages]] gives no determined Primordial analogue, and no name-specific pronunciation is recorded.", "status": "proposed"}
+- {name: "Sh’shethis", language: "unknown", pronunciation: "shuh-SHEH-this", notes: "Cautious spelling-based proposal: sh in each initial cluster, a short supporting uh before the apostrophe, eh in the stressed syllable, and final th as in thin. [[Languages]] gives no determined Primordial analogue, and no name-specific pronunciation is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

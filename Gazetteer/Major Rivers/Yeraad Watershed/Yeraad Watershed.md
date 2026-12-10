@@ -27,7 +27,7 @@ The river valley of the Yeraad and its tributaries from the [[Elderwood]] and th
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Yeraad Watershed", "language": "unknown", "pronunciation": "yeh-RAHD WAW-ter-shed", "status": "proposed", "notes": "The proper-name component follows the accepted yeh-RAHD in [[Yeraad]], whose river name is Old Northros for Green River; Watershed has its ordinary English reading. This complete compound is proposed, and its mixed descriptive form does not establish one source language."}
+- {name: "Yeraad Watershed", language: "unknown", pronunciation: "yeh-RAHD WAW-ter-shed", status: "proposed", notes: "The proper-name component follows the accepted yeh-RAHD in [[Yeraad]], whose river name is Old Northros for Green River; Watershed has its ordinary English reading. This complete compound is proposed, and its mixed descriptive form does not establish one source language."}
 %%^End%%
 
 %%^povNotes:v1%%

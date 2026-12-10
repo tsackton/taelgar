@@ -17,7 +17,7 @@ POV: modern
 The Salt Hills are a spur of the [[Sentinel Range]] separating the [[Duchy of Maseau]] from the [[Aurbez and the Andonne|Aurbez and Andonne region]]. Several salt mines in the hills are controlled by the Duke of Maseau, and deposits of low-quality iron are also found there.
 
 %%^Metadata:names:v1%%
-- {"name": "Salt Hills", "language": "Common", "status": "inferred", "notes": "Ordinary English descriptive place name, following the Common naming guidance in [[Languages]]."}
+- {name: "Salt Hills", language: "Common", status: "inferred", notes: "Ordinary English descriptive place name, following the Common naming guidance in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

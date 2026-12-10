@@ -23,7 +23,7 @@ Pikeia is [[Dilion|Dilon's]] dog companion. Pikeia was taken during the events a
 After Grimstone was killed, Dilon found Pikeia tied up in the east storeroom of [[Grimstone's Lair]], and was reunited with his dog.
 
 %%^Metadata:names:v1%%
-- {"name":"Pikeia","language":"unknown","pronunciation":"py-KEE-ah","status":"proposed","notes":"Cautious spelling proposal: Pi as pie, k as k, and eia as ee-ah with middle stress. No established language or pronunciation rule is recorded."}
+- {name: "Pikeia",language: "unknown",pronunciation: "py-KEE-ah",status: "proposed",notes: "Cautious spelling proposal: Pi as pie, k as k, and eia as ee-ah with middle stress. No established language or pronunciation rule is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -37,7 +37,7 @@ In the spring of DR 1748, [[Cassia]], [[Alton]], and [[Brottor]], a small group 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Vilaxes", "language": "unknown", "pronunciation": "vil-AK-seez", "status": "proposed", "notes": "Cautious spelling-based proposal: initial v, short i and a, x as ks, final es as eez, and stress on the middle syllable; no established name language or pronunciation rule was found."}
+- {name: "Vilaxes", language: "unknown", pronunciation: "vil-AK-seez", status: "proposed", notes: "Cautious spelling-based proposal: initial v, short i and a, x as ks, final es as eez, and stress on the middle syllable; no established name language or pronunciation rule was found."}
 %%^End%%
 
 %%^povNotes:v1%%

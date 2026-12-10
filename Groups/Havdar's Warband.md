@@ -60,7 +60,7 @@ Basic history:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Havdar's Warband", "language": "unknown", "pronunciation": "hav-DAARZ WOR-band", "status": "proposed", "notes": "Uses the existing proposed hav-DAAR in [[Havdar]], not an accepted pronunciation: short first a, broad final aa, v, tapped r and final stress, following the Persian option in the Dunmari analogue in [[Languages]]. Adds the ordinary English possessive z and Warband. Exact name language and Havdar pronunciation remain unconfirmed."}
+- {name: "Havdar's Warband", language: "unknown", pronunciation: "hav-DAARZ WOR-band", status: "proposed", notes: "Uses the existing proposed hav-DAAR in [[Havdar]], not an accepted pronunciation: short first a, broad final aa, v, tapped r and final stress, following the Persian option in the Dunmari analogue in [[Languages]]. Adds the ordinary English possessive z and Warband. Exact name language and Havdar pronunciation remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

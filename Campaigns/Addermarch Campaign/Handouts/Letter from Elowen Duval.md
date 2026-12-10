@@ -21,5 +21,5 @@ Your servant,
 Lady Elowen Duvall
 
 %%^Metadata:names:v1%%
-- {"name": "Letter from Elowen Duval", "language": "Common", "status": "documented"}
+- {name: "Letter from Elowen Duval", language: "Common", status: "documented"}
 %%^End%%

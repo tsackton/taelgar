@@ -33,7 +33,7 @@ The Duke of Wisford is energetic for his age, and is an active campaigner and as
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Jacques Bellemont", "language": "Sembaran", "pronunciation": "zhahk bel-MOHN", "notes": "Proposed from the French analogue in [[Languages]]: zh in Jacques, silent final -ues and -t, nasal final vowel in Bellemont.", "status": "proposed"}
+- {name: "Jacques Bellemont", language: "Sembaran", pronunciation: "zhahk bel-MOHN", notes: "Proposed from the French analogue in [[Languages]]: zh in Jacques, silent final -ues and -t, nasal final vowel in Bellemont.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

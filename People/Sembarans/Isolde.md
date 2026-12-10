@@ -27,7 +27,7 @@ A skilled brawler and swordswoman, currently employed by [[Lorin Valbert]] to wa
 %% Fled with Lorin after the events in [[Cleenseau - Session 11]]. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Isolde", "language": "Sembaran", "pronunciation": "ee-ZOLD", "status": "proposed", "notes": "French-influenced reading under [[Languages]]: initial i as ee, intervocalic s as z, final e silent, and emphasis on zold. An English ih-ZOLD reading is also plausible; the preferred proposal is not adopted phonology."}
+- {name: "Isolde", language: "Sembaran", pronunciation: "ee-ZOLD", status: "proposed", notes: "French-influenced reading under [[Languages]]: initial i as ee, intervocalic s as z, final e silent, and emphasis on zold. An English ih-ZOLD reading is also plausible; the preferred proposal is not adopted phonology."}
 %%^End%%
 
 %%^povNotes:v1%%

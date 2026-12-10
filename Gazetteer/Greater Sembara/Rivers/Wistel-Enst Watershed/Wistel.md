@@ -28,7 +28,7 @@ Major tributaries include:
 * East of [[Wisford]]: the [[Brunebeck]], which joins the Wistel at Wisford
 
 %%^Metadata:names:v1%%
-- {"name": "Wistel", "language": "unknown", "pronunciation": "WISS-tuhl", "status": "proposed", "notes": "Uses the English option of the Sembaran analogue in [[Languages]] and the spelling: initial w, short i, pronounced st, reduced final el, and initial stress. The southern French option could instead give wees-TELL, with a full ee and final stress. The name language and intended reading remain unestablished."}
+- {name: "Wistel", language: "unknown", pronunciation: "WISS-tuhl", status: "proposed", notes: "Uses the English option of the Sembaran analogue in [[Languages]] and the spelling: initial w, short i, pronounced st, reduced final el, and initial stress. The southern French option could instead give wees-TELL, with a full ee and final stress. The name language and intended reading remain unestablished."}
 %%^End%%
 
 %%^Metadata:map:v2%%

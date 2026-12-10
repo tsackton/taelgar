@@ -21,7 +21,7 @@ Weskershire is a rural shire of western [[Addermarch]], a patchwork of hill farm
 %% minimal invention exists, not even vibes really %%
 
 %%^Metadata:names:v1%%
-- {"name": "Weskershire", "language": "Addermarian", "status": "documented", "pronunciation": "WESS-ker-shur", "notes": "The English strand of the regional Addermarian analogue in [[Languages]] gives short e in Wes, unstressed ker, reduced shire as shur, and first-syllable stress."}
+- {name: "Weskershire", language: "Addermarian", status: "documented", pronunciation: "WESS-ker-shur", notes: "The English strand of the regional Addermarian analogue in [[Languages]] gives short e in Wes, unstressed ker, reduced shire as shur, and first-syllable stress."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -29,7 +29,7 @@ Grandpa Remy is well-liked for his off-color jokes and his fondness for apple br
 He is the patriarch of the Darrow family, who are well known for charcoal making. His granddaughter [[Nicole Darrow]] died in the [[Cleenseau Spider Attacks]]. He is the father of [[Hugh Darrow]].
 
 %%^Metadata:names:v1%%
-- {"name": "Remy Darrow", "language": "Sembaran", "pronunciation": "reh-MEE DARR-oh", "status": "proposed", "notes": "[[Languages]] permits both French and English Sembaran forms. Prefer a French-style Remy with final emphasis and y as ee, paired with the English-shaped Darrow (short a, initial stress, final ow as oh). REM-ee is a plausible English alternative; the mixed reading remains proposed."}
+- {name: "Remy Darrow", language: "Sembaran", pronunciation: "reh-MEE DARR-oh", status: "proposed", notes: "[[Languages]] permits both French and English Sembaran forms. Prefer a French-style Remy with final emphasis and y as ee, paired with the English-shaped Darrow (short a, initial stress, final ow as oh). REM-ee is a plausible English alternative; the mixed reading remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

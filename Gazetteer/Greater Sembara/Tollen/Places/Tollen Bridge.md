@@ -21,7 +21,7 @@ Its piers choke the [[Volta]] into narrow, dangerous channels, forming a hard ba
 The bridge is also a major commercial hub, lined with shops, houses, and stalls, and serves as a key defensive work, with gatehouses at either end controlling road traffic, and a small lifting section at the north end that can be raised if needed for defense.
 
 %%^Metadata:names:v1%%
-- {"name": "Tollen Bridge", "language": "unknown", "pronunciation": "TOL-en BRIJ", "status": "proposed", "notes": "Proposal from the Tollish English analogue in [[Languages]]: initial stress, short o, and unstressed en for Tollen, followed by ordinary English bridge. The precise language and in-world pronunciation of the complete name remain unconfirmed."}
+- {name: "Tollen Bridge", language: "unknown", pronunciation: "TOL-en BRIJ", status: "proposed", notes: "Proposal from the Tollish English analogue in [[Languages]]: initial stress, short o, and unstressed en for Tollen, followed by ordinary English bridge. The precise language and in-world pronunciation of the complete name remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

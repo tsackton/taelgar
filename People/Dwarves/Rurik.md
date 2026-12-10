@@ -25,7 +25,7 @@ Rurik is a dwarf, of indeterminate age, who remembers little of his life in [[Bl
 %%SECRET[v2:3338abd16635f892bf4590a38d7827b4]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Rurik", "language": "unknown", "pronunciation": "ROO-rik", "notes": "Rurik appears among the dwarf names in Dwarves. Using the Tolkien Dwarvish analogue in Languages: u as oo, short i, sounded r and k, with tentative initial stress; exact in-world phonology is not established.", "status": "proposed"}
+- {name: "Rurik", language: "unknown", pronunciation: "ROO-rik", notes: "Rurik appears among the dwarf names in Dwarves. Using the Tolkien Dwarvish analogue in Languages: u as oo, short i, sounded r and k, with tentative initial stress; exact in-world phonology is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -28,7 +28,7 @@ See: [[Great Library Session Notes - Arc 1]]
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Stonemaster Scroll", "language": "Common", "status": "inferred"}
+- {name: "Stonemaster Scroll", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

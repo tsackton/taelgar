@@ -24,7 +24,7 @@ See context in backlinks. Invented as a mission and adventure for Addermarch gam
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Uligium", "language": "unknown", "pronunciation": "oo-lee-ghee-um", "status": "documented"}
+- {name: "Uligium", language: "unknown", pronunciation: "oo-lee-ghee-um", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

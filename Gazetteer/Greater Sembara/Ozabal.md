@@ -25,7 +25,7 @@ The Ozabal is wettest in summer, when frequent showers and thunderstorms swell t
 The Ozabal is a remnant, along with the [[Latazaro]] swamp, of the [[Urtzabala|vast wetlands]] that once covered much of the Sembaran lowlands, before the [[The Downfall|Downfall]].
 
 %%^Metadata:names:v1%%
-- {"name": "Ozabal", "language": "Lizardling", "pronunciation": "oh-SAH-bahl", "status": "documented", "notes": "The editorial naming note records an intention for Ozabal to echo the ancient name Urtzabala; it does not establish an in-world etymology."}
+- {name: "Ozabal", language: "Lizardling", pronunciation: "oh-SAH-bahl", status: "documented", notes: "The editorial naming note records an intention for Ozabal to echo the ancient name Urtzabala; it does not establish an in-world etymology."}
 %%^End%%
 
 %%^povNotes:v1%%

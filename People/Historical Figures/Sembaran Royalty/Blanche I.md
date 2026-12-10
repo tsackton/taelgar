@@ -37,7 +37,7 @@ Some other notes in the backlinks.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Blanche I", "language": "Sembaran", "role": "regnal", "notes": "Sembaran regnal form; the ordinary personal name and regnal number do not need a separate pronunciation guide.", "status": "inferred"}
+- {name: "Blanche I", language: "Sembaran", role: "regnal", notes: "Sembaran regnal form; the ordinary personal name and regnal number do not need a separate pronunciation guide.", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

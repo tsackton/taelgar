@@ -37,7 +37,7 @@ SORT choice(species, species, typeof)
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Dani Silversong", "language": "unknown"}
+- {name: "Dani Silversong", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

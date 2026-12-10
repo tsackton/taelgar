@@ -28,7 +28,7 @@ Current whereabouts are unknown.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Aerin", "language": "unknown", "pronunciation": "AIR-in", "status": "proposed", "notes": "Cautious spelling proposal: ae as air, short i, retained r/n and first-syllable stress. [[Kenku]] limits the Sioux naming inspiration to islander examples and explicitly leaves wider application unsettled; no evidence ties Aerin to that pattern, so no exact Kenku phonology is inferred."}
+- {name: "Aerin", language: "unknown", pronunciation: "AIR-in", status: "proposed", notes: "Cautious spelling proposal: ae as air, short i, retained r/n and first-syllable stress. [[Kenku]] limits the Sioux naming inspiration to islander examples and explicitly leaves wider application unsettled; no evidence ties Aerin to that pattern, so no exact Kenku phonology is inferred."}
 %%^End%%
 
 %%^povNotes:v1%%

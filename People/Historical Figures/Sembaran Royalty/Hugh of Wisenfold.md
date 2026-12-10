@@ -26,7 +26,7 @@ No canonical details exist, just exists for color in the Sembaran line of succes
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Hugh", "language": "Sembaran"}
+- {name: "Hugh", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

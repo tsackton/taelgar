@@ -109,12 +109,12 @@ table without id embed(link(image, "240")) as "Image", link(file.name, name) as 
 ```
 
 %%^Metadata:names:v1%%
-- {"name": "Viepuck", "language": "unknown", "pronunciation": "vyeh-PÜK", "status": "proposed", "notes": "Sembaran context supports a French-informed proposal using the southern analogue in [[Languages]]: ie as a glide plus eh, u as rounded ee, final ck as k, and final-syllable stress. An English-influenced VEE-puck is also possible; language and pronunciation are unconfirmed."}
-- {"name": "Najeer Garay", "role": "alias", "language": "unknown", "notes": "A merchant disguise used by Viepuck, not a separate son of Susanne Garay."}
-- {"name": "Najeer", "role": "alias", "language": "unknown"}
-- {"name": "Vala Xendra", "role": "alias", "language": "unknown", "notes": "A servant-woman disguise used by Viepuck."}
-- {"name": "Treph Hardpick", "role": "alias", "language": "unknown", "notes": "A dwarven laborer disguise used by Viepuck."}
-- {"name": "Sarlana Silversword", "role": "alias", "language": "unknown", "notes": "A warrior disguise used by Viepuck."}
+- {name: "Viepuck", language: "unknown", pronunciation: "vyeh-PÜK", status: "proposed", notes: "Sembaran context supports a French-informed proposal using the southern analogue in [[Languages]]: ie as a glide plus eh, u as rounded ee, final ck as k, and final-syllable stress. An English-influenced VEE-puck is also possible; language and pronunciation are unconfirmed."}
+- {name: "Najeer Garay", role: "alias", language: "unknown", notes: "A merchant disguise used by Viepuck, not a separate son of Susanne Garay."}
+- {name: "Najeer", role: "alias", language: "unknown"}
+- {name: "Vala Xendra", role: "alias", language: "unknown", notes: "A servant-woman disguise used by Viepuck."}
+- {name: "Treph Hardpick", role: "alias", language: "unknown", notes: "A dwarven laborer disguise used by Viepuck."}
+- {name: "Sarlana Silversword", role: "alias", language: "unknown", notes: "A warrior disguise used by Viepuck."}
 %%^End%%
 
 %%^povNotes:v1%%

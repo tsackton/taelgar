@@ -24,7 +24,7 @@ unlike Brooklawn or Riversgate, where an existing suburb was bisected by the new
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Fairgate","language":"unknown"}
+- {name: "Fairgate",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

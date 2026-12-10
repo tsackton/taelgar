@@ -19,7 +19,7 @@ POV: modern
 A bustling halfling inn and tavern in [[Fiskurth]], known as a place to tell and hear stories.
 
 %%^Metadata:names:v1%%
-- {"name": "The Windward Sail", "language": "Common"}
+- {name: "The Windward Sail", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

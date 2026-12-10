@@ -19,7 +19,7 @@ Western Cymea, the foothills and coastal lowlands west of the [[Plataca Hills]],
 For many years after the [[Great War]], as the cities and ports of [[Cymea]] declined and could no longer reliably project power into the [[Western Gulf]], Western Cymea was a haven for pirates and bandits. These days, the powerful Tollender Navy has stamped out much of the piracy in the [[Western Gulf]]; what is left is mostly limited to small-scale smugglers. As a result, much of Western Cymea is functionally a protectorate of [[Tollen]]; the aimless youth of the area now find themselves recruited (sometimes against their will) to work the Tollender ships that ply the Green Sea.
 
 %%^Metadata:names:v1%%
-- {"name": "Western Cymea", "language": "unknown", "pronunciation": "WEST-ern sigh-ME-ah", "status": "proposed", "notes": "The Cymea component follows the accepted sigh-ME-ah in [[Cymea]]; Western uses its ordinary English reading. This component-based full-name proposal takes precedence over deriving Cymea anew from the Spanish/Portuguese/Italian analogue in [[Languages]]. The complete form and its language remain unconfirmed."}
+- {name: "Western Cymea", language: "unknown", pronunciation: "WEST-ern sigh-ME-ah", status: "proposed", notes: "The Cymea component follows the accepted sigh-ME-ah in [[Cymea]]; Western uses its ordinary English reading. This component-based full-name proposal takes precedence over deriving Cymea anew from the Spanish/Portuguese/Italian analogue in [[Languages]]. The complete form and its language remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

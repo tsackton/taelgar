@@ -19,7 +19,7 @@ The Aurbez Plateau rises sharply just north and west of the [[Maseau - Dunmar Ro
 The plateau is home to small farms, clusters of farming villages, goat and sheep herders, and wildcat miners. The biggest settlements are around the marshy upper [[Aursen]] before it spills off the plateau in a series of waterfalls just before the road crossing, although many people still live scattered across the foothills of the [[Sentinel Range|Sentinels]] to the southwest and northeast of the [[Aursen]].
 
 %%^Metadata:names:v1%%
-- {"name": "Aurbez Plateau", "language": "unknown", "pronunciation": "awr-BEZ pla-TOH", "status": "proposed", "notes": "Complete-name proposal. The recorded Aurbeze demonym (aur-bez-e) in [[Email - Player Background on Aurbez]] supports the two-syllable aur-bez base, including pronounced z; final stress is a cautious regional French-influenced choice, and Plateau uses its ordinary Common reading. The source language and exact in-world phonology are not established."}
+- {name: "Aurbez Plateau", language: "unknown", pronunciation: "awr-BEZ pla-TOH", status: "proposed", notes: "Complete-name proposal. The recorded Aurbeze demonym (aur-bez-e) in [[Email - Player Background on Aurbez]] supports the two-syllable aur-bez base, including pronounced z; final stress is a cautious regional French-influenced choice, and Plateau uses its ordinary Common reading. The source language and exact in-world phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

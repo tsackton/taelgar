@@ -31,7 +31,7 @@ Source links:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Nimessa", "language": "unknown", "pronunciation": "nih-MESS-ah", "notes": "Cautious spelling-based proposal with short i, doubled ss pronounced s, final ah, and penultimate stress. The Primordial entry in [[Languages]] has no determined analogue, and the name itself has no established language.", "status": "proposed"}
+- {name: "Nimessa", language: "unknown", pronunciation: "nih-MESS-ah", notes: "Cautious spelling-based proposal with short i, doubled ss pronounced s, final ah, and penultimate stress. The Primordial entry in [[Languages]] has no determined analogue, and the name itself has no established language.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

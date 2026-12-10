@@ -29,7 +29,7 @@ The temple administrator of the Temple of the Warlord in [[Cleenseau]]. An ambit
 After [[Lorin Valbert]] left [[Asineau]] in DR 1720, Anselm helped manage the manor’s affairs and prepare its garrison, but since [[Robin of Abenfyrd|Robin's]] appointment as lord of Asineau he has returned to Cleenseau.
 
 %%^Metadata:names:v1%%
-- {"name":"Anselm","language":"Sembaran","status":"documented"}
+- {name: "Anselm",language: "Sembaran",status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

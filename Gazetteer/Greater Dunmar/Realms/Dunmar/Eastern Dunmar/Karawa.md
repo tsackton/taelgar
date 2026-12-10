@@ -44,7 +44,7 @@ The fields: To the southeast of town, some small scale agriculture provides a bi
 %%SECRET[v2:0a7681f2297a60055c1b91ebc2cd3463]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Karawa", "language": "unknown", "pronunciation": "kuh-RAH-wah", "notes": "Proposed Hindi-oriented reading from the Dunmari cultural context and [[Languages]]: reduced initial a, a tapped r, open ah vowels, and w near the v/w sound; penultimate prominence and vowel lengths are unconfirmed. The name language is not explicitly established.", "status": "proposed"}
+- {name: "Karawa", language: "unknown", pronunciation: "kuh-RAH-wah", notes: "Proposed Hindi-oriented reading from the Dunmari cultural context and [[Languages]]: reduced initial a, a tapped r, open ah vowels, and w near the v/w sound; penultimate prominence and vowel lengths are unconfirmed. The name language is not explicitly established.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%

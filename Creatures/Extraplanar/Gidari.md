@@ -30,7 +30,7 @@ The Gidari are not a species in the metaphysical sense. They arise from the esse
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Gidari", "language": "unknown", "pronunciation": "gih-DAR-ee", "status": "documented"}
+- {name: "Gidari", language: "unknown", pronunciation: "gih-DAR-ee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

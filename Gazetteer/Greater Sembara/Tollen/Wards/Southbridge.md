@@ -19,7 +19,7 @@ Southbridge is the oldest and most prosperous ward on the south bank of the [[Vo
 Southbridge is the center of the Tollen tattoo industry, with many of the most prosperous and skilled tattoo artists, especially those who incorporate magical ink into their work, located along [[Inkspell Lane]].
 
 %%^Metadata:names:v1%%
-- {"name":"Southbridge","language":"unknown"}
+- {name: "Southbridge",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

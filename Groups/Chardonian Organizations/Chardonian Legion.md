@@ -62,7 +62,7 @@ After Grumella's defeat, the Legion's raids from northern forts can be read as t
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Chardonian Legion", "language": "unknown", "pronunciation": "char-DOH-nee-an LEE-jun", "status": "documented", "notes": "Full form combines the accepted pronunciation of Chardonian in [[Chardonian Empire]] with the ordinary English word Legion; the language of this full form is not explicitly established."}
+- {name: "Chardonian Legion", language: "unknown", pronunciation: "char-DOH-nee-an LEE-jun", status: "documented", notes: "Full form combines the accepted pronunciation of Chardonian in [[Chardonian Empire]] with the ordinary English word Legion; the language of this full form is not explicitly established."}
 %%^End%%
 
 %%^povNotes:v1%%

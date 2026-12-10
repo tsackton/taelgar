@@ -27,7 +27,7 @@ Sources used: [[Mawar Adventures Episode 02]], [[Mawar Adventures Episode 04]], 
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Jaeson","language":"unknown","pronunciation":"JAY-sohn","notes":"Proposed using the Mawaran Arabic analogue in [[Languages]] as cultural guidance: j is the English j sound /dzh/, ae is adapted as ay, s stays voiceless, and o is kept as a full rounded oh vowel. The unusual ae spelling, vowel adaptation, and initial stress are tentative; the name's actual source language is not recorded.","status":"proposed"}
+- {name: "Jaeson",language: "unknown",pronunciation: "JAY-sohn",notes: "Proposed using the Mawaran Arabic analogue in [[Languages]] as cultural guidance: j is the English j sound /dzh/, ae is adapted as ay, s stays voiceless, and o is kept as a full rounded oh vowel. The unusual ae spelling, vowel adaptation, and initial stress are tentative; the name's actual source language is not recorded.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

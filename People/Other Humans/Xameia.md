@@ -40,8 +40,8 @@ See also:
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Xameia the Forsworn","language":"unknown","pronunciation":"zah-MAY-ah thuh FOR-sworn","status":"proposed","notes":"Cautious spelling-based proposal: initial x as z, mei as may, final a as ah, and the English epithet read normally; no established name-language or pronunciation source was found."}
-- {"name":"Xameia","role":"short form","language":"unknown","pronunciation":"zah-MAY-ah","status":"proposed","notes":"Cautious spelling-based reading matching the proposed full form; initial x as z, mei as may, and final a as ah."}
+- {name: "Xameia the Forsworn",language: "unknown",pronunciation: "zah-MAY-ah thuh FOR-sworn",status: "proposed",notes: "Cautious spelling-based proposal: initial x as z, mei as may, final a as ah, and the English epithet read normally; no established name-language or pronunciation source was found."}
+- {name: "Xameia",role: "short form",language: "unknown",pronunciation: "zah-MAY-ah",status: "proposed",notes: "Cautious spelling-based reading matching the proposed full form; initial x as z, mei as may, and final a as ah."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -18,7 +18,7 @@ POV: modern
 A tall, snow-covered peak with a commanding view of the surrounding land, west of Ursk. 
 
 %%^Metadata:names:v1%%
-- {"name": "Drachen Peak", "language": "unknown", "pronunciation": "DRAH-ken PEEK", "status": "proposed", "notes": "Cautious spelling-based proposal: initial stress, ah in Drachen, hard k for ch, and ordinary English Peak. No name-language assignment, adopted spelling rule, or accepted pronunciation was found in the consulted subject and Shadowkeep sources; exact vowel, consonant, and stress choices require human confirmation."}
+- {name: "Drachen Peak", language: "unknown", pronunciation: "DRAH-ken PEEK", status: "proposed", notes: "Cautious spelling-based proposal: initial stress, ah in Drachen, hard k for ch, and ordinary English Peak. No name-language assignment, adopted spelling rule, or accepted pronunciation was found in the consulted subject and Shadowkeep sources; exact vowel, consonant, and stress choices require human confirmation."}
 %%^End%%
 
 %%^povNotes:v1%%

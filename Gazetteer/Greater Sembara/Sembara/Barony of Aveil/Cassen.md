@@ -20,7 +20,7 @@ A small village on the [[Great South Road]] between [[Dallet]] and [[Champimont]
 The zombies apparently wandered north towards [[Cleenseau Wood]], and the village is terrified to leave their houses.
 
 %%^Metadata:names:v1%%
-- {"name": "Cassen", "language": "unknown", "pronunciation": "KASS-en", "status": "proposed", "notes": "[[Languages]] gives Sembaran French and English analogues. The preferred English adaptation uses hard c, short a, ss as s, and initial stress; a French-influenced alternative would be kah-SAHN with a nasal final vowel. No accepted village pronunciation or uniquely established name language was found, so this choice remains proposed."}
+- {name: "Cassen", language: "unknown", pronunciation: "KASS-en", status: "proposed", notes: "[[Languages]] gives Sembaran French and English analogues. The preferred English adaptation uses hard c, short a, ss as s, and initial stress; a French-influenced alternative would be kah-SAHN with a nasal final vowel. No accepted village pronunciation or uniquely established name language was found, so this choice remains proposed."}
 %%^End%%
 
 %%^Metadata:map:v2%%

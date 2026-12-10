@@ -21,7 +21,7 @@ One such stone, 60 feet high and marking friendship between elves and humans, is
 %% likely many more but only the two above have been introduced in play %%
 
 %%^Metadata:names:v1%%
-- {"name": "Elven Treaty Stones", "language": "unknown"}
+- {name: "Elven Treaty Stones", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

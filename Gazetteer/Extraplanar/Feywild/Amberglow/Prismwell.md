@@ -22,7 +22,7 @@ A mysterious well hidden in Amberglow, thought to be the source, or related to, 
 %%SECRET[v2:4b2232e571c5f0f2932e26ff93be3a26]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Prismwell", "language": "Common", "status": "inferred", "notes": "Transparent English place name; no pronunciation is needed."}
+- {name: "Prismwell", language: "Common", status: "inferred", notes: "Transparent English place name; no pronunciation is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

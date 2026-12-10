@@ -30,7 +30,7 @@ After traveling to help some centaurs deal with a curse with [[Adrik]], [[Samso]
 %%SECRET[v2:4a7de520e8a49b5aaf42ce08c8b4027f]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Scordith","language":"unknown","pronunciation":"SKOR-dith","notes":"Cautious spelling-based proposal because no name-specific pronunciation or source language is established: initial sc as sk, or as in horn, short i, final unvoiced th as in thin, and first-syllable stress.","status":"proposed"}
+- {name: "Scordith",language: "unknown",pronunciation: "SKOR-dith",notes: "Cautious spelling-based proposal because no name-specific pronunciation or source language is established: initial sc as sk, or as in horn, short i, final unvoiced th as in thin, and first-syllable stress.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

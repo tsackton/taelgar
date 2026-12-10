@@ -136,7 +136,7 @@ _See also: {links to lists, e.g. Places in Region}_
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Western Green Sea", "language": "Common", "status": "inferred"}
+- {name: "Western Green Sea", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

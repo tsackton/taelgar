@@ -42,7 +42,7 @@ If a target leaves your line of sight, or travels more than 30’ from you, they
 **Suggestion**. Once per day, while reading a target’s thoughts, you can implant a suggestion in the target’s mind. This is an action, but this does not require words and does not require verbal communication, and has no material component (it works even if you are unable to share a language with the target, or don’t want to speak out loud). The target gets a **DC 15** Wisdom saving throw. On a success, they are aware of the suggestion and your detect thoughts ends, and they are immune for the next 24 hours. On a failure, the detect thoughts ends and the suggestion grows in their mind, as per the _Suggestion_ spell. The target follows the suggestion to the best of their ability for 8 hours.
 
 %%^Metadata:names:v1%%
-- {"name": "Circlet of Telepathy", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Circlet of Telepathy", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

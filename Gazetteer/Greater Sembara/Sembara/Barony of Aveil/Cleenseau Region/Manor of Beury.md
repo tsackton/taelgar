@@ -26,7 +26,7 @@ Beury has the best soils outside of Cleenseau itself, and grows substantial whea
 There are a number of cottage industries here, most notably basketmaking, candle making, and leatherworking. The weekly market attracts buyers for honey, candles, snails, mushrooms, baskets, and cloaks and similar heavy-duty fiber goods. The locals buy ceramics, glass, iron and other metals, reeds and rushes, some fruits and nuts, charcoal and some lumber, pork, and fish. The leatherworkers in Beury attract outside clients, as do the caravan guards.
 
 %%^Metadata:names:v1%%
-- {"name":"Manor of Beury","language":"unknown","pronunciation":"MAN-er uv BUH-ree","status":"proposed","notes":"Combines the documented BUH-ree in [[Beury]] with the ordinary Common words Manor of; the complete compound pronunciation is proposed."}
+- {name: "Manor of Beury",language: "unknown",pronunciation: "MAN-er uv BUH-ree",status: "proposed",notes: "Combines the documented BUH-ree in [[Beury]] with the ordinary Common words Manor of; the complete compound pronunciation is proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

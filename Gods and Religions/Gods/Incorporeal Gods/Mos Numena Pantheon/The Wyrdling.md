@@ -58,7 +58,7 @@ This is a safe place to rest - shadow hunters cannot get here.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "The Wyrdling", "language": "unknown", "pronunciation": "thuh WURD-ling", "status": "proposed", "notes": "Cautious spelling-based proposal: read wyrd like word, with stress on WURD, then ling as in sibling. No explicit pronunciation or established source language was found for this title; this is a proposal rather than an adopted language rule."}
+- {name: "The Wyrdling", language: "unknown", pronunciation: "thuh WURD-ling", status: "proposed", notes: "Cautious spelling-based proposal: read wyrd like word, with stress on WURD, then ling as in sibling. No explicit pronunciation or established source language was found for this title; this is a proposal rather than an adopted language rule."}
 %%^End%%
 
 %%^povNotes:v1%%

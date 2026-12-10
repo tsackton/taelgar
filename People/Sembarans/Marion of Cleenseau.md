@@ -29,7 +29,7 @@ She was badly wounded during the events of the [[Cleenseau Spider Attacks]] and 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Marion", "language": "Sembaran", "status": "inferred"}
+- {name: "Marion", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

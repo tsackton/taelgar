@@ -26,7 +26,7 @@ POV: modern
 Son of [[Bhishma]], second Samraat of [[Dunmar]].
 
 %%^Metadata:names:v1%%
-- {"name": "Aatmaji Kotana", "language": "Dunmari", "pronunciation": "AAT-mah-jee koh-TAA-naa", "status": "proposed", "notes": "AAT-mah-jee is documented in [[Aatmaji Dynasty]]. For Kotana, prefer the Hindi side of the Hindi-or-Persian Dunmari analogue in [[Languages]]: k as in kite, a pure o, a dental t, open aa vowels, and practical emphasis on TAA. A Persian-influenced final emphasis koh-taa-NAA is an alternative. The compound remains a proposal because Kotana has no accepted pronunciation."}
+- {name: "Aatmaji Kotana", language: "Dunmari", pronunciation: "AAT-mah-jee koh-TAA-naa", status: "proposed", notes: "AAT-mah-jee is documented in [[Aatmaji Dynasty]]. For Kotana, prefer the Hindi side of the Hindi-or-Persian Dunmari analogue in [[Languages]]: k as in kite, a pure o, a dental t, open aa vowels, and practical emphasis on TAA. A Persian-influenced final emphasis koh-taa-NAA is an alternative. The compound remains a proposal because Kotana has no accepted pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

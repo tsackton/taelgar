@@ -20,7 +20,7 @@ These eyes were taken from the statue of Hralgar in [[Stormcaller Tower]], by [[
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Hralgar's Eyes", "language": "unknown", "pronunciation": "HRAL-garz eyez", "notes": "The Hralgar component is recorded as HRAL-gar in [[Hralgar]] and [[Hralgar's Eyes Vision]], with language Giant. The complete possessive reading adds z and ordinary English eyes; the complete descriptive name has no established source language.", "status": "proposed"}
+- {name: "Hralgar's Eyes", language: "unknown", pronunciation: "HRAL-garz eyez", notes: "The Hralgar component is recorded as HRAL-gar in [[Hralgar]] and [[Hralgar's Eyes Vision]], with language Giant. The complete possessive reading adds z and ordinary English eyes; the complete descriptive name has no established source language.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ POV: 1719
 A ruffian and ne'er do well, he was a key figure in the [[Attempted Poisoning of Cleenseau]].
 
 %%^Metadata:names:v1%%
-- {"name": "François the Bandit", "language": "Sembaran", "status": "proposed", "pronunciation": "frahn-SWAH thuh BAN-dit", "notes": "Proposed from the southern French analogue for Sembaran in [[Languages]]: François has a nasal first vowel, ç as s, oi as wah, and silent final s. The descriptive title is read as ordinary English. Exact in-world pronunciation remains unrecorded."}
+- {name: "François the Bandit", language: "Sembaran", status: "proposed", pronunciation: "frahn-SWAH thuh BAN-dit", notes: "Proposed from the southern French analogue for Sembaran in [[Languages]]: François has a nasal first vowel, ç as s, oi as wah, and silent final s. The descriptive title is read as ordinary English. Exact in-world pronunciation remains unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

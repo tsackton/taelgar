@@ -30,7 +30,7 @@ heading: false
 ```
 
 %%^Metadata:names:v1%%
-- {"name": "Brawnanvil Clan", "language": "Common"}
+- {name: "Brawnanvil Clan", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

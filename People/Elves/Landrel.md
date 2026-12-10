@@ -31,7 +31,7 @@ Important part of Blue's backstory for vibes reasons and Blue's player is invest
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Landrel", "language": "unknown", "pronunciation": "LAHND-rehl", "notes": "Proposed from the Tolkien Elvish naming analogue in Languages, applied cautiously to this elven name: a as ah, e as eh, ordinary l/n/d/r consonants, and first-syllable stress in a two-syllable form. The name’s source language is not established.", "status": "proposed"}
+- {name: "Landrel", language: "unknown", pronunciation: "LAHND-rehl", notes: "Proposed from the Tolkien Elvish naming analogue in Languages, applied cautiously to this elven name: a as ah, e as eh, ordinary l/n/d/r consonants, and first-syllable stress in a two-syllable form. The name’s source language is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

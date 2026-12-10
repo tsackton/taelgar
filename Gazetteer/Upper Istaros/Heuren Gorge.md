@@ -19,7 +19,7 @@ POV: modern
 A remarkable gorge where the [[South Dunmar Road]] crosses the [[Douren]] River.
 
 %%^Metadata:names:v1%%
-- {"name": "Heuren Gorge", "role": "primary", "language": "unknown", "pronunciation": "HYOOR-en gorj", "status": "proposed", "notes": "Cautious spelling-based proposal: Heur read as hyoor, unstressed en, and ordinary English gorge. No reviewed source establishes the name’s language, an accepted pronunciation, or a name-specific pronunciation rule."}
+- {name: "Heuren Gorge", role: "primary", language: "unknown", pronunciation: "HYOOR-en gorj", status: "proposed", notes: "Cautious spelling-based proposal: Heur read as hyoor, unstressed en, and ordinary English gorge. No reviewed source establishes the name’s language, an accepted pronunciation, or a name-specific pronunciation rule."}
 %%^End%%
 
 %%^povNotes:v1%%

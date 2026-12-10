@@ -22,8 +22,8 @@ POV: modern
 Ysabel of Drankor was an ally of [[Helea]], and became Emperor after Helea was assassinated by the [[Omnis Pura]]. She led the losing side of the [[Drankorian Civil War]], leading her to be remembered in later histories as “the Pretender.”
 
 %%^Metadata:names:v1%%
-- {"name": "Ysabel of Drankor", "language": "unknown", "pronunciation": "ee-SAH-bel of DRAN-kor", "notes": "Proposed using the Hellenic and Romance context for Drankorian in [[Languages]]: y is adapted as ee, s remains unvoiced, and the penultimate syllable is stressed. The DRAN-kor component follows the documented title pronunciation in [[Chronicles of Drankor]]. A Classical Greek-style rounded y remains possible; the complete name has no accepted pronunciation.", "status": "proposed"}
-- {"name": "the Pretender", "role": "epithet", "language": "Common", "notes": "The displayed later-historical epithet is recorded in the article and [[History of the Drankorian Empire]].", "status": "documented"}
+- {name: "Ysabel of Drankor", language: "unknown", pronunciation: "ee-SAH-bel of DRAN-kor", notes: "Proposed using the Hellenic and Romance context for Drankorian in [[Languages]]: y is adapted as ee, s remains unvoiced, and the penultimate syllable is stressed. The DRAN-kor component follows the documented title pronunciation in [[Chronicles of Drankor]]. A Classical Greek-style rounded y remains possible; the complete name has no accepted pronunciation.", status: "proposed"}
+- {name: "the Pretender", role: "epithet", language: "Common", notes: "The displayed later-historical epithet is recorded in the article and [[History of the Drankorian Empire]].", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

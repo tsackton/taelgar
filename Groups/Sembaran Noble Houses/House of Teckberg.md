@@ -33,7 +33,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "House of Teckberg", "language": "unknown", "pronunciation": "HOWSS uv TEK-berg", "status": "proposed", "notes": "Proposal favoring the English strand of the Sembaran analogue in [[Languages]] for the title and Teckberg: short e, ck as k, hard g and initial stress, with the ordinary English House of. A French-influenced tek-BEHR is another possible adaptation. Neither name language nor exact pronunciation is documented in [[Gyles of Teckberg]]."}
+- {name: "House of Teckberg", language: "unknown", pronunciation: "HOWSS uv TEK-berg", status: "proposed", notes: "Proposal favoring the English strand of the Sembaran analogue in [[Languages]] for the title and Teckberg: short e, ck as k, hard g and initial stress, with the ordinary English House of. A French-influenced tek-BEHR is another possible adaptation. Neither name language nor exact pronunciation is documented in [[Gyles of Teckberg]]."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ Although no specific canonical details have been invented, the general idea is t
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Treaty of Wisford", "language": "unknown"}
+- {name: "Treaty of Wisford", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

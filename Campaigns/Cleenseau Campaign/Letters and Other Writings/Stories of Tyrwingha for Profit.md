@@ -55,5 +55,5 @@ The marginalia discusses this as a morality play, how this story shows that even
 %% This is somewhat true - the details of the punishment are false and Umbraeth was never forced to make amends to the people he tricked, but the core idea that tricking people into the feywild is what got him exiled is true %%
 
 %%^Metadata:names:v1%%
-- {"name": "Stories of Tyrwingha (For Profit)", "language": "Common", "status": "documented", "notes": "Displayed work title; this does not identify the language of the book’s text."}
+- {name: "Stories of Tyrwingha (For Profit)", language: "Common", status: "documented", notes: "Displayed work title; this does not identify the language of the book’s text."}
 %%^End%%

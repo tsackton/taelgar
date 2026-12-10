@@ -28,7 +28,7 @@ It is possible to step through the mists of the waterfall and walk between plane
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Lastlight Falls", "language": "unknown"}
+- {name: "Lastlight Falls", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

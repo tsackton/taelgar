@@ -20,7 +20,7 @@ Historically, there was a fey portal to the realm of [[Duskmire]] about eight mi
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Cleenseau Wood", "language": "unknown", "pronunciation": "Klen-sew WOOD", "status": "proposed", "notes": "Complete-form proposal combines the accepted Klen-sew pronunciation in [[Cleenseau]] with ordinary English wood; the language of the complete form is not established."}
+- {name: "Cleenseau Wood", language: "unknown", pronunciation: "Klen-sew WOOD", status: "proposed", notes: "Complete-form proposal combines the accepted Klen-sew pronunciation in [[Cleenseau]] with ordinary English wood; the language of the complete form is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

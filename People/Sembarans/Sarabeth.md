@@ -27,7 +27,7 @@ POV: 1720
 A senior guardswoman under [[Ysabel]] and veteran of the [[Army of the West]]. She was wounded twice during the [[Undead Attacks in Sembara]].
 
 %%^Metadata:names:v1%%
-- {"name": "Sarabeth", "language": "Sembaran"}
+- {name: "Sarabeth", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

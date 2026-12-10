@@ -22,7 +22,7 @@ The actual ultimate motive here was Malach the lich, trying to disrupt the borde
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Attempted Poisoning of Cleenseau", "language": "unknown", "pronunciation": "uh-TEMP-tid POY-zuh-ning uv KLEN-sew", "status": "proposed", "notes": "The Cleenseau component uses the accepted `Klen-sew` in [[Cleenseau]]; the remaining words use ordinary English. The full event-title rendering is newly composed and remains proposed."}
+- {name: "Attempted Poisoning of Cleenseau", language: "unknown", pronunciation: "uh-TEMP-tid POY-zuh-ning uv KLEN-sew", status: "proposed", notes: "The Cleenseau component uses the accepted `Klen-sew` in [[Cleenseau]]; the remaining words use ordinary English. The full event-title rendering is newly composed and remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

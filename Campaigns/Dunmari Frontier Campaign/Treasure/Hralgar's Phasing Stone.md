@@ -24,7 +24,7 @@ A [[Phasing Stones|Phasing Stone]], once possessed by the giant [[Hralgar]], and
 This particular phasing stone encapsulates the power of the [[Dreamworld]]. Now, connected to the skyship [[Vindristjarna]], it powers the magical effects that allow the ship to fly, by allowing one to dream of impossible things.
 
 %%^Metadata:names:v1%%
-- {"name": "Hralgar's Phasing Stone", "language": "Common", "status": "documented"}
+- {name: "Hralgar's Phasing Stone", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

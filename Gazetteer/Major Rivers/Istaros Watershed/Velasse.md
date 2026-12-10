@@ -22,8 +22,8 @@ Flowing south from [[Orenlas]], this is known as the "river of the elves" and fe
 It is said to mean "veiled river" in Elvish and legend says that no mortal can cross it. The Isinguese called it the Velonere and said its dark waters brought forgetfulness, although these stories have mostly been lost since the Great War.
 
 %%^Metadata:names:v1%%
-- {"name": "Velassë", "language": "Elvish", "pronunciation": "veh-LAH-sseh", "status": "documented", "notes": "The article reports the Elvish meaning veiled river and preserves its legendary attribution.", "meaning": "veiled river"}
-- {"name": "Velonere", "language": "Isinguese", "pronunciation": "vuh-loh-NEHR", "status": "documented", "role": "historical"}
+- {name: "Velassë", language: "Elvish", pronunciation: "veh-LAH-sseh", status: "documented", notes: "The article reports the Elvish meaning veiled river and preserves its legendary attribution.", meaning: "veiled river"}
+- {name: "Velonere", language: "Isinguese", pronunciation: "vuh-loh-NEHR", status: "documented", role: "historical"}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -36,9 +36,9 @@ The new name changed both lord and estate. Lord Revel Beginning became Lord Endl
 When the prisoner of the 27th House finally released its captive souls and returned home, the revel at last reached its conclusion. The lanterns went dark, the grounds fell silent, and the guests departed. No longer Lord Endless Ending, the fae became the Lord of the Ended Revel. Alone in the upper room of the dark manor, they looked toward the sunset and remembered the child they had befriended before the party began.
 
 %%^Metadata:names:v1%%
-- {"name": "Lord of the Ended Revel", "role": "primary", "language": "Common", "status": "documented", "notes": "Current title taken when the revel ended after the prisoner released its souls; see Lost in the Feywild - Episode 07."}
-- {"name": "Lord Endless Ending", "role": "historical", "language": "Common", "status": "documented", "notes": "Name imposed by Thalestria’s poetry-and-naming contest, changing the revel from beginning to endlessly ending; see The Story of a Fey Bargain Struck and Thalestria."}
-- {"name": "Lord Revel Beginning", "role": "historical", "language": "Common", "status": "documented", "notes": "Name before the mortal delegation’s naming contest."}
+- {name: "Lord of the Ended Revel", role: "primary", language: "Common", status: "documented", notes: "Current title taken when the revel ended after the prisoner released its souls; see Lost in the Feywild - Episode 07."}
+- {name: "Lord Endless Ending", role: "historical", language: "Common", status: "documented", notes: "Name imposed by Thalestria’s poetry-and-naming contest, changing the revel from beginning to endlessly ending; see The Story of a Fey Bargain Struck and Thalestria."}
+- {name: "Lord Revel Beginning", role: "historical", language: "Common", status: "documented", notes: "Name before the mortal delegation’s naming contest."}
 %%^End%%
 
 %%^povNotes:v1%%

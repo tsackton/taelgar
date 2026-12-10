@@ -23,7 +23,7 @@ A major river that was historically a border between the [[Sembara|Sembaran]] an
  The height of navigation on the Volta is considerably upstream of Tollen, although there are few good anchorages upriver, and the [[Tollen Bridge]] blocks passage of the biggest ships.
 
 %%^Metadata:names:v1%%
-- {"name": "Volta", "language": "Tollish", "pronunciation": "VOHL-tah", "status": "documented"}
+- {name: "Volta", language: "Tollish", pronunciation: "VOHL-tah", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

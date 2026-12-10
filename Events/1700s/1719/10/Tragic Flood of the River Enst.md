@@ -17,7 +17,7 @@ After a morning of heavy rain, the [[Enst]] unexpectedly flooded its banks in se
 %% Note: This event was important in the backstory of the [[Heroes of Cleenseau]] as it put them in a leadership position. Despite looking, there is in fact no evidence of foul play. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Tragic Flood of the River Enst", "language": "unknown"}
+- {name: "Tragic Flood of the River Enst", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

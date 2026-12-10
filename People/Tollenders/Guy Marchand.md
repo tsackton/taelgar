@@ -43,7 +43,7 @@ Guy, an aging man in his mid-60s, looks young for his age; he has lived a comfor
 %%SECRET[v2:c7c35c7070729fd2438dd110acbb1067]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Guy Marchand", "language": "unknown", "pronunciation": "gee mar-SHAHN", "status": "proposed", "notes": "Proposal informed by the northern Isinguese French analogue in [[Languages]] and this name's French spelling: hard g, ee for Guy, ch as sh, final d silent, and a nasal final an (SHAHN is an approximate reading aid), with light final-phrase stress. The name's exact language and in-world reading are not independently established."}
+- {name: "Guy Marchand", language: "unknown", pronunciation: "gee mar-SHAHN", status: "proposed", notes: "Proposal informed by the northern Isinguese French analogue in [[Languages]] and this name's French spelling: hard g, ee for Guy, ch as sh, final d silent, and a nasal final an (SHAHN is an approximate reading aid), with light final-phrase stress. The name's exact language and in-world reading are not independently established."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ The mad alchemist [[Grimstone]], working in [[Western Cymea]], believed the Prim
 %% no idea if this is real or not %%
 
 %%^Metadata:names:v1%%
-- {"name": "Prime Arcana", "language": "unknown"}
+- {name: "Prime Arcana", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

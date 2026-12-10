@@ -32,7 +32,7 @@ Ismara is a wanderer and a scholar of humanity, an archivist of the [[Material P
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ismara", "language": "Sylvan", "pronunciation": "is-MAH-rah", "status": "documented", "notes": "A tentative reading informed by the Classical Greek naming tendency in [[Languages]]: i as ee, both a vowels as ah, unvoiced s, and an audible r; middle-syllable stress is provisional. Sylvan has no fixed analogue, and the name language is unrecorded."}
+- {name: "Ismara", language: "Sylvan", pronunciation: "is-MAH-rah", status: "documented", notes: "A tentative reading informed by the Classical Greek naming tendency in [[Languages]]: i as ee, both a vowels as ah, unvoiced s, and an audible r; middle-syllable stress is provisional. Sylvan has no fixed analogue, and the name language is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -27,7 +27,7 @@ The realm’s fortunes turned after the [[Drankorian Civil War]] and the rise of
 In the centuries since, Rostaurë has been remembered chiefly through the testimony of survivors such as [[Arheste]] and through scattered elven and Drankorian chronicles. Those who survived mostly fled upriver to [[Orenlas]], carrying the memory of the Forest of Rains with them.
 
 %%^Metadata:names:v1%%
-- {"name": "Rostaurë", "language": "Elvish", "pronunciation": "ROS-tow-reh", "meaning": "Forest of Rains", "status": "documented", "notes": "The accepted pronunciation is already in frontmatter; [[Arheste#Arheste's Story]] explicitly supplies the Elvish translation."}
+- {name: "Rostaurë", language: "Elvish", pronunciation: "ROS-tow-reh", meaning: "Forest of Rains", status: "documented", notes: "The accepted pronunciation is already in frontmatter; [[Arheste#Arheste's Story]] explicitly supplies the Elvish translation."}
 %%^End%%
 
 %%^povNotes:v1%%

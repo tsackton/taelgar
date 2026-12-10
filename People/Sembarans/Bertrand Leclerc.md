@@ -28,7 +28,7 @@ POV: 1720
 A sergeant of the Swordsguard of the Ninth Company of the [[Army of the South]], he is a second cousin of [[Claude Leclerc]], of the [[Army of the West]]. He is young and ambitious and is eager to prove himself.
 
 %%^Metadata:names:v1%%
-- {"name": "Bertrand Leclerc", "language": "Sembaran", "status": "documented"}
+- {name: "Bertrand Leclerc", language: "Sembaran", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

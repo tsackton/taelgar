@@ -40,7 +40,7 @@ Session notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Shu'anra", "language": "unknown", "pronunciation": "shoo-ahn-RAH", "status": "proposed", "notes": "Proposed from the Deno'qai cultural context and the Hebrew side of the Hebrew-or-Arabic analogue in [[Languages]]: sh as in ship, u as oo, a as ah, an audible r, and tentative final stress; the apostrophe separates the initial vowels. An Arabic-informed shoo-AHN-rah stress pattern is also possible. The name's source language, vowel length, and exact phonology are unrecorded."}
+- {name: "Shu'anra", language: "unknown", pronunciation: "shoo-ahn-RAH", status: "proposed", notes: "Proposed from the Deno'qai cultural context and the Hebrew side of the Hebrew-or-Arabic analogue in [[Languages]]: sh as in ship, u as oo, a as ah, an audible r, and tentative final stress; the apostrophe separates the initial vowels. An Arabic-informed shoo-AHN-rah stress pattern is also possible. The name's source language, vowel length, and exact phonology are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

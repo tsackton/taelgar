@@ -20,7 +20,7 @@ Fenslane is one of the newer wards of the city, on drained marshland on the sout
 %% basically nothing invented %%
 
 %%^Metadata:names:v1%%
-- {"name":"Fenslane","language":"unknown"}
+- {name: "Fenslane",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ POV: 1749
 Factor, treasurer, and agent for the [[Dunmar Fellowship]] in Tollen.
 
 %%^Metadata:names:v1%%
-- {"name":"Adam Gower","language":"unknown"}
+- {name: "Adam Gower",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

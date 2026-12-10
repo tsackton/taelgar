@@ -34,7 +34,7 @@ Important canonical details:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "First Hobgoblin War (Sembara)", "language": "unknown", "pronunciation": "FURST HOB-gob-lin WAR (sem-BAH-ruh)", "status": "proposed", "notes": "The descriptive title is read in ordinary English. The Sembara component is proposed from the English side of the Sembaran English/French analogues in [[Languages]]: initial sem, voiced b, open ah, a reduced final a, and middle-syllable stress. A French-influenced sem-bah-RAH is an alternative; no accepted reading of the place name was found. The title language remains unestablished."}
+- {name: "First Hobgoblin War (Sembara)", language: "unknown", pronunciation: "FURST HOB-gob-lin WAR (sem-BAH-ruh)", status: "proposed", notes: "The descriptive title is read in ordinary English. The Sembara component is proposed from the English side of the Sembaran English/French analogues in [[Languages]]: initial sem, voiced b, open ah, a reduced final a, and middle-syllable stress. A French-influenced sem-bah-RAH is an alternative; no accepted reading of the place name was found. The title language remains unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%

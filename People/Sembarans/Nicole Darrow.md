@@ -21,7 +21,7 @@ POV: 1719
 The youngest daughter of [[Hugh Darrow]], and his favorite. She was killed during the [[Cleenseau Spider Attacks]], but [[Hugh Darrow]] is thankful to the [[Heroes of Cleenseau]] for recovering her body.
 
 %%^Metadata:names:v1%%
-- {"name": "Nicole Darrow", "language": "Sembaran"}
+- {name: "Nicole Darrow", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

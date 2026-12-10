@@ -19,7 +19,7 @@ into a single page for reference
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Betrayer Moon Plot", "language": "unknown"}
+- {name: "Betrayer Moon Plot", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

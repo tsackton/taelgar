@@ -28,7 +28,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Wildhearts", "language": "Common", "status": "inferred", "notes": "The transparent English display form follows the Common-name convention in [[Languages]]."}
+- {name: "Wildhearts", language: "Common", status: "inferred", notes: "The transparent English display form follows the Common-name convention in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -32,7 +32,7 @@ A hobgoblin who has been trapped in the [[Mirror of Soul Trapping]] for centurie
 %% Granddaughter of [[Avatus]]'s hobgoblin court wizard, who created the [[Mirror of Soul Trapping]]; she unofficially continued ruling a remnant of Avatus' empire for some time before being trapped by Cha'mutte %%
 
 %%^Metadata:names:v1%%
-- {"name":"Revaka","language":"unknown","pronunciation":"REH-vaw-kaw","notes":"Provisional analogue-informed option using the Hungarian model supplied specifically for Katonylev in [[Languages]]: first-syllable stress, short e as eh, and unaccented a approximated by aw. The language of Revaka is not established, and the same source explicitly allows other hobgoblin languages to have different mappings; this proposal does not assign her name to Katonylev.","status":"proposed"}
+- {name: "Revaka",language: "unknown",pronunciation: "REH-vaw-kaw",notes: "Provisional analogue-informed option using the Hungarian model supplied specifically for Katonylev in [[Languages]]: first-syllable stress, short e as eh, and unaccented a approximated by aw. The language of Revaka is not established, and the same source explicitly allows other hobgoblin languages to have different mappings; this proposal does not assign her name to Katonylev.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

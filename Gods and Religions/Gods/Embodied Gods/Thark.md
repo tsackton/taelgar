@@ -43,7 +43,7 @@ Nonetheless, rumors persist of orcs who live free of Thark's chains, beyond his 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Thark", "language": "Orcish", "pronunciation": "THARK", "status": "documented", "notes": "Explicit naming discussion in [[2021-02-25 to 2021-02-27 - Thark and Orc Religion]].."}
+- {name: "Thark", language: "Orcish", pronunciation: "THARK", status: "documented", notes: "Explicit naming discussion in [[2021-02-25 to 2021-02-27 - Thark and Orc Religion]].."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ cf  [[Hobgoblin Movements After Cha'Mutte]], [[History of Greater Sembara]]
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Bloodlust Wars", "language": "unknown"}
+- {name: "Bloodlust Wars", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

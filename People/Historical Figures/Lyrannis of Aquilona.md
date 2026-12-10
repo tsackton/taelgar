@@ -20,7 +20,7 @@ Lyrannis of [[Aquilona]] was an influential cosmological philosopher and natural
 Her work is frequently cited in debates over the number and nature of the [[Energy Realms]], and remains one of the premier sources of information on elementals.
 
 %%^Metadata:names:v1%%
-- {"name": "Lyrannis of Aquilona", "language": "unknown", "pronunciation": "lü-RAHN-nis ov ah-KWEE-loh-nah", "notes": "Proposed using the Classical Latin and occasional Greek-loan analogue for Drankorian in [[Languages]]: y is rounded ee (ü), the doubled n closes the stressed ran syllable, and qu is kw. Aquilona uses antepenultimate stress assuming a short penultimate o; a long o would instead give ah-kwee-LOH-nah. No name-specific language or vowel quantities are recorded.", "status": "proposed"}
+- {name: "Lyrannis of Aquilona", language: "unknown", pronunciation: "lü-RAHN-nis ov ah-KWEE-loh-nah", notes: "Proposed using the Classical Latin and occasional Greek-loan analogue for Drankorian in [[Languages]]: y is rounded ee (ü), the doubled n closes the stressed ran syllable, and qu is kw. Aquilona uses antepenultimate stress assuming a short penultimate o; a long o would instead give ah-kwee-LOH-nah. No name-specific language or vowel quantities are recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

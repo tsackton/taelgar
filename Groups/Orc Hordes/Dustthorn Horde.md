@@ -21,7 +21,7 @@ After Agata was killed in DR 1748, the Dustthorn Horde largely disbanded. Some r
 %%SECRET[v2:035beb26072bfdf1d1784fc6ff4cfde5]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Dustthorn Horde", "language": "unknown"}
+- {name: "Dustthorn Horde", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

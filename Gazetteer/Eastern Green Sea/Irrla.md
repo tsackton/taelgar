@@ -45,7 +45,7 @@ Five days later, the Spice Queen limped into port at the kenku town of Wahacha, 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Irrla", "language": "unknown", "pronunciation": "EAR-la", "status": "documented", "notes": "Name used by the island's human inhabitants."}
+- {name: "Irrla", language: "unknown", pronunciation: "EAR-la", status: "documented", notes: "Name used by the island's human inhabitants."}
 %%^End%%
 
 %%^povNotes:v1%%

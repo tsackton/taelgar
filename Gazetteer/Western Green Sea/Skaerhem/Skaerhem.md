@@ -29,7 +29,7 @@ Perhaps steal an idea from Neolithic Malta as per *The Great Sea*, and have some
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Skaerhem", "language": "unknown", "pronunciation": "SKAIR-hem", "notes": "Proposed using the Norwegian option in the Skaegish Finnish-or-Norwegian analogue in [[Languages]], with its Swedish influence retained as an alternative: initial stress, hard sk, ae adapted as an open front vowel approximated by air, and short eh in hem. Finnish could separate a and e, while Swedish could soften the initial cluster; exact in-world phonology and name language are not established.", "status": "proposed"}
+- {name: "Skaerhem", language: "unknown", pronunciation: "SKAIR-hem", notes: "Proposed using the Norwegian option in the Skaegish Finnish-or-Norwegian analogue in [[Languages]], with its Swedish influence retained as an alternative: initial stress, hard sk, ae adapted as an open front vowel approximated by air, and short eh in hem. Finnish could separate a and e, while Swedish could soften the initial cluster; exact in-world phonology and name language are not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

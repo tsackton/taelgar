@@ -19,7 +19,7 @@ The Ruler Thuhr is one of the seven traditional [[Dwarves|dwarven]] *thuhr*: ins
 
 
 %%^Metadata:names:v1%%
-- {"name": "Ruler Thuhr", "language": "Dwarven", "pronunciation": "ROO-ler THUR", "status": "documented", "notes": "The English role word is paired with thuhr; the language of the complete displayed title is not established. Thuhr is pronounced THUR, one syllable, like “third” without the final d; see [[Dwarves#Thuhr]]."}
+- {name: "Ruler Thuhr", language: "Dwarven", pronunciation: "ROO-ler THUR", status: "documented", notes: "The English role word is paired with thuhr; the language of the complete displayed title is not established. Thuhr is pronounced THUR, one syllable, like “third” without the final d; see [[Dwarves#Thuhr]]."}
 %%^End%%
 
 %%^povNotes:v1%%

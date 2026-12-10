@@ -20,7 +20,7 @@ The Masance flows south, and is rocky and shallow.
 %% Pull in details from the Aurbez and other similar pages; lots of stuff made up for the Aussons mini series but it should all be scattered about in Obsidian %%
 
 %%^Metadata:names:v1%%
-- {"name": "Masance", "language": "unknown", "pronunciation": "mah-SAHNS", "status": "proposed", "notes": "Cautious spelling-based proposal: initial ma as mah, c before e as s, final e silent, and final-syllable stress. No reviewed source establishes the river name’s language or accepted pronunciation; the spelling admits other readings."}
+- {name: "Masance", language: "unknown", pronunciation: "mah-SAHNS", status: "proposed", notes: "Cautious spelling-based proposal: initial ma as mah, c before e as s, final e silent, and final-syllable stress. No reviewed source establishes the river name’s language or accepted pronunciation; the spelling admits other readings."}
 %%^End%%
 
 %%^Metadata:map:v2%%

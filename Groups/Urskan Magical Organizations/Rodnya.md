@@ -25,8 +25,8 @@ The eight rodnye are:
 %%SECRET[v2:21a9e2f62f03506b3ce1aba52a25a138]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Rodnye", "language": "Urskan", "pronunciation": "rahd-NIH-yeh", "status": "proposed", "notes": "Plural form recorded in this note. Russian-informed proposal from [[Languages]]: reduced unstressed o, d followed by n, stressed central y approximated by ih (not English eye), and final ye approximated by yeh. Stress and vowel adaptation are proposals, not adopted Urskan phonology."}
-- {"name": "Rodnya", "role": "singular", "language": "Urskan", "pronunciation": "rahd-NYAH", "status": "proposed", "notes": "Singular form recorded in this note. Russian-informed proposal from [[Languages]]: reduced initial o, d retained, ny as a softened n with a y glide, open final ah, and final stress; exact in-world phonology is unconfirmed."}
+- {name: "Rodnye", language: "Urskan", pronunciation: "rahd-NIH-yeh", status: "proposed", notes: "Plural form recorded in this note. Russian-informed proposal from [[Languages]]: reduced unstressed o, d followed by n, stressed central y approximated by ih (not English eye), and final ye approximated by yeh. Stress and vowel adaptation are proposals, not adopted Urskan phonology."}
+- {name: "Rodnya", role: "singular", language: "Urskan", pronunciation: "rahd-NYAH", status: "proposed", notes: "Singular form recorded in this note. Russian-informed proposal from [[Languages]]: reduced initial o, d retained, ny as a softened n with a y glide, open final ah, and final stress; exact in-world phonology is unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

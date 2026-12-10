@@ -22,7 +22,7 @@ have notes and also information elsewhere in Obsidian
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Drankorian Civil War", "language": "unknown", "pronunciation": "dran-KOR-ee-an SIH-vuhl WAR", "notes": "The base name follows documented DRAN-kor in [[Drankor]]. The proposed adjectival form retains those consonants and vowels, shifts emphasis to KOR, and reads the suffix as ee-an; the remaining title words are ordinary English. The adjective's stress and the complete title pronunciation remain unconfirmed.", "status": "proposed"}
+- {name: "Drankorian Civil War", language: "unknown", pronunciation: "dran-KOR-ee-an SIH-vuhl WAR", notes: "The base name follows documented DRAN-kor in [[Drankor]]. The proposed adjectival form retains those consonants and vowels, shifts emphasis to KOR, and reads the suffix as ee-an; the remaining title words are ordinary English. The adjective's stress and the complete title pronunciation remain unconfirmed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

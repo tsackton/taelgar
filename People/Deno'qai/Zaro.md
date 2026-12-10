@@ -30,7 +30,7 @@ Zaro was a loyal follower of [[Mezzar]], who he believed to be an elf seeking to
 %%SECRET[v2:40c42aa8dffbf2b90763994c7960db21]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Zaro", "language": "unknown", "pronunciation": "zah-ROH", "notes": "Proposed from the Hebrew side of the Deno'qai analogue in Languages: z remains voiced, a is ah, o is oh, and final stress is preferred; the Arabic alternative gives no name-specific stress rule, so this remains tentative.", "status": "proposed"}
+- {name: "Zaro", language: "unknown", pronunciation: "zah-ROH", notes: "Proposed from the Hebrew side of the Deno'qai analogue in Languages: z remains voiced, a is ah, o is oh, and final stress is preferred; the Arabic alternative gives no name-specific stress rule, so this remains tentative.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

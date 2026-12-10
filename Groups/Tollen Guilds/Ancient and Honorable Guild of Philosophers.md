@@ -43,8 +43,8 @@ The Ancient and Honorable Order of Philosophers maintains a guild hall in [[Skep
 %%SECRET[v2:d5a5706e0dd697c9e0bc41d31ed01633]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Ancient and Honorable Guild of Philosophers", "language": "unknown"}
-- {"name": "Philosopher's Guild", "role": "alias", "language": "unknown"}
+- {name: "Ancient and Honorable Guild of Philosophers", language: "unknown"}
+- {name: "Philosopher's Guild", role: "alias", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

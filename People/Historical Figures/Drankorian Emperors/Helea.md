@@ -19,7 +19,7 @@ POV: modern
 A Drankorian emperor, supposedly assassinated by the [[Omnis Pura]].
 
 %%^Metadata:names:v1%%
-- {"name": "Helea", "language": "unknown", "pronunciation": "HEH-leh-ah", "notes": "Proposed using the Classical Latin analogue for Drankorian in [[Languages]]: pronounced h, separate e-a vowels, and first-syllable stress assuming a short penultimate e. The name could instead reflect the documented Greek naming influence; its source language and exact pronunciation remain unestablished.", "status": "proposed"}
+- {name: "Helea", language: "unknown", pronunciation: "HEH-leh-ah", notes: "Proposed using the Classical Latin analogue for Drankorian in [[Languages]]: pronounced h, separate e-a vowels, and first-syllable stress assuming a short penultimate e. The name could instead reflect the documented Greek naming influence; its source language and exact pronunciation remain unestablished.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

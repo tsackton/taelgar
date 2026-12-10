@@ -28,7 +28,7 @@ Taken from [[Agata]]’s hut.
 Destroyed by [[Cintra]] during the [[Feast of Bhishma]] in [[Session 32 (DuFr)]].
 
 %%^Metadata:names:v1%%
-- {"name": "Soul Lantern", "language": "unknown"}
+- {name: "Soul Lantern", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

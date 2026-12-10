@@ -25,7 +25,7 @@ Old notes (not canon) describe this as a Dunmari victory against an incursion of
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Battle of Shrevandurg", "language": "Dunmari", "pronunciation": "BAT-ul uv SHREV-un-durg", "status": "documented", "notes": "Pronunciation follows the Hindi option for Dunmari in [[Languages]], retaining the documented SHREV component from [[Shrev]]. Accepted Shrevandurg reading: SHREV-un-durg, with a reduced middle vowel, short u as in put, a lightly tapped r, hard g, and first-syllable stress. Battle of uses ordinary English. The name's language is confirmed as Dunmari; its etymology remains unestablished."}
+- {name: "Battle of Shrevandurg", language: "Dunmari", pronunciation: "BAT-ul uv SHREV-un-durg", status: "documented", notes: "Pronunciation follows the Hindi option for Dunmari in [[Languages]], retaining the documented SHREV component from [[Shrev]]. Accepted Shrevandurg reading: SHREV-un-durg, with a reduced middle vowel, short u as in put, a lightly tapped r, hard g, and first-syllable stress. Battle of uses ordinary English. The name's language is confirmed as Dunmari; its etymology remains unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%

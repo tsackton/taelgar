@@ -18,7 +18,7 @@ POV: modern
 Aveline was a painter who lived and worked in [[Isingue]], known for her vibrant and imaginative use of color.
 
 %%^Metadata:names:v1%%
-- {"name": "Aveline of Isingue", "language": "unknown", "pronunciation": "av-uh-LEEN of ease-en-GAY", "notes": "Proposed from the French analogue for Isinguese in [[Languages]]: Aveline has an ah vowel, a light medial schwa, final-syllable prominence, and a silent final e. The full form retains the accepted ease-en-GAY pronunciation from [[Isingue]]. The Spanish analogue could instead favor ah-veh-LEE-neh; neither the name language nor exact in-world pronunciation is established.", "status": "proposed"}
+- {name: "Aveline of Isingue", language: "unknown", pronunciation: "av-uh-LEEN of ease-en-GAY", notes: "Proposed from the French analogue for Isinguese in [[Languages]]: Aveline has an ah vowel, a light medial schwa, final-syllable prominence, and a silent final e. The full form retains the accepted ease-en-GAY pronunciation from [[Isingue]]. The Spanish analogue could instead favor ah-veh-LEE-neh; neither the name language nor exact in-world pronunciation is established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -18,7 +18,7 @@ POV: modern
 Inkspell Lane is a street in [[Southbridge]] that forms the center of [[Tollen]]’s tattoo trade, lined with tattoo parlors and studios. Many of the most prosperous and skilled tattoo artists in the city, especially those who work with magical inks and [[Tollen Magical Tattoo|enchanted tattoos]], keep their shops along Inkspell Lane.
 
 %%^Metadata:names:v1%%
-- {"name":"Inkspell Lane","language":"unknown"}
+- {name: "Inkspell Lane",language: "unknown"}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -16,7 +16,7 @@ POV: modern
 A mysterious group from the early days of human history on [[Hkar]], who preached slavery and dominion, and were eventually defeated and their god [[Sarqon]] imprisoned.
 
 %%^Metadata:names:v1%%
-- {"name": "Chainshroud", "language": "unknown"}
+- {name: "Chainshroud", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

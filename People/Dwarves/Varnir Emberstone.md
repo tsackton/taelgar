@@ -21,7 +21,7 @@ POV: undated
 Varnir Emberstone was a dwarven loremaster and historian, who wrote one of the most famous scholarly studies of the history of the [[Sentinel Range|Labkhan]], the Sentinel Range in human tongues.
 
 %%^Metadata:names:v1%%
-- {"name": "Varnir Emberstone", "language": "Dwarvish", "pronunciation": "VAR-nir EM-ber-stohn", "notes": "Using the Tolkien Dwarvish analogue in Languages as broad guidance: sounded v and r, open a, short i and initial stress; the translated clan name uses ordinary English. Exact in-world phonology is unconfirmed.", "status": "documented"}
+- {name: "Varnir Emberstone", language: "Dwarvish", pronunciation: "VAR-nir EM-ber-stohn", notes: "Using the Tolkien Dwarvish analogue in Languages as broad guidance: sounded v and r, open a, short i and initial stress; the translated clan name uses ordinary English. Exact in-world phonology is unconfirmed.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

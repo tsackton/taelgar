@@ -21,5 +21,5 @@ Yours in friendship,
 Wazir Sayani
 
 %%^Metadata:names:v1%%
-- {"name": "Wazir's Gloss on the Ciphered Scroll", "language": "Common", "status": "documented"}
+- {name: "Wazir's Gloss on the Ciphered Scroll", language: "Common", status: "documented"}
 %%^End%%

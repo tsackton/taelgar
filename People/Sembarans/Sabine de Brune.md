@@ -49,7 +49,7 @@ Istarias was sent by his lord as a favor to [[Archfey Ethlenn]], who had a proph
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Sabine de Brune", "language": "Sembaran", "pronunciation": "sah-BEEN duh BRÜN", "status": "proposed", "notes": "The French strand of the Sembaran analogue in [[Languages]] gives Sabine ah and ee vowels, de a reduced duh, and Brune a rounded ü vowel with audible n and silent final e. Ü means an ee tongue position with rounded lips. This is analogue-based rather than adopted in-world phonology."}
+- {name: "Sabine de Brune", language: "Sembaran", pronunciation: "sah-BEEN duh BRÜN", status: "proposed", notes: "The French strand of the Sembaran analogue in [[Languages]] gives Sabine ah and ee vowels, de a reduced duh, and Brune a rounded ü vowel with audible n and silent final e. Ü means an ee tongue position with rounded lips. This is analogue-based rather than adopted in-world phonology."}
 %%^End%%
 
 %%^povNotes:v1%%

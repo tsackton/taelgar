@@ -28,7 +28,7 @@ More context on people pages, especially
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Interregnum of 1568", "language": "unknown"}
+- {name: "Interregnum of 1568", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

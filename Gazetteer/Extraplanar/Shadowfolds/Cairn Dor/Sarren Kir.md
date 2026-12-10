@@ -26,8 +26,8 @@ The fort also supports Cairn Dor's system of captive dreamers. In DR 1748, human
 %% Sources: [[Great Library Session Notes - Arc 5]] and [[DM Notes - Part 1 - Entering Cairn Dor]]. %%
 
 %%^Metadata:names:v1%%
-- {"name":"Sarren Kir","language":"unknown","pronunciation":"SAH-ren KEER","status":"proposed","notes":"Cautious spelling-based proposal: a as ah, rr as one r, e as in bet, i as ee, initial stress in Sarren, and monosyllabic Kir. No established name language, pronunciation, or applicable analogue is recorded."}
-- {"name":"Fort of the Sleepless","role":"alias","language":"unknown"}
+- {name: "Sarren Kir",language: "unknown",pronunciation: "SAH-ren KEER",status: "proposed",notes: "Cautious spelling-based proposal: a as ah, rr as one r, e as in bet, i as ee, initial stress in Sarren, and monosyllabic Kir. No established name language, pronunciation, or applicable analogue is recorded."}
+- {name: "Fort of the Sleepless",role: "alias",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

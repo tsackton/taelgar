@@ -51,7 +51,7 @@ The forests of the Darba Highlands are home to a diverse array of animals, inclu
 %%note: climatology of the northern region near the Darba Coastal Mountains is less developed. the main region draws heavily from https://en.wikipedia.org/wiki/Northern_Indochina_subtropical_forests and https://en.wikipedia.org/wiki/Kakadu_National_Park. This is, by a large margin, the most densely forested region of the settled parts of Dunmar, e.g. not including  the rainforests south of the Shrev. Ecology is subject to extension. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Darba Highlands", "language": "unknown", "pronunciation": "DAHR-bah HYE-landz", "notes": "Proposed from the Dunmari Hindi or other Indo-Iranian (Persian) analogue in Languages for Darba: pronounced d and r, broad a vowels and tentative first-syllable stress; Highlands uses its ordinary English reading. The full name language and exact in-world phonology are not established.", "status": "proposed"}
+- {name: "Darba Highlands", language: "unknown", pronunciation: "DAHR-bah HYE-landz", notes: "Proposed from the Dunmari Hindi or other Indo-Iranian (Persian) analogue in Languages for Darba: pronounced d and r, broad a vowels and tentative first-syllable stress; Highlands uses its ordinary English reading. The full name language and exact in-world phonology are not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

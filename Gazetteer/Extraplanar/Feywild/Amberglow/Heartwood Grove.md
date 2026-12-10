@@ -22,7 +22,7 @@ Many years ago, [[Agata|Agata Dustmother]] stole secrets from the Heartwood Grov
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Heartwood Grove", "language": "unknown"}
+- {name: "Heartwood Grove", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

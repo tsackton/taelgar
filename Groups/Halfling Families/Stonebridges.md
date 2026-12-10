@@ -38,7 +38,7 @@ No real background made up, but see [[Cleenseau History Notes]] - they have been
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Stonebridges", "language": "unknown"}
+- {name: "Stonebridges", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

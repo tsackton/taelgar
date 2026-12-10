@@ -31,7 +31,7 @@ Unlike many halfling trading ships, this is not really a family operation.
 > *Summer's Breeze underway*
 
 %%^Metadata:names:v1%%
-- {"name": "Summer's Breeze", "language": "Common"}
+- {name: "Summer's Breeze", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -31,7 +31,7 @@ Plus a cook, assorted acrobats, actors, musicians, and others unnamed to make up
 Their regular route runs through [[Telham]], [[Embry]], [[Wisford]], [[Eskbridge]], and [[Tafolwern]]. They sometimes travel upriver along the Semb of Wistel and once reached [[Western Cymea]]. Mahaut was not a member of the Theatrical Guild, so visits to [[Tollen]] were for rest and supplies, including cloth and costumes, rather than performances in the city. A bandit attack near Wisford shortly before Celyn left the troupe was unusual for the heartland and alarmed locals.
 
 %%^Metadata:names:v1%%
-- {"name": "Mahaut's Miracle Players", "language": "unknown", "pronunciation": "mah-OHZ MIR-uh-kuhl PLAY-erz", "status": "proposed", "notes": "Proposed complete-name reading: the southern Sembaran French analogue in [[Languages]] gives Mahaut silent h and final t, au as oh, and final syllable emphasis; the English possessive adds z and Miracle Players has its ordinary English reading. The name language and full pronunciation are not explicitly recorded."}
+- {name: "Mahaut's Miracle Players", language: "unknown", pronunciation: "mah-OHZ MIR-uh-kuhl PLAY-erz", status: "proposed", notes: "Proposed complete-name reading: the southern Sembaran French analogue in [[Languages]] gives Mahaut silent h and final t, au as oh, and final syllable emphasis; the English possessive adds z and Miracle Players has its ordinary English reading. The name language and full pronunciation are not explicitly recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

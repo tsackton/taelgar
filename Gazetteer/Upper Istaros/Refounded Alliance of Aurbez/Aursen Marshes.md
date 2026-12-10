@@ -23,7 +23,7 @@ The Aursen Marshes are a marshy area of the [[Aursen|Aursen River]], predominant
 > *The Aursen Marshes*
 
 %%^Metadata:names:v1%%
-- {"name": "Aursen Marshes", "language": "unknown", "pronunciation": "OR-sen MAR-shiz", "status": "proposed", "notes": "A cautious spelling-based reading of the complete name: au as aw/or, s as in sun, first-syllable stress in Aursen, and ordinary English Marshes. Neither the target nor the geographical and session sources establishes the name language or an accepted pronunciation, so there is no secure language analogue for this form."}
+- {name: "Aursen Marshes", language: "unknown", pronunciation: "OR-sen MAR-shiz", status: "proposed", notes: "A cautious spelling-based reading of the complete name: au as aw/or, s as in sun, first-syllable stress in Aursen, and ordinary English Marshes. Neither the target nor the geographical and session sources establishes the name language or an accepted pronunciation, so there is no secure language analogue for this form."}
 %%^End%%
 
 %%^povNotes:v1%%

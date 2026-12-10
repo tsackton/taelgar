@@ -18,7 +18,7 @@ POV: modern
 An orc horde that was gathered under the leadership of [[Grumella|Grumella the Vengeful]] in DR 1747. This horde attacked [[Voltara]] in October of DR 1747, and was defeated at the [[Battle of Voltara]]. The survivors of the battle fled, disorganized, into the [[Erbalta Plains]] and the horde as an army ceased to exist.
 
 %%^Metadata:names:v1%%
-- {"name": "Grumella's Horde", "language": "unknown", "pronunciation": "groo-mel-LAHZ HORD", "status": "proposed", "notes": "The Grumella component follows the existing proposed reading in [[Grumella]], informed by the Turkic analogue for Orcish in [[Languages]]: hard g, u as oo, e as eh, open a, a sounded r, sustained ll, and tentative final stress. The English possessive and Horde use their ordinary readings; the precise name language and pronunciation remain unconfirmed."}
+- {name: "Grumella's Horde", language: "unknown", pronunciation: "groo-mel-LAHZ HORD", status: "proposed", notes: "The Grumella component follows the existing proposed reading in [[Grumella]], informed by the Turkic analogue for Orcish in [[Languages]]: hard g, u as oo, e as eh, open a, a sounded r, sustained ll, and tentative final stress. The English possessive and Horde use their ordinary readings; the precise name language and pronunciation remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

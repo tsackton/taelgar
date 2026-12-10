@@ -27,7 +27,7 @@ If anything other than the correct key (a lockpick, the wrong key) is inserted i
 The Emanation stops attacking any creature with the Unconscious condition.
 
 %%^Metadata:names:v1%%
-- {"name": "Chest of the Forest Guardian", "language": "unknown"}
+- {name: "Chest of the Forest Guardian", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

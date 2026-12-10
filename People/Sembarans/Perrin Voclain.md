@@ -29,7 +29,7 @@ Perrin Voclain is a sage and acolyte of the Wildling who lives in [[Taviose]]. H
 %% He is a first level druid; He must have a past but I never invented one %%
 
 %%^Metadata:names:v1%%
-- {"name": "Perrin Voclain", "language": "Sembaran", "pronunciation": "peh-RAN voh-KLAN", "status": "proposed", "notes": "French-influenced Sembaran reading from [[Languages]]: Perrin has a short e and nasal in; Voclain has hard c before l and nasal ain, approximated here by AN, with final-syllable emphasis. English PERR-in VOK-layn is possible but not preferred for this French-shaped form."}
+- {name: "Perrin Voclain", language: "Sembaran", pronunciation: "peh-RAN voh-KLAN", status: "proposed", notes: "French-influenced Sembaran reading from [[Languages]]: Perrin has a short e and nasal in; Voclain has hard c before l and nasal ain, approximated here by AN, with final-syllable emphasis. English PERR-in VOK-layn is possible but not preferred for this French-shaped form."}
 %%^End%%
 
 %%^povNotes:v1%%

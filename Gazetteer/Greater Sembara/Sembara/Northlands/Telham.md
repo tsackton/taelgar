@@ -21,7 +21,7 @@ A large coastal trading city and the most important maritime city in Sembara.
 %% No specific details exist in my head; but the vibe is probably something like Rotterdam to Tollen-as-Amsterdam or similar; a similar in some ways but less important %%
 
 %%^Metadata:names:v1%%
-- {"name": "Telham", "language": "unknown", "pronunciation": "TEL-um", "status": "proposed", "notes": "Proposed from the northern English analogue for Sembaran in [[Languages]]: first-syllable stress, short e, and a reduced English place-name ending ham with an unsounded h. A literal TEL-ham remains possible; the name language and local reading are unconfirmed."}
+- {name: "Telham", language: "unknown", pronunciation: "TEL-um", status: "proposed", notes: "Proposed from the northern English analogue for Sembaran in [[Languages]]: first-syllable stress, short e, and a reduced English place-name ending ham with an unsounded h. A literal TEL-ham remains possible; the name language and local reading are unconfirmed."}
 %%^End%%
 
 %%^Metadata:map:v2%%

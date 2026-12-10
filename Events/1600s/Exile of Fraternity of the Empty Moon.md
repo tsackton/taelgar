@@ -24,7 +24,7 @@ The werewolves had established a base in abandoned ruins north of the city, buil
 The last werewolves in [[Tokra]] were executed in August of the 68th year of the Nayan Dynasty, but a significant fraction of the [[Fraternity of the Empty Moon]] was able to escape east.
 
 %%^Metadata:names:v1%%
-- {"name": "Exile of Fraternity of the Empty Moon", "language": "unknown"}
+- {name: "Exile of Fraternity of the Empty Moon", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

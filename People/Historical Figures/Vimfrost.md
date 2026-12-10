@@ -27,7 +27,7 @@ Vimfrost was an ancient white dragon who long ruled over the icy wastes of the [
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Vimfrost", "role": "primary", "language": "unknown", "pronunciation": "VIM-frost", "status": "documented"}
+- {name: "Vimfrost", role: "primary", language: "unknown", pronunciation: "VIM-frost", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

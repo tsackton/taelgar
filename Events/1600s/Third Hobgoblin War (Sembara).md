@@ -24,7 +24,7 @@ The war began when a new leader amongst the [[Shattered Ice Clan]], established 
 Between 1648 and 1653 the [[Radiant Alliance]] pushed the hobgoblins further and further back, until the [[Shattered Ice Clan]] was decisively defeated in the foothills of the [[Sentinel Range|Sentinels]] in the summer campaign of 1653.
 
 %%^Metadata:names:v1%%
-- {"name": "Third Hobgoblin War", "language": "unknown"}
+- {name: "Third Hobgoblin War", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

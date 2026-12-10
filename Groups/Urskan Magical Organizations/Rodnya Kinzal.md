@@ -28,7 +28,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Rodnya Kinzal", "language": "unknown", "pronunciation": "ruhd-NYAH keen-ZAHL", "status": "proposed", "notes": "Proposed using the Urskan Russian analogue in [[Languages]]: unstressed o reduced toward uh, ny as a softened n followed by yah, i as ee, z as z, and a as ah. Final stress is a tentative Russian-style adaptation; neither full-name pronunciation nor exact name-language attribution is recorded."}
+- {name: "Rodnya Kinzal", language: "unknown", pronunciation: "ruhd-NYAH keen-ZAHL", status: "proposed", notes: "Proposed using the Urskan Russian analogue in [[Languages]]: unstressed o reduced toward uh, ny as a softened n followed by yah, i as ee, z as z, and a as ah. Final stress is a tentative Russian-style adaptation; neither full-name pronunciation nor exact name-language attribution is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

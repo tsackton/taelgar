@@ -21,7 +21,7 @@ POV: modern
 A Drankorian emperor, supposedly [[Helea]]'s successor.
 
 %%^Metadata:names:v1%%
-- {"name": "Vestian", "role": "primary", "language": "Drankorian", "pronunciation": "WES-tee-ahn", "notes": "Drankorian origin inferred from the imperial setting. Proposed from the Classical Latin analogue in [[Languages]]: v is w, e is eh, i and a retain separate ee and ah sounds, and initial stress is tentative for this constructed form.", "status": "proposed"}
+- {name: "Vestian", role: "primary", language: "Drankorian", pronunciation: "WES-tee-ahn", notes: "Drankorian origin inferred from the imperial setting. Proposed from the Classical Latin analogue in [[Languages]]: v is w, e is eh, i and a retain separate ee and ah sounds, and initial stress is tentative for this constructed form.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

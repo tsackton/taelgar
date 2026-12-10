@@ -28,8 +28,8 @@ Lena is a member of the magical [[Eyes of Vedmakov|Watchers]], known for her pol
  %%
 
 %%^Metadata:names:v1%%
-- {"name":"Lena Sorokina","language":"unknown","pronunciation":"LYEH-nuh suh-ROH-kee-nuh","notes":"Proposed from the Russian analogue for Urskan in [[Languages]], using the established Urskan context: softened initial l, first-syllable stress in Lena and second-syllable stress in Sorokina, short unstressed vowels, and k before ee. Exact in-world pronunciation and name language remain unconfirmed.","status":"proposed"}
-- {"name":"Lena","role":"short form","language":"unknown","pronunciation":"LYEH-nuh","notes":"Established short form in this note and Session 94 (DuFr); pronunciation proposed from the same Russian analogue as the full name.","status":"proposed"}
+- {name: "Lena Sorokina",language: "unknown",pronunciation: "LYEH-nuh suh-ROH-kee-nuh",notes: "Proposed from the Russian analogue for Urskan in [[Languages]], using the established Urskan context: softened initial l, first-syllable stress in Lena and second-syllable stress in Sorokina, short unstressed vowels, and k before ee. Exact in-world pronunciation and name language remain unconfirmed.",status: "proposed"}
+- {name: "Lena",role: "short form",language: "unknown",pronunciation: "LYEH-nuh",notes: "Established short form in this note and Session 94 (DuFr); pronunciation proposed from the same Russian analogue as the full name.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

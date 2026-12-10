@@ -54,7 +54,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Erelion", "role": "primary", "language": "Elvish", "pronunciation": "air-LEE-on", "status": "documented"}
+- {name: "Erelion", role: "primary", language: "Elvish", pronunciation: "air-LEE-on", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

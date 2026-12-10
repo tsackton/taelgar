@@ -30,7 +30,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Rodnya Nivik", "language": "unknown", "pronunciation": "rahd-NYAH NEE-vik", "status": "proposed", "notes": "Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; Nivik uses stressed ee and unstressed ih, softened consonants before i, and a hard final k. Initial stress in Nivik is provisional; no accepted pronunciation or exact name language is recorded."}
+- {name: "Rodnya Nivik", language: "unknown", pronunciation: "rahd-NYAH NEE-vik", status: "proposed", notes: "Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; Nivik uses stressed ee and unstressed ih, softened consonants before i, and a hard final k. Initial stress in Nivik is provisional; no accepted pronunciation or exact name language is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

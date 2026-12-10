@@ -22,7 +22,7 @@ POV: modern
 A temporary camp established by [[Wakog]] in the badlands between [[Cleenseau]] and [[Evis]]. It was destroyed by the [[Heroes of Cleenseau]] in late 1719.
 
 %%^Metadata:names:v1%%
-- {"name": "Wakog's Camp", "language": "unknown", "pronunciation": "WAH-kogz kamp", "status": "proposed", "notes": "Complete possessive-name proposal using the still-proposed WAH-kog in [[Wakog]], with English possessive z and ordinary camp. The personal name has initial stress, ah, hard g, and short o; its source language remains unknown."}
+- {name: "Wakog's Camp", language: "unknown", pronunciation: "WAH-kogz kamp", status: "proposed", notes: "Complete possessive-name proposal using the still-proposed WAH-kog in [[Wakog]], with English possessive z and ordinary camp. The personal name has initial stress, ah, hard g, and short o; its source language remains unknown."}
 %%^End%%
 
 %%^Metadata:map:v2%%

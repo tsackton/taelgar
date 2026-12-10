@@ -17,7 +17,7 @@ POV: modern
 %%the river that flows into the Green Sea near the 2nd easternmost trade city%%
 
 %%^Metadata:names:v1%%
-- {"name":"Sovo","language":"unknown","pronunciation":"SOH-vuh","status":"proposed","notes":"Proposal uses the regional Urksan/Russian analogue in [[Languages]]: hard s and v, stressed first o as oh, and reduced unstressed final o as uh. Initial stress is tentative; neither the name language nor exact in-world pronunciation is established."}
+- {name: "Sovo",language: "unknown",pronunciation: "SOH-vuh",status: "proposed",notes: "Proposal uses the regional Urksan/Russian analogue in [[Languages]]: hard s and v, stressed first o as oh, and reduced unstressed final o as uh. Initial stress is tentative; neither the name language nor exact in-world pronunciation is established."}
 %%^End%%
 
 %%^Metadata:map:v2%%

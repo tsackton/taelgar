@@ -14,7 +14,7 @@ POV: modern
 Ashwell Brook is one of the more prominent small tributaries of the [[Wistel]] between [[Gowerbourne]] and [[Wisford]].
 
 %%^Metadata:names:v1%%
-- {"name": "Ashwell Brook", "language": "unknown"}
+- {name: "Ashwell Brook", language: "unknown"}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -21,7 +21,7 @@ Theopheia is a centaur druid and the partner of [[Herasto]]. She serves as a sag
 %% Herasto's wife, a druid. She is friendly and welcoming and devoted to nature, has animals following her, will offer a prayer to the spirits before eating. Think a bit like Goldberry. %%
 
 %%^Metadata:names:v1%%
-- {"name":"Theopheia","language":"unknown","pronunciation":"theh-oh-FAY-ah","status":"proposed","notes":"Proposed using the qualified classical-Greek naming element for centaurs in Languages: th as in thin, ph adapted as f, ei as ay, and proposed stress on FAY. This is an English-readable Greek-informed adaptation, not established Centaur phonology."}
+- {name: "Theopheia",language: "unknown",pronunciation: "theh-oh-FAY-ah",status: "proposed",notes: "Proposed using the qualified classical-Greek naming element for centaurs in Languages: th as in thin, ph adapted as f, ei as ay, and proposed stress on FAY. This is an English-readable Greek-informed adaptation, not established Centaur phonology."}
 %%^End%%
 
 %%^povNotes:v1%%

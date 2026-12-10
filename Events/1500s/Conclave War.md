@@ -76,7 +76,7 @@ Metium was a Chardonian outpost that was largely ruined in the wars, but resettl
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Conclave War", "language": "unknown"}
+- {name: "Conclave War", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

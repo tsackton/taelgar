@@ -81,7 +81,7 @@ The Aursen starts in the foothills of the [[Sentinel Range]], fed by snowmelt as
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Aursen", "language": "unknown", "pronunciation": "OR-sen", "status": "proposed", "notes": "A cautious spelling-based proposal: au as aw/or, first-syllable stress, s as in sun, and a reduced final en. The target and direct geographical and session sources do not establish the name language or an accepted pronunciation, so no particular language analogue can securely control this reading."}
+- {name: "Aursen", language: "unknown", pronunciation: "OR-sen", status: "proposed", notes: "A cautious spelling-based proposal: au as aw/or, first-syllable stress, s as in sun, and a reduced final en. The target and direct geographical and session sources do not establish the name language or an accepted pronunciation, so no particular language analogue can securely control this reading."}
 %%^End%%
 
 %%^Metadata:map:v2%%

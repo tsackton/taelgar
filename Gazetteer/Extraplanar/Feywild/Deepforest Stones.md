@@ -22,7 +22,7 @@ The Deepforest Stones are a fey portal described in [[The Lore of the Feywild]].
 On the [[Material Plane]], the Deepforest Stones are located near the source of the [[Kayan]] in the [[Elderwood]]. The crossing connects to the fey realm of [[Dreamhaven]], an ancient forest of hidden paths, secret groves, and shifting ways in the [[Feywild]].
 
 %%^Metadata:names:v1%%
-- {"name":"Deepforest Stones","language":"unknown"}
+- {name: "Deepforest Stones",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

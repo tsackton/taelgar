@@ -17,7 +17,7 @@ POV: modern
 A wide, flat basin that sits between the [[Yuvanti Mountains]] and the [[Garamjala Plateau]], where the [[Hara]] becomes meandering and slow.
 
 %%^Metadata:names:v1%%
-- {"name": "Lower Hara Valley", "language": "unknown", "pronunciation": "LOH-er HAH-rah VAL-ee", "notes": "Proposed from the Dunmari Hindi or other Indo-Iranian (Persian) analogue in Languages for Hara: sounded h and r, broad a vowels and tentative first-syllable stress; Lower and Valley use ordinary English readings. The full name language and exact in-world phonology are not established.", "status": "proposed"}
+- {name: "Lower Hara Valley", language: "unknown", pronunciation: "LOH-er HAH-rah VAL-ee", notes: "Proposed from the Dunmari Hindi or other Indo-Iranian (Persian) analogue in Languages for Hara: sounded h and r, broad a vowels and tentative first-syllable stress; Lower and Valley use ordinary English readings. The full name language and exact in-world phonology are not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

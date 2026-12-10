@@ -37,7 +37,7 @@ Run by [[Kirian]], a retired Dunmari soldier from the west.
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Kirian’s", "language": "Dunmari", "pronunciation": "kee-ree-AHNZ", "status": "documented", "notes": "Possessive form of [[Kirian]], preserving kee-ree-AHN and adding a voiced z. The base pronunciation follows the Persian option of the Dunmari analogue in [[Languages]]: hard k, separate ee vowels, an open ah final vowel, and final stress."}
+- {name: "Kirian’s", language: "Dunmari", pronunciation: "kee-ree-AHNZ", status: "documented", notes: "Possessive form of [[Kirian]], preserving kee-ree-AHN and adding a voiced z. The base pronunciation follows the Persian option of the Dunmari analogue in [[Languages]]: hard k, separate ee vowels, an open ah final vowel, and final stress."}
 %%^End%%
 
 %%^povNotes:v1%%

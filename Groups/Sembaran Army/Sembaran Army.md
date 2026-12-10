@@ -38,8 +38,8 @@ Within free cities the city government has similar responsibilities as the lord 
 In order to support border defenses, the military commanders pay an annual sum to certain border lords -- barons, lords of the manor, or earls, as the commander sees fit -- to help them maintain and organize defenses. These payments can be a key source of patronage, and the twelve company commanders, three watch commanders, and four army commanders are significant and powerful civil servants.
 
 %%^Metadata:names:v1%%
-- {"name": "Sembaran Army", "language": "unknown", "pronunciation": "sem-BAH-run AR-mee", "status": "proposed", "notes": "Proposal using the English branch of the French-and-English Sembaran analogue in [[Languages]]: short e, middle stress in Sembaran, ah for the stressed a, an unstressed final syllable, and ordinary English Army. The complete name’s language and intended stress are not documented; a French-influenced reading remains possible."}
-- {"name": "Military of Sembara", "role": "alias", "language": "unknown", "pronunciation": "MIL-ih-tair-ee uv sem-BAH-ruh", "status": "proposed", "notes": "Uses the same provisional English-branch reading of Sembara as the primary entry, with ordinary English Military of; the place name’s intended stress remains unconfirmed."}
+- {name: "Sembaran Army", language: "unknown", pronunciation: "sem-BAH-run AR-mee", status: "proposed", notes: "Proposal using the English branch of the French-and-English Sembaran analogue in [[Languages]]: short e, middle stress in Sembaran, ah for the stressed a, an unstressed final syllable, and ordinary English Army. The complete name’s language and intended stress are not documented; a French-influenced reading remains possible."}
+- {name: "Military of Sembara", role: "alias", language: "unknown", pronunciation: "MIL-ih-tair-ee uv sem-BAH-ruh", status: "proposed", notes: "Uses the same provisional English-branch reading of Sembara as the primary entry, with ordinary English Military of; the place name’s intended stress remains unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

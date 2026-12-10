@@ -26,7 +26,7 @@ The seven souls bound within, named in Apollyon’s notes: [[Antonius Patrius]],
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Apollyon's Phylactery", "language": "unknown", "pronunciation": "ah-pol-LEE-onz fuh-LAK-tuh-ree", "status": "proposed", "notes": "The possessive component follows the accepted ah-pol-LEE-on in [[Apollyon]]; phylactery uses its ordinary English reading, with stress on LAK. The complete compound is a proposal, not a separately recorded pronunciation."}
+- {name: "Apollyon's Phylactery", language: "unknown", pronunciation: "ah-pol-LEE-onz fuh-LAK-tuh-ree", status: "proposed", notes: "The possessive component follows the accepted ah-pol-LEE-on in [[Apollyon]]; phylactery uses its ordinary English reading, with stress on LAK. The complete compound is a proposal, not a separately recorded pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

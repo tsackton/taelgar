@@ -38,7 +38,7 @@ She died in the chaos that followed, but her soul could not escape the material 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Sajan", "language": "Dunmari", "pronunciation": "SAH-jun", "notes": "Proposed from the Hindi-leaning Dunmari analogue in [[Languages]]: first a as ah, j as in judge, second a as unstressed uh, and first-syllable stress; vowel length and exact Dunmari phonology remain unconfirmed.", "status": "documented"}
+- {name: "Sajan", language: "Dunmari", pronunciation: "SAH-jun", notes: "Proposed from the Hindi-leaning Dunmari analogue in [[Languages]]: first a as ah, j as in judge, second a as unstressed uh, and first-syllable stress; vowel length and exact Dunmari phonology remain unconfirmed.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

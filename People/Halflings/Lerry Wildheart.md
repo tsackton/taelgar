@@ -29,7 +29,7 @@ Lerry Wildheart is the quartermaster of the halfling trading ship the [[Wave Dan
 - [[Corrin Wildheart]], older brother
 
 %%^Metadata:names:v1%%
-- {"name": "Lerry Wildheart", "language": "unknown", "pronunciation": "LEH-ree WYLD-hart", "status": "proposed", "notes": "The Halfling analogue in [[Languages]] is explicitly provisional: Igbo, but may change or be diverse. As a tentative adaptation, Lerry uses separate e and i-like vowels and an intervocalic r rather than an English air diphthong; the transparent surname keeps its English reading. Stress is a reading aid, no lexical tone is asserted, and the name’s language remains unknown."}
+- {name: "Lerry Wildheart", language: "unknown", pronunciation: "LEH-ree WYLD-hart", status: "proposed", notes: "The Halfling analogue in [[Languages]] is explicitly provisional: Igbo, but may change or be diverse. As a tentative adaptation, Lerry uses separate e and i-like vowels and an intervocalic r rather than an English air diphthong; the transparent surname keeps its English reading. Stress is a reading aid, no lexical tone is asserted, and the name’s language remains unknown."}
 %%^End%%
 
 %%^povNotes:v1%%

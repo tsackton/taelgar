@@ -26,7 +26,7 @@ The temple is a striking circular building of brilliant white marble shaped like
 > *Temple of Kaikkea in snow*
 
 %%^Metadata:names:v1%%
-- {"name":"Temple of Kaikkea","language":"unknown","pronunciation":"TEM-puhl uv KAI-key-ah","status":"proposed","notes":"The Kaikkea component follows the accepted KAI-key-ah in [[Kaikkea]]; Temple of uses ordinary English. The complete title has no separately recorded pronunciation and remains proposed."}
+- {name: "Temple of Kaikkea",language: "unknown",pronunciation: "TEM-puhl uv KAI-key-ah",status: "proposed",notes: "The Kaikkea component follows the accepted KAI-key-ah in [[Kaikkea]]; Temple of uses ordinary English. The complete title has no separately recorded pronunciation and remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

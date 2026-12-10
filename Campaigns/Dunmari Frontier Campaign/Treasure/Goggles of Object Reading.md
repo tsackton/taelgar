@@ -25,7 +25,7 @@ This pair was [[Session 16 (DuFr)|found]] by the [[Dunmar Fellowship]] in [[Stor
 %%SECRET[v2:cd3ce611fc922a02ebe8f6635cf9bd92]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Goggles of Object Reading", "language": "unknown"}
+- {name: "Goggles of Object Reading", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

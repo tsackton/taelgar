@@ -63,7 +63,7 @@ Has spoken to Wellby a fair bit, and asked him for help. Disagreed with Bree, he
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Callie Charmheart", "language": "unknown"}
+- {name: "Callie Charmheart", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

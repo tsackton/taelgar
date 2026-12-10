@@ -93,7 +93,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Semb Watershed", "language": "Common", "status": "documented"}
+- {name: "Semb Watershed", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

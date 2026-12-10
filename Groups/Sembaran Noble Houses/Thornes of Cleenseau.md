@@ -30,7 +30,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Thornes of Cleenseau", "language": "Sembaran", "pronunciation": "thornz of Klen-sew", "status": "proposed", "notes": "Complete-form proposal from the recorded thorn surname pronunciation in [[Beatrix Thorne]] and Klen-sew in [[Cleenseau]], with ordinary voiced plural z and the word of. The component readings are source-given; the combined family form awaits confirmation."}
+- {name: "Thornes of Cleenseau", language: "Sembaran", pronunciation: "thornz of Klen-sew", status: "proposed", notes: "Complete-form proposal from the recorded thorn surname pronunciation in [[Beatrix Thorne]] and Klen-sew in [[Cleenseau]], with ordinary voiced plural z and the word of. The component readings are source-given; the combined family form awaits confirmation."}
 %%^End%%
 
 %%^povNotes:v1%%

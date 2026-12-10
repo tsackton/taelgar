@@ -18,7 +18,7 @@ POV: modern
 A dead woman, of unknown name, who was on a mission to destroy the [[Edge of Echoes]] during the time of the Drankorian Empire. Did not succeed, and was killed.
 
 %%^Metadata:names:v1%%
-- {"name": "Fides Lucaris Spy", "language": "unknown", "notes": "Descriptive editorial label for an unnamed woman; the note does not establish a personal name.", "status": "inferred"}
+- {name: "Fides Lucaris Spy", language: "unknown", notes: "Descriptive editorial label for an unnamed woman; the note does not establish a personal name.", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

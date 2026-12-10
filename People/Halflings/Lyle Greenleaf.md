@@ -28,7 +28,7 @@ A halfling wanderer, traveling with only his brother.
 - [[Alton Greenleaf]], brother and traveling companion.
 
 %%^Metadata:names:v1%%
-- {"name": "Lyle Greenleaf", "language": "unknown"}
+- {name: "Lyle Greenleaf", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

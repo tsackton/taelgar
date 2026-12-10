@@ -33,7 +33,7 @@ Northwest of [[Roscombe]], the Kilrath Caves wind beneath an [[Kilrath Standing 
 See more: [[Adventure 2 - Caves of the Cockatrice|Adventure 2 - Caves of the Cockatrice]]. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Kilrath Caves", "language": "unknown", "pronunciation": "kil-RATH KAYVZ", "status": "proposed", "notes": "Complete-form proposal retains kil-RATH from the USED Kilrath entry in [[Addermarch Village Names]] and adds the ordinary English pronunciation of Caves. That Worldbuilding naming list is provisional rather than adopted phonology; neither its suggested etymology nor a source language is adopted here."}
+- {name: "Kilrath Caves", language: "unknown", pronunciation: "kil-RATH KAYVZ", status: "proposed", notes: "Complete-form proposal retains kil-RATH from the USED Kilrath entry in [[Addermarch Village Names]] and adds the ordinary English pronunciation of Caves. That Worldbuilding naming list is provisional rather than adopted phonology; neither its suggested etymology nor a source language is adopted here."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -28,7 +28,7 @@ In April 1748, she and the group of herders she traveled with were delayed retur
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Shani", "language": "Dunmari", "pronunciation": "SHUH-nee", "notes": "Proposed from the Hindi-leaning Dunmari analogue in [[Languages]]: sh as in ship, first a as uh, final i as ee, and first-syllable stress; exact Dunmari phonology remains unconfirmed.", "status": "documented"}
+- {name: "Shani", language: "Dunmari", pronunciation: "SHUH-nee", notes: "Proposed from the Hindi-leaning Dunmari analogue in [[Languages]]: sh as in ship, first a as uh, final i as ee, and first-syllable stress; exact Dunmari phonology remains unconfirmed.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

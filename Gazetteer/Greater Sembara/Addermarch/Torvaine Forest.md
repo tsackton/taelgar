@@ -22,7 +22,7 @@ One major road cuts through the forest, connecting [[Valcroix]] in the river val
 Most settlements in the forest lie along the [[Umber]] river valley, or along the forest's southern edges north of the [[Velan]].
 
 %%^Metadata:names:v1%%
-- {"name": "Torvaine Forest", "language": "Addermarian", "status": "documented", "pronunciation": "TOR-vayn FOR-ist", "notes": "The TOR-vayn reading in [[Addermarch Village Names]] supplies first-syllable stress and the vayn vowel, followed by ordinary English forest; this follows the English strand of the Addermarian guidance in [[Languages]]."}
+- {name: "Torvaine Forest", language: "Addermarian", status: "documented", pronunciation: "TOR-vayn FOR-ist", notes: "The TOR-vayn reading in [[Addermarch Village Names]] supplies first-syllable stress and the vayn vowel, followed by ordinary English forest; this follows the English strand of the Addermarian guidance in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -32,7 +32,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Tealeafs", "language": "unknown"}
+- {name: "Tealeafs", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

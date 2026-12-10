@@ -23,7 +23,7 @@ Khumarz is a fortified border town that serves as a vital outpost for the kingdo
 - (DR:: 1748-12-11): Khumarz is destroyed by [[Grash's Horde|Grash's army of undead]] in  [[Battle of the Kulthul]] during the [[War of the Cloak]]
 
 %%^Metadata:names:v1%%
-- {"name": "Khumarz", "language": "unknown", "pronunciation": "khoo-MARZ", "notes": "Proposed from the Orcish cultural context and Turkic analogue in [[Languages]]: kh is approximated as a back-of-throat fricative, u as oo, a as open ah, r and voiced z are retained, and stress is final. Turkic does not define one exact spelling system, and the name-specific source language is not established.", "status": "proposed"}
+- {name: "Khumarz", language: "unknown", pronunciation: "khoo-MARZ", notes: "Proposed from the Orcish cultural context and Turkic analogue in [[Languages]]: kh is approximated as a back-of-throat fricative, u as oo, a as open ah, r and voiced z are retained, and stress is final. Turkic does not define one exact spelling system, and the name-specific source language is not established.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -19,7 +19,7 @@ Avariel was an elven philosopher who proposed the multidimensional web model of 
 Avariel argued that the Plane of Magic exists in a higher dimension than other planes and contacts all other planes in ways that ordinary planar geometry cannot fully model.
 
 %%^Metadata:names:v1%%
-- {"name": "Avariel", "language": "unknown", "pronunciation": "ah-VAH-ree-el", "notes": "Proposed from the Tolkien Elvish analogue in [[Languages]] for this elven name: open a, separate i and e, sounded r, and antepenultimate stress because the penultimate ri syllable is light. The name language and exact in-world phonology are unrecorded.", "status": "proposed"}
+- {name: "Avariel", language: "unknown", pronunciation: "ah-VAH-ree-el", notes: "Proposed from the Tolkien Elvish analogue in [[Languages]] for this elven name: open a, separate i and e, sounded r, and antepenultimate stress because the penultimate ri syllable is light. The name language and exact in-world phonology are unrecorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

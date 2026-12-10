@@ -19,7 +19,7 @@ On June 3rd, 1713, [[Cece I]] finally passed after several months of illness. He
 %% Secret Background: Some prophecy, foretelling, or otherwise, let them know that he was a lich %%
 
 %%^Metadata:names:v1%%
-- {"name": "The Election of Elaine II", "language": "unknown"}
+- {name: "The Election of Elaine II", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

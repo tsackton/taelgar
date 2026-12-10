@@ -20,7 +20,7 @@ The Downfall Wars are the name given to the cataclysmic wars that culminated in 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Downfall Wars", "language": "unknown"}
+- {name: "Downfall Wars", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

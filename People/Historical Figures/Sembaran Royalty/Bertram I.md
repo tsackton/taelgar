@@ -30,7 +30,7 @@ Bertram I, [[Derik III|Derik III’s]] youngest son, came to the throne in Decem
 He did not live long enough to have children. He is believed to have died of the effects of the [[Blood Plague]].
 
 %%^Metadata:names:v1%%
-- {"name": "Bertram I", "language": "Sembaran", "notes": "Ordinary personal name with a regnal number; no separate pronunciation guide is needed.", "status": "inferred"}
+- {name: "Bertram I", language: "Sembaran", notes: "Ordinary personal name with a regnal number; no separate pronunciation guide is needed.", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

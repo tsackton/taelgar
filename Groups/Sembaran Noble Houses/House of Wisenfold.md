@@ -30,7 +30,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "House of Wisenfold", "language": "unknown", "pronunciation": "HOUSE of WYE-zen-fohld", "status": "proposed", "notes": "No recorded pronunciation was found for Wisenfold. The English strand of the Sembaran analogue in [[Languages]] suggests sounded w, long i in wise, voiced s, an unstressed en, and long o in fold, with first-syllable stress. A short-i WIZ-en-fohld reading is also possible; the proposal remains uncertain."}
+- {name: "House of Wisenfold", language: "unknown", pronunciation: "HOUSE of WYE-zen-fohld", status: "proposed", notes: "No recorded pronunciation was found for Wisenfold. The English strand of the Sembaran analogue in [[Languages]] suggests sounded w, long i in wise, voiced s, an unstressed en, and long o in fold, with first-syllable stress. A short-i WIZ-en-fohld reading is also possible; the proposal remains uncertain."}
 %%^End%%
 
 %%^povNotes:v1%%

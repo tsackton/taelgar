@@ -19,7 +19,7 @@ A district in [[Tollen]]. Location of the massive domed [[Temple of the Sibyl (T
 %% little invented about this place - probably a good place for weird, strange old temples to lost gods %%
 
 %%^Metadata:names:v1%%
-- {"name":"Godshome","language":"unknown"}
+- {name: "Godshome",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

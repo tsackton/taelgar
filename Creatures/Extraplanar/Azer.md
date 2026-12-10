@@ -15,7 +15,7 @@ POV: modern
 The azer are a small, dwarf-like race of fire elementals that dwell on the [[Elemental Plane of Fire]]. Known for their masterful skill with fire and molten metal, they are often pressed into the service of [[Efreeti]] lords.
 
 %%^Metadata:names:v1%%
-- {"name": "Azer", "language": "unknown", "pronunciation": "AH-zer", "status": "documented"}
+- {name: "Azer", language: "unknown", pronunciation: "AH-zer", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

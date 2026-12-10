@@ -26,7 +26,7 @@ He was the dwarf-looking creature at the abandoned camp that dissolved into gibb
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Brottor", "language": "unknown", "pronunciation": "BROT-tor", "notes": "Proposed from the dwarven name list in [[Playing a Dwarf]] and the Tolkien Dwarvish analogue in [[Languages]]: rounded o vowels, an audible doubled t, and tapped r; first-syllable stress is a practical proposal, not established in-world phonology.", "status": "proposed"}
+- {name: "Brottor", language: "unknown", pronunciation: "BROT-tor", notes: "Proposed from the dwarven name list in [[Playing a Dwarf]] and the Tolkien Dwarvish analogue in [[Languages]]: rounded o vowels, an audible doubled t, and tapped r; first-syllable stress is a practical proposal, not established in-world phonology.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

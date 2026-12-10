@@ -22,7 +22,7 @@ A small river flowing south into the [[Volta]], through [[Tollen]], channeled an
 %% Name is a corruption of Vattenbrok, the original Skaer name meaning tidal waters.  %%
 
 %%^Metadata:names:v1%%
-- {"name":"Fat Brook","language":"unknown","notes":"The existing shared comment offers derivation from Skaer Vattenbrok (tidal waters); this naming context awaits human adoption in the public account."}
+- {name: "Fat Brook",language: "unknown",notes: "The existing shared comment offers derivation from Skaer Vattenbrok (tidal waters); this naming context awaits human adoption in the public account."}
 %%^End%%
 
 %%^Metadata:map:v2%%

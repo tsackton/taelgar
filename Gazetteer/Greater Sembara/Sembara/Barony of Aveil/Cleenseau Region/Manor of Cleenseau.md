@@ -22,7 +22,7 @@ The manor consists of the town of [[Cleenseau]] itself, two hamlets: [[Taviose]]
 A small market fee is also collected from several of the town markets, from anyone selling in the markets, including the food vendors along [[Char Street]] and the main town market east of the [[Market Gate (Cleenseau)]].
 
 %%^Metadata:names:v1%%
-- {"name": "Manor of Cleenseau", "language": "unknown", "pronunciation": "MAN-er uv Klen-sew", "status": "proposed", "notes": "Complete-form proposal combines ordinary English Manor of with the accepted Klen-sew pronunciation in [[Cleenseau]]; the language of the complete form is not established."}
+- {name: "Manor of Cleenseau", language: "unknown", pronunciation: "MAN-er uv Klen-sew", status: "proposed", notes: "Complete-form proposal combines ordinary English Manor of with the accepted Klen-sew pronunciation in [[Cleenseau]]; the language of the complete form is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

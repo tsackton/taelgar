@@ -28,7 +28,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Goodbarrels", "language": "unknown"}
+- {name: "Goodbarrels", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

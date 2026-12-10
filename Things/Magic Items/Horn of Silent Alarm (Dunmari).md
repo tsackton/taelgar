@@ -48,7 +48,7 @@ A second, once carried by [[Kenzo]], [[Session 3 (DuFr)|was found]] in the ruine
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Horn of Silent Alarm (Dunmari)", "language": "unknown"}
+- {name: "Horn of Silent Alarm (Dunmari)", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

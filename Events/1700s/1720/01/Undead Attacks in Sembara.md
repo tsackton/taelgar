@@ -53,7 +53,7 @@ Should this be an event page? Update from session notes
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Zombie Plague in Cleenseau", "language": "unknown", "pronunciation": "ZOM-bee playg in Klen-sew", "status": "proposed", "notes": "Proposed complete reading using the accepted Klen-sew pronunciation in [[Cleenseau]] with ordinary English Zombie Plague in; the displayed event name itself still requires scope review."}
+- {name: "Zombie Plague in Cleenseau", language: "unknown", pronunciation: "ZOM-bee playg in Klen-sew", status: "proposed", notes: "Proposed complete reading using the accepted Klen-sew pronunciation in [[Cleenseau]] with ordinary English Zombie Plague in; the displayed event name itself still requires scope review."}
 %%^End%%
 
 %%^povNotes:v1%%

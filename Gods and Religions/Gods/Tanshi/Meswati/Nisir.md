@@ -21,7 +21,7 @@ The tanshi of eagles, hawks, and other birds of prey, associated with perception
 One of the [[Meswati]], the lost tanshi, trapped during the [[Great War]] and silent since.
 
 %%^Metadata:names:v1%%
-- {"name": "Nisir", "language": "unknown", "pronunciation": "nee-SEER", "status": "documented"}
+- {name: "Nisir", language: "unknown", pronunciation: "nee-SEER", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

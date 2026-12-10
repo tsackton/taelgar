@@ -27,7 +27,7 @@ This treaty forbids the Skaer from bringing ships up the [[Volta]].
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Treaty of Marhavn", "language": "unknown", "pronunciation": "treaty of Mar-hahvn", "notes": "The visible treaty article explicitly supplies Mar-hahvn for Marhavn; the complete rendering retains that guide with the ordinary title words.", "status": "documented"}
+- {name: "Treaty of Marhavn", language: "unknown", pronunciation: "treaty of Mar-hahvn", notes: "The visible treaty article explicitly supplies Mar-hahvn for Marhavn; the complete rendering retains that guide with the ordinary title words.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ Ikos was a Chardonian warrior who fought during the [[Great War]]. He is remembe
 History does not record precisely Ikos' fate, though many believe he died fighting to protect [[Amani]] with [[Azzan]].
 
 %%^Metadata:names:v1%%
-- {"name": "Ikos", "language": "unknown", "pronunciation": "EE-koss", "notes": "The Chardonian analogue in [[Languages]] is Italian or Latin with occasional Classical Greek loans. This proposal keeps the written k hard, reads i as ee and o as a pure short o, and stresses the first syllable of the two-syllable name. Exact in-world vowel length is unrecorded.", "status": "proposed"}
+- {name: "Ikos", language: "unknown", pronunciation: "EE-koss", notes: "The Chardonian analogue in [[Languages]] is Italian or Latin with occasional Classical Greek loans. This proposal keeps the written k hard, reads i as ee and o as a pure short o, and stresses the first syllable of the two-syllable name. Exact in-world vowel length is unrecorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

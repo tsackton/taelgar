@@ -29,7 +29,7 @@ Lived in by an elf, [[Taurion]], until he was killed in the wars that led to the
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Tower of the Colossus", "role": "primary", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive title; no pronunciation guide is needed."}
+- {name: "Tower of the Colossus", role: "primary", language: "Common", status: "inferred", notes: "Plain-English descriptive title; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

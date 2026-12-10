@@ -35,7 +35,7 @@ CY 5713: The Battle of Dunmore, during which a massive stone titan of epic propo
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Dunmore", "language": "Sembaran", "pronunciation": "DUN-mor", "status": "documented"}
+- {name: "Dunmore", language: "Sembaran", pronunciation: "DUN-mor", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

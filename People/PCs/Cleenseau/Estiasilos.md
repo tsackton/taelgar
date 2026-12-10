@@ -23,7 +23,7 @@ POV: 1720s
 A strange egg hatched by [[Viepuck]] into a mysterious flying octopus creature. Curious but very alien.
 
 %%^Metadata:names:v1%%
-- {"name": "Es*tiasilos", "language": "unknown", "pronunciation": "ehs-tee-AH-see-lohs", "notes": "Cautious spelling-based proposal: initial Es as ehs, ti as tee, a as ah, si as see, and los as lohs. The asterisk is provisionally treated as an unspoken separator; its intended sound or function and the name language are not established.", "status": "proposed"}
+- {name: "Es*tiasilos", language: "unknown", pronunciation: "ehs-tee-AH-see-lohs", notes: "Cautious spelling-based proposal: initial Es as ehs, ti as tee, a as ah, si as see, and los as lohs. The asterisk is provisionally treated as an unspoken separator; its intended sound or function and the name language are not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

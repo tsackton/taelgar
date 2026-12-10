@@ -19,7 +19,7 @@ The Cairn Dor Sigil is a shimmering green mark associated with the disappearance
 The source and cause were not discovered until much later, when the lizardfolk [[Samso]] and the [[Silver Tempests]] traveled to [[Cairn Dor]] and discovered that the sigil was connected to the [[Shemra Azem]] and the sleepless queen of Cairn Dor, [[Yeshara]].
 
 %%^Metadata:names:v1%%
-- {"name": "Cairn Dor Sigil", "language": "unknown", "pronunciation": "KAIRN DOR SIJ-ul", "status": "proposed", "notes": "Cairn Dor follows the documented KAIRN DOR in [[Cairn Dor]]; Sigil uses ordinary English SIJ-ul. The complete compound pronunciation remains proposed."}
+- {name: "Cairn Dor Sigil", language: "unknown", pronunciation: "KAIRN DOR SIJ-ul", status: "proposed", notes: "Cairn Dor follows the documented KAIRN DOR in [[Cairn Dor]]; Sigil uses ordinary English SIJ-ul. The complete compound pronunciation remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

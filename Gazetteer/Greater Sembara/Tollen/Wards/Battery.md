@@ -21,7 +21,7 @@ should be a little swampy, not particularly pleasant - it is near the marshes at
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Battery", "language": "Common"}
+- {name: "Battery", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

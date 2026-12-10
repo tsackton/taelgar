@@ -38,9 +38,9 @@ The tower was destroyed in 1748 by [[Hralgar]] after he was freed, in retributio
 %%SECRET[v2:f07aae343a705a4e14f59749a2320b35]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Stormcaller Tower", "language": "unknown"}
-- {"name": "Pavantova", "role": "alias", "language": "Dunmari", "pronunciation": "puh-vun-TOH-vah", "status": "proposed", "notes": "Dunmari name recorded in the article. Pronunciation proposal uses the Hindi side of the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]: short unstressed a as uh, o as oh, final a as ah, ordinary p/n/t, and v as a soft v; the long-sounding o syllable is given reading stress. Exact vowels, stress and in-world phonology are unestablished; no etymology is asserted."}
-- {"name": "Tower of Wild Wind", "role": "translated", "language": "unknown", "notes": "English rendering of the Dunmari name Pavantova, recorded in the article."}
+- {name: "Stormcaller Tower", language: "unknown"}
+- {name: "Pavantova", role: "alias", language: "Dunmari", pronunciation: "puh-vun-TOH-vah", status: "proposed", notes: "Dunmari name recorded in the article. Pronunciation proposal uses the Hindi side of the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]: short unstressed a as uh, o as oh, final a as ah, ordinary p/n/t, and v as a soft v; the long-sounding o syllable is given reading stress. Exact vowels, stress and in-world phonology are unestablished; no etymology is asserted."}
+- {name: "Tower of Wild Wind", role: "translated", language: "unknown", notes: "English rendering of the Dunmari name Pavantova, recorded in the article."}
 %%^End%%
 
 %%^povNotes:v1%%

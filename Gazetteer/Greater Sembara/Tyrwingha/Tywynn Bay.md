@@ -19,7 +19,7 @@ POV: modern
 A narrow tidal estuary of the [[Western Gulf]], on the coast of [[Tyrwingha]]. The [[Aben]] drains into Tywynn Bay.
 
 %%^Metadata:names:v1%%
-- {"name": "Tywynn Bay", "language": "unknown", "pronunciation": "TOW-in BAY", "status": "proposed", "notes": "The Welsh analogue for Tyrwinghan in [[Languages]] supports a two-syllable Welsh-shaped reading with penultimate stress: TOW rhymes approximately with cow, treating yw as a vowel glide, the second y as a short i, and nn as one n; Bay is the ordinary English word. The spelling differs from a standard Tywyn-shaped form, so the exact in-world vowel and glide remain uncertain. Exact in-world pronunciation remains unconfirmed."}
+- {name: "Tywynn Bay", language: "unknown", pronunciation: "TOW-in BAY", status: "proposed", notes: "The Welsh analogue for Tyrwinghan in [[Languages]] supports a two-syllable Welsh-shaped reading with penultimate stress: TOW rhymes approximately with cow, treating yw as a vowel glide, the second y as a short i, and nn as one n; Bay is the ordinary English word. The spelling differs from a standard Tywyn-shaped form, so the exact in-world vowel and glide remain uncertain. Exact in-world pronunciation remains unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

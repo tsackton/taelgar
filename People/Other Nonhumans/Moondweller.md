@@ -24,7 +24,7 @@ He met the [[Silver Tempests]], and helped orient them to the events in the high
 %% vibe was very much a lone meditating mystic who had some unnatural control over the cold; but not really an adventurer so not someone who would join the fight. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Moondweller", "language": "unknown", "status": "documented"}
+- {name: "Moondweller", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

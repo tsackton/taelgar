@@ -23,7 +23,7 @@ Cadfael de Dufferin is a noble from [[Tyrwingha]], appointed Baron of [[Barony o
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Cadfael de Dufferin", "role": "primary", "language": "Tyrwinghan", "pronunciation": "KAD-vile deh dee-FEH-rin", "notes": "Tyrwinghan origin inferred from the subject’s cultural setting. Proposed from the Welsh analogue in [[Languages]]: Cadfael uses f as v and ae as the diphthong in aisle; Dufferin uses ff as f, southern Welsh u approximated by ee, and penultimate stress. The written de and surname may be adapted forms, so the complete reading is provisional.", "status": "proposed"}
+- {name: "Cadfael de Dufferin", role: "primary", language: "Tyrwinghan", pronunciation: "KAD-vile deh dee-FEH-rin", notes: "Tyrwinghan origin inferred from the subject’s cultural setting. Proposed from the Welsh analogue in [[Languages]]: Cadfael uses f as v and ae as the diphthong in aisle; Dufferin uses ff as f, southern Welsh u approximated by ee, and penultimate stress. The written de and surname may be adapted forms, so the complete reading is provisional.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

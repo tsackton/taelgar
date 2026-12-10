@@ -29,7 +29,7 @@ He has helped the [[Heroes of Cleenseau]] several times, both as a tracker in th
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Warin the Woodsman", "language": "Sembaran", "pronunciation": "wah-RAN the WOODZ-man", "status": "proposed", "notes": "The French strand of the Sembaran analogue in [[Languages]] suggests ah in the first syllable, a nasal final in (approximated AN), and final-syllable stress; initial w is retained as a cautious adaptation. The descriptive English title is read normally. The English-strand WAH-rin is a plausible alternative, so the complete pronunciation remains proposed."}
+- {name: "Warin the Woodsman", language: "Sembaran", pronunciation: "wah-RAN the WOODZ-man", status: "proposed", notes: "The French strand of the Sembaran analogue in [[Languages]] suggests ah in the first syllable, a nasal final in (approximated AN), and final-syllable stress; initial w is retained as a cautious adaptation. The descriptive English title is read normally. The English-strand WAH-rin is a plausible alternative, so the complete pronunciation remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -33,7 +33,7 @@ Mehrangeesa is a djinni from [[Sulmana]], a city of the [[Elemental Plane of Air
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Mehrangeesa", "language": "unknown", "pronunciation": "meh-ran-GEE-sah", "notes": "Cautious spelling-based proposal: four syllables, hard g, ee as in see, and proposed stress on GEE. The Primordial entry in [[Languages]] has no determined analogue or pronunciation rules; elemental identity alone does not establish the name's language.", "status": "proposed"}
+- {name: "Mehrangeesa", language: "unknown", pronunciation: "meh-ran-GEE-sah", notes: "Cautious spelling-based proposal: four syllables, hard g, ee as in see, and proposed stress on GEE. The Primordial entry in [[Languages]] has no determined analogue or pronunciation rules; elemental identity alone does not establish the name's language.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

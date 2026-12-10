@@ -28,7 +28,7 @@ POV: 1720
 A disciple of the Father, splitting time between [[Dallet]] and [[Beury]]. A cousin of the current baron, [[Isabeau d'Aslain]].
 
 %%^Metadata:names:v1%%
-- {"name": "Jean-Luc d'Aslain", "language": "unknown", "pronunciation": "zhahn-lük dahz-LANE", "status": "proposed", "notes": "French-shaped Jean-Luc follows the southern Sembaran analogue in [[Languages]]: j as zh, Jean with an approximately nasal ah, and Luc with a rounded ee vowel (ü); d'Aslain uses the recorded Ahz-lane in [[Aslain]] with the prefixed d. This is a proposed full-name combination, not an attested pronunciation."}
+- {name: "Jean-Luc d'Aslain", language: "unknown", pronunciation: "zhahn-lük dahz-LANE", status: "proposed", notes: "French-shaped Jean-Luc follows the southern Sembaran analogue in [[Languages]]: j as zh, Jean with an approximately nasal ah, and Luc with a rounded ee vowel (ü); d'Aslain uses the recorded Ahz-lane in [[Aslain]] with the prefixed d. This is a proposed full-name combination, not an attested pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

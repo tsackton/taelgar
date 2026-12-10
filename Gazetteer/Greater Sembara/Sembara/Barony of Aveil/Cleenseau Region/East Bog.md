@@ -19,7 +19,7 @@ A stretch of fifteen miles along the [[Great South Road]] between [[Beury]] and 
 During the [[Undead Attacks in Sembara]] this area was haunted by zombies.
 
 %%^Metadata:names:v1%%
-- {"name": "East Bog", "language": "unknown"}
+- {name: "East Bog", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

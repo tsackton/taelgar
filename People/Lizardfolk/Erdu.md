@@ -27,7 +27,7 @@ The death of his brother [[Edur]] by giant spiders has further soured his opinio
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Erdu", "language": "unknown", "pronunciation": "EHR-doo", "status": "proposed", "notes": "Basque-informed proposal using the Lizardling cultural analogue in Languages: e as eh, u as oo, and r before d as a pronounced rhotic. Initial stress is provisional; the exact personal-name language is not recorded."}
+- {name: "Erdu", language: "unknown", pronunciation: "EHR-doo", status: "proposed", notes: "Basque-informed proposal using the Lizardling cultural analogue in Languages: e as eh, u as oo, and r before d as a pronounced rhotic. Initial stress is provisional; the exact personal-name language is not recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

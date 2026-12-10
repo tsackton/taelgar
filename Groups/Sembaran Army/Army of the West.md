@@ -50,7 +50,7 @@ When Izgil was in Dunfry 2 months ago the people in town were mostly the 1st, 2
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Army of the West", "language": "Common", "status": "inferred", "notes": "The transparent English display form follows the Common-name convention in [[Languages]]."}
+- {name: "Army of the West", language: "Common", status: "inferred", notes: "The transparent English display form follows the Common-name convention in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

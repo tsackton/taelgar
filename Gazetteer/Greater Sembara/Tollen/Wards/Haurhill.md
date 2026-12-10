@@ -18,7 +18,7 @@ POV: modern
 Haurhill is a ward of [[Tollen]] built on the low rise west of the old city, overlooking the course of the [[Little River]]. This height of land was once the site of a Drankorian fort guarding the western approach and the Brooklawn suburbs, though the fort no longer stands intact. Narrow lanes climb the hill from [[Brooklawn Inner]] and [[Fairgate Inner]].
 
 %%^Metadata:names:v1%%
-- {"name":"Haurhill","language":"unknown","pronunciation":"HAWR-hil","status":"proposed","notes":"Proposed from the regional Tollish English analogue in Languages: sounded h, au as in haul, retained r, ordinary English hill, and first-element stress. Germanic or Slavic loans could yield a different reading; exact in-world phonology is not established. Email - More Tollen provisionally glosses the name as hill hill in Eastros and Westros without establishing a precise name language or pronunciation."}
+- {name: "Haurhill",language: "unknown",pronunciation: "HAWR-hil",status: "proposed",notes: "Proposed from the regional Tollish English analogue in Languages: sounded h, au as in haul, retained r, ordinary English hill, and first-element stress. Germanic or Slavic loans could yield a different reading; exact in-world phonology is not established. Email - More Tollen provisionally glosses the name as hill hill in Eastros and Westros without establishing a precise name language or pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

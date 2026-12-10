@@ -50,7 +50,7 @@ A few probable but not certain facts:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ardlas", "language": "unknown", "pronunciation": "ARD-lahs", "status": "proposed", "notes": "The Zimka settlement context here and the Zimkovan-speaking context in [[Zimka]] favor a Baltic-informed proposal using the Latvian option in [[Languages]]: initial stress, hard d and l, ah vowels, and a sounded final s. Lithuanian stress and a Sembaran French ard-LAH could differ; the source language and exact in-world pronunciation remain unknown."}
+- {name: "Ardlas", language: "unknown", pronunciation: "ARD-lahs", status: "proposed", notes: "The Zimka settlement context here and the Zimkovan-speaking context in [[Zimka]] favor a Baltic-informed proposal using the Latvian option in [[Languages]]: initial stress, hard d and l, ah vowels, and a sounded final s. Lithuanian stress and a Sembaran French ard-LAH could differ; the source language and exact in-world pronunciation remain unknown."}
 %%^End%%
 
 %%^povNotes:v1%%

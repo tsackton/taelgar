@@ -52,7 +52,7 @@ Dreamhaven is roughly congruent with the ancient elven kingdom of [[Ainumarya]] 
 >   *Dreamhaven waterfall*
 
 %%^Metadata:names:v1%%
-- {"name": "Dreamhaven", "language": "unknown"}
+- {name: "Dreamhaven", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

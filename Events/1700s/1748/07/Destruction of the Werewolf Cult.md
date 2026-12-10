@@ -22,7 +22,7 @@ Described in [[Session 38 (DuFr)]] and [[Session 39 (DuFr)]].
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Destruction of the Werewolf Cult", "language": "Common", "status": "inferred"}
+- {name: "Destruction of the Werewolf Cult", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

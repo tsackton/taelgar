@@ -23,7 +23,7 @@ Joram of Eshlem is an elderly [[Yo'nari]] veteran from [[Eshlem]] in [[Cairn Dor
 %% implication is that time passes differently somehow in Cairn Dor, but not entirely clear exactly how. possibly it is that time only passes in the brief periods when Cairn Dor is "awake", in the run up to wars %%
 
 %%^Metadata:names:v1%%
-- {"name": "Joram of Eshlem", "language": "unknown", "pronunciation": "yoh-RAHM of ESH-lem", "notes": "Proposed from the Hebrew side of the Deno'qai cultural analogue in Languages: J is read as y, a as ah, and sh as sh; final stress on Joram follows the Hebrew name pattern, while Eshlem's stress is tentative. The Yo'nari source language and exact in-world pronunciation are unestablished.", "status": "proposed"}
+- {name: "Joram of Eshlem", language: "unknown", pronunciation: "yoh-RAHM of ESH-lem", notes: "Proposed from the Hebrew side of the Deno'qai cultural analogue in Languages: J is read as y, a as ah, and sh as sh; final stress on Joram follows the Hebrew name pattern, while Eshlem's stress is tentative. The Yo'nari source language and exact in-world pronunciation are unestablished.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

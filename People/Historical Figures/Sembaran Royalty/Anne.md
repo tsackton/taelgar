@@ -39,7 +39,7 @@ That is, throughout the highland kingdoms in the 1560s-1580s the trend was towar
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Anne of Sewick", "language": "Sembaran", "pronunciation": "AN of SEH-wik", "status": "proposed", "notes": "Proposal from the English side of the Sembaran analogue in [[Languages]]: Anne retains the ordinary English name, Sewick uses short e and i, pronounced w and hard final k, with stress on its first syllable. The surname has no recorded pronunciation; SOO-ik or another inherited place-name reading would require human confirmation."}
+- {name: "Anne of Sewick", language: "Sembaran", pronunciation: "AN of SEH-wik", status: "proposed", notes: "Proposal from the English side of the Sembaran analogue in [[Languages]]: Anne retains the ordinary English name, Sewick uses short e and i, pronounced w and hard final k, with stress on its first syllable. The surname has no recorded pronunciation; SOO-ik or another inherited place-name reading would require human confirmation."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -29,7 +29,7 @@ Svolhas is bordered to the north and northeast by the rough, rolling hills of th
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Skullcleaver Clan", "language": "unknown"}
+- {name: "Skullcleaver Clan", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

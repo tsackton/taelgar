@@ -19,5 +19,5 @@ In Hamri, he received the water from the genie and set to work, capturing six ga
 Now heading to lizardfolk village to heal and begin to make restitution.
 
 %%^Metadata:names:v1%%
-- {"name": "Azar's Tale", "language": "Common", "status": "documented"}
+- {name: "Azar's Tale", language: "Common", status: "documented"}
 %%^End%%

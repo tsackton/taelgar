@@ -29,7 +29,7 @@ Another idea: much of the university was built on the ruins of the old eastern r
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "University of Tollen", "language": "unknown", "pronunciation": "yoo-nih-VER-sih-tee uhv TOL-en", "status": "proposed", "notes": "Proposal uses ordinary English University of and the Tollish English analogue in [[Languages]] for Tollen: initial stress, short o, and unstressed en. The complete name language and exact in-world pronunciation are unconfirmed."}
+- {name: "University of Tollen", language: "unknown", pronunciation: "yoo-nih-VER-sih-tee uhv TOL-en", status: "proposed", notes: "Proposal uses ordinary English University of and the Tollish English analogue in [[Languages]] for Tollen: initial stress, short o, and unstressed en. The complete name language and exact in-world pronunciation are unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

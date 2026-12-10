@@ -33,7 +33,7 @@ Her three children were: [[Arryn I]], [[Blanche II]], and [[Derik of Lils|Derik]
 %% No specific canonical details exist except in the various Sembaran documents scattered about Worldbuilding. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Elaine I", "language": "Sembaran", "role": "regnal", "notes": "Sembaran regnal form; the ordinary personal name and regnal number do not need a separate pronunciation guide.", "status": "inferred"}
+- {name: "Elaine I", language: "Sembaran", role: "regnal", notes: "Sembaran regnal form; the ordinary personal name and regnal number do not need a separate pronunciation guide.", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

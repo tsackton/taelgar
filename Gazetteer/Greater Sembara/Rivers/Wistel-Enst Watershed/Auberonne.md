@@ -24,7 +24,7 @@ The major river of the [[Barony of Aveil]], it flows from near [[Veltor]] just s
 The stretch from [[Peydon]] to [[Lake Rin]] is marked by a barge trail on the western banks, where horse-drawn barges can be seen carting wood and grain to Lake Rin especially after the spring floods. 
 
 %%^Metadata:names:v1%%
-- {"name": "Auberonne", "language": "Sembaran", "pronunciation": "Oh-beh-ron", "status": "documented"}
+- {name: "Auberonne", language: "Sembaran", pronunciation: "Oh-beh-ron", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

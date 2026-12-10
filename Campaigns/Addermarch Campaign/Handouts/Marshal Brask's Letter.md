@@ -16,5 +16,5 @@ You will be pleased to know [[Piri]] was well liked by his fellows. He raised ou
 (the letter trails off, obviously meant to be finished)
 
 %%^Metadata:names:v1%%
-- {"name": "Marshal Brask's Letter", "language": "unknown", "status": "inferred", "notes": "Descriptive work label; its title language is not established. Marshal, Brask and Letter have straightforward readings; [[Hildo Brask]] documents BRASK."}
+- {name: "Marshal Brask's Letter", language: "unknown", status: "inferred", notes: "Descriptive work label; its title language is not established. Marshal, Brask and Letter have straightforward readings; [[Hildo Brask]] documents BRASK."}
 %%^End%%

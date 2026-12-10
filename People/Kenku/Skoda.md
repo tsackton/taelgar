@@ -34,7 +34,7 @@ In early October 1748, she was captured by a recently awakened aboleth and dragg
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Skoda","language":"Kenku","pronunciation":"skoh-DAH","notes":"[[Wahacha]] explicitly lists Skoda among Kenku names. Using the Sioux analogue in [[Languages]], retain the written s-k cluster and plain d, with full oh and ah vowels rather than reducing the last vowel to schwa; second-syllable stress is a tentative adaptation because no exact in-world stress or spelling rule is recorded.","status":"proposed"}
+- {name: "Skoda",language: "Kenku",pronunciation: "skoh-DAH",notes: "[[Wahacha]] explicitly lists Skoda among Kenku names. Using the Sioux analogue in [[Languages]], retain the written s-k cluster and plain d, with full oh and ah vowels rather than reducing the last vowel to schwa; second-syllable stress is a tentative adaptation because no exact in-world stress or spelling rule is recorded.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

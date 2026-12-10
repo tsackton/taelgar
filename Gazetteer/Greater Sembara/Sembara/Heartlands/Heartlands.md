@@ -27,7 +27,7 @@ The heartlands is the economic center of Sembara and is based on two main commod
 The area around Fellburn and the Enst boasts numerous cattle and sheep, and is particularly known for its leather and cheese, both of which are traded throughout Sembara.
 
 %%^Metadata:names:v1%%
-- {"name": "Heartlands", "language": "Common", "status": "inferred", "notes": "Ordinary English descriptive regional name, following the Common naming guidance in [[Languages]]."}
+- {name: "Heartlands", language: "Common", status: "inferred", notes: "Ordinary English descriptive regional name, following the Common naming guidance in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

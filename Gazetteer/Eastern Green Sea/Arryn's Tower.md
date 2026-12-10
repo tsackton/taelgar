@@ -32,7 +32,7 @@ Meta/DM notes and campaign interactions:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Arryn's Tower", "language": "unknown", "pronunciation": "AIR-inz TOW-er", "status": "proposed", "notes": "The tower is named for Arryn of Tollen ([[Arryn]]). Proposed from the Tollish English analogue, with possible Germanic or Slavic loans, in [[Languages]]: Arryn like Aaron with first-syllable stress, possessive s voiced z, and ordinary English Tower. The exact name language and pronunciation are unrecorded."}
+- {name: "Arryn's Tower", language: "unknown", pronunciation: "AIR-inz TOW-er", status: "proposed", notes: "The tower is named for Arryn of Tollen ([[Arryn]]). Proposed from the Tollish English analogue, with possible Germanic or Slavic loans, in [[Languages]]: Arryn like Aaron with first-syllable stress, possessive s voiced z, and ordinary English Tower. The exact name language and pronunciation are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

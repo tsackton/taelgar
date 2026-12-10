@@ -20,7 +20,7 @@ POV: 1740
 Pandel is a halfling, originally from Chardon during its days as an imperial frontier, who traveled extensively around the [[Feywild]] before finding himself a guest at [[Lord Endless Ending's Manor|Lord Endless Ending's Manor]].
 
 %%^Metadata:names:v1%%
-- {"name": "Pandel", "language": "unknown", "pronunciation": "PAHN-del", "notes": "Proposed with the tentative Halfling/Igbo analogue in [[Languages]] in mind: open a (ah), e as in bed, and distinct p, n, d, and l. The closed syllables and stress are a cautious accommodation of the written form; the name’s language, tonal pattern, and exact in-world pronunciation are not established.", "status": "proposed"}
+- {name: "Pandel", language: "unknown", pronunciation: "PAHN-del", notes: "Proposed with the tentative Halfling/Igbo analogue in [[Languages]] in mind: open a (ah), e as in bed, and distinct p, n, d, and l. The closed syllables and stress are a cautious accommodation of the written form; the name’s language, tonal pattern, and exact in-world pronunciation are not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

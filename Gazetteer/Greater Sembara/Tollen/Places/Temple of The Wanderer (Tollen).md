@@ -23,7 +23,7 @@ The Temple of the Wanderer in [[Tollen]] is one of the largest and most ambitiou
 > *Temple of the Wanderer above the street*
 
 %%^Metadata:names:v1%%
-- {"name":"Temple of the Wanderer (Tollen)","language":"unknown","pronunciation":"TEM-puhl uhv thuh WAHN-der-er (TOL-en)","status":"proposed","notes":"The descriptive words use ordinary English. Tollen follows a proposed reading from the regional Tollish English analogue in Languages: initial stress, o as in doll, and a reduced second syllable. The specific name language and exact in-world pronunciation are not established."}
+- {name: "Temple of the Wanderer (Tollen)",language: "unknown",pronunciation: "TEM-puhl uhv thuh WAHN-der-er (TOL-en)",status: "proposed",notes: "The descriptive words use ordinary English. Tollen follows a proposed reading from the regional Tollish English analogue in Languages: initial stress, o as in doll, and a reduced second syllable. The specific name language and exact in-world pronunciation are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

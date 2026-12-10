@@ -21,7 +21,7 @@ A moderately sized market town about a half day's walk east of the [[Trellyn]]. 
 %% There is significant color in the "unlinked" backlinks %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ruthin", "language": "unknown", "pronunciation": "RITH-in", "status": "proposed", "notes": "The Welsh analogue for Tyrwinghan in [[Languages]] supports initial stress, Welsh u approximated as short i, th as in thin, and a second short-i syllable. RITH-in approximates the Welsh rh without requiring a special phonetic alphabet. The actual in-world name language and phonology are not explicitly recorded, so this is an analogue-informed proposal."}
+- {name: "Ruthin", language: "unknown", pronunciation: "RITH-in", status: "proposed", notes: "The Welsh analogue for Tyrwinghan in [[Languages]] supports initial stress, Welsh u approximated as short i, th as in thin, and a second short-i syllable. RITH-in approximates the Welsh rh without requiring a special phonetic alphabet. The actual in-world name language and phonology are not explicitly recorded, so this is an analogue-informed proposal."}
 %%^End%%
 
 %%^Metadata:map:v2%%

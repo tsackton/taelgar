@@ -24,7 +24,7 @@ Adra is the god of secrets, the quiet night, and darkness, a lovable trickster a
 %% needs some thought on holy symbol, also check dunmari calendar for feast days, and give a little thought to mystai %%
 
 %%^Metadata:names:v1%%
-- {"name": "Adra", "language": "unknown", "pronunciation": "AAD-rah", "status": "documented"}
+- {name: "Adra", language: "unknown", pronunciation: "AAD-rah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ POV: modern
 The wife of [[Reginald Essford]] and mother of [[Wymar Essford]].
 
 %%^Metadata:names:v1%%
-- {"name": "Celine Essford", "language": "Sembaran"}
+- {name: "Celine Essford", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

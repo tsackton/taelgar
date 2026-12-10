@@ -28,7 +28,7 @@ The youngest of [[Lizette Ausson|Lizette's]] children, a seamstress, weaver, and
 Her son Pierre is her constant companion, and she is the teacher and surrogate mother for many of her nieces and nephew and now grandchildren. She keeps in touch with a wide range of Isinguens across [[Duchy of Maseau|Maseau]], [[Sembara]], and even as far north as [[Tollen]].
 
 %%^Metadata:names:v1%%
-- {"name": "Giselle Ausson", "language": "Isinguese", "status": "proposed", "pronunciation": "zhee-ZEL oh-SOH(n)", "notes": "Proposed using the French side of the northern Isinguese analogue in [[Languages]]: initial g before i is zh, intervocalic s is z, Au is oh, ss stays s, and final on is nasal, indicated by (n). The Spanish-side alternative would sound the consonants and vowels differently; her northern Isinguer context favors the French reading, pending acceptance."}
+- {name: "Giselle Ausson", language: "Isinguese", status: "proposed", pronunciation: "zhee-ZEL oh-SOH(n)", notes: "Proposed using the French side of the northern Isinguese analogue in [[Languages]]: initial g before i is zh, intervocalic s is z, Au is oh, ss stays s, and final on is nasal, indicated by (n). The Spanish-side alternative would sound the consonants and vowels differently; her northern Isinguer context favors the French reading, pending acceptance."}
 %%^End%%
 
 %%^povNotes:v1%%

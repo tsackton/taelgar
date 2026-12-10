@@ -20,7 +20,7 @@ Some of its history was revealed by [[Mirror of the Past]]:
 ![[Ivory Scroll Cap Vision]]
 
 %%^Metadata:names:v1%%
-- {"name": "Ivory Scroll Case", "language": "unknown"}
+- {name: "Ivory Scroll Case", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

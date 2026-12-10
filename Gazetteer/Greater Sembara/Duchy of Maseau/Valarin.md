@@ -19,7 +19,7 @@ The largest city in the [[Duchy of Maseau]] and the seat of the Duke.
 %% Nothing canonical; probably needs details made up before being used %%
 
 %%^Metadata:names:v1%%
-- {"name":"Valarin","language":"unknown","pronunciation":"vah-lah-RAN","status":"proposed","notes":"French-informed southern Sembaran reading using [[Languages]]: open a vowels, a nasal final -in, and final-group prominence. The particular name language and exact in-world phonology are not documented."}
+- {name: "Valarin",language: "unknown",pronunciation: "vah-lah-RAN",status: "proposed",notes: "French-informed southern Sembaran reading using [[Languages]]: open a vowels, a nasal final -in, and final-group prominence. The particular name language and exact in-world phonology are not documented."}
 %%^End%%
 
 %%^Metadata:map:v2%%

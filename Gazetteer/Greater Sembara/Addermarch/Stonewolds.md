@@ -25,7 +25,7 @@ The Stonewolds are rugged, wooded hills west of [[Roscombe]]. Thickets and dryst
 %% DM: Travel cues and “these are my hills” hermit guidance, ogre and wolf at the cave mouth, and the rappel into darkness are outlined in [[Adventure 4 - Into the Underdark|Adventure 4 - Into the Underdark]]. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Stonewolds", "language": "unknown"}
+- {name: "Stonewolds", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

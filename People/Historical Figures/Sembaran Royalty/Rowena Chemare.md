@@ -19,7 +19,7 @@ POV: modern
 The wife of [[Robert I]], she was killed by bandits in the [[Aine Hills]].
 
 %%^Metadata:names:v1%%
-- {"name": "Rowena Chemare", "language": "Tollish", "pronunciation": "roh-WEE-nuh CHEM-air", "status": "proposed", "notes": "Proposed using the English analogue for Tollish in [[Languages]]: the ordinary English Rowena reading, ch as in chair, a short e in Chem-, and mare as in mare, with initial surname stress. Tollish permits Germanic and Slavic loans but no such derivation is recorded here; a French-style sheh-MAR would require a different adopted basis. The surname reading remains uncertain."}
+- {name: "Rowena Chemare", language: "Tollish", pronunciation: "roh-WEE-nuh CHEM-air", status: "proposed", notes: "Proposed using the English analogue for Tollish in [[Languages]]: the ordinary English Rowena reading, ch as in chair, a short e in Chem-, and mare as in mare, with initial surname stress. Tollish permits Germanic and Slavic loans but no such derivation is recorded here; a French-style sheh-MAR would require a different adopted basis. The surname reading remains uncertain."}
 %%^End%%
 
 %%^povNotes:v1%%

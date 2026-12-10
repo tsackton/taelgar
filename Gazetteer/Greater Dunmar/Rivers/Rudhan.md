@@ -24,7 +24,7 @@ Near its mouth stands [[Darba]], a walled port city perched above the flooded sw
 The Rudhan’s valley hosts a chain of small villages, often seasonally settled, along with waystations for travelers along the old [[Darba-Songara Road]]. Though no permanent bridges cross the river, it is easily forded in many places during the dry season. During the wet season, ferries provide crossings at many waystations, but the southern banks tend to flood and most travelers stay on the old Drankorian road, which crosses seasonal channels on stone causeways that seem to be able to withstand even the most intense floods.
 
 %%^Metadata:names:v1%%
-- {"name": "Rudhan", "language": "Dunmari", "pronunciation": "RUDH-un", "status": "documented", "notes": "Dunmari attribution and pronunciation accepted through human name review. The pronunciation follows the Hindi-informed Dunmari analogue in [[Languages]]: first u short as in put, dh an aspirated/breathy d rather than English th, final a reduced to uh, and first-syllable stress."}
+- {name: "Rudhan", language: "Dunmari", pronunciation: "RUDH-un", status: "documented", notes: "Dunmari attribution and pronunciation accepted through human name review. The pronunciation follows the Hindi-informed Dunmari analogue in [[Languages]]: first u short as in put, dh an aspirated/breathy d rather than English th, final a reduced to uh, and first-syllable stress."}
 %%^End%%
 
 %%^Metadata:map:v2%%

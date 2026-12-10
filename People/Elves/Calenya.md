@@ -22,7 +22,7 @@ Calenya of [[Orenlas]] is an elven poet who wrote extensively on the wonders and
 %% no ka invented; could be still alive in Orenlas, could be long passed on %%
 
 %%^Metadata:names:v1%%
-- {"name": "Calenya", "language": "Elvish", "pronunciation": "kah-LEN-yah", "notes": "Proposed from the Tolkien-Elvish analogue in [[Languages]] for this elven name: hard c, short eh, palatal ny, open a; initial stress is a tentative reading because the exact Elvish variety is not established.", "status": "documented"}
+- {name: "Calenya", language: "Elvish", pronunciation: "kah-LEN-yah", notes: "Proposed from the Tolkien-Elvish analogue in [[Languages]] for this elven name: hard c, short eh, palatal ny, open a; initial stress is a tentative reading because the exact Elvish variety is not established.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

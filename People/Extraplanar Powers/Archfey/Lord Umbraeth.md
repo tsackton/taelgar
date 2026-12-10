@@ -29,8 +29,8 @@ POV: modern
 Lord Umbraeth, the Gloomshaper, is the ruler of [[Duskmire]].
 
 %%^Metadata:names:v1%%
-- {"name": "Lord Umbraeth", "language": "unknown", "pronunciation": "lord um-BRAYTH", "notes": "Cautious spelling-based proposal: Lord has its ordinary English reading; Umbraeth uses an unstressed um, ae as ay, final th as in thin, and stress on BRAYTH. Sylvan has no fixed real-world analogue, and no accepted pronunciation or source language for this name was located.", "status": "proposed"}
-- {"name": "Gloomshaper", "role": "alias", "language": "Common", "notes": "Plain-English descriptive epithet; its Common form is inferred.", "status": "inferred"}
+- {name: "Lord Umbraeth", language: "unknown", pronunciation: "lord um-BRAYTH", notes: "Cautious spelling-based proposal: Lord has its ordinary English reading; Umbraeth uses an unstressed um, ae as ay, final th as in thin, and stress on BRAYTH. Sylvan has no fixed real-world analogue, and no accepted pronunciation or source language for this name was located.", status: "proposed"}
+- {name: "Gloomshaper", role: "alias", language: "Common", notes: "Plain-English descriptive epithet; its Common form is inferred.", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

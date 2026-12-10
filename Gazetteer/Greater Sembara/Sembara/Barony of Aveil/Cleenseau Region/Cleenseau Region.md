@@ -55,7 +55,7 @@ The central channels of the Enst, although swift flowing, have good, fine, sandy
 Good stone is not widely available although there is a small industry in Beury collecting hearthstones and bricks from the haunted villages in the bog, and also a good stone quarry on the south side of the Enst that is controlled by Rosalind and her family, although it is not active constantly.
 
 %%^Metadata:names:v1%%
-- {"name": "Cleenseau Region", "language": "unknown", "pronunciation": "Klen-sew REE-jun", "status": "proposed", "notes": "Complete-form proposal combines the accepted Klen-sew pronunciation in [[Cleenseau]] with ordinary English region; the language of the complete form is not established."}
+- {name: "Cleenseau Region", language: "unknown", pronunciation: "Klen-sew REE-jun", status: "proposed", notes: "Complete-form proposal combines the accepted Klen-sew pronunciation in [[Cleenseau]] with ordinary English region; the language of the complete form is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -18,7 +18,7 @@ The adventurers [[Rai]], [[Aerin]], [[Kyr]], and [[Beryl]], who defeated [[Cha'm
 <a href="https://tsackton.github.io/taelgarverse/taelgar-2/" target="_self">Or did they....?</a>
 
 %%^Metadata:names:v1%%
-- {"name": "Heroes of the Great War", "language": "Common"}
+- {name: "Heroes of the Great War", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

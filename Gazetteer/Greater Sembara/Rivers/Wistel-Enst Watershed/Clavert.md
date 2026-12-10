@@ -20,7 +20,7 @@ POV: modern
 The Clavert flows north from the flanks of [[Westcliff]] to the [[Enst]].
 
 %%^Metadata:names:v1%%
-- {"name":"Clavert","language":"unknown","status":"proposed","pronunciation":"klah-VEHR","notes":"Preferred French-strand Sembaran analogue proposal in [[Languages]]: kl, ah, open e, final prominence and silent final t. An English-strand KLA-vurt reading with sounded t is possible; exact language and phonology are unestablished."}
+- {name: "Clavert",language: "unknown",status: "proposed",pronunciation: "klah-VEHR",notes: "Preferred French-strand Sembaran analogue proposal in [[Languages]]: kl, ah, open e, final prominence and silent final t. An English-strand KLA-vurt reading with sounded t is possible; exact language and phonology are unestablished."}
 %%^End%%
 
 %%^Metadata:map:v2%%

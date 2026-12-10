@@ -22,8 +22,8 @@ The Maseau Gap is a broad saddle between the [[Mostreve Hills]] and the [[Salt H
 During the Drankorian Empire, this was referred to as the Val Masseum, the "valley beneath the mountains".
 
 %%^Metadata:names:v1%%
-- {"name": "Maseau Gap", "language": "Common", "status": "documented"}
-- {"name": "Val Masseum", "role": "historical", "language": "Drankorian", "meaning": "valley beneath the mountains", "status": "documented", "pronunciation": "wahl MAHS-seh-oom", "notes": "The article documents this Drankorian-era form and its meaning. Classical Latin-informed pronunciation from the Drankorian guidance in [[Languages]]: v as w, a as ah, doubled s, distinct e and u vowels, and antepenultimate stress in Masseum assuming a short penult; vowel lengths remain uncertain."}
+- {name: "Maseau Gap", language: "Common", status: "documented"}
+- {name: "Val Masseum", role: "historical", language: "Drankorian", meaning: "valley beneath the mountains", status: "documented", pronunciation: "wahl MAHS-seh-oom", notes: "The article documents this Drankorian-era form and its meaning. Classical Latin-informed pronunciation from the Drankorian guidance in [[Languages]]: v as w, a as ah, doubled s, distinct e and u vowels, and antepenultimate stress in Masseum assuming a short penult; vowel lengths remain uncertain."}
 %%^End%%
 
 %%^povNotes:v1%%

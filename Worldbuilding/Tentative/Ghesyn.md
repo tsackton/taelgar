@@ -13,9 +13,9 @@ POV: modern
 Ghesyn, often titled the Goddess of the End and the Hopeless One, is a feared figure associated with the curse of undeath, rumored to have been spawned from the union of [[G'Zab]] and [[Jinnik]]. 
 
 %%^Metadata:names:v1%%
-- {"name": "Ghesyn", "language": "unknown", "pronunciation": "GEH-sin", "status": "proposed", "notes": "Cautious spelling-based proposal: initial gh as hard g, short e, y as short i, and first-syllable stress. No name-specific pronunciation or source language is established in the consulted reference and discussion sources."}
-- {"name": "Goddess of the End", "role": "epithet", "language": "unknown", "status": "documented"}
-- {"name": "Hopeless One", "role": "epithet", "language": "unknown", "status": "documented"}
+- {name: "Ghesyn", language: "unknown", pronunciation: "GEH-sin", status: "proposed", notes: "Cautious spelling-based proposal: initial gh as hard g, short e, y as short i, and first-syllable stress. No name-specific pronunciation or source language is established in the consulted reference and discussion sources."}
+- {name: "Goddess of the End", role: "epithet", language: "unknown", status: "documented"}
+- {name: "Hopeless One", role: "epithet", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

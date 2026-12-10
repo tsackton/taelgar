@@ -26,7 +26,7 @@ POV: modern
 A professional outlaw and bandit involved in the [[Attempted Poisoning of Cleenseau]]. He was caught by the [[Heroes of Cleenseau]] and executed under sentence from [[Nicholas Wysson]].
 
 %%^Metadata:names:v1%%
-- {"name": "Jerome", "language": "unknown"}
+- {name: "Jerome", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

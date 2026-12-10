@@ -26,7 +26,7 @@ Father/patriach of clan
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Delig Hardstone", "language": "Dwarvish", "pronunciation": "DEH-lig HARD-stohn",  "status": "documented"}
+- {name: "Delig Hardstone", language: "Dwarvish", pronunciation: "DEH-lig HARD-stohn",  status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

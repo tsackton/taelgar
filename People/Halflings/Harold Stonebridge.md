@@ -33,7 +33,7 @@ Before [[Cleenseau - Session 08]], he tells you a couple of interesting things:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Harold Stonebridge", "language": "unknown"}
+- {name: "Harold Stonebridge", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

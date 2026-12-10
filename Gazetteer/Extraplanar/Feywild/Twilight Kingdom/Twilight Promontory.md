@@ -27,7 +27,7 @@ A door once stood here, leading to the [[27th House]], but it is gone now. All t
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Twilight Promontory", "language": "unknown"}
+- {name: "Twilight Promontory", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

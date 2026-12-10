@@ -19,7 +19,7 @@ An ancient road that runs from [[Tollen]] through [[Embry]] to [[Cassons]], and 
 It is in remarkably good repair, and for much of its length it is paved with wide, smooth stones with drainage ditches on both sides. According to legend many of the stones in the road are a thousand years old, and have never cracked.
 
 %%^Metadata:names:v1%%
-- {"name":"Great South Road","language":"unknown"}
+- {name: "Great South Road",language: "unknown"}
 %%^End%%
 
 %%^Metadata:map:v2%%

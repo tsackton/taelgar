@@ -28,7 +28,7 @@ A disciple of the Wyrdling, recently blessed with several miracles. They grew up
 Their story is [[El's Story|here]].
 
 %%^Metadata:names:v1%%
-- {"name": "El", "language": "Sembaran", "status": "inferred", "notes": "[[El's Story]] records that they discarded their former name when leaving Gowerbourne to seek Jor in Tollen; it does not record the former name or the derivation of El."}
+- {name: "El", language: "Sembaran", status: "inferred", notes: "[[El's Story]] records that they discarded their former name when leaving Gowerbourne to seek Jor in Tollen; it does not record the former name or the derivation of El."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -24,7 +24,7 @@ This horde began constructing a fortified warren a few miles south of [[Kharsan]
 %%SECRET[v2:fd9ae69571ca4bf7ef41d91127e700bd]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Grash's Horde", "language": "unknown", "pronunciation": "GRASH-iz HORD", "status": "proposed", "notes": "No accepted pronunciation or source language is established for [[Grash]]; its existing name entry is also proposed. Cautious spelling-based reading: Grash rhymes with ash, the possessive adds iz, and Horde uses ordinary English hord. The orc membership does not establish the commander’s name language."}
+- {name: "Grash's Horde", language: "unknown", pronunciation: "GRASH-iz HORD", status: "proposed", notes: "No accepted pronunciation or source language is established for [[Grash]]; its existing name entry is also proposed. Cautious spelling-based reading: Grash rhymes with ash, the possessive adds iz, and Horde uses ordinary English hord. The orc membership does not establish the commander’s name language."}
 %%^End%%
 
 %%^povNotes:v1%%

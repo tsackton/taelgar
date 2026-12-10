@@ -18,7 +18,7 @@ POV: modern
 An ancient barony in Sembara, historically aligned with the powerful [[Duchy of Wisford]].
 
 %%^Metadata:names:v1%%
-- {"name":"Barony of Ainwick","language":"unknown","pronunciation":"barony of AYN-wik","status":"proposed","notes":"Northern Sembaran English-informed proposal under [[Languages]]: ai as the vowel in day, initial stress in Ainwick, and a sounded w with short i in -wick. English place-name suffixes also permit a silent w, so AYN-ik remains an alternative; no name-specific rule is documented."}
+- {name: "Barony of Ainwick",language: "unknown",pronunciation: "barony of AYN-wik",status: "proposed",notes: "Northern Sembaran English-informed proposal under [[Languages]]: ai as the vowel in day, initial stress in Ainwick, and a sounded w with short i in -wick. English place-name suffixes also permit a silent w, so AYN-ik remains an alternative; no name-specific rule is documented."}
 %%^End%%
 
 %%^povNotes:v1%%

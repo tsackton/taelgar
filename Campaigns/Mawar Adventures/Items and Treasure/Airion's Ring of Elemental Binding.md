@@ -21,7 +21,7 @@ Azar used the ring to compel [[Nimessa]], a [[Marid|marid]] of the [[Elemental P
 The spent ring, no longer magical, remains a valuable gold-and-sapphire ring, given by Azar to [[Ovina]] as payment for the construction of a lead-lined box meant to quiet the [[Blood Knife]].
 
 %%^Metadata:names:v1%%
-- {"name": "Ring of Elemental Binding", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Ring of Elemental Binding", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -24,7 +24,7 @@ A warrior and general of the Dunmari during the [[Founding of Dunmar]]. The brot
 Born before the exodus of the Dunmari from their ancestral homelands far away.
 
 %%^Metadata:names:v1%%
-- {"name": "Asuddha", "role": "primary", "language": "Dunmari", "pronunciation": "uh-SOOD-dhuh", "notes": "Dunmari origin inferred from the subject’s cultural setting. Proposed from the Hindi side of the Hindi/Indo-Iranian analogue in [[Languages]]: a is reduced uh, u is oo, and ddh is a held dental d with a breathy release; stress and vowel length are tentative.", "status": "proposed"}
+- {name: "Asuddha", role: "primary", language: "Dunmari", pronunciation: "uh-SOOD-dhuh", notes: "Dunmari origin inferred from the subject’s cultural setting. Proposed from the Hindi side of the Hindi/Indo-Iranian analogue in [[Languages]]: a is reduced uh, u is oo, and ddh is a held dental d with a breathy release; stress and vowel length are tentative.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

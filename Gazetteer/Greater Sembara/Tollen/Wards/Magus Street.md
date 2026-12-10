@@ -22,7 +22,7 @@ cramped vibe - kind of Latin Quarter of Paris
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Magus Street","language":"unknown","pronunciation":"MAY-guhs STREET","status":"proposed","notes":"Proposed from the regional Tollish English analogue in Languages and the English word magus: initial stress, ay vowel, hard g, and reduced second vowel. Street is ordinary English. The specific name language and exact in-world pronunciation are not established."}
+- {name: "Magus Street",language: "unknown",pronunciation: "MAY-guhs STREET",status: "proposed",notes: "Proposed from the regional Tollish English analogue in Languages and the English word magus: initial stress, ay vowel, hard g, and reduced second vowel. Street is ordinary English. The specific name language and exact in-world pronunciation are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

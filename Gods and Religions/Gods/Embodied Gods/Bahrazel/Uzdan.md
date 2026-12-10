@@ -23,8 +23,8 @@ The patron of those who lead, whether armies or kingdoms, and worshipped as the 
 *See also: [[Ruler Thuhr]].*
 
 %%^Metadata:names:v1%%
-- {"name": "Uzdan", "language": "Dwarven", "pronunciation": "UZ-dahn", "status": "documented"}
-- {"name": "The Ruler", "role": "epithet", "language": "Dwarven", "status": "documented"}
+- {name: "Uzdan", language: "Dwarven", pronunciation: "UZ-dahn", status: "documented"}
+- {name: "The Ruler", role: "epithet", language: "Dwarven", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

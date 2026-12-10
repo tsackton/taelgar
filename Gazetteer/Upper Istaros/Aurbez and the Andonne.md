@@ -131,7 +131,7 @@ This time is when the Inn was founded, the mining and metal trade started, and t
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Aurbez and the Andonne", "language": "unknown", "pronunciation": "awr-BEZ and the ahn-DON", "status": "proposed", "notes": "Complete-name proposal. Aurbez follows the aur-bez base of the recorded demonym in [[Email - Player Background on Aurbez]], retaining pronounced z. The regional French influence documented in [[Languages]] favors final stress and Andonne with nasalized initial an approximated ahn, a sounded n in -onne, and silent final e. The exact name languages and phonology are unknown."}
+- {name: "Aurbez and the Andonne", language: "unknown", pronunciation: "awr-BEZ and the ahn-DON", status: "proposed", notes: "Complete-name proposal. Aurbez follows the aur-bez base of the recorded demonym in [[Email - Player Background on Aurbez]], retaining pronounced z. The regional French influence documented in [[Languages]] favors final stress and Andonne with nasalized initial an approximated ahn, a sounded n in -onne, and silent final e. The exact name languages and phonology are unknown."}
 %%^End%%
 
 %%^povNotes:v1%%

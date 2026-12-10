@@ -20,7 +20,7 @@ An elaborate shield from the [[Great War]] era, Dunmari design, found in [[Agata
 %%SECRET[v2:f45275c315116ba22755a85dcb17a397]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Dunmari Heirloom Shield", "language": "unknown", "pronunciation": "DUN-mar-ee HAIR-loom sheeld", "notes": "The Dunmar base is recorded as DUN-mar in [[Dunmar]]. The proposed demonym adds ee without changing that stress; Heirloom Shield uses ordinary English pronunciation. The complete descriptive name has no established source language.", "status": "proposed"}
+- {name: "Dunmari Heirloom Shield", language: "unknown", pronunciation: "DUN-mar-ee HAIR-loom sheeld", notes: "The Dunmar base is recorded as DUN-mar in [[Dunmar]]. The proposed demonym adds ee without changing that stress; Heirloom Shield uses ordinary English pronunciation. The complete descriptive name has no established source language.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

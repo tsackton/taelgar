@@ -25,7 +25,7 @@ very difficult to build on so forms a barrier to eastern/downriver expansion of 
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Greywash","language":"Common","status":"inferred","notes":"Transparent written-out place name under the Common naming convention in [[Languages]]."}
+- {name: "Greywash",language: "Common",status: "inferred",notes: "Transparent written-out place name under the Common naming convention in [[Languages]]."}
 %%^End%%
 
 %%^Metadata:map:v2%%

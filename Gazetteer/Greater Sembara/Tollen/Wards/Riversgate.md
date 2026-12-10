@@ -17,7 +17,7 @@ POV: modern
 Riversgate is the furthest‑west ward of Tollen along the Volta, where barges from upriver unload timber, grain, and other raw goods at the city’s river‑port.
 
 %%^Metadata:names:v1%%
-- {"name":"Riversgate","language":"unknown"}
+- {name: "Riversgate",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

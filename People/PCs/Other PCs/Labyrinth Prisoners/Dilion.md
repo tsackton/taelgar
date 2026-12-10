@@ -30,8 +30,8 @@ Dilon was captured while spending a few days in [[Lunacosta]], a coastal market 
 After escaping the manor, Dilon left with both Kaiko and the steampup, returning to the wilderness with no settled destination.
 
 %%^Metadata:names:v1%%
-- {"name":"Dilon","language":"unknown"}
-- {"name":"Dilion","role":"alternate spelling","language":"unknown","notes":"Alternate spelling retained in the note’s existing aliases and in the Labyrinths of the Lost records; no canonical display-name change is proposed."}
+- {name: "Dilon",language: "unknown"}
+- {name: "Dilion",role: "alternate spelling",language: "unknown",notes: "Alternate spelling retained in the note’s existing aliases and in the Labyrinths of the Lost records; no canonical display-name change is proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

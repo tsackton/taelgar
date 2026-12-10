@@ -30,7 +30,7 @@ Scholars of planar phenomena identify the Edge as an [[Extraplanar Weak Point|ex
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Edge of Echoes","language":"unknown"}
+- {name: "Edge of Echoes",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

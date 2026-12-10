@@ -22,7 +22,7 @@ His home is notable for the still-growing, hand-carved stone monument, shaped fr
 %% DM: [[Roscombe Ranger Camp]] - note that this note takes precedence if there are inconsistencies %%
 
 %%^Metadata:names:v1%%
-- {"name": "Arvanko's Homestead", "language": "Common", "status": "documented"}
+- {name: "Arvanko's Homestead", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

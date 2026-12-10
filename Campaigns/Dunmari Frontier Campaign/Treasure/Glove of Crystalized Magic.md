@@ -27,7 +27,7 @@ A glove constructed by [[Seeker]] in [[Shimmersong]], from shards of crystalized
 Improved by [[Faldrak Bronzehammer|Faldrak]] at the Elemental Forge.
 
 %%^Metadata:names:v1%%
-- {"name": "Glove of Crystalized Magic", "language": "unknown"}
+- {name: "Glove of Crystalized Magic", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ Chironides the Wanderer was a centaur philosopher who proposed and popularized a
 Though Chironides did not leave any written material behind, [[Marcion of Iridel]] drew on their arguments extensively in [[The Riven Veil]], which remains the primary modern source of Chironides' ideas, at least in scholarly communities.
 
 %%^Metadata:names:v1%%
-- {"name": "Chironides the Wanderer", "language": "unknown", "pronunciation": "khee-roh-NEE-dehs thuh WON-der-er", "notes": "Proposed using the provisional classical-Greek naming element for Centaur in [[Languages]]: ch as a breathed k, pure ee/oh vowels, and a Greek-style -ides ending with preferred stress on NEE. The exact source language and original Greek spelling are not established; the English epithet retains its ordinary reading.", "status": "proposed"}
+- {name: "Chironides the Wanderer", language: "unknown", pronunciation: "khee-roh-NEE-dehs thuh WON-der-er", notes: "Proposed using the provisional classical-Greek naming element for Centaur in [[Languages]]: ch as a breathed k, pure ee/oh vowels, and a Greek-style -ides ending with preferred stress on NEE. The exact source language and original Greek spelling are not established; the English epithet retains its ordinary reading.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

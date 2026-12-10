@@ -49,7 +49,7 @@ Five days later, the Spice Queen limped into port at the kenku town of Wahacha, 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Republic of Svolhas", "language": "unknown", "pronunciation": "reh-PUB-lik uhv ss-VOL-las", "status": "documented", "notes": "The Svolhas component retains this note’s accepted frontmatter pronunciation ss-VOL-las; Republic of uses its ordinary English reading."}
+- {name: "Republic of Svolhas", language: "unknown", pronunciation: "reh-PUB-lik uhv ss-VOL-las", status: "documented", notes: "The Svolhas component retains this note’s accepted frontmatter pronunciation ss-VOL-las; Republic of uses its ordinary English reading."}
 %%^End%%
 
 %%^povNotes:v1%%

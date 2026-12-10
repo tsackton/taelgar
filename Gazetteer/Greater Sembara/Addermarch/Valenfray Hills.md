@@ -20,7 +20,7 @@ POV: modern
 The Valenfray Hills form a broken east–west line of gentle, rolling hills between the [[Aure]] and the [[Maerwyn Mountains]], partially separating [[Addermarch]] from the [[Darkwood]]. Their western stretches are lightly forested, with the northwestern slopes often settled by foresters. The higher ground toward the [[Maerwyn Mountains|Maerwyns]] is rougher and cut by sharp ravines. The ridge line is heavily fortified, guarding Addermarch’s southern border against the [[Plaguelands]] and the Darkwood.
 
 %%^Metadata:names:v1%%
-- {"name": "Valenfray Hills", "language": "Addermarian", "status": "documented", "pronunciation": "VAL-en-fray HILZ", "notes": "The English strand of the Addermarian analogue in [[Languages]] gives v, short a, reduced middle e, fray with an ay vowel, and initial stress in Valenfray; Hills uses its ordinary English reading."}
+- {name: "Valenfray Hills", language: "Addermarian", status: "documented", pronunciation: "VAL-en-fray HILZ", notes: "The English strand of the Addermarian analogue in [[Languages]] gives v, short a, reduced middle e, fray with an ay vowel, and initial stress in Valenfray; Hills uses its ordinary English reading."}
 %%^End%%
 
 %%^povNotes:v1%%

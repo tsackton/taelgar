@@ -29,7 +29,7 @@ Originally the weapon of [[Camana]], the leader of [[Havdar]]'s scouts, who died
 %%SECRET[v2:d43319a7d22f5fac8fc7990038db00e5]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Flaming Bowstring", "language": "unknown"}
+- {name: "Flaming Bowstring", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -25,7 +25,7 @@ POV: modern
 The ruler of [[Dunmar]] during and after the [[Northern War]].
 
 %%^Metadata:names:v1%%
-- {"name": "Nayan Yarad", "language": "Dunmari", "pronunciation": "NUH-yun YAH-rahd", "status": "proposed", "notes": "Proposal using the Hindi side of the Dunmari Hindi-or-Persian analogue in [[Languages]]: Nayan uses short central a vowels, Yarad uses an open ah and a tapped r with a dental-like final d. The syllable emphasis is a reading aid, not an adopted in-world stress rule; a more uniformly open-vowel Persian-style reading remains possible."}
+- {name: "Nayan Yarad", language: "Dunmari", pronunciation: "NUH-yun YAH-rahd", status: "proposed", notes: "Proposal using the Hindi side of the Dunmari Hindi-or-Persian analogue in [[Languages]]: Nayan uses short central a vowels, Yarad uses an open ah and a tapped r with a dental-like final d. The syllable emphasis is a reading aid, not an adopted in-world stress rule; a more uniformly open-vowel Persian-style reading remains possible."}
 %%^End%%
 
 %%^povNotes:v1%%

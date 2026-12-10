@@ -25,7 +25,7 @@ POV: 1710s
 Quetin is a messenger and a member of the Army of the West.
 
 %%^Metadata:names:v1%%
-- {"name": "Quetin", "language": "Sembaran", "pronunciation": "kuh-TAN", "status": "unresolved", "notes": "The displayed Quetin conflicts with Quentin in the filename and [[Ida's Letter]]. For the current spelling, a French-pattern Sembaran reading from [[Languages]] gives qu as k, unstressed e as uh, and nasal in approximated by AN; Quentin would instead suggest kan-TAN. Resolve the spelling before accepting a pronunciation."}
+- {name: "Quetin", language: "Sembaran", pronunciation: "kuh-TAN", status: "unresolved", notes: "The displayed Quetin conflicts with Quentin in the filename and [[Ida's Letter]]. For the current spelling, a French-pattern Sembaran reading from [[Languages]] gives qu as k, unstressed e as uh, and nasal in approximated by AN; Quentin would instead suggest kan-TAN. Resolve the spelling before accepting a pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -35,7 +35,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Istaros Watershed","language":"unknown","status":"proposed","pronunciation":"ISS-tah-rohs WAW-ter-shed","notes":"Complete-form proposal combining the accepted Istaros pronunciation in [[Istaros]] with the ordinary English word watershed. Exact pronunciation of the complete name is not independently recorded."}
+- {name: "Istaros Watershed",language: "unknown",status: "proposed",pronunciation: "ISS-tah-rohs WAW-ter-shed",notes: "Complete-form proposal combining the accepted Istaros pronunciation in [[Istaros]] with the ordinary English word watershed. Exact pronunciation of the complete name is not independently recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

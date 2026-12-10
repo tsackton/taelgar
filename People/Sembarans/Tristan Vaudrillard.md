@@ -42,7 +42,7 @@ additional notes from email convo:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Tristan Vaudrillard", "language": "Sembaran", "pronunciation": "Tris-tan Voh-dree-yar", "status": "documented"}
+- {name: "Tristan Vaudrillard", language: "Sembaran", pronunciation: "Tris-tan Voh-dree-yar", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

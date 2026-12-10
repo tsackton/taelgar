@@ -24,7 +24,7 @@ Historically a much larger place that included much of the current [[Barony of D
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Marches of Brovna","language":"unknown","pronunciation":"marches of BROHV-nuh","status":"proposed","notes":"Northern Sembaran English-informed proposal using [[Languages]]: first-syllable stress, o as oh, sounded v, and a reduced final vowel. The Eastros family Balto-Slavic fallback could favor an unreduced final ah; no name-specific language or stress rule is documented."}
+- {name: "Marches of Brovna",language: "unknown",pronunciation: "marches of BROHV-nuh",status: "proposed",notes: "Northern Sembaran English-informed proposal using [[Languages]]: first-syllable stress, o as oh, sounded v, and a reduced final vowel. The Eastros family Balto-Slavic fallback could favor an unreduced final ah; no name-specific language or stress rule is documented."}
 %%^End%%
 
 %%^povNotes:v1%%

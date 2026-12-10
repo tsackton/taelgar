@@ -43,7 +43,7 @@ The jug has 3 uses each day, each of which can produce a single liquid. The maxi
 | Wine         | 1 gallon   |
 
 %%^Metadata:names:v1%%
-- {"name": "Ewer of Liquid", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Ewer of Liquid", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

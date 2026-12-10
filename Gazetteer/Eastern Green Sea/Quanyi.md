@@ -30,7 +30,7 @@ The anchored island, where sea elves live and harvest magical salt from the warm
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Quanyi", "language": "Elvish", "pronunciation": "KWAHN-yee", "status": "documented", "notes": "Spelling-based reading: q approximated as kw, a as ah, yi as yee, with initial stress. This reading does not establish a Chinese analogue or a general sea-elven sound rule."}
+- {name: "Quanyi", language: "Elvish", pronunciation: "KWAHN-yee", status: "documented", notes: "Spelling-based reading: q approximated as kw, a as ah, yi as yee, with initial stress. This reading does not establish a Chinese analogue or a general sea-elven sound rule."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ POV: modern
 A fire giant, who came out of the east in the early days of the [[Blood Years]], with a large army devoted to him. Defeated outside [[Tokra]] in the [[Fire War]].
 
 %%^Metadata:names:v1%%
-- {"name": "Mavdyr", "language": "Giant", "pronunciation": "MAHV-deer (round the lips for ee)", "notes": "Proposed from the Old Norse analogue for Giant in [[Languages]]: first-syllable stress, a as ah, v as a voiced fricative, and y as a front rounded vowel approximated by saying ee with rounded lips; both d and final r are sounded. Vowel length and exact in-world adaptation are not established.", "status": "proposed"}
+- {name: "Mavdyr", language: "Giant", pronunciation: "MAHV-deer (round the lips for ee)", notes: "Proposed from the Old Norse analogue for Giant in [[Languages]]: first-syllable stress, a as ah, v as a voiced fricative, and y as a front rounded vowel approximated by saying ee with rounded lips; both d and final r are sounded. Vowel length and exact in-world adaptation are not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

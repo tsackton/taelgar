@@ -16,7 +16,7 @@ POV: modern
 The Murky Wastes are a region of the [[Elemental Plane of Water]], traditionally catalogued by planar geographers. They are described as waters filled with pockets of silt and floating sediment, mixed with anoxic regions where no life can thrive.
 
 %%^Metadata:names:v1%%
-- {"name": "Murky Wastes", "language": "Common", "status": "inferred", "notes": "Transparent English place name; no pronunciation is needed."}
+- {name: "Murky Wastes", language: "Common", status: "inferred", notes: "Transparent English place name; no pronunciation is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -21,7 +21,7 @@ For most of the city's history, Brooklawn stood outside the walls, and was a sep
 The [[Little River]] now runs in a stone-lined channel through [[Brooklawn Inner]].
 
 %%^Metadata:names:v1%%
-- {"name": "Brooklawn", "language": "Common"}
+- {name: "Brooklawn", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

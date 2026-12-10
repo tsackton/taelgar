@@ -29,7 +29,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "d'Aslains", "language": "unknown", "pronunciation": "dahz-LANE", "status": "proposed", "notes": "The Aslain component has the recorded pronunciation Ahz-lane in [[Aslain]]. The proposed family form adds the d prefix and treats the written plural s as silent under the southern Sembaran French analogue in [[Languages]]. The complete family-name pronunciation and its language are not explicitly attested."}
+- {name: "d'Aslains", language: "unknown", pronunciation: "dahz-LANE", status: "proposed", notes: "The Aslain component has the recorded pronunciation Ahz-lane in [[Aslain]]. The proposed family form adds the d prefix and treats the written plural s as silent under the southern Sembaran French analogue in [[Languages]]. The complete family-name pronunciation and its language are not explicitly attested."}
 %%^End%%
 
 %%^povNotes:v1%%

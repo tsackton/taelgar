@@ -29,7 +29,7 @@ More details in [[Adventure 4 - Into the Underdark]]
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "West Stonewolds Caves", "language": "unknown"}
+- {name: "West Stonewolds Caves", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

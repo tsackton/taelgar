@@ -19,7 +19,7 @@ The Dyer’s Guildhall is among the more elaborate buildings in [[Guildgate]], a
 During [[Pyravela]], the Dyer’s Guildhall hosts one of the most coveted celebrations in the city—a riot of color, music, and food where priests of the Wyrdling mingle with merchants, nobles, and visiting artists, and where the first fireworks of the festival traditionally flare above Guildgate.
 
 %%^Metadata:names:v1%%
-- {"name": "Dyer's Guildhall", "language": "Common"}
+- {name: "Dyer's Guildhall", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

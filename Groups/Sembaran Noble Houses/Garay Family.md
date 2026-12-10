@@ -31,7 +31,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Garay Family", "language": "unknown", "pronunciation": "gah-REH FAM-uh-lee", "status": "proposed", "notes": "A French-informed proposal for Garay in its southern Sembaran setting, using the analogue in [[Languages]]: hard g, open ah, final ay as eh, and emphasis on the final surname syllable. The surname reading also matches the still-proposed component in [[Susanne Garay]]; that proposal is not an accepted source pronunciation. Family has its ordinary English reading. The exact name language and stress remain unestablished."}
+- {name: "Garay Family", language: "unknown", pronunciation: "gah-REH FAM-uh-lee", status: "proposed", notes: "A French-informed proposal for Garay in its southern Sembaran setting, using the analogue in [[Languages]]: hard g, open ah, final ay as eh, and emphasis on the final surname syllable. The surname reading also matches the still-proposed component in [[Susanne Garay]]; that proposal is not an accepted source pronunciation. Family has its ordinary English reading. The exact name language and stress remain unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%

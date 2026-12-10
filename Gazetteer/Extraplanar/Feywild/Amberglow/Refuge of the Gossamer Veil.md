@@ -53,7 +53,7 @@ Aeririos presumably possessed an [[Amberlight]], which may have been connected t
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Refuge of the Gossamer Veil", "language": "unknown"}
+- {name: "Refuge of the Gossamer Veil", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

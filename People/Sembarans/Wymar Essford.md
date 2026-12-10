@@ -37,7 +37,7 @@ In his childhood, he recalled overhearing his parents (Reginald and Celine). Reg
 
 
 %%^Metadata:names:v1%%
-- {"name": "Wymar Essford", "language": "Sembaran", "pronunciation": "WYE-mar ESS-ford", "status": "proposed", "notes": "Prefer the English Sembaran analogue in [[Languages]] for Wymar and the English-shaped Essford: initial w, y as in why, retained r, doubled ss as s, and initial surname stress. A French-style vee-MAR is possible; the preferred local reading remains proposed."}
+- {name: "Wymar Essford", language: "Sembaran", pronunciation: "WYE-mar ESS-ford", status: "proposed", notes: "Prefer the English Sembaran analogue in [[Languages]] for Wymar and the English-shaped Essford: initial w, y as in why, retained r, doubled ss as s, and initial surname stress. A French-style vee-MAR is possible; the preferred local reading remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

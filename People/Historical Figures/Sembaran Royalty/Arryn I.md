@@ -27,7 +27,7 @@ A ruler of Sembara and Tyrwingha. The eldest son of [[Elaine I]] and [[Cynan]]. 
 Rumors persist in Tyrwingha to this day that he never really died, and instead fled to [[Twilight's Grace]] to seek healing.
 
 %%^Metadata:names:v1%%
-- {"name": "Arryn I", "role": "regnal", "language": "unknown", "pronunciation": "AR-in the First", "notes": "Proposal using the Welsh analogue for Tyrwinghan in [[Languages]], given his Tyrwinghan princely identity: a as in father, final y as short i, and penultimate stress. The Sembaran English analogue permits AIR-in; the exact name language is not established.", "status": "proposed"}
+- {name: "Arryn I", role: "regnal", language: "unknown", pronunciation: "AR-in the First", notes: "Proposal using the Welsh analogue for Tyrwinghan in [[Languages]], given his Tyrwinghan princely identity: a as in father, final y as short i, and penultimate stress. The Sembaran English analogue permits AIR-in; the exact name language is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

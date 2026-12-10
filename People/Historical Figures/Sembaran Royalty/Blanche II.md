@@ -27,7 +27,7 @@ The second child of [[Elaine I]] and [[Cynan]]. Her son, [[Arryn II]], succeeds 
 %%  She dies in childbirth but why didn't magic save her? Pull info from timeline and other notes %%
 
 %%^Metadata:names:v1%%
-- {"name": "Blanche II", "language": "Sembaran"}
+- {name: "Blanche II", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

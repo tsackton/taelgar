@@ -21,7 +21,7 @@ The Pillar of Karth is a landmark of the [[Elemental Plane of Earth]]. It is a t
 The Pillar is rumored to stand at the very center of the plane. Some believe it is a remnant of the plane's creation and contains the raw essence of earth.
 
 %%^Metadata:names:v1%%
-- {"name": "Pillar of Karth", "language": "Terran", "pronunciation": "PIL-er uv KARTH", "status": "documented", "notes": "Spelling-based reading: ordinary English Pillar of, a single syllable for Karth, k as written, ar as in cart, and th as in thin. No general Terran sound rule is implied."}
+- {name: "Pillar of Karth", language: "Terran", pronunciation: "PIL-er uv KARTH", status: "documented", notes: "Spelling-based reading: ordinary English Pillar of, a single syllable for Karth, k as written, ar as in cart, and th as in thin. No general Terran sound rule is implied."}
 %%^End%%
 
 %%^povNotes:v1%%

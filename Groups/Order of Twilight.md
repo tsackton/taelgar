@@ -76,7 +76,7 @@ But I cannot rest until the temple I destroyed is restored."
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Order of Twilight", "language": "Common", "status": "inferred", "notes": "Plain English descriptive title of the religious order."}
+- {name: "Order of Twilight", language: "Common", status: "inferred", notes: "Plain English descriptive title of the religious order."}
 %%^End%%
 
 %%^povNotes:v1%%

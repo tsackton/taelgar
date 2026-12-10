@@ -19,7 +19,7 @@ POV: modern
 A quiet tavern near the [[University of Tollen]], with a reputation for good food and ale.
 
 %%^Metadata:names:v1%%
-- {"name": "The Fire and Stone", "language": "Common"}
+- {name: "The Fire and Stone", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

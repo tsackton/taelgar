@@ -30,7 +30,7 @@ The manor is just under 2,000 acres, with roughly 1,000 acres of farmland, 600 o
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Manor of Asineau", "language": "unknown", "pronunciation": "MAN-er uv ah-zee-noh", "status": "proposed", "notes": "Complete-form proposal combines ordinary English Manor of with the accepted Ah-zee-noh pronunciation in [[Asineau]]; the language of the complete form is not established."}
+- {name: "Manor of Asineau", language: "unknown", pronunciation: "MAN-er uv ah-zee-noh", status: "proposed", notes: "Complete-form proposal combines ordinary English Manor of with the accepted Ah-zee-noh pronunciation in [[Asineau]]; the language of the complete form is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

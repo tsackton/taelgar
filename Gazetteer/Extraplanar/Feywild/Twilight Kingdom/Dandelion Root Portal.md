@@ -28,7 +28,7 @@ In the [[Twilight Kingdom]], a portal in a ruined manor leads to the ruins of [[
 On the Material Plane, the crossing begins behind a hidden door in a root-covered subcellar beneath [[Dandelion House]]. Beyond the door, a narrow tunnel runs through the hollow center of a massive dry root, becoming bone-like before emerging through the ruined manor in the Twilight Kingdom.
 
 %%^Metadata:names:v1%%
-- {"name":"Dandelion Root Portal","language":"Common","status":"inferred","notes":"Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
+- {name: "Dandelion Root Portal",language: "Common",status: "inferred",notes: "Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

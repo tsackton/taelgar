@@ -26,7 +26,7 @@ It functions as a locus for the power of [[Shakun]] on the material plane, and m
 %%SECRET[v2:de024539516e9c19855fde1a78200618]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Heart of Shakun", "language": "unknown", "pronunciation": "HART uhv SHAH-koon", "status": "proposed", "notes": "The Shakun component follows the recorded SHAH-koon in [[Temple of Shakun]]; Heart of uses ordinary English. The complete compound pronunciation remains proposed."}
+- {name: "Heart of Shakun", language: "unknown", pronunciation: "HART uhv SHAH-koon", status: "proposed", notes: "The Shakun component follows the recorded SHAH-koon in [[Temple of Shakun]]; Heart of uses ordinary English. The complete compound pronunciation remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

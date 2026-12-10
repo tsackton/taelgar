@@ -23,7 +23,7 @@ Triggered by the [[Awakened Soul Disaster]], which led to the growth of the tita
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "War of the Ashen Horde", "language": "unknown"}
+- {name: "War of the Ashen Horde", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

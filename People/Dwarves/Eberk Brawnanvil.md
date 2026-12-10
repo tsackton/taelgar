@@ -28,7 +28,7 @@ Eberk is [[Riswynn]]'s great uncle, who helped her develop her divine magic, and
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Eberk Brawnanvil", "language": "unknown", "pronunciation": "EH-berk BRAWN-an-vil", "status": "proposed", "notes": "Eberk appears in the [[Dwarves]] naming list; the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses short e vowels, an audible r and hard final k, with tentative initial stress; the clan surname follows its trade-tongue rendering. Exact name-specific phonology is unrecorded."}
+- {name: "Eberk Brawnanvil", language: "unknown", pronunciation: "EH-berk BRAWN-an-vil", status: "proposed", notes: "Eberk appears in the [[Dwarves]] naming list; the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses short e vowels, an audible r and hard final k, with tentative initial stress; the clan surname follows its trade-tongue rendering. Exact name-specific phonology is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

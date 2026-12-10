@@ -33,8 +33,8 @@ Meta/DM notes and campaign interactions:
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Svinjo Mountains","language":"unknown","pronunciation":"SHEEF-nyo","status":"documented"}
-- {"name":"Hrimthur","role":"frost giant name","language":"unknown","pronunciation":"HREEM-thoor","status":"proposed","notes":"The visible article establishes the frost giant exonym. Proposal uses the Old Norse analogue for Giant in [[Languages]]: retain initial hr, stress the first syllable, read i as ee and th as in thin, and approximate u with oo. Vowel length and the exact source language remain unconfirmed."}
+- {name: "Svinjo Mountains",language: "unknown",pronunciation: "SHEEF-nyo",status: "documented"}
+- {name: "Hrimthur",role: "frost giant name",language: "unknown",pronunciation: "HREEM-thoor",status: "proposed",notes: "The visible article establishes the frost giant exonym. Proposal uses the Old Norse analogue for Giant in [[Languages]]: retain initial hr, stress the first syllable, read i as ee and th as in thin, and approximate u with oo. Vowel length and the exact source language remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

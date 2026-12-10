@@ -30,7 +30,7 @@ Derik III, 19 years old in 1508 DR, is sent to the north. Vostok at this point i
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Vimfrost's War", "language": "unknown", "pronunciation": "VIM-frosts WAR", "notes": "The Vimfrost component follows the accepted VIM-frost in [[Vimfrost]]; the possessive and War use ordinary English. The complete compound remains proposed.", "status": "proposed"}
+- {name: "Vimfrost's War", language: "unknown", pronunciation: "VIM-frosts WAR", notes: "The Vimfrost component follows the accepted VIM-frost in [[Vimfrost]]; the possessive and War use ordinary English. The complete compound remains proposed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

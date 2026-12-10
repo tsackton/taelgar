@@ -52,7 +52,7 @@ Open questions/comments:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Ko'zula", "language": "unknown", "pronunciation": "koh-zoo-LAH", "status": "proposed", "notes": "Proposed from the tribe's Deno'qai context and the Hebrew branch of the Hebrew-or-Arabic analogue in [[Languages]]: hard k, o as oh, voiced z, u as oo, a as ah, and tentative final stress. The apostrophe marks a syllable boundary without an assumed extra consonant. An Arabic-informed penultimate-stress koh-ZOO-lah is also possible; the name's language, vowel lengths, and in-world stress are not explicitly recorded."}
+- {name: "Ko'zula", language: "unknown", pronunciation: "koh-zoo-LAH", status: "proposed", notes: "Proposed from the tribe's Deno'qai context and the Hebrew branch of the Hebrew-or-Arabic analogue in [[Languages]]: hard k, o as oh, voiced z, u as oo, a as ah, and tentative final stress. The apostrophe marks a syllable boundary without an assumed extra consonant. An Arabic-informed penultimate-stress koh-ZOO-lah is also possible; the name's language, vowel lengths, and in-world stress are not explicitly recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

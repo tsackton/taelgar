@@ -29,7 +29,7 @@ He is devoted to the [[Rodnya Voknaz]], and has dedicated his life to the organi
 %%SECRET[v2:5b8570f474f0320020ddf93c4b086646]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Branek Mirov", "language": "unknown", "pronunciation": "BRAH-nyek MEE-ruhf", "status": "proposed", "notes": "Urskan context supports the Russian analogue for Urksan in [[Languages]]: initial br, ah, softened n before e, short final e, mee, and final v devoiced to f. Initial stress in each name is tentative; exact source language and in-world pronunciation are unconfirmed."}
+- {name: "Branek Mirov", language: "unknown", pronunciation: "BRAH-nyek MEE-ruhf", status: "proposed", notes: "Urskan context supports the Russian analogue for Urksan in [[Languages]]: initial br, ah, softened n before e, short final e, mee, and final v devoiced to f. Initial stress in each name is tentative; exact source language and in-world pronunciation are unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

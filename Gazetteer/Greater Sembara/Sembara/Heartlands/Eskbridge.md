@@ -19,7 +19,7 @@ POV: modern
 A fortified market town along the [[Enst]]. There is a bridge over the river here, one of only two bridges on the [[Enst]]. A border town between [[Sembara]] and [[Tyrwingha]].
 
 %%^Metadata:names:v1%%
-- {"name": "Eskbridge", "language": "Sembaran", "pronunciation": "ESK-brij", "status": "documented"}
+- {name: "Eskbridge", language: "Sembaran", pronunciation: "ESK-brij", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -40,7 +40,7 @@ After many years of adventuring, Hulda grew to middle age as an angry, unhappy a
 Hulda died in the DR 1360s, still waiting for [[Sembara]] to be established as a united monarchy.
 
 %%^Metadata:names:v1%%
-- {"name": "Hulda", "language": "Sembaran", "pronunciation": "HUL-duh", "status": "proposed", "notes": "The English strand of the Sembaran analogue in [[Languages]] supports an aspirated h, u as in full, first-syllable stress, and a reduced final a. Hulda comes from southern Sembara, where the French strand is also possible: that would omit h and round the first vowel. HUL-duh is a cautious proposed adaptation, not established phonology."}
+- {name: "Hulda", language: "Sembaran", pronunciation: "HUL-duh", status: "proposed", notes: "The English strand of the Sembaran analogue in [[Languages]] supports an aspirated h, u as in full, first-syllable stress, and a reduced final a. Hulda comes from southern Sembara, where the French strand is also possible: that would omit h and round the first vowel. HUL-duh is a cautious proposed adaptation, not established phonology."}
 %%^End%%
 
 %%^povNotes:v1%%

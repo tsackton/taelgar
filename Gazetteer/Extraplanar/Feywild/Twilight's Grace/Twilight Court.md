@@ -29,7 +29,7 @@ I don't expect it is _exactly_ every 25 years; 25 years before 1749 is 1724, whi
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Twilight Court","language":"unknown"}
+- {name: "Twilight Court",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

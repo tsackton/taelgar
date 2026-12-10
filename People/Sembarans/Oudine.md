@@ -24,7 +24,7 @@ POV: 1720
 A washerwoman from [[Underhill]], who died when her baby turned into a zombie and exploded. Some of the people think she has had several children with various different men, and lived at [[Tumbledown Farm]].
 
 %%^Metadata:names:v1%%
-- {"name": "Oudine", "language": "Sembaran", "pronunciation": "oo-DEEN", "notes": "Proposed from the French analogue in [[Languages]]: ou as oo, i as ee, silent final e.", "status": "proposed"}
+- {name: "Oudine", language: "Sembaran", pronunciation: "oo-DEEN", notes: "Proposed from the French analogue in [[Languages]]: ou as oo, i as ee, silent final e.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

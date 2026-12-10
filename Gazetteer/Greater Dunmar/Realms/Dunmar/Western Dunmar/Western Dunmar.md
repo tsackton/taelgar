@@ -19,7 +19,7 @@ Western Dunmar is a productive agricultural region, occupying the flat lands of 
 This is a land of savannas and rice paddies, small villages and semi-nomadic pastoralists, with strongly seasonal rainfall peaking during the summer monsoon. Winters are mostly dry, with warm afternoons, cool nights, and occasional morning fog, giving way to a brutally hot, dry season before the monsoon returns.
 
 %%^Metadata:names:v1%%
-- {"name": "Western Dunmar", "language": "unknown", "pronunciation": "WES-tern DUN-mar", "status": "proposed", "notes": "Dunmar is documented as DUN-mar in [[Dunmar]]; Western follows ordinary Common. The complete compound guide awaits acceptance."}
+- {name: "Western Dunmar", language: "unknown", pronunciation: "WES-tern DUN-mar", status: "proposed", notes: "Dunmar is documented as DUN-mar in [[Dunmar]]; Western follows ordinary Common. The complete compound guide awaits acceptance."}
 %%^End%%
 
 %%^povNotes:v1%%

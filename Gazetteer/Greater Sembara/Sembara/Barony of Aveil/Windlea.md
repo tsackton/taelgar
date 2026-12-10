@@ -18,7 +18,7 @@ POV: modern
 Windlea is a village on headwaters of the [[Leandre]], where it flows out of the [[Cleenseau Wood]] before joining the [[Auberonne]]. It is primarily known for an ancient temple of [[The Wanderer]] about a mile outside the town.
 
 %%^Metadata:names:v1%%
-- {"name": "Windlea", "language": "unknown", "pronunciation": "WIND-lee", "status": "proposed", "notes": "The English analogue for Sembaran in [[Languages]] supports wind as the ordinary short-i noun and lea as lee, with first-syllable stress. A WINE-dlee reading would require a different intended sense of wind, which is not established; retain this as a proposal. Exact in-world pronunciation remains unconfirmed."}
+- {name: "Windlea", language: "unknown", pronunciation: "WIND-lee", status: "proposed", notes: "The English analogue for Sembaran in [[Languages]] supports wind as the ordinary short-i noun and lea as lee, with first-syllable stress. A WINE-dlee reading would require a different intended sense of wind, which is not established; retain this as a proposal. Exact in-world pronunciation remains unconfirmed."}
 %%^End%%
 
 %%^Metadata:map:v2%%

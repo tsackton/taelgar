@@ -21,7 +21,7 @@ A collection of detailed, lifelike wooden carvings of people found in Agata's ho
 - [[Shandar|A middle aged man]], maybe 50, wearing stained and repeatedly mended riding clothes, with short cropped white hair, lightly tanned, with a bony, lined face and a bow and quiver on his back. Probably Dunmari, but the clothes are very archaic. Freed; but at the moment fairly catatonic and has not spoken.
 
 %%^Metadata:names:v1%%
-- {"name": "Agata's Wooden Figurines", "language": "unknown", "pronunciation": "AH-gah-tahz WUUD-en FIG-yuh-reenz", "status": "proposed", "notes": "Cautious spelling-based proposal for Agata with hard g, ah vowels and initial stress, possessive z, followed by ordinary English Wooden Figurines. The Sylvan guidance in Languages has no fixed analogue or phonology, and the name language is unrecorded; the component proposal in Agata is likewise unaccepted."}
+- {name: "Agata's Wooden Figurines", language: "unknown", pronunciation: "AH-gah-tahz WUUD-en FIG-yuh-reenz", status: "proposed", notes: "Cautious spelling-based proposal for Agata with hard g, ah vowels and initial stress, possessive z, followed by ordinary English Wooden Figurines. The Sylvan guidance in Languages has no fixed analogue or phonology, and the name language is unrecorded; the component proposal in Agata is likewise unaccepted."}
 %%^End%%
 
 %%^povNotes:v1%%

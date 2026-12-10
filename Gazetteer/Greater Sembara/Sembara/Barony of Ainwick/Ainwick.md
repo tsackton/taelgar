@@ -22,7 +22,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Ainwick", "language": "unknown", "pronunciation": "AYN-wik", "status": "proposed", "notes": "Preferred proposal from the English analogue available for Sembaran in [[Languages]]: ai as in rain, pronounced w in wick, short i, hard k, and initial stress. A French-influenced reading could instead nasalize Ain and use an ee-like final vowel; the name’s language and exact phonology are not established."}
+- {name: "Ainwick", language: "unknown", pronunciation: "AYN-wik", status: "proposed", notes: "Preferred proposal from the English analogue available for Sembaran in [[Languages]]: ai as in rain, pronounced w in wick, short i, hard k, and initial stress. A French-influenced reading could instead nasalize Ain and use an ee-like final vowel; the name’s language and exact phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

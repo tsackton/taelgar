@@ -27,8 +27,8 @@ The battle is remembered in local chronicles for the storm and lightning that ac
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Battle of Voltara", "language": "Common"}
-- {"name": "Battle of Lightning’s Wrath", "language": "Common", "role": "alias"}
+- {name: "Battle of Voltara", language: "Common"}
+- {name: "Battle of Lightning’s Wrath", language: "Common", role: "alias"}
 %%^End%%
 
 %%^povNotes:v1%%

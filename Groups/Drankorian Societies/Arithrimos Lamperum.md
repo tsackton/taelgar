@@ -36,7 +36,7 @@ After the destruction of the 27th House, Kallipseis escaped into the [[Multivers
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Arithrimos Lamperum", "language": "unknown", "pronunciation": "ah-RIT-ree-mohs LAHM-peh-room", "status": "proposed", "notes": "Proposed using the Drankorian Classical Latin analogue with occasional Classical Greek loans in [[Languages]]: th as a lightly aspirated t, pure ah/ee/oh/eh/oo vowels, and antepenultimate stress assuming short penultimate vowels. The spelling has no marked vowel lengths or recorded name-specific pronunciation; exact language and stress remain unconfirmed."}
+- {name: "Arithrimos Lamperum", language: "unknown", pronunciation: "ah-RIT-ree-mohs LAHM-peh-room", status: "proposed", notes: "Proposed using the Drankorian Classical Latin analogue with occasional Classical Greek loans in [[Languages]]: th as a lightly aspirated t, pure ah/ee/oh/eh/oo vowels, and antepenultimate stress assuming short penultimate vowels. The spelling has no marked vowel lengths or recorded name-specific pronunciation; exact language and stress remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

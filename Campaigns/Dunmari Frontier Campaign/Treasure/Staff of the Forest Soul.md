@@ -42,7 +42,7 @@ The spirit of [[Hralgar]] lingers in the staff, granting you access to storm gia
 - Ocean ki: You can expend this ki to....
 
 %%^Metadata:names:v1%%
-- {"name": "Staff of the Forest Soul", "language": "unknown"}
+- {name: "Staff of the Forest Soul", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

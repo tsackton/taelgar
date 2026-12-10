@@ -20,7 +20,7 @@ The Blood Plague was a deadly outbreak of a magical curse that spread north from
 than anything else - the exact effects and outcome is unclear %%
 
 %%^Metadata:names:v1%%
-- {"name": "Blood Plague", "language": "unknown"}
+- {name: "Blood Plague", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

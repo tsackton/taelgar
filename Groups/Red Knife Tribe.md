@@ -18,7 +18,7 @@ POV: 1740s
 The Red Knife tribe is a group of [[Goblins|goblins]] that occupy the rough lands in the foothills of the [[Fiatara Mountains]], northwest of [[Voltara]]. Though a nuisance to Voltara in the DR 1740s, since the rise and fall of [[Grumella]] they have not been regularly seen.
 
 %%^Metadata:names:v1%%
-- {"name": "Red Knife Tribe", "language": "unknown"}
+- {name: "Red Knife Tribe", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

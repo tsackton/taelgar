@@ -17,7 +17,7 @@ POV: modern
 A small village in the hills about a day and a half walk north of [[Veltor]], it is one of several small tin mining camps and villages in the [[Aveil Ridge]]. No road leads south to Veltor from here, but a rough track leads north towards the [[Wistel]] on which raw ores are transported.
 
 %%^Metadata:names:v1%%
-- {"name": "Beldor", "language": "unknown", "pronunciation": "bel-DOR", "notes": "Proposed from the French strand of the regional Sembaran analogue in [[Languages]]: e as in belle, audible l and d, rounded open o, final r, and final-syllable emphasis. The name-specific language and exact in-world phonology are unestablished.", "status": "proposed"}
+- {name: "Beldor", language: "unknown", pronunciation: "bel-DOR", notes: "Proposed from the French strand of the regional Sembaran analogue in [[Languages]]: e as in belle, audible l and d, rounded open o, final r, and final-syllable emphasis. The name-specific language and exact in-world phonology are unestablished.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%

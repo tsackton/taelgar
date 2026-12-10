@@ -48,7 +48,7 @@ Not sure if this is real anymore or not, given Addermarch game now set in 1715. 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "de Brunes", "language": "Sembaran", "pronunciation": "duh BROONZ", "status": "proposed", "notes": "Complete plural-family proposal from the accepted duh BROON surname component in [[Fazoth de Brune]], adding an ordinary voiced plural z. The source-given component takes precedence over a fresh French-analogue derivation; the plural family reading awaits confirmation."}
+- {name: "de Brunes", language: "Sembaran", pronunciation: "duh BROONZ", status: "proposed", notes: "Complete plural-family proposal from the accepted duh BROON surname component in [[Fazoth de Brune]], adding an ordinary voiced plural z. The source-given component takes precedence over a fresh French-analogue derivation; the plural family reading awaits confirmation."}
 %%^End%%
 
 %%^povNotes:v1%%

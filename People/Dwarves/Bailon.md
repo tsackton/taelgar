@@ -22,7 +22,7 @@ POV: 1740s
 Bailon is a mine forewoman, working in the deep mines beneath [[Tharn Todor]]. 
 
 %%^Metadata:names:v1%%
-- {"name": "Bailon", "language": "Dwarvish", "pronunciation": "BYE-lon", "notes": "Using the Tolkien Dwarvish analogue in Languages as broad guidance: ai as eye, a short o in lon, and initial stress; the exact in-world reading is unconfirmed.", "status": "documented"}
+- {name: "Bailon", language: "Dwarvish", pronunciation: "BYE-lon", notes: "Using the Tolkien Dwarvish analogue in Languages as broad guidance: ai as eye, a short o in lon, and initial stress; the exact in-world reading is unconfirmed.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

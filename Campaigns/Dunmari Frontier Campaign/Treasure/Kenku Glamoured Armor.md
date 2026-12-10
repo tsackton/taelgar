@@ -32,7 +32,7 @@ This suit was found in [[Grimbaskal's Hoard]], and later enhanced by [[Nahto]], 
 %%SECRET[v2:377596fdb8eea8f54894e749634bd886]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Kenku Glamoured Armor", "language": "unknown"}
+- {name: "Kenku Glamoured Armor", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

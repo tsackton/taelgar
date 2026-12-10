@@ -27,7 +27,7 @@ Viewed in [[Mirror of the Past]]:
 %%SECRET[v2:4ee3b267cf98fcce31653a791097e567]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Floating Disc Coin", "language": "unknown"}
+- {name: "Floating Disc Coin", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

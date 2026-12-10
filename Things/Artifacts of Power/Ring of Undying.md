@@ -32,7 +32,7 @@ The ring of undying was [[Session 88 (DuFr)|ultimately destroyed]] during the [[
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Ring of Undying", "language": "unknown"}
+- {name: "Ring of Undying", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

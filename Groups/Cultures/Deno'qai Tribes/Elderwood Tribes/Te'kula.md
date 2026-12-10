@@ -81,7 +81,7 @@ Session notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Te'kula", "language": "unknown", "pronunciation": "teh-koo-LAH", "status": "proposed", "notes": "Analogue-informed proposal from the Deno'qai cultural context and the Hebrew option in [[Languages]]: plain t and hard k, eh/oo/ah vowels, a syllable boundary at the apostrophe, and tentative final stress. The Arabic option leaves the written e and stress less certain. The name's source language and exact in-world phonology are not established."}
+- {name: "Te'kula", language: "unknown", pronunciation: "teh-koo-LAH", status: "proposed", notes: "Analogue-informed proposal from the Deno'qai cultural context and the Hebrew option in [[Languages]]: plain t and hard k, eh/oo/ah vowels, a syllable boundary at the apostrophe, and tentative final stress. The Arabic option leaves the written e and stress less certain. The name's source language and exact in-world phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

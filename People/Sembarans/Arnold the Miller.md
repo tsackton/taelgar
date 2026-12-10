@@ -22,7 +22,7 @@ POV: 1710s
 The miller in [[Asineau]]. Overweight, and with a disagreeable personality and slovenly appearance. Hates lizardfolk.
 
 %%^Metadata:names:v1%%
-- {"name":"Arnold the Miller","language":"Sembaran","status":"documented"}
+- {name: "Arnold the Miller",language: "Sembaran",status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -36,7 +36,7 @@ Integrate notes from sembara history here
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Bertram II", "role": "primary", "language": "Sembaran", "notes": "Sembaran regnal form inferred from the subject’s dynasty and realm; the ordinary personal name and regnal numeral need no pronunciation guide.", "status": "inferred"}
+- {name: "Bertram II", role: "primary", language: "Sembaran", notes: "Sembaran regnal form inferred from the subject’s dynasty and realm; the ordinary personal name and regnal numeral need no pronunciation guide.", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

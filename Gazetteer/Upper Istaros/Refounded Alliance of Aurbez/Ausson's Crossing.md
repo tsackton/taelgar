@@ -25,7 +25,7 @@ The name is from the founding family, the Aussons, i.e. see [[Giselle Ausson]], 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ausson's Crossing", "language": "unknown", "pronunciation": "ah-SOHNZ KRAW-sing", "derivedFrom": "Ausson", "status": "proposed", "notes": "The existing editorial comment identifies the founding Ausson family as the namesake and the cart tracks crossing the Maseau–Dunmar Road as the second element. The complete pronunciation uses the accepted ah-SOHN surname in [[Arnaud Ausson]], adds voiced possessive z, and uses the ordinary Common reading of Crossing. The compound language and full pronunciation are not independently documented."}
+- {name: "Ausson's Crossing", language: "unknown", pronunciation: "ah-SOHNZ KRAW-sing", derivedFrom: "Ausson", status: "proposed", notes: "The existing editorial comment identifies the founding Ausson family as the namesake and the cart tracks crossing the Maseau–Dunmar Road as the second element. The complete pronunciation uses the accepted ah-SOHN surname in [[Arnaud Ausson]], adds voiced possessive z, and uses the ordinary Common reading of Crossing. The compound language and full pronunciation are not independently documented."}
 %%^End%%
 
 %%^povNotes:v1%%

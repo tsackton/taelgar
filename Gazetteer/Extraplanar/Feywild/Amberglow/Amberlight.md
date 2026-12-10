@@ -21,7 +21,7 @@ Amberlights are intricate crystal lanterns infused with the light of the sunset 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name":"Amberlight","language":"unknown"}
+- {name: "Amberlight",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

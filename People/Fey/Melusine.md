@@ -24,7 +24,7 @@ A water nymph in [[Amberglow]]. She resides in a small, secluded grotto near a r
 %%SECRET[v2:dc41ddc4626ec2c2a439355b65706d99]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Melusine", "language": "unknown", "pronunciation": "meh-loo-SEEN", "notes": "Cautious spelling-based proposal using short meh, oo for u, s as s, and stressed seen for sine; [[Languages]] supplies no fixed Sylvan analogue, and no name-specific pronunciation is recorded.", "status": "proposed"}
+- {name: "Melusine", language: "unknown", pronunciation: "meh-loo-SEEN", notes: "Cautious spelling-based proposal using short meh, oo for u, s as s, and stressed seen for sine; [[Languages]] supplies no fixed Sylvan analogue, and no name-specific pronunciation is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

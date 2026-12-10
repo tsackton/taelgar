@@ -35,7 +35,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Shakun Mystai", "language": "unknown", "pronunciation": "SHAH-koon mis-TIE", "status": "proposed", "notes": "The Shakun component follows the accepted SHAH-koon in [[Temple of Shakun]]. No complete-name language or pronunciation is recorded. The Mystai proposal uses the Persian side of the Hindi/Persian Dunmari analogue in [[Languages]], adapting y to short i, retaining st, and reading ai as eye; final stress is a reading aid. A Hindi-oriented ai could instead suggest eh. The compound remains proposed, not adopted phonology."}
+- {name: "Shakun Mystai", language: "unknown", pronunciation: "SHAH-koon mis-TIE", status: "proposed", notes: "The Shakun component follows the accepted SHAH-koon in [[Temple of Shakun]]. No complete-name language or pronunciation is recorded. The Mystai proposal uses the Persian side of the Hindi/Persian Dunmari analogue in [[Languages]], adapting y to short i, retaining st, and reading ai as eye; final stress is a reading aid. A Hindi-oriented ai could instead suggest eh. The compound remains proposed, not adopted phonology."}
 %%^End%%
 
 %%^povNotes:v1%%

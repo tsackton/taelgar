@@ -59,7 +59,7 @@ In the end, the new order shifted power from the university-affiliated [[Hetaeri
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Chardonian Chalyte Trade Reforms", "language": "unknown", "pronunciation": "CHAR-din-ee-un KAL-ih-teh TRAYD ree-FORMZ", "status": "proposed", "notes": "Chardonian preserves the accepted CHAR-din of [[Chardon]] with an English adjectival ending. For chalyte, the Latin and occasional Greek analogue for Chardonian in [[Languages]] suggests hard ch as k, short a, y approximated by ih, pronounced final e as eh, and first-syllable stress if the penultimate vowel is short. Trade Reforms is ordinary English. The mineral name has no established language or phonology; its vowel lengths and adaptation, including a possible English mineral ending, require human confirmation."}
+- {name: "Chardonian Chalyte Trade Reforms", language: "unknown", pronunciation: "CHAR-din-ee-un KAL-ih-teh TRAYD ree-FORMZ", status: "proposed", notes: "Chardonian preserves the accepted CHAR-din of [[Chardon]] with an English adjectival ending. For chalyte, the Latin and occasional Greek analogue for Chardonian in [[Languages]] suggests hard ch as k, short a, y approximated by ih, pronounced final e as eh, and first-syllable stress if the penultimate vowel is short. Trade Reforms is ordinary English. The mineral name has no established language or phonology; its vowel lengths and adaptation, including a possible English mineral ending, require human confirmation."}
 %%^End%%
 
 %%^povNotes:v1%%

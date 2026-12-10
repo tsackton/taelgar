@@ -24,8 +24,8 @@ POV: 1748
 A dwarven monk, retired adventurer, and barkeep; owner of a bar in Chardon. Summoned to repay a debt he owed through marriage, from his now ex-wife's clan, the Ironcorns. Not happy about it.
 
 %%^Metadata:names:v1%%
-- {"name": "Rothfis", "language": "unknown", "pronunciation": "ROT-fiss", "notes": "No name-specific language or pronunciation is recorded. Proposal uses the Tolkien-Dwarvish cultural naming analogue in [[Languages]], with first-syllable stress, short o and i, and th adapted as an aspirated t; this is a tentative cultural analogy, not an adopted in-world sound rule.", "status": "proposed"}
-- {"name": "Rothfis Stonefist", "role": "full name", "language": "unknown", "pronunciation": "ROT-fiss STOHN-fist", "notes": "The full form is recorded in [[Session 68 (DuFr)]]. Pronunciation combines the tentative Tolkien-Dwarvish-informed Rothfis proposal with the ordinary English reading of Stonefist; the name language remains unestablished.", "status": "proposed"}
+- {name: "Rothfis", language: "unknown", pronunciation: "ROT-fiss", notes: "No name-specific language or pronunciation is recorded. Proposal uses the Tolkien-Dwarvish cultural naming analogue in [[Languages]], with first-syllable stress, short o and i, and th adapted as an aspirated t; this is a tentative cultural analogy, not an adopted in-world sound rule.", status: "proposed"}
+- {name: "Rothfis Stonefist", role: "full name", language: "unknown", pronunciation: "ROT-fiss STOHN-fist", notes: "The full form is recorded in [[Session 68 (DuFr)]]. Pronunciation combines the tentative Tolkien-Dwarvish-informed Rothfis proposal with the ordinary English reading of Stonefist; the name language remains unestablished.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

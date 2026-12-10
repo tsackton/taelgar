@@ -22,7 +22,7 @@ POV: modern
 A large lake along the upper [[Semb]].
 
 %%^Metadata:names:v1%%
-- {"name": "Lake Derwent", "language": "Sembaran", "status": "documented", "pronunciation": "layk DUR-went", "notes": "The northern English analogue for Sembaran in [[Languages]] gives initial stress, er as in fur, an unstressed second syllable, and a sounded final t in Derwent; Lake uses its ordinary English reading."}
+- {name: "Lake Derwent", language: "Sembaran", status: "documented", pronunciation: "layk DUR-went", notes: "The northern English analogue for Sembaran in [[Languages]] gives initial stress, er as in fur, an unstressed second syllable, and a sounded final t in Derwent; Lake uses its ordinary English reading."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ A mysterious feature, likely hidden in the Cinder Wastes.
 %%SECRET[v2:9dc25be216de73d09728d2185b6feffa]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Oracle's Pyre", "language": "unknown"}
+- {name: "Oracle's Pyre", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

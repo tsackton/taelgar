@@ -49,7 +49,7 @@ Shimmering pools of quicksilver can be found throughout Khatridun. Most, but not
 
 
 %%^Metadata:names:v1%%
-- {"name": "Khatridun", "language": "Dwarvish", "pronunciation": "KHAHT-ree-dun", "status": "documented"}
+- {name: "Khatridun", language: "Dwarvish", pronunciation: "KHAHT-ree-dun", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

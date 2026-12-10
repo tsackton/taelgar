@@ -22,7 +22,7 @@ POV: 1720
 A niece of [[Isabeau D'Aslain]], residing part-time in [[Veltor]] as a fostered family member. Curious about magic yet apprehensive of its moral risks.
 
 %%^Metadata:names:v1%%
-- {"name": "Esme d'Aslain", "language": "Sembaran", "pronunciation": "ez-MAY dahz-LAYN", "notes": "Esme follows the southern Sembaran French analogue in [[Languages]], read as Esmé with final ay. The surname retains the recorded Ahz-lane pronunciation in [[Aslain]], with the prefixed d pronounced. The user accepted this full-name pronunciation; the spelling remains unchanged.", "status": "documented"}
+- {name: "Esme d'Aslain", language: "Sembaran", pronunciation: "ez-MAY dahz-LAYN", notes: "Esme follows the southern Sembaran French analogue in [[Languages]], read as Esmé with final ay. The surname retains the recorded Ahz-lane pronunciation in [[Aslain]], with the prefixed d pronounced. The user accepted this full-name pronunciation; the spelling remains unchanged.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

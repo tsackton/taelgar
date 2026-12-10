@@ -13,7 +13,7 @@ POV: modern
 The Aben Garrison is an [[Army of Mostreve]] post near the headwaters of the [[Aben]] in the [[Maerwyn Mountains|Maerwyns]]. It houses the Red Camp of the Color Guard and serves as a gathering place for [[Rangers]].
 
 %%^Metadata:names:v1%%
-- {"name": "Aben Garrison", "language": "unknown", "pronunciation": "AY-ben GAR-ih-sun", "status": "proposed", "notes": "Complete-form proposal uses the accepted AY-ben in [[Aben]] and the ordinary English reading GAR-ih-sun for Garrison. The complete compound and its source language are not independently attested."}
+- {name: "Aben Garrison", language: "unknown", pronunciation: "AY-ben GAR-ih-sun", status: "proposed", notes: "Complete-form proposal uses the accepted AY-ben in [[Aben]] and the ordinary English reading GAR-ih-sun for Garrison. The complete compound and its source language are not independently attested."}
 %%^End%%
 
 %%^povNotes:v1%%

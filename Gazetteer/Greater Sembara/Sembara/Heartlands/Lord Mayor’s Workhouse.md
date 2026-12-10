@@ -17,7 +17,7 @@ POV: modern
 An orphanage and workhouse in [[Embry]] run by the city government. All orphans are expected to work hard here, although historically it was a place from which apprenticeships and gainful employment were possible.
 
 %%^Metadata:names:v1%%
-- {"name": "Lord Mayor’s Workhouse", "language": "Common", "status": "inferred"}
+- {name: "Lord Mayor’s Workhouse", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -17,7 +17,7 @@ POV: modern
 Fontwick is a small upland village on the edges of the [[Stonewolds]], a cluster of stone cottages gathered around a spring. Its folk tend sheep and some cattle on the rough grasses between rocky outcrops and cut timber from coppiced lots.
 
 %%^Metadata:names:v1%%
-- {"name": "Fontwick", "language": "unknown", "pronunciation": "FONT-wik", "status": "proposed", "notes": "[[Addermarch Village Names]] explicitly proposes FONT-wik in its French/English draft list. This remains provisional Worldbuilding guidance, not an accepted in-world pronunciation: font has the short English o and wick ends in k. The regional guidance in [[Languages]] permits both French and English influence; an entirely French treatment of font would instead nasalize its vowel."}
+- {name: "Fontwick", language: "unknown", pronunciation: "FONT-wik", status: "proposed", notes: "[[Addermarch Village Names]] explicitly proposes FONT-wik in its French/English draft list. This remains provisional Worldbuilding guidance, not an accepted in-world pronunciation: font has the short English o and wick ends in k. The regional guidance in [[Languages]] permits both French and English influence; an entirely French treatment of font would instead nasalize its vowel."}
 %%^End%%
 
 %%^Metadata:map:v2%%

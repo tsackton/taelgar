@@ -21,7 +21,7 @@ POV: 1030s
 Thalestria is a Drankorian wizard, [[Menestheus|Menestheus's]] master, and the head of the [[Arithrimos Lamperum]]. She tricked [[Lord Endless Ending]] into the sending bargain that binds the Lord to send mortal guests toward the [[27th House]] when the clock strikes zero.
 
 %%^Metadata:names:v1%%
-- {"name": "Thalestria", "language": "unknown", "pronunciation": "tah-LES-tree-ah", "status": "proposed", "notes": "Proposed from the Drankorian Classical Latin analogue, allowing a Greek-derived aspirated t for th, separate i-a vowels, and antepenultimate stress if the penultimate vowel is short; vowel quantity and the name language are unconfirmed."}
+- {name: "Thalestria", language: "unknown", pronunciation: "tah-LES-tree-ah", status: "proposed", notes: "Proposed from the Drankorian Classical Latin analogue, allowing a Greek-derived aspirated t for th, separate i-a vowels, and antepenultimate stress if the penultimate vowel is short; vowel quantity and the name language are unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

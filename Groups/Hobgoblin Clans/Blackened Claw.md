@@ -21,7 +21,7 @@ POV: modern
 A hobgoblin clan formerly based in northern [[Dunmar]]. Destroyed by the Dunmari during the [[Northern War]].
 
 %%^Metadata:names:v1%%
-- {"name": "Blackened Claw Clan", "language": "unknown"}
+- {name: "Blackened Claw Clan", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

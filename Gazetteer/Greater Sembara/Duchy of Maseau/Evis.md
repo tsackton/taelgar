@@ -33,7 +33,7 @@ Armed with letters of recommendation from the March and Lilibet, and a broad fam
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Evis", "language": "unknown", "pronunciation": "ay-VEE", "status": "proposed", "notes": "Proposed from the French analogues for southern Sembaran and northern Isinguese in [[Languages]], appropriate regional guidance for Maseau: initial e as ay, v retained, i as ee, silent final s, and final-syllable stress. The name language and whether the final s is sounded are unconfirmed."}
+- {name: "Evis", language: "unknown", pronunciation: "ay-VEE", status: "proposed", notes: "Proposed from the French analogues for southern Sembaran and northern Isinguese in [[Languages]], appropriate regional guidance for Maseau: initial e as ay, v retained, i as ee, silent final s, and final-syllable stress. The name language and whether the final s is sounded are unconfirmed."}
 %%^End%%
 
 %%^Metadata:map:v2%%

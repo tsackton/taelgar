@@ -20,7 +20,7 @@ Breda Mistweaver is a cloud giant mystic, famous in human scholarly circles chie
 %% probably lived somewhere in the Northwest Coast in the years prior to the Great War; her fate during and after the Great War is not recorded %%
 
 %%^Metadata:names:v1%%
-- {"name": "Breda Mistweaver", "language": "unknown", "pronunciation": "BREH-dah MIST-wee-ver", "status": "proposed", "notes": "Proposed using the Old Norse analogue for Giant in [[Languages]] as contextual guidance: first-syllable stress and a short e in Breda; Mistweaver is read as the ordinary English compound. The language and exact in-world pronunciation of the displayed form are not established."}
+- {name: "Breda Mistweaver", language: "unknown", pronunciation: "BREH-dah MIST-wee-ver", status: "proposed", notes: "Proposed using the Old Norse analogue for Giant in [[Languages]] as contextual guidance: first-syllable stress and a short e in Breda; Mistweaver is read as the ordinary English compound. The language and exact in-world pronunciation of the displayed form are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -21,7 +21,7 @@ A civil war fought between [[Sura|Nayan Sura]] and her brother, [[Nayan Karnas]]
 - (DR:: 1748-12-24): Sura's confidant and captain, [[Havdar]], arrives in [[Songara]] to fortify border defenses for an expected retaliation by the Chardonian legions
 
 %%^Metadata:names:v1%%
-- {"name": "Sibling War", "language": "unknown"}
+- {name: "Sibling War", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

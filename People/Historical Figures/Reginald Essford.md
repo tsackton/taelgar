@@ -31,7 +31,7 @@ He was known as a careful steward of the town, and Cleenseau thrived and grew un
 %% Some hints that he knew [[Essford Manor]] was built on the ruins of a hobgoblin site of mass human slaughter and that he was afraid of the dead and perhaps was responsible for some of the wards beneath Essford Manor %%
 
 %%^Metadata:names:v1%%
-- {"name": "Reginald Essford", "language": "unknown", "status": "documented"}
+- {name: "Reginald Essford", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

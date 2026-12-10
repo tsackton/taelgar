@@ -27,7 +27,7 @@ Roman is a dapper, silver-haired gentleman who runs [[The Silver Wolf]], a high-
 %%SECRET[v2:ee7d418238381cb0a3cc30b65a1a6e40]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Roman", "language": "unknown", "pronunciation": "rah-MAHN", "status": "proposed", "notes": "Proposed from the Russian analogue for Urksan in [[Languages]]: stress the second syllable, reduce the first o toward ah, and retain the r and n consonants; exact in-world pronunciation is unrecorded."}
+- {name: "Roman", language: "unknown", pronunciation: "rah-MAHN", status: "proposed", notes: "Proposed from the Russian analogue for Urksan in [[Languages]]: stress the second syllable, reduce the first o toward ah, and retain the r and n consonants; exact in-world pronunciation is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

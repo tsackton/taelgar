@@ -110,7 +110,7 @@ There are more notes in Discord than copied here.
  %%
 
 %%^Metadata:names:v1%%
-- {"name": "Duskmire", "language": "unknown"}
+- {name: "Duskmire", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

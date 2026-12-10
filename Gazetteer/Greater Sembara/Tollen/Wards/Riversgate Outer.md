@@ -18,7 +18,7 @@ POV: modern
 Riversgate Outer sprawls beyond the western gate along the river and road, a rough district of log‑yards, sawpits, and cheap lodgings that serves as the main center of the timber trade coming down the Volta.
 
 %%^Metadata:names:v1%%
-- {"name": "Riversgate Outer", "language": "Common"}
+- {name: "Riversgate Outer", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

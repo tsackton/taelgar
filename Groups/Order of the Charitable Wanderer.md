@@ -27,7 +27,7 @@ Oathsworn of the Charitable Wanderer are likely to be found walking (or riding) 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Order of the Charitable Wanderer", "language": "Common", "status": "inferred", "notes": "The transparent English display form follows the Common-name convention in [[Languages]]."}
+- {name: "Order of the Charitable Wanderer", language: "Common", status: "inferred", notes: "The transparent English display form follows the Common-name convention in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

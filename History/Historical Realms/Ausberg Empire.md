@@ -23,7 +23,7 @@ This is a name stolen from some early 2000s era text in the post-Campaign-1 worl
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Ausberg Empire", "language": "unknown", "pronunciation": "OWSS-berg EM-pyre", "notes": "Cautious spelling-based proposal: au read as ow in cow, unvoiced s, first-syllable stress in Ausberg, and ordinary English Empire; the source language is not established.", "status": "proposed"}
+- {name: "Ausberg Empire", language: "unknown", pronunciation: "OWSS-berg EM-pyre", notes: "Cautious spelling-based proposal: au read as ow in cow, unvoiced s, first-syllable stress in Ausberg, and ordinary English Empire; the source language is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

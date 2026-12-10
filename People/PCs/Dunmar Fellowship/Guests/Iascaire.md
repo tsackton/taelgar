@@ -24,7 +24,7 @@ POV: 1748
 A Deno’qai druid and devotee of the tanshi [[Istari]], the spirit of intense fire, and especially the forest fires that renew the land. Expert fisherman; travels with a wildfire companion. After bidding [[Delwath]] farewell, returned to his role among the Deno’qai of the [[Ko'zula]] tribe.
 
 %%^Metadata:names:v1%%
-- {"name": "Iascaire", "language": "unknown", "pronunciation": "yah-SKAI-reh", "notes": "Proposed adaptation using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]]: initial Ia as ya, sc as sk, ai as eye, final e as eh, and penultimate stress. The exact name language and treatment of this nonstandard transliteration are unrecorded.", "status": "proposed"}
+- {name: "Iascaire", language: "unknown", pronunciation: "yah-SKAI-reh", notes: "Proposed adaptation using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]]: initial Ia as ya, sc as sk, ai as eye, final e as eh, and penultimate stress. The exact name language and treatment of this nonstandard transliteration are unrecorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

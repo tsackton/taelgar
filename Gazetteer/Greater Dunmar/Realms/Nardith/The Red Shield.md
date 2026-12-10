@@ -18,7 +18,7 @@ POV: 1740s
 The Red Shield is a tavern in [[Tharn Todor]], owned and run by the parents of the dwarven ranger [[Oskar]], often serving as a meeting point for travelers to the city.
 
 %%^Metadata:names:v1%%
-- {"name": "The Red Shield", "language": "Common", "status": "inferred", "notes": "The displayed tavern name consists entirely of ordinary English words; no pronunciation is needed."}
+- {name: "The Red Shield", language: "Common", status: "inferred", notes: "The displayed tavern name consists entirely of ordinary English words; no pronunciation is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

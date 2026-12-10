@@ -21,7 +21,7 @@ Songara is located in the productive [[Songara Plains]] on the western edge of t
 Songara's economy is based on trade, but it has seen its wealth and power diminish with the growth of the [[Darba]]-[[Chardon]] oceanic trade. The decline in cross-Dunmar traffic, and the concomitant decline in [[Dunmari Economy#Land Ownership|tithes paid by travelers]] for the favor of the [[Dunmari Religion|Dunmari gods]], has also had a significant impact on Songara's economy. However, Songara remains the center of the breeding, rearing, and trade of the famous Dunmari horses, with thriving horse markets.
 
 %%^Metadata:names:v1%%
-- {"name": "Songara", "language": "unknown", "pronunciation": "sohn-GAH-rah", "notes": "Proposal from the Dunmari cultural context and the Hindi or Persian analogue in [[Languages]], favoring a Hindi-informed reading: o is oh, ng is the voiced cluster in finger, g is hard, and the two a vowels are rendered ah. Stress and vowel lengths are tentative; a Persian-informed adaptation could stress the final syllable. The name's own language is not explicitly attested.", "status": "proposed"}
+- {name: "Songara", language: "unknown", pronunciation: "sohn-GAH-rah", notes: "Proposal from the Dunmari cultural context and the Hindi or Persian analogue in [[Languages]], favoring a Hindi-informed reading: o is oh, ng is the voiced cluster in finger, g is hard, and the two a vowels are rendered ah. Stress and vowel lengths are tentative; a Persian-informed adaptation could stress the final syllable. The name's own language is not explicitly attested.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%

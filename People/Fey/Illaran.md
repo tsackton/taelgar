@@ -36,7 +36,7 @@ Physically, Illaran is dwarf-like: short and stout. His most distinguishable fea
 %%SECRET[v2:1bf4d8bd3e9f61263799270c669a8d1a]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Illaran", "language": "unknown", "pronunciation": "ee-LAH-rahn", "notes": "Proposed using the Classical Greek tendency noted for Fey names in Languages: i as ee, a as ah, ll as l, and a provisional penultimate stress. Sylvan’s analogue is explicitly undetermined, so this is a naming-pattern proposal rather than an adopted phonological rule; the name’s language is not established.", "status": "proposed"}
+- {name: "Illaran", language: "unknown", pronunciation: "ee-LAH-rahn", notes: "Proposed using the Classical Greek tendency noted for Fey names in Languages: i as ee, a as ah, ll as l, and a provisional penultimate stress. Sylvan’s analogue is explicitly undetermined, so this is a naming-pattern proposal rather than an adopted phonological rule; the name’s language is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

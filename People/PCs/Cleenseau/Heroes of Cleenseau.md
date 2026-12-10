@@ -24,7 +24,7 @@ The heroes consist of:
 * [[Viepuck]], a teenaged orphan from [[Embry]], a devotee of a mysterious mind from far away
 
 %%^Metadata:names:v1%%
-- {"name": "Heroes of Cleenseau", "language": "unknown", "pronunciation": "HEER-ohz uv Klen-sew", "status": "proposed", "notes": "Proposed complete reading combines ordinary English Heroes of with the documented Klen-sew pronunciation in [[Cleenseau]]; the complete group form has not been accepted."}
+- {name: "Heroes of Cleenseau", language: "unknown", pronunciation: "HEER-ohz uv Klen-sew", status: "proposed", notes: "Proposed complete reading combines ordinary English Heroes of with the documented Klen-sew pronunciation in [[Cleenseau]]; the complete group form has not been accepted."}
 %%^End%%
 
 %%^povNotes:v1%%

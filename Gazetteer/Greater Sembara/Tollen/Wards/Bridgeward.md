@@ -17,7 +17,7 @@ POV: modern
 A district in [[Tollen]], on the northern side of the [[Volta]] from the [[Tollen Bridge]]. A major center of commercial activity in the city, with numerous market streets.
 
 %%^Metadata:names:v1%%
-- {"name":"Bridgeward","language":"unknown"}
+- {name: "Bridgeward",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

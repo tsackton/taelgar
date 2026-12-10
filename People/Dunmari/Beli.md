@@ -29,7 +29,7 @@ In March 1748, helped the [[Dunmar Fellowship]] battle giant hyenas attacking Ka
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Beli", "language": "unknown", "pronunciation": "BAY-lee", "notes": "Using the Dunmari cultural context and the Hindi-or-other-Indo-Iranian analogue in [[Languages]], this proposal prefers a Hindi-like reading: e is a clear eh/ay vowel without a strong English glide, i is ee, b and l retain their ordinary consonant sounds, and the first syllable receives light emphasis. A Persian-influenced beh-LEE reading is also possible; the exact name language is unrecorded.", "status": "proposed"}
+- {name: "Beli", language: "unknown", pronunciation: "BAY-lee", notes: "Using the Dunmari cultural context and the Hindi-or-other-Indo-Iranian analogue in [[Languages]], this proposal prefers a Hindi-like reading: e is a clear eh/ay vowel without a strong English glide, i is ee, b and l retain their ordinary consonant sounds, and the first syllable receives light emphasis. A Persian-influenced beh-LEE reading is also possible; the exact name language is unrecorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

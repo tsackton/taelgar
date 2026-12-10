@@ -25,7 +25,7 @@ POV: 1740s
 Osrik is a prominent and wealthy dwarf, one of the elite of [[Zarkandur]]. He is also [[Brelith]]'s father and [[Diesa]]'s husband.
 
 %%^Metadata:names:v1%%
-- {"name": "Osrik Shockstone", "language": "Dwarvish", "pronunciation": "OS-rik SHOK-stohn", "status": "documented", "notes": "The [[Languages]] guidance uses Tolkien Dwarvish for dwarven naming. Proposal uses short o and i vowels, an audible r and hard k, with tentative initial stress; the clan surname follows its transparent trade-tongue form. No name-specific pronunciation is recorded."}
+- {name: "Osrik Shockstone", language: "Dwarvish", pronunciation: "OS-rik SHOK-stohn", status: "documented", notes: "The [[Languages]] guidance uses Tolkien Dwarvish for dwarven naming. Proposal uses short o and i vowels, an audible r and hard k, with tentative initial stress; the clan surname follows its transparent trade-tongue form. No name-specific pronunciation is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -42,7 +42,7 @@ In late April 1720, Odo came to [[Asineau]] with his younger brother [[Samuel Co
 %% See [[Destruction of Eftly (Email)]] for some background information %%
 
 %%^Metadata:names:v1%%
-- {"name": "Odo Cordwaner", "language": "Sembaran", "pronunciation": "OH-doh KORD-way-ner", "notes": "Proposed from the English analogue in [[Languages]]: OH-doh and hard-c, first-stressed KORD-way-ner; surname vowels are uncertain.", "status": "proposed"}
+- {name: "Odo Cordwaner", language: "Sembaran", pronunciation: "OH-doh KORD-way-ner", notes: "Proposed from the English analogue in [[Languages]]: OH-doh and hard-c, first-stressed KORD-way-ner; surname vowels are uncertain.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

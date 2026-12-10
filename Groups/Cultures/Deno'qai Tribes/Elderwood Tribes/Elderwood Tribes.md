@@ -31,7 +31,7 @@ Villages are led by a local chief, usually elected by all adults of the village;
 Separate from the chiefs, each village has a Godcaller who speaks for and interprets the will of the tanshi, and organizes sacrifices as needed.
 
 %%^Metadata:names:v1%%
-- {"name": "Elderwood Tribes of the Deno'qai", "language": "unknown", "pronunciation": "ELL-der-wood tribes of the deh-noh-KAI", "status": "proposed", "notes": "Mixed descriptive title and ethnonym. The English words retain their ordinary reading; the Deno'qai component is proposed from the Hebrew-or-Arabic analogue in [[Languages]], with e as eh, o as oh, q approximated by k, ai as eye, and tentative final stress. The exact in-world vowels, stress, and source language of the complete title are not established."}
+- {name: "Elderwood Tribes of the Deno'qai", language: "unknown", pronunciation: "ELL-der-wood tribes of the deh-noh-KAI", status: "proposed", notes: "Mixed descriptive title and ethnonym. The English words retain their ordinary reading; the Deno'qai component is proposed from the Hebrew-or-Arabic analogue in [[Languages]], with e as eh, o as oh, q approximated by k, ai as eye, and tentative final stress. The exact in-world vowels, stress, and source language of the complete title are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

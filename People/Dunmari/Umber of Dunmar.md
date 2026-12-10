@@ -21,7 +21,7 @@ POV: 1748
 A Dunmari suffering under the curse of lycanthropy caused by the [[Fraternity of the Empty Moon]], killed by the party in [[Tokra]].
 
 %%^Metadata:names:v1%%
-- {"name":"Umber of Dunmar","language":"unknown","pronunciation":"UHM-ber of DUN-mar","notes":"DUN-mar is documented in [[Dunmar]]. For Umber, the Hindi option for Dunmari in [[Languages]] guides a tentative short central first vowel, plain m and b, and a lightly tapped r, with initial stress. A Persian-oriented oom-BEHR is another possible adaptation; neither the given name's language nor its pronunciation is recorded, so the full reading remains proposed.","status":"proposed"}
+- {name: "Umber of Dunmar",language: "unknown",pronunciation: "UHM-ber of DUN-mar",notes: "DUN-mar is documented in [[Dunmar]]. For Umber, the Hindi option for Dunmari in [[Languages]] guides a tentative short central first vowel, plain m and b, and a lightly tapped r, with initial stress. A Persian-oriented oom-BEHR is another possible adaptation; neither the given name's language nor its pronunciation is recorded, so the full reading remains proposed.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

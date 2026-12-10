@@ -62,7 +62,7 @@ On September 20th, 1748, the [[Silver Tempests]] severed the connection between 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Lizardfolk Village Disappearances", "language": "unknown"}
+- {name: "Lizardfolk Village Disappearances", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

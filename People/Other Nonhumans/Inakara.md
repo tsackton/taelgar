@@ -42,7 +42,7 @@ She will eventually get across that she'll let the party leave if they kill the 
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"Inakara","language":"unknown","pronunciation":"in-ah-KAH-rah","status":"proposed","notes":"Cautious spelling-based proposal: four syllables, short initial i, open a vowels, hard k, and tentative penultimate stress. No name-specific pronunciation or applicable language analogue is established."}
+- {name: "Inakara",language: "unknown",pronunciation: "in-ah-KAH-rah",status: "proposed",notes: "Cautious spelling-based proposal: four syllables, short initial i, open a vowels, hard k, and tentative penultimate stress. No name-specific pronunciation or applicable language analogue is established."}
 %%^End%%
 
 %%^povNotes:v1%%

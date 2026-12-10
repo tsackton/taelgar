@@ -91,7 +91,7 @@ Some context in [[Into the Chasm Intros]]
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Zimka", "language": "unknown", "pronunciation": "ZIM-kah", "status": "proposed", "notes": "Proposed using the accepted ZIM-koh-vah pronunciation in [[Zimkova]] and the Latvian option of the Zimkovan Baltic analogue in [[Languages]]: initial stress, short i, voiced z, hard k, and a as ah. Lithuanian stress can differ, and an older Northros origin for the ethnonym is not resolved; the exact name language remains unknown."}
+- {name: "Zimka", language: "unknown", pronunciation: "ZIM-kah", status: "proposed", notes: "Proposed using the accepted ZIM-koh-vah pronunciation in [[Zimkova]] and the Latvian option of the Zimkovan Baltic analogue in [[Languages]]: initial stress, short i, voiced z, hard k, and a as ah. Lithuanian stress can differ, and an older Northros origin for the ethnonym is not resolved; the exact name language remains unknown."}
 %%^End%%
 
 %%^povNotes:v1%%

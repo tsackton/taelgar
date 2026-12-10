@@ -34,7 +34,7 @@ Killed [[Inakara]] and the other denizens of the [[Dwarven Outpost (Raven's Hold
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Magran Boulderbeard", "language": "Dwarvish", "pronunciation": "MAG-rahn BOHL-der-beerd", "status": "documented", "notes": "The [[Languages]] guidance uses Tolkien Dwarvish for dwarven naming. Proposal keeps hard g, an audible r, and open a vowels, with tentative initial stress; the transparent clan surname keeps its ordinary trade-tongue reading. The complete name’s language and exact phonology are not separately attested."}
+- {name: "Magran Boulderbeard", language: "Dwarvish", pronunciation: "MAG-rahn BOHL-der-beerd", status: "documented", notes: "The [[Languages]] guidance uses Tolkien Dwarvish for dwarven naming. Proposal keeps hard g, an audible r, and open a vowels, with tentative initial stress; the transparent clan surname keeps its ordinary trade-tongue reading. The complete name’s language and exact phonology are not separately attested."}
 %%^End%%
 
 %%^povNotes:v1%%

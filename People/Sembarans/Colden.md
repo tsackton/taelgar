@@ -19,7 +19,7 @@ POV: 1740
 Colden is an alien fungal entity posing as [[Alden|Alden's]] cousin, and bears a resemblance: short and somewhat pudgy, dressed in rough homespun. He helps around [[Dandelion House]], working for [[Lord Hulda]]. He was killed by [[Lord Hulda]] when the [[Prisoner in the 27th Room]] was set free and [[Lost in the Feywild - Episode 07|disappeared to a strange alien realm]].
 
 %%^Metadata:names:v1%%
-- {"name": "Colden", "language": "unknown", "status": "proposed", "pronunciation": "KOHL-den", "notes": "Cautious spelling-based proposal because Colden's name-language is not established: initial stress, long o, and unstressed -den. The resemblance to Alden's name does not establish a pronunciation rule."}
+- {name: "Colden", language: "unknown", status: "proposed", pronunciation: "KOHL-den", notes: "Cautious spelling-based proposal because Colden's name-language is not established: initial stress, long o, and unstressed -den. The resemblance to Alden's name does not establish a pronunciation rule."}
 %%^End%%
 
 %%^povNotes:v1%%

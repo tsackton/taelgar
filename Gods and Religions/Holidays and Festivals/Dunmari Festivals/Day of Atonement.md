@@ -18,8 +18,8 @@ The Day of Atonement, also called the Feast of Sonkar's Blessing, is a Dunmari h
 The Day of Atonement begins the holy month of Pralakar (Dec 21–Jan 22), a time associated with forgiveness and reflection, as well as community and family gatherings.
 
 %%^Metadata:names:v1%%
-- {"name": "Day of Atonement", "language": "unknown", "status": "documented"}
-- {"name": "Feast of Sonkar's Blessing", "role": "alias", "language": "unknown", "pronunciation": "FEEST uv SOHN-kuhrz BLESS-ing", "status": "proposed", "notes": "The descriptive English words are ordinary; Sonkar is tentatively read with the Hindi option of the Dunmari analogue in [[Languages]]: sustained oh, a short central second vowel, and a lightly tapped r. First-syllable emphasis is provisional; the Persian option could favor sohn-KARZ. The name-specific language and exact in-world phonology are not established."}
+- {name: "Day of Atonement", language: "unknown", status: "documented"}
+- {name: "Feast of Sonkar's Blessing", role: "alias", language: "unknown", pronunciation: "FEEST uv SOHN-kuhrz BLESS-ing", status: "proposed", notes: "The descriptive English words are ordinary; Sonkar is tentatively read with the Hindi option of the Dunmari analogue in [[Languages]]: sustained oh, a short central second vowel, and a lightly tapped r. First-syllable emphasis is provisional; the Persian option could favor sohn-KARZ. The name-specific language and exact in-world phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

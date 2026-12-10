@@ -24,7 +24,7 @@ Fragments of adamantine were also found in [[Apollyon]]’s tower, and the metal
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Adamantine", "language": "unknown"}
+- {name: "Adamantine", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

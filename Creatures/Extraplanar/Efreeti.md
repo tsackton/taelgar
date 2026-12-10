@@ -23,7 +23,7 @@ Efreeti are among the most powerful denizens of the [[Elemental Plane of Fire]],
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Efreeti", "language": "Ignan", "pronunciation": "eh-FREE-tee", "status": "documented", "notes": "Cautious spelling-based proposal: initial e as eh, ee as a long ee sound with stress on the middle syllable, and final i as ee; no recorded pronunciation or established in-world name-language guidance found."}
+- {name: "Efreeti", language: "Ignan", pronunciation: "eh-FREE-tee", status: "documented", notes: "Cautious spelling-based proposal: initial e as eh, ee as a long ee sound with stress on the middle syllable, and final i as ee; no recorded pronunciation or established in-world name-language guidance found."}
 %%^End%%
 
 %%^povNotes:v1%%

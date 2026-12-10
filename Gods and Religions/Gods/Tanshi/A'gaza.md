@@ -17,7 +17,7 @@ POV: modern
 The tanshi of deer, reindeer, caribou.
 
 %%^Metadata:names:v1%%
-- {"name": "A'gaza", "language": "unknown", "pronunciation": "ah-GAH-zah", "status": "documented"}
+- {name: "A'gaza", language: "unknown", pronunciation: "ah-GAH-zah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

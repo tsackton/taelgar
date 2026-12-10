@@ -49,7 +49,7 @@ Oswalt Tealeaf grew up on the road, traveling with the Tealeaf clan around Dunma
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Oswalt Tealeaf", "language": "unknown"}
+- {name: "Oswalt Tealeaf", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

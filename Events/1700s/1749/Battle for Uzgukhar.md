@@ -21,7 +21,7 @@ The orcs sing this song about the Heroes of Uzgukhar:
 ![[heroes-of-uzgukhar.mp3]]
 
 %%^Metadata:names:v1%%
-- {"name": "Battle for Uzgukhar", "language": "unknown", "pronunciation": "BAT-ul for ooz-goo-KHAR", "status": "proposed", "notes": "Ordinary English title with an Orcish place-name proposal informed by [[Languages]]: Free Orcish inherits the Turkic analogue; u is read oo, g is hard, kh is a rough back-of-mouth fricative, and stress is tentatively final. [[Uzgukhar]] supplies no accepted pronunciation; Turkic guidance is not exact in-world phonology."}
+- {name: "Battle for Uzgukhar", language: "unknown", pronunciation: "BAT-ul for ooz-goo-KHAR", status: "proposed", notes: "Ordinary English title with an Orcish place-name proposal informed by [[Languages]]: Free Orcish inherits the Turkic analogue; u is read oo, g is hard, kh is a rough back-of-mouth fricative, and stress is tentatively final. [[Uzgukhar]] supplies no accepted pronunciation; Turkic guidance is not exact in-world phonology."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -41,7 +41,7 @@ Later, she moved to the area around [[Lake Valandros]].
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Iara", "language": "unknown", "pronunciation": "ee-AH-rah", "status": "proposed", "notes": "No accepted pronunciation or name language is recorded. The lizardfolk context suggests the Basque analogue for Lizardling in [[Languages]]: i as ee, open a vowels, and a lightly tapped r; the three syllables and middle stress are a tentative adaptation."}
+- {name: "Iara", language: "unknown", pronunciation: "ee-AH-rah", status: "proposed", notes: "No accepted pronunciation or name language is recorded. The lizardfolk context suggests the Basque analogue for Lizardling in [[Languages]]: i as ee, open a vowels, and a lightly tapped r; the three syllables and middle stress are a tentative adaptation."}
 %%^End%%
 
 %%^povNotes:v1%%

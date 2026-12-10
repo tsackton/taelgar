@@ -22,7 +22,7 @@ POV: 1748
 An older man, who serves as [[Arryn]]’s steward. 
 
 %%^Metadata:names:v1%%
-- {"name": "Gyles", "language": "unknown", "status": "documented"}
+- {name: "Gyles", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

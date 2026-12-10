@@ -25,8 +25,8 @@ POV: 1748
 A stoneborn paladin, a frequent wanderer in the [[Forest of Nightmares]], who joined [[Delwath]] on his [[Session 53 (DuFr)|quest]]. After bidding [[Delwath]] farewell, returned to her wandering among the Deno’qai and the stoneborn of the far north.
 
 %%^Metadata:names:v1%%
-- {"name":"Aristaea","language":"unknown","pronunciation":"ah-ree-stah-EH-ah","status":"proposed","notes":"Proposed from the Stoneborn Xhosan analogue in Languages: separate a/e vowels, i as ee, and penultimate stress. Exact name-language and in-world phonology are not established."}
-- {"name":"Aristaea Mountainhands","role":"full name","language":"unknown","pronunciation":"ah-ree-stah-EH-ah MOUN-tin-handz","status":"proposed","notes":"Full name recorded in Session 54 (DuFr), timeline for 1748-10-06, and Session 68 (DuFr). Given-name pronunciation follows the Stoneborn Xhosan analogue in Languages; surname uses ordinary English."}
+- {name: "Aristaea",language: "unknown",pronunciation: "ah-ree-stah-EH-ah",status: "proposed",notes: "Proposed from the Stoneborn Xhosan analogue in Languages: separate a/e vowels, i as ee, and penultimate stress. Exact name-language and in-world phonology are not established."}
+- {name: "Aristaea Mountainhands",role: "full name",language: "unknown",pronunciation: "ah-ree-stah-EH-ah MOUN-tin-handz",status: "proposed",notes: "Full name recorded in Session 54 (DuFr), timeline for 1748-10-06, and Session 68 (DuFr). Given-name pronunciation follows the Stoneborn Xhosan analogue in Languages; surname uses ordinary English."}
 %%^End%%
 
 %%^povNotes:v1%%

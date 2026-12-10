@@ -23,7 +23,7 @@ per invention around soulstuff, the void mind might be related to anti-soulstuff
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Void Mind", "language": "unknown"}
+- {name: "Void Mind", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

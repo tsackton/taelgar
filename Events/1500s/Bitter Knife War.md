@@ -34,7 +34,7 @@ DR: 1579: Nayan Kundar killed in battle against ogres and hobgoblins, during a c
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Bitter Knife War", "language": "unknown"}
+- {name: "Bitter Knife War", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

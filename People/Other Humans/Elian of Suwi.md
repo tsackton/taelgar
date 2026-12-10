@@ -24,8 +24,8 @@ Elian of Suwi is a priest serving the coastal village of [[Suwi]].
 %% nothing decided about Elian's ancestry, age, background, or activities beyond the one encounter with the Silver Tempests. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Elian of Suwi", "language": "unknown", "pronunciation": "EH-lee-an of SOO-wee", "status": "proposed", "notes": "Suwi supplies the accepted SOO-wee; EH-lee-an is a cautious spelling-based proposal because Elian has no established naming language or pronunciation."}
-- {"name": "Elian", "role": "alias", "language": "unknown", "pronunciation": "EH-lee-an", "status": "proposed", "notes": "Cautious spelling-based proposal; no established naming language or explicit pronunciation was found."}
+- {name: "Elian of Suwi", language: "unknown", pronunciation: "EH-lee-an of SOO-wee", status: "proposed", notes: "Suwi supplies the accepted SOO-wee; EH-lee-an is a cautious spelling-based proposal because Elian has no established naming language or pronunciation."}
+- {name: "Elian", role: "alias", language: "unknown", pronunciation: "EH-lee-an", status: "proposed", notes: "Cautious spelling-based proposal; no established naming language or explicit pronunciation was found."}
 %%^End%%
 
 %%^povNotes:v1%%

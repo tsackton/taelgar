@@ -12,7 +12,7 @@ POV: modern
 A mysterious event in Dunmari history researched by [[Govir]].
 
 %%^Metadata:names:v1%%
-- {"name": "Defeat of the Plague Trees", "language": "Common", "status": "inferred"}
+- {name: "Defeat of the Plague Trees", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

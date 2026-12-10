@@ -19,7 +19,7 @@ A large market town on the [[Wistel]], known as a center of the [[Duchy of Cheim
 %% There is some light color in [[El's Story]] %%
 
 %%^Metadata:names:v1%%
-- {"name": "Gowerbourne", "language": "unknown", "pronunciation": "GOW-er-burn", "status": "proposed", "notes": "Proposed using the English side of the Sembaran French/English analogues in [[Languages]] and the English-looking place-name form: hard g, ow as in cow, first-syllable stress, and bourne as burn. The source language and a possible French-influenced reading remain unconfirmed."}
+- {name: "Gowerbourne", language: "unknown", pronunciation: "GOW-er-burn", status: "proposed", notes: "Proposed using the English side of the Sembaran French/English analogues in [[Languages]] and the English-looking place-name form: hard g, ow as in cow, first-syllable stress, and bourne as burn. The source language and a possible French-influenced reading remain unconfirmed."}
 %%^End%%
 
 %%^Metadata:map:v2%%

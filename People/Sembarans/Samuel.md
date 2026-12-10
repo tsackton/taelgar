@@ -22,7 +22,7 @@ POV: 1720s
 A kitchen boy in [[Essford Manor]], witnessed the birth of [[Viepuck|Viepuck's]] familiar, [[Estiasilos]].
 
 %%^Metadata:names:v1%%
-- {"name": "Samuel", "language": "Sembaran", "status": "inferred"}
+- {name: "Samuel", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -21,7 +21,7 @@ Found in the [[Tokra]] [[Archives]] by [[Govir]], which led to his kidnapping an
 %%SECRET[v2:2840c2f04472ba27c48837bea67a9a94]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Dunmari Map of Pandemonium Ruins", "language": "Common", "status": "documented"}
+- {name: "Dunmari Map of Pandemonium Ruins", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

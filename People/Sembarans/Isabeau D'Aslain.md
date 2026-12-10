@@ -62,7 +62,7 @@ Baroness household:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Isabeau d'Aslain", "language": "Sembaran", "pronunciation": "ee-zah-BOH dahz-LAYN", "status": "proposed", "notes": "[[Languages]] gives French and English analogues for Sembaran. Prefer French Isabeau (s voiced as z, eau as oh, final stress), but retain the accepted Ahz-lane of [[Aslain]] in the family byname, with the attached d pronounced. Exact in-world pronunciation remains unconfirmed."}
+- {name: "Isabeau d'Aslain", language: "Sembaran", pronunciation: "ee-zah-BOH dahz-LAYN", status: "proposed", notes: "[[Languages]] gives French and English analogues for Sembaran. Prefer French Isabeau (s voiced as z, eau as oh, final stress), but retain the accepted Ahz-lane of [[Aslain]] in the family byname, with the attached d pronounced. Exact in-world pronunciation remains unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -69,7 +69,7 @@ This has been intentionally significantly refactored from earlier ideas that sug
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Lavnoch Plateau", "language": "unknown", "pronunciation": "LAHV-nokh pla-TOH", "status": "proposed", "notes": "Regional Zimkovan context favors the Baltic analogue in [[Languages]]; this proposal follows its Latvian option with initial stress in Lavnoch, ah for a, voiced v, a full o, and ch as kh, followed by the ordinary Common descriptor Plateau. Lithuanian stress or an older Old Zimkovan loan could differ; no exact language or phonology for Lavnoch is established."}
+- {name: "Lavnoch Plateau", language: "unknown", pronunciation: "LAHV-nokh pla-TOH", status: "proposed", notes: "Regional Zimkovan context favors the Baltic analogue in [[Languages]]; this proposal follows its Latvian option with initial stress in Lavnoch, ah for a, voiced v, a full o, and ch as kh, followed by the ordinary Common descriptor Plateau. Lithuanian stress or an older Old Zimkovan loan could differ; no exact language or phonology for Lavnoch is established."}
 %%^End%%
 
 %%^povNotes:v1%%

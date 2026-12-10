@@ -21,7 +21,7 @@ the home of a djinn, [[Mehrangeesa]], but no canonical details invented
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Sulmana", "language": "unknown", "pronunciation": "sul-MAH-nah", "notes": "Cautious spelling-based proposal: sul as in sulk, mah and nah with the vowel of father, and proposed second-syllable stress. No name-specific language, pronunciation, or stronger phonological rule is established.", "status": "proposed"}
+- {name: "Sulmana", language: "unknown", pronunciation: "sul-MAH-nah", notes: "Cautious spelling-based proposal: sul as in sulk, mah and nah with the vowel of father, and proposed second-syllable stress. No name-specific language, pronunciation, or stronger phonological rule is established.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%

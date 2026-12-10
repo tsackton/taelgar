@@ -17,7 +17,7 @@ POV: modern
 A powerful *[[Kestavo]]* known as the lurker. He dwells at the bottom of [[Lake Kamchak]], and still has shrines dotting the shore.
 
 %%^Metadata:names:v1%%
-- {"name": "Kamak", "language": "unknown", "pronunciation": "KAH-mahk", "status": "proposed", "notes": "A proposed Zimkovan-style reading using the Latvian option of the Baltic analogue in [[Languages]]: initial stress, hard k, and ah vowels. [[Zimka]] also records older Old Zimkovan loans in kestavo names; Kamak's exact name language and historical pronunciation are not established. Lithuanian stress need not follow the Latvian proposal."}
+- {name: "Kamak", language: "unknown", pronunciation: "KAH-mahk", status: "proposed", notes: "A proposed Zimkovan-style reading using the Latvian option of the Baltic analogue in [[Languages]]: initial stress, hard k, and ah vowels. [[Zimka]] also records older Old Zimkovan loans in kestavo names; Kamak's exact name language and historical pronunciation are not established. Lithuanian stress need not follow the Latvian proposal."}
 %%^End%%
 
 %%^povNotes:v1%%

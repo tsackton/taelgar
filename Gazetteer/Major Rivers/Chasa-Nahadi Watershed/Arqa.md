@@ -24,7 +24,7 @@ The name derives from the old Northros word for "hidden".
 
 
 %%^Metadata:names:v1%%
-- {"name":"Arqa","language":"Old Northros","pronunciation":"ar-KAH","status":"documented","meaning":"hidden"}
+- {name: "Arqa",language: "Old Northros",pronunciation: "ar-KAH",status: "documented",meaning: "hidden"}
 %%^End%%
 
 %%^Metadata:map:v2%%

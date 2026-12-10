@@ -39,7 +39,7 @@ The Skaer have a long history, tracing their ancestry to the original mariners t
 - After the [[Great War]], the Skaer do not turn to expansion again, and it is the Tollender navy that claims the power vacuum as [[Cymea]] declines.
 
 %%^Metadata:names:v1%%
-- {"name": "Skaer", "language": "unknown", "pronunciation": "SKAIR", "status": "proposed", "notes": "Proposal uses the Norwegian option in the Skaegish guidance in [[Languages]]: retain the written sk cluster and r, and adapt ae as an ae/æ-like vowel, approximately AIR. A Finnish-oriented reading could separate a and e, approximately SKAH-ehr. The alternate ethnonym Skaegish is recorded in the article; the exact source language of Skaer and its in-world phonology are not established."}
+- {name: "Skaer", language: "unknown", pronunciation: "SKAIR", status: "proposed", notes: "Proposal uses the Norwegian option in the Skaegish guidance in [[Languages]]: retain the written sk cluster and r, and adapt ae as an ae/æ-like vowel, approximately AIR. A Finnish-oriented reading could separate a and e, approximately SKAH-ehr. The alternate ethnonym Skaegish is recorded in the article; the exact source language of Skaer and its in-world phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

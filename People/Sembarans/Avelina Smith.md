@@ -26,7 +26,7 @@ An important smith and leader of the metalworking community of [[Cleenseau]]. Sh
 After injuring her shoulder and right arm in the troubles of 1720, Avelina left her Cleenseau weaponsmithing shop to her journeymen. She went to [[Asineau]] to spend time with its dwarven smiths and became the manor's armoury master.
 
 %%^Metadata:names:v1%%
-- {"name":"Avelina Smith","language":"Sembaran","notes":"Adopoted Sembaran name, her original Zimka name is not recorded","status":"documented"}
+- {name: "Avelina Smith",language: "Sembaran",notes: "Adopoted Sembaran name, her original Zimka name is not recorded",status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

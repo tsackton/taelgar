@@ -16,7 +16,7 @@ POV: modern
 %% The entire region of [[Zimkova]] ranges from 1500' - 6000' feet in elevation %%
 
 %%^Metadata:names:v1%%
-- {"name": "Zimkova Highlands", "language": "unknown", "pronunciation": "ZIM-koh-vah HIGH-landz", "status": "proposed", "notes": "The Zimkova component follows the accepted ZIM-koh-vah in [[Zimkova]], consistent with the Latvian option of the Zimkovan Baltic analogue in [[Languages]]: initial stress, short i, hard k, full o and ah. Highlands uses ordinary Common. The complete compound reading remains proposed; its source language is not established."}
+- {name: "Zimkova Highlands", language: "unknown", pronunciation: "ZIM-koh-vah HIGH-landz", status: "proposed", notes: "The Zimkova component follows the accepted ZIM-koh-vah in [[Zimkova]], consistent with the Latvian option of the Zimkovan Baltic analogue in [[Languages]]: initial stress, short i, hard k, full o and ah. Highlands uses ordinary Common. The complete compound reading remains proposed; its source language is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

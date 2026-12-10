@@ -24,7 +24,7 @@ The youngest daughter of [[Charlotte I]], she lived a long life and had eight ch
 Her eldest son, [[Wisym I]], briefly ruled the kingdom after the [[Interregnum of 1568]], as a compromise between the warring camps of his cousins, the twin sisters [[Anne]] and [[Elaine I]].
 
 %%^Metadata:names:v1%%
-- {"name": "Eloise", "language": "Sembaran"}
+- {name: "Eloise", language: "Sembaran"}
 %%^End%%
 
 %%^povNotes:v1%%

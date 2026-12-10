@@ -23,7 +23,7 @@ POV: 1749
 The missing captain of the [[Stormdancer]]. 
 
 %%^Metadata:names:v1%%
-- {"name": "Milo Thistlefoot", "language": "unknown"}
+- {name: "Milo Thistlefoot", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

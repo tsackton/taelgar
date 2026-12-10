@@ -30,7 +30,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Rodnya Zoryana", "language": "unknown", "pronunciation": "ruhd-NYAH zuhr-YAH-nuh", "status": "proposed", "notes": "Uses the Russian analogue for Urskan in [[Languages]]: tentative final stress in rodnya and middle stress in Zoryana, unstressed o reduced toward uh, ny as a softened n plus y, ry as a softened r plus y, stressed ya as yah, and final unstressed a as uh. This is an analogue-informed proposal, not an established in-world pronunciation; the exact name language and stress are unrecorded."}
+- {name: "Rodnya Zoryana", language: "unknown", pronunciation: "ruhd-NYAH zuhr-YAH-nuh", status: "proposed", notes: "Uses the Russian analogue for Urskan in [[Languages]]: tentative final stress in rodnya and middle stress in Zoryana, unstressed o reduced toward uh, ny as a softened n plus y, ry as a softened r plus y, stressed ya as yah, and final unstressed a as uh. This is an analogue-informed proposal, not an established in-world pronunciation; the exact name language and stress are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

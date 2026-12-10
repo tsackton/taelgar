@@ -23,7 +23,7 @@ The Kelvaros is a small, swift-flowing river that drains [[Pykolon Lake]], south
 The name derives from the Drankorian word for "torrent".
 
 %%^Metadata:names:v1%%
-- {"name": "Kelvaros", "language": "Drankorian", "pronunciation": "KEHL-va-ross", "meaning": "torrent", "status": "documented"}
+- {name: "Kelvaros", language: "Drankorian", pronunciation: "KEHL-va-ross", meaning: "torrent", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

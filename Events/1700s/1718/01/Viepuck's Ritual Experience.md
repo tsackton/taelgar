@@ -24,7 +24,7 @@ She helped the children stumble out into daylight. As Viepuck passed by where th
 With the few surviving children he returned to the Lord Mayor’s Workhouse, shocked, unable to speak. The woman in white metal muttered some prayers over the children, which washed over him like noise. He can recall little of the next few days, stumbling through the day, dreaming at night his entire life, pre-birth to that moment dreaming, all shuffling together and interwoven with image-concepts of some large creature bent in ways he didn’t understand, and a sense of being pet on the head or some other awkward attempt at comfort?  At the end of this he understood that he had made a deal with this entity and now represented its interests (largely not defined yet) in this world, which it had just been introduced to.
 
 %%^Metadata:names:v1%%
-- {"name": "Viepuck's Ritual Experience", "language": "unknown", "pronunciation": "vyeh-PÜKS RIT-yoo-ul ik-SPEER-ee-uns", "status": "proposed", "notes": "The Viepuck component preserves the unaccepted French-informed proposal in [[Viepuck]]: ie as a glide plus eh, u as rounded ee, ck as k, and final-syllable stress. The possessive and remaining English title are read ordinarily. The personal-name language and pronunciation remain unconfirmed."}
+- {name: "Viepuck's Ritual Experience", language: "unknown", pronunciation: "vyeh-PÜKS RIT-yoo-ul ik-SPEER-ee-uns", status: "proposed", notes: "The Viepuck component preserves the unaccepted French-informed proposal in [[Viepuck]]: ie as a glide plus eh, u as rounded ee, ck as k, and final-syllable stress. The possessive and remaining English title are read ordinarily. The personal-name language and pronunciation remain unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

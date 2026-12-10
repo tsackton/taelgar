@@ -19,7 +19,7 @@ POV: modern
 The Wild River is a tributary of the [[Snake River]], cutting across the plains northeast of [[Voltara]].
 
 %%^Metadata:names:v1%%
-- {"name": "Wild River", "language": "unknown"}
+- {name: "Wild River", language: "unknown"}
 %%^End%%
 
 %%^Metadata:map:v2%%

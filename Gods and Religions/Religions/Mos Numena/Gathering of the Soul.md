@@ -20,7 +20,7 @@ Sources: [[Sembaran Funerary Traditions]], [[Tyrwinghan Funerary Traditions]], [
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Gathering of the Soul", "language": "unknown", "status": "documented"}
+- {name: "Gathering of the Soul", language: "unknown", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ The Tangled Vale is one of the four fey portals described in [[The Lore of the F
 On the [[Material Plane]], the Tangled Vale is located in the [[Tawir Forest]], though its exact place supposedly changes. The crossing connects to [[Wildrun]], a fey realm roughly aligned with the Tawir Forest and the [[Mawakel Peninsula]].
 
 %%^Metadata:names:v1%%
-- {"name": "Tangled Vale", "language": "unknown"}
+- {name: "Tangled Vale", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

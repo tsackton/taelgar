@@ -16,7 +16,7 @@ POV: 1749
 The Chamber of Stamps is a crucial part of the bureaucracy of the Chardonian Empire. The officials of the Chamber of Stamps regulate the five charter monopolies controlled by the [[Curia of 42]] (chalyte, salt, spell inks, alchemical reagents, and charcoal).
 
 %%^Metadata:names:v1%%
-- {"name": "Chamber of Stamps", "language": "Common", "status": "inferred", "notes": "Plain-English institutional title; no pronunciation guide is needed."}
+- {name: "Chamber of Stamps", language: "Common", status: "inferred", notes: "Plain-English institutional title; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

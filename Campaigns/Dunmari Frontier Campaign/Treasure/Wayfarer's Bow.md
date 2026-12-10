@@ -31,7 +31,7 @@ This bow was part of the hoard of the black dragon [[Ra'ghemdros]], kept on disp
 %%SECRET[v2:eef4dc764ec7c96752b39c383b5bf0f8]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Wayfarer's Bow", "language": "unknown"}
+- {name: "Wayfarer's Bow", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

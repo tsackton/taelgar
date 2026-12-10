@@ -17,7 +17,7 @@ POV: modern
 The Barony of Usbourg is the northern of the two frontier baronies along the [[Western Wall of Sembara]].
 
 %%^Metadata:names:v1%%
-- {"name":"Barony of Usbourg","language":"unknown","pronunciation":"barony of oos-BOOR","status":"proposed","notes":"French-spelling-informed proposal using the Sembaran guidance in [[Languages]]: oo approximates the rounded u, -bourg uses oo with sounded r and silent final g, and final-group prominence. The northern English analogue instead permits OOS-burg; the exact language and pronunciation require human choice."}
+- {name: "Barony of Usbourg",language: "unknown",pronunciation: "barony of oos-BOOR",status: "proposed",notes: "French-spelling-informed proposal using the Sembaran guidance in [[Languages]]: oo approximates the rounded u, -bourg uses oo with sounded r and silent final g, and final-group prominence. The northern English analogue instead permits OOS-burg; the exact language and pronunciation require human choice."}
 %%^End%%
 
 %%^povNotes:v1%%

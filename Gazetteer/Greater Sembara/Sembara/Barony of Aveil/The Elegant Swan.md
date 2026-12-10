@@ -17,7 +17,7 @@ POV: modern
 A grand multistory inn in [[Champimont]], known as a gathering place. 
 
 %%^Metadata:names:v1%%
-- {"name": "The Elegant Swan", "language": "unknown"}
+- {name: "The Elegant Swan", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

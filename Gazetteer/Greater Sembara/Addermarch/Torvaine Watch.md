@@ -37,7 +37,7 @@ After the haunting was cleansed, Lady [[Elowen Duval]] ordered the watch secured
 - (DR:: 1715-05-06): [[Owen Tavish]] lays Arpaad’s ghost to rest after the watch is investigated by forces sent from [[Roscombe]].
 
 %%^Metadata:names:v1%%
-- {"name":"Torvaine Watch","language":"unknown","pronunciation":"TOR-vayn WATCH","status":"proposed","notes":"Torvaine is explicitly pronounced TOR-vayn in [[Adventure 1 - Torvaine Watch]]; Watch is the ordinary Common descriptor. The complete compound pronunciation remains proposed."}
+- {name: "Torvaine Watch",language: "unknown",pronunciation: "TOR-vayn WATCH",status: "proposed",notes: "Torvaine is explicitly pronounced TOR-vayn in [[Adventure 1 - Torvaine Watch]]; Watch is the ordinary Common descriptor. The complete compound pronunciation remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

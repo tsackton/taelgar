@@ -24,7 +24,7 @@ The Labyrinth Prisoners were an ad hoc adventuring party formed by four captives
 - [[Dilion|Dilon]], a [[Humans|human]] artificer and battlesmith who traveled with [[Pikeia]] and the [[Steampup]]
 
 %%^Metadata:names:v1%%
-- {"name": "Labyrinth Prisoners", "language": "Common", "notes": "Descriptive Common label made from ordinary English words.", "status": "inferred"}
+- {name: "Labyrinth Prisoners", language: "Common", notes: "Descriptive Common label made from ordinary English words.", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

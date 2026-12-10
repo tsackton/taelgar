@@ -36,7 +36,7 @@ If a single insect that is not Immune to the Charmed condition is subjected to t
 These pipes have 3 charges, which reset each dawn.
 
 %%^Metadata:names:v1%%
-- {"name": "Pipes of Insect Control", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Pipes of Insect Control", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

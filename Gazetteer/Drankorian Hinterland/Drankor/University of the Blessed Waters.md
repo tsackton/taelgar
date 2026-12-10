@@ -33,8 +33,8 @@ In the present ruins, the university is overgrown and unstable. Its approach lea
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "University of the Blessed Waters", "role": "primary", "language": "Common", "status": "inferred", "notes": "Plain-English institutional title; no pronunciation guide is needed."}
-- {"name": "Thalorian", "role": "alias", "language": "unknown", "pronunciation": "THAL-or-ee-an", "status": "proposed", "notes": "The alternate name is recorded in [[Session 114 (DuFr)]]. No source-language attribution or explicit pronunciation was found; cautious spelling-based proposal with unvoiced th, short a, initial stress, and separate ee-an ending."}
+- {name: "University of the Blessed Waters", role: "primary", language: "Common", status: "inferred", notes: "Plain-English institutional title; no pronunciation guide is needed."}
+- {name: "Thalorian", role: "alias", language: "unknown", pronunciation: "THAL-or-ee-an", status: "proposed", notes: "The alternate name is recorded in [[Session 114 (DuFr)]]. No source-language attribution or explicit pronunciation was found; cautious spelling-based proposal with unvoiced th, short a, initial stress, and separate ee-an ending."}
 %%^End%%
 
 %%^povNotes:v1%%

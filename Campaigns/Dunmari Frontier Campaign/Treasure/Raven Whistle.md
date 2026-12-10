@@ -39,7 +39,7 @@ Seen in the [[Mirror of the Past]]:
 %%SECRET[v2:c905d68d0d4482fd4f78a263edbcc9bb]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Agata's Raven Whistle", "language": "Common", "status": "documented"}
+- {name: "Agata's Raven Whistle", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -20,7 +20,7 @@ In the first summer of its campaigning, the Radiant Alliance liberated [[Rinburg
 %% There are some non-canon vibes that the Radiant Alliance was specifically dedicated to the Father, who Cece I was specially blessed by. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Radiant Alliance", "language": "unknown"}
+- {name: "Radiant Alliance", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

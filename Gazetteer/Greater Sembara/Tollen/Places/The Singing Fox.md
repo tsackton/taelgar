@@ -22,7 +22,7 @@ The Singing Fox is on a small village square, near a well and temple of the Moth
 %%
 
 %%^Metadata:names:v1%%
-- {"name":"The Singing Fox","language":"unknown"}
+- {name: "The Singing Fox",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

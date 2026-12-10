@@ -42,7 +42,7 @@ As of DR 1748, assumed to be a level 1 druid
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Jasmine Sunmeadow", "language": "unknown"}
+- {name: "Jasmine Sunmeadow", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

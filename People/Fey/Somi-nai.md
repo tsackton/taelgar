@@ -32,9 +32,9 @@ A fire spirit, the essence of the volcano, also called Ember, or Sugarra in the 
 %%SECRET[v2:1d164f98f761b692584c87acfc350d41]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Somi-nai", "role": "primary", "language": "unknown", "pronunciation": "SOH-mee-nye", "status": "proposed", "notes": "Cautious reading of the spelling: long o, ee for i, ai as eye, and initial stress. Languages gives no fixed Primordial analogue; the source language of this name is unestablished."}
-- {"name": "Ember", "role": "alias", "language": "unknown", "status": "documented", "notes": "Ordinary English-word alias recorded in this note; no separate pronunciation is needed."}
-- {"name": "Sugarra", "role": "alias", "language": "Lizardling", "pronunciation": "soo-GAHR-rah", "status": "proposed", "notes": "The note identifies this as the Lizardfolk form. Basque-informed proposal from the Lizardling analogue in Languages: u as oo, hard g, a as ah, and a trilled rr; penultimate stress is provisional."}
+- {name: "Somi-nai", role: "primary", language: "unknown", pronunciation: "SOH-mee-nye", status: "proposed", notes: "Cautious reading of the spelling: long o, ee for i, ai as eye, and initial stress. Languages gives no fixed Primordial analogue; the source language of this name is unestablished."}
+- {name: "Ember", role: "alias", language: "unknown", status: "documented", notes: "Ordinary English-word alias recorded in this note; no separate pronunciation is needed."}
+- {name: "Sugarra", role: "alias", language: "Lizardling", pronunciation: "soo-GAHR-rah", status: "proposed", notes: "The note identifies this as the Lizardfolk form. Basque-informed proposal from the Lizardling analogue in Languages: u as oo, hard g, a as ah, and a trilled rr; penultimate stress is provisional."}
 %%^End%%
 
 %%^povNotes:v1%%

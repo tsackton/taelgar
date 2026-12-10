@@ -27,5 +27,5 @@ While I do not know if this information helps you, if you wish to learn more I w
 Archivist Lyra
 
 %%^Metadata:names:v1%%
-- {"name": "Letter from Chardon for Samso on the Umbral Covenant", "language": "Common", "status": "documented"}
+- {name: "Letter from Chardon for Samso on the Umbral Covenant", language: "Common", status: "documented"}
 %%^End%%

@@ -20,7 +20,7 @@ A circlet set with a single white gem that supposedly gives perfect foreknowledg
 %%SECRET[v2:3c30de3b46e0aaa053fdfe3a014bd81b]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Circlet of Foreknowledge", "language": "unknown"}
+- {name: "Circlet of Foreknowledge", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

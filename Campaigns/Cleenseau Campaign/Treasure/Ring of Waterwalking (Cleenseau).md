@@ -25,7 +25,7 @@ A smooth granite ring with a faint line of blue, from the Ranger chest in the ru
 While wearing this ring, you can cast the _Water Walking_ spell at will, targeting only yourself, with a duration of 24 hours.
 
 %%^Metadata:names:v1%%
-- {"name": "Ring of Water Walking", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Ring of Water Walking", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

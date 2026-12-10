@@ -64,7 +64,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Tyrwingha", "language": "unknown", "pronunciation": "tuhr-WING-hah", "notes": "Proposed from the Welsh analogue for Tyrwinghan in [[Languages]]: a nonfinal y approximated by uh, consonantal w, ng as in sing followed by h, final a as ah, and penultimate stress. Segmentation and exact vowels are uncertain; the name-specific language is unconfirmed and this is not accepted in-world phonology.", "status": "proposed"}
+- {name: "Tyrwingha", language: "unknown", pronunciation: "tuhr-WING-hah", notes: "Proposed from the Welsh analogue for Tyrwinghan in [[Languages]]: a nonfinal y approximated by uh, consonantal w, ng as in sing followed by h, final a as ah, and penultimate stress. Segmentation and exact vowels are uncertain; the name-specific language is unconfirmed and this is not accepted in-world phonology.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

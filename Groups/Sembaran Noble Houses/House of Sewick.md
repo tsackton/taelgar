@@ -99,7 +99,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "House of Sewick", "language": "Sembaran", "pronunciation": "HOUSE of SEH-wik", "status": "proposed", "notes": "The Sewick component follows the existing proposed reading in [[Anne]], using the English strand of the Sembaran analogue in [[Languages]]: short e and i, sounded w, hard final k, and first-syllable stress. It is not an accepted pronunciation; inherited place-name readings could differ."}
+- {name: "House of Sewick", language: "Sembaran", pronunciation: "HOUSE of SEH-wik", status: "proposed", notes: "The Sewick component follows the existing proposed reading in [[Anne]], using the English strand of the Sembaran analogue in [[Languages]]: short e and i, sounded w, hard final k, and first-syllable stress. It is not an accepted pronunciation; inherited place-name readings could differ."}
 %%^End%%
 
 %%^povNotes:v1%%

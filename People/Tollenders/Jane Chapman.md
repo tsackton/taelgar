@@ -35,7 +35,7 @@ A Tollender-born woman in her early 30s, from the well-off and well-established 
 %%SECRET[v2:6d3335abbd9e17db160768a6d2d210b1]%%
 
 %%^Metadata:names:v1%%
-- {"name":"Jane Chapman","language":"unknown"}
+- {name: "Jane Chapman",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

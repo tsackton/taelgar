@@ -76,7 +76,7 @@ If lost or destroyed, the lantern will return whole to its bearer at the next tw
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Lantern of the Bright Hearth", "language": "unknown"}
+- {name: "Lantern of the Bright Hearth", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

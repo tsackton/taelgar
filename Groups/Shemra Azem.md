@@ -32,7 +32,7 @@ Waking dreamers caused the soldiers sustained by them to fall. However, it is al
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Shemra Azem", "language": "unknown", "pronunciation": "SHEM-rah ah-ZEM", "meaning": "Guardians of the Vigil", "status": "documented", "notes": "Explicit pronunciation of the hyphenated form Shemra-Azem in [[GL - Session 62 - DM Notes]]; the meaning is also recorded in [[Cairn Dor]]."}
+- {name: "Shemra Azem", language: "unknown", pronunciation: "SHEM-rah ah-ZEM", meaning: "Guardians of the Vigil", status: "documented", notes: "Explicit pronunciation of the hyphenated form Shemra-Azem in [[GL - Session 62 - DM Notes]]; the meaning is also recorded in [[Cairn Dor]]."}
 %%^End%%
 
 %%^povNotes:v1%%

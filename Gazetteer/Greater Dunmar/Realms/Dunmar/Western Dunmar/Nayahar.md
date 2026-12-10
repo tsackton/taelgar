@@ -26,7 +26,7 @@ not sure, but definitely a big religious/ceremonial aspect and big royal adminis
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Nayahar", "language": "unknown", "pronunciation": "nuh-YAH-hur", "notes": "Proposed from the Dunmari cultural context and the Hindi option in the Hindi or other Indo-Iranian (Persian) guidance in [[Languages]]: consonantal y, audible h, reduced initial and final a vowels, an open middle ah vowel, and middle-syllable emphasis as a reading aid. A Persian-informed reading could keep fuller a vowels or different stress; the name's specific language, vowel lengths, and in-world stress are unconfirmed.", "status": "proposed"}
+- {name: "Nayahar", language: "unknown", pronunciation: "nuh-YAH-hur", notes: "Proposed from the Dunmari cultural context and the Hindi option in the Hindi or other Indo-Iranian (Persian) guidance in [[Languages]]: consonantal y, audible h, reduced initial and final a vowels, an open middle ah vowel, and middle-syllable emphasis as a reading aid. A Persian-informed reading could keep fuller a vowels or different stress; the name's specific language, vowel lengths, and in-world stress are unconfirmed.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%

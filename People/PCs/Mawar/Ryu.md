@@ -25,7 +25,7 @@ Ryu is a native of Hamri and a deep sea fisherman, who lives in an abandoned wat
 Ryu often goes on long boat voyages far from land in search of strange creatures. In one of these trips, he rescued an osprey, [[Blu]], who was injured. During the rescue, Ryu and Blu bonded and shared an oceanic connection, through which [[Blu]] gained the ability to shape-shift into [[Geo]] and [[Turk]].
 
 %%^Metadata:names:v1%%
-- {"name":"Ryu","language":"unknown","pronunciation":"REE-yoo","notes":"Proposed using the Mawaran Arabic analogue in [[Languages]] as cultural guidance: a tapped r, consonantal y, and long oo for u, with an inserted ee vowel breaking the initial ry cluster into two syllables and tentative initial stress. This is an analogue-informed adaptation, not an established name-language assignment or recorded pronunciation.","status":"proposed"}
+- {name: "Ryu",language: "unknown",pronunciation: "REE-yoo",notes: "Proposed using the Mawaran Arabic analogue in [[Languages]] as cultural guidance: a tapped r, consonantal y, and long oo for u, with an inserted ee vowel breaking the initial ry cluster into two syllables and tentative initial stress. This is an analogue-informed adaptation, not an established name-language assignment or recorded pronunciation.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

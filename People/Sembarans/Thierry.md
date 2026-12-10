@@ -26,7 +26,7 @@ POV: 1720
 A local boatbuilder in [[Asineau]], he served in the [[Army of the West]] in his younger days.
 
 %%^Metadata:names:v1%%
-- {"name": "Thierry", "language": "Sembaran", "pronunciation": "Tee-eh-ree", "status": "documented"}
+- {name: "Thierry", language: "Sembaran", pronunciation: "Tee-eh-ree", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

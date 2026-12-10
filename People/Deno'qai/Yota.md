@@ -26,7 +26,7 @@ POV: 1748
 The chief of the [[Te'kula]] village.
 
 %%^Metadata:names:v1%%
-- {"name":"Yota","language":"Deno'qai","pronunciation":"yoh-TAH","notes":"Proposed from the Deno'qai cultural context and the Hebrew option in [[Languages]]: y is consonantal /y/, o is a full oh vowel, t is plain /t/, and a is ah, with tentative final stress. The Arabic alternative does not settle this spelling or its stress; the name's language is not explicitly recorded.","status":"documented"}
+- {name: "Yota",language: "Deno'qai",pronunciation: "yoh-TAH",notes: "Proposed from the Deno'qai cultural context and the Hebrew option in [[Languages]]: y is consonantal /y/, o is a full oh vowel, t is plain /t/, and a is ah, with tentative final stress. The Arabic alternative does not settle this spelling or its stress; the name's language is not explicitly recorded.",status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

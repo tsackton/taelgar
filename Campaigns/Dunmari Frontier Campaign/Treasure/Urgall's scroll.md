@@ -27,7 +27,7 @@ A ciphered scroll, recovered from the captain's cabin on the [[Flaming Tempest]]
 >Once you have done this, you will control the very sea itself, from east to west, as far as water can flow.
 
 %%^Metadata:names:v1%%
-- {"name": "Urgall's Scroll", "language": "Common", "status": "documented"}
+- {name: "Urgall's Scroll", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

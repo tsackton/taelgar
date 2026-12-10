@@ -20,7 +20,7 @@ POV: 1740s
 Blu is one form of [[Ryu]]'s shapeshifting beast companion, a primal spirit also known as [[Turk]] in shark form and [[Geo]] in bear form.
 
 %%^Metadata:names:v1%%
-- {"name":"Blu","language":"unknown","notes":"The name of the osprey form of Ryu's companion; the other forms have their own linked entries."}
+- {name: "Blu",language: "unknown",notes: "The name of the osprey form of Ryu's companion; the other forms have their own linked entries."}
 %%^End%%
 
 %%^povNotes:v1%%

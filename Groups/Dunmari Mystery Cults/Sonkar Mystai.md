@@ -16,7 +16,7 @@ POV: modern
 > (Dunmari mystery cult, of Sonkar)
 
 %%^Metadata:names:v1%%
-- {"name": "Sonkar Mystai", "language": "unknown", "pronunciation": "SOHN-kar MIS-teh", "status": "proposed", "notes": "Proposed from the Dunmari cultural context and the Hindi option in [[Languages]]: o as a sustained oh, a as a short central ah, y adapted to short i, and final ai as a long open eh; stress is provisional. The Persian alternative could instead yield sohn-KAR mis-TIE. The full title's source language and exact in-world pronunciation are not recorded."}
+- {name: "Sonkar Mystai", language: "unknown", pronunciation: "SOHN-kar MIS-teh", status: "proposed", notes: "Proposed from the Dunmari cultural context and the Hindi option in [[Languages]]: o as a sustained oh, a as a short central ah, y adapted to short i, and final ai as a long open eh; stress is provisional. The Persian alternative could instead yield sohn-KAR mis-TIE. The full title's source language and exact in-world pronunciation are not recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

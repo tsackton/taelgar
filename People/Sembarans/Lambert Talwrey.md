@@ -22,7 +22,7 @@ No details about him
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Lambert Talwrey", "language": "unknown", "pronunciation": "LAM-bert TAL-ree", "notes": "Cautious spelling-based proposal; language unknown. Talwrey is read TAL-ree with silent w in wr and -rey as ree; the surname is uncertain.", "status": "proposed"}
+- {name: "Lambert Talwrey", language: "unknown", pronunciation: "LAM-bert TAL-ree", notes: "Cautious spelling-based proposal; language unknown. Talwrey is read TAL-ree with silent w in wr and -rey as ree; the surname is uncertain.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

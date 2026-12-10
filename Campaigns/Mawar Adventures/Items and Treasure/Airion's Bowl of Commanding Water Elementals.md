@@ -21,7 +21,7 @@ A magical bowl recovered from Azar's lair in the [[Splinters]]. It was one of th
 After the fight at [[Hamri#The Shark's Dock|Shark's Dock]], [[Wazir]] identified it more specifically as a bowl of commanding water elementals. It must be filled with fresh ocean water and used immediately in order to work. 
 
 %%^Metadata:names:v1%%
-- {"name": "Airion's Bowl of Commanding Water Elementals", "language": "Common", "status": "documented"}
+- {name: "Airion's Bowl of Commanding Water Elementals", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

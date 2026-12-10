@@ -34,7 +34,7 @@ Seen in [[Mirror of the Past]]:
 %%SECRET[v2:4d16a619d01812e5d49b4abaaa3d49c5]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Chardon Fan", "language": "unknown"}
+- {name: "Chardon Fan", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

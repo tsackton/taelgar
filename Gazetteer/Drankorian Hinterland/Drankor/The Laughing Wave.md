@@ -44,7 +44,7 @@ Can also find scattered Drankorian coins on the floor above, as well as a Tankar
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "The Laughing Wave", "language": "unknown"}
+- {name: "The Laughing Wave", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

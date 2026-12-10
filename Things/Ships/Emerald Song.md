@@ -43,7 +43,7 @@ As is typical for halfling ships, the Emerald Song is crewed in large part by me
 - [[Lyle Honeyhill]], navigator
 
 %%^Metadata:names:v1%%
-- {"name": "Emerald Song", "language": "unknown"}
+- {name: "Emerald Song", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

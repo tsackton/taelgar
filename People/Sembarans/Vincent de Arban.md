@@ -26,7 +26,7 @@ POV: 1719
 Vincent de Arban is an agent of [[Susanne Garay]]. He visited [[Cleenseau]] to investigate [[Viepuck]] (when he was masquerading as [[Viepuck|Najeer Garay]]).  He was extremely interested in Viepuck's spider silk scheme, and may return to see how it is faring.
 
 %%^Metadata:names:v1%%
-- {"name": "Vincent de Arban", "language": "Sembaran", "pronunciation": "van-SAHN duh ar-BAHN", "status": "proposed", "notes": "The French strand of the Sembaran analogue in [[Languages]] gives Vincent nasal vowels with silent final t, de a reduced duh, and Arban a nasal final an; the written n in the respelling marks nasalization rather than a fully released n. Final-syllable phrase stress is used. This is proposed; English VIN-sent duh AR-ban is also plausible."}
+- {name: "Vincent de Arban", language: "Sembaran", pronunciation: "van-SAHN duh ar-BAHN", status: "proposed", notes: "The French strand of the Sembaran analogue in [[Languages]] gives Vincent nasal vowels with silent final t, de a reduced duh, and Arban a nasal final an; the written n in the respelling marks nasalization rather than a fully released n. Final-syllable phrase stress is used. This is proposed; English VIN-sent duh AR-ban is also plausible."}
 %%^End%%
 
 %%^povNotes:v1%%

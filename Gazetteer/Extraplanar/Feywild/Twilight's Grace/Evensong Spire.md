@@ -19,7 +19,7 @@ Evensong Spire is a fortress of immense towers intertwined with the materialized
 It is one of the grandest entrances to Twilight's Grace in the Feywild, and its enormous doors of embodied flame are said to open only to those [[Archfey Ethlenn]] welcomes to her realm.
 
 %%^Metadata:names:v1%%
-- {"name":"Evensong Spire","language":"Common","status":"inferred","notes":"Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
+- {name: "Evensong Spire",language: "Common",status: "inferred",notes: "Plain Common descriptive place name, following the ordinary English place-name convention in [[Languages]]."}
 %%^End%%
 
 %%^povNotes:v1%%

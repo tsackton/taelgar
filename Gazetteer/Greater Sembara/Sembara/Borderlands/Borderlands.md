@@ -28,7 +28,7 @@ They run, from west to east:
 South of these baronies are the remains of the ancient [[Barony of Vaubonne]], bordered on the south by the [[Clavert]].  South of the [[Clavert]] are the two border baronies: the [[Barony of Brumecliff]], in the west, and the [[Barony of Mostreve|Barony of Mostrevé]], in the east.
 
 %%^Metadata:names:v1%%
-- {"name": "Borderlands", "language": "unknown"}
+- {name: "Borderlands", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

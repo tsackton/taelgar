@@ -29,7 +29,7 @@ Currently, this staff is carried by [[Candrosa]], and was used by Candrosa after
 %%SECRET[v2:a90c97bec29d656b19a3b87ed94eefd6]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Dreamweaver Staff", "language": "unknown"}
+- {name: "Dreamweaver Staff", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

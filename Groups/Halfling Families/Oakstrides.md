@@ -29,7 +29,7 @@ The vibe is: if there is a small crossroads inn, incongruously homely in a backw
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Oakstrides", "language": "unknown"}
+- {name: "Oakstrides", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

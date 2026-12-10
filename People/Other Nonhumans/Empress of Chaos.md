@@ -30,7 +30,7 @@ The Empress of Chaos is the leader of the [[Iron Fang]] hobgoblin clan.
 %%SECRET[v2:fbc3e1fc0ae11de672549fdd4f686b00]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Empress of Chaos", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive title; the underlying personal name and original language are not established."}
+- {name: "Empress of Chaos", language: "Common", status: "inferred", notes: "Plain-English descriptive title; the underlying personal name and original language are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

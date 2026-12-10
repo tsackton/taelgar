@@ -39,8 +39,8 @@ Old notes, early creation - might not fit current vibes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Aldanor", "language": "Elvish", "pronunciation": "AHL-dah-nohr", "status": "documented"}
-- {"name": "Living Tree", "role": "epithet", "language": "Common", "status": "documented"}
+- {name: "Aldanor", language: "Elvish", pronunciation: "AHL-dah-nohr", status: "documented"}
+- {name: "Living Tree", role: "epithet", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

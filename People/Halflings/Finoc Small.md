@@ -25,7 +25,7 @@ POV: 1748
 An unusually tall and cheerful halfling, and the owner of [[The Wandering Toad]], an inn in [[Voltara]] known for wild game, mushrooms, and ale. [[Brelith]] apprenticed with the chef there before opening [[The Hero's Feast]].
 
 %%^Metadata:names:v1%%
-- {"name": "Finoc Small", "language": "unknown", "pronunciation": "FEE-nohk SMAWL", "notes": "Tentative adaptation using the qualified Halfling analogue in [[Languages]] (Igbo, but may change or be diverse): clear ee for i and oh for o inform the proposal. The final c as k and first-syllable English guide stress remain spelling-based choices, not established Igbo or Halfling rules; Small is the ordinary English surname. The name language is not established.", "status": "proposed"}
+- {name: "Finoc Small", language: "unknown", pronunciation: "FEE-nohk SMAWL", notes: "Tentative adaptation using the qualified Halfling analogue in [[Languages]] (Igbo, but may change or be diverse): clear ee for i and oh for o inform the proposal. The final c as k and first-syllable English guide stress remain spelling-based choices, not established Igbo or Halfling rules; Small is the ordinary English surname. The name language is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

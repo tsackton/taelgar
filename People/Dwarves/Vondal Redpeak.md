@@ -28,7 +28,7 @@ A member of the Redpeaks of Darba, a mason fascinated with the history of Darba'
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Vondal Redpeak", "language": "Dwarvish", "pronunciation": "VON-dahl RED-peek", "notes": "Vondal is listed as a dwarven name in [[Dwarves]]. Proposed using the Tolkien Dwarvish analogue in [[Languages]]: voiced v, rounded short o, open a rather than an unstressed schwa, and first-syllable stress. Redpeak retains the displayed trade-tongue clan form described in [[Dwarves]]. Exact in-world vowels, stress, and the complete name language are not documented.", "status": "documented"}
+- {name: "Vondal Redpeak", language: "Dwarvish", pronunciation: "VON-dahl RED-peek", notes: "Vondal is listed as a dwarven name in [[Dwarves]]. Proposed using the Tolkien Dwarvish analogue in [[Languages]]: voiced v, rounded short o, open a rather than an unstressed schwa, and first-syllable stress. Redpeak retains the displayed trade-tongue clan form described in [[Dwarves]]. Exact in-world vowels, stress, and the complete name language are not documented.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

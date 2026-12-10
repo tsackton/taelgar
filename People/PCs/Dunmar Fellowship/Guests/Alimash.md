@@ -23,7 +23,7 @@ POV: 1748
 Middle aged human marine and warrior from the [[Republic of Svolhas]]. Aided in the [[Session 62 (DuFr)|destruction of the aboleth]] and helped rescue [[Session 66 (DuFr)|Arryn from the mirror realm]]. Now potentially joining the service of [[Arryn]] the Wanderer.
 
 %%^Metadata:names:v1%%
-- {"name": "Alimash", "language": "unknown", "pronunciation": "AH-li-mash", "status": "proposed", "notes": "Cautious spelling-based proposal: initial ah, unstressed li, and final mash with sh as in ship. No established name language or recorded pronunciation was found; the Dunmari language match is from the party affiliation, not this name."}
+- {name: "Alimash", language: "unknown", pronunciation: "AH-li-mash", status: "proposed", notes: "Cautious spelling-based proposal: initial ah, unstressed li, and final mash with sh as in ship. No established name language or recorded pronunciation was found; the Dunmari language match is from the party affiliation, not this name."}
 %%^End%%
 
 %%^povNotes:v1%%

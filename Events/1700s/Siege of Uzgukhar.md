@@ -14,7 +14,7 @@ POV: modern
 > (siege, War of the Cloak)
 
 %%^Metadata:names:v1%%
-- {"name": "Siege of Uzgukhar", "language": "unknown", "pronunciation": "SEEJ of ooz-goo-KHAR", "notes": "Uzgukhar has no recorded pronunciation in its reference note. The proposal uses the Turkic analogue inherited by Free Orcish in [[Languages]], following the People of the Rainbow context: u as oo, a hard g, kh as a back-of-throat fricative, open ah, and tentative final stress. This cultural guidance does not establish the name's origin or exact phonology.", "status": "proposed"}
+- {name: "Siege of Uzgukhar", language: "unknown", pronunciation: "SEEJ of ooz-goo-KHAR", notes: "Uzgukhar has no recorded pronunciation in its reference note. The proposal uses the Turkic analogue inherited by Free Orcish in [[Languages]], following the People of the Rainbow context: u as oo, a hard g, kh as a back-of-throat fricative, open ah, and tentative final stress. This cultural guidance does not establish the name's origin or exact phonology.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

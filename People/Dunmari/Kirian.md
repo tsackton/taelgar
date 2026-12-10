@@ -40,7 +40,7 @@ Now runs an inn, [[Kirian's]], near the Trader's Market in [[Tokra]].
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Kirian", "language": "Dunmari", "pronunciation": "kee-ree-AHN", "status": "documented", "notes": "Pronunciation follows the Persian option of the Dunmari analogue in [[Languages]]: hard k, separate ee vowels, an open ah final vowel, and final stress."}
+- {name: "Kirian", language: "Dunmari", pronunciation: "kee-ree-AHN", status: "documented", notes: "Pronunciation follows the Persian option of the Dunmari analogue in [[Languages]]: hard k, separate ee vowels, an open ah final vowel, and final stress."}
 %%^End%%
 
 %%^povNotes:v1%%

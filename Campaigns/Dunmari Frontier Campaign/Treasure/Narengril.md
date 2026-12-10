@@ -35,7 +35,7 @@ Found by the [[Dunmar Fellowship]] in [[Grimbaskal's Hoard]], and now used by [[
 %%SECRET[v2:8e0711d985d401a23d2c29ed44e4764c]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Narëngril", "language": "Elvish", "pronunciation": "nah-RENG-greel", "status": "documented", "notes": "Tolkien-Elvish analogue in [[Languages]] as guidance for the elven sword: a as in father, ë as a separately sounded eh, ng followed by a hard g, i as ee, and stress on the closed penultimate syllable."}
+- {name: "Narëngril", language: "Elvish", pronunciation: "nah-RENG-greel", status: "documented", notes: "Tolkien-Elvish analogue in [[Languages]] as guidance for the elven sword: a as in father, ë as a separately sounded eh, ng followed by a hard g, i as ee, and stress on the closed penultimate syllable."}
 %%^End%%
 
 %%^povNotes:v1%%

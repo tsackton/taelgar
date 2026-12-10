@@ -19,7 +19,7 @@ POV: modern
 The Chemelle is a tributary of the [[Wistel]] that flows south from the [[Aine Hills]] to join the river west of [[Gowerbourne]].
 
 %%^Metadata:names:v1%%
-- {"name":"Chemelle","language":"unknown","pronunciation":"shuh-MELL","status":"proposed","notes":"Proposed from the French side of the Sembaran analogues in [[Languages]], regional guidance for southern Sembara: ch as sh, initial unstressed e as uh, and elle as ell with final e silent. The name language and exact in-world pronunciation remain unconfirmed."}
+- {name: "Chemelle",language: "unknown",pronunciation: "shuh-MELL",status: "proposed",notes: "Proposed from the French side of the Sembaran analogues in [[Languages]], regional guidance for southern Sembara: ch as sh, initial unstressed e as uh, and elle as ell with final e silent. The name language and exact in-world pronunciation remain unconfirmed."}
 %%^End%%
 
 %%^Metadata:map:v2%%

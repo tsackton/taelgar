@@ -32,7 +32,7 @@ locations:
 %% Map review. 112.239. The settlement symbol beside “Vedmakov” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
-- {"name": "Vedmakov", "language": "unknown", "pronunciation": "vyid-MAH-kuhf", "status": "proposed", "notes": "The Urskan context supplies the Russian analogue in [[Languages]]. Proposed soft v before e, reduced unstressed first and final vowels, tentative stress on mak, and final v devoiced to f. The exact in-world name language and stress are unrecorded."}
+- {name: "Vedmakov", language: "unknown", pronunciation: "vyid-MAH-kuhf", status: "proposed", notes: "The Urskan context supplies the Russian analogue in [[Languages]]. Proposed soft v before e, reduced unstressed first and final vowels, tentative stress on mak, and final v devoiced to f. The exact in-world name language and stress are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

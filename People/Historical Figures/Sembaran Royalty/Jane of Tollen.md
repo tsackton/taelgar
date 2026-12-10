@@ -29,7 +29,7 @@ The second wife of [[Derik III]], from a powerful and rich merchant family in [[
 All agree that she was shrewd, at times spiteful, and always economical. She was known for her dislike of waste: wasted effort, wasted money, wasted time.
 
 %%^Metadata:names:v1%%
-- {"name": "Jane of Tollen", "language": "Tollish"}
+- {name: "Jane of Tollen", language: "Tollish"}
 %%^End%%
 
 %%^povNotes:v1%%

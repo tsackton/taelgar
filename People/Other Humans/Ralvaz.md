@@ -22,7 +22,7 @@ POV: 1740s
 Ralvaz is a mine captain from the chalyte mines near [[Voltara]]. He was caught up in the early raids by [[Grumella's Horde]] on [[Voltara]] trade, and was kept as a prisoner at the [[Lonely Watchtower]] by [[Raluhk]] until he was rescued by the [[Silver Tempests]].
 
 %%^Metadata:names:v1%%
-- {"name": "Ralvaz", "language": "unknown", "pronunciation": "RAL-vaz", "notes": "Cautious spelling-based proposal: short a in both syllables, pronounced v and final z, with initial stress; no name-specific language or accepted pronunciation is recorded.", "status": "proposed"}
+- {name: "Ralvaz", language: "unknown", pronunciation: "RAL-vaz", notes: "Cautious spelling-based proposal: short a in both syllables, pronounced v and final z, with initial stress; no name-specific language or accepted pronunciation is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

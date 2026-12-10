@@ -45,7 +45,7 @@ No reliable method has ever been discovered for determining which fate awaits a 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Twilight's Pool", "language": "Common", "status": "inferred", "notes": "Transparent English place name; no pronunciation is needed."}
+- {name: "Twilight's Pool", language: "Common", status: "inferred", notes: "Transparent English place name; no pronunciation is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

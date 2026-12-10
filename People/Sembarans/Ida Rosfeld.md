@@ -37,7 +37,7 @@ She has moved the garrison to [[Asineau]] which has become something of a base o
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Ida Rosfeld", "language": "Sembaran", "pronunciation": "EE-dah rohs-FELD", "status": "proposed", "notes": "Using the French strand of the Sembaran analogue in [[Languages]] for this Cleenseau name: Ida has ee and ah vowels, Rosfeld retains its written s, f, l, and d, and phrase stress falls on feld. The surname is an adaptation; the English-strand alternative EYE-duh ROHZ-feld is also plausible. No adopted in-world pronunciation was found."}
+- {name: "Ida Rosfeld", language: "Sembaran", pronunciation: "EE-dah rohs-FELD", status: "proposed", notes: "Using the French strand of the Sembaran analogue in [[Languages]] for this Cleenseau name: Ida has ee and ah vowels, Rosfeld retains its written s, f, l, and d, and phrase stress falls on feld. The surname is an adaptation; the English-strand alternative EYE-duh ROHZ-feld is also plausible. No adopted in-world pronunciation was found."}
 %%^End%%
 
 %%^povNotes:v1%%

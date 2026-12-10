@@ -20,7 +20,7 @@ Varrow Forest is an old forest west of the [[Volta]], on the northern edges of t
 Since the destruction of the ancient Drankorian estate known as [[Dandelion House]] in DR 1740, the deeper and darker parts of this forest have become particularly dangerous, and few travelers dare enter. Rumors speak of fungal creatures that gather around the ruins of the old manor and toxic spores that eat souls.
 
 %%^Metadata:names:v1%%
-- {"name": "Varrow Forest", "language": "unknown", "pronunciation": "VAR-oh FOR-ist", "status": "proposed", "notes": "Proposal using the English-prevalent northern strand of the Sembaran analogue in [[Languages]]: Var rhymes with car, final ow is oh, and Forest uses ordinary English. The ow vowel and initial stress are proposed; the name language and exact in-world phonology are unrecorded."}
+- {name: "Varrow Forest", language: "unknown", pronunciation: "VAR-oh FOR-ist", status: "proposed", notes: "Proposal using the English-prevalent northern strand of the Sembaran analogue in [[Languages]]: Var rhymes with car, final ow is oh, and Forest uses ordinary English. The ow vowel and initial stress are proposed; the name language and exact in-world phonology are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

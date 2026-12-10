@@ -21,7 +21,7 @@ When she first held it, [[Nerissa]] heard a faint melody of peaceful sleep and g
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Crystallized Song of the Sentient Ocean", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Crystallized Song of the Sentient Ocean", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

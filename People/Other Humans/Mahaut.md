@@ -17,7 +17,7 @@ POV: 1720s
 Mahaut is the owner, stage manager, organizer, and disciplinarian of [[Mahaut's Miracle Players]]. She gave [[Celyn]] his armor when he left the troupe.
 
 %%^Metadata:names:v1%%
-- {"name":"Mahaut","language":"unknown","pronunciation":"mah-OH","notes":"Proposed French-style reading, supported by the southern Sembaran French naming analogue in [[Languages]] and the Sembaran context of the troupe: h and final t are silent, au is oh, and the second syllable receives phrase-final emphasis. The in-world language of the name is not explicitly established.","status":"proposed"}
+- {name: "Mahaut",language: "unknown",pronunciation: "mah-OH",notes: "Proposed French-style reading, supported by the southern Sembaran French naming analogue in [[Languages]] and the Sembaran context of the troupe: h and final t are silent, au is oh, and the second syllable receives phrase-final emphasis. The in-world language of the name is not explicitly established.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

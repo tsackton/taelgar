@@ -22,7 +22,7 @@ The adventurers brought the papers back to [[Hamri]] and gave them to [[Wazir]] 
 %%SECRET[v2:49dfe64c55739d5c1d8091d2ee5770b9]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Ancient Texts of Yerkir-Khor", "language": "Common", "status": "documented", "notes": "The displayed title does not establish the language of the papers."}
+- {name: "Ancient Texts of Yerkir-Khor", language: "Common", status: "documented", notes: "The displayed title does not establish the language of the papers."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -52,7 +52,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Wahacha", "language": "unknown", "pronunciation": "wah-HAH-chah", "status": "proposed", "notes": "The islander Kenku context supplies the Sioux analogue in [[Languages]], qualified by [[Kenku]] as islander naming inspiration rather than established general phonology. Proposed open ah vowels, w and h as written, ch as the affricate in church, and tentative middle-syllable stress. No exact dialect, stress rule, or name language is established."}
+- {name: "Wahacha", language: "unknown", pronunciation: "wah-HAH-chah", status: "proposed", notes: "The islander Kenku context supplies the Sioux analogue in [[Languages]], qualified by [[Kenku]] as islander naming inspiration rather than established general phonology. Proposed open ah vowels, w and h as written, ch as the affricate in church, and tentative middle-syllable stress. No exact dialect, stress rule, or name language is established."}
 %%^End%%
 
 %%^povNotes:v1%%

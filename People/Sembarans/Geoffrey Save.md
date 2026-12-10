@@ -28,7 +28,7 @@ A compatriot of [[Rinault Essford|Rinault]], his family came to [[Cleenseau]] wh
 His wife Annabelle has been ill frequently, and miscarried twice recently. Geoffrey has spent much time with [[Rinault Essford|Rinault]] instead of caring for his holdings, and often talks about how his family is cursed, although his cousin Roland is thriving in [[Beury]].
 
 %%^Metadata:names:v1%%
-- {"name":"Geoffrey Save","language":"Sembaran","pronunciation":"zho-FREH SAHV","notes":"Proposed from the southern Sembaran French analogue in [[Languages]]: Geoffrey uses soft g as zh, ff as f, and ey as eh; Save uses a as ah and a silent final e. The Sembaran English analogue instead supports JEFF-ree SAYV. Neither family reading is recorded, so the southern reading remains a proposal.","status":"proposed"}
+- {name: "Geoffrey Save",language: "Sembaran",pronunciation: "zho-FREH SAHV",notes: "Proposed from the southern Sembaran French analogue in [[Languages]]: Geoffrey uses soft g as zh, ff as f, and ey as eh; Save uses a as ah and a silent final e. The Sembaran English analogue instead supports JEFF-ree SAYV. Neither family reading is recorded, so the southern reading remains a proposal.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

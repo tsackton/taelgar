@@ -28,9 +28,9 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Ampelion River", "language": "unknown", "pronunciation": "am-PEH-lee-on RIV-er", "status": "proposed", "notes": "Proposed from the lyrical Fey naming guidance in [[Languages]], which notes Classical Greek influence among existing Fey names but leaves the Sylvan analogue undetermined: ordinary m, p, l, and n; e as in bet; i as ee; separate final on; provisional stress on PEH; River retains its ordinary English reading. This is neither an established source language nor an accepted pronunciation."}
-- {"name": "Revelwater", "role": "alias", "language": "unknown"}
-- {"name": "Everpouring Draught", "role": "alias", "language": "unknown"}
+- {name: "Ampelion River", language: "unknown", pronunciation: "am-PEH-lee-on RIV-er", status: "proposed", notes: "Proposed from the lyrical Fey naming guidance in [[Languages]], which notes Classical Greek influence among existing Fey names but leaves the Sylvan analogue undetermined: ordinary m, p, l, and n; e as in bet; i as ee; separate final on; provisional stress on PEH; River retains its ordinary English reading. This is neither an established source language nor an accepted pronunciation."}
+- {name: "Revelwater", role: "alias", language: "unknown"}
+- {name: "Everpouring Draught", role: "alias", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -27,7 +27,7 @@ In DR 1748, the [[Dunmar Fellowship]] [[Session 73 (DuFr)|ventured to the palace
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Hralgar's Palace", "language": "Common", "status": "documented"}
+- {name: "Hralgar's Palace", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

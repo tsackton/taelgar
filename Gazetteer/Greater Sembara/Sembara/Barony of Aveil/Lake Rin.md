@@ -29,7 +29,7 @@ The lake itself is about 3 miles across, roughly circular. There is a navigation
 There are some shipwrecks around the base of the Rinburg Rocks that date from troop transports that sank during the [[Third Hobgoblin War (Sembara)|hobgoblin wars]].
 
 %%^Metadata:names:v1%%
-- {"name": "Lake Rin", "language": "unknown", "pronunciation": "layk RIN", "status": "proposed", "notes": "[[Languages]] gives Sembaran French and English analogues. The preferred English adaptation uses ordinary layk and short-i Rin, with the n sounded; a French-influenced reading of Rin could instead nasalize the vowel, approximately layk RAN. The source language and accepted pronunciation of Rin are not established, so the complete form remains proposed."}
+- {name: "Lake Rin", language: "unknown", pronunciation: "layk RIN", status: "proposed", notes: "[[Languages]] gives Sembaran French and English analogues. The preferred English adaptation uses ordinary layk and short-i Rin, with the n sounded; a French-influenced reading of Rin could instead nasalize the vowel, approximately layk RAN. The source language and accepted pronunciation of Rin are not established, so the complete form remains proposed."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ POV: modern
 A harbor inn in Darba, run by the [[Sunmeadows]] for generations. Known among halfling travelers as a reliable place to get a night's rest and ship's passage, if desired.
 
 %%^Metadata:names:v1%%
-- {"name": "The Green Leaf", "language": "unknown"}
+- {name: "The Green Leaf", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

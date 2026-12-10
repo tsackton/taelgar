@@ -32,7 +32,7 @@ He was a rebellious youth, shipped out as a teen with some "merchants" who turne
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Orden", "language": "unknown", "pronunciation": "OR-den", "notes": "Proposed with the Mawaran Arabic analogue in Languages: both r and d are articulated and the written o and e are retained as an adapted-name reading rather than reduced to an English unstressed vowel; first-syllable stress is tentative because no Arabic spelling or name-specific rule is recorded.", "status": "proposed"}
+- {name: "Orden", language: "unknown", pronunciation: "OR-den", notes: "Proposed with the Mawaran Arabic analogue in Languages: both r and d are articulated and the written o and e are retained as an adapted-name reading rather than reduced to an English unstressed vowel; first-syllable stress is tentative because no Arabic spelling or name-specific rule is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

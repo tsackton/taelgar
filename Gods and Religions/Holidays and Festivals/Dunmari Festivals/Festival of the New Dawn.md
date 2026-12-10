@@ -17,7 +17,7 @@ The Festival of the New Dawn is a Dunmari religious festival, strongly associate
 This is also thought to be a time when, as the light of the first sun of the new year awakens the world, the barriers between planes are permeable, and messages can reach the souls of the dead more easily.
 
 %%^Metadata:names:v1%%
-- {"name": "Festival of the New Dawn", "language": "unknown"}
+- {name: "Festival of the New Dawn", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

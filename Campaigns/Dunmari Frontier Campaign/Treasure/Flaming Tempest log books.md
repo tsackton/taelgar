@@ -17,7 +17,7 @@ The log books of the [[Flaming Tempest]]. [[Wellby]], using his experience in na
 ![[Flaming Tempest#Travels]]
 
 %%^Metadata:names:v1%%
-- {"name": "Flaming Tempest Log Books", "language": "Common"}
+- {name: "Flaming Tempest Log Books", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

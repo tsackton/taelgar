@@ -17,7 +17,7 @@ POV: modern
 The tanshi of snow and ice.
 
 %%^Metadata:names:v1%%
-- {"name": "Inech", "language": "unknown", "pronunciation": "ee-NEKH", "status": "documented"}
+- {name: "Inech", language: "unknown", pronunciation: "ee-NEKH", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

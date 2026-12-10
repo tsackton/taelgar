@@ -19,7 +19,7 @@ Khevaris Stoneweaver was a geomancer who studied planar portals, particularly co
 %% no timing established but likely relatively ancient; drankorian or before the Downfall %%
 
 %%^Metadata:names:v1%%
-- {"name": "Khevaris Stoneweaver", "language": "unknown", "pronunciation": "kheh-VAH-riss STOHN-wee-ver", "notes": "The dwarven context points to the Tolkien Dwarvish analogue in [[Languages]], but the vault gives no exact rule for this name. The proposal uses a breathy k for kh and distinct vowels in Khevaris, with tentative middle stress; Stoneweaver retains its ordinary English reading. This is an analogue-guided adaptation, not documented in-world phonology.", "status": "proposed"}
+- {name: "Khevaris Stoneweaver", language: "unknown", pronunciation: "kheh-VAH-riss STOHN-wee-ver", notes: "The dwarven context points to the Tolkien Dwarvish analogue in [[Languages]], but the vault gives no exact rule for this name. The proposal uses a breathy k for kh and distinct vowels in Khevaris, with tentative middle stress; Stoneweaver retains its ordinary English reading. This is an analogue-guided adaptation, not documented in-world phonology.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

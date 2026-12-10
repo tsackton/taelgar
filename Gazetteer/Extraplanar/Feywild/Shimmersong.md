@@ -27,7 +27,7 @@ To keep the domain safe during the dark times, the [[Lightdancer]] has a company
 The people of Shimmersong are grateful to the Winter Knights, but most are eager for the Awakening, the ceremony of springtime that marks the [[Lightdancer]]’s return and honors the work of the Winter Knights during the days of grayness and sleep.
 
 %%^Metadata:names:v1%%
-- {"name":"Shimmersong","language":"unknown"}
+- {name: "Shimmersong",language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

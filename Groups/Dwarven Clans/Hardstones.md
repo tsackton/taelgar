@@ -29,7 +29,7 @@ heading: false
 ```
 
 %%^Metadata:names:v1%%
-- {"name": "Hardstone Clan", "language": "Common"}
+- {name: "Hardstone Clan", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -15,7 +15,7 @@ POV: modern
 Cienne is a market town on the [[Great South Road]], about twenty miles from [[Fellburn]].
 
 %%^Metadata:names:v1%%
-- {"name": "Cienne", "language": "unknown", "pronunciation": "SYENN", "status": "proposed", "notes": "The southern Sembaran setting favors the French side of the Sembaran analogue in [[Languages]]: soft c before i, ie as a y glide plus eh, sounded n from doubled nn, and silent final e. SYENN is one syllable; the source language and exact in-world reading are unrecorded."}
+- {name: "Cienne", language: "unknown", pronunciation: "SYENN", status: "proposed", notes: "The southern Sembaran setting favors the French side of the Sembaran analogue in [[Languages]]: soft c before i, ie as a y glide plus eh, sounded n from doubled nn, and silent final e. SYENN is one syllable; the source language and exact in-world reading are unrecorded."}
 %%^End%%
 
 %%^Metadata:map:v2%%

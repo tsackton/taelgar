@@ -22,7 +22,7 @@ Latazaro is a region of swamps and wetlands on the borders of [[Tyrwingha]] and 
 Along with [[Ozabal]], Latazaro preserves a remnant of [[Urtzabala]], the vast ancient wetlands that once occupied much of the present [[Western Gulf]] and neighboring lowlands.
 
 %%^Metadata:names:v1%%
-- {"name": "Latazaro", "language": "Lizardling", "pronunciation": "LAH-tah-zah-roh", "status": "documented"}
+- {name: "Latazaro", language: "Lizardling", pronunciation: "LAH-tah-zah-roh", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

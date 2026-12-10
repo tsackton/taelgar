@@ -28,7 +28,7 @@ A delicate silver ring, with many engraved swirling lines, which, in the right 
 While wearing this ring, once on each of your turns you can jump up to 30 feet by spending 10 feet of movement.
 
 %%^Metadata:names:v1%%
-- {"name": "Ring of Jumping", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Ring of Jumping", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

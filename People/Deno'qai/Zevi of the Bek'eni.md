@@ -33,7 +33,7 @@ Part of the patrol that originally found the [[Dunmar Fellowship]] in the [[Elde
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Zevi", "language": "Deno'qai", "pronunciation": "zeh-VEE", "notes": "Proposed from the Hebrew-leaning Deno'qai analogue in [[Languages]]: voiced z, short eh, final i as ee, and final-syllable stress; exact in-world pronunciation and the competing Arabic adaptation are not established.", "status": "proposed"}
+- {name: "Zevi", language: "Deno'qai", pronunciation: "zeh-VEE", notes: "Proposed from the Hebrew-leaning Deno'qai analogue in [[Languages]]: voiced z, short eh, final i as ee, and final-syllable stress; exact in-world pronunciation and the competing Arabic adaptation are not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

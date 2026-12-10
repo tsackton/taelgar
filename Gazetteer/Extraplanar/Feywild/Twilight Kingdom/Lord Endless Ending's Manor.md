@@ -32,8 +32,8 @@ However, now, the revel has ended. The paper lanterns are extinguished, the grou
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Lord Endless Ending's Manor", "language": "unknown"}
-- {"name": "Lord of the Ended Revel's Manor", "role": "alias", "language": "unknown"}
+- {name: "Lord Endless Ending's Manor", language: "unknown"}
+- {name: "Lord of the Ended Revel's Manor", role: "alias", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

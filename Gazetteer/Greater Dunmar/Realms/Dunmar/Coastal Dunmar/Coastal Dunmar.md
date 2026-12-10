@@ -17,7 +17,7 @@ POV: modern
 This region encompasses the river valleys and ridges in the northwestern part of [[Dunmar]], between the [[Rudhan Heights]], the [[Chataan Mountains]], and the [[Nayan Floodplains]]. By far the most populous  area of this region is the city of [[Darba]] and the lower [[Rudhan]]. To the northwest of [[Darba]], the coastline grows increasingly rocky, dominated by headlands cut by the occasional estuary, fed by waterfalls cascading down the mountains. To the southeast, the land grows gradually gentler, spreading into the broad, flat [[Nayan Floodplains]]. Inland, the [[Darba Highlands]] roll in wooded hills and managed forests. Summers bring monsoon rains that swell the rivers; winters are drier, and mild along the sea, but with occasional storms blowing from the [[Nevos Sea]] that keep this region far more wooded than the rest of [[Dunmar]].
 
 %%^Metadata:names:v1%%
-- {"name": "Coastal Dunmar", "language": "unknown", "pronunciation": "KOH-stul DUN-mar", "notes": "Proposed complete form using the accepted DUN-mar in [[Dunmar]] and the ordinary English descriptor coastal; the language and complete pronunciation of the regional label are not explicitly recorded.", "status": "proposed"}
+- {name: "Coastal Dunmar", language: "unknown", pronunciation: "KOH-stul DUN-mar", notes: "Proposed complete form using the accepted DUN-mar in [[Dunmar]] and the ordinary English descriptor coastal; the language and complete pronunciation of the regional label are not explicitly recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

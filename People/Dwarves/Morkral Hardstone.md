@@ -37,7 +37,7 @@ Battle of Mimyazad: at one point, a vague idea for war where people of the rainb
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Morkral Hardstone", "language": "Dwarvish", "pronunciation": "MORK-rahl HARD-stohn", "status": "documented", "notes": "Proposed using the Tolkien Dwarvish analogue in [[Languages]]: retain the rk and kr consonants, use a clear a in the second syllable, and provisionally stress the first syllable. The transparent surname follows its English spelling; the complete name language is unrecorded."}
+- {name: "Morkral Hardstone", language: "Dwarvish", pronunciation: "MORK-rahl HARD-stohn", status: "documented", notes: "Proposed using the Tolkien Dwarvish analogue in [[Languages]]: retain the rk and kr consonants, use a clear a in the second syllable, and provisionally stress the first syllable. The transparent surname follows its English spelling; the complete name language is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

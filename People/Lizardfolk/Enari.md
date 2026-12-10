@@ -35,7 +35,7 @@ Guided [[Kenzo]] and [[Izzarak]] to the [[Azta Lekua]], the [[Azta Lekua|Footpri
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Enari", "language": "unknown", "pronunciation": "eh-NAH-ree", "status": "proposed", "notes": "Basque-informed proposal using the Lizardling cultural analogue in Languages: e as eh, a as ah, i as ee, and a light single r. Penultimate stress is provisional; the exact source language of this personal name is not explicit."}
+- {name: "Enari", language: "unknown", pronunciation: "eh-NAH-ree", status: "proposed", notes: "Basque-informed proposal using the Lizardling cultural analogue in Languages: e as eh, a as ah, i as ee, and a light single r. Penultimate stress is provisional; the exact source language of this personal name is not explicit."}
 %%^End%%
 
 %%^povNotes:v1%%

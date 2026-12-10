@@ -22,7 +22,7 @@ POV: 1740s
 Jenny Honeypot is a halfling merchant, wife of [[Mica Honeypot]], who operates a small caravan through the [[Yuvanti Mountains]], carrying trade between the dwarves and [[Nayahar]]. Jenny is the leader of the operation.
 
 %%^Metadata:names:v1%%
-- {"name": "Jenny Honeypot", "language": "unknown"}
+- {name: "Jenny Honeypot", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

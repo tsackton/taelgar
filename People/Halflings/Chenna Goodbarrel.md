@@ -56,7 +56,7 @@ Secret mostly contains roleplaying notes; ask if they'd be useful
 %%SECRET[v2:e5240229d5ad35fe54e169c1ca837ae5]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Chenna Goodbarrel", "language": "unknown", "pronunciation": "CHEN-nah GOOD-bar-uhl", "notes": "Proposed using the tentative Halfling/Igbo analogue in [[Languages]] for Chenna: ch as in church, e as in bed, and final a as ah; the doubled n is retained as one clear consonant. Goodbarrel follows the transparent English compound naming pattern documented in [[Playing a Halfling]]. Stress is a reading aid; no lexical tones or exact in-world pronunciation are established.", "status": "proposed"}
+- {name: "Chenna Goodbarrel", language: "unknown", pronunciation: "CHEN-nah GOOD-bar-uhl", notes: "Proposed using the tentative Halfling/Igbo analogue in [[Languages]] for Chenna: ch as in church, e as in bed, and final a as ah; the doubled n is retained as one clear consonant. Goodbarrel follows the transparent English compound naming pattern documented in [[Playing a Halfling]]. Stress is a reading aid; no lexical tones or exact in-world pronunciation are established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

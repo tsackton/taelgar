@@ -23,7 +23,7 @@ POV: modern
 One of the founders of the [[House of Lils]], originally an [[Oracle of the Riven]].
 
 %%^Metadata:names:v1%%
-- {"name": "Morgaine", "language": "Tyrwinghan", "pronunciation": "mor-GUY-neh", "status": "proposed", "notes": "Welsh-informed proposal from the Tyrwinghan analogue in [[Languages]]: g remains hard, ai is eye-like, the final e is voiced as eh, and a three-syllable reading puts stress on the penultimate syllable. This is an analogue-based proposal; no adopted in-world rule confirms that the spelling is read as native Welsh."}
+- {name: "Morgaine", language: "Tyrwinghan", pronunciation: "mor-GUY-neh", status: "proposed", notes: "Welsh-informed proposal from the Tyrwinghan analogue in [[Languages]]: g remains hard, ai is eye-like, the final e is voiced as eh, and a three-syllable reading puts stress on the penultimate syllable. This is an analogue-based proposal; no adopted in-world rule confirms that the spelling is read as native Welsh."}
 %%^End%%
 
 %%^povNotes:v1%%

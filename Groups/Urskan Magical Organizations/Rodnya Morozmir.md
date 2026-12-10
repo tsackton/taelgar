@@ -30,7 +30,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Rodnya Morozmir", "language": "unknown", "pronunciation": "rahd-NYAH muh-rahz-MEER", "status": "proposed", "notes": "Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; the two unstressed o vowels are reduced toward uh and ah, z remains voiced before m, and final mir is read meer with tentative final stress. No name-specific language, stress, or accepted pronunciation is recorded."}
+- {name: "Rodnya Morozmir", language: "unknown", pronunciation: "rahd-NYAH muh-rahz-MEER", status: "proposed", notes: "Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; the two unstressed o vowels are reduced toward uh and ah, z remains voiced before m, and final mir is read meer with tentative final stress. No name-specific language, stress, or accepted pronunciation is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

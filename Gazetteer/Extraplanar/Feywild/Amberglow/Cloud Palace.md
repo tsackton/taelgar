@@ -22,7 +22,7 @@ Once the majestic floating palace of the [[Cloudspinner]], lit with the brillian
 > *Amberglow's ruined Cloud Palace*
 
 %%^Metadata:names:v1%%
-- {"name": "Cloud Palace", "language": "unknown"}
+- {name: "Cloud Palace", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ Camilla of Drankor was an ancient scholar of fey cosmology. Her writings preserv
 According to Camilla, fey traditions treat the Plane of Souls as a pale echo of the Dreamworld rather than as the central spiritual plane assumed by many theologians.
 
 %%^Metadata:names:v1%%
-- {"name": "Camilla of Drankor", "language": "Drankorian", "pronunciation": "kah-MIL-lah ov DRAHN-kor", "notes": "Proposed from the Classical Latin analogue in [[Languages]]: hard c, separate ah/i vowels, a held double l with penultimate stress in Camilla, and first-syllable stress for two-syllable Drankor. The linking word of keeps its ordinary English reading; exact in-world vowel quantity is unrecorded.", "status": "proposed"}
+- {name: "Camilla of Drankor", language: "Drankorian", pronunciation: "kah-MIL-lah ov DRAHN-kor", notes: "Proposed from the Classical Latin analogue in [[Languages]]: hard c, separate ah/i vowels, a held double l with penultimate stress in Camilla, and first-syllable stress for two-syllable Drankor. The linking word of keeps its ordinary English reading; exact in-world vowel quantity is unrecorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

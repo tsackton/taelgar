@@ -30,7 +30,7 @@ Brimskarda is a frost giant king, the ruler of the Kingdom of [[Kaldhalla]], cen
 %%SECRET[v2:d7e646cd9dbd851277ea46f38f82fa21]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Brimskarda", "language": "unknown", "pronunciation": "BRIM-skar-dah", "status": "proposed", "notes": "Proposed using the Old Norse analogue documented for Giant in Languages: first-syllable stress, short i, a hard sk cluster, and open a vowels. The exact name language and in-world phonology are not established."}
+- {name: "Brimskarda", language: "unknown", pronunciation: "BRIM-skar-dah", status: "proposed", notes: "Proposed using the Old Norse analogue documented for Giant in Languages: first-syllable stress, short i, a hard sk cluster, and open a vowels. The exact name language and in-world phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

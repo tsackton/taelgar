@@ -35,7 +35,7 @@ See also:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Amani", "language": "unknown", "pronunciation": "ah-MAH-nee", "notes": "Cautious spelling-based proposal: open ah vowels, medial stress, and final ee; no established subject-language pronunciation rule was found.", "status": "proposed"}
+- {name: "Amani", language: "unknown", pronunciation: "ah-MAH-nee", notes: "Cautious spelling-based proposal: open ah vowels, medial stress, and final ee; no established subject-language pronunciation rule was found.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

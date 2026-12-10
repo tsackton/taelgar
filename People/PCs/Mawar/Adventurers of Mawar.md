@@ -19,7 +19,7 @@ A motley crew of occasional companions and adventurers, all based in [[Hamri]]. 
 - [[Kaleho]], a sailor and rogue who often visits the port of Hamri on his journeys
 
 %%^Metadata:names:v1%%
-- {"name": "Adventurers of Mawar", "language": "Common"}
+- {name: "Adventurers of Mawar", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -35,7 +35,7 @@ In 1748, [[Dunmar Fellowship]] came to the monastery, seeking to learn more abou
 %%SECRET[v2:aa7c3753b406fa4c6350c34386700ff0]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Monastery of Bhishma", "language": "unknown", "pronunciation": "MON-uh-steh-ree uv BHEESH-ma", "notes": "Proposed complete form combines an ordinary English reading of Monastery of with the accepted BHEESH-ma pronunciation in [[Bhishma]]; the full title language is not established.", "status": "proposed"}
+- {name: "Monastery of Bhishma", language: "unknown", pronunciation: "MON-uh-steh-ree uv BHEESH-ma", notes: "Proposed complete form combines an ordinary English reading of Monastery of with the accepted BHEESH-ma pronunciation in [[Bhishma]]; the full title language is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

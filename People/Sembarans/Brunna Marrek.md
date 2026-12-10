@@ -22,7 +22,7 @@ POV: 1720
 A gruff woman who runs the [[Granite Mug]] in [[Veltor]]. She is fond of gossip and quick to lean on a heavy wooden ladle she keeps at hand. Known to be practical, not especially trusting of nobility, and surprisingly well-informed about local guard movements.
 
 %%^Metadata:names:v1%%
-- {"name": "Brunna Marrek", "language": "Sembaran", "status": "documented" }
+- {name: "Brunna Marrek", language: "Sembaran", status: "documented" }
 %%^End%%
 
 %%^povNotes:v1%%

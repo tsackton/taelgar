@@ -57,7 +57,7 @@ heading: false
 %% Bertram the quartermaster %%
 
 %%^Metadata:names:v1%%
-- {"name": "Army Garrison of Cleenseau", "language": "unknown", "pronunciation": "AR-mee GAR-ih-sun of Klen-sew", "status": "documented", "notes": "The place-name pronunciation Klen-sew is recorded in [[Cleenseau]]; the descriptive English words retain their ordinary pronunciations."}
+- {name: "Army Garrison of Cleenseau", language: "unknown", pronunciation: "AR-mee GAR-ih-sun of Klen-sew", status: "documented", notes: "The place-name pronunciation Klen-sew is recorded in [[Cleenseau]]; the descriptive English words retain their ordinary pronunciations."}
 %%^End%%
 
 %%^povNotes:v1%%

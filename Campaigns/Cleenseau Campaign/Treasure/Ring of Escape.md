@@ -26,7 +26,7 @@ This black ring has a single use, and loses its magic after it is used. As long 
 %% This ring was created by [[Lord Umbraeth]] and when used sends a message to him, informing him it has been used %%
 
 %%^Metadata:names:v1%%
-- {"name": "Ring of Escape", "language": "Common", "status": "inferred", "notes": "Plain-English descriptive name; no pronunciation guide is needed."}
+- {name: "Ring of Escape", language: "Common", status: "inferred", notes: "Plain-English descriptive name; no pronunciation guide is needed."}
 %%^End%%
 
 %%^povNotes:v1%%

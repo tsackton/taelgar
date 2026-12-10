@@ -25,7 +25,7 @@ During [[Robert I|Robert I's]] reign it suffered for lack of funds, and the rema
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Queen’s Own Home for Children", "language": "Common", "status": "inferred"}
+- {name: "Queen’s Own Home for Children", language: "Common", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

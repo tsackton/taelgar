@@ -32,7 +32,7 @@ Jita was born in the empty plains of northwestern Dunmar, near current-day [[Son
 Her primary court was based in Tokra, which grew dramatically during the 57 years of her rule.
 
 %%^Metadata:names:v1%%
-- {"name": "Dharajun Jita", "language": "unknown", "pronunciation": "dhuh-RAH-jun JEE-tah", "notes": "The Dunmari cultural context uses the Hindi or Persian analogue in [[Languages]]. This proposal favors Hindi: dh is a breathy voiced d, j is as in judge, i is read ee, and a is rendered ah or an unstressed uh. The preferred stress and vowel lengths are tentative; a Persian adaptation would normally lose the dh aspiration.", "status": "proposed"}
+- {name: "Dharajun Jita", language: "unknown", pronunciation: "dhuh-RAH-jun JEE-tah", notes: "The Dunmari cultural context uses the Hindi or Persian analogue in [[Languages]]. This proposal favors Hindi: dh is a breathy voiced d, j is as in judge, i is read ee, and a is rendered ah or an unstressed uh. The preferred stress and vowel lengths are tentative; a Persian adaptation would normally lose the dh aspiration.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

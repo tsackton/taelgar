@@ -22,10 +22,10 @@ They were once the ninth [[Rodnya]], known as the Rodnya Okolov. However, after 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Eyes of Vedmakov", "language": "unknown", "pronunciation": "EYEZ uv vid-MAH-kuf", "status": "proposed", "notes": "The Vedmakov component uses the Russian analogue for Urskan in [[Languages]]: an unstressed initial e approximated by ih, hard k, a short unstressed final o, and final v devoiced toward f. Stress on MAH is provisional; Eyes of uses ordinary English. The precise name language and stress are unconfirmed."}
-- {"name": "Watchers", "role": "alias", "language": "Common", "status": "inferred", "notes": "The displayed alias is an ordinary English word."}
-- {"name": "Okolov", "role": "alias", "language": "unknown", "status": "unresolved", "notes": "Pronunciation requires human adoption into shared name metadata."}
-- {"name": "Rodnya Okolov", "role": "historical", "language": "unknown", "status": "unresolved", "notes": "The historical form is recorded in the article; its complete pronunciation requires human adoption."}
+- {name: "Eyes of Vedmakov", language: "unknown", pronunciation: "EYEZ uv vid-MAH-kuf", status: "proposed", notes: "The Vedmakov component uses the Russian analogue for Urskan in [[Languages]]: an unstressed initial e approximated by ih, hard k, a short unstressed final o, and final v devoiced toward f. Stress on MAH is provisional; Eyes of uses ordinary English. The precise name language and stress are unconfirmed."}
+- {name: "Watchers", role: "alias", language: "Common", status: "inferred", notes: "The displayed alias is an ordinary English word."}
+- {name: "Okolov", role: "alias", language: "unknown", status: "unresolved", notes: "Pronunciation requires human adoption into shared name metadata."}
+- {name: "Rodnya Okolov", role: "historical", language: "unknown", status: "unresolved", notes: "The historical form is recorded in the article; its complete pronunciation requires human adoption."}
 %%^End%%
 
 %%^povNotes:v1%%

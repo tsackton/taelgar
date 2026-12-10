@@ -40,7 +40,7 @@ At times there have been rumors that he sometimes warns bandits of particularly 
 %% His story, which contains some color and background, is here [[Guy de Varan's Story]] %%
 
 %%^Metadata:names:v1%%
-- {"name": "Guy de Varan", "language": "unknown", "pronunciation": "gee duh vah-RAHN", "notes": "The southern Sembaran context favors the French analogue in [[Languages]]: Guy has hard g and ee, de has an unstressed schwa, and Varan has a nasal final an. RAHN is an English-readable approximation of that nasal vowel, not a released final n. In-world pronunciation is unrecorded.", "status": "proposed"}
+- {name: "Guy de Varan", language: "unknown", pronunciation: "gee duh vah-RAHN", notes: "The southern Sembaran context favors the French analogue in [[Languages]]: Guy has hard g and ee, de has an unstressed schwa, and Varan has a nasal final an. RAHN is an English-readable approximation of that nasal vowel, not a released final n. In-world pronunciation is unrecorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

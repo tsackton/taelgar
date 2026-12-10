@@ -20,7 +20,7 @@ The *zariya* are the animal spirits worshipped by the [[Vargaldi]]. The word, Za
 As a religion, the folk worship of the [[Zariya]] bears many similarities to the other descendants of the early northern folk religions, such as [[Tanshi Worship]] and the [[Kestavo]], with the notable distinction that the small gods are strongly tied to animal forms.
 
 %%^Metadata:names:v1%%
-- {"name": "Zariya", "language": "unknown", "pronunciation": "ZAH-ree-yah", "status": "documented"}
+- {name: "Zariya", language: "unknown", pronunciation: "ZAH-ree-yah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

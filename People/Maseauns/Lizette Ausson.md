@@ -29,7 +29,7 @@ The mother of four children, owner and operator of the [[Ausson's Crossing]] inn
 Her daughter, [[Giselle Ausson]], now runs the inn.
 
 %%^Metadata:names:v1%%
-- {"name": "Lizette Ausson", "language": "Isinguese", "pronunciation": "lee-ZET oh-SOH(n)", "notes": "Proposed using the French side of the northern Isinguese analogue in [[Languages]]: z is voiced, ette ends in et with silent final e, Au is oh, ss is s, and final on is nasal, marked (n). The northern Isinguer context favors this over the Spanish alternative, but it remains unaccepted.", "status": "proposed"}
+- {name: "Lizette Ausson", language: "Isinguese", pronunciation: "lee-ZET oh-SOH(n)", notes: "Proposed using the French side of the northern Isinguese analogue in [[Languages]]: z is voiced, ette ends in et with silent final e, Au is oh, ss is s, and final on is nasal, marked (n). The northern Isinguer context favors this over the Spanish alternative, but it remains unaccepted.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

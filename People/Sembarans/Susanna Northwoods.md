@@ -23,7 +23,7 @@ POV: 1720s
 The steward and secretary for the [[Manor of Asineau]], and the wife of [[Bertram Northwoods]].
 
 %%^Metadata:names:v1%%
-- {"name": "Susanna Northwoods", "language": "Sembaran", "status": "inferred"}
+- {name: "Susanna Northwoods", language: "Sembaran", status: "inferred"}
 %%^End%%
 
 %%^povNotes:v1%%

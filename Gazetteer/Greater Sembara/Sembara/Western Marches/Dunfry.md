@@ -19,7 +19,7 @@ POV: modern
 A fortified settlement along the southern part of the [[Western Wall of Sembara]], it primarily exists to service the large [[Army of the West]]. It is a place of weaponsmiths, quartermasters, and commanders, and bustles with activity in service of the army.
 
 %%^Metadata:names:v1%%
-- {"name": "Dunfry", "language": "Sembaran", "pronunciation": "DUN-fry", "status": "documented"}
+- {name: "Dunfry", language: "Sembaran", pronunciation: "DUN-fry", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%

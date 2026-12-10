@@ -23,7 +23,7 @@ POV: modern
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Amance Brook", "language": "unknown", "pronunciation": "ah-MAHNSS BROOK", "notes": "Proposed from the French strand of the regional Sembaran analogue in [[Languages]] for Amance, plus the ordinary English word Brook: initial a as ah, an as a nasal ah vowel (N marks nasalization, not a separate n), c before e as s, and silent final e. The name-specific source language and exact in-world phonology are unestablished.", "status": "proposed"}
+- {name: "Amance Brook", language: "unknown", pronunciation: "ah-MAHNSS BROOK", notes: "Proposed from the French strand of the regional Sembaran analogue in [[Languages]] for Amance, plus the ordinary English word Brook: initial a as ah, an as a nasal ah vowel (N marks nasalization, not a separate n), c before e as s, and silent final e. The name-specific source language and exact in-world phonology are unestablished.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%

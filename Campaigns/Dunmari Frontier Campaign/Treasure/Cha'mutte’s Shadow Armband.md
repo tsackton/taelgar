@@ -24,7 +24,7 @@ An armband created by Cha’mutte and used to open portals to shadow realms duri
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Cha'mutte's Shadow Armband", "language": "Common", "status": "documented"}
+- {name: "Cha'mutte's Shadow Armband", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

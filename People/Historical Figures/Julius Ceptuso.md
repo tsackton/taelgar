@@ -22,7 +22,7 @@ Julius Ceptuso was a scholar and faculty member of the [[Faculty of Metaphysics]
 %% probably after [[Gaius Devarro]], before [[Great War]] %%
 
 %%^Metadata:names:v1%%
-- {"name": "Julius Ceptuso", "language": "Chardonian", "pronunciation": "JOO-lee-oos chep-TOO-zoh", "notes": "Italian-influenced adaptation following the Chardonian naming guidance in [[Languages]]: Julius is adapted toward Giulio with initial j pronounced as English j, while retaining the written -us ending; Ceptuso uses ch for c before e, oo for u, a voiced s, and penultimate stress. This is an adapted pronunciation of the existing name rather than a standard Italian form.", "status": "documented"}
+- {name: "Julius Ceptuso", language: "Chardonian", pronunciation: "JOO-lee-oos chep-TOO-zoh", notes: "Italian-influenced adaptation following the Chardonian naming guidance in [[Languages]]: Julius is adapted toward Giulio with initial j pronounced as English j, while retaining the written -us ending; Ceptuso uses ch for c before e, oo for u, a voiced s, and penultimate stress. This is an adapted pronunciation of the existing name rather than a standard Italian form.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

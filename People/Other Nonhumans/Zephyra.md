@@ -20,7 +20,7 @@ POV: modern
 %%SECRET[v2:0b0bf29108516a257d1fcdecf00b9239]%%
 
 %%^Metadata:names:v1%%
-- {"name": "Zephyra", "language": "unknown", "pronunciation": "ZEF-ih-rah", "status": "proposed", "notes": "Cautious spelling-based proposal with ph as f, short e and i, first-syllable stress, and final ah; [[Languages]] leaves the Primordial analogue undetermined, so it supplies no stronger pronunciation rule."}
+- {name: "Zephyra", language: "unknown", pronunciation: "ZEF-ih-rah", status: "proposed", notes: "Cautious spelling-based proposal with ph as f, short e and i, first-syllable stress, and final ah; [[Languages]] leaves the Primordial analogue undetermined, so it supplies no stronger pronunciation rule."}
 %%^End%%
 
 %%^povNotes:v1%%

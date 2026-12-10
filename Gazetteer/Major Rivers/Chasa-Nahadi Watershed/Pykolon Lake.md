@@ -26,8 +26,8 @@ The name derives from the Drankorian for "spring-hill", and the lake is sometime
 The tomb of [[Xameia]] the Forsworn is located on this lake, and it is a place with some historical significance to the [[Order of Twilight]].
 
 %%^Metadata:names:v1%%
-- {"name": "Pykolon Lake", "language": "unknown", "pronunciation": "PIE-koh-lon", "status": "documented", "notes": "The article derives Pykolon from Drankorian for spring-hill and records Lake Pegokolonos as a historical form; Lake is an English descriptor.", "meaning": "spring-hill"}
-- {"name": "Lake Pegokolonos", "language": "Drankorian", "pronunciation": "LAYK peh-goh-KOH-loh-nohs", "status": "proposed", "notes": "The article records Lake Pegokolonos as a historical form of the Drankorian-derived name. Proposal uses ordinary English Lake and the Classical Latin option of the Drankorian analogue in [[Languages]]: hard g, e as eh, o as oh, and provisional antepenultimate stress in pe-go-KO-lo-nos. Unrecorded vowel quantities or a Greek loan origin could change the stress.", "role": "historical"}
+- {name: "Pykolon Lake", language: "unknown", pronunciation: "PIE-koh-lon", status: "documented", notes: "The article derives Pykolon from Drankorian for spring-hill and records Lake Pegokolonos as a historical form; Lake is an English descriptor.", meaning: "spring-hill"}
+- {name: "Lake Pegokolonos", language: "Drankorian", pronunciation: "LAYK peh-goh-KOH-loh-nohs", status: "proposed", notes: "The article records Lake Pegokolonos as a historical form of the Drankorian-derived name. Proposal uses ordinary English Lake and the Classical Latin option of the Drankorian analogue in [[Languages]]: hard g, e as eh, o as oh, and provisional antepenultimate stress in pe-go-KO-lo-nos. Unrecorded vowel quantities or a Greek loan origin could change the stress.", role: "historical"}
 %%^End%%
 
 %%^povNotes:v1%%

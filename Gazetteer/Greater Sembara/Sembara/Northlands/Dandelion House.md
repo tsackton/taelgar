@@ -29,7 +29,7 @@ A hidden door in the root-covered lower cellar leads into a vast root tunnel con
 In 1740 DR, [[Lord Hulda]] claimed the overgrown estate, through an old deed that made his inheritance conditional on ending a treaty beyond the hidden door. Soon after, it was destroyed under mysterious circumstances. Now, the surrounding forest is said to be haunted by strange fungal creatures with spores that eat souls.
 
 %%^Metadata:names:v1%%
-- {"name": "Dandelion House", "language": "unknown"}
+- {name: "Dandelion House", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

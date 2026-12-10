@@ -19,7 +19,7 @@ POV: modern
 A region in Dunmar, largely congruent with the [[Hara Watershed]] and the central region of the [[Hara Basin]].
 
 %%^Metadata:names:v1%%
-- {"name": "Central Dunmar", "language": "unknown"}
+- {name: "Central Dunmar", language: "unknown"}
 %%^End%%
 
 %%^povNotes:v1%%

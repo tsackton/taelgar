@@ -34,7 +34,7 @@ brainstorming ideas:
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Fahnukan", "language": "dwarven", "pronunciation": "FAH-noo-kahn", "status": "documented"}
+- {name: "Fahnukan", language: "dwarven", pronunciation: "FAH-noo-kahn", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

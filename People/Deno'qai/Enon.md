@@ -29,7 +29,7 @@ Gifted [[Delwath]] his [[Deno'qai Scale Mail]] and [[Deno'qai Lynx Shield]] prio
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Enon", "language": "Deno'qai", "pronunciation": "eh-NOHN", "notes": "Proposed from the Hebrew-leaning Deno'qai analogue in [[Languages]]: initial e as eh, o as oh, and final-syllable stress; the Arabic alternative and exact in-world vowels are not established.", "status": "documented"}
+- {name: "Enon", language: "Deno'qai", pronunciation: "eh-NOHN", notes: "Proposed from the Hebrew-leaning Deno'qai analogue in [[Languages]]: initial e as eh, o as oh, and final-syllable stress; the Arabic alternative and exact in-world vowels are not established.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

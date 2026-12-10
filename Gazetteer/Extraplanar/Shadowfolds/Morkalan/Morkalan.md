@@ -142,8 +142,8 @@ A wraith, two phantom warriors with spears and bows instead of longsword, and tw
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {"name": "Morkalan", "language": "unknown", "pronunciation": "MOR-kah-lahn", "notes": "Cautious spelling-based proposal, also used as the unaccepted domain-name component in [[Hagrim]]: initial stress, a hard k, and ah vowels. No source language or adopted pronunciation is established.", "status": "proposed"}
-- {"name": "Land of the Dishonored Dead", "role": "alias", "language": "unknown", "notes": "Alternative name recorded in this article.", "status": "documented"}
+- {name: "Morkalan", language: "unknown", pronunciation: "MOR-kah-lahn", notes: "Cautious spelling-based proposal, also used as the unaccepted domain-name component in [[Hagrim]]: initial stress, a hard k, and ah vowels. No source language or adopted pronunciation is established.", status: "proposed"}
+- {name: "Land of the Dishonored Dead", role: "alias", language: "unknown", notes: "Alternative name recorded in this article.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

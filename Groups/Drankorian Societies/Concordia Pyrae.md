@@ -26,7 +26,7 @@ Surviving notes attributed to the Concordia Pyrae also include the [[Records of 
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Concordia Pyrae", "language": "Drankorian", "pronunciation": "kon-KOR-dee-ah PIE-ray", "status": "documented", "notes": "Pronunciation explicitly recorded in [[Records of the Concordia Pyrae]]; this is the Drankorian society name."}
+- {name: "Concordia Pyrae", language: "Drankorian", pronunciation: "kon-KOR-dee-ah PIE-ray", status: "documented", notes: "Pronunciation explicitly recorded in [[Records of the Concordia Pyrae]]; this is the Drankorian society name."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -82,7 +82,7 @@ Sources used: [[Great Library Session Notes - Arc 4]]; [[Great Library - Party T
 %%
 
 %%^Metadata:names:v1%%
-- {"name": "Nymthrax's Hoard", "language": "unknown", "pronunciation": "NIM-thraks-iz HORD", "status": "proposed", "notes": "Cautious spelling-based complete-form proposal: y as in him, th as in thin, x as ks, first-syllable stress in Nymthrax, an extra iz for the possessive, and ordinary English Hoard. No accepted pronunciation or source-language rule is recorded; the separate [[Nymthrax]] entry is also only proposed."}
+- {name: "Nymthrax's Hoard", language: "unknown", pronunciation: "NIM-thraks-iz HORD", status: "proposed", notes: "Cautious spelling-based complete-form proposal: y as in him, th as in thin, x as ks, first-syllable stress in Nymthrax, an extra iz for the possessive, and ordinary English Hoard. No accepted pronunciation or source-language rule is recorded; the separate [[Nymthrax]] entry is also only proposed."}
 %%^End%%
 
 %%^povNotes:v1%%
