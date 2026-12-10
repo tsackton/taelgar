@@ -1,7 +1,7 @@
 name: Publish vault content
 
 # Run manually, or push a unique tag such as publish/2026-10-24.
-# Setup: _scripts/PUBLISH_CONTENT.txt
+# Setup: _tools/Implementation/PUBLISH_CONTENT.txt
 on:
   workflow_dispatch:
   push:
@@ -63,7 +63,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
-            echo '::error::Configure CLOUDFLARE_PUBLISH_API_TOKEN (Actions secret) and CLOUDFLARE_ACCOUNT_ID (Actions variable) in taelgar. See _scripts/PUBLISH_CONTENT.txt.'
+            echo '::error::Configure CLOUDFLARE_PUBLISH_API_TOKEN (Actions secret) and CLOUDFLARE_ACCOUNT_ID (Actions variable) in taelgar. See _tools/Implementation/PUBLISH_CONTENT.txt.'
             exit 1
           fi
           npm run publish -- --vault ../taelgar --no-strict

@@ -59,7 +59,7 @@ Temporal coverage: a broadly modern reference to the post-Great War constellatio
 ### Editorial assessment
 **Underdeveloped**. The visible origin-and-constellation paragraph omits the established devotional relationship with the Rangers, a central present-day role shown in the Rangers and Cateline Malras notes. The smallest useful scope is a short worship paragraph; the public-safe opening of the hidden narration also warrants a separate adoption decision. No new origin or metaphysics needs to be invented.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Rangers]] identifies the Fox and Hunter as a source of inspiration and comfort, and [[Cateline Malras]] establishes an active devotee and spiritual leader. [[Session 134 (DuFr)]] records guidance received through her rite. The visible article omits this central devotional role. Copy-ready addition: “Many of the [[Rangers]] look to the Fox and Hunter for inspiration and comfort. Devotees such as [[Cateline Malras]] seek their guidance through prayer.” State the general relationship without retelling the party’s consultation or strengthening the article’s uncertain account of their origin.

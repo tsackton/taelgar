@@ -15,7 +15,7 @@ import transcript_review as review
 import transcript_finalize as final
 
 VAULT = Path(__file__).resolve().parents[4]
-sys.path.insert(0, str(VAULT / '_scripts'))
+sys.path.insert(0, str(VAULT / '_tools/Scripts'))
 import audio_tools as audio
 
 ASSET = Path(__file__).resolve().parents[1] / 'assets/audio-review.html'

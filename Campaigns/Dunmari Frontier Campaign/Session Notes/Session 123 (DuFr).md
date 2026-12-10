@@ -115,7 +115,7 @@ The party exchanges farewells with the [[Cloudspinner]], as [[Valeris]] stays be
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** [[Campaign Registry]] recognizes “Dunmari Frontier” as an alias. Use the canonical frontmatter value `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** [[_vault/Campaign Registry]] recognizes “Dunmari Frontier” as an alias. Use the canonical frontmatter value `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden “Detailed Summary” repeats the public account from the escape from Redsun Watch through the Rainbow Bridge return. Remove the duplicated sequence after checking its distinct encounter details against the played record; retain only any distinct details needed for editorial reference.
 - [ ] **Warning — correctness.internal_conflict:** In the Prismwell volley, the sentence beginning “Then, the sharp whistle of arrows” has the same two arrows strike Riswynn and miss Kenzo. The session transcript (u0866–u0878) establishes three shots, one deflection and one miss; the third outcome is less clear. Suggested wording: “Three arrows flew through the cloud. One bounced off Riswynn’s armor, and Kenzo stepped aside as another passed.”
 %%^End%%

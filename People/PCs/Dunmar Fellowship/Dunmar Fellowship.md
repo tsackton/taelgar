@@ -79,7 +79,7 @@ Temporal coverage: a late DR 1748 roster and reunion snapshot, with selected ear
 ### Editorial assessment
 **Underdeveloped** — The roster and 1748 reunion sketch lack the Fellowship’s defining later career and its changed state at the campaign farewell. A short retrospective linked to the session record, followed by an explicit choice of current or historical framing, would fill these central gaps.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — correctness.cross_note_conflict:** The opening says the party has traveled together from April 1748, but [[Session 1 (DuFr)]] records the four founders meeting in Karawa and beginning their journey on March 22, 1748. Human correction candidate: “An adventuring party whose founding members met in [[Karawa]] on March 22, 1748.” Preserve the separate decision about the article’s later temporal frame.

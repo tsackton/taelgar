@@ -61,7 +61,7 @@ Temporal coverage: a DR 1748 portrait centered on Marcella's uneasy service with
 ### Editorial assessment
 - **Underdeveloped**: the visible article ends with Marcella's DR 1748 escape and omits her established DR 1749 life among the Rangers, her settlement in Aurbez, and her role rallying aid against the Iron Fang.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.later_material_change:** [[Scrying Delwath Tollen Downtime]], [[Session 129 (DuFr)]], and [[Session 130 (DuFr)]] establish that Marcella reached Aurbez, joined the Rangers, settled on the plateau, and helped rally aid against the Iron Fang in DR 1749. Choose whether to update the article and `POV` to 1749, defer the update and add `status/gameupdate/dufr`, or intentionally preserve the DR 1748 historical snapshot. For an update, add: `After escaping Kadmos with Wellby's aid, Marcella crossed the mountains into the Refounded Alliance of Aurbez and joined the Rangers. By DR 1749, she had settled on the Aurbez Plateau, where she helped patrol the Plaguelands and rallied aid against the approaching Iron Fang host.`

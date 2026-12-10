@@ -56,7 +56,7 @@ Temporal coverage: a modern retrospective summary of Elaine II's reigns through 
 ### Editorial assessment
 **Underdeveloped**. The visible biography does not give a coherent account of Elaine II's defining royal succession: her election in Tyrwingha, designation as Sembara's heir, and accession in Sembara are absent, while the exact reign dates in metadata conflict with current sources. The smallest useful scope is to resolve the date meanings and add one concise succession paragraph before developing any broader interpretation of her reign.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Error — consistency.cross_note:** The affiliations date Elaine II's Tyrwinghan reign from DR 1713-09-12 and her Sembaran reign from DR 1720-06-15. [[The Election of Elaine II]] records her election in Tyrwingha on DR 1713-06-03, while [[Cleenseau - Session 28]] records a Sembaran regnal shift on DR 1720-03-26 and [[Robert I]] records his death on DR 1720-06-15. Candidate: determine whether these dates represent election, proclamation, coronation, death, or effective reign, then align the affiliations and visible explanation without declaring the campaign record factually wrong.

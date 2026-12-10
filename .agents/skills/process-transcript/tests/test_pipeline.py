@@ -24,7 +24,8 @@ class PipelineTests(unittest.TestCase):
         campaign_root = vault / '_sessions' / 'example'
         self.root = campaign_root / 'session-001'
         self.root.mkdir(parents=True)
-        (campaign_root.parent / 'campaign-registry.json').write_text('{"example":"Example.md"}')
+        (vault / '_tools/Config').mkdir(parents=True, exist_ok=True)
+        (vault / '_tools/Config/campaign-registry.json').write_text('{"example":"Example.md"}')
         (vault / 'Example.md').write_text(
             '---\nname: Example\nsessionBundleDirectory: _sessions/example\n---\n')
         self.original = self.parent / 'raw.vtt'
@@ -504,7 +505,8 @@ class PipelineTests(unittest.TestCase):
         mappings.write_text(json.dumps({'DM': ['Referee'], 'Player': ['Player']}))
         intake = self.parent/'_sessions'/'intake'
         intake.mkdir(parents=True)
-        (intake.parent/'campaign-registry.json').write_text('{"example":"Example.md"}')
+        (self.parent / '_tools/Config').mkdir(parents=True, exist_ok=True)
+        (self.parent / '_tools/Config/campaign-registry.json').write_text('{"example":"Example.md"}')
         (self.parent/'Example.md').write_text(
             '---\nname: Example\nsessionBundleDirectory: _sessions/intake\n---\n')
         config = self.parent/'source-prep.yaml'

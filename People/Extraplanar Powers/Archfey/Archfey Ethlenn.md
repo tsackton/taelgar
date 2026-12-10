@@ -56,7 +56,7 @@ Temporal coverage: broadly modern description of Ethlenn’s enduring rule of Tw
 ### Editorial assessment
 **Underdeveloped**: the one-line description does not explain Ethlenn’s central relationship to Tyrwinghan sovereignty or the character of the fey court she rules. A short account of those established roles is the smallest useful development scope; the original protective bargain remains an open choice, not invented canon.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Oracle of the Riven]], [[Political Organization of Tyrwingha]], and [[Twilight's Grace]] establish central roles absent from the single sentence. Candidate: “Ethlenn, the Queen of the Evening Mist, rules [[Twilight's Grace]], a realm of perpetual twilight, music, and feasting. Tyrwinghan tradition counts her as the seventh royal elector and treats her silence as assent when the [[Oracle of the Riven|oracles]] choose a new member. The earls watch over Tyrwingha’s land on her behalf.” Keep the founding bargain’s unknown motives and the explicitly provisional background account separate; neither is settled by these public sources.

@@ -66,10 +66,10 @@ Treat the reviewed `*-session-recap.md` as the durable, human-gated content sour
 
 1. Edit the reviewed session recap and cleaned session manifest. Keep the complete original source and its preparation manifest under the session's `sources` directory.
 2. Keep `sourceUrl`, and when available `sourceTitle` and `sourceAuthor`, in both source and cleaned manifests. The builder exposes these as `session.source_url` and `session.source_header`.
-3. Generate components with `_scripts/build_session_note_components.py --overwrite -c clee -n <session>`.
+3. Generate components with `_tools/Scripts/build_session_note_components.py --overwrite -c clee -n <session>`.
 4. Review unresolved-link reports and every generated slot, especially summary, timeline, cast, locations, items, approved pull quotes, and narrative.
 5. Check that the builder set `campaign: clee`, the correct `sessionNumber`, and `session-template: cleenseau-template.md` on the final note.
-6. With the final note active in Obsidian, run `_templates/render-session-note.md`. This loads the three generated component files and renders `_templates/session-notes/cleenseau-template.md`.
+6. With the final note active in Obsidian, run `_tools/Templates/render-session-note.md`. This loads the three generated component files and renders `_tools/Templates/session-notes/cleenseau-template.md`.
 7. Verify the rendered frontmatter and body against the reviewed recap. Make durable corrections upstream and regenerate instead of hand-maintaining rendered output.
 8. Re-read all changed notes, validate frontmatter and wikilinks, review the complete scoped diff, and run `git diff --check`.
 

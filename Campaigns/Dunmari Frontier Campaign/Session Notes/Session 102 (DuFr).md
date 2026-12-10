@@ -72,6 +72,6 @@ As the session ends, the party rescued the suffocating halflings with water brea
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The frontmatter uses the recognized alias `Dunmari Frontier`. [[Campaign Registry]] lists the canonical long name for this field. Use `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** The frontmatter uses the recognized alias `Dunmari Frontier`. [[_vault/Campaign Registry]] lists the canonical long name for this field. Use `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The information callout shows only May 11, but the timeline dates the temple fight to the morning of May 12 and frontmatter ends the session on that date. Align the displayed range with both entries: `> *In Taelgar: May 11, 1749 DR to May 12, 1749 DR*`.
 %%^End%%

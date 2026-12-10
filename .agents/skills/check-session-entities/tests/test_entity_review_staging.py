@@ -49,10 +49,10 @@ class StagingNoteTests(unittest.TestCase):
     def test_short_campaign_folder_is_reused_through_registered_bundle_directory(self):
         folder = self.vault / 'Worldbuilding/Staging/Dunmar'
         folder.mkdir(parents=True)
-        scripts = self.vault / '_sessions'
-        scripts.mkdir(exist_ok=True)
-        (scripts / 'campaign-registry.json').write_text(json.dumps({'dufr': 'Index.md'}), encoding='utf8')
-        (scripts.parent / 'Index.md').write_text('---\nname: Dunmari Frontier\nsessionBundleDirectory: _sessions/dunmar-frontier\n---\n', encoding='utf8')
+        config = self.vault / '_tools/Config'
+        config.mkdir(parents=True, exist_ok=True)
+        (config / 'campaign-registry.json').write_text(json.dumps({'dufr': 'Index.md'}), encoding='utf8')
+        (self.vault / 'Index.md').write_text('---\nname: Dunmari Frontier\nsessionBundleDirectory: _sessions/dunmar-frontier\n---\n', encoding='utf8')
         self.assertEqual(self.call()['session']['stagingFolder'], 'Worldbuilding/Staging/Dunmar')
         result = self.create('New Ally.md')
         self.assertEqual(result['document']['entities'][0]['note'], 'Worldbuilding/Staging/Dunmar/New Ally.md')

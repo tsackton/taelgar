@@ -52,7 +52,7 @@ Temporal coverage: Samerki's service to Agata in the 1740s, with his death recor
 ### Open findings
 
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `SAH-mehr-kee` in `Metadata:names:v1`. [[Languages]] supplies Old Norse as the Giant analogue; the proposal uses first-syllable stress, `a` as ah, `e` as eh, a hard `k`, and final `i` as ee. Samerki's name language and exact phonology are unrecorded, so the cultural analogue is guidance rather than proof and vowel lengths remain uncertain. Accept or revise the proposal, record an accepted primary form in frontmatter, and mark the entry documented only after human review.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing header uses `%%^Campaign:dufr%%`. [[Campaign Registry]] requires the lowercase code. Replace only that opening marker with `%%^Campaign:dufr%%`, preserving the contents and closing marker; the generated campaign block is left unchanged for human review.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing header uses `%%^Campaign:dufr%%`. [[_vault/Campaign Registry]] requires the lowercase code. Replace only that opening marker with `%%^Campaign:dufr%%`, preserving the contents and closing marker; the generated campaign block is left unchanged for human review.
 
 ### DM evidence
 - [[_DM_/Timelines/NPC Travels]]

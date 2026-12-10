@@ -45,7 +45,7 @@ Temporal coverage: broadly modern description of the recurring homecoming festiv
 ### Editorial assessment
 **Underdeveloped**: The visible one-sentence entry lacks the established winter-season relationship to Quintarum and a usable account of the festival’s characteristic homecoming customs. A compact calendar-context paragraph plus a reviewed public version of the coherent customs in NOTES would fill these central gaps.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. The note explicitly mentions email and remembered material, so the positive attestation may remain correct. Preserve it unless a human confirms a change.

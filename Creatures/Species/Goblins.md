@@ -68,7 +68,7 @@ Temporal coverage: broadly modern; the hidden development notes draw on separate
 ### Editorial assessment
 **Underdeveloped** — The species note has no visible account at all. Recorded goblin groups and their varied leadership provide enough established context for a short entry, but those facts remain buried among private scene guidance and provisional society-wide assumptions. A brief bounded account of those known groups is the smallest useful completion.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** There is no visible species account, although [[Addermarch - Session 04]] and [[Addermarch - Session 05]] establish a goblin band with its own queen in the Highmoor, [[Red Knife Tribe]] records a goblin tribe near Voltara, and [[Labyrinths of the Lost - Session 1]] records goblins working for a human master. A bounded starting paragraph is: “Goblin bands are found in the [[Highmoor]] and the foothills of the [[Fiatara Mountains]]. Their leaders and allegiances vary: a Highmoor band followed its own queen, while goblins at [[Perdoli Manor]] worked for the human [[Grimstone]].” Preserve the limits of these examples; they do not establish universal relationships with hobgoblins or settle goblin origins and society. Keep the scene instructions and unadopted generalizations nonpublic.

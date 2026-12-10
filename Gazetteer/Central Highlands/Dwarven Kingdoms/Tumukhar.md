@@ -61,7 +61,7 @@ Temporal coverage: a DR 1748 snapshot after the cursed cold, when the article de
 
 - [ ] **Warning — metadata.map_location_missing:** The new settlement map entry has a blank `locator`. Supply Tumukhar’s verified world-map position in `Metadata:map:v1`; no coordinate was established by the reviewed evidence.
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The header marker uses `%%^Campaign:grli%%`; [[Campaign Registry]] resolves that alias to `grli`. After confirming equivalent filtered visibility, replace only the opening marker with `%%^Campaign:grli%%` and use `campaign: grli` in the existing campaignInfo entry. Preserve the exploration date, text, and closing marker.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The header marker uses `%%^Campaign:grli%%`; [[_vault/Campaign Registry]] resolves that alias to `grli`. After confirming equivalent filtered visibility, replace only the opening marker with `%%^Campaign:grli%%` and use `campaign: grli` in the existing campaignInfo entry. Preserve the exploration date, text, and closing marker.
 
 - [ ] **Suggestion — editorial.reference_voice:** In the first paragraph, the passage beginning “and for the quiet hospitality expected of a road city” and ending “news from the passes” expands the city’s account into a generic road-city hospitality vignette. Have a human rewrite or remove this bounded passage. Preserve the distinct stated facts about the hold’s route and trade role, practical ironwork, and tools; this finding does not authorize an automatic rewrite or declare those facts false.
 %%^End%%

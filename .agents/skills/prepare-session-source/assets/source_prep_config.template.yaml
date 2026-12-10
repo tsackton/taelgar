@@ -12,7 +12,7 @@ participantsPath: /absolute/path/to/participants.yaml
 supplementalSources: []
 
 sessionNote:
-  templatePath: _templates/session-notes/example-session.md
+  templatePath: _tools/Templates/session-notes/example-session.md
   generatedRoot: Campaigns/Example Campaign/_generated/session-notes
 
 transcriptFormat: auto

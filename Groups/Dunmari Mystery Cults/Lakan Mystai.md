@@ -53,7 +53,7 @@ Temporal coverage: broadly modern; the visible account describes the cult's endu
 ### Editorial assessment
 **Underdeveloped** — The visible note identifies the cult and its magical interests but lacks the central institutional account already established in canonical references: its Tokra base, its custodianship of Dunmari history, and the Speaker’s historical role in selecting the Samraat. A short paragraph covering those dimensions is the smallest useful completion; a campaign chronology is unnecessary.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Dunmari Mystery Cults]] establishes the cult’s role as keeper of Dunmari history and its base at the monastery near Tokra; [[Dunmari Government]] establishes the Speaker’s significant historical role in choosing the Samraat. Omitting that institutional account leaves the reference reduced to magical interests. Add: “The Lakan Mystai keep the secrets of Dunmari history and are based at the [[Lakan Monastery]] near [[Tokra]], with a presence elsewhere in Dunmar. During the Aatmaji Dynasty, their Speaker traditionally received dreams and visions from [[Laka]] guiding the choice of the Samraat; the temple conclave often confirmed the Speaker’s choice.” This keeps the succession role explicitly historical and does not infer a present selection procedure.

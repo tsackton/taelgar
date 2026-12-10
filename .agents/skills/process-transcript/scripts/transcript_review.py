@@ -9,7 +9,7 @@ from transcript_core import (WORK, STATE, MARKER, require, safe, sha, current_ha
     encoded, atomic, commit, parse_units, render_units, validate_baseline,
     validate_turns, words)
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
 from session_bundles import session_identity
 
 HEADER = re.compile(r'^%% transcript-review:v1 (.+) %%$', re.M)

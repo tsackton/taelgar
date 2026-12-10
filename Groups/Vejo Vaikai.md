@@ -42,7 +42,7 @@ Temporal coverage: the order as represented around its DR 1730 expedition into t
 ### Editorial assessment
 **Underdeveloped** — The visible note lacks a substantive account of the order’s home and role; those central identifying facts are already available in Selgrava and the Into the Chasm records. A short public identification is sufficient; no new institutional history is required.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The visible page contains only a generated order label and location header. [[Selgrava]] establishes its home near the Teft confluence, and [[Into the Chasm - Episode 01]] establishes its investigating role. Add: “The Vejo Vaikai are a mystic order based in the forests of [[Breva]], near the confluence of the [[Selgrava]] and [[Teft]]. In DR 1730, they sent an expedition led by [[Eidrikas]] to investigate disturbances in the [[Great Chasm]].” This supplies the central identity currently absent from visible prose.

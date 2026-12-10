@@ -20,7 +20,7 @@ A chat draft can begin from loose sources. For an authorized saved recap use the
 For a newly drafted file, run the existing parser from the vault root:
 
 ```sh
-python3 -B -c 'import sys; from pathlib import Path; sys.path.insert(0,"_scripts"); from session_recap import parse_recap_body; parse_recap_body(Path(sys.argv[1]).read_text(encoding="utf-8"))' "$RECAP"
+python3 -B -c 'import sys; from pathlib import Path; sys.path.insert(0,"_tools/Scripts"); from session_recap import parse_recap_body; parse_recap_body(Path(sys.argv[1]).read_text(encoding="utf-8"))' "$RECAP"
 ```
 
 Read the result against the source for accuracy and the intended template for completeness. For example, the Cleenseau note uses the timeline and its companion narrative uses `#### Long`. Hand off the recap and any open editorial questions. Component generation, rendering, and changes to the final note belong to a request for that work.

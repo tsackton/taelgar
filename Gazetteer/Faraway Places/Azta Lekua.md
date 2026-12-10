@@ -44,7 +44,7 @@ Temporal coverage: broadly modern description of the jungle's enduring planar co
 ### Editorial assessment
 **Underdeveloped**: The note identifies the jungle's planar character and guardian but omits the disruption of that balance by Motua and the established beginning of restoration. Those are lasting changes to the subject, rather than incidental visits. A short, dated crisis-and-restoration paragraph closes the central missing account; the evidence does not establish that restoration was already complete.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Review `AHS-tah leh-KOO-ah` in Metadata:names:v1. The Lizardfolk naming context and the Basque analogue for Lizardling in [[Languages]] inform unvoiced s for z, ah/eh/oo vowels, and separate u/a vowels in Lekua. Initial stress in Azta and penultimate stress in Lekua are provisional; the source language and exact in-world phonology are not established. Accept or revise the proposal; on acceptance, add the full pronunciation to frontmatter and mark the entry documented.

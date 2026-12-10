@@ -5,7 +5,7 @@ description: Lint, re-lint, or batch-lint eligible Taelgar vault notes with dete
 
 # Lint Taelgar Note
 
-Combine deterministic validation with one source-grounded contextual review. The adopted rules live in `../../../_MoC/Taelgar Note Linter.md`; do not reproduce or improvise a competing rule set.
+Combine deterministic validation with one source-grounded contextual review. The adopted rules live in `../../../_vault/Taelgar Note Linter.md`; do not reproduce or improvise a competing rule set.
 
 ## Isolate live guidance from lint history
 
@@ -29,18 +29,18 @@ Apply the adopted specification's **Applicability** and **Modes and authorizatio
 
 Read every target completely. Read the adopted specification once per reviewing context and capture its `linterVersion`. For a single-note lint, load each additional reference only when its rule family applies and only once for that review. For a batch, each fresh worker loads every additional authority applicable to its shard once and reuses it across all assigned notes; do not reload an authority separately for each note. The coordinator loads only authorities needed for its own orchestration, and its read never substitutes for a worker's read:
 
-- metadata or classification meaning and usage: `../../../_MoC/Metadata Specification.md` and `../../../_MoC/Note Categorization.md`;
-- place `typeOf` vocabulary validation: `../../../_MoC/Data Categorization/Place Categories.md`; its `canonical` and `linterAliases` fields define the exact accepted values and aliases, while `Note Categorization.md` explains their semantic meaning and appropriate use;
-- non-check statuses: `../../../_MoC/Note Status.md`;
-- names or pronunciation: `../../../_MoC/Name Metadata.md` and the relevant entries supplied from `../../../_scripts/language_pronunciation_analogues.json`;
-- campaign identities: `../../../_MoC/Campaign Registry.md` and `../../../_sessions/campaign-registry.json`;
-- article temporality: `../../../_MoC/Temporal POV Metadata.md`.
+- metadata or classification meaning and usage: `../../../_vault/Metadata Specification.md` and `../../../_vault/Note Categorization.md`;
+- place `typeOf` vocabulary validation: `../../../_vault/Data Categorization/Place Categories.md`; its `canonical` and `linterAliases` fields define the exact accepted values and aliases, while `Note Categorization.md` explains their semantic meaning and appropriate use;
+- non-check statuses: `../../../_vault/Note Status.md`;
+- names or pronunciation: `../../../_vault/Name Metadata.md` and the relevant entries supplied from `../../../_vault/Reference Data/language_pronunciation_analogues.json`;
+- campaign identities: `../../../_vault/Campaign Registry.md` and `../../../_tools/Config/campaign-registry.json`;
+- article temporality: `../../../_vault/Temporal POV Metadata.md`.
 
 For a batch, the manifest is the reusable result of link, relationship, `_DM_`, Git-freshness, and deterministic checks. Do not rerun those searches per note unless the packet reports ambiguity, a tool failure, or a contextual question it cannot answer.
 
-`../../../Background/Languages.md` remains the ordinary prose authority for language analogues. `../../../_scripts/generate_language_pronunciation_analogues.rb` records every level-five language heading, direct language and family analogue statements, family membership, explicit parent-language inheritance, lookup terms, and exact provenance in the generated JSON. It preserves each analogue statement's complete wording and mapping status; qualified or undefined mappings can still carry useful naming guidance and must not be reduced to their most conspicuous real-world language. Normal lint preparation reads the existing sidecar and performs only a filesystem freshness check. Run the generator with `--write` only when `Languages.md` is newer than the sidecar; `--check` tests that inexpensive boundary, and `--audit` reports name-block language values not covered by any entry or lookup term without inventing guidance for them. Workers use the packet's matched language and family entries, including inherited fallbacks, and do not parse the prose note repeatedly. The sidecar supplies guidance and provenance, not pronunciation rules; the worker still makes the contextual pronunciation judgment. If it is missing, stale, or insufficient for a name, regenerate it or read the authoritative language note rather than guessing.
+`../../../Background/Languages.md` remains the ordinary prose authority for language analogues. `../../../_tools/Scripts/generate_language_pronunciation_analogues.rb` records every level-five language heading, direct language and family analogue statements, family membership, explicit parent-language inheritance, lookup terms, and exact provenance in the generated JSON. It preserves each analogue statement's complete wording and mapping status; qualified or undefined mappings can still carry useful naming guidance and must not be reduced to their most conspicuous real-world language. Normal lint preparation reads the existing sidecar and performs only a filesystem freshness check. Run the generator with `--write` only when `Languages.md` is newer than the sidecar; `--check` tests that inexpensive boundary, and `--audit` reports name-block language values not covered by any entry or lookup term without inventing guidance for them. Workers use the packet's matched language and family entries, including inherited fallbacks, and do not parse the prose note repeatedly. The sidecar supplies guidance and provenance, not pronunciation rules; the worker still makes the contextual pronunciation judgment. If it is missing, stale, or insufficient for a name, regenerate it or read the authoritative language note rather than guessing.
 
-`../../../_scripts/generate_worldbuilding_discussion_index.rb` maintains the Git-ignored local discussion cache at `../../../_scripts/worldbuilding_discussion_index.json`. It excludes `Worldbuilding/Agentic Review` and all `Staging` directory segments. Queries automatically rebuild missing or stale data using source content hashes and the complete canonical identity inventory; timestamp-only changes do not require rebuilding. Keep it outside ordinary evidence packets and do not load or use it to decide editorial sufficiency. Only after a note is independently judged **Underdeveloped** may a single-note lint query it. In a batch, workers do nothing with it: the finalizer loads it lazily only when an Underdeveloped result exists and inserts the compact research route mechanically. Check-only finalization computes fresh data in memory; single-note check-only queries use `--no-cache`. Do not manually regenerate or stage the cache as part of a lint. The route is informational note-local output, not a finding or chat handoff.
+`../../../_tools/Scripts/generate_worldbuilding_discussion_index.rb` maintains the Git-ignored local discussion cache at `../../../_tools/Cache/worldbuilding_discussion_index.json`. It excludes `Worldbuilding/Agentic Review` and all `Staging` directory segments. Queries automatically rebuild missing or stale data using source content hashes and the complete canonical identity inventory; timestamp-only changes do not require rebuilding. Keep it outside ordinary evidence packets and do not load or use it to decide editorial sufficiency. Only after a note is independently judged **Underdeveloped** may a single-note lint query it. In a batch, workers do nothing with it: the finalizer loads it lazily only when an Underdeveloped result exists and inserts the compact research route mechanically. Check-only finalization computes fresh data in memory; single-note check-only queries use `--no-cache`. Do not manually regenerate or stage the cache as part of a lint. The route is informational note-local output, not a finding or chat handoff.
 
 ## Select samples and collections mechanically
 
@@ -48,16 +48,16 @@ For a random sample, capped alphabetical collection, directory-wide collection, 
 
 ```sh
 # Five random unlinted People notes
-ruby _scripts/select_taelgar_lint_notes.rb --random --cap 5 People
+ruby _tools/Scripts/select_taelgar_lint_notes.rb --random --cap 5 People
 
 # First ten alphabetical unlinted Chardonians notes
-ruby _scripts/select_taelgar_lint_notes.rb --cap 10 People/Chardonians
+ruby _tools/Scripts/select_taelgar_lint_notes.rb --cap 10 People/Chardonians
 
 # Every unlinted note under one directory (no cap means all matches)
-ruby _scripts/select_taelgar_lint_notes.rb People/Chardonians
+ruby _tools/Scripts/select_taelgar_lint_notes.rb People/Chardonians
 
 # Ten random stale completed notes from the vault
-ruby _scripts/select_taelgar_lint_notes.rb --re-lint --state stale --random --cap 10 .
+ruby _tools/Scripts/select_taelgar_lint_notes.rb --re-lint --state stale --random --cap 10 .
 ```
 
 The default state is `unlinted`, meaning no valid `lintedAt`/`lintVersion` pair. `linted` means any valid pair, `stale` means a valid pair whose version differs from the live validator version, `current` means a valid pair at that exact version, and `all` ignores completion state. The completed-note states require `--re-lint`; use that flag only when the user explicitly authorized re-linting. With `--re-lint` and no explicit state, the selector uses `all`. Alphabetical order is the default. `--random` records its effective seed in the JSON, and an explicit `--seed` reproduces a sample. Omit `--cap`/`--limit` to select the entire matching scope. Multiple file or directory scopes form one deduplicated collection.
@@ -86,10 +86,10 @@ The coordinator or an editorial reviewer may delegate bounded mechanical work us
 Run from the vault root:
 
 ```sh
-ruby _scripts/validate_taelgar_note.rb --format json "PATH/TO/NOTE.md"
+ruby _tools/Scripts/validate_taelgar_note.rb --format json "PATH/TO/NOTE.md"
 ```
 
-For an authorized re-lint with a valid previous timestamp, add `--linted-at "PREVIOUS_TIMESTAMP"`. Require `validatorVersion` to equal the adopted `linterVersion`. Read and judge the complete note and perform the integrated review below. Check-only stops after reporting that review and leaves the target unchanged. In write mode, apply only safe lint-owned changes; use `--fix-frontmatter` only after the eligibility and preservation checks. After assigning an Underdeveloped verdict, and never before, query `ruby _scripts/generate_worldbuilding_discussion_index.rb --query "PATH/TO/NOTE.md"` from the vault root; append `--no-cache` for check-only. When the returned record has `significant: true`, add the specification's one informational discussion-research line to `### Editorial assessment`; do not include its source list in the Lint report or chat handoff.
+For an authorized re-lint with a valid previous timestamp, add `--linted-at "PREVIOUS_TIMESTAMP"`. Require `validatorVersion` to equal the adopted `linterVersion`. Read and judge the complete note and perform the integrated review below. Check-only stops after reporting that review and leaves the target unchanged. In write mode, apply only safe lint-owned changes; use `--fix-frontmatter` only after the eligibility and preservation checks. After assigning an Underdeveloped verdict, and never before, query `ruby _tools/Scripts/generate_worldbuilding_discussion_index.rb --query "PATH/TO/NOTE.md"` from the vault root; append `--no-cache` for check-only. When the returned record has `significant: true`, add the specification's one informational discussion-research line to `### Editorial assessment`; do not include its source list in the Lint report or chat handoff.
 
 In write mode, write completion state as the final scoped edit. Run the validator again with link checks enabled; if it fails, restore the prior completion state. Never perform a version-only migration or carry an old report forward without re-evaluating it.
 
@@ -98,8 +98,8 @@ In write mode, write completion state as the final scoped edit. Run the validato
 Use the batch wrapper for two or more notes. `prepare` replaces individual initial validator runs and performs only the objective authored-body screen; fresh editorial workers decide semantic eligibility inside bounded shards.
 
 ```sh
-ruby _scripts/lint_taelgar_notes.rb prepare --output /tmp/taelgar-lint-manifest.json "PATH/ONE.md" "PATH/TWO.md"
-ruby _scripts/lint_taelgar_notes.rb workspace --manifest /tmp/taelgar-lint-manifest.json --review-dir /tmp/taelgar-lint-review
+ruby _tools/Scripts/lint_taelgar_notes.rb prepare --output /tmp/taelgar-lint-manifest.json "PATH/ONE.md" "PATH/TWO.md"
+ruby _tools/Scripts/lint_taelgar_notes.rb workspace --manifest /tmp/taelgar-lint-manifest.json --review-dir /tmp/taelgar-lint-review
 ```
 
 Authorization remains exact: `--re-lint`, `--all-linted`, and `--stale` require explicit re-lint permission; `--only-needs-review` may narrow that scope. Inspect `selectionSummary`, including `skippedNoReviewableProse`. Use `--force-dm-review` only with `--re-lint` and explicitly named targets when the user requests repair of a completed `dm_notes` evidence review; it reopens only that contextual gate.
@@ -122,10 +122,10 @@ After every shard is complete, finalize once from the review workspace. Omit `--
 
 ```sh
 # Check-only
-ruby _scripts/lint_taelgar_notes.rb finalize --manifest /tmp/taelgar-lint-manifest.json --review-dir /tmp/taelgar-lint-review
+ruby _tools/Scripts/lint_taelgar_notes.rb finalize --manifest /tmp/taelgar-lint-manifest.json --review-dir /tmp/taelgar-lint-review
 
 # Authorized write lint
-ruby _scripts/lint_taelgar_notes.rb finalize --write --manifest /tmp/taelgar-lint-manifest.json --review-dir /tmp/taelgar-lint-review
+ruby _tools/Scripts/lint_taelgar_notes.rb finalize --write --manifest /tmp/taelgar-lint-manifest.json --review-dir /tmp/taelgar-lint-review
 ```
 
 The finalizer is fail-closed and all-or-nothing. It requires every manifest path exactly once with completed self-review and matching `candidateSha256`; rejects schema/version/assignment errors, changed live targets or prior state, changed ineligible candidates, invalid verdict/outcome/report combinations, and new whitespace errors; and validates every candidate before writing any. It lazily adds the discussion route only to an already-Underdeveloped result. A write uses one timestamp and validator version, same-directory atomic replacements, verified hashes, and rollback on ordinary failure. Its generated `handoff` renders structured recoveries and expansion candidates; `reviewSummary` separates `mechanicalOnlyPaths` from `targetedReviewPaths` and classifies the changed risks for verification. Keep every manifest, workspace, result, and finalization JSON owner-only. `snapshot` is compatibility-only. Never bypass the finalizer.

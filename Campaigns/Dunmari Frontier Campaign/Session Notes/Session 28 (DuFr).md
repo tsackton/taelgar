@@ -66,6 +66,6 @@ The battle was tough, as [[Agata]] opened with a swarm of biting locusts emergin
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** [[Campaign Registry]] recognizes “Dunmari Frontier” as an alias. Use the canonical frontmatter value `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** [[_vault/Campaign Registry]] recognizes “Dunmari Frontier” as an alias. Use the canonical frontmatter value `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.prose_clarity:** The summary states Agata’s aim as fact, while the narrative attributes it to Cintra and identifies the cloak through Seeker’s reading. Replace the summary bullet with “[[Cintra]] believes [[Agata]] wants a cloak that could silence the gods and let her exploit [[Jumi]]’s powers. [[Seeker]] recalls an account of the [[Cloak of Rainbows]].” In the narrative, replace “a cloak or [[Cloak of Rainbows]] from divine influence” with “a cloak that might shield its wearer from divine influence.”
 %%^End%%

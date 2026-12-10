@@ -55,5 +55,5 @@ Temporal coverage: a campaign-era description of the fan while carried by Kenzo,
 
 ### Open findings
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The opening marker `%%^Campaign:dufr%%` uses a registry alias. [[Campaign Registry]] specifies the lowercase short code. Replace only that opening marker with `%%^Campaign:dufr%%`, preserving its contents and closing marker; confirm the intended filtered visibility when adopting the syntax change.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The opening marker `%%^Campaign:dufr%%` uses a registry alias. [[_vault/Campaign Registry]] specifies the lowercase short code. Replace only that opening marker with `%%^Campaign:dufr%%`, preserving its contents and closing marker; confirm the intended filtered visibility when adopting the syntax change.
 %%^End%%

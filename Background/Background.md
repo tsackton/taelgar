@@ -160,6 +160,6 @@ Temporal coverage: the directory guide describes vault organization and has no i
 
 ### Open findings
 
-- [ ] **Warning — correctness.cross_note_conflict:** “Nonstandard DM Owner” lists only five valid owners and will flag four values accepted by [[Note Status]]. Update its description to “Pages with a missing or unrecognized DM owner” and its filter to `where !contains(["tim", "mike", "joint", "player", "none", "schwartz", "kong", "eric", "isaac"], dm_owner)`.
+- [ ] **Warning — correctness.cross_note_conflict:** “Nonstandard DM Owner” lists only five valid owners and will flag four values accepted by [[_vault/Note Status]]. Update its description to “Pages with a missing or unrecognized DM owner” and its filter to `where !contains(["tim", "mike", "joint", "player", "none", "schwartz", "kong", "eric", "isaac"], dm_owner)`.
 - [ ] **Warning — correctness.internal_conflict:** The “Publishable Pages” queries ignore `noPublish`. The first table therefore includes this guide, which sets `noPublish: true` and explicitly disclaims publication. Add `!noPublish AND` before the existing condition in each of the two publication queries so a page marked as unpublished appears in neither list.
 %%^End%%

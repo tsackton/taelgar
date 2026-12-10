@@ -43,7 +43,7 @@ Temporal coverage: modern retrospective account of Great War tradition and its a
 
 ### Open findings
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The header uses `%%^Campaign:grli%%`, and `campaignInfo` uses `GL`; [[Campaign Registry]] resolves both to `grli`. Replace those two values with `grli` together, preserving the date and enclosed header text. This proposal leaves the existing campaign block unchanged until the representation is approved.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The header uses `%%^Campaign:grli%%`, and `campaignInfo` uses `GL`; [[_vault/Campaign Registry]] resolves both to `grli`. Replace those two values with `grli` together, preserving the date and enclosed header text. This proposal leaves the existing campaign block unchanged until the representation is approved.
 
 - [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `EE-koss`. The Chardonian analogue in [[Languages]] is Italian or Latin with occasional Classical Greek loans. This proposal keeps the written k hard, reads i as ee and o as a pure short o, and stresses the first syllable of the two-syllable name. Exact in-world vowel length is unrecorded. Confirm or revise the pronunciation, then mark the entry documented and copy the accepted primary pronunciation to frontmatter.
 %%^End%%

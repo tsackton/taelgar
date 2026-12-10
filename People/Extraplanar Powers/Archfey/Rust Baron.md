@@ -41,5 +41,5 @@ Temporal coverage: broadly modern reference prose about the ruler of Fate’s Ru
 
 ### Open findings
 
-- [ ] **Suggestion — metadata.profile_mismatch:** The power profile in [[Note Categorization]] does not accept whereabouts, but this note has `whereabouts: Fate's Ruin` as well as the supported ruler affiliation. Consider removing that whereabouts field and its `_scripts/view/get_Whereabouts` header line while retaining `affiliations: [{org: Fate's Ruin, type: leader, title: Master}]`. This leaves the realm relationship represented through the supported power metadata; the rendering change is reserved for human approval.
+- [ ] **Suggestion — metadata.profile_mismatch:** The power profile in [[_vault/Note Categorization]] does not accept whereabouts, but this note has `whereabouts: Fate's Ruin` as well as the supported ruler affiliation. Consider removing that whereabouts field and its `_tools/Scripts/view/get_Whereabouts` header line while retaining `affiliations: [{org: Fate's Ruin, type: leader, title: Master}]`. This leaves the realm relationship represented through the supported power metadata; the rendering change is reserved for human approval.
 %%^End%%

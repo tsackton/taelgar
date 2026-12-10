@@ -26,7 +26,8 @@ class PrepareSourceTest(unittest.TestCase):
         workspace = scratch / "vault"
         directory = workspace / "_sessions" / "cleenseau"
         directory.mkdir(parents=True)
-        (directory.parent / "campaign-registry.json").write_text('{"clee":"Index.md"}')
+        (workspace / "_tools/Config").mkdir(parents=True, exist_ok=True)
+        (workspace / "_tools/Config/campaign-registry.json").write_text('{"clee":"Index.md"}')
         (workspace / "Index.md").write_text(
             "---\nname: Cleenseau\nsessionBundleDirectory: _sessions/cleenseau\n---\n"
         )
@@ -34,10 +35,10 @@ class PrepareSourceTest(unittest.TestCase):
         helper = workspace / ".agents/skills/prepare-session-source/scripts/prepare_source.py"
         helper.parent.mkdir(parents=True)
         shutil.copyfile(SKILL_ROOT / "scripts" / helper.name, helper)
-        shared_scripts = workspace / "_scripts"
-        shared_scripts.mkdir()
+        shared_scripts = workspace / "_tools/Scripts"
+        shared_scripts.mkdir(parents=True, exist_ok=True)
         for filename in ("campaign_registry.py", "session_bundles.py"):
-            shutil.copyfile(SKILL_ROOT.parents[2] / "_scripts" / filename, shared_scripts / filename)
+            shutil.copyfile(SKILL_ROOT.parents[2] / "_tools/Scripts" / filename, shared_scripts / filename)
         source_path = workspace / "email.md"
         source_path.write_text("First turn.\n\nSecond turn.\n", encoding="utf-8")
         participants_path = workspace / "participants.yaml"
@@ -81,7 +82,8 @@ class PrepareSourceTest(unittest.TestCase):
         vault = self.make_workspace()
         directory = vault / "_sessions" / "long-directory"
         directory.mkdir(parents=True)
-        (directory.parent / "campaign-registry.json").write_text('{"short":"Game.md"}')
+        (vault / "_tools/Config").mkdir(parents=True, exist_ok=True)
+        (vault / "_tools/Config/campaign-registry.json").write_text('{"short":"Game.md"}')
         (vault / "Game.md").write_text("---\nname: Game\nsessionBundleDirectory: _sessions/long-directory\n---\n")
         (vault / "input.md").write_text("First turn.\n")
         (vault / "participants.yaml").write_text("participants:\n- name: Tim\n  gameRole: DM\n")

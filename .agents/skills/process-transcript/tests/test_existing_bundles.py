@@ -25,7 +25,7 @@ class ExistingBundles(unittest.TestCase):
 
     def test_copy_normalization_preserves_work_and_live_sources(self):
         vault=Path(os.environ['TRANSCRIPT_TEST_VAULT']).resolve()
-        registry = Path('_sessions/campaign-registry.json')
+        registry = Path('_tools/Config/campaign-registry.json')
         index_notes = json.loads((vault / registry).read_text())
         for case in CASES:
             with self.subTest(bundle=case), tempfile.TemporaryDirectory() as tmp:

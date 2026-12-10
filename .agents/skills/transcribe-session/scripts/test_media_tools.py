@@ -10,7 +10,7 @@ from pathlib import Path
 from unittest import mock
 
 
-SCRIPT_PATH = Path(__file__).resolve().parents[4] / '_scripts/audio_tools.py'
+SCRIPT_PATH = Path(__file__).resolve().parents[4] / '_tools/Scripts/audio_tools.py'
 SPEC = importlib.util.spec_from_file_location("media_tools_test_target", SCRIPT_PATH)
 assert SPEC and SPEC.loader
 MODULE = importlib.util.module_from_spec(SPEC)

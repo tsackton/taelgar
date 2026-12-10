@@ -67,6 +67,6 @@ As the battle fades and the party begins to recover, they see riding over a low 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The current campaign value is the recognized alias “Dunmari Frontier.” The canonical field in [[Campaign Registry]] is `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** The current campaign value is the recognized alias “Dunmari Frontier.” The canonical field in [[_vault/Campaign Registry]] is `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The July 23 timeline says “Kill them,” but the summary and narrative describe capturing one wyvern in the mirror. If those accounts are intended, replace “Kill them” with “Defeat the wyverns and capture one in the mirror.”
 %%^End%%

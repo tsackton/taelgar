@@ -14,7 +14,8 @@ class EntityReviewTests(unittest.TestCase):
         self.f.setUp()
         self.addCleanup(self.f.doCleanups)
         vault = self.f.fixture.vault
-        (vault / '_sessions/campaign-registry.json').write_text('{"demo":"Index.md"}', encoding='utf8')
+        (vault / '_tools/Config').mkdir(parents=True, exist_ok=True)
+        (vault / '_tools/Config/campaign-registry.json').write_text('{"demo":"Index.md"}', encoding='utf8')
         (vault / 'Index.md').write_text(
             '---\nname: Demo Campaign\nsessionBundleDirectory: _sessions/dunmar-frontier\n---\n', encoding='utf8'
         )

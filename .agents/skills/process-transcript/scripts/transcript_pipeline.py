@@ -23,7 +23,7 @@ from transcript_core import (VERSION, EDITORIAL_POLICY, WORK, STATE, LINE, MARKE
     render_polished)
 
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
 from campaign_registry import load_campaigns
 from session_bundles import registered_bundle_identity, resolve_bundle, session_manifest, session_number
 
@@ -444,7 +444,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
     p = sub.add_parser('resolve')
-    default_vault = next((p for p in Path(__file__).resolve().parents if (p / '_sessions/campaign-registry.json').is_file()), Path.cwd())
+    default_vault = next((p for p in Path(__file__).resolve().parents if (p / '_tools/Config/campaign-registry.json').is_file()), Path.cwd())
     p.add_argument('--vault-root', type=Path, default=default_vault)
     p.add_argument('--campaign', required=True)
     p.add_argument('--session', required=True)

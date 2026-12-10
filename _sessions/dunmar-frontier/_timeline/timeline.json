@@ -14,8 +14,8 @@
     "levelBackfill": {
       "authorization": "User: Backfill levels from the combat index",
       "sources": [
-        "_analysis/sessions/combat/metadata.yaml",
-        "_analysis/sessions/combat/encounters.csv"
+        "_vault/Analysis/sessions/combat/metadata.yaml",
+        "_vault/Analysis/sessions/combat/encounters.csv"
       ],
       "scope": "Level numbers, advancement boundaries and explicit solo-party exceptions only. No calendar dates imported from notes.",
       "exception": "These index metadata already include non-transcript advancement sources. Other timeline events retain the transcript-only policy."
@@ -23746,7 +23746,7 @@
       "level": 1,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 1,
@@ -23755,7 +23755,7 @@
           "level": 1
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -24430,7 +24430,7 @@
       "level": 1,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 2,
@@ -24439,7 +24439,7 @@
           "level": 1
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -25044,7 +25044,7 @@
       "level": 2,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=2]",
           "milestone": {
             "session": 2,
@@ -25119,7 +25119,7 @@
       "level": 2,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 2,
@@ -25128,7 +25128,7 @@
           "level": 2
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -25237,7 +25237,7 @@
       "level": 2,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 3,
@@ -25246,7 +25246,7 @@
           "level": 2
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -25655,7 +25655,7 @@
       "level": 2,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 3,
@@ -25664,7 +25664,7 @@
           "level": 2
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -27106,7 +27106,7 @@
       "level": 3,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=5]",
           "milestone": {
             "session": 5,
@@ -29026,7 +29026,7 @@
       "level": 3,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 6,
@@ -29035,7 +29035,7 @@
           "level": 3
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -29778,7 +29778,7 @@
       "level": 3,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 7,
@@ -29787,7 +29787,7 @@
           "level": 3
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -30382,7 +30382,7 @@
       "level": 3,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 8,
@@ -30391,7 +30391,7 @@
           "level": 3
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -31797,7 +31797,7 @@
       "level": 3,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 10,
@@ -31806,7 +31806,7 @@
           "level": 3
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -32049,7 +32049,7 @@
       "level": 3,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 10,
@@ -32058,7 +32058,7 @@
           "level": 3
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -32415,7 +32415,7 @@
       "level": 3,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 11,
@@ -32424,7 +32424,7 @@
           "level": 3
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -32915,7 +32915,7 @@
       "level": 3,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 11,
@@ -32924,7 +32924,7 @@
           "level": 3
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -33435,7 +33435,7 @@
       "level": 4,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=11]",
           "milestone": {
             "session": 11,
@@ -33710,7 +33710,7 @@
       "level": 4,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 12,
@@ -33719,7 +33719,7 @@
           "level": 4
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -33788,7 +33788,7 @@
       "level": 4,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 12,
@@ -33797,7 +33797,7 @@
           "level": 4
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -35264,7 +35264,7 @@
       "level": 4,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 13,
@@ -35273,7 +35273,7 @@
           "level": 4
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -36985,7 +36985,7 @@
       "level": 4,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 14,
@@ -36994,7 +36994,7 @@
           "level": 4
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -38992,7 +38992,7 @@
       "level": 4,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 16,
@@ -39001,7 +39001,7 @@
           "level": 4
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -40284,7 +40284,7 @@
       "level": 4,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 17,
@@ -40293,7 +40293,7 @@
           "level": 4
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -43172,7 +43172,7 @@
       "level": 4,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 19,
@@ -43181,7 +43181,7 @@
           "level": 4
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -43815,7 +43815,7 @@
       "level": 4,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 19,
@@ -43824,7 +43824,7 @@
           "level": 4
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -44749,7 +44749,7 @@
       "level": 5,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=20]",
           "milestone": {
             "session": 20,
@@ -44973,7 +44973,7 @@
       "level": 5,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 20,
@@ -44982,7 +44982,7 @@
           "level": 5
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -46321,7 +46321,7 @@
       "level": 5,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 22,
@@ -46330,7 +46330,7 @@
           "level": 5
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -46402,7 +46402,7 @@
       "level": 5,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 22,
@@ -46411,7 +46411,7 @@
           "level": 5
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -48424,7 +48424,7 @@
       "level": 5,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 25,
@@ -48433,7 +48433,7 @@
           "level": 5
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -49302,7 +49302,7 @@
       "level": 5,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 26,
@@ -49311,7 +49311,7 @@
           "level": 5
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -50172,7 +50172,7 @@
       ],
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=27]",
           "milestone": {
             "session": 27,
@@ -51361,7 +51361,7 @@
       "level": 6,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 28,
@@ -51370,7 +51370,7 @@
           "level": 6
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -51701,7 +51701,7 @@
       "level": 6,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 29,
@@ -51710,7 +51710,7 @@
           "level": 6
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -53680,7 +53680,7 @@
       "level": 6,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 30,
@@ -53689,7 +53689,7 @@
           "level": 6
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -54603,7 +54603,7 @@
       "level": 6,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 31,
@@ -54612,7 +54612,7 @@
           "level": 6
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -58877,7 +58877,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=34]",
           "milestone": {
             "session": 34,
@@ -59098,7 +59098,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 34,
@@ -59107,7 +59107,7 @@
           "level": 7
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -59174,7 +59174,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 34,
@@ -59183,7 +59183,7 @@
           "level": 7
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -60711,7 +60711,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 36,
@@ -60720,7 +60720,7 @@
           "level": 7
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -61837,7 +61837,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 37,
@@ -61846,7 +61846,7 @@
           "level": 7
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -61963,7 +61963,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 37,
@@ -61972,7 +61972,7 @@
           "level": 7
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -62383,7 +62383,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 37,
@@ -62392,7 +62392,7 @@
           "level": 7
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -62509,7 +62509,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 37,
@@ -62518,7 +62518,7 @@
           "level": 7
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -62690,7 +62690,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 38,
@@ -62699,7 +62699,7 @@
           "level": 7
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -64549,7 +64549,7 @@
       "level": 7,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 39,
@@ -64558,7 +64558,7 @@
           "level": 7
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -66559,7 +66559,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=41]",
           "milestone": {
             "session": 41,
@@ -69471,7 +69471,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 43,
@@ -69480,7 +69480,7 @@
           "level": 8
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -69825,7 +69825,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 43,
@@ -69834,7 +69834,7 @@
           "level": 8
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -70437,7 +70437,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 44,
@@ -70446,7 +70446,7 @@
           "level": 8
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -71272,7 +71272,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 44,
@@ -71281,7 +71281,7 @@
           "level": 8
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -71480,7 +71480,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 45,
@@ -71489,7 +71489,7 @@
           "level": 8
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -76771,7 +76771,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 49,
@@ -76780,7 +76780,7 @@
           "level": 8
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -76875,7 +76875,7 @@
       "level": 9,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=49]",
           "milestone": {
             "session": 49,
@@ -78059,7 +78059,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 56,
@@ -78068,7 +78068,7 @@
           "level": 8
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -78487,7 +78487,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 58,
@@ -78496,7 +78496,7 @@
           "level": 8
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -78761,7 +78761,7 @@
       "level": 8,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 58,
@@ -78770,7 +78770,7 @@
           "level": 8
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -79312,7 +79312,7 @@
       "level": 9,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 50,
@@ -79321,7 +79321,7 @@
           "level": 9
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -79389,7 +79389,7 @@
       "level": 9,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 50,
@@ -79398,7 +79398,7 @@
           "level": 9
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -81801,7 +81801,7 @@
       "level": 9,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 52,
@@ -81810,7 +81810,7 @@
           "level": 9
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -83283,7 +83283,7 @@
       "level": 9,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 52,
@@ -83292,7 +83292,7 @@
           "level": 9
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -83403,7 +83403,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=52]",
           "milestone": {
             "session": 52,
@@ -83621,7 +83621,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 57,
@@ -83630,7 +83630,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -84290,7 +84290,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 60,
@@ -84299,7 +84299,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -85766,7 +85766,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 63,
@@ -85775,7 +85775,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -86202,7 +86202,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 54,
@@ -86211,7 +86211,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -86537,7 +86537,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 54,
@@ -86546,7 +86546,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -86823,7 +86823,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 54,
@@ -86832,7 +86832,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -87164,7 +87164,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 55,
@@ -87173,7 +87173,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -87907,7 +87907,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 63,
@@ -87916,7 +87916,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -88169,7 +88169,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 55,
@@ -88178,7 +88178,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -88592,7 +88592,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 62,
@@ -88601,7 +88601,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -88855,7 +88855,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 62,
@@ -88864,7 +88864,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -88977,7 +88977,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 62,
@@ -88986,7 +88986,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -91085,7 +91085,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 59,
@@ -91094,7 +91094,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -91565,7 +91565,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 64,
@@ -91574,7 +91574,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -91749,7 +91749,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 64,
@@ -91758,7 +91758,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -92593,7 +92593,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 65,
@@ -92602,7 +92602,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -93188,7 +93188,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 66,
@@ -93197,7 +93197,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -93860,7 +93860,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 66,
@@ -93869,7 +93869,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -94666,7 +94666,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 67,
@@ -94675,7 +94675,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -95091,7 +95091,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 67,
@@ -95100,7 +95100,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -99849,7 +99849,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 70,
@@ -99858,7 +99858,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -100669,7 +100669,7 @@
       "level": 10,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 71,
@@ -100678,7 +100678,7 @@
           "level": 10
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -101893,7 +101893,7 @@
       "level": 11,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=71]",
           "milestone": {
             "session": 71,
@@ -102773,7 +102773,7 @@
       "level": 11,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 72,
@@ -102782,7 +102782,7 @@
           "level": 11
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -105429,7 +105429,7 @@
       "level": 11,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 75,
@@ -105438,7 +105438,7 @@
           "level": 11
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -105793,7 +105793,7 @@
       "level": 11,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 75,
@@ -105802,7 +105802,7 @@
           "level": 11
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -108633,7 +108633,7 @@
       "level": 11,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 78,
@@ -108642,7 +108642,7 @@
           "level": 11
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -110192,7 +110192,7 @@
       "level": 12,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=79]",
           "milestone": {
             "session": 79,
@@ -112561,7 +112561,7 @@
       "level": 12,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 81,
@@ -112570,7 +112570,7 @@
           "level": 12
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -112684,7 +112684,7 @@
       "level": 12,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 81,
@@ -112693,7 +112693,7 @@
           "level": 12
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -117280,7 +117280,7 @@
       "level": 12,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 85,
@@ -117289,7 +117289,7 @@
           "level": 12
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -118322,7 +118322,7 @@
       "level": 12,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 86,
@@ -118331,7 +118331,7 @@
           "level": 12
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -119685,7 +119685,7 @@
       ],
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=87]",
           "milestone": {
             "session": 87,
@@ -120064,7 +120064,7 @@
       "level": 13,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 88,
@@ -120073,7 +120073,7 @@
           "level": 13
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -120142,7 +120142,7 @@
       "level": 13,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 88,
@@ -120151,7 +120151,7 @@
           "level": 13
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -122912,7 +122912,7 @@
       "level": 13,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 91,
@@ -122921,7 +122921,7 @@
           "level": 13
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -124312,7 +124312,7 @@
       "level": 13,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 92,
@@ -124321,7 +124321,7 @@
           "level": 13
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -125271,7 +125271,7 @@
       "level": 13,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 93,
@@ -125280,7 +125280,7 @@
           "level": 13
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -127765,7 +127765,7 @@
       "level": 13,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 97,
@@ -127774,7 +127774,7 @@
           "level": 13
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -128122,7 +128122,7 @@
       ],
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=97]",
           "milestone": {
             "session": 97,
@@ -131347,7 +131347,7 @@
       "level": 14,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 101,
@@ -131356,7 +131356,7 @@
           "level": 14
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -131423,7 +131423,7 @@
       "level": 14,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 101,
@@ -131432,7 +131432,7 @@
           "level": 14
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -132811,7 +132811,7 @@
       "level": 14,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 102,
@@ -132820,7 +132820,7 @@
           "level": 14
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -134656,7 +134656,7 @@
       "level": 14,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 104,
@@ -134665,7 +134665,7 @@
           "level": 14
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -135086,7 +135086,7 @@
       "level": 14,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 104,
@@ -135095,7 +135095,7 @@
           "level": 14
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -135222,7 +135222,7 @@
       "level": 14,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 104,
@@ -135231,7 +135231,7 @@
           "level": 14
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -135299,7 +135299,7 @@
       "level": 14,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 104,
@@ -135308,7 +135308,7 @@
           "level": 14
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -135857,7 +135857,7 @@
       "level": 14,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 105,
@@ -135866,7 +135866,7 @@
           "level": 14
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -136300,7 +136300,7 @@
       "level": 14,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 106,
@@ -136309,7 +136309,7 @@
           "level": 14
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -137013,7 +137013,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=106]",
           "milestone": {
             "session": 106,
@@ -138495,7 +138495,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 109,
@@ -138504,7 +138504,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -138620,7 +138620,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 109,
@@ -138629,7 +138629,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -139069,7 +139069,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 109,
@@ -139078,7 +139078,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -139812,7 +139812,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 110,
@@ -139821,7 +139821,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -140308,7 +140308,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 110,
@@ -140317,7 +140317,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -142580,7 +142580,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 112,
@@ -142589,7 +142589,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -142696,7 +142696,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 112,
@@ -142705,7 +142705,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -143985,7 +143985,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 113,
@@ -143994,7 +143994,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -144511,7 +144511,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 114,
@@ -144520,7 +144520,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -144899,7 +144899,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 114,
@@ -144908,7 +144908,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -145451,7 +145451,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 115,
@@ -145460,7 +145460,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -146550,7 +146550,7 @@
       "level": 15,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 116,
@@ -146559,7 +146559,7 @@
           "level": 15
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -146915,7 +146915,7 @@
       ],
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=116]",
           "milestone": {
             "session": 116,
@@ -147177,7 +147177,7 @@
       "level": 16,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 116,
@@ -147186,7 +147186,7 @@
           "level": 16
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -147465,7 +147465,7 @@
       "level": 16,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 117,
@@ -147474,7 +147474,7 @@
           "level": 16
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -147600,7 +147600,7 @@
       "level": 16,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 117,
@@ -147609,7 +147609,7 @@
           "level": 16
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -148713,7 +148713,7 @@
       "level": 16,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 118,
@@ -148722,7 +148722,7 @@
           "level": 16
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -150258,7 +150258,7 @@
       "level": 16,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 120,
@@ -150267,7 +150267,7 @@
           "level": 16
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -151696,7 +151696,7 @@
       "level": 16,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 121,
@@ -151705,7 +151705,7 @@
           "level": 16
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -152188,7 +152188,7 @@
       "level": 16,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 122,
@@ -152197,7 +152197,7 @@
           "level": 16
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -152911,7 +152911,7 @@
       "level": 16,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 123,
@@ -152920,7 +152920,7 @@
           "level": 16
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -153576,7 +153576,7 @@
       "level": 17,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=123]",
           "milestone": {
             "session": 123,
@@ -158227,7 +158227,7 @@
       "level": 17,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 128,
@@ -158236,7 +158236,7 @@
           "level": 17
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -158483,7 +158483,7 @@
       "level": 17,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 128,
@@ -158492,7 +158492,7 @@
           "level": 17
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -158649,7 +158649,7 @@
       "level": 17,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 128,
@@ -158658,7 +158658,7 @@
           "level": 17
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -158753,7 +158753,7 @@
       "level": 18,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=128]",
           "milestone": {
             "session": 128,
@@ -159885,7 +159885,7 @@
       "level": 18,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 129,
@@ -159894,7 +159894,7 @@
           "level": 18
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -161133,7 +161133,7 @@
       "level": 18,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 131,
@@ -161142,7 +161142,7 @@
           "level": 18
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -161520,7 +161520,7 @@
       "level": 18,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 131,
@@ -161529,7 +161529,7 @@
           "level": 18
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -161994,7 +161994,7 @@
       "level": 18,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 132,
@@ -162003,7 +162003,7 @@
           "level": 18
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -162306,7 +162306,7 @@
       "level": 18,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 132,
@@ -162315,7 +162315,7 @@
           "level": 18
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -162473,7 +162473,7 @@
       "level": 18,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 133,
@@ -162482,7 +162482,7 @@
           "level": 18
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -162630,7 +162630,7 @@
       ],
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=133]",
           "milestone": {
             "session": 133,
@@ -164022,7 +164022,7 @@
       "level": 20,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 136,
@@ -164031,7 +164031,7 @@
           "level": 20
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -164326,7 +164326,7 @@
       "level": 20,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 136,
@@ -164335,7 +164335,7 @@
           "level": 20
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -164829,7 +164829,7 @@
       "level": 20,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 136,
@@ -164838,7 +164838,7 @@
           "level": 20
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -165367,7 +165367,7 @@
       ],
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier.milestones[session=135]",
           "milestone": {
             "session": 135,
@@ -165876,7 +165876,7 @@
       "level": 20,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 137,
@@ -165885,7 +165885,7 @@
           "level": 20
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -166092,7 +166092,7 @@
       "level": 20,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 137,
@@ -166101,7 +166101,7 @@
           "level": 20
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -166291,7 +166291,7 @@
       "level": 20,
       "levelEvidence": [
         {
-          "file": "_analysis/sessions/combat/encounters.csv",
+          "file": "_vault/Analysis/sessions/combat/encounters.csv",
           "record": {
             "campaign_key": "dunmar-frontier",
             "session_number": 138,
@@ -166300,7 +166300,7 @@
           "level": 20
         },
         {
-          "file": "_analysis/sessions/combat/metadata.yaml",
+          "file": "_vault/Analysis/sessions/combat/metadata.yaml",
           "record": "levels.dunmar-frontier"
         }
       ],
@@ -185410,8 +185410,8 @@
       "title": "Level progression backfilled from the combat index",
       "detail": "At the user’s request, the combat analysis supplies the initial level 1 and all 19 milestones through level 20. Thirteen missing callouts are added; the existing S87, S97 and S116 awards are numbered 13, 14 and 16. Date and watch placement still follows the reconstructed transcript chronology. Index start/end boundaries establish availability by that scene, not an independently recorded award time. Its underlying sources include the advancement record, session records, transcript checks and explicit user decisions; this is a narrow authorized exception to the transcript-only event policy. S49 combat stays level 8; Riswynn and her guests in S56/S58 remain level 8 while other solo arcs are level 10. Level 20’s S135/S136 boundary is unresolved in L01.",
       "evidence": [
-        "_analysis/sessions/combat/metadata.yaml",
-        "_analysis/sessions/combat/encounters.csv"
+        "_vault/Analysis/sessions/combat/metadata.yaml",
+        "_vault/Analysis/sessions/combat/encounters.csv"
       ],
       "kind": "coverage"
     },
@@ -185572,8 +185572,8 @@
       "kind": "discrepancy",
       "detail": "Combat-analysis metadata assigns level 20 at the end of S135 and therefore labels all three S136 combats level 20. The retained S136 i032 ending explicitly awards level 20 after the monastery escape, with follow-up discussion of newly gained spells. Keep one level-20 callout at that transcript-backed ending on September 16 or 17; do not invent a second award or move it into missing S135 coverage. Combat labels retain the requested index values but are marked disputed for S136. The source combat analysis is unchanged; resolve the advancement boundary there after review.",
       "evidence": [
-        "_analysis/sessions/combat/metadata.yaml · milestone session=135",
-        "_analysis/sessions/combat/encounters.csv · dunmari-frontier-136/c001–c003",
+        "_vault/Analysis/sessions/combat/metadata.yaml · milestone session=135",
+        "_vault/Analysis/sessions/combat/encounters.csv · dunmari-frontier-136/c001–c003",
         "S136 interactions i032 u10559–u10560 and reviewContext.after"
       ]
     }
@@ -191314,12 +191314,12 @@
       "use": "dependency fingerprint only"
     },
     {
-      "path": "_analysis/sessions/combat/metadata.yaml",
+      "path": "_vault/Analysis/sessions/combat/metadata.yaml",
       "sha256": "31a76050f90eb27771af7cb9b032233c71e5b4844c36f48dee25f25741573eae",
       "use": "User-authorized level backfill only"
     },
     {
-      "path": "_analysis/sessions/combat/encounters.csv",
+      "path": "_vault/Analysis/sessions/combat/encounters.csv",
       "sha256": "b8f6a736f8c29f283004382e8d3b7855f5e191b620f29017cc84ad9ca40ea935",
       "use": "User-authorized level backfill only"
     }
@@ -207408,7 +207408,7 @@
         "evidence": "User confirmation of Riswynn and all guests."
       }
     },
-    "source": "_analysis/sessions/combat/metadata.yaml",
+    "source": "_vault/Analysis/sessions/combat/metadata.yaml",
     "timelineAwardOverride": {
       "level": 20,
       "session": 136,

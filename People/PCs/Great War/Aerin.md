@@ -48,7 +48,7 @@ Temporal coverage: a DR 1740s retrospective capsule of a Great War hero whose la
 ### Editorial assessment
 **Underdeveloped**: the visible capsule does not explain Aerin's individual role or remembered contribution as one of the four Heroes of the Great War. The smallest useful scope is one short, public-facing identity-and-contribution paragraph; the existing hidden ability notes may help distinguish him, but his private cosmological status must remain separate and uncertain.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `AIR-in`: a cautious reading of ae as “air,” short i, retained r/n and first-syllable stress. Although [[Languages]] lists a Sioux analogue for Kenku, [[Kenku#Language and Naming]] explicitly restricts that inspiration to islander examples and leaves its wider application unsettled. No evidence connects Aerin's name to that pattern. Confirm the player's reading rather than presenting this spelling-based proposal as adopted Kenku phonology.

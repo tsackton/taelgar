@@ -20,143 +20,143 @@ Characters grouped by player, with separate tables for **PCs** (regular and gues
 ## Abigail Raiche
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Abigail Raiche"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Abigail Raiche"});
 ```
 
 ## Bryn
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Bryn"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Bryn"});
 ```
 
 ## Chris Kelly
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Chris Kelly"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Chris Kelly"});
 ```
 
 ## Dan Walters
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Dan Walters"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Dan Walters"});
 ```
 
 ## David Kong
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "David Kong"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "David Kong"});
 ```
 
 ## David Schwartz
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "David Schwartz"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "David Schwartz"});
 ```
 
 ## Duncan
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Duncan"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Duncan"});
 ```
 
 ## Dylan
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Dylan"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Dylan"});
 ```
 
 ## Eric Rosenbaum
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Eric Rosenbaum"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Eric Rosenbaum"});
 ```
 
 ## Gabe Raiche
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Gabe Raiche"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Gabe Raiche"});
 ```
 
 ## Isaac Sackton
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Isaac Sackton"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Isaac Sackton"});
 ```
 
 ## John Leeker
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "John Leeker"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "John Leeker"});
 ```
 
 ## Kate Sackton
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Kate Sackton"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Kate Sackton"});
 ```
 
 ## Kiya Nicoll
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Kiya Nicoll"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Kiya Nicoll"});
 ```
 
 ## Matt Rand
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Matt Rand"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Matt Rand"});
 ```
 
 ## Mi'sol
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Mi'sol"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Mi'sol"});
 ```
 
 ## Mike Sackton
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Mike Sackton"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Mike Sackton"});
 ```
 
 ## Nathaniel Sackton
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Nathaniel Sackton"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Nathaniel Sackton"});
 ```
 
 ## Owen Bantham-Livermore
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Owen Bantham-Livermore"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Owen Bantham-Livermore"});
 ```
 
 ## Phil Grayson
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Phil Grayson"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Phil Grayson"});
 ```
 
 ## Sara Smith
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Sara Smith"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Sara Smith"});
 ```
 
 ## Sasha Rosan
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Sasha Rosan"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Sasha Rosan"});
 ```
 
 ## Tim Sackton
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"player": "Tim Sackton"});
+await dv.view("_tools/Scripts/view/pc_index", {"player": "Tim Sackton"});
 ```
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"mode": "newPlayers"});
+await dv.view("_tools/Scripts/view/pc_index", {"mode": "newPlayers"});
 ```
 
 ## PC review
@@ -164,7 +164,7 @@ await dv.view("_scripts/view/pc_index", {"mode": "newPlayers"});
 Regular and guest PCs: check missing player names, campaign links, and ownership. Named DM owners, `joint`, and `none` are valid. Characters whose role is unclear appear under [[#Roles to classify]].
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"mode": "review", "category": "pcs"});
+await dv.view("_tools/Scripts/view/pc_index", {"mode": "review", "category": "pcs"});
 ```
 
 ## Companion review
@@ -172,7 +172,7 @@ await dv.view("_scripts/view/pc_index", {"mode": "review", "category": "pcs"});
 Companions have their own cleanup view. A missing player is informational here; pets, familiars, and summoned allies may intentionally have no player. Campaign links and ownership are checked separately from PCs.
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"mode": "review", "category": "companions"});
+await dv.view("_tools/Scripts/view/pc_index", {"mode": "review", "category": "companions"});
 ```
 
 ## Roles to classify
@@ -180,7 +180,7 @@ await dv.view("_scripts/view/pc_index", {"mode": "review", "category": "companio
 Missing party affiliations or ambiguous titles prevent these characters from being classified as PCs or companions. This view includes historical affiliations; a character can have a different role in another party.
 
 ```dataviewjs
-await dv.view("_scripts/view/pc_index", {"mode": "roles"});
+await dv.view("_tools/Scripts/view/pc_index", {"mode": "roles"});
 ```
 
 %%^povNotes:v1%%

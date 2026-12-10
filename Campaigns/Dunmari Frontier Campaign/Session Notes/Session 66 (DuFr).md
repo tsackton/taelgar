@@ -78,6 +78,6 @@ Quickly, restored to his memories and powers, [[Arryn]] closes the portal to the
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The frontmatter uses the recognized alias `Dunmari Frontier`. [[Campaign Registry]] lists the canonical long name for this field. Use `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** The frontmatter uses the recognized alias `Dunmari Frontier`. [[_vault/Campaign Registry]] lists the canonical long name for this field. Use `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.prose_clarity:** In the introduction, “from the [[Mirror Realm]], who then assists Wellby” leaves the relative clause attached to the realm. Identify the wizard as the one who helps: “[[Wellby]] and new allies defeat mirror entities and rescue the wizard [[Arryn]] from the [[Mirror Realm]]. Arryn then helps Wellby reach the [[Feywild]].”
 %%^End%%

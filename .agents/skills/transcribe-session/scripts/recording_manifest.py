@@ -15,7 +15,7 @@ from typing import Any, Sequence
 
 import yaml
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
 from audio_tools import MediaBackend, MediaToolError, probe_duration, resolve_probe_backend
 from transcription_io import atomic_write_text as write_utf8, sha256_file
 from workspace_paths import resolve_transcription_output

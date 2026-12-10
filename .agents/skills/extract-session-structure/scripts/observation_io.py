@@ -11,7 +11,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript/scripts'))
 import polished_source
 import session_artifacts as artifacts
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
 from session_bundles import session_identity, session_number
 from transcript_core import atomic, current_hash, lock, require, safe, sha
 

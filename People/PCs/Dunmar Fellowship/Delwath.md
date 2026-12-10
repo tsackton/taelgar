@@ -324,7 +324,7 @@ Temporal coverage: an early-campaign DR 1748 frame, with Great War backstory, a 
 ### Editorial assessment
 **Underdeveloped** — The note preserves substantial early-campaign source material but lacks the central later resolution of Delwath's bond with Yezali and his subsequent direction. The smallest useful addition is a short reference summary of those established developments, retaining the earlier visions and backstory as historical records rather than extending the page into a campaign log.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `DEL-wahth` in `Metadata:names:v1`. No accepted pronunciation was found in the target or the searched subject-specific shared sources. The proposal uses the Tolkien-Elvish analogue supplied by [[Languages]] as a cultural guide: short e as in “bed,” a as in “father,” w as in English, unvoiced th as in “thin,” and first-syllable stress. This does not establish the name's in-world language, which remains `unknown`. If accepted, set `pronunciation: DEL-wahth` in frontmatter and mark the entry `documented`; otherwise supply the preferred pronunciation.

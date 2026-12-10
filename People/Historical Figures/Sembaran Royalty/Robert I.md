@@ -48,7 +48,7 @@ Temporal coverage: a broadly modern retrospective account of Robert’s royal id
 ### Editorial assessment
 **Underdeveloped** — The visible royal entry omits Robert’s defining fate: his death and replacement by Malach, along with the resulting succession context. A short account of the established impersonation and Elaine’s designation as heir would supply the central missing history; the death and reign-end dates require a human decision.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.later_material_change:** [[Cleenseau - Session 25]] establishes that Robert had been replaced by [[Malach]], and [[Timeline of Sembaran History]] records the Royal Council’s DR 1718 designation of [[Elaine II]] as heir. These facts materially change the two-sentence royal biography. Copy-ready account: “Robert was killed and replaced by the lich [[Malach]], who ruled [[Sembara]] under his identity. In DR 1718, the Royal Council designated [[Elaine II]] as heir to the throne.” Resolve the dates below before assigning acts during the impersonation to Robert personally. Choose to update the article and POV, defer with the existing game-update status, or intentionally preserve the earlier account; no visibility or status change was applied.

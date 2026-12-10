@@ -51,7 +51,7 @@ Temporal coverage: a DR 1648 retrospective of Charlotte's brief reign and succes
 ### Editorial assessment
 **Underdeveloped** — The visible article does not explain Charlotte II's brief reign or her fatal injury during the Third Hobgoblin War, the events that define her place in Sembaran history. The smallest useful scope is a short source-grounded paragraph covering her role in starting the war, accession, injury, death, and succession.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Timeline of Sembaran History]] establishes that Charlotte urged [[Arryn II]] to launch the campaign against the [[Shattered Ice Clan]], survived the late-DR 1648 attack that killed him, and died two months later from an injury that resisted magical healing. The current two-sentence article omits the events that define her brief reign and death. Add: `Charlotte urged her father, [[Arryn II]], to launch the Sembaran campaign against the [[Shattered Ice Clan]] in DR 1644. She became queen after Arryn was killed in a hobgoblin ambush in late DR 1648, but died two months later from wounds that resisted magical healing; her sister, [[Cece I]], succeeded her.`

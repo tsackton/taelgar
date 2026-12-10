@@ -38,7 +38,7 @@ Temporal coverage: broadly modern identification of the frontier barony along th
 ### Editorial assessment
 **Underdeveloped** — The one-sentence article identifies the barony’s position but omits its defining military responsibilities. The smallest useful development is a short account of the South Watch and the fortifications it serves, using the existing Western Marches account without inventing a foundation date or later command history.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Western Marches]] identifies Dunfry as a major military district responsible for the South Watch and the southern wall and North Fork forts. That defining function is absent from the one-sentence barony article. Candidate: “The barony is a major military district responsible for the South Watch, which guards the southern half of the [[Western Wall of Sembara]] and maintains forts along the north branch of the [[Enst]].” Retain the existing geographical identification; no foundation date is established by this addition.

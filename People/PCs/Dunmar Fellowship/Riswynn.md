@@ -55,7 +55,7 @@ Temporal coverage: a spring DR 1748 itinerary and portrait at the beginning of R
 ### Editorial assessment
 **Underdeveloped**. The visible article records affiliations and five spring-1748 travel entries, but omits Riswynn’s clerical vocation and purpose, her defining acts of restoration, and her later Crown stewardship and unfinished quest. These are established gaps, not a request to invent a biography; the smallest useful scope is a short identity paragraph and a few dated statements of lasting consequences.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Review `RISS-win` and `RISS-win BRAWN-an-vil` in `Metadata:names:v1`. [[Dwarves]] explicitly includes Riswynn in its female-name list and describes trade-tongue clan surnames; [[Session 6 (DuFr)]] establishes the full form. The [[Languages]] Tolkien Dwarvish analogue informs an articulated r, voiceless s, and consonantal w, while short i-like vowels and initial stress remain tentative because the analogue gives no exact rule for this spelling. The surname uses ordinary English brawn and anvil. Accept or revise the proposals; on acceptance, mark the entries documented and put the accepted primary pronunciation in frontmatter. The complete forms’ source language remains unknown.

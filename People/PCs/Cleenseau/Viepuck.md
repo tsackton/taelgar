@@ -138,7 +138,7 @@ Temporal coverage: an early-campaign DR 1719 portrait and backstory through Octo
 ### Editorial assessment
 **Underdeveloped**: despite extensive backstory and disguise notes, the ordinary reference lead lacks Viepuck’s true identity and an account that distinguishes the early Najeer persona from his established later campaign identity. The smallest useful scope is a factual lead and a bounded decision on the later state, keeping player-only background under an intentional visibility policy.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The lead identifies Najeer as Susanne Garay’s fourth son, while the authored disguise list, [[Heroes of Cleenseau]], and [[Letter from Susanne Garay to Viepuck]] establish that this is Viepuck’s assumed identity. The visible reference account needs his actual identity rather than presenting the persona as fact. Candidate lead: `Viepuck is a teenaged orphan from [[Embry]] and a member of the [[Heroes of Cleenseau]]. He has used several disguises, including Najeer Garay, a supposed son of [[Susanne Garay]].` Retain persona details as explicitly labeled disguise descriptions.

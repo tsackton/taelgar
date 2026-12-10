@@ -66,7 +66,7 @@ The party fought at level 8 in Session 49, with [[Kenzo]] using his level-9 wall
 
 %% Sources:
 - [Campaign timeline and advancement records](../../_sessions/dunmar-frontier/_timeline/timeline.md)
-- [Combat analysis for Kenzo’s early ability and the split-party levels](../../_analysis/sessions/combat/metadata.yaml)
+- [Combat analysis for Kenzo’s early ability and the split-party levels](metadata.yaml)
 - [Session 40 transcript](../../_sessions/dunmar-frontier/dunmari-frontier-040/cleaned/dunmari-frontier-040-transcript.md), u2657–u2660 (level 8)
 - [Session 97 transcript](../../_sessions/dunmar-frontier/dunmari-frontier-097/cleaned/dunmari-frontier-097-transcript.md), u2287 (level 14)
 - [Session 136 transcript](../../_sessions/dunmar-frontier/dunmari-frontier-136/cleaned/dunmari-frontier-136-transcript.md), u10550–u10562 (level 20)

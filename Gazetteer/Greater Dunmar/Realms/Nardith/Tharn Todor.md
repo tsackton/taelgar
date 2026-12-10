@@ -56,7 +56,7 @@ Temporal coverage: a broadly modern description of Tharn Todor as Nardith's firs
 ### Editorial assessment
 **Underdeveloped**: the visible article identifies the capital but omits its central physical and settlement role as the vast underground home of most Nardikhun, its connection to the Long Road, and its refugee founding tradition around the Chalice of the Runepriest. These dimensions are established in shared sources. The smallest useful scope is a short city description and a short founding paragraph; no invented districts, rulers, or generic city checklist is required.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed `THARN TOH-dor` in Metadata:names:v1. The [[Languages]] Tolkien Dwarvish analogue is the strongest available cultural guidance for this dwarven city: the proposal articulates r and retains clear o vowels, including the last syllable. The th as in thin, broad ah, and stress on the first syllable of Todor are tentative adaptations rather than adopted phonological rules. No name-specific pronunciation or unambiguous source-language statement was found, so language remains unknown. If accepted, set frontmatter `pronunciation: THARN TOH-dor` and the entry's `status: documented`; otherwise revise the persistent proposal.

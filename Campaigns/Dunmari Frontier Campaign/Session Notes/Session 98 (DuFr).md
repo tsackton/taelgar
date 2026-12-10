@@ -164,7 +164,7 @@ In Castrella, the party hears rumors and songs of the merfolk, discovering leads
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The current campaign value is the recognized alias “Dunmari Frontier.” The canonical field in [[Campaign Registry]] is `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** The current campaign value is the recognized alias “Dunmari Frontier.” The canonical field in [[_vault/Campaign Registry]] is `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** Both transcript summaries use “Juliana Morris,” while the key rumors, narrative and [[Juliana Maris]] identify the Castrella collector as Juliana Maris. If this is a transcription variant, use “Juliana Maris” in both summaries.
 - [ ] **Warning — correctness.internal_conflict:** The timeline and two “Exploring the Cedrano Coast” headings place the first landing in Cedrano. The narrative places nearby [[Artevus]] in Portalia, consistent with the town note. Confirm the cove’s province before assigning it; “Exploring the Apporian Coast” and “Sight land along the Apporian coast” preserve the geographic uncertainty.
 %%^End%%

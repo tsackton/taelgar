@@ -54,7 +54,7 @@ locations:
 ### Editorial assessment
 **Underdeveloped**: The visible article supplies a climatic sketch and a list of inhabitants but omits two central dimensions of this established forest: its distinctive giant-tree landscape and river setting, and the durable effects and ending of Grimbaskal's corruption. The smallest useful development is a short geographic description and a brief account of the DR 1748 recovery, drawn from the shared sources below. No further invention or campaign itinerary is required to fill these gaps.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The article identifies a forest and its climate but omits its defining physical setting. [[Kayan]] establishes the river's northward course through the Elderwood to the [[Chasa]] near [[Arendum]], and [[Session 51 (DuFr)]] describes giant redwoods and the immense trees called God trees by the local Deno'qai. A brief description would make the forest usable as a geographic reference without importing the party's itinerary or the private explanation of summer moisture. Candidate: “The [[Kayan]] flows north through the Elderwood, joining the [[Chasa]] near [[Arendum]]. The forest contains giant redwoods and massive trees known as God trees to the local [[Deno'qai]].”

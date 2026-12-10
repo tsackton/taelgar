@@ -53,7 +53,7 @@ Temporal coverage: a pre-partition DR 1740s description of Nayahar as the Nayan 
 ### Editorial assessment
 **Underdeveloped**. This major administrative city has only a location and court-role identification in visible prose. Its founding around a religious monument and subsequent civic growth remain in a hidden draft, while the visible political role does not distinguish the realms established by the DR 1749 settlement. The smallest useful scope is one reviewed founding/ceremonial paragraph and a bounded decision about the later political frame. No separate uninvented central dimension is asserted.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.map_location_missing:** The required settlement map entry has no locator. Supply Nayahar's verified world-map hex in `- {map: world, locator: VERIFIED_HEX}`; no exact locator is established by the reviewed prose sources, and no coordinate was guessed.

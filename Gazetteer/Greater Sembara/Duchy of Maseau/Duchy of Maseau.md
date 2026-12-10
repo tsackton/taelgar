@@ -61,7 +61,7 @@ Temporal coverage: broadly modern frontier description, with historical backgrou
 
 **Underdeveloped**. The note gives a usable modern frontier sketch, but its central political and military history is incomplete and internally unstable: it omits Maseau's subjugation by the [[Dominion of Avatus]] and its role in the three hobgoblin wars, while the visible Great War depopulation and resource claims remain unresolved.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** Add the established political and military chronology from [[Dominion of Avatus]], [[First Hobgoblin War (Sembara)]], [[Second Hobgoblin War (Sembara)]], [[Third Hobgoblin War (Sembara)]], and [[Hobgoblin Movements After Cha'Mutte]]. Candidate: `During the [[Serpentine Wars]], the [[Dominion of Avatus]] subjugated Maseau. [[Derik I]] restored the duchy after defeating Avatus, but Maseau was repeatedly contested after the Great War: the [[Shattered Ice Clan]] remained established in western Maseau after the First Hobgoblin War, renewed its campaigns there in the Second, and began the Third with an assault on the duchy.`

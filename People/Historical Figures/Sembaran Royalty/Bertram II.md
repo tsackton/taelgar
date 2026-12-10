@@ -56,7 +56,7 @@ Temporal coverage: a modern retrospective record of Bertram’s sixteenth-centur
 ### Editorial assessment
 **Underdeveloped**. The visible note omits the northern campaign and battlefield death that define Bertram’s short reign, while the accession date disagrees across notes. Resolve that date and add one short campaign-and-succession paragraph; the shared draft’s characterization should remain tentative unless adopted.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — correctness.cross_note_conflict:** All four ruler affiliations begin in DR 1555, but [[Timeline of Sembaran History]] records Bertram’s coronation in winter DR 1552 and the end of Jane’s regency in winter DR 1553. The timeline separately warns that the highland political framework needs revision. Resolve the Sembaran accession first (candidate `start: 1552` if that chronology is retained), and review Ardlas, Lavnoch and Breva individually rather than applying one date to all four claims.

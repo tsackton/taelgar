@@ -111,7 +111,7 @@ review Markdown. Never delete original recordings or unneeded-looking user files
 
 ## Shared audio implementation
 
-`_scripts/audio_tools.py` owns duration probing, verified UID-to-recording mapping,
+`_tools/Scripts/audio_tools.py` owns duration probing, verified UID-to-recording mapping,
 clip extraction, and the ffmpeg/macOS fallback. Transcription speaker samples and
 session audio highlights use the same extraction code. Review/sample clips use
 compact speech settings; highlights retain their separate output profile. The

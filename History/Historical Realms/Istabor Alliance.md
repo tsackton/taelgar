@@ -89,7 +89,7 @@ Temporal coverage: a broadly modern retrospective of the pre-DR 1545 alliance an
 ### Editorial assessment
 **Underdeveloped**. The visible note identifies the alliance's territory, economic role, destruction, and diaspora, but it does not explain how the polity formed or how its loose confederation functioned. The smallest useful scope is a bounded account of its formation, relationship with the [[Dominion of Avatus]], and high-level institutions, preserving the still-unsettled chronology and borders.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The [[Istaros]] account establishes that the life-giving fertility of the upper river derived from the [[Heartroot]], a defining source of the alliance's agricultural wealth that is absent from the visible note. Candidate: `The life-giving fertility of the upper [[Istaros]] derived from the [[Heartroot]], a vast root-like magic intertwined with the watershed. Its power supported the densely settled agricultural communities around [[Isingue]], the alliance's cultural, spiritual, and magical center.`

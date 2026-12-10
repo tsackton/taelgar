@@ -53,7 +53,7 @@ Temporal coverage: a DR 1748 portrait of Karnas as Samraat of Dunmar, before the
 ### Editorial assessment
 **Underdeveloped**. The visible identification does not explain this major ruler's established accession and governing choices, or his defining conflict with Sura and the later division of the realm. The smallest useful scope is a short political biography and an explicit choice of historical or updated viewpoint. These gaps concern established information, so no separate invention-based finding is needed.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `NUH-yun KUR-nus` pronunciation in the name block. [[Languages]] gives Dunmari a Hindi or other Indo-Iranian (Persian) analogue. This proposal uses the Hindi option: short central a vowels, consonantal y, hard k, and a tapped r, with first-syllable stress as a reading aid. A Persian-based reading could use fuller a vowels and different stress; neither establishes exact in-world phonology. If accepted, set `pronunciation: NUH-yun KUR-nus` in frontmatter and change the entry to `status: documented`.

@@ -31,7 +31,7 @@ Temporal coverage: the ruined farm after its abandonment during the Undead Attac
 
 ### Applied changes
 - Normalized frontmatter formatting and recorded the explicit subject name.
-- Changed `typeOf: settlement` to `typeOf: building`, matching the existing `typeOfAlias: farmhouse` and single-family homestead description under [[Note Categorization]]; a settlement map block is therefore not required.
+- Changed `typeOf: settlement` to `typeOf: building`, matching the existing `typeOfAlias: farmhouse` and single-family homestead description under [[_vault/Note Categorization]]; a settlement map block is therefore not required.
 - Added primary name metadata with a proposed pronunciation and temporal metadata for the ruined farm after DR 1720.
 
 ### Validated judgments

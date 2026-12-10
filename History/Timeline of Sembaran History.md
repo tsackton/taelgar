@@ -357,7 +357,7 @@ Temporal coverage: a retrospective chronology from DR 300 through DR 1718, read 
 ### Editorial assessment
 **Underdeveloped**. Although the timeline has broad chronological coverage, central periods remain explicitly provisional: the nature of Drankorian incorporation and retreat, the early post-plague political structure, parts of the unification chronology, and the Great War preamble and highland history. The smallest useful scope is a series of bounded source-led passes that reconciles dated canonical event and person notes first while preserving uncertainty where the history remains uninvented.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Error — content.internal_conflict:** The DR 1552 entries say Bertram I dies in winter and then say Bertram I stops collecting Maseau's rents in spring. Determine whether the rent decision belongs to Jane's regency or Bertram II, or whether one date is wrong.

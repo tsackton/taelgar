@@ -34,7 +34,7 @@ Use the system names returned by the map helper to find the relevant part of the
 
 **Open water.** Use [[Green Sea currents and sailing seasons]] throughout the Green Sea. Follow its northern crossing account from the straits across the offshore return into the inner northern island passages, including where the helper lists adjoining regions. Inside the Western Gulf use [[Green Sea currents and sailing seasons#The Western Gulf|gulf shelter and exchange]]. For lakes, use the surrounding land and the upwind shore.
 
-**Mapped departures.** For enchanted forest moisture, read [[Western coast and Sentinel climates#Valandros and Ainumarya]]. For the outer Eastern Isles storms, read [[Green Sea climates#Irrla and the Eastern Isles]]. [[Regional circulation lookup#Regional departures]] records the mapped effects. Their limits are approximate.
+**Mapped departures.** For enchanted forest moisture, read [[Western coast and Sentinel climates#Valandros and Ainumarya]]. For the outer Eastern Isles storms, read [[Green Sea climates#Irrla and the Eastern Isles]]. [[Background/Climate and Environment/Prediction Model/Regional circulation lookup#Regional departures]] records the mapped effects. Their limits are approximate.
 
 **Habitat and weather.** Apply [[Seasonal water and habitat#Seasonal contrasts on the ground]] to the full year. For a weather episode, follow the regional spell across the stops and carry forward soil moisture, river response and snow from preceding days.
 

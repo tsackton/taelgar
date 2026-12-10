@@ -2,7 +2,7 @@
 
 Follow the shared scope in [SKILL.md](../SKILL.md). Run commands from the vault root.
 
-Use `_scripts/repair_image_frontmatter.py` to check top-level YAML `image:`
+Use `_tools/Scripts/repair_image_frontmatter.py` to check top-level YAML `image:`
 properties. Its default is read-only; a JSON review records the proposed changes.
 It checks populated properties whether bare or already linked, leaves empty
 properties alone, and proposes quoted wikilinks for unambiguous existing image
@@ -15,7 +15,7 @@ not silently rewritten or declared locally verified.
 From the vault root:
 
 ```sh
-python3 -B _scripts/repair_image_frontmatter.py \
+python3 -B _tools/Scripts/repair_image_frontmatter.py \
   --output /private/tmp/taelgar-image-repair/review.json
 ```
 
@@ -59,7 +59,7 @@ Record explicit selections in a private JSON file, for example:
 Generate a fresh concrete preview using those selections:
 
 ```sh
-python3 -B _scripts/repair_image_frontmatter.py \
+python3 -B _tools/Scripts/repair_image_frontmatter.py \
   --replacements /private/tmp/taelgar-image-repair/selections.json \
   --output /private/tmp/taelgar-image-repair/selected-review.json
 ```
@@ -74,7 +74,7 @@ was repaired.
 Apply the approved review:
 
 ```sh
-python3 -B _scripts/repair_image_frontmatter.py \
+python3 -B _tools/Scripts/repair_image_frontmatter.py \
   --apply /private/tmp/taelgar-image-repair/selected-review.json \
   --receipt /private/tmp/taelgar-image-repair/applied.json
 ```

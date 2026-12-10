@@ -44,5 +44,5 @@ Temporal coverage: a DR 1740s portrait of a Voltara mine captain after his rescu
 ### Open findings
 
 - [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `RAL-vaz` in the name block. No established language or accepted pronunciation was found; this cautious spelling reading uses short a in both syllables, pronounced v and final z, and initial stress. Accept or replace it before copying it to frontmatter.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing header uses `%%^Campaign:grli%%`; [[Campaign Registry]] identifies `grli` as the canonical Great Library code. Replace only that opening marker with `%%^Campaign:grli%%`, retaining its text, position, and closing marker. This visibility-sensitive marker has been left for human approval.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing header uses `%%^Campaign:grli%%`; [[_vault/Campaign Registry]] identifies `grli` as the canonical Great Library code. Replace only that opening marker with `%%^Campaign:grli%%`, retaining its text, position, and closing marker. This visibility-sensitive marker has been left for human approval.
 %%^End%%

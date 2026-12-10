@@ -150,7 +150,7 @@ The party regroups after the intense battle, discussing their next steps and how
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The current campaign value is the recognized alias “Dunmari Frontier.” The canonical field in [[Campaign Registry]] is `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** The current campaign value is the recognized alias “Dunmari Frontier.” The canonical field in [[_vault/Campaign Registry]] is `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** “Bizarro Delwath Banished” ends with his disintegration, but “Lightning Tower Assault” has Seeker immediately target Bizarro Delwath again. The narrative gives the spell without naming its target. Verify the target, or use “Seeker opens with Rune of Psychic Disruption.”
 - [ ] **Warning — correctness.internal_conflict:** The return-to-ship summary names “Rise’s last known location,” while the narrative names Rai as the lead in Isingue. Verify the intended person and, if both refer to Rai, use “Rai’s last known location.”
 %%^End%%

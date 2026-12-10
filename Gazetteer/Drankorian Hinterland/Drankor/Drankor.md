@@ -45,7 +45,7 @@ Temporal coverage: broadly modern description of Drankor as a ruined city after 
 ### Editorial assessment
 **Underdeveloped**. The city's location and destruction are clear, but the reference account lacks its surviving urban landmarks and the defining change to its principal long-lived threat in DR 1749. A short account linking the preserved sanctuary, university ruins and dock district, followed by the established outcome at Apollyon's prison, would fill these central gaps. These dimensions are already established; a full city gazetteer or invented reconstruction is unnecessary.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [x] **Warning — metadata.map_location_missing:** Supply a verified world-map locator for the settlement in `Metadata:map:v1`; the reviewed prose and annotated city map do not establish a world hex. Keep `map: world` and replace the blank `locator` only with a verified coordinate.

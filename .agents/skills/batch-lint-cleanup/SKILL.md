@@ -9,7 +9,7 @@ Prepare ten eligible notes by default, present their proposals and complete orig
 
 ## Authority and boundaries
 
-Read live `../../../_MoC/Name Metadata.md`, the naming and report-lifecycle sections of `../../../_MoC/Taelgar Note Linter.md`, `../../../_MoC/Metadata Specification.md`, and `../../../_MoC/Note Categorization.md`. Use relevant `../../../Background/Languages.md` guidance and bounded vault evidence, not historical lint runs or Codex memories.
+Read live `../../../_vault/Name Metadata.md`, the naming and report-lifecycle sections of `../../../_vault/Taelgar Note Linter.md`, `../../../_vault/Metadata Specification.md`, and `../../../_vault/Note Categorization.md`. Use relevant `../../../Background/Languages.md` guidance and bounded vault evidence, not historical lint runs or Codex memories.
 
 User-adopted workflow exceptions:
 

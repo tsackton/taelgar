@@ -23,7 +23,7 @@ The complete allowlist for live page edits is:
 
 Do not modify frontmatter `name` or `aliases`, replace/remove an existing frontmatter pronunciation, rename or move files, edit article prose or manually rewrite headers, fix links outside the generated header, normalize unrelated formatting, remove competing review tags, or alter other metadata/comments. If a proposed resolution needs any of those operations, explain the boundary and handle it as a separately authorized task; this skill cannot perform it. A request to rename a form within the names block does not authorize changing the display name or filename.
 
-Read live `../../../_MoC/Name Metadata.md`, the name/pronunciation and report-lifecycle sections of `../../../_MoC/Taelgar Note Linter.md`, `../../../_MoC/Metadata Specification.md`, and `../../../_MoC/Note Categorization.md`. Load relevant `../../../Background/Languages.md` guidance once per language. Consult live authorities and evidence, not historical lint runs or memories. These references supply schemas and name guidance; they do not authorize a full lint or broaden this allowlist.
+Read live `../../../_vault/Name Metadata.md`, the name/pronunciation and report-lifecycle sections of `../../../_vault/Taelgar Note Linter.md`, `../../../_vault/Metadata Specification.md`, and `../../../_vault/Note Categorization.md`. Load relevant `../../../Background/Languages.md` guidance once per language. Consult live authorities and evidence, not historical lint runs or memories. These references supply schemas and name guidance; they do not authorize a full lint or broaden this allowlist.
 
 ## Fetch before page work
 

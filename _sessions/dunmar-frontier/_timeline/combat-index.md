@@ -2,7 +2,7 @@
 
 One stable ID per structured combat record. Continued encounters retain separate session records with cross-references; the total is not a count of unique encounters.
 
-[Campaign timeline](timeline.md) · [Discrepancy review](review.md) · [Level source](../../../_analysis/sessions/combat/metadata.yaml)
+[Campaign timeline](timeline.md) · [Discrepancy review](review.md) · [Level source](metadata.yaml)
 
 - **DF001-C01 · level 1 · March 22, 1748 · morning** — [S1](../dunmari-frontier-001/cleaned/dunmari-frontier-001-combat.json). **Giant hyenas attack Karawa.** Both giant hyenas are dead; the four adventurers remain on the battlefield as villagers scatter. The wounded young man has been stabilized. Beli’s divine attacks failed throughout; later healing at the teahouse occurs after this combat. Sources: [c001 · u0325–u0989](../dunmari-frontier-001/cleaned/dunmari-frontier-001-combat.json); [s012 · u0325–u0989](../dunmari-frontier-001/cleaned/dunmari-frontier-001-segments.json). Review: [R01](review.md#r01).
 - **DF002-C01 · level 1 · March 23, 1748 · dusk** — [S2](../dunmari-frontier-002/cleaned/dunmari-frontier-002-combat.json). **Three giant lizards at Gomat Oasis.** All three lizards are dead; the party congratulates one another and begins investigating the deserted camp. Sources: [c001 · u0255–u0755](../dunmari-frontier-002/cleaned/dunmari-frontier-002-combat.json); [s004 · u0255–u0755](../dunmari-frontier-002/cleaned/dunmari-frontier-002-segments.json). Review: [R02](review.md#r02).

@@ -45,7 +45,7 @@ Temporal coverage: a modern retrospective of the founding settlement of DR 1429;
 ### Editorial assessment
 **Underdeveloped** — The note identifies the founding treaty but omits the joined crowns and participating authorities that explain its political settlement. A short, source-qualified account of that settlement would fill the central gap; a detailed invented constitution is unnecessary.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The one-sentence account does not explain what the treaty unified. The visible DR 1429 entry in [[Timeline of Sembaran History#The Unification]] names Derik I, the Duchess of Telham, and the Oracle of the Riven, and says the treaty confirmed the Joined Crowns; [[Derik I]] independently establishes his united rule of Sembara and Tyrwingha. Proposed addition: “The settlement confirmed the [[House of Sewick]] as rulers of the Joined Crowns of [[Sembara]], [[Tyrwingha]], and [[Duchy of Telham|Telham]]. The signatories included [[Derik I]], the Duchess of Telham, and the [[Oracle of the Riven]].” Confirm these details against the timeline’s review caveats before adoption; do not import its older hidden constitutional details or conflicting DR 1428 date.

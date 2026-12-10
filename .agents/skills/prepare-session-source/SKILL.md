@@ -15,7 +15,7 @@ This skill owns bundle creation and stops at a prepared bundle. Its job is to cr
 Start by gathering or inferring:
 
 - primary written source path, or the recording/transcript path, usually under `/Users/tim/Documents/RPGs/sessions/recordings/`
-- campaign ID from `_sessions/campaign-registry.json`
+- campaign ID from `_tools/Config/campaign-registry.json`
 - campaign bundle directory from its index note
 - session number and real-world date
 - in-world `drStart`, `drEnd`, `drStartTime`, and `drEndTime`
@@ -33,7 +33,7 @@ The `.m4a` recording with the same stem is inferred by `prepare_source.py` and w
 For a numbered session, resolve the destination before drafting the config. From the vault root run:
 
 ```sh
-python _scripts/session_bundles.py clee 12.4
+python _tools/Scripts/session_bundles.py clee 12.4
 ```
 
 The command prints the proposed vault-relative destination for review. An existing folder wins, including one with only raw sources. A new session uses the shared prefix of the campaign’s numbered folders. When no prefix is established or several are in use, ask which to use and pass it as `--prefix` to the preview and preparation commands. Preparation can also prompt in an interactive terminal. The YAML records the campaign ID and session number. Preparation resolves the destination from those fields on every run. A duplicate session number needs correction before preparation.

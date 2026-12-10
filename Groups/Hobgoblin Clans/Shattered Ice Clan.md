@@ -56,7 +56,7 @@ Temporal coverage: broad history from the Great War through the modern era; the 
 
 **Underdeveloped**. The visible clan history omits its established service in Cha'mutte's Northern Army, participation in the Conclave War, eastward flight through the Sentinels, and central role in the First Hobgoblin War. The smallest useful development scope is a coherent early chronology connecting those events to the already described Second and Third Hobgoblin Wars.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** Add the clan's established early chronology from [[Hobgoblin Movements After Cha'Mutte]] and [[First Hobgoblin War (Sembara)]]. Candidate: `During the Great War, the Shattered Ice Clan served in Cha'mutte's Northern Army. After Cha'mutte's death, it joined the Conclave War against Chardon, escaped the defeat, and fled east through the [[Sentinel Range|Sentinels]]. About a generation later, it launched the [[First Hobgoblin War (Sembara)|First Hobgoblin War]], after which its forces remained established in the Western Marches and western [[Duchy of Maseau|Maseau]].`

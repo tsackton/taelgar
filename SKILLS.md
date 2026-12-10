@@ -1,14 +1,14 @@
 # Taelgar Skills
 
-Last reviewed: **2026-12-09**
+Last reviewed: **2026-12-10**
 
 This guide covers the 34 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
 
 Describe the task in ordinary language, or name a skill explicitly with `$skill-name`. Include the relevant note, session, source, or folder and what you want done. The linked skill instructions define the actual workflow and approvals; this guide is a way to choose the right starting point.
 
-For skills that write notes, [the vault tagging rules](AGENTS.md#status-lifecycle) apply to each destination. The [AI tag definitions](<_MoC/Note Categorization.md#ai-tags>) explain how to use maintained references, research, and brainstorming.
+For skills that write notes, [the vault tagging rules](AGENTS.md#status-lifecycle) apply to each destination. The [AI tag definitions](<_vault/Note Categorization.md#ai-tags>) explain how to use maintained references, research, and brainstorming.
 
-Session tools look up campaign IDs in `_sessions/campaign-registry.json` and use the bundle and note paths from the linked index notes.
+Session tools look up campaign IDs in `_tools/Config/campaign-registry.json` and use the bundle and note paths from the linked index notes.
 
 ## Session preparation
 
@@ -76,7 +76,7 @@ extracted exchange; it does not yet have an Obsidian review interface or history
 
 ## Climate, weather, and habitats
 
-For a new computer, follow the [climate setup guide](_scripts/taelgar_environment/README.md). Both skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). Square addresses and native map points locate sites on the live Photoshop master. The skills open the marked seasonal circulation maps and a local terrain sheet alongside the same [regional atlas](<Background/Climate and Environment/Climate and Environment.md#find-a-region>) a DM reads and use Earth observations to judge scale. Climate and habitat share one reading of the seasons. Ordinary variation fits in one landscape. Alternative cases cover unresolved features that change the answer.
+For a new computer, follow the [climate setup guide](_tools/Scripts/taelgar_environment/README.md). Both skills use the [same climate method](<Background/Climate and Environment/Prediction Model/Point prediction.md>). Square addresses and native map points locate sites on the live Photoshop master. The skills open the marked seasonal circulation maps and a local terrain sheet alongside the same [regional atlas](<Background/Climate and Environment/Climate and Environment.md#find-a-region>) a DM reads and use Earth observations to judge scale. Climate and habitat share one reading of the seasons. Ordinary variation fits in one landscape. Alternative cases cover unresolved features that change the answer.
 
 | Skill | What it does | Example use case |
 | --- | --- | --- |

@@ -148,7 +148,7 @@ The party, led by Milo, decides to sail through the storm using a folding boat, 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** [[Campaign Registry]] recognizes “Dunmari Frontier” as an alias. Use the canonical frontmatter value `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** [[_vault/Campaign Registry]] recognizes “Dunmari Frontier” as an alias. Use the canonical frontmatter value `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — metadata.header_mismatch:** The callout opens with “Journey to the Mysterious Island,” while descTitle gives “The Eldest Tree’s Awakening”; the two taglines also differ. Both episodes occur. Choose the title and tagline used by the index and visible header. To keep the present header, set `descTitle: Journey to the Mysterious Island` and `tagline: in which the party battles corruption and sails a storm`.
 - [ ] **Warning — correctness.internal_conflict:** “Awakening the Eldest Tree” says the session ends on May 16, though this same session continues through May 18. Replace “The session ends with the party resting for the night” with “The party rests for the night.”
 - [ ] **Suggestion — editorial.prose_clarity:** The summary states that a magical barrier dispelled the spell as a fact. Both the Narrative and “Underwater Exploration Attempt” present it as the party’s explanation. Suggested summary: “Seeker’s transformation ends underwater. The party suspects a magical barrier.”

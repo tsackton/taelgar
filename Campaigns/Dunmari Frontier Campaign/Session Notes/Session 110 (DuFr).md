@@ -326,7 +326,7 @@ The party engages in an intense and chaotic battle with Ra'ghemdros, an ancient 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** “Dunmari Frontier” is a recognized alias. Use the long name in [[Campaign Registry]] for this field: `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** “Dunmari Frontier” is a recognized alias. Use the long name in [[_vault/Campaign Registry]] for this field: `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The header starts on May 19, but the timeline and Raw Notes both begin after the long rest on May 20. Confirm whether May 19 includes play in this session. If the session starts after the rest, use `DR: 1749-05-20` and update the displayed start date.
 - [ ] **Suggestion — editorial.prose_clarity:** The narrative and detailed summary repeatedly call the dragonet “Dimitar,” while the timeline, hoard heading, raw notes and [[Dimitaur]] use “Dimitaur.” Use “Dimitaur” for the dragonet in those sections. The detailed summary also names “Gashen and Megan” where the timeline introduces [[Ghesh]] and [[Megren]]. Confirm the message recipients before substituting “Ghesh and Megren.”
 - [ ] **Warning — correctness.internal_conflict:** The hoard summary calls Dimitaur “leader of Fakar,” while the Raw Notes call him “new emperor of hkar.” Confirm the place meant here. The title attested in the narrative is “Protector of the Forever Sunset.”

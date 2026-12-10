@@ -67,7 +67,7 @@ We end as the party returns to the [[Ko'zula]] village to celebrate, and [[Delwa
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** “Dunmari Frontier” is a recognized alias. Use the long name in [[Campaign Registry]] for this field: `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** “Dunmari Frontier” is a recognized alias. Use the long name in [[_vault/Campaign Registry]] for this field: `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** After the opening October 9 arrival, six subsequent entries carry October 6, including two midday arrivals separated by an afternoon departure. The header spans October 9–14, and [[Interlude (Delwath Postscript)]] begins the village stay on October 14. Reconstruct the individual days from play evidence or mark the intermediate dates uncertain.
 - [ ] **Warning — correctness.internal_conflict:** The summary names [[Azkar]] as the place of celebration, while the timeline, narrative and [[Interlude (Delwath Postscript)]] identify the Ko'zula village. Confirm whether Azkar was intended as the village name. The attested wording is “The party returns to the [[Ko'zula]] village to celebrate.”
 %%^End%%

@@ -52,7 +52,7 @@ Temporal coverage: broadly modern reference geography; no narrower temporal read
 ### Editorial assessment
 **Underdeveloped**: the visible note lacks the river’s regional location and hydrological connection, and the seasonal flooding and crossing role that make it a defining feature of the Aurbez travel corridor. These are established coverage gaps, not a request for new lore. The smallest useful scope is one short geographical paragraph and one crossing paragraph sourced to the named canonical notes.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `mah-SAHNS` in `Metadata:names:v1`. Cautious spelling-based proposal: initial ma as mah, c before e as s, final e silent, and final-syllable stress. No reviewed source establishes the river name’s language or accepted pronunciation; the spelling admits other readings. If accepted, copy the accepted primary pronunciation to frontmatter and mark the entry `documented`; preserve uncertainty until that decision.

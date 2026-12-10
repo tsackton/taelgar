@@ -1,10 +1,8 @@
 # ignore .DS_Store
 .DS_Store
 
-_scripts/__pycache__/
-
 # Generated local Worldbuilding research cache
-/_scripts/worldbuilding_discussion_index.json
+/_tools/Cache/
 
 # ignore DM STUFF
 _DM_/
@@ -40,7 +38,6 @@ assets/generated/
 
 !.obsidian
 .obsidian/*
-!.obsidian/metadata.json
 !.obsidian/snippets
 .obsidian/snippets/*
 !.obsidian/snippets/taelgar-fixes.css

@@ -39,7 +39,7 @@ Do not invent canon, dates, names, events, or connective explanations. Requested
 | `Worldbuilding` | Development material, not canon unless separately adopted into a canonical note. |
 | `_DM_` | Local, unshared DM material. It may support a `dm_notes` attestation but must not be exposed in shared or player-facing prose. |
 | `_dm_notes` | Git-shared, nonpublic DM or meta material, possibly tentative. Do not expose it in player-facing prose without direction or canonical support. |
-| `_MoC` | Authority for vault structure, metadata, and editorial conventions, not setting lore. |
+| `_vault` | Authority for vault structure, metadata, and editorial conventions, not setting lore. |
 | `%%` comments | Meta, uncertain, or speculative; noncanonical by default. |
 | `status/check/*` | Open review of the detail, edit, or finding identified by the subtag. |
 | `status/gameupdate/*` | Marks a deferred article update for a specific change established in that campaign. Confirm the intended update on legacy tags. |
@@ -87,21 +87,21 @@ If the user explicitly requests preservation for review, put **all pre-edit body
 
 If the new metadata would make an existing statement inaccurate, preserve the statement and identify the discrepancy in a short nearby `%%` comment. Adding that comment counts as a body edit on that note.
 
-Before changing metadata, review [[Note Categorization]] and [[Metadata Specification]].
+Before changing metadata, review [[_vault/Note Categorization]] and [[Metadata Specification]].
 
 - Frontmatter occurs once, at the top. Use the current appropriate template for new notes.
 - Follow the exact field-group order and YAML list/dictionary formatting in [[Taelgar Note Linter#Frontmatter]]. This formatting reference does not authorize a lint or unrelated normalization.
 - Use `species` as a person’s primary classification and the documented `typeOf` for non-person subjects when required. Do not substitute `subTypeOf`.
 - Add metadata only when supported or required by the template.
-- The keys of `_sessions/campaign-registry.json` are the canonical IDs in `campaign`, `knownTo`, `campaignInfo`, and `Campaign:*` blocks. Read display names and paths from the linked index notes. Positive `audience` semantics remain an underdeveloped design question.
+- The keys of `_tools/Config/campaign-registry.json` are the canonical IDs in `campaign`, `knownTo`, `campaignInfo`, and `Campaign:*` blocks. Read display names and paths from the linked index notes. Positive `audience` semantics remain an underdeveloped design question.
 
 ### Status lifecycle
 
-Apply these rules to the destination Markdown content note. An `ai` designation is the YAML tag `ai` or any `ai/…` descendant. See [[Note Categorization#AI tags|AI tags]] for their meanings. Only a human may add, remove, or change an existing note’s designation.
+Apply these rules to the destination Markdown content note. An `ai` designation is the YAML tag `ai` or any `ai/…` descendant. See [[_vault/Note Categorization#AI tags|AI tags]] for their meanings. Only a human may add, remove, or change an existing note’s designation.
 
-Keep the review dashboards in `_MoC/Pages to Review/` and their index `_MoC/Map of Content.md` tagless. Their queries can reference the tags they display.
+Keep the review dashboards in `_review/` and their index `_vault/Map of Content.md` tagless. Their queries can reference the tags they display.
 
-1. **Check for an exemption.** The root directories `_sessions`, `_analysis`, `_scripts`, `_templates`, and `_Plugins` are exempt from routine AI tagging, as are dot-prefixed directories and directories named `_generated` at any depth. The monthly logs at `Worldbuilding/Research and Mechanics/Idea Capture/YYYY-MM.md` follow their tagless format. Under `Worldbuilding/Agentic Review`, YAML and inline tags are optional. A specific workflow may prescribe its own format.
+1. **Check for an exemption.** The directories `_sessions`, `_vault/Analysis`, `_tools/Scripts`, and `_tools/Templates` are exempt from routine AI tagging, as are dot-prefixed directories and directories named `_generated` at any depth. The monthly logs at `Worldbuilding/Research and Mechanics/Idea Capture/YYYY-MM.md` follow their tagless format. Under `Worldbuilding/Agentic Review`, YAML and inline tags are optional. A specific workflow may prescribe its own format.
 2. **New note under normal tagging rules.** Give the note an `ai` designation when the user’s request or a human-approved workflow calls for keeping the generated form. Otherwise add `status/check/ai`.
 3. **Existing note under normal tagging rules.** On a designated note, routine maintenance adds no `status/check/ai`. For edits confined to the opening YAML frontmatter, apply the metadata review rule below. On an ordinary note, a body change adds or retains `status/check/ai`, even for one word, a heading, a link, or a comment, unless the bulk replacement exception below applies. The body begins after the closing frontmatter delimiter, or at the beginning of a note without frontmatter.
 
@@ -113,7 +113,7 @@ Keep the review dashboards in `_MoC/Pages to Review/` and their index `_MoC/Map 
 
 Preserve any `status/check/ai` tag that was present before the batch. Apply the normal body-edit rule to any additional edits.
 
-**Metadata review.** For an authorized frontmatter-only edit, add or retain `status/check/metadata` when an agent independently chooses a value that awaits human confirmation. Skip adding the tag when the user approved the values, approved an exact rule that determines them, or explicitly accepted the agent’s judgment for the batch. Permission to carry out a batch leaves independently chosen values subject to review unless the user also accepts those judgments. Use `status/cleanup/metadata` for identified work still to do. See [[Note Status]].
+**Metadata review.** For an authorized frontmatter-only edit, add or retain `status/check/metadata` when an agent independently chooses a value that awaits human confirmation. Skip adding the tag when the user approved the values, approved an exact rule that determines them, or explicitly accepted the agent’s judgment for the batch. Permission to carry out a batch leaves independently chosen values subject to review unless the user also accepts those judgments. Use `status/cleanup/metadata` for identified work still to do. See [[_vault/Note Status]].
 
 Preserve existing status tags unless the user or an approved workflow explicitly authorizes a change. Flag apparently obsolete tags for human review. In `review-stub-staging`, the human’s choice after full-page approval applies to the text being saved. Discord source exports follow their existing trimming rule. Support files such as `AGENTS.md`, `SKILLS.md`, scripts, and configuration are outside content-note tagging.
 
@@ -174,4 +174,4 @@ Verify the result in proportion to the change:
 
 **Session artifacts:** Follow the applicable workflow and its source of truth. Do not normalize generated artifacts, line identifiers, speaker order, or structured data unless required.
 
-**Scripts and plugins:** Follow applicable engineering instructions for `_scripts`, `.scripts`, and `.obsidian/plugins`. Content-writing rules do not replace them; authorization, narrow scope, preservation of unrelated changes, and validation still apply. In general prefer taelgarverse-obsidian (in the taelgarverse-core) repo to direct check--in of plugins in the .obsidian folder.
+**Scripts and plugins:** Follow applicable engineering instructions for `_tools/Scripts`, `.scripts`, and `.obsidian/plugins`. Content-writing rules do not replace them; authorization, narrow scope, preservation of unrelated changes, and validation still apply. In general prefer taelgarverse-obsidian (in the taelgarverse-core) repo to direct check--in of plugins in the .obsidian folder.

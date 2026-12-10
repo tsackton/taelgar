@@ -11,7 +11,7 @@ import entity_map as maps
 import entity_review_store as store
 import entity_review_staging as staging
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_scripts'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
 from campaign_registry import load_campaigns
 from session_bundles import session_identity
 

@@ -7,7 +7,7 @@ description: Review and organize Taelgar images and audio with deterministic sca
 
 Help the user inspect real asset folders and approve concrete batches of directory
 moves, or repair frontmatter image references. Use the maintained scripts in the
-Taelgar vault's `_scripts` directory: `find_misplaced_images.py`, `move_assets.py`,
+Taelgar vault's `_tools/Scripts` directory: `find_misplaced_images.py`, `move_assets.py`,
 and `repair_image_frontmatter.py`. Read their `--help` when needed.
 The scripts require Python 3.10+ and PyYAML.
 

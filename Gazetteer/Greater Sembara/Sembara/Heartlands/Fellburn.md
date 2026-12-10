@@ -48,7 +48,7 @@ Temporal coverage: broadly modern post-hobgoblin-war growth and regional promine
 ### Editorial assessment
 **Underdeveloped**. The visible note identifies growth and regional size, but omits its established military role and the consequential DR 1720 siege and succession. The smallest useful scope is a brief account of the garrison role plus a dated paragraph on the defeat of the undead siege and Elise Moreau’s appointment; no campaign travel log is needed.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [x] **Warning — metadata.map_location_missing:** The required settlement map block is now present, but its `map: world` entry has a blank `locator`. Supply an established map coordinate for this settlement; the typed placeholder deliberately makes no location claim.

@@ -48,7 +48,7 @@ Temporal coverage: a brief portrait of Rai's dragonet companion in the Dunmari F
 ### Editorial assessment
 **Underdeveloped** — The visible one-line companion description omits Dimitaur's established Circular Island leadership and the later change to his lifespan. The smallest useful update is a short account of those two consequences, with a human choice of temporal and campaign visibility.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `DIM-ih-tor` in `Metadata:names:v1`. Cautious spelling-based proposal: initial DIM stress, unstressed middle i, and taur read as tor. No established language or recorded pronunciation was found. Accept or revise it, then copy the accepted primary pronunciation to frontmatter and mark the entry documented.

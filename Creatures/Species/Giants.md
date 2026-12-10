@@ -41,7 +41,7 @@ Temporal coverage: a broadly modern species overview looking back to ancient cra
 ### Editorial assessment
 **Underdeveloped**: the visible article gives an account of ancient craftsmanship but no identifying physical description or present-day habitat. These basic dimensions are already established in [[Creatures of Taelgar]]; a short introductory paragraph would make the species reference useful without inventing further cosmology or requiring a full playable-species template.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The two visible paragraphs begin with the giants of old and never identify the species' physical nature or ordinary place in the present world. [[Creatures of Taelgar#Common Species of the Material Plane]] establishes that giants are powerful humanoids native to the Material Plane, can reach heights of twenty feet or more, and tend to inhabit inhospitable lands on the margins of society. Add a short identifying paragraph before the existing history; copy-ready candidate: "Giants are powerful humanoids native to the [[Material Plane]], some reaching heights of twenty feet or more. They tend to live on the margins of other societies, often in inhospitable lands."

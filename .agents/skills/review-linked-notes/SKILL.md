@@ -21,7 +21,7 @@ Accept one or more note paths, note names, or campaign/session identifiers. Reso
 
 ### Session sources and recap mode
 
-Resolve campaign IDs, display names, and expected final-note locations using `../../../_sessions/campaign-registry.json`. Verify the actual files and session identity rather than assuming a constructed filename exists. Preserve fractional or otherwise distinctive session identifiers.
+Resolve campaign IDs, display names, and expected final-note locations using `../../../_tools/Config/campaign-registry.json`. Verify the actual files and session identity rather than assuming a constructed filename exists. Preserve fractional or otherwise distinctive session identifiers.
 
 Choose the collection source separately for each session:
 
@@ -58,7 +58,7 @@ Include any requested image work and the exact status-table destination/section.
 
 ## 3. Create approved missing notes
 
-Before writing, check the current branch and working tree under the vault Git procedure. Read the current [Note Categorization](../../../_MoC/Note%20Categorization.md), [Metadata Specification](../../../_MoC/Metadata%20Specification.md), and appropriate template. Search the wider vault for supported facts and possible existing identities before declaring a subject missing. Preserve source distinctions and flag conflicts instead of resolving them by inference.
+Before writing, check the current branch and working tree under the vault Git procedure. Read the current [Note Categorization](../../../_vault/Note%20Categorization.md), [Metadata Specification](../../../_vault/Metadata%20Specification.md), and appropriate template. Search the wider vault for supported facts and possible existing identities before declaring a subject missing. Preserve source distinctions and flag conflicts instead of resolving them by inference.
 
 - Add directly supported metadata and a small factual bullet outline, with source links or a hidden source block. Do not add narrative expansion or pad sparse evidence. Infer dates, affiliations, whereabouts, and campaign knowledge only when the evidence supports their documented meanings.
 - Use the approved canonical location when identity and classification are settled. Use the approved staging destination when filing or interpretation remains open. Staging does not promote provisional content into canon.

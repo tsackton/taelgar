@@ -64,6 +64,6 @@ While these negotiations are happening, [[Wellby]] and [[Marcella]] grab a priva
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The frontmatter uses the recognized alias `Dunmari Frontier`. [[Campaign Registry]] lists the canonical long name for this field. Use `campaign: Dunmar Frontier`.
+- [ ] **Suggestion — campaign.noncanonical_name:** The frontmatter uses the recognized alias `Dunmari Frontier`. [[_vault/Campaign Registry]] lists the canonical long name for this field. Use `campaign: Dunmar Frontier`.
 - [ ] **Warning — temporal.internal_conflict:** The narrative calls the attack “after midnight,” while the timeline records the attack on July 23 after the party arrived that evening. [[Session 45 (DuFr)]] also dates the immediate aftermath to the night of July 23. Confirm whether “after midnight” denotes July 24 or is a loose description of that night. If the July 23 date stands, use “Late that night” in the narrative; otherwise reconcile the midnight boundary in the two timelines and session date ranges.
 %%^End%%

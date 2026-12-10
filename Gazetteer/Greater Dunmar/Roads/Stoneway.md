@@ -58,7 +58,7 @@ Temporal coverage: broadly modern surviving road and post-Great-War damage, with
 
 ### Open findings
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The aqueduct section begins with the recognized alias `Campaign:DuFr`. [[Campaign Registry]] requires lowercase `dufr`. Replace only the opening marker with the canonical lowercase campaign code while retaining the section, closing marker, and visibility intent. The marker was preserved because campaign filtering is visibility-sensitive.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The aqueduct section begins with the recognized alias `Campaign:DuFr`. [[_vault/Campaign Registry]] requires lowercase `dufr`. Replace only the opening marker with the canonical lowercase campaign code while retaining the section, closing marker, and visibility intent. The marker was preserved because campaign filtering is visibility-sensitive.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

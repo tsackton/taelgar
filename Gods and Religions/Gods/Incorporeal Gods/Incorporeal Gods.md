@@ -52,7 +52,7 @@ Temporal coverage: broadly modern theological classification with mythic and his
 
 **Underdeveloped**. The note establishes that incorporeal gods arise from and depend upon human belief, but it still lacks a coherent account of the different paths to demigodhood and of whether pantheonic gods and intercessory small gods belong to one metaphysical class.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Error — correctness.cross_note_conflict:** The Demigods section presents a universal mechanism in which an incorporeal god creates a demigod by gifting power, but [[Bhishma]] became divine through Dunmari prayer after her mortal death, [[Shakun]] is described as the divine child of Bhishma and Laka, and [[Metaphysics of Creatures]] allows transcendence through accreted soulstuff or a gift. Candidate: `Demigod is a broad and incompletely understood category for singular beings who have transcended ordinary mortality without fitting cleanly among the High, Embodied, or fully developed Incorporeal Gods. Some may receive power from an existing divinity, while others, such as [[Bhishma]], rise through accumulated belief. The paths to demigodhood and the boundary between demigods and other divinities remain unresolved.`

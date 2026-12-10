@@ -115,7 +115,7 @@ Temporal coverage: a DR 1749 account before the final Dunmar Frontier campaign d
 ### Editorial assessment
 **Underdeveloped** — The reference account lacks the established DR 1749 defense against the Iron Fang and the changed relationship with Isingue after the Heartroot’s return. The smallest useful scope is one short battle paragraph and one short restoration paragraph, after a human chooses whether to update or preserve the earlier snapshot; neither gap requires invented political consequences.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm proposed `ree-FOWN-did uh-LY-uns uv or-BEZ`. The ordinary English title is followed by a culturally Isinguese, northern-French-informed reading of Aurbez from [[Languages]]: au is rounded o, r and final z are retained, and final syllable stress is preferred. The source language of the full displayed name and exact phonology are unestablished. Accept or revise the stored proposal, mark an accepted entry documented, and copy its primary pronunciation to frontmatter.

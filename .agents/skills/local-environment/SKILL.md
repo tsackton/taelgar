@@ -10,7 +10,7 @@ Use this skill for a request as short as `local-environment grid 117.125`. A dat
 Follow the [shared prediction method](<../../../Background/Climate and Environment/Prediction Model/Point prediction.md>). Make a short working draft of the climate, habitat and water, plausible human uses, and Earth parallels before opening local accounts. Use the atlas's regional mechanisms and defer its target-specific examples to the second pass. From the vault root, use the climate Python environment described in the shared method to gather map and Earth evidence.
 
 ```sh
-python _scripts/predict_climate.py --grid 117.125 --month 1 4 7 10 --season-map both
+python _tools/Scripts/predict_climate.py --grid 117.125 --month 1 4 7 10 --season-map both
 ```
 
 Use `--grid` with a global address such as `117.125` or its atlas form `12.13.64`. Either accepts a fine-square suffix such as `/21`. Use `--point X Y` for native map pixels and `--place` for a Gazetteer name. With `--route`, give names, square addresses or `X,Y` points in travel order. The helper resolves a named place from its saved native point or its square locator. Save the note's prose for the second pass. If the location is unresolved or the request names a linear feature, ask which square or native point to describe.

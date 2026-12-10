@@ -77,7 +77,7 @@ locations:
 ### Editorial assessment
 **Underdeveloped**. The visible article identifies Isingue as the ruined cultural and spiritual capital of the [[Istabor Alliance]], preserves a founding legend, and records the DR 1748 ooze sighting, but it lacks a central public account of two established dimensions: the [[Heartroot]]-based fertility magic and regional role of the prewar city, and Isingue's destruction in DR 1545 together with its refugee legacy. The smallest useful scope is two concise historical paragraphs. Later Dunmar Frontier developments remain separately and explicitly deferred under `status/gameupdate/dufr`.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_scripts/worldbuilding_discussion_index.json` before developing the missing material.
+- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Istaros]] and [[Istabor Alliance]] establish that Isingue's fertility magic came from the [[Heartroot]] and that the city was the magical center of a loose, agriculturally rich confederation, not only a place associated with a founding legend. Candidate: "The life-giving power of the waters was part of the [[Heartroot]], a vast living root-like magic intertwined with the upper [[Istaros]]. Isingue served as the magical center of the loose [[Istabor Alliance]], whose surrounding agricultural communities prospered from that fertility and from trade between Cymea, Dunmar, and Sembara."

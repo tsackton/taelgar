@@ -63,7 +63,7 @@ Temporal coverage: a DR 1740s portrait of the guardian of Crystal Peak, includin
 
 - [ ] **Warning — metadata.names_unresolved_status:** Review ee-LAH-rahn in the name block. [[Languages]] notes a Classical Greek tendency among Fey names while explicitly leaving the Sylvan analogue undetermined. The proposal uses i as ee, a as ah, ll as l, and provisional penultimate stress; neither the source language nor exact in-world sound rules are established. Accept by copying pronunciation: ee-LAH-rahn to frontmatter and marking the entry documented, or supply the intended reading.
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated meeting line uses Campaign:DuFr. Replace only DuFr with the canonical dufr from [[Campaign Registry]], preserving the block’s other content until the separate date question is resolved.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated meeting line uses Campaign:DuFr. Replace only DuFr with the canonical dufr from [[_vault/Campaign Registry]], preserving the block’s other content until the separate date question is resolved.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Seeker Solo Arc/Session 1 - Seeker]]

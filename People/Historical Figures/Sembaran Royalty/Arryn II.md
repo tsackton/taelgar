@@ -49,7 +49,7 @@ Temporal coverage: A modern retrospective genealogy of Arryn II and his successo
 ### Editorial assessment
 **Underdeveloped** — The visible entry records family connections but omits Arryn II's defining role in the Third Hobgoblin War and the fatal attack that caused the succession. The smallest useful addition is a short account of his DR 1644 intervention and DR 1648 death, preserving unresolved seasonal chronology.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `AIR-in thuh SEK-und`. Proposed from the English branch of Sembaran's French-and-English analogue in [[Languages]]: preferred initial AIR, unstressed y as short i, first-syllable stress, and the ordinary spoken regnal number. French-influenced vowel and stress choices remain possible; no accepted subject-specific pronunciation is recorded. If accepted, copy it to frontmatter `pronunciation` and mark the primary name entry `documented`; otherwise revise the proposal.

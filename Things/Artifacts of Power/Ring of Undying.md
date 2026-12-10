@@ -53,7 +53,7 @@ Temporal coverage: a modern retrospective description of the ring's reported ori
 
 ### Open findings
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The destruction paragraph begins with `%%^Campaign:dufr%%`. [[Campaign Registry]] requires the canonical lowercase code. Replace only that opening marker with `%%^Campaign:dufr%%`, preserving the paragraph and its closing marker; the visibility-bearing structure remains a human proposal.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The destruction paragraph begins with `%%^Campaign:dufr%%`. [[_vault/Campaign Registry]] requires the canonical lowercase code. Replace only that opening marker with `%%^Campaign:dufr%%`, preserving the paragraph and its closing marker; the visibility-bearing structure remains a human proposal.
 
 ### DM evidence
 - [[_DM_/Timelines/Uncategorized Events]]

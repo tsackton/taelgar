@@ -13,7 +13,7 @@ recaps, or new vault notes.
 
 ## Inputs and boundary
 
-Follow repository branch/worktree instructions. Use `_scripts/session_bundles.py` with the
+Follow repository branch/worktree instructions. Use `_tools/Scripts/session_bundles.py` with the
 campaign ID and session number to locate the bundle. Verify that the directory
 exists and open its single `cleaned/*-session.yaml` manifest. Read
 its **complete polished transcript**, in order, using bounded UID windows. Reuse the helper's source reader and YAML-owned

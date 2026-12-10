@@ -42,7 +42,7 @@ scan, and the user prefers folder previews for visual review.
 Locate the website checkout and include its real upstream consumers. The usual
 local checkout is `/Users/tim/RPGs/taelgarverse`. Search its `taelgar-utils`
 directory, `website.json`, `ignore_spec.txt`, and `autobuild_website.sh` with
-repeatable `--consumer-root` arguments. Vault `_scripts` and Obsidian plugin code
+repeatable `--consumer-root` arguments. Vault `_tools/Scripts` and Obsidian plugin code
 are already searched. Do not treat generated `docs/` or `taelgar-static/` as
 authoritative consumers. If the website checkout is unavailable, disclose that
 gap before recommending moves that could depend on it.
@@ -50,7 +50,7 @@ gap before recommending moves that could depend on it.
 Example, from the vault root, after resolving the actual paths:
 
 ```sh
-python3 -B _scripts/find_misplaced_images.py \
+python3 -B _tools/Scripts/find_misplaced_images.py \
   --output /private/tmp/taelgar-asset-review/potential-moves.json \
   --consumer-root /Users/tim/RPGs/taelgarverse/taelgar-utils \
   --consumer-root /Users/tim/RPGs/taelgarverse/website.json \
@@ -87,7 +87,7 @@ proposed move. The command writes one receipt beside the proposal by default.
 The standalone dry run is optional.
 
 ```sh
-python3 -B _scripts/move_assets.py /private/tmp/taelgar-asset-review/potential-moves.json \
+python3 -B _tools/Scripts/move_assets.py /private/tmp/taelgar-asset-review/potential-moves.json \
   --apply --source assets/example.webp
 ```
 

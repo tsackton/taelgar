@@ -108,7 +108,7 @@ The monsoon rains usually reach [[Nayahar]] first, [[Darba]] second and [[Tokra]
 
 On the Outer Ocean side of the [[Eastern Isles]], a recurring magical storm zone affects the approaches. Its seasonal timing and geographic limits are open.
 
-%% Sources: DM ruling in [[Regional circulation lookup#Regional departures]]. %%
+%% Sources: DM ruling in [[Background/Climate and Environment/Prediction Model/Regional circulation lookup#Regional departures]]. %%
 
 ## Elderwood
 

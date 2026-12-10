@@ -47,7 +47,7 @@ transaction data or rewrite hashes to suppress an error.
 
 The map screen has one navigation/reload/status bar and a session/date title.
 Transcript and campaign session-note links appear only for existing files. Session
-notes resolve through `_sessions/campaign-registry.json`, using the registered `campaignDirectory` and `notePattern`.
+notes resolve through `_tools/Config/campaign-registry.json`, using the registered `campaignDirectory` and `notePattern`.
 
 The optional entity `confidenceExplanation` contains the agent's one-sentence
 explanation of medium/low confidence (and optionally high confidence). It appears

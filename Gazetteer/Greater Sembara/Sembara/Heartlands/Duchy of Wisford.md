@@ -47,7 +47,7 @@ Temporal coverage: broadly modern origins and agricultural wealth, with Jacques 
 ### Editorial assessment
 **Underdeveloped** — The powerful duchy is identified by wealth and an ancient origin, but its core geography and ducal seat are missing, and the DR 1720 military and political rupture is absent. The smallest useful scope is a short geographical identification and a dated account of the crisis, preserving reported news as reported and leaving later outcomes unresolved.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
+- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The article does not locate the duchy within Sembara or identify its seat. [[Heartlands]] places it around the Wistel and south to the Enst, while [[Wisford]] identifies the traditional ducal seat. Candidate: “The duchy lies around the [[Wistel]] and extends south to the [[Enst]]. Its largest city and traditional ducal seat is [[Wisford]].”

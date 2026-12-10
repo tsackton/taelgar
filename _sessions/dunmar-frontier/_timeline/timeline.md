@@ -6,7 +6,7 @@ Watches: dawn 02–06 · morning 06–10 · midday 10–14 · afternoon 14–18 
 
 [Date discrepancies and coverage review](review.md) · [Combat index](combat-index.md) · [Structured timeline](timeline.json)
 
-Level numbers and missing advancement milestones follow the [combat analysis](../../../_analysis/sessions/combat/metadata.yaml); “By” also marks awards known only by a session boundary.
+Level numbers and missing advancement milestones follow the [combat analysis](metadata.yaml); “By” also marks awards known only by a session boundary.
 
 - **March 22, 1748 · morning** — [S1](../dunmari-frontier-001/cleaned/dunmari-frontier-001-time-markers.json). Candrosa is the temple’s head; The temple’s public face and secret initiations.
 - **March 22, 1748 · morning** — [S1](../dunmari-frontier-001/cleaned/dunmari-frontier-001-time-markers.json). **⚔ Combat DF001-C01 · level 1:** Giant hyenas attack Karawa.
@@ -23,7 +23,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **March 24, 1748 · afternoon** — [S2](../dunmari-frontier-002/cleaned/dunmari-frontier-002-time-markers.json). Returns up the slope to the ruined waystation and makes a camp without a fire.
 - **March 24, 1748 · afternoon** — [S2](../dunmari-frontier-002/cleaned/dunmari-frontier-002-time-markers.json). Signs of a traveler who hid a campsite.
 - **March 25, 1748 · watch disputed** — [S2](../dunmari-frontier-002/cleaned/dunmari-frontier-002-time-markers.json). Crosses the canyon floor and climbs the eastern slot-canyon route, reaching the broken road in the Blasted Plains. [R02](review.md#r02).
-- **March 25, 1748 · watch disputed** — [S2](../dunmari-frontier-002/cleaned/dunmari-frontier-002-time-markers.json). **↑ Level up DF002-L01:** Party reaches level 2. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **March 25, 1748 · watch disputed** — [S2](../dunmari-frontier-002/cleaned/dunmari-frontier-002-time-markers.json). **↑ Level up DF002-L01:** Party reaches level 2. [Level source](metadata.yaml).
 - **March 25, 1748 · watch disputed** — [S2](../dunmari-frontier-002/cleaned/dunmari-frontier-002-time-markers.json). **⚔ Combat DF002-C02 · level 2:** Four skeletons emerging from the mound outside the ruined fort. [R02](review.md#r02).
 - **March 25, 1748 · watch disputed** — [S2](../dunmari-frontier-002/cleaned/dunmari-frontier-002-time-markers.json). A possible link between the hidden camp and the excavation. [R02](review.md#r02).
 - **March 25, 1748 · watch disputed** — [S3](../dunmari-frontier-003/cleaned/dunmari-frontier-003-time-markers.json). **⚔ Combat DF003-C01 · level 2:** Burrowing ankheg ambush in the fort. [R02](review.md#r02).
@@ -41,7 +41,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **March 29, 1748 · dusk** — [S4](../dunmari-frontier-004/cleaned/dunmari-frontier-004-time-markers.json). Ikram’s cockatrice story and offer of lodging; Wellby and Seeker compare their mapping projects; Jasu discusses Arcus and the resistant spearpoints; Bree’s welcome ends when Wellby offers to help her sick companion.
 - **March 29, 1748 · dusk** — [S4](../dunmari-frontier-004/cleaned/dunmari-frontier-004-time-markers.json). Wellby recounts the sick halfling’s unceasing voice; The rumored once-in-a-lifetime vision from Shakun.
 - **March 29, 1748 · midnight** — [S4](../dunmari-frontier-004/cleaned/dunmari-frontier-004-time-markers.json). Candrosa interrupts the oasis vigil; Ikram supplies three eggs and a stick; An armored rider gallops toward the camps; Candrosa tests the party’s intentions and reveals his fear for Shakun’s protection.
-- **By March 30, 1748 (award date uncertain)** — [S5](../dunmari-frontier-005/cleaned/dunmari-frontier-005-time-markers.json). **↑ Level up DF005-L01:** Party reaches level 3. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **By March 30, 1748 (award date uncertain)** — [S5](../dunmari-frontier-005/cleaned/dunmari-frontier-005-time-markers.json). **↑ Level up DF005-L01:** Party reaches level 3. [Level source](metadata.yaml).
 - **March 30, 1748 · dawn** — [S5](../dunmari-frontier-005/cleaned/dunmari-frontier-005-time-markers.json). Candrosa offers a journey into dreams; The jade hand opens Kenzo’s eyes.
 - **March 30, 1748** — [S5](../dunmari-frontier-005/cleaned/dunmari-frontier-005-time-markers.json). Candrosa discusses the Order and legends of Rai.
 - **March 30, 1748 · morning** — [S5](../dunmari-frontier-005/cleaned/dunmari-frontier-005-time-markers.json). Shakun and the Five Siblings.
@@ -98,7 +98,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **April 13, 1748** — [S11](../dunmari-frontier-011/cleaned/dunmari-frontier-011-time-markers.json). Vola finally sleeps.
 - **April 13, 1748 · morning** — [S11](../dunmari-frontier-011/cleaned/dunmari-frontier-011-time-markers.json). The giant gnoll in Seeker’s nightmare; Vola cannot translate the new papers; The demon’s connection to the Abyss; Agata’s purpose and the animal transformation theory.
 - **April 13, 1748 · morning** — [S11](../dunmari-frontier-011/cleaned/dunmari-frontier-011-time-markers.json). Taster’s breakfast and proposed talking disguise; Vola demonstrates her manifested blade.
-- **By April 13, 1748 · morning** — [S11](../dunmari-frontier-011/cleaned/dunmari-frontier-011-time-markers.json). **↑ Level up DF011-L01:** Party reaches level 4. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **By April 13, 1748 · morning** — [S11](../dunmari-frontier-011/cleaned/dunmari-frontier-011-time-markers.json). **↑ Level up DF011-L01:** Party reaches level 4. [Level source](metadata.yaml).
 - **April 13, 1748** — [S12](../dunmari-frontier-012/cleaned/dunmari-frontier-012-time-markers.json). Riswynn checks her family shield; Vola prepares in silence; The gnoll leader and flying demon fall; Seeker strokes Taster.
 - **April 13, 1748** — [S12](../dunmari-frontier-012/cleaned/dunmari-frontier-012-time-markers.json). **⚔ Combat DF012-C01 · level 4:** Gnoll attack on the gatehouse.
 - **April 13, 1748 · morning** — [S12](../dunmari-frontier-012/cleaned/dunmari-frontier-012-time-markers.json). **⚔ Combat DF012-C02 · level 4:** Pursuit into the outer plaza.
@@ -199,7 +199,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **April 30, 1748 or May 1, 1748 · dusk** — [S20](../dunmari-frontier-020/cleaned/dunmari-frontier-020-time-markers.json). Delwath describes the sad presence; The party theorizes about Kharsan; Competing theories about Agata. [R03](review.md#r03).
 - **May 1 or 2, 1748 – May 3 or 4, 1748** — [S20](../dunmari-frontier-020/cleaned/dunmari-frontier-020-time-markers.json). **Journey:** Ride from the stone house to Havdar’s camp. [R03](review.md#r03).
 - **By May 2, 1748 (date uncertain)** — [S20](../dunmari-frontier-020/cleaned/dunmari-frontier-020-time-markers.json). Pava teaches Kenzo and Wellby. [R03](review.md#r03).
-- **May 1 or 2, 1748 · midday** — [S20](../dunmari-frontier-020/cleaned/dunmari-frontier-020-time-markers.json). **↑ Level up DF020-L01:** Party reaches level 5. [Level source](../../../_analysis/sessions/combat/metadata.yaml). [R03](review.md#r03).
+- **May 1 or 2, 1748 · midday** — [S20](../dunmari-frontier-020/cleaned/dunmari-frontier-020-time-markers.json). **↑ Level up DF020-L01:** Party reaches level 5. [Level source](metadata.yaml). [R03](review.md#r03).
 - **May 2, 1748** — [S20](../dunmari-frontier-020/cleaned/dunmari-frontier-020-time-markers.json). The Dunmari spear taken from the gnoll boss. [R03](review.md#r03).
 - **May 2 or 3, 1748 · dawn** — [S20](../dunmari-frontier-020/cleaned/dunmari-frontier-020-time-markers.json). Wellby’s axebeak grows tame. [R03](review.md#r03).
 - **May 3 or 4, 1748 · dusk** — [S20](../dunmari-frontier-020/cleaned/dunmari-frontier-020-time-markers.json). Havdar’s camp is attacked; one caster is captured. [R03](review.md#r03).
@@ -349,7 +349,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **June 30, 1748 · afternoon** — [S34](../dunmari-frontier-034/cleaned/dunmari-frontier-034-time-markers.json). Rishi welcomes Kenzo and explains the troubling omens; Baxter’s working-animal sign; Rishi asks for help with lodging costs.
 - **June 30, 1748 · dusk** — [S34](../dunmari-frontier-034/cleaned/dunmari-frontier-034-time-markers.json). Johar’s unease and the monastery’s food shortage; Basu requests help harvesting planar energy; Delwath explains his trapped divine patron; Johar describes the archive mystery and offers research leads.
 - **June 30, 1748 · dusk** — [S34](../dunmari-frontier-034/cleaned/dunmari-frontier-034-time-markers.json). Kassi takes an interest in Delwath; The party questions the claimant’s divine right.
-- **July 1, 1748 · morning** — [S34](../dunmari-frontier-034/cleaned/dunmari-frontier-034-time-markers.json). **↑ Level up DF034-L01:** Party reaches level 7. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **July 1, 1748 · morning** — [S34](../dunmari-frontier-034/cleaned/dunmari-frontier-034-time-markers.json). **↑ Level up DF034-L01:** Party reaches level 7. [Level source](metadata.yaml).
 - **July 1, 1748 · morning** — [S34](../dunmari-frontier-034/cleaned/dunmari-frontier-034-time-markers.json). Basu hands over three vials and opens the ruins.
 - **July 1, 1748** — [S34](../dunmari-frontier-034/cleaned/dunmari-frontier-034-time-markers.json). Elven inscriptions explain the paired planar weaknesses; Wellby and Seeker lose memories of people they knew.
 - **July 1, 1748** — [S34](../dunmari-frontier-034/cleaned/dunmari-frontier-034-time-markers.json). **⚔ Combat DF034-C01 · level 7:** Memory-eating fungus and corridor slime molds.
@@ -414,7 +414,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **July 6, 1748 · morning** — [S40](../dunmari-frontier-040/cleaned/dunmari-frontier-040-time-markers.json). Saka’s niece controls access to the camp; Saka challenges the party’s purpose and heroic ambitions; Saka’s account of the seeds of chaos and the failed mission; Grash, Rai’s protection and the limits of divine power.
 - **July 6, 1748 · morning** — [S40](../dunmari-frontier-040/cleaned/dunmari-frontier-040-time-markers.json). Rai’s companion, the uncertain route and the proposed ritual; Seeker recognizes what the Pandemonium scroll does; Saka grants the party a break and hospitality; What Seeker says about the spirit called Typhina.
 - **July 6, 1748 · morning** — [S40](../dunmari-frontier-040/cleaned/dunmari-frontier-040-time-markers.json). The promise to recover the storm giant’s eyes; Agata’s fly still rejects the party; Recalled dream: Rai’s shattered hand and the shield.
-- **By July 6, 1748 (award date uncertain)** — [S41](../dunmari-frontier-041/cleaned/dunmari-frontier-041-time-markers.json). **↑ Level up DF041-L01:** Party reaches level 8. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **By July 6, 1748 (award date uncertain)** — [S41](../dunmari-frontier-041/cleaned/dunmari-frontier-041-time-markers.json). **↑ Level up DF041-L01:** Party reaches level 8. [Level source](metadata.yaml).
 - **July 6, 1748 – July 8, 1748** — [S41](../dunmari-frontier-041/cleaned/dunmari-frontier-041-time-markers.json). **Journey:** Return to Tokra.
 - **By July 8, 1748 (date uncertain) · afternoon** — [S41](../dunmari-frontier-041/cleaned/dunmari-frontier-041-time-markers.json). The gods watch Dunmar; Saka gives Kenzo paper and a duty to ordinary stories.
 - **July 8, 1748** — [S41](../dunmari-frontier-041/cleaned/dunmari-frontier-041-time-markers.json). Kirian welcomes the travelers and hands over messages; Messages from the Hardstones, Govir and Kaleha.
@@ -511,7 +511,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **August 24, 1748 · morning** — [S49](../dunmari-frontier-049/cleaned/dunmari-frontier-049-time-markers.json). Fausto offers expedition work and negotiates a trade; Fausto’s accepted trade becomes an ambush.
 - **August 24, 1748 · morning** — [S49](../dunmari-frontier-049/cleaned/dunmari-frontier-049-time-markers.json). **⚔ Combat DF049-C01 · level 8:** Fausto’s workshop ambush and escape.
 - **August 24, 1748 · morning** — [S49](../dunmari-frontier-049/cleaned/dunmari-frontier-049-time-markers.json). The chalice transports Riswynn alone; The party’s recovery of the mace is confirmed.
-- **August 24, 1748 · morning** — [S49](../dunmari-frontier-049/cleaned/dunmari-frontier-049-time-markers.json). **↑ Level up DF049-L01:** Main party reaches level 9. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **August 24, 1748 · morning** — [S49](../dunmari-frontier-049/cleaned/dunmari-frontier-049-time-markers.json). **↑ Level up DF049-L01:** Main party reaches level 9. [Level source](metadata.yaml).
 - **August 25, 1748** — [S50](../dunmari-frontier-050/cleaned/dunmar-frontier-050-time-markers.json). Kenzo’s storm dream and the recovered eyes; A first look at the Feywild book; Fausto’s faction and the changed barbarian; The scroll trade and incomplete soul sight.
 - **August 25, 1748** — [S50](../dunmari-frontier-050/cleaned/dunmar-frontier-050-time-markers.json). An unknown master above Fausto and Grash; A proposed warning for Kaeso; Galen’s show and suspected deception; Grash’s appearance, reporting and Fausto’s wealth.
 - **August 25, 1748** — [S50](../dunmari-frontier-050/cleaned/dunmar-frontier-050-time-markers.json). Identifying the stolen mace; The candle’s earlier exchange.
@@ -586,7 +586,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **By September 30, 1748 (date uncertain) · afternoon** — [S52](../dunmari-frontier-052/cleaned/dunmar-frontier-052-time-markers.json). Theba invokes Bita; Obel pledges himself. [R09](review.md#r09).
 - **By September 30, 1748 (date uncertain) · afternoon** — [S52](../dunmari-frontier-052/cleaned/dunmar-frontier-052-time-markers.json). **⚔ Combat DF052-C02 · level 9:** Grimbaskal’s banyan-tree lair. [R09](review.md#r09).
 - **By September 30, 1748 (date uncertain) · afternoon** — [S52](../dunmari-frontier-052/cleaned/dunmar-frontier-052-time-markers.json). Magic items recovered from the hoard. [R09](review.md#r09).
-- **By September 30, 1748 (award date uncertain)** — [S52](../dunmari-frontier-052/cleaned/dunmar-frontier-052-time-markers.json). **↑ Level up DF052-L01:** Main party reaches level 10. [Level source](../../../_analysis/sessions/combat/metadata.yaml). [R09](review.md#r09).
+- **By September 30, 1748 (award date uncertain)** — [S52](../dunmari-frontier-052/cleaned/dunmar-frontier-052-time-markers.json). **↑ Level up DF052-L01:** Main party reaches level 10. [Level source](metadata.yaml). [R09](review.md#r09).
 - **September 30, 1748 · afternoon** — [S53](../dunmari-frontier-053/cleaned/dunmari-frontier-053-time-markers.json) · Delwath. Awareness of the tanshi; Wellby calls for a reunion.
 - **September 30, 1748 · dawn** — [S57](../dunmari-frontier-057/cleaned/dunmari-frontier-057-time-markers.json) · Kenzo. Kenzo drives the dinosaurs away from Elazar.
 - **September 30, 1748 · dawn** — [S57](../dunmari-frontier-057/cleaned/dunmari-frontier-057-time-markers.json) · Kenzo. **⚔ Combat DF057-C01 · level 10:** Two unbalanced dinosaurs attacking Elazar.
@@ -763,7 +763,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **November 23, 1748 · dusk** — [S71](../dunmari-frontier-071/cleaned/dunmari-frontier-071-time-markers.json). Raising Vindristjarna; The broken controls and the power of belief; Making a phasing stone your own; One last dinner and turmoil on the winds.
 - **November 23, 1748 · dusk** — [S71](../dunmari-frontier-071/cleaned/dunmari-frontier-071-time-markers.json). A dangerous way to contact Hralgar; Hralgar and Delwath hunt dinner; Are the Cleansed and Omnis Pura the same?; Fausto and Grash’s relationship to Apollyon.
 - **November 23, 1748 · dusk** — [S71](../dunmari-frontier-071/cleaned/dunmari-frontier-071-time-markers.json). Dinner: Eudomes and Apollyon’s sheltered island; Hralgar’s view of maps and the Drankorian road.
-- **By November 23, 1748 · dusk** — [S71](../dunmari-frontier-071/cleaned/dunmari-frontier-071-time-markers.json). **↑ Level up DF071-L01:** Party reaches level 11. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **By November 23, 1748 · dusk** — [S71](../dunmari-frontier-071/cleaned/dunmari-frontier-071-time-markers.json). **↑ Level up DF071-L01:** Party reaches level 11. [Level source](metadata.yaml).
 - **November 23, 1748 · dusk** — [S72](../dunmari-frontier-072/cleaned/dunmari-frontier-072-time-markers.json). Hralgar recalls Apollyon and the Omnis Pura; Tales before the separation of the planes; Skimming On the Ordering of Giants; Hralgar explains his phasing stone and hidden instructions.
 - **November 23, 1748 · dusk** — [S72](../dunmari-frontier-072/cleaned/dunmari-frontier-072-time-markers.json). Vindristjarna’s history book and surviving stone shard; Destroying artifacts with elemental fire; The Omnis Pura’s ambition; Asking Hralgar about Agata.
 - **November 23, 1748 · dusk** — [S72](../dunmari-frontier-072/cleaned/dunmari-frontier-072-time-markers.json). Grash’s undying forces and the journey of souls; The small blank handbook and its society; The scepter, cloak and ring; Unsettled plans for historical research.
@@ -846,7 +846,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **December 9 or 10, 1748** — [S79](../dunmari-frontier-079/cleaned/dunmari-frontier-079-time-markers.json). Hallow releases Seeker from the icy creature; Hallow does not free Vargus from the Cleansed.
 - **December 9 or 10, 1748** — [S79](../dunmari-frontier-079/cleaned/dunmari-frontier-079-time-markers.json). **◈ Mirror vision DF079-M01:** The cloak’s complete Mirror of the Past vision.
 - **December 10, 1748** — [S79](../dunmari-frontier-079/cleaned/dunmari-frontier-079-time-markers.json). The other four depart Uzgukhar in the skyship, heading north; Tollen is selected as part of the onward volcano-search framework.
-- **By December 10, 1748** — [S79](../dunmari-frontier-079/cleaned/dunmari-frontier-079-time-markers.json). **↑ Level up DF079-L01:** Party reaches level 12. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **By December 10, 1748** — [S79](../dunmari-frontier-079/cleaned/dunmari-frontier-079-time-markers.json). **↑ Level up DF079-L01:** Party reaches level 12. [Level source](metadata.yaml).
 - **December 10, 1748 – December 16, 1748** — [S80](../dunmari-frontier-080/cleaned/dunmar-frontier-080-time-markers.json). **Journey:** Fly from Uzgukhar across Tyrwingha and the gulf to Tollen.
 - **By December 13, 1748 (date uncertain)** — [S80](../dunmari-frontier-080/cleaned/dunmar-frontier-080-time-markers.json). Acid damages the airship; the residue is cleared; Ethlenn’s protection of Tyrwingha.
 - **December 14, 1748** — [S80](../dunmari-frontier-080/cleaned/dunmar-frontier-080-time-markers.json). Wellby recalls an underwater dragon.
@@ -1125,7 +1125,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **May 18, 1749** — [S106](../dunmari-frontier-106/cleaned/dunmari-frontier-106-time-markers.json). The ladder’s gestures.
 - **May 18, 1749** — [S106](../dunmari-frontier-106/cleaned/dunmari-frontier-106-time-markers.json). Leave Vindristjarna with aquatic Alter Self, rescue Seeker, remain in the water, and dive to the murky seafloor near the storm’s edge.
 - **May 18, 1749** — [S106](../dunmari-frontier-106/cleaned/dunmari-frontier-106-time-markers.json). Milo volunteers to captain the passage; Milo and the crew row through the storm; The Mother and Warlord statues; Milo offers a landing and a safe return.
-- **By May 18, 1749 (award date uncertain)** — [S106](../dunmari-frontier-106/cleaned/dunmari-frontier-106-time-markers.json). **↑ Level up DF106-L01:** Party reaches level 15. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **By May 18, 1749 (award date uncertain)** — [S106](../dunmari-frontier-106/cleaned/dunmari-frontier-106-time-markers.json). **↑ Level up DF106-L01:** Party reaches level 15. [Level source](metadata.yaml).
 - **May 18, 1749 · afternoon** — [S108](../dunmari-frontier-108/cleaned/dunmari-frontier-108-time-markers.json). Mos Numena worship and the Eight Divines; Yezali’s return and the lost gods; Sarqon and the origins of the Binding Stones; Beryl’s divinity.
 - **May 18, 1749 · afternoon** — [S108](../dunmari-frontier-108/cleaned/dunmari-frontier-108-time-markers.json). Bhishma’s mortal origin; Ghesh gambles and describes the dragon’s rule; Promising a circlet for Ghesh’s silence; Walking and racing with Ghesh.
 - **May 18, 1749** — [S108](../dunmari-frontier-108/cleaned/dunmari-frontier-108-time-markers.json). Megren’s tower and the jade from the mainland; Megren describes the route into the dragon’s lair; Megren’s secondhand tale of the acid pool; Kenzo pays Ghesh and parts on good terms.
@@ -1272,7 +1272,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **June 13 or 14, 1749** — [S123](../dunmari-frontier-123/cleaned/dunmari-frontier-123-time-markers.json). Riswynn plans to consult the People of the Rainbow.
 - **June 14, 1749 · morning** — [S123](../dunmari-frontier-123/cleaned/dunmari-frontier-123-time-markers.json). The party crosses the Rainbow Bridge onto Vindristjarna, floating forty feet above the desert and the red-stone house.
 - **June 13 or 14, 1749** — [S123](../dunmari-frontier-123/cleaned/dunmari-frontier-123-time-markers.json). Pava, Amil and Faldrak at the return to the ship.
-- **By June 14, 1749 (award date uncertain)** — [S123](../dunmari-frontier-123/cleaned/dunmari-frontier-123-time-markers.json). **↑ Level up DF123-L01:** Party reaches level 17. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **By June 14, 1749 (award date uncertain)** — [S123](../dunmari-frontier-123/cleaned/dunmari-frontier-123-time-markers.json). **↑ Level up DF123-L01:** Party reaches level 17. [Level source](metadata.yaml).
 - **June 14, 1749** — [S124](../dunmari-frontier-124/cleaned/dunmari-frontier-124-time-markers.json). Riswynn’s purpose and the quieted crown; Sura’s news from Dunmar; Sura asks about Agata’s prison.
 - **June 14, 1749 · dusk** — [S124](../dunmari-frontier-124/cleaned/dunmari-frontier-124-time-markers.json). Avaras watches Kenzo’s mastery.
 - **June 14, 1749** — [S124](../dunmari-frontier-124/cleaned/dunmari-frontier-124-time-markers.json). The crew relaxes at dinner.
@@ -1319,7 +1319,7 @@ Level numbers and missing advancement milestones follow the [combat analysis](..
 - **July 5, 1749** — [S128](../dunmari-frontier-128/cleaned/dunmari-frontier-128-time-markers.json). The rescued giant urges flight; Dhrukmir’s challenge and fall.
 - **July 5, 1749** — [S128](../dunmari-frontier-128/cleaned/dunmari-frontier-128-time-markers.json). **⚔ Combat DF128-C03 · level 17:** Dhrukmir Skybreaker at the pit rim.
 - **July 5, 1749** — [S128](../dunmari-frontier-128/cleaned/dunmari-frontier-128-time-markers.json). The figurine buried in the rubble.
-- **By July 5, 1749 · morning** — [S128](../dunmari-frontier-128/cleaned/dunmari-frontier-128-time-markers.json). **↑ Level up DF128-L01:** Party reaches level 18. [Level source](../../../_analysis/sessions/combat/metadata.yaml).
+- **By July 5, 1749 · morning** — [S128](../dunmari-frontier-128/cleaned/dunmari-frontier-128-time-markers.json). **↑ Level up DF128-L01:** Party reaches level 18. [Level source](metadata.yaml).
 - **July 5, 1749 · midday** — [S129](../dunmari-frontier-129/cleaned/dunmari-frontier-129-time-markers.json). The Magistros receives the victory report and revokes the chalyte monopoly.
 - **July 5, 1749 · afternoon** — [S129](../dunmari-frontier-129/cleaned/dunmari-frontier-129-time-markers.json). Brunnar speaks for the freed giants.
 - **July 5 or 6, 1749** — [S129](../dunmari-frontier-129/cleaned/dunmari-frontier-129-time-markers.json). Kenzo asks the Magistros for assurances.

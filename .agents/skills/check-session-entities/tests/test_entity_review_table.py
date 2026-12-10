@@ -109,10 +109,10 @@ class EntityTableTests(unittest.TestCase):
 
     def test_session_header_links_use_existing_registered_paths_only(self):
         vault = self.f.f.fixture.vault
-        scripts = vault / '_sessions'
-        scripts.mkdir(exist_ok=True)
-        (scripts / 'campaign-registry.json').write_text(json.dumps({'demo': 'Index.md'}), encoding='utf8')
-        (scripts.parent / 'Index.md').write_text('---\nname: Demo Campaign\ncampaignDirectory: Campaigns/Demo\nnotePattern: Session {session_padded}.md\nsessionBundleDirectory: _sessions/dunmar-frontier\n---\n', encoding='utf8')
+        config = vault / '_tools/Config'
+        config.mkdir(parents=True, exist_ok=True)
+        (config / 'campaign-registry.json').write_text(json.dumps({'demo': 'Index.md'}), encoding='utf8')
+        (vault / 'Index.md').write_text('---\nname: Demo Campaign\ncampaignDirectory: Campaigns/Demo\nnotePattern: Session {session_padded}.md\nsessionBundleDirectory: _sessions/dunmar-frontier\n---\n', encoding='utf8')
         data = yaml.safe_load(self.f.f.fixture.yaml.read_bytes())
         data.update(campaign='demo', sessionNumber=1, realWorldDate='2026-05-14')
         self.f.f.fixture.yaml.write_text(yaml.safe_dump(data), encoding='utf8')

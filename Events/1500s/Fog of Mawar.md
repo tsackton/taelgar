@@ -39,7 +39,7 @@ Temporal coverage: broadly modern retrospective account of the protective fog fr
 
 ### Open findings
 
-- [ ] **Warning — classification.event_type_missing:** This event has no `typeOf`, although [[Note Categorization#Event]] requires an event classification. The visible text describes a sustained protective enchantment, not a war or plague. Candidate: `typeOf: enchantment`; confirm this classification or supply the intended event type.
+- [ ] **Warning — classification.event_type_missing:** This event has no `typeOf`, although [[_vault/Note Categorization#Event]] requires an event classification. The visible text describes a sustained protective enchantment, not a war or plague. Candidate: `typeOf: enchantment`; confirm this classification or supply the intended event type.
 
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm the full-title proposal `FOG of mah-WAHR` in `Metadata:names:v1`. The Mawar component uses the documented `mah-WAHR` in [[Mawar Confederacy]]; “Fog of” is ordinary English. The complete event-title pronunciation is not independently recorded. If accepted, copy it to frontmatter and mark the entry `documented`; otherwise supply the intended reading.
 %%^End%%

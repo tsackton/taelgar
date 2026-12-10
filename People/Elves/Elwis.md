@@ -55,7 +55,7 @@ Temporal coverage: a broadly modern identity as an elven painter; the dated pass
 
 - [ ] **Warning — temporal.date_block_scope:** The existing Date:1744 block includes “She has recently come to [[Tollen]]”, while whereabouts dates her Tollen stay from 1748-08-29 and [[Session 84 (DuFr)]] places this portrait in January 1749. Keep the wandering sentence under Date:1744; put only the Tollen sentence in a separate Date:1748-08-29 block. Copy-ready Tollen sentence: “She has recently come to [[Tollen]], fascinated by the magical inks of the Dyer's Guild and seeking to use them in painting.” This requires human approval because it changes date-filtered visibility.
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated meeting line still uses Campaign:DuFr. Replace only the marker value DuFr with the canonical code dufr from [[Campaign Registry]]; preserve the meeting text and date.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated meeting line still uses Campaign:DuFr. Replace only the marker value DuFr with the canonical code dufr from [[_vault/Campaign Registry]]; preserve the meeting text and date.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Orenlas - DM Notes]]

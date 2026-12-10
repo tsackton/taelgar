@@ -57,7 +57,7 @@ Temporal coverage: a broadly modern retrospective account of the society and its
 
 ### Open findings
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The historical-members query is wrapped in `%%^Campaign:None%%`; [[Campaign Registry]] defines the shared nonpublic sentinel as lowercase `none`. Proposed opening marker: `%%^Campaign:none%%`, retaining the query and closing marker exactly. Review the export behavior before applying this visibility-sensitive syntax change.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The historical-members query is wrapped in `%%^Campaign:None%%`; [[_vault/Campaign Registry]] defines the shared nonpublic sentinel as lowercase `none`. Proposed opening marker: `%%^Campaign:none%%`, retaining the query and closing marker exactly. Review the export behavior before applying this visibility-sensitive syntax change.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Northern Plains (Sessions 6-16)/Stormcaller Tower/Session 15]]

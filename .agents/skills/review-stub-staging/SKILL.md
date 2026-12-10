@@ -11,7 +11,7 @@ Work one page at a time with the user. Produce a concise, correct reference page
 
 Follow the vault's `AGENTS.md`, source hierarchy, Git procedure, and preservation rules. This workflow carries the user's explicitly adopted exceptions for completed pages: remove `status/stub`, apply the selected review disposition, and move a page out of Staging. Do not apply those exceptions before approval or outside the selected page.
 
-Read `../../../_MoC/Note Categorization.md` and `../../../_MoC/Metadata Specification.md` before changing metadata. For name work, read `../../../_MoC/Name Metadata.md`, the names-and-pronunciation section of `../../../_MoC/Taelgar Note Linter.md`, and relevant guidance in `../../../Background/Languages.md`. Use `../lint-taelgar-note/SKILL.md` only for the applicable name rules or a separately authorized full lint. Consult live authorities, not historical lint guidance or Codex memories.
+Read `../../../_vault/Note Categorization.md` and `../../../_vault/Metadata Specification.md` before changing metadata. For name work, read `../../../_vault/Name Metadata.md`, the names-and-pronunciation section of `../../../_vault/Taelgar Note Linter.md`, and relevant guidance in `../../../Background/Languages.md`. Use `../lint-taelgar-note/SKILL.md` only for the applicable name rules or a separately authorized full lint. Consult live authorities, not historical lint guidance or Codex memories.
 
 This workflow does not itself run a full lint, write lint completion state, or require lint's batch agents. The name review below is a bounded application of its name-resolution rules, including for Staging evidence; it is not a full lint of a Worldbuilding page.
 
