@@ -24,8 +24,8 @@ Ragath Dor, often called High Door or the Highdoor Pass in the Common tongue, is
 
 %%^Metadata:names:v1%%
 - {name: Ragath Dor, language: Dwarvish, pronunciation: RAH-gath dor, status: documented}
-- {name: High Door, role: Common name, language: Common, status: documented}
-- {name: Highdoor Pass, role: Common name, language: Common, status: documented}
+- {name: High Door, role: literal translation, language: Common, status: documented, derivedFrom: Ragath Dor}
+- {name: Highdoor Pass, role: conventional Common name, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

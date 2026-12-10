@@ -36,7 +36,7 @@ exact borders very loose
 %% collate many notes from other sources including secrets; one main feature is that the plaguelands are ashy and dry %%
 
 %%^Metadata:names:v1%%
-- {name: Plaguelands, language: unknown}
+- {name: Plaguelands, language: Common}
 %%^End%%
 
 %%^povNotes:v1%%

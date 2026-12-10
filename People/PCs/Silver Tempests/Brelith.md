@@ -42,7 +42,7 @@ Spurred by this encounter to seek greater glories, the old priest told Brelith t
 - (DR:: 1746-12-14): Brelith parts ways with [[Cato Stormtouched]] and turns towards [[Chardon]] to join the [[Great Library]]
 
 %%^Metadata:names:v1%%
-- {name: Brelith Shockstone, language: Dwarvish, pronunciation: BREH-lith SHOK-stohn, status: documented}
+- {name: Brelith Shockstone, language: Dwarvish, pronunciation: "BREH-lith", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

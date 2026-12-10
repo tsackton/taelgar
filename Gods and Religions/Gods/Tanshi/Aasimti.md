@@ -19,7 +19,7 @@ POV: modern
 The spirit of forest leaves and dappled shadows. This tanshi has a long association with the [[Elderwood]] in particular, where they are strongest and most prominent.
 
 %%^Metadata:names:v1%%
-- {name: "Aasimti", language: "unknown", pronunciation: "ah-SEEM-tee", status: "documented"}
+- {name: "Aasimti", language: "Deno'qai", pronunciation: "ah-SEEM-tee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

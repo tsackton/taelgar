@@ -31,7 +31,7 @@ Empirical cosmologists have long been concerned with the observation that the Ab
 While minor summoning rituals may not produce such lasting scars, the demons of the Abyss are never content to remain sealed away, always striving to find new cracks through which to seep, feeding upon the worst impulses of mortals and waiting for the moment when they may drown the world in their endless hunger. As [[Yendalo]] is said to have preached: *Though the Abyss lies beyond the Veil, every whispered temptation, every act of unchecked cruelty, every moment of primal greed is another crack in the barrier that holds it at bay*.
 
 %%^Metadata:names:v1%%
-- {name: Abyss, language: unknown}
+- {name: Abyss, language: Common}
 %%^End%%
 
 %%^povNotes:v1%%

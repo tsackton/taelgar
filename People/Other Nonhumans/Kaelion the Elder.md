@@ -20,6 +20,7 @@ Kaelion the Elder is a centaur artist, known for a painting imagining [[Pandemon
 
 %%^Metadata:names:v1%%
 - {name: "Kaelion the Elder",language: "unknown",pronunciation: "KYE-lee-on thuh EL-der",notes: "Proposed using the qualified classical Greek influence on Centaur names in [[Languages]]: hard k, ae read as a Latinized ai diphthong, and separate lee-on syllables with initial stress; the English epithet is read normally. The language and exact vowels and stress of the name are unconfirmed.",status: "proposed"}
+- {name: the Elder, role: name component, language: Common}
 %%^End%%
 
 %%^povNotes:v1%%

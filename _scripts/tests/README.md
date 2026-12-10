@@ -10,8 +10,8 @@ The linter suites share `lint_fixture_vault.rb`, which copies the small
 test-owned governance declarations and generates their catalog in each temporary
 vault. These declarations are not synchronized with the working `_MoC` notes.
 The six-note trial JSON is also an independent fixture, not a live note lookup.
-Name Explorer's `test-vault.js` creates its own miniature vault, decision store,
-and partial evidence index, including rename, rewrite, and deletion cases.
+Name Explorer tests live with the Taelgarverse plugin in the taelgarverse-core
+repository.
 
 Run all vault regression tests without copying any working notes, templates,
 registries, generated indexes, or skill prose:

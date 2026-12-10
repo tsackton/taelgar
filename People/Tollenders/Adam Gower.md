@@ -6,6 +6,7 @@ species: human
 ancestry: Tollender
 gender: male
 name: Adam Gower
+pronunciation: "GOW-er"
 whereabouts: Tollen
 knownTo: [dufr]
 dm_owner: tim
@@ -13,6 +14,7 @@ dm_notes: color
 POV: 1749
 ---
 # Adam Gower
+*(GOW-er)*
 > [!taelgar-header]
 > (human, Tollender, he/him, lives in Tollen)
 
@@ -23,7 +25,7 @@ POV: 1749
 Factor, treasurer, and agent for the [[Dunmar Fellowship]] in Tollen.
 
 %%^Metadata:names:v1%%
-- {name: "Adam Gower",language: "unknown"}
+- {name: "Adam Gower", language: "Tollish", pronunciation: GOW-er, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

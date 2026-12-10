@@ -16,7 +16,6 @@ ROOT = Path(__file__).resolve().parents[2]
 CODE_ROOTS = (
     "_scripts",
     ".agents/skills",
-    ".obsidian/plugins/taelgar-name-explorer",
 )
 SOURCE_SUFFIXES = {".py", ".rb", ".js", ".mjs", ".swift", ".html"}
 SCHEMA_FILES = {

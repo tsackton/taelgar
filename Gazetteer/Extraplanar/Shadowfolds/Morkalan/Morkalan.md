@@ -9,6 +9,7 @@ ancestry: Shadowfolds
 created: 1575
 destroyed: 1748-08-26
 name: Morkalan
+pronunciation: "MOR-kah-lahn"
 whereabouts:
   - {type: home, location: Hagrim, wOrigin: "<ancestry:UA> <subtypeof:UA> <typeof:UA>, brought into being in <startDate> by <origin:Px>"}
   - {type: home, location: Shadowfolds}
@@ -17,6 +18,7 @@ dm_notes: none
 POV: modern
 ---
 # Morkalan
+*(MOR-kah-lahn)*
 > [!taelgar-header]
 > (domain)
 
@@ -142,8 +144,8 @@ A wraith, two phantom warriors with spears and bows instead of longsword, and tw
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Morkalan", language: "unknown", pronunciation: "MOR-kah-lahn", notes: "Cautious spelling-based proposal, also used as the unaccepted domain-name component in [[Hagrim]]: initial stress, a hard k, and ah vowels. No source language or adopted pronunciation is established.", status: "proposed"}
-- {name: "Land of the Dishonored Dead", role: "alias", language: "unknown", notes: "Alternative name recorded in this article.", status: "documented"}
+- {name: "Morkalan", language: "Dwarvish", pronunciation: "MOR-kah-lahn", status: "documented"}
+- {name: "Land of the Dishonored Dead", role: "alias", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -168,7 +170,6 @@ Temporal coverage: a modern retrospective account of a destroyed domain, with th
 
 - [ ] **Warning — correctness.cross_note_conflict:** `created: 1575` agrees with the DR 1575-09-19 creation account in [[Chalice of the Runepriest#History of the Chalice]] and [[Dworic]]'s captivity chronology, but [[Hagrim]] starts his Morkalan home in DR 1571. Reconcile that direct relationship before treating the dates as one accepted chronology. If the 1575 account governs, the candidate for Hagrim's final home entry is `{type: home, start: 1575-09-19, location: Morkalan}`; otherwise identify the source supporting a different creation date here. This lint preserves both notes' existing dates.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `MOR-kah-lahn`, matching the existing unaccepted domain-name component in [[Hagrim]]. This is a cautious spelling-based reading: initial stress, a hard k, and ah vowels, with no established name language or adopted phonology. Accept it by copying `pronunciation: MOR-kah-lahn` to frontmatter and marking the primary entry `documented`, or supply the intended pronunciation.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared `Campaign:none` section's “Muddy River” overview contains a developed geographic detail absent from the public account. Consider adopting: “The [[Muddy River]] ran for about twenty-five miles across Morkalan. Its water was flat and bitter-tasting, but safe to drink.” This supplies a concrete scale and practical feature; it is a human adoption candidate from shared DM prose, not an independently established new public claim. Keep the encounter lists and the remaining character and mechanical guidance in the nonpublic block, and retain only distinct DM guidance if this overview is adopted.
 

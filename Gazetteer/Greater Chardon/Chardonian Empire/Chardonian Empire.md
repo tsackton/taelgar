@@ -102,7 +102,7 @@ In the most commonly told imperial chronology:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Chardonian Empire", role: "primary", language: "Chardonian", pronunciation: "char-DOH-nee-an empire", notes: "Full displayed form combines the accepted frontmatter pronunciation with the ordinary English word empire.", status: "documented"}
+- {name: "Chardonian Empire", role: "primary", language: "Chardonian", pronunciation: "char-DOH-nee-an", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

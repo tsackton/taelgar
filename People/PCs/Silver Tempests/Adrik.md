@@ -43,7 +43,7 @@ Adrik, convinced this was the act of [[Morgana Stoneclaw]], seeking revenge for 
 - (DR:: 1746-11-17): Adrik leaves home to seek his fortune and revenge
 
 %%^Metadata:names:v1%%
-- {name: Adrik Boulderbeard, language: Dwarven, pronunciation: "AH-drik BOHL-der-beerd", status: documented}
+- {name: Adrik Boulderbeard, language: Dwarven, pronunciation: "AH-drik", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

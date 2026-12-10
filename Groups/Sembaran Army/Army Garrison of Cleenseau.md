@@ -6,6 +6,7 @@ tags: [group, testcase, status/gameupdate/clee, status/check/lint]
 typeOf: garrison
 partOf: Dunfry Regiment
 name: Army Garrison of Cleenseau
+pronunciation: "AR-mee GAR-ih-sun of Klen-sew"
 whereabouts:
   - {type: home, location: Cleenseau}
   - {type: away, end: 1720-01-10, location: Dunfry}

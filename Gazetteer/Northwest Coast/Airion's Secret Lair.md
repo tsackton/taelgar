@@ -6,11 +6,13 @@ tags: [place]
 typeOf: building
 typeOfAlias: hidden lair
 name: "Airion's Secret Lair"
+pronunciation: "AIR-ee-on"
 whereabouts: Mount Graybane
 knownTo: [grli]
 POV: 1752
 ---
 # Airion's Secret Lair
+*(AIR-ee-on)*
 > [!taelgar-header]
 > (hidden lair, in Mount Graybane)
 

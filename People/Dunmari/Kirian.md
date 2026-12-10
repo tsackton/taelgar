@@ -40,7 +40,7 @@ Now runs an inn, [[Kirian's]], near the Trader's Market in [[Tokra]].
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Kirian", language: "Dunmari", pronunciation: "kee-ree-AHN", status: "documented", notes: "Pronunciation follows the Persian option of the Dunmari analogue in [[Languages]]: hard k, separate ee vowels, an open ah final vowel, and final stress."}
+- {name: "Kirian", language: "Dunmari", pronunciation: "kee-ree-AHN", status: "documented", notes: "hard k, separate ee vowels, an open ah final vowel, and final stress."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -62,7 +62,6 @@ Temporal coverage: a DR 1740s portrait of Kirian as a retired soldier running hi
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or correct the proposed pronunciation `kee-ree-AHN`, then record the accepted primary form in frontmatter and mark the name entry documented. The Dunmari guidance in [[Languages]] permits Hindi or other Indo-Iranian (Persian) models; this proposal favors a Persian reading with hard k, separate ee vowels, an open ah final vowel and final stress. A Hindi-influenced reading could reduce the final vowel or move the prominence, so this is a proposal rather than recorded in-world phonology. The language of this particular name remains unknown.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The ordinary comment labeled “story,” beginning “[[Kirian]], the innkeeper,” repeats the soldier, injury, return and inn history already visible and duplicates the linked [[Kirian's Story]] verbatim. Remove that duplicate comment and keep the existing source link. Its distinct reminiscence and approximate inn-opening date remain available in that source.
 
 ### DM evidence

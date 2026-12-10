@@ -29,7 +29,7 @@ His mystery cult, the [[Aagir Mystai]], have no permanent base but function as t
 %% holy symbol I think is a spear of some kind, need to look in notes %%
 
 %%^Metadata:names:v1%%
-- {name: Aagir, language: unknown, pronunciation: AA-gir, status: documented}
+- {name: Aagir, language: Dunmari, pronunciation: AA-gir, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

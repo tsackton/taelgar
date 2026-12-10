@@ -7,7 +7,7 @@ ancestry: Sembaran
 born: 1675
 gender: male
 name: Ames Benthey
-pronunciation: AYMS BEN-thee,
+pronunciation: "AYMS BEN-thee"
 affiliations:
   - {org: "Lord's Guard of Cleenseau", title: Captain, type: leader}
   - {org: Essfords, title: Guard Captain}
@@ -22,7 +22,7 @@ dm_notes: color
 POV: 1720
 ---
 # Ames Benthey
-*(AYMS BEN-thee,)*
+*(AYMS BEN-thee)*
 > [!taelgar-header]
 > (human, Sembaran, he/him, b. 1675, lives in Cleenseau)
 

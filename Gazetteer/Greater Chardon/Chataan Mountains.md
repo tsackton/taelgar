@@ -26,6 +26,7 @@ To the northeast, the Chataans merge with the rugged hills of the [[Myraeni Gap]
 
 %%^Metadata:names:v1%%
 - {name: Chataan Mountains, role: primary, language: Dunmari, pronunciation: cha-TAWN, status: documented}
+- {name: Chataan, role: name component, language: Dunmari}
 %%^End%%
 
 %%^povNotes:v1%%

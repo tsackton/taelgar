@@ -28,7 +28,7 @@ At the valley’s heart sit three old stone wells in a tight triangle; between t
 Three Wells gets its name, and significance, from the [[Three Kin's War]], when lizardfolk, human, and stoneborn fought together against hobgoblin invaders and worse. The three wells honor each of the three kin who fought in the war.
 
 %%^Metadata:names:v1%%
-- {name: "Three Wells", language: "unknown"}
+- {name: "Three Wells", language: "Common"}
 %%^End%%
 
 %%^povNotes:v1%%

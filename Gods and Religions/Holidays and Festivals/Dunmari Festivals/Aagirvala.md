@@ -6,6 +6,7 @@ typeOf: holiday
 calendarEvents:
   - { lunar: { phase: full, from: autumn-equinox, start: { sunset: 1 } } }
 name: Aagirvala
+pronunciation: "AA-gir-vah-lah"
 dm_owner: tim
 dm_notes: color
 POV: modern
@@ -19,8 +20,8 @@ A day to mark victory in battle, but also remember and acknowledge the viciousne
 Aagirvala is typically celebrated with feats of strength and endurance, tournaments, and demonstrations of skill at weapon smithing and metalwork.
 
 %%^Metadata:names:v1%%
-- {name: Aagirvala, language: unknown, pronunciation: AA-gir-vah-lah, notes: 'Proposal preserves Aagir’s recorded AA-gir in [[Aagir]] and uses the Dunmari Hindi or Persian analogue in [[Languages]] for the suffix: hard g, short i, v, and open ah vowels; compound stress is unconfirmed.', status: proposed}
-- {name: Festival of Aagir’s Spear, role: alternate title, language: Common, notes: 'Recorded in [[Dunmari Festivals]] and [[Aagir]].', status: documented}
+- {name: Aagirvala, language: "Dunmari", pronunciation: AA-gir-vah-lah, notes: "hard g, short i, v, and open ah vowels", status: "documented"}
+- {name: Festival of Aagir’s Spear, role: alternate title, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -39,6 +40,5 @@ Temporal coverage: broadly modern account of the recurring feast day.
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name block proposes `AA-gir-vah-lah`. This preserves the recorded `AA-gir` of [[Aagir]] and uses the Dunmari Hindi or Persian analogue in [[Languages]] for hard g, short i, v, and open ah vowels in the suffix. Compound stress and the exact name language are unconfirmed. Accept or revise the complete pronunciation; if accepted, copy `pronunciation: AA-gir-vah-lah` to frontmatter and set the entry to `status: documented`.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The preserved `dm_notes: color` may refer to remembered information or another off-vault source. Confirm it or make a human-directed correction; no automatic change was made.
 %%^End%%

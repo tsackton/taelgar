@@ -22,7 +22,7 @@ The Valley of the Hidden Forest, called *Naun Tarvanos* in Elvish, was a pre-Gre
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Valley of the Hidden Forest, language: unknown, status: documented}
+- {name: Valley of the Hidden Forest, language: Common, status: documented, role: translated, derivedFrom: Naun Tarvanos}
 - {name: Naun Tarvanos, role: elven name, language: Elvish, meaning: Valley of the Hidden Forest, pronunciation: nown TAR-vah-noss, status: proposed, notes: "The article and Session 113 (DuFr) establish the Elvish form and translation. Pronunciation is proposed from the Tolkien Elvish analogue in Languages: au as ow in cow, pure a vowels, retained r and v, and antepenultimate stress in Tarvanos because the penultimate va is short and open. Exact in-world phonology is not established."}
 %%^End%%
 

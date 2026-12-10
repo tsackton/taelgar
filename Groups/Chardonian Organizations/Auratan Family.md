@@ -29,7 +29,7 @@ The other branches of the family grew rich as the most prominent and powerful of
 %%SECRET[v2:7f3e1b7a25df434142b1e0ce375d3c6c]%%
 
 %%^Metadata:names:v1%%
-- {name: Auratan Family, role: primary, language: Chardonian, pronunciation: "aw-rah-TAHN family", notes: "The complete form combines the accepted frontmatter pronunciation of Auratan with the ordinary English word family; the dynastic name is also documented in [[Chalyte Rumors from Tiberius]] and [[Mitus Verina Auratan]].", status: documented}
+- {name: Auratan Family, role: primary, language: Chardonian, pronunciation: "aw-rah-TAHN", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
