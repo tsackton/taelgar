@@ -6,7 +6,8 @@ tags: [meta, status/check/ai]
 - **Europe** · [[#Andraste|Andraste]] · [[#Aphrodite|Aphrodite]] · [[#Nerthus|Nerthus]] · [[#Ogmios|Ogmios]] · [[#Tages|Tages]] · [[#Thor|Thor]] · [[#Zalmoxis|Zalmoxis]]
 - **Africa** · [[#Hathor|Hathor]] · [[#ǀKaggen|ǀKaggen]] · [[#Khnum|Khnum]] · [[#Khonsu|Khonsu]] · [[#Leza|Leza]] · [[#Nyame|Nyame]] · [[#Ọbàtálá|Ọbàtálá]] · [[#Ọya|Ọya]] · [[#Unkulunkulu|Unkulunkulu]]
 - **Middle East** · [[#Anahita|Anahita]] · [[#Anat|Anat]] · [[#Atargatis|Atargatis]] · [[#Baal|Baal]] · [[#Enki|Enki]] · [[#Ereshkigal|Ereshkigal]] · [[#Inanna|Inanna]] · [[#Nanshe|Nanshe]] · [[#Ninurta|Ninurta]] · [[#Shamash|Shamash]] · [[#Telipinu|Telipinu]] · [[#Teshub|Teshub]] · [[#Tishtrya|Tishtrya]]
-- **East and South Asia** · [[#Ame-no-Uzume|Ame-no-Uzume]] · [[#Gangā|Gangā]] · [[#Guanyin|Guanyin]] · [[#Nüwa|Nüwa]] · [[#Ōkuninushi|Ōkuninushi]] · [[#Yama|Yama]]
+- **East and South Asia** · [[#Ame-no-Uzume|Ame-no-Uzume]] · [[#Durgā|Durgā]] · [[#Ganesha|Ganesha]] · [[#Gangā|Gangā]] · [[#Guanyin|Guanyin]] · [[#Indra|Indra]] · [[#Krishna|Krishna]] · [[#Lakshmi|Lakshmi]] · [[#Nüwa|Nüwa]] · [[#Ōkuninushi|Ōkuninushi]] · [[#Yama|Yama]]
+- **Oceania** · [[#Baiame|Baiame]] · [[#Bunjil|Bunjil]] · [[#Degei|Degei]] · [[#Mahuika|Mahuika]] · [[#Make-make|Make-make]] · [[#Māui|Māui]] · [[#Poliʻahu|Poliʻahu]] · [[#Qat|Qat]] · [[#Tagaloa|Tagaloa]] · [[#Tāne|Tāne]]
 - **The Americas** · [[#Chalchiuhtlicue|Chalchiuhtlicue]] · [[#Cuniraya Viracocha|Cuniraya Viracocha]] · [[#Napi|Napi]] · [[#Pariacaca|Pariacaca]] · [[#Sedna|Sedna]] · [[#Selu|Selu]] · [[#Sky Woman|Sky Woman]] · [[#Tohil|Tohil]] · [[#Xmucane|Xmucane]] · [[#Xolotl|Xolotl]]
 
 ## Thor
@@ -1045,3 +1046,348 @@ Gilgamesh wants to cut cedars in the mountains. Enkidu tells him that anything c
 - Hear a hymn call him both a playful young animal and a judge who decides cases for every country. [Oxford ETCSL, *A Hymn to Utu*](https://etcsl.orinst.ox.ac.uk/section4/tr4322.htm)
 - Look at Hammurabi raising a hand to the enthroned god above the inscribed laws. [Louvre, Hammurabi stele, Sb 8](https://collections.louvre.fr/en/recherche?q=Code%20de%20Hammurabi)
 - Compare a later image from Sippar, where a large sun disc stands on an altar in front of the god. [British Museum, Tablet of Shamash](https://www.britishmuseum.org/collection/object/W_1881-0428-1034)
+
+## Durgā
+
+*Hindu goddess who rides a lion and takes on the buffalo demon.*
+
+**When and where.** The Sanskrit *Devī Māhātmya*, composed in South Asia around the fifth or sixth century CE, celebrates her victory over Mahiṣa. Her autumn festivals are still major occasions. In Kolkata, families and neighbourhoods welcome her for Durga Puja, where the woman who conquers a demon is also a daughter coming home.
+
+**Personality and powers.** Durgā can receive gifts graciously without owing the giver anything. The gods offer weapons, and she finds a use for each. When a would-be husband makes an offer of his own, she sets the terms. The lion, the composure and the many occupied hands are all worth watching.
+
+### A proposal on the wrong terms
+
+In a telling drawn from the *Vāmana Purāṇa*, light streams from the gods and gathers into a woman. Shiva gives her a trident, Vishnu a discus, and Indra his thunderbolt. She takes them to the Vindhya hills. Two of Mahiṣa’s followers see her there and go home full of news about her beauty. Their king asks for her hand. She tells him he will have to win it in combat. When he comes against her as a buffalo, the decisive moment belongs to a part of her body the gods never armed. She swings down from her lion, lands on his back and fells him with her feet before drawing her sword.
+
+> “with her tender feet so smote him on the head that he fell to the ground senseless”
+
+W. J. Wilkins retelling the *Vāmana Purāṇa* version in *Hindu Mythology, Vedic and Purānic*, chapter VII.
+
+**Read further**
+
+- Compare two versions of the buffalo fight on the same page. Look for the paragraphs beginning “Still another account” and “The account, as found in the Vāmana Purāna.” [Wilkins, chapter on Umā](https://sacred-texts.com/hin/hmvp/hmvp34.htm)
+- See how sculptors catch the instant the buffalo changes form. [Metropolitan Museum of Art, Durga and the buffalo demon](https://www.metmuseum.org/art/collection/search?q=Durga%20buffalo)
+- Follow a Kolkata image from clay and straw to its immersion at the end of the festival. [UNESCO, Durga Puja in Kolkata](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703)
+- Read the goddess’s great Sanskrit praise-poem in Thomas Coburn’s translation, including what the gods ask of her after she wins. [*Encountering the Goddess*](https://search.worldcat.org/search?q=Thomas+Coburn+Encountering+the+Goddess)
+
+## Ganesha
+
+*Elephant-headed Hindu god of beginnings, obstacles and good judgment.*
+
+**When and where.** Ganesha is recognizable in Indian sculpture by the early centuries CE and widespread by the early medieval period. Today he is invoked across South Asia and in Hindu communities worldwide before journeys, performances and new undertakings. Maharashtra’s Ganesh Chaturthi brings his images into homes, streets and public pavilions.
+
+**Personality and powers.** Ganesha understands exactly where an undertaking can get stuck. People ask him to clear obstacles, though he can also put one in someone’s way. The story of his first writing commission gives him the temperament of a very good collaborator who intends to make the author keep up.
+
+### The scribe who refuses to wait
+
+Vyasa has composed the *Mahābhārata* and needs someone who can get it all down. Ganesha will take the dictation on one condition. His pen must never be left idle. Vyasa comes back with a condition of his own. The scribe must understand each passage before he writes it. Ganesha answers with a single *Om* and they begin. Every so often Vyasa ties a verse into such a tight knot of meaning that even Ganesha has to pause to think it through. By the time the god is ready to write again, the poet has more lines waiting. In this telling, a reader struggling over a difficult verse is in excellent company.
+
+> “I will become the writer of thy work, provided my pen do not for a moment cease writing.”
+
+Ganesha to Vyasa in the opening of the *Mahābhārata*, *Ādi Parva*, translated by Kisari Mohan Ganguli. This episode appears in some recensions of the epic.
+
+**Read further**
+
+- Read the negotiation and the narrator’s boast about how few people can unravel the knotted verses. [Ganguli, *Ādi Parva*, section I](https://sacred-texts.com/hin/m01/m01002.htm)
+- Compare Purāṇic stories of how the elephant’s head came to sit on a child’s shoulders. [Wilkins, “Sons of Siva and Pārvati”](https://sacred-texts.com/hin/hmvp/hmvp35.htm)
+- Look for the mouse, the sweets and the broken tusk across different depictions. [Metropolitan Museum of Art, Ganesha](https://www.metmuseum.org/art/collection/search?q=Ganesha)
+- Follow scholars into regional forms of his worship, including the Maharashtrian festival. [Robert L. Brown, ed., *Ganesh: Studies of an Asian God*](https://search.worldcat.org/search?q=Robert+Brown+Ganesh+Studies+of+an+Asian+God)
+
+## Indra
+
+*Vedic thunder-wielder who breaks open the way for water.*
+
+**When and where.** Indra receives more hymns than any other deity in the *Rig Veda*, composed in the northwestern Indian subcontinent in the second millennium BCE. At the Vedic sacrifice he is an eager recipient of soma, the pressed ritual drink. Later Hindu narratives remember him as king of the gods, a position he can be anxious to keep.
+
+**Personality and powers.** Indra likes a strong drink before a big job and a singer who remembers it afterwards. He is loud, generous and capable of sudden uncertainty. One of his most triumphant hymns ends by asking what frightened him so badly after his victory that he fled across ninety-nine rivers.
+
+### The water that had been standing still
+
+The dragon Vṛtra lies along a mountain, keeping the waters penned. The craftsman Tvaṣṭṛ has made a thunderbolt for Indra. Indra drinks soma from three vessels, takes up the bolt and strikes. What the singer seems most eager for us to hear is what comes next. The waters low like cows. They hurry past the body that once held them in, down the opened channels toward the sea. Then the singer turns back to the victor with that disarming question about his flight. The hymn leaves room for a frightened god inside the very deed that made him famous.
+
+> “Like lowing kine in rapid flow descending the waters glided downward to the ocean.”
+
+*Rig Veda* 1.32.2, translated by Ralph T. H. Griffith. *Kine* means cattle.
+
+**Read further**
+
+- Follow the release of the rivers and find the poet’s question in verse 14. [*Rig Veda* 1.32](https://sacred-texts.com/hin/rigveda/rv01032.htm)
+- Hear a singer identify Indra afresh in every stanza, including one addressed to people asking where he is. [*Rig Veda* 2.12](https://sacred-texts.com/hin/rigveda/rv02012.htm)
+- Compare the later storm at Govardhan, where rain becomes the king’s answer to a missed offering. [*Vishnu Purāṇa* 5.11](https://sacred-texts.com/hin/vp/vp128.htm)
+- Read Stephanie Jamison and Joel Brereton’s annotated modern translation of both hymns. [*The Rigveda: The Earliest Religious Poetry of India*](https://search.worldcat.org/search?q=Jamison+Brereton+Rigveda+Earliest+Religious+Poetry)
+
+## Krishna
+
+*Cowherd, beloved and divine teacher in Hindu traditions.*
+
+**When and where.** Worship of Vāsudeva-Krishna is attested in India in the last centuries BCE. The Braj region around Mathura, Vrindavan and Govardhan in northern India is especially associated with his childhood. Pilgrims still walk around Govardhan hill, and devotees across the world celebrate his birth at Janmashtami.
+
+**Personality and powers.** The boy who dreams up a village prank and the deity who can shelter the whole village are the same person. Krishna enjoys changing the terms of a celebration. When the neighbours have reason to regret following his advice, he takes their trouble personally, down to the last frightened calf.
+
+### Enough room under the hill
+
+Krishna persuades the cowherds to honour the cattle and mountain that feed them. Indra, whose offering they have skipped, sends a storm. Sky and ground disappear into one sheet of rain. Cows turn their flanks to shield their calves. Krishna sees what he has brought on his neighbours and lifts Govardhan hill with one hand. Bring in the herds, the wagons and everything you own, he tells them. For seven days the villagers stand under the mountain looking at the boy who is holding it. When Indra finally calls the clouds off, Krishna sets the hill back where he found it.
+
+> “enter without delay, and fear not that the mountain will fall.”
+
+Krishna in the *Vishnu Purāṇa* 5.11, translated by H. H. Wilson.
+
+**Read further**
+
+- Read Krishna’s argument to the herdsmen before the rain comes, including his appearance at the feast. [*Vishnu Purāṇa* 5.10](https://sacred-texts.com/hin/vp/vp127.htm)
+- Follow the storm from the calves’ first distress to the villagers’ departure from shelter. [*Vishnu Purāṇa* 5.11](https://sacred-texts.com/hin/vp/vp128.htm)
+- Read the next exchange, where Indra has to approach Krishna in person. [*Vishnu Purāṇa* 5.12](https://sacred-texts.com/hin/vp/vp129.htm)
+- See how painters fit a whole community beneath the outline of a hill. [Metropolitan Museum of Art, Krishna lifting Govardhan](https://www.metmuseum.org/art/collection/search?q=Krishna%20Govardhan)
+
+## Lakshmi
+
+*Hindu goddess of good fortune, flourishing and royal splendour, also called Śrī.*
+
+**When and where.** Śrī appears in early Sanskrit religious literature, and images of a lotus-seated woman bathed by elephants appear in South Asia more than two thousand years ago. Lakshmi is honoured today in homes and temples. For many families the lamps and preparations of Diwali welcome her in.
+
+**Personality and powers.** Prosperity has a will of her own. You can lay out a beautiful welcome, but Lakshmi chooses where she will sit and whom she will look upon. In one story, getting all the wealth of heaven back comes down to recovering her good opinion.
+
+### What rises from the milk
+
+Indra insults a sage’s gift, and the three worlds lose their good fortune. Gods and their rivals agree to churn the ocean of milk. They use a mountain for a churning stick and a serpent for its rope. Wonders come up one after another, including a fragrant tree and the moon. Then Śrī rises, seated on a lotus with a water lily in her hand. The rivers bring water. Elephants pour it over her from golden vessels. The ocean offers flowers that will never fade. Once everyone has had their turn, she makes her own move. She settles against Vishnu’s chest and turns her gaze on the gods. That look is what their rivals fail to win.
+
+> “the sea of milk in person presented her with a wreath of never-fading flowers”
+
+*Vishnu Purāṇa* 1.9, translated by H. H. Wilson.
+
+**Read further**
+
+- Read the incident with Indra’s elephant at the beginning, then see how differently the gifts are received at the end. [*Vishnu Purāṇa* 1.9](https://sacred-texts.com/hin/vp/vp044.htm)
+- Follow the many ways the goddess accompanies Vishnu when he comes into the world. [Wilkins, “Vishnu and Lakshmi”](https://sacred-texts.com/hin/hmvp/hmvp18.htm)
+- Look for the paired elephants pouring water in images of Gaja Lakshmi. [Metropolitan Museum of Art, Gaja Lakshmi](https://www.metmuseum.org/art/collection/search?q=Gaja%20Lakshmi)
+- Explore why household well-being, grain and royal authority all belong to Śrī. [David Kinsley, *Hindu Goddesses*, chapter on Śrī-Lakṣmī](https://search.worldcat.org/search?q=David+Kinsley+Hindu+Goddesses)
+
+## Baiame
+
+*Creator ancestor whose tracks follow the waters of the Narran.*
+
+**When and where.** Baiame, also written Baayami or Byamee, is known to several Aboriginal nations of southeastern Australia. This story belongs to the Narran River country of northwestern New South Wales. K. Langloh Parker published the Noongahburrah telling in 1896. Narran Lake, or Dharriwaa, remains a place of deep significance to Yuwaalaraay people.
+
+**Personality and powers.** In this story Baiame notices the smallest departure from ordinary behaviour. A bee stops where it should keep going. A waterhole that has always held water is dry. He reads both signs as someone who knows this particular country intimately and has people he urgently needs to find.
+
+### The bee that would go no farther
+
+Baiame is following a bee home for honey when it settles on some flowers and refuses to move. He goes to the spring where he was to meet his wives. Their food is there. The water is gone. Two kurreahs, great water creatures, have swallowed the women and carried the water off with them. Baiame knows the bends of the Narran well enough to cut across country and overtake them. Their struggles gouge the hollow that will fill as Narran Lake. He brings his wives out alive, barely, and lays them on red ants’ nests. He watches until a muscle twitches. By the end he can already picture swans and pelicans on the new water.
+
+> “there is life, they feel the sting of the ants.”
+
+Baiame in “The Origin of the Narran Lake,” a Noongahburrah story recorded by K. Langloh Parker in *Australian Legendary Tales*.
+
+**Read further**
+
+- Read the pursuit with all its place names and the promise about the waterbirds at the end. [Parker, “The Origin of the Narran Lake”](https://www.gutenberg.org/files/3833/3833-h/3833-h.htm#chap04)
+- Explore the wetlands themselves and their significance for Aboriginal custodians. [NSW National Parks, Narran Lake Nature Reserve](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/narran-lake-nature-reserve)
+- Look up the Yuwaalaraay language and its geographic context. [AIATSIS AUSTLANG, Yuwaalaraay](https://collection.aiatsis.gov.au/austlang/language/d27)
+- Read how Parker describes learning about Byamee in the Narran district in her later book, especially chapter II. [Parker, *The Euahlayi Tribe*](https://www.gutenberg.org/ebooks/3819)
+
+## Bunjil
+
+*Kulin ancestral creator associated with the wedge-tailed eagle.*
+
+**When and where.** Bunjil belongs to the traditions of Kulin peoples in what is now Victoria, including Wurundjeri Woi-wurrung and Bunurong people around Naarm/Melbourne and Port Phillip Bay. He is remembered today as a creator and lawgiver. Nineteenth-century writers recorded several accounts, with different spellings of his name and different details of creation.
+
+**Personality and powers.** The maker in this telling works from the feet upwards. He can give life with his breath, but before he does that he wants a good look at what he has made. His delight breaks into the middle of the work. He dances round the clay while it is still clay.
+
+### Two figures on the ground
+
+Bunjil takes two lumps of clay and begins shaping people. Feet first, then the rest of the body, until two full-sized figures lie before him. As their proportions come right he circles them in a dance. Finally he leans close and breathes hard over them. The figures begin to move. They stand as grown men, already distinguishable from one another. One has straight hair and the other curls. In this recorded version the maker’s pleasure and that last small difference get as much attention as the moment when earth becomes flesh.
+
+> “he danced round them, well satisfied with his work”
+
+John Fraser’s 1890s account of Bunjil, spelled Punjil, in his introduction to “The Samoan Story of Creation.” The Australian story appears in the introduction’s first section.
+
+**Read further**
+
+- Read the clay episode in section 1 of Fraser’s introduction. It appeared alongside a Samoan text as the editor’s Australian comparison. [Fraser, “The Samoan Story of Creation”](https://sacred-texts.com/pac/jpolys/ssc.htm)
+- Explore the *First Peoples* exhibition, co-curated by Victorian Aboriginal people, including its Bunjil creation experience. [Bunjilaka Aboriginal Cultural Centre, *First Peoples*](https://museumsvictoria.com.au/bunjilaka/whats-on/first-peoples/)
+- Read the account of creation and Country presented by Wurundjeri Woi-wurrung Traditional Owners. [Wurundjeri Woi-wurrung Cultural Heritage Aboriginal Corporation](https://www.wurundjeri.com.au/our-story/)
+- Follow nineteenth-century Victorian accounts of Bunjil, including material recorded by William Thomas, in their historical setting. [Robert Brough Smyth, *The Aborigines of Victoria*](https://search.worldcat.org/search?q=Robert+Brough+Smyth+Aborigines+of+Victoria)
+
+## Tāne
+
+*Māori atua of the forest, birds and the space between earth and sky.*
+
+**When and where.** In Māori traditions of Aotearoa New Zealand, forests are *Te Waonui a Tāne*, the great forest of Tāne. Karakia associated with taking a tree for a waka acknowledge the relationships a felling disturbs. Iwi preserve different creation traditions. The separation story here follows the Māori-language narratives George Grey published in English in 1855.
+
+**Personality and powers.** Tāne is the child who can imagine a future for both his parents and their children. He objects to killing the parents to give the children light. Once he has chosen to separate them, though, he has to keep pushing even when he hears what his choice costs them.
+
+### The one who turns upside down
+
+Ranginui, the sky father, and Papatūānuku, the earth mother, lie clasped together. Their children are pressed in darkness between them. Several brothers try to separate them. Tāne tries with his arms, too, and gets nowhere. Then he turns himself over. He sets his head on his mother and his feet against his father and straightens his legs. The parents call out to their children as the gap widens. For the first time the beings who have been living between them can see one another. Rain and mist will keep passing between the two parents, signs of what they still feel across the distance their son made.
+
+> “his head is now firmly planted on his mother the earth, his feet he raises up and rests against his father the skies”
+
+“The Children of Heaven and Earth,” in George Grey’s *Polynesian Mythology*.
+
+**Read further**
+
+- Follow the brothers’ debate and read the ending about the parents’ continuing grief. [Grey, “The Children of Heaven and Earth”](https://sacred-texts.com/pac/grey/grey03.htm)
+- Explore the forest as Tāne’s family, including relationships among trees, birds and people. [Te Ara, *Te wao nui a Tāne – forest mythology*](https://teara.govt.nz/en/te-waonui-a-tane-forest-mythology)
+- See what happens when Rata cuts a tree for a canoe and the forest’s small inhabitants put it back together. [Grey, “The Legend of Rata”](https://sacred-texts.com/pac/grey/grey09.htm)
+- Visit the living kauri named Tāne Mahuta in the Waipoua Forest of Te Roroa. [Department of Conservation, Tāne Mahuta Walk](https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/waipoua-forest/things-to-do/tane-mahuta-walk/)
+
+## Mahuika
+
+*Māori ancestress who carries the world’s fire in her nails.*
+
+**When and where.** Mahuika is familiar in Māori accounts of how people in Aotearoa New Zealand obtained fire. One telling was in print in Māori by the mid-nineteenth century and appears in Grey’s English collection of 1855. Its ending identifies particular trees in which fire survives. The name and the fire ancestor’s kinship and gender take different forms elsewhere in Polynesia.
+
+**Personality and powers.** Mahuika’s first impulse on recognizing a grandchild is to give him what he asks for. Every gift costs her a little piece of herself. She is hospitable for far longer than Māui deserves, which makes the instant she understands his game all the more satisfying.
+
+### One nail left
+
+Māui puts out the settlement’s fires and goes looking for their source. Mahuika questions the stranger until she recognizes her grandchild, then pulls out a fingernail. Fire flows from it. Out of sight he extinguishes it on purpose and comes back looking forlorn. She gives him another, and another, until he has used up the nails of her hands and nearly all those of her feet. With one great toenail left she sees through him. This time she throws it down. The fire chases him even into the water. Rain saves Māui, but Mahuika saves a few sparks of her own, putting them into kaikōmako and other trees where people can draw fire from wood.
+
+> “There, you have it all now!”
+
+Mahuika to Māui, “The Legend of Maui,” in George Grey’s *Polynesian Mythology*.
+
+**Read further**
+
+- Start at Māui’s visit to the fire ancestress. Listen for the change in how she addresses him on the last request. [Grey, “The Legend of Maui”](https://sacred-texts.com/pac/grey/grey04.htm)
+- Compare fire stories from other islands, including a Sāmoan version with a different opponent and a different bargain. [W. D. Westervelt, “Maui Finding Fire”](https://sacred-texts.com/pac/maui/maui08.htm)
+- Look up *kaikōmako*, the tree that still carries part of Mahuika’s gift. [Te Aka Māori Dictionary, kaikōmako](https://maoridictionary.co.nz/search?keywords=kaik%C5%8Dmako)
+- Read Māori illustrator Peter Gossage’s picture-book telling, which lets each visit to Mahuika occupy its own moment. [*How Māui Found the Secret of Fire*](https://search.worldcat.org/search?q=Peter+Gossage+How+Maui+Found+the+Secret+of+Fire)
+
+## Poliʻahu
+
+*Hawaiian snow goddess of Mauna Kea and a formidable sled racer.*
+
+**When and where.** In Native Hawaiian moʻolelo, Poliʻahu belongs especially to Mauna Kea on Hawaiʻi Island. Her stories also follow the Hāmākua coast below the summit and reach other islands. W. D. Westervelt published the telling below in 1916. Poliʻahu remains one of the presences through whom Hawaiians understand the sacred mountain.
+
+**Personality and powers.** She likes good company and speed. She welcomes a striking stranger to the sled races, even though the newcomer turns out to be Pele. Her snow mantle is something she wears and can lose hold of. It can also spread far enough to change the shape of an island.
+
+### A hot patch on the sled run
+
+Poliʻahu and her companions come down the mountain for a day of *hōlua*, racing sleds down a steep course. The newcomer joins them. Then the ground gets warm. Pele opens the mountain and sends fire uphill after her rival. Poliʻahu runs for the summit, hauling her mantle free as its edge begins to burn. From above, she gathers the clouds and unfolds it over the slope. Snow falls onto the very places where the lava is coming out. The lava hardens and plugs its own vents. In this telling you can follow the course of their contest all the way to the broken black ledges at the sea.
+
+> “The ground began to grow warm and Poliahu knew her enemy.”
+
+W. D. Westervelt, “Pele and the Snow-Goddess,” in *Hawaiian Legends of Volcanoes*.
+
+**Read further**
+
+- Read the sled race alongside an earlier episode in which Poliʻahu sends her mantle after an unfaithful husband. [Westervelt, “Pele and the Snow-Goddess”](https://www.gutenberg.org/files/66516/66516-h/66516-h.htm#pb60)
+- Explore Maunakea’s cultural landscape and its significance to Native Hawaiians. [University of Hawaiʻi at Hilo, Center for Maunakea Stewardship](https://hilo.hawaii.edu/maunakea/)
+- Meet her rival as Pelehonuamea through the landscape and traditions of Kīlauea. [Hawaiʻi Volcanoes National Park, Pele](https://www.nps.gov/havo/learn/historyculture/pele.htm)
+- Compare Poliʻahu traditions collected across islands and Hawaiian-language sources. [Martha Beckwith, *Hawaiian Mythology*](https://sacred-texts.com/pac/hm/index.htm)
+
+## Tagaloa
+
+*Sāmoan creator of the heavens who sends a bird to look for somewhere to land.*
+
+**When and where.** Tagaloa belongs to Sāmoan accounts of creation and chiefly descent, including traditions of Manuʻa. Nineteenth-century recorders wrote down several versions as Sāmoan communities were adopting Christianity. The following comes from one of the creation accounts George Turner published in 1884. Other tellings distribute the work among several beings named Tagaloa.
+
+**Personality and powers.** Here the creator works by sending someone he trusts back for another look. He can provide soil and a plant, but his daughter is the one with wings, and he listens to her reports. The making of a world takes time enough for a plant to grow, die and become a home for something else.
+
+### The bird’s reports
+
+Tagaloa sends his daughter down from heaven as a shorebird. She flies above water until she has to come back. There is nowhere to put her feet. He sends her again. Now she can make out spray, then water breaking, then the shape of land, and at last a dry spot big enough to rest on. When she reports that the land is spreading, her father gives her earth and a creeping plant to take down. She keeps visiting. On one trip the leaves have withered. On another they are crawling with little creatures. The next time she returns, there are men and women.
+
+> “First she observed spray, then lumpy places, then water breaking, then land above the surface”
+
+George Turner, *Samoa, a Hundred Years Ago and Long Before*, chapter I, account 7. Turner spells the name Tangaloa.
+
+**Read further**
+
+- Read accounts 6 and 7 side by side. One has stones coming down from the heavens, the other a bird trying to land. [Turner, creation traditions](https://www.gutenberg.org/files/14224/14224-h/14224-h.htm#i2HCH0001)
+- Compare a longer account with named creator, builder and messenger roles, recorded by Thomas Powell and translated by George Pratt. [*Journal of the Polynesian Society*, “The Samoan Story of Creation”](https://sacred-texts.com/pac/jpolys/ssc.htm)
+- Compare chiefly genealogies and traditions from individual islands in the first volume of Augustin Krämer’s collection. [*The Samoa Islands*, volume I](https://search.worldcat.org/search?q=Augustin+Kramer+Samoa+Islands+Constitution+Pedigrees)
+- Read how another nineteenth-century resident collected accounts of Sāmoan gods, family histories and changing religious life. [John B. Stair, *Old Samoa*](https://search.worldcat.org/search?q=John+B+Stair+Old+Samoa)
+
+## Degei
+
+*iTaukei ancestral god of the Nakauvadra range in Fiji.*
+
+**When and where.** Degei’s best-documented centre of worship was near Rakiraki on northern Viti Levu. Communities sought rain, harvests and other favours at his mountain cave. A record of the 1838 drought describes an offering sent from Bau. The serpent in the mountain and the travelling ancestor below are two Fijian ways of remembering him.
+
+**Personality and powers.** In serpent form Degei can make the earth shake by turning over. In the voyage story he is the person who notices an old man is running out of time. His authority shows in the speed with which he can turn concern for a companion into canoes on the water and a roof over the chief’s head.
+
+### The first house in the hills
+
+The voyagers have lost their chief’s treasured inscriptions. When he hears the news at Vunda, Lutunasobasoba grows weak with grief. Degei has seen good country farther along the coast and wants his companion to see it, too. He asks the carpenter Rokola for more canoes. The voyagers pole their craft along the shore, beach them and carry their belongings uphill. Before settling themselves, they build the old chief a house. Posts and beams alike are pandanus. In Ilai’s telling the chief names the land for that house, so the first thing the travellers did for him can still be heard in the name of the mountains.
+
+> “lest the old chief should die and never see it.”
+
+Ilai Moto-ni-thothoka’s account of the voyage, translated in Basil Thomson’s *The Fijians*, chapter I. Thomson writes Ndengei for Degei.
+
+**Read further**
+
+- Read Ilai’s narrative and Thomson’s account of its provenance. The first house comes at the end of “The First Settlement.” [*The Fijians*, page 9](https://www.gutenberg.org/files/38432/38432-h/38432-h.htm#Page_9)
+- Meet the cave-dwelling serpent and the attendant who has to tell him that a feast yielded only the underside of a turtle shell. [*The Fijians*, “The Ndengei Myth”](https://www.gutenberg.org/files/38432/38432-h/38432-h.htm#Page_133)
+- Compare nineteenth-century reports of local gods, priests and offerings in the religion chapter of the first volume. [Thomas Williams, *Fiji and the Fijians*](https://search.worldcat.org/search?q=Thomas+Williams+Fiji+and+the+Fijians)
+- Explore how Fijian accounts of seafaring, ancestry and chiefly authority have been interpreted and passed on. [Marshall Sahlins, *Islands of History*](https://search.worldcat.org/search?q=Marshall+Sahlins+Islands+of+History)
+
+## Qat
+
+*Banks Islands culture hero who brings the first good night’s sleep.*
+
+**When and where.** Qat stories belong to the Banks Islands of northern Vanuatu, including Mota and Vanua Lava. Robert Henry Codrington worked with local narrators in the nineteenth century. Their accounts include a voyager’s appeal to Qat and his spider companion Marawa to smooth the waves and let a canoe land safely.
+
+**Personality and powers.** Qat sees a defect in a world of endless daylight that his brothers can barely imagine. He is willing to travel to get what is missing. Once he brings it home he still has to talk his alarmed household through the unfamiliar business of going to bed.
+
+### Instructions for the first night
+
+The people of Vanua Lava have had quite enough daylight. Qat hears that Night lives in the Torres Islands and goes to visit. Night receives him kindly, darkens his eyebrows and shows him Sleep. Qat takes home fowls, too, because once there is a night someone will need to announce the morning. His brothers watch the sun creep west. Something dark is coming toward them over the sea. Sit down, he says. When you feel something in your eyes, lie down and keep still. They sleep. When enough time has passed, Qat takes a flake of red obsidian and makes a cut in the darkness. Dawn comes out.
+
+> “when you feel something in your eyes, lie down and keep quiet.”
+
+Qat to his brothers, in Andrew Lang’s *Custom and Myth*, retelling the Banks Islands account recorded by Codrington.
+
+**Read further**
+
+- Read the short telling in “The Myth of Cronus” and follow Lang’s note to his source. [*Custom and Myth*, the coming of night](https://www.gutenberg.org/files/14080/14080-h/14080-h.htm#citation55b)
+- Hear the voyager’s appeal to Qat and Marawa for a smooth landing. [Lang, *Myth, Ritual and Religion*, volume II, chapter II](https://www.gutenberg.org/files/36794/36794-h/36794-h.htm#link2HCH0002)
+- Read Codrington’s Banks Islands narratives together, especially the chapter “Stories.” [*The Melanesians: Studies in Their Anthropology and Folk-Lore*](https://search.worldcat.org/search?q=Codrington+The+Melanesians+Stories)
+- Explore the languages in which northern Vanuatu stories circulate through recordings, texts and community dictionaries. [Alexandre François, Languages and Cultures of northern Vanuatu](https://alex.francois.online.fr/)
+
+## Māui
+
+*Polynesian demigod who persuades the sun to keep better hours.*
+
+**When and where.** Māui is an ancestral hero across much of Polynesia. The sun story here comes from the Cook Islands, called the Hervey Islands in the English collection. Related accounts were circulating in Aotearoa, Hawaiʻi and elsewhere when nineteenth-century collectors began writing them down. His exploits are still told across the Pacific, with local landscapes and family histories.
+
+**Personality and powers.** Māui is very good at spotting a problem everybody else has accepted. Daylight goes by too quickly. Surely that means the sun could be persuaded to go slower. His sort of persuasion demands patience, astonishing nerve and several more lengths of rope than might seem reasonable.
+
+### The sixth snare
+
+Māui lays six snares along the sun’s route. The sun comes up from Avaiki in the shape of a man. One loop slips down to his feet, a second catches at his knees. One by one the next three tighten at his hips, waist and underarms. The sun goes on hurrying past. Māui gets the last loop about his neck and fastens it to a spur of rock. At last the sun agrees to go slowly enough. Māui leaves the ropes on. In this telling you can still look up at dawn or near sunset and see them stretching out across the sky.
+
+> “These ropes may still be seen hanging from the sun at dawn”
+
+Cook Islands telling in W. D. Westervelt’s *Legends of Maui*, “Maui Snaring the Sun.” The collector identifies this version by island group.
+
+**Read further**
+
+- Compare the six loops with the Māori and Hawaiian versions in the same chapter. [Westervelt, “Maui Snaring the Sun”](https://sacred-texts.com/pac/maui/maui07.htm)
+- Follow Māui and his brothers to the fishing grounds for another exercise in impossible hauling. [Westervelt, “Maui the Fisherman”](https://sacred-texts.com/pac/maui/maui05.htm)
+- Read a nineteenth-century collection rich in Mangaian accounts, including songs that accompany stories of Māui. [William Wyatt Gill, *Myths and Songs from the South Pacific*](https://search.worldcat.org/search?q=Gill+Myths+and+Songs+from+the+South+Pacific)
+- Hear how a Māori version uses Māui’s brothers, their ropes and an ancestral jawbone to slow the sun. [Grey, “The Legend of Maui”](https://sacred-texts.com/pac/grey/grey04.htm)
+
+## Make-make
+
+*Rapa Nui creator associated with seabirds and the first egg of the season.*
+
+**When and where.** On Rapa Nui in the southeastern Pacific, the ceremonial village of ʻOrongo overlooks the sea stacks where sooty terns nest. The birdman observance continued into the nineteenth century. Accounts collected after it ended, together with the carvings at ʻOrongo, preserve the association between Make-make, the birds and the community’s annual contest.
+
+**Personality and powers.** In stories of the contest, Make-make lets a seabird determine the moment when people can seek his favour. Strength and nerve get a swimmer to the colony. Bringing the sign of that favour home intact takes a different kind of skill.
+
+### How to bring home a sea god’s favour
+
+People gather at ʻOrongo above the ocean, waiting for the birds to lay. Out on Motu Nui the competitors watch the nesting ground for the first egg. A find can win the birdman title for the successful contender’s patron, but it has to be carried back. In the account William J. Thomson collected after the event had ceased, it is the return that matters most. An egg must survive the water, the rocks and the crowd. For the coming year, people owe food and honours to the winner. A hard climb and a title recognized across the island both hang on the state of one fragile shell.
+
+> “the chief difficulty being to return with an egg unbroken”
+
+William J. Thomson, *Te Pito te Henua, or Easter Island*, describing the observance from accounts gathered in 1886. He spells the name Meke Meke.
+
+**Read further**
+
+- Read Thomson’s account of the wait, the race and what winning meant. Other accounts distinguish the swimmer from the sponsor more sharply. [“Ancient Customs in Relation to Gathering the Sea-Birds Eggs”](https://sacred-texts.com/pac/ei/ei37.htm)
+- See the figures Thomson drew from the rocks at ʻOrongo and identified with Make-make. [“Sculptured Rocks”](https://sacred-texts.com/pac/ei/ei36.htm)
+- Place the ceremonial village in the island’s broader archaeological landscape. [UNESCO, Rapa Nui National Park](https://whc.unesco.org/en/list/715/)
+- Compare Thomson with the testimonies recorded on the island by Katherine Routledge in 1914–15, especially her discussion of the bird cult. [Routledge, *The Mystery of Easter Island*](https://search.worldcat.org/search?q=Katherine+Routledge+Mystery+of+Easter+Island)
