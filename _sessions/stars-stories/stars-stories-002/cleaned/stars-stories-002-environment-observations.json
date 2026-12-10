@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "0.1-environment-observations",
+  "provenance": {
+    "sessionId": "stars-stories-002",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-session.yaml",
+    "sessionYamlSha256": "f381c55a213e037cd23e347f1c631f2244d1896a02d7adbdb541b1505ca8a011",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript.md",
+    "transcriptSha256": "8c0e2d135434734ec64ae7d721f9b1f6e045d25730b707f33918b85ee3c73af0"
+  },
+  "observations": [
+    {
+      "id": "e01",
+      "kind": "biome",
+      "basis": "observed",
+      "place": "Landing hill at the Hip of the World, Planet of the Mookers",
+      "description": "Soft red moss covers the ground at the foot of the landing hill. Lyndria sees no trees in the immediate area.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u0029",
+          "endUid": "u0036",
+          "quote": "the ground is covered by a soft red moss."
+        },
+        {
+          "startUid": "u0112",
+          "endUid": "u0119",
+          "quote": "spin around to notice there are no trees."
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "kind": "human-use",
+      "basis": "observed",
+      "place": "Landing hill at the Hip of the World, Planet of the Mookers",
+      "description": "The red moss Wasbeer samples near the landing is a cultivar selected for its sweet taste and tender crunch.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u0167",
+          "endUid": "u0173",
+          "quote": "it is surprisingly delicious."
+        },
+        {
+          "startUid": "u0167",
+          "endUid": "u0173",
+          "quote": "And this is clearly a cultivar selected for its tender, sweet crunch."
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "kind": "biome",
+      "basis": "observed",
+      "place": "Forest coast and nearby islands seen from the Hip of the World",
+      "description": "From the hilltop, the party sees a broad forested continental coast and what look like trees on islands in the water.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u0358",
+          "endUid": "u0361",
+          "quote": "The hip of the world is the best place to see the forest rise."
+        },
+        {
+          "startUid": "u0362",
+          "endUid": "u0364",
+          "quote": "what appear to be islands, with tiny trees on them."
+        },
+        {
+          "startUid": "u0365",
+          "endUid": "u0369",
+          "quote": "a coastline of a large forested continent appears."
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "kind": "human-use",
+      "basis": "observed",
+      "place": "Square island off the Forest coast, seen from the Hip of the World",
+      "description": "From the hilltop, the square island appears to be laid out in straight-edged farms.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u0365",
+          "endUid": "u0369",
+          "quote": "a square one which, if you're familiar with agriculture, you could see has very rectilinear farms spread out across it."
+        },
+        {
+          "startUid": "u0365",
+          "endUid": "u0369",
+          "quote": "a coastline of a large forested continent appears."
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "kind": "human-use",
+      "basis": "reported",
+      "place": "Mookball field, Planet of the Mookers",
+      "description": "The Mechanicals prepare the ancient grounds. At the start of the game the muddy ground looks as if a large tracked vehicle flattened it to give both sides similar traction.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u1737",
+          "endUid": "u1742",
+          "quote": "the mechanicals are in charge of the grooming of the, ancient mookball grounds"
+        },
+        {
+          "startUid": "u2119",
+          "endUid": "u2119",
+          "quote": "the mechanicals have the sacred responsibility of grooming the field"
+        },
+        {
+          "startUid": "u2357",
+          "endUid": "u2359",
+          "quote": "looks like maybe driven over by a gigantic tracked vehicle to make it relatively flat"
+        },
+        {
+          "startUid": "u2357",
+          "endUid": "u2359",
+          "quote": "the two sides are more or less similar in their level of, muddiness and traction."
+        }
+      ],
+      "attribution": "Skittle"
+    },
+    {
+      "id": "e06",
+      "kind": "biome",
+      "basis": "observed",
+      "place": "Approach to the Paleolibrary, Planet of the Mookers",
+      "description": "The route crosses deep red moss fields and a low hill, beyond which clumps of shrubs and trees appear.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u1784",
+          "endUid": "u1795",
+          "quote": "great, deep red fields of moss"
+        },
+        {
+          "startUid": "u1784",
+          "endUid": "u1795",
+          "quote": "the crest of a low rolling hill reveals an area with… Just more clumps of shrubs and trees"
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "kind": "human-use",
+      "basis": "observed",
+      "place": "Paleolibrary, Planet of the Mookers",
+      "description": "The Paleos use a giant fossil skull as a library. Readers enter through its nasal chambers, and shelving follows the curved inner walls.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u1814",
+          "endUid": "u1817",
+          "quote": "it suddenly comes into a focus as a gigantic skull. And you enter through the nasal chambers."
+        },
+        {
+          "startUid": "u1818",
+          "endUid": "u1825",
+          "quote": "Walls, curving as they are, lined with carefully constructed shelving and covered with book after book."
+        },
+        {
+          "startUid": "u1928",
+          "endUid": "u1932",
+          "quote": "our Paleolibrary lending area"
+        }
+      ]
+    },
+    {
+      "id": "e08",
+      "kind": "biome",
+      "basis": "observed",
+      "place": "Mookball field, Planet of the Mookers",
+      "description": "The field map shows ponds, mud puddles, shrubs and trees around exposed fossils. The playing surface is muddy at the start of the game.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u1941",
+          "endUid": "u1947",
+          "quote": "as you can see on the map here, there's… mud puddles and ponds, shrubs, trees, rocks obviously the fossil material"
+        },
+        {
+          "startUid": "u2357",
+          "endUid": "u2359",
+          "quote": "the two sides are more or less similar in their level of, muddiness and traction."
+        }
+      ]
+    },
+    {
+      "id": "e09",
+      "kind": "human-use",
+      "basis": "observed",
+      "place": "Mookball field, Planet of the Mookers",
+      "description": "Partly buried giant fossil ribs run down the middle of the field. Exposed antlers at either end serve as goals.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u2351",
+          "endUid": "u2356",
+          "quote": "the great ancient fossil ribs of the ancient Mooker down the center of the field half buried in the dirt."
+        },
+        {
+          "startUid": "u2357",
+          "endUid": "u2359",
+          "quote": "Either end, enormous antlers, partway sticking up out of the ground, form two goals"
+        }
+      ]
+    }
+  ]
+}

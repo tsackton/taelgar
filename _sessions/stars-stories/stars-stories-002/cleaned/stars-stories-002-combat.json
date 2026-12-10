@@ -1,0 +1,329 @@
+{
+  "schemaVersion": "0.1-combat-draft",
+  "provenance": {
+    "sessionId": "stars-stories-002",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-session.yaml",
+    "sessionYamlSha256": "f381c55a213e037cd23e347f1c631f2244d1896a02d7adbdb541b1505ca8a011",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript.md",
+    "transcriptSha256": "8c0e2d135434734ec64ae7d721f9b1f6e045d25730b707f33918b85ee3c73af0",
+    "segments": {
+      "path": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-segments.json",
+      "sha256": "518341c9bb04c5c41c15edce9600e8c056f51bb5d7fcfda4293cc00c46d7b876",
+      "schemaVersion": "0.1-transcript-segments-draft"
+    }
+  },
+  "combats": [
+    {
+      "id": "c001",
+      "segmentId": "s011",
+      "encounter": "Bring down Skittle’s flying excavator",
+      "note": "Initiative begins with Tevren holding onto the craft. Skittle acts without a rolled slot. The third cycle ends on Tevren’s landing.",
+      "openingActions": [
+        {
+          "actor": "Lyndria",
+          "kind": "event",
+          "summary": "Casts Jump on Ariel before regular initiative. The table confirms the casting retroactively.",
+          "evidence": [
+            {
+              "startUid": "u0888",
+              "endUid": "u0897"
+            }
+          ]
+        },
+        {
+          "actor": "Ariel",
+          "kind": "event",
+          "summary": "Examines the excavator (Intelligence plus proficiency, 20). Spots the spinning parts in a bone-like housing coupled to the wings and a bulging trunk lashed shut above it. She judges that stopping the motor would cause a plummet.",
+          "evidence": [
+            {
+              "startUid": "u0745",
+              "endUid": "u0778"
+            },
+            {
+              "startUid": "u0779",
+              "endUid": "u0786"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "entries": [
+            {
+              "actor": "Wasbeer Pete",
+              "kind": "turn",
+              "summary": "Jumps for the underside, falls short of the excavator at least 30 feet up, and lands in soft moss, which he nibbles.",
+              "evidence": [
+                {
+                  "startUid": "u0732",
+                  "endUid": "u0739"
+                }
+              ]
+            },
+            {
+              "actor": "Merrin Sweetwater",
+              "kind": "turn",
+              "summary": "Asks the excavator telepathically to land and tells it they are friends. It replies “Gotta go” and “I’m trying,” and continues spiraling upward with Tevren aboard.",
+              "evidence": [
+                {
+                  "startUid": "u0776",
+                  "endUid": "u0818"
+                }
+              ]
+            },
+            {
+              "actor": "Tevren",
+              "kind": "turn",
+              "summary": "Uses SharpEye to investigate the mouth and hoof controls. His 15 meets the DC. Pushing the middle mouth lever forward gives the wings a burst of power, then they stall and the craft glides.",
+              "evidence": [
+                {
+                  "startUid": "u0819",
+                  "endUid": "u0854"
+                }
+              ]
+            },
+            {
+              "actor": "Lyndria",
+              "kind": "turn",
+              "summary": "Keeps Feather Fall available as a reaction if someone falls. The spell is never cast in this encounter.",
+              "evidence": [
+                {
+                  "startUid": "u0855",
+                  "endUid": "u0870"
+                }
+              ]
+            },
+            {
+              "actor": "Flying excavator",
+              "kind": "turn",
+              "summary": "Uses Bucking (DC 13 Strength or Dexterity save). Tevren rolls 15 and stays aboard, inadvertently shifting the controls as it tips. It resumes a corkscrewing climb to 60 feet. The buck briefly opens the trunk and flings out a strawberry preserve jar.",
+              "evidence": [
+                {
+                  "startUid": "u0872",
+                  "endUid": "u0885"
+                },
+                {
+                  "startUid": "u0918",
+                  "endUid": "u0948"
+                },
+                {
+                  "startUid": "u1105",
+                  "endUid": "u1106"
+                }
+              ]
+            },
+            {
+              "actor": "Ariel",
+              "kind": "turn",
+              "summary": "Jumps and throws her Steel Defender when her enhanced leap cannot reach the craft. A 19 sends the defender through the rear window and into Tevren’s back without dealing bludgeoning damage. Ariel enables remote control, camera and light.",
+              "evidence": [
+                {
+                  "startUid": "u0899",
+                  "endUid": "u0908"
+                },
+                {
+                  "startUid": "u1010",
+                  "endUid": "u1074"
+                },
+                {
+                  "startUid": "u1203",
+                  "endUid": "u1206"
+                }
+              ]
+            },
+            {
+              "actor": "Skittle",
+              "kind": "event",
+              "summary": "Panics about the potions on the ground. The DM says Skittle did not roll initiative.",
+              "evidence": [
+                {
+                  "startUid": "u1077",
+                  "endUid": "u1081"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "entries": [
+            {
+              "actor": "Wasbeer Pete",
+              "kind": "turn",
+              "summary": "Tries to catch the preserve jar with Dexterity. Strawberry does not trigger his favorite-berry bonus, and his Lucky reroll with advantage still gives an 8. He bobbles the jar, slowing it enough to land intact in the moss.",
+              "evidence": [
+                {
+                  "startUid": "u1082",
+                  "endUid": "u1130"
+                }
+              ]
+            },
+            {
+              "actor": "Merrin’s bluebird",
+              "kind": "event",
+              "summary": "Corrects course after Wasbeer’s bobble, collects the intact jar from the moss and delivers it to Merrin on his turn.",
+              "evidence": [
+                {
+                  "startUid": "u1131",
+                  "endUid": "u1139"
+                }
+              ]
+            },
+            {
+              "actor": "Merrin Sweetwater",
+              "kind": "turn",
+              "summary": "Inspects the retrieved jar and recognizes bandage material in the strawberry preserve. It has unusual energy that suggests a potion. Its effect remains unidentified.",
+              "evidence": [
+                {
+                  "startUid": "u1140",
+                  "endUid": "u1157"
+                }
+              ]
+            },
+            {
+              "actor": "Tevren",
+              "kind": "turn",
+              "summary": "Pulls the middle mouth lever back and uses his piloting action (Dexterity plus proficiency, 15). The craft stops climbing and begins to level or descend, still listing because the wings receive unequal power.",
+              "evidence": [
+                {
+                  "startUid": "u1158",
+                  "endUid": "u1195"
+                },
+                {
+                  "startUid": "u1212",
+                  "endUid": "u1216"
+                }
+              ]
+            },
+            {
+              "actor": "Lyndria",
+              "kind": "turn",
+              "summary": "Reassures Runa that the craft is slowing and that they caught something. Runa says they will study it.",
+              "evidence": [
+                {
+                  "startUid": "u1223",
+                  "endUid": "u1235"
+                }
+              ]
+            },
+            {
+              "actor": "Flying excavator",
+              "kind": "turn",
+              "summary": "Banks into a tight U-turn toward Ariel after feeling the defender strike the cabin. Tevren and the defender are tossed inside but stay aboard. The turn opens the trunk and shoots out a bright yellow jar with spiral markings.",
+              "evidence": [
+                {
+                  "startUid": "u1236",
+                  "endUid": "u1263"
+                }
+              ]
+            },
+            {
+              "actor": "Ariel",
+              "kind": "turn",
+              "summary": "Uses the defender’s camera to diagnose a failing linkage by a hoof pedal and directs it to repair the linkage.",
+              "evidence": [
+                {
+                  "startUid": "u1264",
+                  "endUid": "u1288"
+                }
+              ]
+            },
+            {
+              "actor": "Ariel’s Steel Defender",
+              "kind": "event",
+              "summary": "Reaches a claw through the pedal aperture and reseats the wing linkage. Its Dexterity-plus-proficiency check has advantage from its Repair action. The table accepts the 18 and the craft levels out, headed toward Ariel.",
+              "evidence": [
+                {
+                  "startUid": "u1289",
+                  "endUid": "u1336"
+                }
+              ]
+            },
+            {
+              "actor": "Ariel",
+              "kind": "event",
+              "summary": "After the repair, remotely retracts the defender’s arm, returns it to ball form, and steps aside.",
+              "evidence": [
+                {
+                  "startUid": "u1337",
+                  "endUid": "u1344"
+                }
+              ]
+            },
+            {
+              "actor": "Skittle",
+              "kind": "turn",
+              "summary": "Asks what Ariel threw. She says she fixed his excavator. He warns her that it is coming right at her.",
+              "evidence": [
+                {
+                  "startUid": "u1345",
+                  "endUid": "u1354"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "entries": [
+            {
+              "actor": "Wasbeer Pete",
+              "kind": "turn",
+              "summary": "Climbs a nearby bump and uses two long flowers to signal an improvised landing strip. The DM gives Tevren a small piloting bonus.",
+              "evidence": [
+                {
+                  "startUid": "u1368",
+                  "endUid": "u1387"
+                },
+                {
+                  "startUid": "u1457",
+                  "endUid": "u1464"
+                }
+              ]
+            },
+            {
+              "actor": "Merrin Sweetwater",
+              "kind": "turn",
+              "summary": "Learns the bandage was thoroughly worked into the strawberry preserve. Skittle tells him the jar came from the potion closet and the Mechanicals need the stolen potions for their project.",
+              "evidence": [
+                {
+                  "startUid": "u1388",
+                  "endUid": "u1416"
+                }
+              ]
+            },
+            {
+              "actor": "Tevren",
+              "kind": "turn",
+              "summary": "Rolls 19 on Dexterity before Wasbeer’s bonus. The side levers swing the scoop up and spin the tracks, starting a stall. He restores wing power and brings the craft down on the moss. It jerks on touchdown and ejects Tevren and the defender clear of the scoop. The trunk opens low to the ground and spills several bottles from close to the ground. The bottles seen afterward appear generally unharmed.",
+              "evidence": [
+                {
+                  "startUid": "u1417",
+                  "endUid": "u1473"
+                },
+                {
+                  "startUid": "u1474",
+                  "endUid": "u1483"
+                },
+                {
+                  "startUid": "u1510",
+                  "endUid": "u1512"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": {
+        "summary": "Tevren lands the excavator. He and the Steel Defender are ejected clear of the scoop, then stand and acknowledge the landing. Several bottles spill onto the moss. Ordered turns end here.",
+        "evidence": [
+          {
+            "startUid": "u1466",
+            "endUid": "u1483"
+          }
+        ]
+      }
+    }
+  ]
+}

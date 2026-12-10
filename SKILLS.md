@@ -1,6 +1,6 @@
 # Taelgar Skills
 
-Last reviewed: **2026-12-04**
+Last reviewed: **2026-12-09**
 
 This guide covers the 34 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
 
@@ -12,7 +12,7 @@ Session tools look up campaign IDs in `_sessions/campaign-registry.json` and use
 
 ## Session preparation
 
-For a recorded session, the core sequence is **transcribe-session → prepare-session-source → process-transcript**. Use **correct-transcript** for later targeted fixes. **session-note-prep** continues from transcript cleanup to the entity map and extracted exchanges. Written-source recap requests go to **generate-legacy-recap**. Start at the step that matches the material you already have. Each step has its own scope and approvals; requesting one does not automatically request the rest. Excerpts, entity review, and structured extraction share the polished transcript reader for UID ranges and source links.
+Start with **transcribe-session** for a recording and **prepare-session-source** for an incoming transcript. Once the bundle is ready, **session-note-prep** finalizes the transcript as needed and runs the full structured extraction package by default. Use **process-transcript** for transcript work alone, **correct-transcript** for later targeted fixes, and **generate-legacy-recap** for written-source recaps. Excerpts, entity review, and structured extraction share the polished transcript reader for UID ranges and source links.
 
 Transcript processing and structured session reviews use registered numbered bundles with a single session manifest. Recaps and excerpts can also be drafted from supplied sources.
 
@@ -24,7 +24,7 @@ Bundle creation belongs solely to **prepare-session-source**, which stops at a r
 | [prepare-session-source](.agents/skills/prepare-session-source/SKILL.md) | Reads campaign and session number from a prep YAML file inside or outside the vault, asks for a folder prefix when needed, and prepares verified transcript or written sources with speaker mappings as applicable. Stops there; processing and session-note preparation are separate requests.                                                                                                                                                                   | “Prepare this identified transcript for Dunmari Frontier Session 21.”                              |
 | [process-transcript](.agents/skills/process-transcript/SKILL.md) | Cleans and polishes the prepared transcript in an existing bundle, then handles quality review, chat review, and finalization. Offers prepare-session-source when the bundle is missing; never creates it implicitly. Its optional audio-review mode builds one listening page for selected passages across sessions without running processing; answers are saved in review Markdown and applied through the normal review. | “Process Dunmar session 53,” “Apply these review answers,” or “Generate an audio review page for these passages from sessions 64, 87, and 93.” |
 | [correct-transcript](.agents/skills/correct-transcript/SKILL.md) | Handles targeted later wording and speaker edits, including several speakers within one UID and garbled/cross-talk display labels. Its helper keeps cleaned and polished text, source spans, and completion records aligned. It flags existing entity data, structured extractions and reviews, excerpts, highlights, and older recap products for inspection. Ongoing human review stays in process-transcript. | “Replace this misheard name,” or “That turn was Yezali, not Oskar.” |
-| [session-note-prep](.agents/skills/session-note-prep/SKILL.md) | Resumes cleanup and finalization, then maps entities and extracts their exchanges. Can hand off a requested full structured review. | “Prepare Dunmar 53 through the entity exchanges.” |
+| [session-note-prep](.agents/skills/session-note-prep/SKILL.md) | Finalizes the transcript as needed, then runs all eight structured extractions and builds the Markdown review and time-watch data. Supports explicitly requested individual stages. | “Run session-note-prep on Dunmar 53.” |
 | [generate-legacy-recap](.agents/skills/generate-legacy-recap/SKILL.md) | Drafts a renderer-compatible session recap from accounts, played correspondence, rough notes, polished speech, or mixed sources. | “Make a recap from these email turns and my table notes.” |
 | [cleenseau-note](.agents/skills/cleenseau-note/SKILL.md)                 | Builds or revises Cleenseau session notes from Dreamwidth accounts and vault sources. It renders components addressed by campaign ID and session number and handles reviewed email sessions through the companion workflow. | “Build the Cleenseau session note from this Dreamwidth recap.”                                     |
 

@@ -1,0 +1,845 @@
+{
+  "schemaVersion": "0.4-location-markers-draft",
+  "provenance": {
+    "sessionId": "stars-stories-002",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-session.yaml",
+    "sessionYamlSha256": "f381c55a213e037cd23e347f1c631f2244d1896a02d7adbdb541b1505ca8a011",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript.md",
+    "transcriptSha256": "8c0e2d135434734ec64ae7d721f9b1f6e045d25730b707f33918b85ee3c73af0"
+  },
+  "places": {
+    "p01": {
+      "label": "Planet of the Mookers",
+      "kind": "region",
+      "evidence": [
+        {
+          "startUid": "u0037",
+          "endUid": "u0038",
+          "quote": "landing here on the planet of the Mookers."
+        }
+      ]
+    },
+    "p02": {
+      "label": "Foot of the landing hill",
+      "kind": "hillside",
+      "evidence": [
+        {
+          "startUid": "u0029",
+          "endUid": "u0036",
+          "quote": "you're at the base of a hill"
+        },
+        {
+          "startUid": "u0037",
+          "endUid": "u0038",
+          "quote": "landing here on the planet of the Mookers."
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p01",
+          "evidence": [
+            {
+              "startUid": "u0029",
+              "endUid": "u0036",
+              "quote": "you're at the base of a hill"
+            },
+            {
+              "startUid": "u0037",
+              "endUid": "u0038",
+              "quote": "landing here on the planet of the Mookers."
+            }
+          ]
+        }
+      ]
+    },
+    "p03": {
+      "label": "Hilltop at the Hip of the World",
+      "kind": "hilltop",
+      "evidence": [
+        {
+          "startUid": "u0358",
+          "endUid": "u0361",
+          "quote": "The hip of the world is the best place to see the forest rise."
+        },
+        {
+          "startUid": "u0337",
+          "endUid": "u0337",
+          "quote": "I'll definitely come closer, it's a pleasure to meet you, and I'll sit down right in front of it."
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p01",
+          "evidence": [
+            {
+              "startUid": "u0358",
+              "endUid": "u0361",
+              "quote": "The hip of the world is the best place to see the forest rise."
+            },
+            {
+              "startUid": "u0375",
+              "endUid": "u0378",
+              "quote": "you came to visit us at the Planet of the Mookers?"
+            }
+          ]
+        }
+      ]
+    },
+    "p04": {
+      "label": "Forest",
+      "kind": "region",
+      "evidence": [
+        {
+          "startUid": "u0358",
+          "endUid": "u0361",
+          "quote": "The hip of the world is the best place to see the forest rise."
+        },
+        {
+          "startUid": "u0375",
+          "endUid": "u0378",
+          "quote": "The forest. Isn't this a beautiful place"
+        }
+      ]
+    },
+    "p05": {
+      "label": "Seeker’s Castle",
+      "kind": "castle",
+      "evidence": [
+        {
+          "startUid": "u0453",
+          "endUid": "u0454",
+          "quote": "can you pick out Seeker's Castle there?"
+        },
+        {
+          "startUid": "u0466",
+          "endUid": "u0466",
+          "quote": "Seeker's Castle is the top, the castle at the very top."
+        }
+      ]
+    },
+    "p06": {
+      "label": "Potion factory",
+      "kind": "building",
+      "evidence": [
+        {
+          "startUid": "u0463",
+          "endUid": "u0465",
+          "quote": "That building is quite a bit larger than the potion factory that you entered."
+        }
+      ],
+      "relations": [
+        {
+          "relation": "near",
+          "target": "p05",
+          "evidence": [
+            {
+              "startUid": "u0453",
+              "endUid": "u0454",
+              "quote": "can you pick out Seeker's Castle there?"
+            },
+            {
+              "startUid": "u0460",
+              "endUid": "u0460",
+              "quote": "there was a potion factory across the street."
+            },
+            {
+              "startUid": "u0462",
+              "endUid": "u0462",
+              "quote": "behind it, yeah, yeah, the factory"
+            }
+          ]
+        }
+      ],
+      "note": "The view shows a larger building that may be part of a complex. The exact position of the factory within it is unclear."
+    },
+    "p07": {
+      "label": "Excavator crash site",
+      "kind": "open ground",
+      "evidence": [
+        {
+          "startUid": "u0525",
+          "endUid": "u0528",
+          "quote": "leads you down the hill off to the side. A side of it you haven't been on before."
+        },
+        {
+          "startUid": "u0537",
+          "endUid": "u0542",
+          "quote": "there's a smash about 100 feet from you, on a flatter part of the terrain."
+        },
+        {
+          "startUid": "u0572",
+          "endUid": "u0574",
+          "quote": "as you approach, Skittle appears to rouse himself"
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p01",
+          "evidence": [
+            {
+              "startUid": "u0037",
+              "endUid": "u0038",
+              "quote": "landing here on the planet of the Mookers."
+            },
+            {
+              "startUid": "u0525",
+              "endUid": "u0528",
+              "quote": "leads you down the hill off to the side. A side of it you haven't been on before."
+            },
+            {
+              "startUid": "u0537",
+              "endUid": "u0542",
+              "quote": "there's a smash about 100 feet from you, on a flatter part of the terrain."
+            }
+          ]
+        }
+      ]
+    },
+    "p08": {
+      "label": "Flying excavator cockpit",
+      "kind": "vehicle cabin",
+      "evidence": [
+        {
+          "startUid": "u1060",
+          "endUid": "u1063",
+          "quote": "through the open rear window above the trunk of the excavator, into the piloting area where Tevren happens to be"
+        },
+        {
+          "startUid": "u1068",
+          "endUid": "u1069",
+          "quote": "it rolls down into the dark interior of the cockpit"
+        }
+      ],
+      "mobile": true
+    },
+    "p09": {
+      "label": "Paleolibrary",
+      "kind": "library",
+      "evidence": [
+        {
+          "startUid": "u1814",
+          "endUid": "u1817",
+          "quote": "it suddenly comes into a focus as a gigantic skull. And you enter through the nasal chambers."
+        },
+        {
+          "startUid": "u1818",
+          "endUid": "u1825",
+          "quote": "lined with carefully constructed shelving and covered with book after book."
+        },
+        {
+          "startUid": "u1928",
+          "endUid": "u1932",
+          "quote": "our Paleolibrary lending area"
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p01",
+          "evidence": [
+            {
+              "startUid": "u0037",
+              "endUid": "u0038",
+              "quote": "landing here on the planet of the Mookers."
+            },
+            {
+              "startUid": "u1784",
+              "endUid": "u1795",
+              "quote": "Runa and Asa lead you over… the… great, deep red fields of moss"
+            },
+            {
+              "startUid": "u1814",
+              "endUid": "u1817",
+              "quote": "it suddenly comes into a focus as a gigantic skull. And you enter through the nasal chambers."
+            }
+          ]
+        }
+      ]
+    },
+    "p10": {
+      "label": "Mookball field",
+      "kind": "playing field",
+      "evidence": [
+        {
+          "startUid": "u2351",
+          "endUid": "u2356",
+          "quote": "Asa… leads you over… to the playing field"
+        },
+        {
+          "startUid": "u2357",
+          "endUid": "u2359",
+          "quote": "enormous antlers, partway sticking up out of the ground, form two goals"
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p01",
+          "evidence": [
+            {
+              "startUid": "u0037",
+              "endUid": "u0038",
+              "quote": "landing here on the planet of the Mookers."
+            },
+            {
+              "startUid": "u1731",
+              "endUid": "u1736",
+              "quote": "the Mookball fields, not far away from here."
+            },
+            {
+              "startUid": "u2351",
+              "endUid": "u2356",
+              "quote": "Asa… leads you over… to the playing field"
+            }
+          ]
+        },
+        {
+          "relation": "near",
+          "target": "p09",
+          "evidence": [
+            {
+              "startUid": "u1928",
+              "endUid": "u1932",
+              "quote": "In a little while, you'll have to go over to the field to begin."
+            },
+            {
+              "startUid": "u2351",
+              "endUid": "u2356",
+              "quote": "Asa… leads you over… to the playing field"
+            }
+          ]
+        }
+      ]
+    },
+    "p11": {
+      "label": "Opposing team’s antler goal",
+      "kind": "goal",
+      "evidence": [
+        {
+          "startUid": "u2357",
+          "endUid": "u2359",
+          "quote": "enormous antlers, partway sticking up out of the ground, form two goals"
+        },
+        {
+          "startUid": "u2656",
+          "endUid": "u2657",
+          "quote": "right in front of the Mooker goal"
+        },
+        {
+          "startUid": "u2677",
+          "endUid": "u2682",
+          "quote": "right in front of these gigantic, towering antlers"
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p10",
+          "evidence": [
+            {
+              "startUid": "u2351",
+              "endUid": "u2356",
+              "quote": "Asa… leads you over… to the playing field"
+            },
+            {
+              "startUid": "u2357",
+              "endUid": "u2359",
+              "quote": "enormous antlers, partway sticking up out of the ground, form two goals"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "markers": [
+    {
+      "id": "l01",
+      "type": "presence",
+      "source": {
+        "startUid": "u0029",
+        "endUid": "u0036"
+      },
+      "actors": [
+        "party"
+      ],
+      "reading": "The party lands at the base of a soft, red moss-covered hill.",
+      "evidence": [
+        {
+          "startUid": "u0029",
+          "endUid": "u0036",
+          "quote": "you're at the base of a hill"
+        },
+        {
+          "startUid": "u0037",
+          "endUid": "u0038",
+          "quote": "landing here on the planet of the Mookers."
+        }
+      ],
+      "place": "p02"
+    },
+    {
+      "id": "l02",
+      "type": "movement",
+      "source": {
+        "startUid": "u0321",
+        "endUid": "u0330"
+      },
+      "actors": [
+        "party"
+      ],
+      "reading": "The party climbs to the hilltop where Runa is sitting. Wasbeer goes right up to him.",
+      "evidence": [
+        {
+          "startUid": "u0029",
+          "endUid": "u0036",
+          "quote": "you're at the base of a hill"
+        },
+        {
+          "startUid": "u0321",
+          "endUid": "u0330",
+          "quote": "They start walking up the hill"
+        },
+        {
+          "startUid": "u0337",
+          "endUid": "u0337",
+          "quote": "I'll definitely come closer, it's a pleasure to meet you, and I'll sit down right in front of it."
+        },
+        {
+          "startUid": "u0358",
+          "endUid": "u0361",
+          "quote": "The hip of the world is the best place to see the forest rise."
+        }
+      ],
+      "completion": "arrived",
+      "mode": "walk",
+      "from": "p02",
+      "to": "p03"
+    },
+    {
+      "id": "l03",
+      "type": "observation",
+      "source": {
+        "startUid": "u0352",
+        "endUid": "u0357"
+      },
+      "actors": [
+        "party"
+      ],
+      "reading": "The party watches Forest rise on a distant horizon. Islands and a wooded coast come into view, with castles and mountains beyond.",
+      "evidence": [
+        {
+          "startUid": "u0352",
+          "endUid": "u0357",
+          "quote": "in a break between the nearby clouds, a spray of clouds much further that give way to a flash of light on water."
+        },
+        {
+          "startUid": "u0358",
+          "endUid": "u0361",
+          "quote": "The hip of the world is the best place to see the forest rise."
+        },
+        {
+          "startUid": "u0365",
+          "endUid": "u0369",
+          "quote": "a coastline of a large forested continent appears."
+        },
+        {
+          "startUid": "u0375",
+          "endUid": "u0378",
+          "quote": "The forest. Isn't this a beautiful place"
+        }
+      ],
+      "observerPlace": "p03",
+      "place": "p04",
+      "mode": "remote"
+    },
+    {
+      "id": "l04",
+      "type": "observation",
+      "source": {
+        "startUid": "u0443",
+        "endUid": "u0444"
+      },
+      "actors": [
+        "Lyndria"
+      ],
+      "reading": "Runa gives Lyndria a brief close view of Forest far below, where the colorful Seeker’s Castle is identified.",
+      "evidence": [
+        {
+          "startUid": "u0358",
+          "endUid": "u0361",
+          "quote": "The hip of the world is the best place to see the forest rise."
+        },
+        {
+          "startUid": "u0443",
+          "endUid": "u0444",
+          "quote": "your visual field suddenly is replaced, and only Lyndria sees this"
+        },
+        {
+          "startUid": "u0453",
+          "endUid": "u0454",
+          "quote": "can you pick out Seeker's Castle there?"
+        },
+        {
+          "startUid": "u0457",
+          "endUid": "u0457",
+          "quote": "Was it the colorful one? Did we notice that?"
+        },
+        {
+          "startUid": "u0459",
+          "endUid": "u0459",
+          "quote": "Yes."
+        }
+      ],
+      "observerPlace": "p03",
+      "place": "p05",
+      "mode": "vision",
+      "context": "vision"
+    },
+    {
+      "id": "l05",
+      "type": "observation",
+      "source": {
+        "startUid": "u0460",
+        "endUid": "u0460"
+      },
+      "actors": [
+        "Lyndria"
+      ],
+      "reading": "The view picks out a possible larger complex containing the potion factory visited earlier. The potion closet damage helps place it.",
+      "evidence": [
+        {
+          "startUid": "u0443",
+          "endUid": "u0444",
+          "quote": "your visual field suddenly is replaced, and only Lyndria sees this"
+        },
+        {
+          "startUid": "u0462",
+          "endUid": "u0462",
+          "quote": "behind it, yeah, yeah, the factory"
+        },
+        {
+          "startUid": "u0463",
+          "endUid": "u0465",
+          "quote": "That building is quite a bit larger than the potion factory that you entered."
+        },
+        {
+          "startUid": "u0463",
+          "endUid": "u0465",
+          "quote": "the smashed potion closet that you saw."
+        }
+      ],
+      "observerPlace": "p03",
+      "place": "p06",
+      "mode": "vision",
+      "context": "vision"
+    },
+    {
+      "id": "l06",
+      "type": "movement",
+      "source": {
+        "startUid": "u0525",
+        "endUid": "u0528"
+      },
+      "actors": [
+        "party"
+      ],
+      "reading": "Runa leads the party down a different side of the hill. They hurry to Skittle at the crash on flatter ground.",
+      "evidence": [
+        {
+          "startUid": "u0525",
+          "endUid": "u0528",
+          "quote": "leads you down the hill off to the side. A side of it you haven't been on before."
+        },
+        {
+          "startUid": "u0530",
+          "endUid": "u0530",
+          "quote": "We follow, yep."
+        },
+        {
+          "startUid": "u0537",
+          "endUid": "u0542",
+          "quote": "there's a smash about 100 feet from you, on a flatter part of the terrain."
+        },
+        {
+          "startUid": "u0572",
+          "endUid": "u0574",
+          "quote": "as you approach, Skittle appears to rouse himself"
+        }
+      ],
+      "completion": "arrived",
+      "mode": "walk",
+      "from": "p03",
+      "to": "p07",
+      "route": [
+        {
+          "reading": "Descend a different side of the hill to reach the flatter ground."
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "type": "movement",
+      "source": {
+        "startUid": "u0693",
+        "endUid": "u0693"
+      },
+      "actors": [
+        "Tevren"
+      ],
+      "reading": "Tevren jumps to a foothold on the excavator’s tracks and gets far enough aboard to grasp the cockpit controls as it climbs.",
+      "evidence": [
+        {
+          "startUid": "u0693",
+          "endUid": "u0693",
+          "quote": "with your one foot on one of the tracks, and one arm hanging onto the outside of the excavator."
+        },
+        {
+          "startUid": "u0798",
+          "endUid": "u0798",
+          "quote": "Everyone else is on the ground."
+        },
+        {
+          "startUid": "u0879",
+          "endUid": "u0882",
+          "quote": "somehow, your grip on the slimy engine control lever is enough to keep you on board."
+        }
+      ],
+      "completion": "arrived",
+      "mode": "jump and climb",
+      "from": "p07",
+      "to": "p08"
+    },
+    {
+      "id": "l08",
+      "type": "movement",
+      "source": {
+        "startUid": "u1060",
+        "endUid": "u1063"
+      },
+      "actors": [
+        "Ariel’s Steel Defender"
+      ],
+      "reading": "Ariel throws the defender through the rear opening and it comes to rest inside the flying excavator.",
+      "evidence": [
+        {
+          "startUid": "u0887",
+          "endUid": "u0887",
+          "quote": "You're on the ground."
+        },
+        {
+          "startUid": "u1060",
+          "endUid": "u1063",
+          "quote": "through the open rear window above the trunk of the excavator, into the piloting area where Tevren happens to be"
+        },
+        {
+          "startUid": "u1068",
+          "endUid": "u1069",
+          "quote": "it rolls down into the dark interior of the cockpit"
+        }
+      ],
+      "completion": "arrived",
+      "mode": "thrown",
+      "from": "p07",
+      "to": "p08"
+    },
+    {
+      "id": "l09",
+      "type": "observation",
+      "source": {
+        "startUid": "u1066",
+        "endUid": "u1067"
+      },
+      "actors": [
+        "Ariel"
+      ],
+      "reading": "From below, Ariel observes the cockpit through her defender’s camera and later diagnoses the failing wing linkage.",
+      "evidence": [
+        {
+          "startUid": "u0887",
+          "endUid": "u0887",
+          "quote": "You're on the ground."
+        },
+        {
+          "startUid": "u1066",
+          "endUid": "u1067",
+          "quote": "kind of the ball-eye view of, like, what's going on inside the cockpit."
+        },
+        {
+          "startUid": "u1068",
+          "endUid": "u1069",
+          "quote": "it rolls down into the dark interior of the cockpit"
+        },
+        {
+          "startUid": "u1272",
+          "endUid": "u1275",
+          "quote": "there's something broken out there in that direction."
+        }
+      ],
+      "observerPlace": "p07",
+      "place": "p08",
+      "mode": "remote"
+    },
+    {
+      "id": "l10",
+      "type": "movement",
+      "source": {
+        "startUid": "u1466",
+        "endUid": "u1471"
+      },
+      "actors": [
+        "Tevren",
+        "Ariel’s Steel Defender"
+      ],
+      "reading": "On landing in the crash area, Tevren and the defender are thrown out of the cockpit and clear the scoop.",
+      "evidence": [
+        {
+          "startUid": "u1466",
+          "endUid": "u1471",
+          "quote": "Launching… both Tevren and Steel Defender upward"
+        },
+        {
+          "startUid": "u1466",
+          "endUid": "u1471",
+          "quote": "flying forward out the front, fortunately missing the scoop"
+        },
+        {
+          "startUid": "u1481",
+          "endUid": "u1482",
+          "quote": "give you a thumbs up"
+        },
+        {
+          "startUid": "u1483",
+          "endUid": "u1483",
+          "quote": "Steel Defender also bows."
+        }
+      ],
+      "completion": "arrived",
+      "mode": "ejected",
+      "from": "p08",
+      "to": "p07"
+    },
+    {
+      "id": "l11",
+      "type": "movement",
+      "source": {
+        "startUid": "u1784",
+        "endUid": "u1795"
+      },
+      "actors": [
+        "party"
+      ],
+      "reading": "Runa and Asa guide the party over mossy low hills and past the fossil ribs into the Paleolibrary, which occupies a giant skull.",
+      "evidence": [
+        {
+          "startUid": "u1784",
+          "endUid": "u1795",
+          "quote": "Runa and Asa lead you over… the… great, deep red fields of moss"
+        },
+        {
+          "startUid": "u1814",
+          "endUid": "u1817",
+          "quote": "beyond this gigantic fossil ribcage"
+        },
+        {
+          "startUid": "u1814",
+          "endUid": "u1817",
+          "quote": "it suddenly comes into a focus as a gigantic skull. And you enter through the nasal chambers."
+        },
+        {
+          "startUid": "u1818",
+          "endUid": "u1825",
+          "quote": "lined with carefully constructed shelving and covered with book after book."
+        }
+      ],
+      "completion": "arrived",
+      "mode": "walk",
+      "from": "p07",
+      "to": "p09",
+      "route": [
+        {
+          "reading": "Cross deep red moss fields and the crest of a low hill, then pass the giant fossil ribcage."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "type": "movement",
+      "source": {
+        "startUid": "u2351",
+        "endUid": "u2356"
+      },
+      "actors": [
+        "party"
+      ],
+      "reading": "Asa leads the party from the library to the Mookball field, where they play the opening round.",
+      "evidence": [
+        {
+          "startUid": "u1928",
+          "endUid": "u1932",
+          "quote": "In a little while, you'll have to go over to the field to begin."
+        },
+        {
+          "startUid": "u2351",
+          "endUid": "u2356",
+          "quote": "Asa… leads you over… to the playing field"
+        },
+        {
+          "startUid": "u2360",
+          "endUid": "u2363",
+          "quote": "Asa sits waiting to coach you."
+        },
+        {
+          "startUid": "u2677",
+          "endUid": "u2682",
+          "quote": "right in front of these gigantic, towering antlers"
+        }
+      ],
+      "completion": "arrived",
+      "mode": "walk",
+      "from": "p09",
+      "to": "p10"
+    },
+    {
+      "id": "l13",
+      "type": "movement",
+      "source": {
+        "startUid": "u2674",
+        "endUid": "u2675"
+      },
+      "actors": [
+        "Tevren",
+        "Wasbeer Pete"
+      ],
+      "reading": "Tevren teleports through a chain of teammates carrying his maps and Wasbeer sprints. Both reach the opposing goal.",
+      "evidence": [
+        {
+          "startUid": "u2660",
+          "endUid": "u2660",
+          "quote": "within 5 feet of a creature that's within 30 feet of you, and holding one of your adventure's maps."
+        },
+        {
+          "startUid": "u2674",
+          "endUid": "u2675",
+          "quote": "appears, disappears, reappears, disappears, reappears, still holding the Mookball."
+        },
+        {
+          "startUid": "u2677",
+          "endUid": "u2682",
+          "quote": "And with Wasbeer panting beside him, having just sprinted the entire length of the field"
+        },
+        {
+          "startUid": "u2677",
+          "endUid": "u2682",
+          "quote": "right in front of these gigantic, towering antlers"
+        }
+      ],
+      "completion": "arrived",
+      "mode": "teleport and run",
+      "from": "p10",
+      "to": "p11"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-time-watches",
+  "sessionYaml": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-session.yaml",
+  "source": {
+    "path": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-time-markers.json",
+    "sha256": "0d8997d4270880c6529c61681128f99854cf2e0b3164db3b5c09c5cfddca895a"
+  },
+  "transcript": {
+    "path": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript.md",
+    "sha256": "8c0e2d135434734ec64ae7d721f9b1f6e045d25730b707f33918b85ee3c73af0"
+  },
+  "dateAssessment": "The session manifest leaves the in-world dates blank. Runa establishes local night. The match follows a few hours after the agreement, with no precise watch or civil date established.",
+  "watches": [
+    {
+      "day": "Landing and excavator rescue",
+      "clock": "local",
+      "startWatch": null,
+      "endWatch": null,
+      "basis": "open",
+      "summary": "Runa calls it a night for watching. The excavator encounter follows nearby.",
+      "markers": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t06",
+        "t07",
+        "t08"
+      ]
+    },
+    {
+      "day": "Mookball that night",
+      "clock": "local",
+      "startWatch": null,
+      "endWatch": null,
+      "basis": "open",
+      "summary": "Runa schedules the game for tonight. It begins a few hours after the agreement.",
+      "markers": [
+        "t09",
+        "t10",
+        "t11"
+      ]
+    }
+  ]
+}

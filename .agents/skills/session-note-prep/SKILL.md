@@ -1,20 +1,19 @@
 ---
 name: session-note-prep
-description: Run or resume transcript cleanup, entity mapping, and exchange extraction for a prepared Taelgar session. Route requests for a written-source recap to generate-legacy-recap and requests for the full structured review to extract-session-structure.
+description: Run or resume transcript cleanup and the full structured review for a prepared Taelgar session. Support explicitly requested individual stages and route written-source recaps to generate-legacy-recap.
 ---
 
 # Session note prep
 
-For a recorded session, finish with the registered polished transcript, a current entity map, and the extracted exchanges. Resolve the campaign and session through the registry and use the existing bundle's single cleaned session manifest. [Prepare session source](../prepare-session-source/SKILL.md) owns bundle creation.
+For a recorded session, finish with the registered polished transcript, the eight structured extractions, the Markdown review, and the time-watch data. Resolve the campaign and session through the registry and use the existing bundle's single cleaned session manifest. [Prepare session source](../prepare-session-source/SKILL.md) owns bundle creation.
 
 Use [process-transcript](../process-transcript/SKILL.md) to check status. Reuse finalized, current outputs. Otherwise resume cleanup, polishing, and review from the bundle. Surface consequential unresolved decisions through that skill's review and resume there when answered. Continue once status reports `finalized: true` and `outputsCurrent: true`. Retain accepted uncertainty.
 
-Select the extraction the user requested.
+By default, go directly from the finalized transcript to [extract-session-structure](../extract-session-structure/SKILL.md). Its shared reading pass covers time, locations, played weather, environment, entities, interactions, segments, and combat. Inspect existing products for current provenance and adequate coverage, then reuse them where applicable. Follow the owning skills' procedures for changed inputs and preserve stable IDs, human decisions, and reviewed material.
 
-- **Default session prep.** Use [check-session-entities](../check-session-entities/SKILL.md), then [extract-entity-passages](../extract-entity-passages/SKILL.md). A session prep request covers meaningful exchanges across the session. Use the passage skill's whole-session mode unless the user names a narrower scope. Inspect and validate existing products first. A valid partial collection may still need additional exchanges. Preserve stable IDs, human decisions, comments, exclusions, and reviewed passages. Follow the owning skill's procedure for changed inputs.
-- **Full structured extraction.** Go directly from the finalized transcript to [extract-session-structure](../extract-session-structure/SKILL.md). Its shared reading pass includes entities and interactions. For a review-only request, use its review-only mode directly.
+For an explicitly narrower request, use the owning component skills. For entities and exchanges only, use [check-session-entities](../check-session-entities/SKILL.md) followed by [extract-entity-passages](../extract-entity-passages/SKILL.md). For a review-only request, use the structured coordinator's review-only mode directly.
 
-Report what was finalized, reused, or extracted and any material open questions. An ordinary run ends at the exchanges. Follow the requested scope for individual stages or a batch.
+Report what was finalized, reused, or extracted, link the review and watch data when produced, and surface material open questions.
 
 ## Recaps and written sessions
 

@@ -1,0 +1,325 @@
+{
+  "schemaVersion": "0.5-time-markers-draft",
+  "provenance": {
+    "sessionId": "stars-stories-002",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-session.yaml",
+    "sessionYamlSha256": "f381c55a213e037cd23e347f1c631f2244d1896a02d7adbdb541b1505ca8a011",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript.md",
+    "transcriptSha256": "8c0e2d135434734ec64ae7d721f9b1f6e045d25730b707f33918b85ee3c73af0",
+    "yamlDates": {
+      "start": null,
+      "end": null
+    }
+  },
+  "markers": [
+    {
+      "id": "t01",
+      "source": {
+        "startUid": "u0178",
+        "endUid": "u0184"
+      },
+      "reading": "After staring at the sky for a few tens of seconds, Lyndria notices that it seems to have moved.",
+      "evidence": [
+        {
+          "startUid": "u0178",
+          "endUid": "u0184",
+          "quote": "after a few tens of seconds staring, has the distinct impression that the sky has moved."
+        }
+      ],
+      "actors": [
+        "Lyndria"
+      ],
+      "duration": {
+        "text": "a few tens of seconds",
+        "unit": "minute",
+        "precision": "vague",
+        "basis": "DM gives the elapsed interval in seconds."
+      },
+      "completion": "completed"
+    },
+    {
+      "id": "t02",
+      "source": {
+        "startUid": "u0257",
+        "endUid": "u0259"
+      },
+      "reading": "The party pauses before approaching the antlered figure and completes the ritual to speak with animals.",
+      "evidence": [
+        {
+          "startUid": "u0257",
+          "endUid": "u0259",
+          "quote": "take a moment's pause before we approach to enable that option."
+        },
+        {
+          "startUid": "u0278",
+          "endUid": "u0279",
+          "quote": "Okay, so we finished the ritual."
+        }
+      ],
+      "duration": {
+        "text": "a moment’s pause",
+        "unit": "minute",
+        "precision": "vague",
+        "basis": "The table plays through the proposed brief pause and confirms the ritual is finished."
+      },
+      "completion": "completed"
+    },
+    {
+      "id": "t03",
+      "source": {
+        "startUid": "u0321",
+        "endUid": "u0330"
+      },
+      "reading": "A moment or two into the uphill approach, Runa stands and notices the party.",
+      "evidence": [
+        {
+          "startUid": "u0321",
+          "endUid": "u0330",
+          "quote": "But after a moment or two,"
+        }
+      ],
+      "duration": {
+        "text": "a moment or two",
+        "unit": "minute",
+        "precision": "vague",
+        "basis": "DM narrates the interval from the start of the approach to Runa stirring."
+      },
+      "completion": "completed"
+    },
+    {
+      "id": "t04",
+      "source": {
+        "startUid": "u0341",
+        "endUid": "u0344"
+      },
+      "reading": "It is night locally when the party sits with Runa and watches the turning sky.",
+      "evidence": [
+        {
+          "startUid": "u0341",
+          "endUid": "u0344",
+          "quote": "It's a beautiful night for watching."
+        }
+      ],
+      "time": {
+        "partOfDay": "night",
+        "precision": "approximate",
+        "basis": "Runa calls it a night for watching."
+      }
+    },
+    {
+      "id": "t05",
+      "source": {
+        "startUid": "u0443",
+        "endUid": "u0444"
+      },
+      "reading": "Lyndria’s view of the hillside gives way briefly to Runa’s magical view of the Forest far below.",
+      "evidence": [
+        {
+          "startUid": "u0443",
+          "endUid": "u0444",
+          "quote": "your visual field suddenly is replaced, and only Lyndria sees this"
+        },
+        {
+          "startUid": "u0445",
+          "endUid": "u0452",
+          "quote": "And just briefly, you see… this world far below, sprawled out beneath you."
+        }
+      ],
+      "actors": [
+        "Lyndria"
+      ],
+      "context": "vision"
+    },
+    {
+      "id": "t06",
+      "source": {
+        "startUid": "u0478",
+        "endUid": "u0482"
+      },
+      "reading": "The narration returns to Runa and the party on the hill as he turns away from Lyndria.",
+      "evidence": [
+        {
+          "startUid": "u0478",
+          "endUid": "u0482",
+          "quote": "Runa… backs away from Lyndria and turns to you, slowly."
+        }
+      ],
+      "relations": [
+        {
+          "type": "returns_to",
+          "target": "t04"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "source": {
+        "startUid": "u0952",
+        "endUid": "u0952"
+      },
+      "reading": "The strawberry jar stays in the air for a few seconds after the excavator flings it upward.",
+      "evidence": [
+        {
+          "startUid": "u0939",
+          "endUid": "u0942",
+          "quote": "a tiny object flings from the back of the excavator and arcs through the air."
+        },
+        {
+          "startUid": "u0952",
+          "endUid": "u0952",
+          "quote": "it's still in the air for a few seconds after it's launched out."
+        }
+      ],
+      "duration": {
+        "text": "a few seconds",
+        "unit": "minute",
+        "precision": "vague",
+        "basis": "DM explicitly rules on the interval after launch."
+      }
+    },
+    {
+      "id": "t08",
+      "source": {
+        "startUid": "u1498",
+        "endUid": "u1502"
+      },
+      "reading": "A brief opening for the party follows the landing, before two Mookers converge on the site.",
+      "evidence": [
+        {
+          "startUid": "u1498",
+          "endUid": "u1502",
+          "quote": "they will be here very shortly, so you have time for one quick action"
+        },
+        {
+          "startUid": "u1542",
+          "endUid": "u1550",
+          "quote": "two Mookers arriving from… different directions."
+        }
+      ],
+      "duration": {
+        "text": "very shortly",
+        "unit": "minute",
+        "precision": "vague",
+        "basis": "DM grants one quick action and then narrates the arrivals."
+      },
+      "completion": "completed"
+    },
+    {
+      "id": "t09",
+      "source": {
+        "startUid": "u1731",
+        "endUid": "u1736"
+      },
+      "reading": "The Mookers arrange the match for a few hours later. Library preparations occur in the interval before they play.",
+      "evidence": [
+        {
+          "startUid": "u1731",
+          "endUid": "u1736",
+          "quote": "crucial coming together to resolve this dispute in a few hours on the Mookball fields"
+        },
+        {
+          "startUid": "u1928",
+          "endUid": "u1932",
+          "quote": "In a little while, you'll have to go over to the field to begin."
+        },
+        {
+          "startUid": "u2177",
+          "endUid": "u2180",
+          "quote": "it's time for the game."
+        },
+        {
+          "startUid": "u2351",
+          "endUid": "u2356",
+          "quote": "Asa… leads you over… to the playing field"
+        }
+      ],
+      "duration": {
+        "text": "a few hours",
+        "unit": "hour",
+        "precision": "vague",
+        "basis": "Stated schedule, followed by training and the played match. No later measurement is given."
+      }
+    },
+    {
+      "id": "t10",
+      "source": {
+        "startUid": "u1933",
+        "endUid": "u1933"
+      },
+      "reading": "Tevren spends a few minutes leafing through the Mookball book while the team prepares.",
+      "evidence": [
+        {
+          "startUid": "u1933",
+          "endUid": "u1933",
+          "quote": "I wanna just flip through the book for a few minutes"
+        },
+        {
+          "startUid": "u1964",
+          "endUid": "u1964",
+          "quote": "that's what you learn leafing through, the history and philosophy of the ancient game of Mookball."
+        }
+      ],
+      "actors": [
+        "Tevren"
+      ],
+      "duration": {
+        "text": "a few minutes",
+        "unit": "minute",
+        "precision": "vague",
+        "basis": "Tevren names the interval and the DM resolves the reading."
+      },
+      "completion": "completed",
+      "relations": [
+        {
+          "type": "during",
+          "target": "t09"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "source": {
+        "startUid": "u2351",
+        "endUid": "u2356"
+      },
+      "reading": "The party reaches the Mookball field for the game arranged for that night, and plays the opening round.",
+      "evidence": [
+        {
+          "startUid": "u1619",
+          "endUid": "u1624",
+          "quote": "resolved by a game of Mookball… tonight."
+        },
+        {
+          "startUid": "u2351",
+          "endUid": "u2356",
+          "quote": "Asa… leads you over… to the playing field"
+        },
+        {
+          "startUid": "u2677",
+          "endUid": "u2682",
+          "quote": "Tevren lobs the ball right through the goal."
+        }
+      ],
+      "time": {
+        "partOfDay": "night",
+        "precision": "approximate",
+        "basis": "Runa’s stated schedule is borne out by the game being played."
+      }
+    }
+  ],
+  "yamlCheck": {
+    "status": "compatible",
+    "dateAnchor": "The manifest gives no in-world dates. Runa establishes local night on the hill and schedules the Mookball game for tonight.",
+    "expectedDateBoundaries": null,
+    "supportedDateBoundaries": null,
+    "evidence": [
+      "t04",
+      "t05",
+      "t06",
+      "t09",
+      "t10",
+      "t11"
+    ],
+    "explanation": "The party lands on the Planet of the Mookers, spends a few hours before opening play at Mookball, and ends during that game. No civil date or midnight crossing is established. Lyndria’s remote view contributes no separate clock."
+  }
+}

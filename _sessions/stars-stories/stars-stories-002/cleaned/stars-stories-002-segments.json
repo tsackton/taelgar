@@ -1,0 +1,276 @@
+{
+  "schemaVersion": "0.1-transcript-segments-draft",
+  "provenance": {
+    "sessionId": "stars-stories-002",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-session.yaml",
+    "sessionYamlSha256": "f381c55a213e037cd23e347f1c631f2244d1896a02d7adbdb541b1505ca8a011",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript.md",
+    "transcriptSha256": "8c0e2d135434734ec64ae7d721f9b1f6e045d25730b707f33918b85ee3c73af0"
+  },
+  "segments": [
+    {
+      "id": "s001",
+      "source": {
+        "startUid": "u0001",
+        "endUid": "u0005"
+      },
+      "category": "table_talk"
+    },
+    {
+      "id": "s002",
+      "source": {
+        "startUid": "u0006",
+        "endUid": "u0028"
+      },
+      "category": "session_framing"
+    },
+    {
+      "id": "s003",
+      "source": {
+        "startUid": "u0029",
+        "endUid": "u0104"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s004",
+      "source": {
+        "startUid": "u0105",
+        "endUid": "u0111"
+      },
+      "category": "table_talk"
+    },
+    {
+      "id": "s005",
+      "source": {
+        "startUid": "u0112",
+        "endUid": "u0121"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s006",
+      "source": {
+        "startUid": "u0122",
+        "endUid": "u0137"
+      },
+      "category": "table_talk"
+    },
+    {
+      "id": "s007",
+      "source": {
+        "startUid": "u0138",
+        "endUid": "u0166"
+      },
+      "category": "session_framing"
+    },
+    {
+      "id": "s008",
+      "source": {
+        "startUid": "u0167",
+        "endUid": "u0289"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s009",
+      "source": {
+        "startUid": "u0290",
+        "endUid": "u0302"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s010",
+      "source": {
+        "startUid": "u0303",
+        "endUid": "u0698"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s011",
+      "source": {
+        "startUid": "u0699",
+        "endUid": "u1483"
+      },
+      "category": "combat"
+    },
+    {
+      "id": "s012",
+      "source": {
+        "startUid": "u1484",
+        "endUid": "u1867"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s013",
+      "source": {
+        "startUid": "u1868",
+        "endUid": "u1876"
+      },
+      "category": "table_talk"
+    },
+    {
+      "id": "s014",
+      "source": {
+        "startUid": "u1877",
+        "endUid": "u2020"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s015",
+      "source": {
+        "startUid": "u2021",
+        "endUid": "u2092"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s016",
+      "source": {
+        "startUid": "u2093",
+        "endUid": "u2140"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s017",
+      "source": {
+        "startUid": "u2141",
+        "endUid": "u2151"
+      },
+      "category": "table_talk"
+    },
+    {
+      "id": "s018",
+      "source": {
+        "startUid": "u2152",
+        "endUid": "u2174"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s019",
+      "source": {
+        "startUid": "u2175",
+        "endUid": "u2184"
+      },
+      "category": "table_talk"
+    },
+    {
+      "id": "s020",
+      "source": {
+        "startUid": "u2185",
+        "endUid": "u2239"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s021",
+      "source": {
+        "startUid": "u2240",
+        "endUid": "u2266"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s022",
+      "source": {
+        "startUid": "u2267",
+        "endUid": "u2286"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s023",
+      "source": {
+        "startUid": "u2287",
+        "endUid": "u2298"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s024",
+      "source": {
+        "startUid": "u2299",
+        "endUid": "u2318"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s025",
+      "source": {
+        "startUid": "u2319",
+        "endUid": "u2322"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s026",
+      "source": {
+        "startUid": "u2323",
+        "endUid": "u2350"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s027",
+      "source": {
+        "startUid": "u2351",
+        "endUid": "u2390"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s028",
+      "source": {
+        "startUid": "u2391",
+        "endUid": "u2423"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s029",
+      "source": {
+        "startUid": "u2424",
+        "endUid": "u2440"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s030",
+      "source": {
+        "startUid": "u2441",
+        "endUid": "u2552"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s031",
+      "source": {
+        "startUid": "u2553",
+        "endUid": "u2688"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s032",
+      "source": {
+        "startUid": "u2689",
+        "endUid": "u2771"
+      },
+      "category": "meta_discussion"
+    },
+    {
+      "id": "s033",
+      "source": {
+        "startUid": "u2772",
+        "endUid": "u2833"
+      },
+      "category": "table_talk"
+    }
+  ]
+}

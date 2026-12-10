@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-weather-observations",
+  "provenance": {
+    "sessionId": "stars-stories-002",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-session.yaml",
+    "sessionYamlSha256": "f381c55a213e037cd23e347f1c631f2244d1896a02d7adbdb541b1505ca8a011",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript.md",
+    "transcriptSha256": "8c0e2d135434734ec64ae7d721f9b1f6e045d25730b707f33918b85ee3c73af0"
+  },
+  "observations": [
+    {
+      "id": "w01",
+      "date": "From the landing to stargazing with Runa that night",
+      "place": "Landing hill at the Hip of the World, Planet of the Mookers",
+      "weather": "Clouds begin to part above the landing hill. Gaps in the nearby cloud later reveal a more distant bank of clouds.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u0029",
+          "endUid": "u0036",
+          "quote": "clouds in the sky are beginning to part."
+        },
+        {
+          "startUid": "u0341",
+          "endUid": "u0344",
+          "quote": "It's a beautiful night for watching."
+        },
+        {
+          "startUid": "u0352",
+          "endUid": "u0357",
+          "quote": "in a break between the nearby clouds, a spray of clouds much further that give way to a flash of light on water."
+        },
+        {
+          "startUid": "u0358",
+          "endUid": "u0361",
+          "quote": "The hip of the world is the best place to see the forest rise."
+        }
+      ]
+    },
+    {
+      "id": "w02",
+      "date": "At the start of that night’s Mookball game",
+      "place": "Mookball field, Planet of the Mookers",
+      "weather": "Mist veils the upper reaches of the giant fossil ribs above the playing field.",
+      "review": "proposed",
+      "evidence": [
+        {
+          "startUid": "u1619",
+          "endUid": "u1624",
+          "quote": "resolved by a game of Mookball… tonight."
+        },
+        {
+          "startUid": "u2351",
+          "endUid": "u2356",
+          "quote": "looming high above you, ascending into the mist, are the great ancient fossil ribs"
+        }
+      ]
+    }
+  ]
+}
