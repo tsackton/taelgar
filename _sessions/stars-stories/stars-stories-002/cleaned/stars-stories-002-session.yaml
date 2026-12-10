@@ -1,0 +1,66 @@
+schemaVersion: '1.0'
+sourceType: transcript
+scope: session
+campaign: stars
+sessionNumber: '2'
+realWorldDate: 2026-12-08
+drStart: null
+drEnd: null
+drStartTime: null
+drEndTime: null
+participants:
+- name: Eric Rosenbaum
+  gameRole: DM
+  transcriptIdentifiers:
+  - Eric Rosenbaum
+- name: David Kong
+  gameRole: Ariel
+  transcriptIdentifiers:
+  - David S. Kong
+- name: Mike Sackton
+  gameRole: Merrin Sweetwater
+  transcriptIdentifiers:
+  - Mike
+- name: Tim Sackton
+  gameRole: Tevren
+  transcriptIdentifiers:
+  - Tim Sackton
+- name: Kate Sackton
+  gameRole: Lyndria
+  transcriptIdentifiers:
+  - Kate Sackton
+- name: David Schwartz
+  gameRole: Wasbeer Pete
+  transcriptIdentifiers:
+  - Rev. David Schwartz (he/him)
+sourceInputPath: /Users/tim/Library/Mobile Documents/iCloud~md~obsidian/Documents/Taelgar/_sessions/stars-stories/stars-stories-002/sources/GMT20261209-014433_Recording.transcript.vtt
+sourceAudioPath: /Users/tim/Documents/RPGs/sessions/recordings/stars-stories/ep-02/GMT20261209-014433_Recording.m4a
+sourceConfigPath: /Users/tim/Library/Mobile Documents/iCloud~md~obsidian/Documents/Taelgar/_sessions/stars-stories/stars-stories-002/sources/stars-stories-ep02-source-prep.yaml
+participantsPath: /Users/tim/Library/Mobile Documents/iCloud~md~obsidian/Documents/Taelgar/_sessions/stars-stories/stars-stories-002/sources/stars-stories-participants.yaml
+preparedSourcePath: /Users/tim/Library/Mobile Documents/iCloud~md~obsidian/Documents/Taelgar/_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-source-prepared.md
+supplementalSources:
+- original: /Users/tim/Documents/RPGs/sessions/recordings/stars-stories/ep-02/GMT20261209-014433_RecordingnewChat.txt
+  sourcePath: /Users/tim/Documents/RPGs/sessions/recordings/stars-stories/ep-02/GMT20261209-014433_RecordingnewChat.txt
+  archivedPath: /Users/tim/Library/Mobile Documents/iCloud~md~obsidian/Documents/Taelgar/_sessions/stars-stories/stars-stories-002/sources/supplemental/01-GMT20261209-014433_RecordingnewChat.txt
+speakerMappingsPath: /Users/tim/Library/Mobile Documents/iCloud~md~obsidian/Documents/Taelgar/_sessions/stars-stories/stars-stories-002/sources/stars-stories-ep02-speaker-mappings.json
+transcriptFormat: vtt
+speakerStatsPath: /Users/tim/Library/Mobile Documents/iCloud~md~obsidian/Documents/Taelgar/_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-speaker-stats.json
+
+transcriptProcessing:
+  version: 1
+  status: complete_with_uncertainty
+  units: 2833
+  issues: 0
+  artifacts:
+    original:
+      path: sources/GMT20261209-014433_Recording.transcript.vtt
+      sha256: a053d5135d2e43e7388ab6a3e604b3909432bc684a20f05a7e7e9dd05174f0f1
+    prepared:
+      path: cleaned/stars-stories-002-source-prepared.md
+      sha256: 9b021fdb779adabf17fe48398c566190d8e36eb3519c8fc2612215dbdea5b5bf
+    cleaned:
+      path: cleaned/stars-stories-002-source-cleaned.md
+      sha256: 164af3d84f791fd6d3ebe77f5fd1b5930b7a7d85ef9ec555188ec06044bf4b67
+    polishedMarkdown:
+      path: cleaned/stars-stories-002-transcript.md
+      sha256: 8c0e2d135434734ec64ae7d721f9b1f6e045d25730b707f33918b85ee3c73af0

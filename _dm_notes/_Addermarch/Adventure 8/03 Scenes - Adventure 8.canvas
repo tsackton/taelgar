@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"solenna-group","type":"group","x":-590,"y":360,"width":1670,"height":390,"label":"Solenna in Roscombe · June 30–July 1"},
+		{"id":"journey-group","type":"group","x":-30,"y":920,"width":1650,"height":340,"label":"Journey · Roscombe to Valcroix"},
+		{"id":"before-solenna","type":"file","file":"_dm_notes/_Addermarch/Adventure 8/Scene Templates/Adventure 8 S02 - Addermarch before Solenna.md","x":20,"y":0,"width":460,"height":220,"color":"5"},
+		{"id":"solenna","type":"file","file":"_dm_notes/_Addermarch/Adventure 8/Scene Templates/Adventure 8 S03 - Solenna Background.md","x":20,"y":420,"width":460,"height":280,"color":"5"},
+		{"id":"visitor","type":"file","file":"_dm_notes/_Addermarch/Adventure 8/Scene Templates/Adventure 8 S04A - The Visitor and the Cursed Sword.md","x":620,"y":450,"width":430,"height":225},
+		{"id":"leaving","type":"file","file":"_dm_notes/_Addermarch/Adventure 8/Scene Templates/Adventure 8 S05 - Leaving Roscombe.md","x":0,"y":980,"width":440,"height":220,"color":"5"},
+		{"id":"watch","type":"file","file":"_dm_notes/_Addermarch/Adventure 8/Scene Templates/Adventure 8 S06 - Through Torvaine Forest.md","x":585,"y":980,"width":440,"height":220,"color":"5"},
+		{"id":"valcroix","type":"file","file":"_dm_notes/_Addermarch/Adventure 8/Scene Templates/Adventure 8 S07 - Down the Umber to Valcroix.md","x":1170,"y":980,"width":420,"height":220,"color":"5"},
+		{"id":"caradoc","type":"file","file":"_dm_notes/_Addermarch/Adventure 8/Scene Templates/Adventure 8 S01 - Conversation with Caradoc.md","x":-680,"y":-170,"width":460,"height":280,"color":"4"}
+	],
+	"edges":[
+		{"id":"back-to-town","fromNode":"caradoc","fromSide":"right","toNode":"before-solenna","toSide":"left","label":"work complete"},
+		{"id":"feast-opens","fromNode":"before-solenna","fromSide":"bottom","toNode":"solenna","toSide":"top","label":"June 30"},
+		{"id":"fair-story","fromNode":"solenna","fromSide":"right","toNode":"visitor","toSide":"left","label":"at the fair"},
+		{"id":"take-the-road","fromNode":"solenna","fromSide":"bottom","toNode":"leaving","toSide":"top","label":"when ready to leave"},
+		{"id":"climb-to-watch","fromNode":"leaving","fromSide":"right","toNode":"watch","toSide":"left","label":"into the hills"},
+		{"id":"reach-umber","fromNode":"watch","fromSide":"right","toNode":"valcroix","toSide":"left","label":"down to the river"}
+	]
+}

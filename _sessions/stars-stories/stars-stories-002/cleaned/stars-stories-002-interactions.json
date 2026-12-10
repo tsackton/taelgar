@@ -1,0 +1,2407 @@
+{
+  "schemaVersion": 1,
+  "sessionYaml": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-session.yaml",
+  "inputs": {
+    "transcript": {
+      "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+      "sha256": "8c0e2d135434734ec64ae7d721f9b1f6e045d25730b707f33918b85ee3c73af0"
+    },
+    "entityMap": {
+      "path": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-entity-map.json",
+      "sha256": "8b99a2e65c171d91839a4a00bc7321f388422d9f47e4b3c9fb5ccd56d4e529d1"
+    }
+  },
+  "interactions": [
+    {
+      "id": "i001",
+      "title": "The opening recap and the trip by potion",
+      "entities": [
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e003",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e010",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e002",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e004",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e005",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e006",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e007",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e008",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e009",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e011",
+          "role": "supporting",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u0010",
+        "endUid": "u0028"
+      },
+      "lines": [
+        "%% u0010:0-23, u0011:0-124, u0012:0-39, u0013:0-103, u0014:0-90, u0015:0-90, u0016:0-48, u0017:0-127, u0018:0-112, u0019:0-108, u0020:0-19 %%",
+        "DM: ((Earlier recap)) Then, a strange black-bearded creature hid you from… a guild? Or something? Inside a little sphere covered with stars and moons. He mentioned… Shoving you through it, that you'd need a going-home potion, and you appeared in a forest. Washed the muck and yuck off Buddy the Mouse, followed him to Seeker's Castle for a snack. Seeker himself being away on his ship somewhere. You met Zerpy the Gnome in an observatory and heard a strange message from the stars about a hat and needing help from someone. Then you discovered the potion closet had been smashed by an excavator, from which antlers were seen poking out. At the potion factory, you learned they can't make going-home potions there, but instead, you got the potion that took you here.",
+        "",
+        "%% u0021:0-28, u0022:0-38, u0023:0-11, u0024:0-67, u0025:0-115, u0026:0-78, u0027:0-46, u0028:0-33 %%",
+        "DM: With 3 chants of the phrase: Glorm Butts. Glorm Butts. Glorm Butts. And a poof! You vanished without having first read the entire sign, describing… all of the warnings, caveats, and advice with respect to the use of the potions made at the factory, which include… the importance of bringing along with you your going-home potion, which… alas! You have forgotten. ((New scene))",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: There we go. Let's see, let me just start that…",
+          "Lyndria: Bye.",
+          "DM: And so we begin.",
+          "Audio shared by Eric Rosenbaum: Oh, that's a little too loud, probably?",
+          "DM: Session 2 of the Taelgar Stars and Stories crossover. Our heroes, having just imbibed a potion to take them to the planet of the Mookers."
+        ],
+        "after": [
+          "DM: Where the ground is covered by a soft red moss. And you're at the base of a hill, and looking up, you can see that clouds in the sky are beginning to part. Turning around, the horizon is… strangely close. The landscape itself appears to be… rounded. There's… strange things about the ground, which you can investigate. And… something, or… someone at the top of the hill.",
+          "DM: So let's maybe do… A quick description of each of you and your initial reaction to landing here on the planet of the Mookers.",
+          "Merrin Sweetwater: Though… Merrin is a… you know, slightly… middle-aged halfling. Kinda… cozy-looking… Actually, I actually have to admit, I forget what my description of him was last time, so it's possible his appearance has changed. Over the last.",
+          "DM: It wouldn't be the first time that happened in Stars and Stories.",
+          "Merrin Sweetwater: But… His vibe hasn't changed, right? Like, you know, sort of curly brown, slightly graying hair, you know, well-made clothes with yellow and green, and sort of… middle class, but… proud of his clothing kind of vibe. He doesn't really have any weapons, right? Like, he's… he's… he's not armed or armored. I mean, he came here with nothing. He doesn't seem too bothered by that. There's… he has a… he has kind of a, you know, he tends to observe the… you know, he's looking around, like, he sort of… [garbled] aware of being in unfamiliar places, right? And, kind of his first reaction is to sort of bend down and feel the… Feel the… is this, like, soft, prickly? Like, he bends down and kind of is patting the moss, like, he's sort of interested in… in… what… what… what kind of thing is it, right? Like, is this… is this a living thing? Is it… is it artificial? Is it… it's a strange color? You know, he seems interested in the plants."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i002",
+      "title": "Wasbeer recalls Other Mouse’s report about the antlers",
+      "entities": [
+        {
+          "id": "e013",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e009",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e014",
+          "role": "cameo",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u0209",
+        "endUid": "u0229"
+      },
+      "lines": [
+        "%% u0209:0-95, u0210:0-73, u0211:0-116, u0212:0-40 %%",
+        "DM: You've just watched it in silhouette against the sky from below, at the top of the hill. It is… it has appeared to have sort of crouched down, and since you haven't made much sound since arriving, it hasn't noticed you. It looks like it was a quadrupedal creature, but it has these huge holmit antlers sticking out of its head.",
+        "",
+        "%% u0213:0-13 %%",
+        "((Brief interruption))",
+        "",
+        "%% u0214:0-22 %%",
+        "DM: Looking the other way.",
+        "",
+        "%% u0215:0-113 %%",
+        "Wasbeer Pete: What were the antlers in the potion cla- was there something about antlers in the potion closet that was smashed?",
+        "",
+        "%% u0216:0-99, u0217:0-35, u0218:0-28, u0219:0-11 %%",
+        "DM: Other Mouse, I think it was, at the potion factory, the one in the striped shirt and stylish pants, mentioned seeing a pair of antlers poking out of the excavator as it fled.",
+        "",
+        "%% u0220:0-43, u0221:0-21 %%",
+        "Wasbeer Pete: It's… it's… it's the potion closet smasher. Everybody very quiet.",
+        "",
+        "%% u0222:0-29 %%",
+        "Lyndria: Are you gonna sneak up on it?",
+        "",
+        "%% u0223:0-16, u0224:0-10, u0225:0-17, u0226:0-15 %%",
+        "((Brief aside))",
+        "",
+        "%% u0227:0-79 %%",
+        "Wasbeer Pete: Said maybe it knows where the potions are? Yeah, I'll… should I sneak up on it?",
+        "",
+        "%% u0228:0-22 %%",
+        "Ariel: Ariel… You could just…",
+        "",
+        "%% u0229:0-23 %%",
+        "Lyndria: Go introduce ourselves.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: And as you're standing around, smelling the stinky… and… feeling the stones on the ground or nibbling the moss, as you may be doing, or staring into the sky or just complaining that there's no mall nearby, you hear a sound from up the hill. They're kind of, like…",
+          "DM: And you see the outline at the top of the hill of an enormous creature with… great big pair of antlers.",
+          "Merrin Sweetwater: [garbled].",
+          "Lyndria: Sure.",
+          "Merrin Sweetwater: Can you be slightly more specific about… is it… are we talking about a quadruped? A biped? A… a… Well, you…"
+        ],
+        "after": [
+          "Ariel: Ariel reaches into, her pocket and pulls out, like, a little, a little device. Eric, this is a, general-purpose electronic tool that I have that, I can, like, pop over in one thing that it has an optic and a camera on it. So, I'm just gonna take a look, with my device. How far away is the, is the, creature?",
+          "DM: You're about… I don't know, you're pretty close, you're just, like, 50 feet down…",
+          "Merrin Sweetwater: Total.",
+          "DM: From it.",
+          "DM: And, from behind, you can see that it has, grayish-brown… Fur? That looks… it shows signs of an aging creature. The antlers, similarly, are not of a young animal. They have… not the smooth and even fuzzy covering of… an antlered creature in its prime. Although, admittedly, you'd only know that from nature documentaries. You'd never actually seen an animal of this size in person, probably."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i003",
+      "title": "Runa welcomes the travelers and watches the forest rise",
+      "entities": [
+        {
+          "id": "e014",
+          "role": "star",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u0321",
+        "endUid": "u0378"
+      },
+      "lines": [
+        "%% u0321:0-31, u0322:0-77, u0323:0-27, u0324:0-54, u0325:0-49, u0326:0-120, u0327:0-11, u0328:0-82, u0329:0-29, u0330:0-71 %%",
+        "DM: They start walking up the hill making… non-threatening sounds of walking on moss, which is relatively quiet. But after a moment or two, there's another sound, like the one you heard earlier of the creature as it lifts its body up from its… comfortable sitting position and ponderously turns the enormous antlers around. And you see… the ancient and wise face of a moose. As it scans the area, and you notice its eyes focus on you, and it startles. Moop! And it, it sort of… it's Day… stumbles up to its… its feet, with clear evidence of… arthritic joints.",
+        "",
+        "%% u0331:0-23, u0332:0-27 %%",
+        "DM: Well then… Come closer. It's nice to have visitors.",
+        "",
+        "%% u0333:0-20 %%",
+        "Lyndria: Which we understand.",
+        "",
+        "%% u0334:0-45 %%",
+        "DM: Oh, yeah, it's in… A language you understand.",
+        "",
+        "%% u0335:0-5, u0336:0-15 %%",
+        "((Table prompt))",
+        "",
+        "%% u0337:0-97 %%",
+        "Wasbeer Pete: I'll definitely come closer, it's a pleasure to meet you, and I'll sit down right in front of it.",
+        "",
+        "%% u0338:0-18, u0339:0-47, u0340:0-28 %%",
+        "DM: Hello, little one. You've clearly come up from the forest somehow. I'd love to hear that story.",
+        "",
+        "%% u0341:0-42, u0342:0-56, u0343:0-77, u0344:0-15 %%",
+        "DM: It's a beautiful night for watching. Look. And, as Lyndria had noticed, indeed, the sky is turning, and as you sit and watch with this creature, who introduces himself as… Runa, a paleo Mooker.",
+        "",
+        "%% u0345:0-30, u0346:0-32, u0347:0-47 %%",
+        "DM: You see the sky change slowly. The strange scattering of stars gives way to something rising over the horizon.",
+        "",
+        "%% u0348:0-21, u0349:0-19, u0350:0-4, u0351:0-6 %%",
+        "DM: Is it rising, Tevren? Or are you turning? Yes. ((Unclear interjection))",
+        "",
+        "%% u0352:0-59, u0353:0-31, u0354:0-34, u0355:0-9, u0356:0-56, u0357:0-37 %%",
+        "DM: And you see… Between… in a break between the nearby clouds, a spray of clouds much further that give way to a flash of light on water. And as this second horizon in the distance, rises above the edge of this hill that you're on.",
+        "",
+        "%% u0358:0-14, u0359:0-21, u0360:0-41, u0361:0-10 %%",
+        "DM: Runa says, “Yes. The hip of the world is the best place to see the forest rise. Just wait.”",
+        "",
+        "%% u0362:0-46, u0363:0-51, u0364:0-30 %%",
+        "DM: And you see… in the shimmering, distant water, what appear to be islands, with tiny trees on them. Hard to estimate the distance.",
+        "",
+        "%% u0365:0-114, u0366:0-127, u0367:0-38, u0368:0-34, u0369:0-76 %%",
+        "DM: A few of the islands seem to have very geometric shapes to them, in fact. There's a circular one and a square one which, if you're familiar with agriculture, you could see has very rectilinear farms spread out across it. And then a coastline of a large forested continent appears. And there you see some structures. Little castles. Although it's far enough, it's hard to make out the details.",
+        "",
+        "%% u0370:0-43, u0371:0-38, u0372:0-77, u0373:0-11, u0374:0-16 %%",
+        "DM: And then, alongside the forest, rising… Up… into the clouds, a range of mountains. One of which is sparkling in a range of pastel blue, purple, and pink colors, on another… sparkling white.",
+        "",
+        "%% u0375:0-15, u0376:0-11, u0377:0-47, u0378:0-71 %%",
+        "DM: And Runa sighs, “The forest. Isn't this a beautiful place we li- we live in? Now, how did you say you came to visit us at the Planet of the Mookers?”",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: Not an unreasonable guess.",
+          "Merrin Sweetwater: Like, we could be on the body of a dead creature. This whole thing could be a… maybe that's going too far, but…",
+          "DM: Who said dead? Just kidding.",
+          "Merrin Sweetwater: I guess nobody. Let's go, let's go talk to the.",
+          "Tevren: Yeah."
+        ],
+        "after": [
+          "Lyndria: We traveled by potion. Do you have potion craft here?",
+          "DM: Potion craft. Why, yes, there has been much discussion of potions of late although not much movement that I know of… That is one of the reasons I am watching.",
+          "Lyndria: Do you watch… to see… signs that will give you ideas for potions? Are you looking for inspiration?",
+          "DM: Runa tips his antlers in puzzlement. “No, you'd have to ask the mechanicals about that, I suppose. We paleos are mostly students of the… Ancients and… Of the powers, and of the wisdom that flow from them. They're all around us, you know.” He pats the ground with his enormous, hooved forelimb. That's why they call this… The hip of the world. Shit, the pelvis.",
+          "DM: At any rate, you might be interested in visiting the library at some point, if you're interested."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i004",
+      "title": "Runa explains what the Paleos study",
+      "entities": [
+        {
+          "id": "e014",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e016",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e015",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e010",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u0379",
+        "endUid": "u0396"
+      },
+      "lines": [
+        "%% u0379:0-53 %%",
+        "Lyndria: We traveled by potion. Do you have potion craft here?",
+        "",
+        "%% u0380:0-13, u0381:0-60, u0382:0-42, u0383:0-41 %%",
+        "DM: Potion craft. Why, yes, there has been much discussion of potions of late although not much movement that I know of… That is one of the reasons I am watching.",
+        "",
+        "%% u0384:0-65, u0385:0-32 %%",
+        "Lyndria: Do you watch… to see… signs that will give you ideas for potions? Are you looking for inspiration?",
+        "",
+        "%% u0386:0-36, u0387:0-60, u0388:0-47, u0389:0-38, u0390:0-20, u0391:0-32, u0392:0-19, u0393:0-35, u0394:0-48, u0395:0-16 %%",
+        "DM: Runa tips his antlers in puzzlement. “No, you'd have to ask the mechanicals about that, I suppose. We paleos are mostly students of the… Ancients and… Of the powers, and of the wisdom that flow from them. They're all around us, you know.” He pats the ground with his enormous, hooved forelimb. That's why they call this… The hip of the world. Shit, the pelvis.",
+        "",
+        "%% u0396:0-97 %%",
+        "DM: At any rate, you might be interested in visiting the library at some point, if you're interested.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: Runa says, “Yes. The hip of the world is the best place to see the forest rise. Just wait.”",
+          "DM: And you see… in the shimmering, distant water, what appear to be islands, with tiny trees on them. Hard to estimate the distance.",
+          "DM: A few of the islands seem to have very geometric shapes to them, in fact. There's a circular one and a square one which, if you're familiar with agriculture, you could see has very rectilinear farms spread out across it. And then a coastline of a large forested continent appears. And there you see some structures. Little castles. Although it's far enough, it's hard to make out the details.",
+          "DM: And then, alongside the forest, rising… Up… into the clouds, a range of mountains. One of which is sparkling in a range of pastel blue, purple, and pink colors, on another… sparkling white.",
+          "DM: And Runa sighs, “The forest. Isn't this a beautiful place we li- we live in? Now, how did you say you came to visit us at the Planet of the Mookers?”"
+        ],
+        "after": [
+          "Ariel: So, okay. And do you know this guy, Seeker? Dwarf.",
+          "DM: I've heard… tale of a Seeker, yes, in connection with… with potions, isn't it?",
+          "Ariel: Yeah, yeah, yeah, so here's the thing, here's the thing. We all ended up in, I think, Seeker's Lab, we don't know how. We all ended up there. And then we realized that we can get a potion that'll bring us all back to where we came from, because… You seem very nice, and this raccoon is really cute, I gotta say, but my little brother is at home, I'm very, kind of anxious to get back to him and my whole situation, and so… We're trying to figure out how to get home. Maybe you can… Relate to that feeling, but… that's kind of what we're trying to figure out here, and if you have any insights along those lines, that would be great.",
+          "DM: Well, perhaps you'd like to see Seeker's Castle, if that's where you're trying to get back to. You see, it's… and he points… with his enormous… hooved limb out at the landscape you see, slowly revolving in front of you. And he says, “Let me have a closer look.”",
+          "DM: And at this point, you notice the enormous antlers are actually covered with a delicate tracery of symbols and imagery. And as Runa visibly concentrates for a moment, they pulse with light, and he says, “Yes. What's… oh, that's odd. I suppose it didn't go… go so well down there. Something went wrong. Do you see?”"
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i005",
+      "title": "Runa shows Lyndria Seeker’s Castle",
+      "entities": [
+        {
+          "id": "e014",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e006",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e004",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e012",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e008",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u0397",
+        "endUid": "u0470"
+      },
+      "lines": [
+        "%% u0397:0-9, u0398:0-33, u0399:0-6 %%",
+        "Ariel: So, okay. And do you know this guy, Seeker? Dwarf.",
+        "",
+        "%% u0400:0-78 %%",
+        "DM: I've heard… tale of a Seeker, yes, in connection with… with potions, isn't it?",
+        "",
+        "%% u0401:0-118, u0402:0-22, u0403:0-103, u0404:0-65, u0405:0-110, u0406:0-43, u0407:0-43, u0408:0-121 %%",
+        "Ariel: Yeah, yeah, yeah, so here's the thing, here's the thing. We all ended up in, I think, Seeker's Lab, we don't know how. We all ended up there. And then we realized that we can get a potion that'll bring us all back to where we came from, because… You seem very nice, and this raccoon is really cute, I gotta say, but my little brother is at home, I'm very, kind of anxious to get back to him and my whole situation, and so… We're trying to figure out how to get home. Maybe you can… Relate to that feeling, but… that's kind of what we're trying to figure out here, and if you have any insights along those lines, that would be great.",
+        "",
+        "%% u0409:0-124, u0410:0-31, u0411:0-63, u0412:0-39 %%",
+        "DM: Well, perhaps you'd like to see Seeker's Castle, if that's where you're trying to get back to. You see, it's… and he points… with his enormous… hooved limb out at the landscape you see, slowly revolving in front of you. And he says, “Let me have a closer look.”",
+        "",
+        "%% u0413:0-72, u0414:0-60, u0415:0-75, u0416:0-23, u0417:0-46, u0418:0-21, u0419:0-11 %%",
+        "DM: And at this point, you notice the enormous antlers are actually covered with a delicate tracery of symbols and imagery. And as Runa visibly concentrates for a moment, they pulse with light, and he says, “Yes. What's… oh, that's odd. I suppose it didn't go… go so well down there. Something went wrong. Do you see?”",
+        "",
+        "%% u0420:0-67, u0421:0-61, u0422:0-12, u0423:0-3 %%",
+        "DM: You can't see. Oh, haha, yes, of course. You haven't the far sight. But if you simply touch your antlers to mine, I can show you if you like. Oh!",
+        "",
+        "%% u0424:0-15, u0425:0-7, u0426:0-14 %%",
+        "((Interrupted exchange about antlers))",
+        "",
+        "%% u0427:0-41 %%",
+        "Lyndria: Although I've been told I maybe ought to.",
+        "",
+        "%% u0428:0-21 %%",
+        "DM: You ought to, how so?",
+        "",
+        "%% u0429:0-38, u0430:0-36, u0431:0-55 %%",
+        "Lyndria: From… We're all from different places. And I think that in the place where my friend Wasbeer is from, people like me have antlers.",
+        "",
+        "%% u0432:0-21 %%",
+        "DM: Well… that's curious.",
+        "",
+        "%% u0433:0-44 %%",
+        "Lyndria: I'm from, so I guess it's fine that I don't.",
+        "",
+        "%% u0434:0-34, u0435:0-11, u0436:0-22, u0437:0-39, u0438:0-86 %%",
+        "DM: It's alright to lose your antlers. It happens. They do not grow back. Perhaps if we simply… bumped foreheads? You have very interesting forelimbs. Those hooves of yours are beautifully subdivided.",
+        "",
+        "%% u0439:0-22 %%",
+        "Lyndria: Oh, Perhaps you could…",
+        "",
+        "%% u0440:0-54, u0441:0-13 %%",
+        "DM: And so Runa's gigantic antlers tip slowly towards you and you feel…",
+        "",
+        "%% u0442:0-12 %%",
+        "Lyndria: What's this?",
+        "",
+        "%% u0443:0-25, u0444:0-135 %%",
+        "DM: A rush of tingling magic and your visual field suddenly is replaced, and only Lyndria sees this ((Display controls))",
+        "",
+        "%% u0445:0-18, u0446:0-17, u0447:0-8, u0448:0-11, u0449:0-10, u0450:0-25, u0451:0-69, u0452:0-7 %%",
+        "DM: ((Display controls)) And just briefly, you see… this world far below, sprawled out beneath you. ((Display controls))",
+        "",
+        "%% u0453:0-64, u0454:0-26 %%",
+        "DM: And… Runa says, “Can you… can you pick out Seeker's Castle there? You say you've been there.”",
+        "",
+        "%% u0455:0-55 %%",
+        "Lyndria: There are several castles. Do we recognize any of them?",
+        "",
+        "%% u0456:0-41 %%",
+        "DM: I think you know enough to figure it out.",
+        "",
+        "%% u0457:0-44 %%",
+        "Lyndria: Was it the colorful one? Did we notice that?",
+        "",
+        "%% u0458:0-5 %%",
+        "Tevren: Yeah.",
+        "",
+        "%% u0459:0-4 %%",
+        "DM: Yes.",
+        "",
+        "%% u0460:0-59 %%",
+        "Ariel: Oh, wait, but there was a potion factory across the street.",
+        "",
+        "%% u0461:0-12 %%",
+        "((Brief interjection))",
+        "",
+        "%% u0462:0-63 %%",
+        "Ariel: Oh, behind it, yeah, yeah, the factory, yeah. Yeah, yeah, nice.",
+        "",
+        "%% u0463:0-9, u0464:0-191, u0465:0-142 %%",
+        "DM: Although… maybe not all the buildings are explicitly shown here. That building is quite a bit larger than the potion factory that you entered. So maybe there was a complex and you didn't see all of it and… and also not shown here, but there's just a tiny bit of rubble pouring out of one side, which was the smashed potion closet that you saw.",
+        "",
+        "%% u0466:0-59 %%",
+        "Ariel: But Seeker's Castle is the top, the castle at the very top.",
+        "",
+        "%% u0467:0-5 %%",
+        "Tevren: Yeah.",
+        "",
+        "%% u0468:0-5 %%",
+        "DM: Yeah.",
+        "",
+        "%% u0469:0-36, u0470:0-5 %%",
+        "Ariel: The factory across the street? Okay. Nice.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Lyndria: We traveled by potion. Do you have potion craft here?",
+          "DM: Potion craft. Why, yes, there has been much discussion of potions of late although not much movement that I know of… That is one of the reasons I am watching.",
+          "Lyndria: Do you watch… to see… signs that will give you ideas for potions? Are you looking for inspiration?",
+          "DM: Runa tips his antlers in puzzlement. “No, you'd have to ask the mechanicals about that, I suppose. We paleos are mostly students of the… Ancients and… Of the powers, and of the wisdom that flow from them. They're all around us, you know.” He pats the ground with his enormous, hooved forelimb. That's why they call this… The hip of the world. Shit, the pelvis.",
+          "DM: At any rate, you might be interested in visiting the library at some point, if you're interested."
+        ],
+        "after": [
+          "DM: Oh, and then Schwartz is in front of the…",
+          "Tevren: [garbled].",
+          "DM: A little too explicitly strawberry-like, Strawberry Island. But let's… let's put it back to where we were.",
+          "Wasbeer Pete: We'll say… Suspiciously, do you see any… Excavators?",
+          "DM: And… Let's see, is it this one? Don't want to give you the wrong."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i006",
+      "title": "Skittle arrives in the flying excavator",
+      "entities": [
+        {
+          "id": "e017",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e014",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e009",
+          "role": "supporting",
+          "action": "observed"
+        },
+        {
+          "id": "e015",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e018",
+          "role": "supporting",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u0475",
+        "endUid": "u0574"
+      },
+      "lines": [
+        "%% u0475:0-52 %%",
+        "Wasbeer Pete: We'll say… Suspiciously, do you see any… Excavators?",
+        "",
+        "%% u0476:0-31, u0477:0-33 %%",
+        "((Display controls))",
+        "",
+        "%% u0478:0-40, u0479:0-25, u0480:0-11, u0481:0-35, u0482:0-80 %%",
+        "DM: And… and… Runa… backs away from Lyndria and turns to you, slowly. Excavators, now, it's funny you should mention… That's just what I've been watching for. Have you ever seen one fly, little one?",
+        "",
+        "%% u0483:0-70 %%",
+        "Wasbeer Pete: I've seen one… I've seen the aftermath of one that flew into a closet.",
+        "",
+        "%% u0484:0-44, u0485:0-74, u0486:0-58, u0487:0-40, u0488:0-30, u0489:0-61 %%",
+        "DM: Well, young Skittle is on his first journey. He's of the mechanicals, but… a friend of mine, in spite of that, and… Oh! There! And his antlers glow again, and he's focused in on… something in the sky, above the horizon. I can't quite make it out yet, but it's a tiny dot that appears to be coming your direction.",
+        "",
+        "%% u0490:0-46, u0491:0-48, u0492:0-105, u0493:0-61, u0494:0-71, u0495:0-23, u0496:0-25 %%",
+        "DM: He's done it! He's gonna make it! ((Tevren is asked about the direction of its flight))",
+        "",
+        "%% u0497:0-40, u0498:0-95, u0499:0-56, u0500:0-79, u0501:0-96 %%",
+        "DM: So, this, this shape gradually resolves into… a construction vehicle with a set of tracks underneath, an articulated arm with a scoop and a set of bony, leathery wings, ponderously flapping, and it now and then sort of veers to the side and then stabilizes itself again. And eventually you see a pair of antlers sticking out the top. These are of the younger variety.",
+        "",
+        "%% u0502:0-13, u0503:0-14, u0504:0-23, u0505:0-64, u0506:0-42, u0507:0-85, u0508:0-30 %%",
+        "DM: Look at that. Here he comes, I wonder what he's got. And Runa is very excited, and says, “Forgive me. These old bones.” And you notice a tiny hut that looks like just over the crest of the hill. It's made out of sticks and branches and contains a… nest-sized for a single moose.",
+        "",
+        "%% u0509:0-103, u0510:0-31 %%",
+        "DM: I need… Stumbles over to it, disappears inside of it for a moment, as this flying excavator approaches at seemingly increasing speeds.",
+        "",
+        "%% u0511:0-95, u0512:0-76, u0513:0-28, u0514:0-11, u0515:0-8, u0516:0-43, u0517:0-33 %%",
+        "((The party discusses taking cover))",
+        "",
+        "%% u0518:0-12 %%",
+        "DM: And so Runa…",
+        "",
+        "%% u0519:0-10 %%",
+        "Lyndria: Direction?",
+        "",
+        "%% u0520:0-35, u0521:0-38, u0522:0-12, u0523:0-34, u0524:0-55 %%",
+        "DM: Runa reemerges from his little hut. Now, wearing, on his enormous… hooved extremities, little perfect moose-sized… boots. And suddenly, he doesn't move so arthritically anymore.",
+        "",
+        "%% u0525:0-56, u0526:0-28, u0527:0-57, u0528:0-14 %%",
+        "DM: And he's moving lively. And he says, “This way, this way,” and leads you down the hill off to the side. A side of it you haven't been on before. Do you follow?",
+        "",
+        "%% u0529:0-11, u0530:0-15, u0531:0-5, u0532:0-24 %%",
+        "((The party follows Runa))",
+        "",
+        "%% u0533:0-95, u0534:0-145, u0535:0-25, u0536:0-65 %%",
+        "DM: And, nonetheless, the excavator appears to change course, actually directing itself towards you. And as it approaches, you can hear the sound of its flapping wings. And eventually, you can hear Skittle, the moose pilot, saying, “I'm coming in! How do I land this thing? Wow! I got so much great stuff in here! This is gonna be amazing!”",
+        "",
+        "%% u0537:0-38, u0538:0-43, u0539:0-135, u0540:0-108, u0541:0-39, u0542:0-58, u0543:0-22, u0544:0-44, u0545:0-5, u0546:0-6, u0547:0-30, u0548:0-96, u0549:0-9, u0550:0-6, u0551:0-6, u0552:0-31, u0553:0-21, u0554:0-21 %%",
+        "((Skittle loses control and the excavator comes down))",
+        "",
+        "%% u0555:0-5, u0556:0-23, u0557:0-13 %%",
+        "Tevren: Yeah. Maybe we can help them. Should we go?",
+        "",
+        "%% u0558:0-9 %%",
+        "Wasbeer Pete: Let's go.",
+        "",
+        "%% u0559:0-21, u0560:0-54, u0561:0-137, u0562:0-50, u0563:0-115, u0564:0-31, u0565:0-59 %%",
+        "DM: And you… you noticed the excavator… has crashed, but not… catastrophically. It's even, you might describe, as a landing, but with the one issue that, because it came down relatively hard on the back of its tracks… the… pilot, who you know now, his name is Skittle, is thrown out of the excavator. Obviously, they haven't figured out to put any kind of safety harness in there yet. And he's launched into the air and thumps to the ground, and is motionless for the moment.",
+        "",
+        "%% u0566:0-15 %%",
+        "Tevren: Everybody okay?",
+        "",
+        "%% u0567:0-13 %%",
+        "Merrin Sweetwater: And see what…",
+        "",
+        "%% u0568:0-10, u0569:0-18, u0570:0-26 %%",
+        "DM: Runa says, “Oh, dear. Skittle!” It starts to hoof it over.",
+        "",
+        "%% u0571:0-59 %%",
+        "Merrin Sweetwater: Yeah, I'm gonna head towards him. Is he… does he look hurt?",
+        "",
+        "%% u0572:0-102, u0573:0-88, u0574:0-74 %%",
+        "DM: And as you approach, Skittle appears to rouse himself, gets back to his four feet and shakes his head. “What a flight! And look what I've got in there! Wait a minute…” ((Skittle turns toward the excavator))",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: Yeah.",
+          "Ariel: The factory across the street? Okay. Nice.",
+          "DM: Oh, and then Schwartz is in front of the…",
+          "Tevren: [garbled].",
+          "DM: A little too explicitly strawberry-like, Strawberry Island. But let's… let's put it back to where we were."
+        ],
+        "after": [
+          "DM: Its wings start to activate again, and Skittle says, “Oh no! Something…”",
+          "Merrin Sweetwater: Is…",
+          "DM: Wrong with the…",
+          "Merrin Sweetwater: Hold on. Is it starting to take off?",
+          "DM: Yes."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i007",
+      "title": "The runaway excavator responds and is brought down",
+      "entities": [
+        {
+          "id": "e009",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e019",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e017",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e008",
+          "role": "cameo",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u0575",
+        "endUid": "u1491"
+      },
+      "lines": [
+        "%% u0575:0-34, u0576:0-35 %%",
+        "DM: Its wings start to activate again, and Skittle says, “Oh no! Something…”",
+        "",
+        "%% u0577:0-3, u0578:0-15 %%",
+        "((Interrupted dialogue))",
+        "",
+        "%% u0579:0-8, u0580:0-27 %%",
+        "Merrin Sweetwater: Hold on. Is it starting to take off?",
+        "",
+        "%% u0581:0-4 %%",
+        "DM: Yes.",
+        "",
+        "%% u0582:0-145, u0583:0-39, u0584:0-29, u0585:0-15, u0586:0-28, u0587:0-64, u0588:0-83, u0589:0-47, u0590:0-10, u0591:0-14, u0592:0-9, u0593:0-5, u0594:0-14, u0595:0-6, u0596:0-50, u0597:0-97, u0598:0-4, u0599:0-50, u0600:0-8, u0601:0-98, u0602:0-97, u0603:0-34, u0604:0-129, u0605:0-41, u0606:0-65, u0607:0-13, u0608:0-9, u0609:0-101, u0610:0-132, u0611:0-31, u0612:0-84, u0613:0-40, u0614:0-28, u0615:0-5, u0616:0-94, u0617:0-21, u0618:0-50, u0619:0-86, u0620:0-56, u0621:0-10, u0622:0-14, u0623:0-55, u0624:0-23, u0625:0-10, u0626:0-64, u0627:0-30, u0628:0-78, u0629:0-226, u0630:0-15, u0631:0-30, u0632:0-6, u0633:0-10, u0634:0-5, u0635:0-15, u0636:0-8, u0637:0-36, u0638:0-5, u0639:0-113, u0640:0-104, u0641:0-47, u0642:0-45, u0643:0-33, u0644:0-6, u0645:0-15, u0646:0-39, u0647:0-35, u0648:0-58, u0649:0-70, u0650:0-24, u0651:0-7, u0652:0-4, u0653:0-35, u0654:0-4, u0655:0-10, u0656:0-37, u0657:0-14, u0658:0-32, u0659:0-46, u0660:0-7, u0661:0-187, u0662:0-20, u0663:0-24, u0664:0-16, u0665:0-54, u0666:0-63, u0667:0-25, u0668:0-12, u0669:0-8, u0670:0-75, u0671:0-48, u0672:0-51, u0673:0-158, u0674:0-11, u0675:0-35, u0676:0-7, u0677:0-67, u0678:0-36, u0679:0-14, u0680:0-11, u0681:0-82, u0682:0-3, u0683:0-44, u0684:0-47, u0685:0-28, u0686:0-8, u0687:0-24, u0688:0-22, u0689:0-166, u0690:0-10, u0691:0-3, u0692:0-10, u0693:0-234, u0694:0-9, u0695:0-16, u0696:0-97, u0697:0-80, u0698:0-36, u0699:0-49, u0700:0-5, u0701:0-53, u0702:0-37, u0703:0-78, u0704:0-21, u0705:0-9, u0706:0-3, u0707:0-24, u0708:0-5, u0709:0-16, u0710:0-18, u0711:0-45, u0712:0-2, u0713:0-3, u0714:0-47, u0715:0-3, u0716:0-51, u0717:0-37, u0718:0-18, u0719:0-8, u0720:0-79, u0721:0-43, u0722:0-81, u0723:0-30, u0724:0-66, u0725:0-7, u0726:0-9, u0727:0-3, u0728:0-8, u0729:0-4, u0730:0-23, u0731:0-30, u0732:0-69, u0733:0-67, u0734:0-47, u0735:0-42, u0736:0-13, u0737:0-27, u0738:0-36, u0739:0-55, u0740:0-42, u0741:0-41, u0742:0-14, u0743:0-135, u0744:0-22, u0745:0-92, u0746:0-5, u0747:0-106, u0748:0-5, u0749:0-4, u0750:0-55, u0751:0-15, u0752:0-5, u0753:0-16, u0754:0-21, u0755:0-113, u0756:0-47, u0757:0-57, u0758:0-5, u0759:0-17, u0760:0-21, u0761:0-35, u0762:0-32, u0763:0-5, u0764:0-28, u0765:0-12, u0766:0-35, u0767:0-5, u0768:0-7, u0769:0-41, u0770:0-38, u0771:0-66, u0772:0-53, u0773:0-21, u0774:0-177, u0775:0-254, u0776:0-30, u0777:0-33, u0778:0-83, u0779:0-23, u0780:0-107, u0781:0-51, u0782:0-40, u0783:0-47, u0784:0-74, u0785:0-103, u0786:0-11, u0787:0-74, u0788:0-7, u0789:0-21, u0790:0-27, u0791:0-84, u0792:0-19, u0793:0-4, u0794:0-27, u0795:0-39, u0796:0-18, u0797:0-9, u0798:0-31, u0799:0-5 %%",
+        "((Initial attempts to restrain and board the excavator))",
+        "",
+        "%% u0800:0-51 %%",
+        "Wasbeer Pete: Wasbeer will shout out, “Don't hurt it! Befriend it!”",
+        "",
+        "%% u0801:0-72 %%",
+        "((Lyndria clarifies who has jumped))",
+        "",
+        "%% u0802:0-79, u0803:0-53 %%",
+        "Merrin Sweetwater: Am… I will then bide, I will, I will try to telepathically talk to it and say, “Would you please land? Don't run away. We're friends.”",
+        "",
+        "%% u0804:0-5, u0805:0-172, u0806:0-20, u0807:0-9, u0808:0-7, u0809:0-14, u0810:0-157 %%",
+        "((The table considers talking to the construct))",
+        "",
+        "%% u0811:0-105 %%",
+        "DM: It has the mind of a thing that likes to scoop, fly and scoop, and it says, “Gotta go, gotta go, gotta go!”",
+        "",
+        "%% u0812:0-73 %%",
+        "Merrin Sweetwater: No, go to us! We're… we have… we have things to help you go faster later.",
+        "",
+        "%% u0813:0-43 %%",
+        "DM: “I'm trying, I'm trying!” You could see it's…",
+        "",
+        "%% u0814:0-24 %%",
+        "Merrin Sweetwater: Down! Down, I say. Down!",
+        "",
+        "%% u0815:0-226, u0816:0-44 %%",
+        "DM: And it's sort of, like, spiraling up and to the right, like, maybe the impact with the ground, like, put something internal a little bit out of skew, so it's having trouble stabilizing and sort of corkscrewing up into the sky with Tevren hanging off from the side. ((Table acknowledgment))",
+        "",
+        "%% u0817:0-16, u0818:0-63, u0819:0-47, u0820:0-8, u0821:0-96, u0822:0-49, u0823:0-91, u0824:0-58, u0825:0-22, u0826:0-11, u0827:0-18, u0828:0-78, u0829:0-103, u0830:0-3, u0831:0-23, u0832:0-15, u0833:0-16, u0834:0-30, u0835:0-144, u0836:0-21, u0837:0-202, u0838:0-160, u0839:0-204, u0840:0-63, u0841:0-5, u0842:0-11, u0843:0-122, u0844:0-44, u0845:0-36, u0846:0-17, u0847:0-18, u0848:0-115, u0849:0-39, u0850:0-3, u0851:0-10, u0852:0-20, u0853:0-37, u0854:0-47, u0855:0-31, u0856:0-131, u0857:0-24, u0858:0-56, u0859:0-42, u0860:0-55, u0861:0-10, u0862:0-129, u0863:0-34, u0864:0-46, u0865:0-36, u0866:0-25, u0867:0-79, u0868:0-34, u0869:0-30, u0870:0-8, u0871:0-8, u0872:0-67, u0873:0-11, u0874:0-107, u0875:0-15, u0876:0-5, u0877:0-37, u0878:0-3, u0879:0-53, u0880:0-188, u0881:0-52, u0882:0-31, u0883:0-226, u0884:0-82, u0885:0-35, u0886:0-46, u0887:0-21, u0888:0-43, u0889:0-65, u0890:0-6, u0891:0-67, u0892:0-47, u0893:0-29, u0894:0-41, u0895:0-53, u0896:0-14, u0897:0-142, u0898:0-17, u0899:0-31, u0900:0-96, u0901:0-8, u0902:0-17, u0903:0-13, u0904:0-4, u0905:0-25, u0906:0-3, u0907:0-15, u0908:0-11, u0909:0-2, u0910:0-60, u0911:0-42, u0912:0-31, u0913:0-11, u0914:0-29, u0915:0-62, u0916:0-5, u0917:0-178, u0918:0-74, u0919:0-54, u0920:0-29, u0921:0-12, u0922:0-25, u0923:0-24, u0924:0-2, u0925:0-21, u0926:0-13, u0927:0-4, u0928:0-16, u0929:0-163, u0930:0-109, u0931:0-51, u0932:0-49, u0933:0-18, u0934:0-4, u0935:0-49, u0936:0-22, u0937:0-5, u0938:0-3, u0939:0-73, u0940:0-29, u0941:0-117, u0942:0-63, u0943:0-17, u0944:0-10, u0945:0-16, u0946:0-90, u0947:0-21, u0948:0-33, u0949:0-99, u0950:0-6, u0951:0-7, u0952:0-138, u0953:0-23, u0954:0-27, u0955:0-9, u0956:0-24, u0957:0-31, u0958:0-14, u0959:0-30, u0960:0-10, u0961:0-19, u0962:0-59, u0963:0-146, u0964:0-12, u0965:0-55, u0966:0-61, u0967:0-109, u0968:0-33, u0969:0-5, u0970:0-21, u0971:0-5, u0972:0-24, u0973:0-53, u0974:0-6, u0975:0-5, u0976:0-61, u0977:0-65, u0978:0-9, u0979:0-47, u0980:0-75, u0981:0-110, u0982:0-48, u0983:0-31, u0984:0-5, u0985:0-68, u0986:0-23, u0987:0-4, u0988:0-53, u0989:0-182, u0990:0-50, u0991:0-16, u0992:0-10, u0993:0-15, u0994:0-5, u0995:0-16, u0996:0-48, u0997:0-9, u0998:0-18, u0999:0-5, u1000:0-47, u1001:0-22, u1002:0-5, u1003:0-19, u1004:0-11, u1005:0-23, u1006:0-46, u1007:0-27, u1008:0-5, u1009:0-22, u1010:0-98, u1011:0-232, u1012:0-21, u1013:0-12, u1014:0-17, u1015:0-135, u1016:0-3, u1017:0-36, u1018:0-37, u1019:0-54, u1020:0-23, u1021:0-105, u1022:0-70, u1023:0-95, u1024:0-36, u1025:0-36, u1026:0-5, u1027:0-54, u1028:0-76, u1029:0-37, u1030:0-74, u1031:0-71, u1032:0-88, u1033:0-13, u1034:0-67, u1035:0-19, u1036:0-15, u1037:0-26, u1038:0-4, u1039:0-5, u1040:0-36, u1041:0-23, u1042:0-3, u1043:0-3, u1044:0-19, u1045:0-28, u1046:0-42, u1047:0-77, u1048:0-12, u1049:0-13, u1050:0-4, u1051:0-33, u1052:0-43, u1053:0-10, u1054:0-28, u1055:0-5, u1056:0-9, u1057:0-8, u1058:0-14, u1059:0-5, u1060:0-39, u1061:0-86, u1062:0-27, u1063:0-37, u1064:0-11, u1065:0-4, u1066:0-154, u1067:0-168, u1068:0-139, u1069:0-42, u1070:0-7, u1071:0-58, u1072:0-199, u1073:0-70, u1074:0-23, u1075:0-73, u1076:0-15, u1077:0-65, u1078:0-27, u1079:0-217, u1080:0-67, u1081:0-26, u1082:0-66, u1083:0-95, u1084:0-36, u1085:0-71, u1086:0-15, u1087:0-68, u1088:0-30, u1089:0-51, u1090:0-9, u1091:0-87, u1092:0-19, u1093:0-10, u1094:0-97, u1095:0-12, u1096:0-209, u1097:0-87, u1098:0-5, u1099:0-32, u1100:0-119, u1101:0-47, u1102:0-5, u1103:0-143, u1104:0-109, u1105:0-29, u1106:0-260, u1107:0-10, u1108:0-10, u1109:0-8, u1110:0-8, u1111:0-52, u1112:0-52, u1113:0-89, u1114:0-56, u1115:0-4, u1116:0-3, u1117:0-188, u1118:0-7, u1119:0-71, u1120:0-168, u1121:0-125, u1122:0-14, u1123:0-21, u1124:0-32, u1125:0-42, u1126:0-34, u1127:0-92, u1128:0-5, u1129:0-187, u1130:0-30, u1131:0-51, u1132:0-36, u1133:0-77, u1134:0-28, u1135:0-126, u1136:0-11, u1137:0-16, u1138:0-162, u1139:0-15, u1140:0-98, u1141:0-48, u1142:0-136, u1143:0-99, u1144:0-36, u1145:0-18, u1146:0-25, u1147:0-20, u1148:0-42, u1149:0-123, u1150:0-66, u1151:0-77, u1152:0-137, u1153:0-66, u1154:0-100, u1155:0-98, u1156:0-38, u1157:0-18, u1158:0-84, u1159:0-7, u1160:0-35, u1161:0-24, u1162:0-30, u1163:0-84, u1164:0-10, u1165:0-13, u1166:0-22, u1167:0-29, u1168:0-5, u1169:0-52, u1170:0-6, u1171:0-50, u1172:0-21, u1173:0-34, u1174:0-59, u1175:0-17, u1176:0-47, u1177:0-40, u1178:0-168, u1179:0-5, u1180:0-106, u1181:0-53, u1182:0-14, u1183:0-85, u1184:0-36, u1185:0-18, u1186:0-55, u1187:0-23, u1188:0-101, u1189:0-12, u1190:0-5, u1191:0-65, u1192:0-193, u1193:0-82, u1194:0-17, u1195:0-17, u1196:0-22, u1197:0-25, u1198:0-8, u1199:0-21, u1200:0-46, u1201:0-20, u1202:0-35, u1203:0-75, u1204:0-4, u1205:0-8, u1206:0-100, u1207:0-23, u1208:0-30, u1209:0-9, u1210:0-5, u1211:0-5, u1212:0-41, u1213:0-17, u1214:0-31, u1215:0-134, u1216:0-24, u1217:0-16, u1218:0-48, u1219:0-34, u1220:0-35, u1221:0-89, u1222:0-16, u1223:0-42, u1224:0-24, u1225:0-111, u1226:0-5, u1227:0-40, u1228:0-44, u1229:0-4, u1230:0-140, u1231:0-29, u1232:0-18, u1233:0-19, u1234:0-11, u1235:0-8, u1236:0-62, u1237:0-41, u1238:0-68, u1239:0-38, u1240:0-166, u1241:0-100, u1242:0-87, u1243:0-84, u1244:0-53, u1245:0-5, u1246:0-33, u1247:0-65, u1248:0-64, u1249:0-83, u1250:0-39, u1251:0-35, u1252:0-26, u1253:0-33, u1254:0-10, u1255:0-35, u1256:0-30, u1257:0-148, u1258:0-25, u1259:0-93, u1260:0-34, u1261:0-111, u1262:0-39, u1263:0-6, u1264:0-278, u1265:0-297, u1266:0-99, u1267:0-111, u1268:0-36, u1269:0-103, u1270:0-94, u1271:0-24, u1272:0-43, u1273:0-121, u1274:0-124, u1275:0-53, u1276:0-49, u1277:0-70, u1278:0-93, u1279:0-298, u1280:0-107, u1281:0-9, u1282:0-110, u1283:0-203, u1284:0-51, u1285:0-45, u1286:0-269, u1287:0-15, u1288:0-57, u1289:0-142, u1290:0-17, u1291:0-156, u1292:0-14, u1293:0-96, u1294:0-13, u1295:0-44, u1296:0-3, u1297:0-43, u1298:0-17, u1299:0-8, u1300:0-80, u1301:0-138, u1302:0-14, u1303:0-16, u1304:0-3, u1305:0-29, u1306:0-38, u1307:0-15, u1308:0-57, u1309:0-51, u1310:0-34, u1311:0-4, u1312:0-23, u1313:0-54, u1314:0-85, u1315:0-4, u1316:0-89, u1317:0-79, u1318:0-5, u1319:0-24, u1320:0-61, u1321:0-80, u1322:0-14, u1323:0-21, u1324:0-10, u1325:0-50, u1326:0-21, u1327:0-107, u1328:0-13 %%",
+        "((The party tries to control the flight and reach the damaged wing))",
+        "",
+        "%% u1329:0-104, u1330:0-35, u1331:0-77, u1332:0-159, u1333:0-101 %%",
+        "DM: So, Steel Defender succeeds. It stays in the cockpit, but its little claw extrudes out through the hole where the pedal arm passes through for steering, into the wing assembly undercarriage, and reaches out, quickly… tapping its tiny mechanical fingers all around the mechanical linkage that's connecting the main strut of the wing to the power shaft underneath the excavator, diagnosing the instability, and realigning the linkage so that the power can directly drive the wing.",
+        "",
+        "%% u1334:0-4 %%",
+        "Ariel: Woo!",
+        "",
+        "%% u1335:0-95, u1336:0-23 %%",
+        "DM: And you feel instantly a kind of… a stabilization of the excavator, and it enters level flight directly at you, Ariel.",
+        "",
+        "%% u1337:0-7, u1338:0-48, u1339:0-92, u1340:0-112, u1341:0-5, u1342:0-140, u1343:0-175, u1344:0-142, u1345:0-97, u1346:0-77, u1347:0-37, u1348:0-3, u1349:0-10, u1350:0-22, u1351:0-19, u1352:0-16, u1353:0-55, u1354:0-31, u1355:0-37, u1356:0-162, u1357:0-7, u1358:0-5, u1359:0-38, u1360:0-20, u1361:0-45, u1362:0-14, u1363:0-33, u1364:0-10, u1365:0-6, u1366:0-52, u1367:0-265, u1368:0-99, u1369:0-67, u1370:0-30, u1371:0-14, u1372:0-84, u1373:0-78, u1374:0-207, u1375:0-12, u1376:0-11, u1377:0-170, u1378:0-41, u1379:0-42, u1380:0-35, u1381:0-39, u1382:0-129, u1383:0-43, u1384:0-16, u1385:0-43, u1386:0-46, u1387:0-31, u1388:0-27, u1389:0-15, u1390:0-17, u1391:0-34, u1392:0-49, u1393:0-2, u1394:0-85, u1395:0-30, u1396:0-16, u1397:0-19, u1398:0-16, u1399:0-5, u1400:0-88, u1401:0-8, u1402:0-5, u1403:0-16, u1404:0-24, u1405:0-61, u1406:0-47, u1407:0-55, u1408:0-35, u1409:0-7, u1410:0-87, u1411:0-93, u1412:0-23, u1413:0-24, u1414:0-8, u1415:0-251, u1416:0-82, u1417:0-37, u1418:0-5, u1419:0-29, u1420:0-21, u1421:0-92, u1422:0-15, u1423:0-10, u1424:0-28, u1425:0-11, u1426:0-13, u1427:0-30, u1428:0-47, u1429:0-23, u1430:0-80, u1431:0-17, u1432:0-25, u1433:0-45, u1434:0-11, u1435:0-81, u1436:0-118, u1437:0-25, u1438:0-41, u1439:0-54, u1440:0-98, u1441:0-48, u1442:0-67, u1443:0-51, u1444:0-13, u1445:0-142, u1446:0-147, u1447:0-21, u1448:0-17, u1449:0-5, u1450:0-4, u1451:0-109, u1452:0-15, u1453:0-9, u1454:0-25, u1455:0-80, u1456:0-72, u1457:0-158, u1458:0-13, u1459:0-12, u1460:0-4, u1461:0-21, u1462:0-93, u1463:0-95, u1464:0-33, u1465:0-5 %%",
+        "((Tevren prepares to land with Wasbeer signaling))",
+        "",
+        "%% u1466:0-82, u1467:0-91, u1468:0-213, u1469:0-41, u1470:0-59, u1471:0-82 %%",
+        "DM: So, the excavator is listing to the side, tilting backwards as the scoop comes up. Power applied to the wings pushes it forward again as it recovers from the stall, and then… tips backward, gliding gracefully to a near-perfect standstill, just as the rear of the tracks touches down on the moss, but because they are turning, it causes it to jerk forward and then flop down onto the moss. Launching… both Tevren and Steel Defender upward, bouncing against the roof of the cockpit, and then… flying forward out the front, fortunately missing the scoop, and at the same time…",
+        "",
+        "%% u1472:0-45, u1473:0-83 %%",
+        "DM: The trunk bounces open, this time harmlessly because now it's only a few feet above the ground, and several bottles clatter out.",
+        "",
+        "%% u1474:0-15 %%",
+        "Ariel: Steel Defender!",
+        "",
+        "%% u1475:0-20, u1476:0-47, u1477:0-7, u1478:0-25, u1479:0-29, u1480:0-13 %%",
+        "((Reactions to the landing))",
+        "",
+        "%% u1481:0-98, u1482:0-22 %%",
+        "Tevren: To, like, kind of stagger off and, like, look over at Ariel and, like, give you a thumbs up, like… “Thanks for the assist.”",
+        "",
+        "%% u1483:0-25 %%",
+        "Ariel: Steel Defender also bows.",
+        "",
+        "%% u1484:0-31, u1485:0-27, u1486:0-146, u1487:0-104, u1488:0-55, u1489:0-24, u1490:0-63, u1491:0-9 %%",
+        "DM: And so, at this point, Skittle… does a kind of double-take. “Goodness! Where'd you learn to fly that thing? You're better than I am!” ((Runa arrives and sees approaching Mookers))",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: Everybody okay?",
+          "Merrin Sweetwater: And see what…",
+          "DM: Runa says, “Oh, dear. Skittle!” It starts to hoof it over.",
+          "Merrin Sweetwater: Yeah, I'm gonna head towards him. Is he… does he look hurt?",
+          "DM: And as you approach, Skittle appears to rouse himself, gets back to his four feet and shakes his head. “What a flight! And look what I've got in there! Wait a minute…” And Skittle turns around to point with his hoof at the excavator. And at that moment, unexpectedly…"
+        ],
+        "after": [
+          "Tevren: It happens.",
+          "DM: Give me the last few seconds.",
+          "DM: But Runa is clearly someone who notices things happening on the horizon, and just such a thing is happening now. You see, coming over the edge of the world in your direction from two directions, actually, sets of antlers.",
+          "DM: So there's… at least two other creatures sort of converging on the same location, and they will be here very shortly, so you have time for one quick action, say if any of you choose to take it.",
+          "Ariel: What's going on? What's going on?"
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "medium",
+        "reason": "The single encounter excerpt retains the excavator’s response, the wing repair and the landing, while separate overlapping extracts retain the potions that fell during the flight."
+      }
+    },
+    {
+      "id": "i008",
+      "title": "Wasbeer and Merrin recover the strawberry jar",
+      "entities": [
+        {
+          "id": "e021",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e009",
+          "role": "cameo",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u0939",
+        "endUid": "u1157"
+      },
+      "lines": [
+        "%% u0939:0-73, u0940:0-29, u0941:0-117, u0942:0-63 %%",
+        "DM: Okay, so… as it bucks Tevren, or tries to buck Tevren off of itself, the… wrenching jerk in its flight causes the strapped-down trunk in the back of it to briefly pop open and shut again, during which time a tiny object flings from the back of the excavator and arcs through the air.",
+        "",
+        "%% u0943:0-17, u0944:0-10, u0945:0-16 %%",
+        "((Interjections))",
+        "",
+        "%% u0946:0-90, u0947:0-21, u0948:0-33 %%",
+        "DM: Merrin especially is able to notice that this is not an ordinary tiny object, but in fact, literally a jam jar. And it is arcing through the air.",
+        "",
+        "%% u0949:0-99, u0950:0-6, u0951:0-7, u0952:0-138, u0953:0-23, u0954:0-27, u0955:0-9, u0956:0-24, u0957:0-31, u0958:0-14, u0959:0-30, u0960:0-10, u0961:0-19, u0962:0-59, u0963:0-146, u0964:0-12, u0965:0-55, u0966:0-61, u0967:0-109, u0968:0-33, u0969:0-5, u0970:0-21, u0971:0-5, u0972:0-24, u0973:0-53, u0974:0-6, u0975:0-5, u0976:0-61, u0977:0-65, u0978:0-9, u0979:0-47, u0980:0-75, u0981:0-110, u0982:0-48, u0983:0-31, u0984:0-5, u0985:0-68, u0986:0-23, u0987:0-4, u0988:0-53, u0989:0-182, u0990:0-50, u0991:0-16, u0992:0-10, u0993:0-15, u0994:0-5, u0995:0-16, u0996:0-48, u0997:0-9, u0998:0-18, u0999:0-5, u1000:0-47, u1001:0-22, u1002:0-5, u1003:0-19, u1004:0-11, u1005:0-23, u1006:0-46, u1007:0-27, u1008:0-5, u1009:0-22, u1010:0-98, u1011:0-232, u1012:0-21, u1013:0-12, u1014:0-17, u1015:0-135, u1016:0-3, u1017:0-36, u1018:0-37, u1019:0-54, u1020:0-23, u1021:0-105, u1022:0-70, u1023:0-95, u1024:0-36, u1025:0-36, u1026:0-5, u1027:0-54, u1028:0-76, u1029:0-37, u1030:0-74, u1031:0-71, u1032:0-88, u1033:0-13, u1034:0-67, u1035:0-19, u1036:0-15, u1037:0-26, u1038:0-4, u1039:0-5, u1040:0-36, u1041:0-23, u1042:0-3, u1043:0-3, u1044:0-19, u1045:0-28, u1046:0-42, u1047:0-77, u1048:0-12, u1049:0-13, u1050:0-4, u1051:0-33, u1052:0-43, u1053:0-10, u1054:0-28, u1055:0-5, u1056:0-9, u1057:0-8, u1058:0-14, u1059:0-5, u1060:0-39, u1061:0-86, u1062:0-27, u1063:0-37, u1064:0-11, u1065:0-4, u1066:0-154, u1067:0-168, u1068:0-139, u1069:0-42, u1070:0-7, u1071:0-58, u1072:0-199, u1073:0-70, u1074:0-23, u1075:0-73, u1076:0-15, u1077:0-65, u1078:0-27, u1079:0-217, u1080:0-67, u1081:0-26, u1082:0-66, u1083:0-95, u1084:0-36, u1085:0-71, u1086:0-15, u1087:0-68 %%",
+        "((The party tries to reach the excavator))",
+        "",
+        "%% u1088:0-30 %%",
+        "Wasbeer Pete: I'm gonna go grab the jam jar.",
+        "",
+        "%% u1089:0-51, u1090:0-9, u1091:0-87, u1092:0-19, u1093:0-10, u1094:0-97, u1095:0-12, u1096:0-209, u1097:0-87, u1098:0-5, u1099:0-32, u1100:0-119, u1101:0-47, u1102:0-5, u1103:0-143, u1104:0-109 %%",
+        "((The table discusses catching the jar))",
+        "",
+        "%% u1105:0-29, u1106:0-260 %%",
+        "DM: This jar is noticeably… pink, like a jar of a kind of strawberry preserve with tiny seeds throughout. ((Favorite berry bonus))",
+        "",
+        "%% u1107:0-10, u1108:0-10, u1109:0-8, u1110:0-8, u1111:0-52, u1112:0-52, u1113:0-89, u1114:0-56, u1115:0-4, u1116:0-3, u1117:0-188, u1118:0-7 %%",
+        "((The roll and Wasbeer’s comment on the size))",
+        "",
+        "%% u1119:0-71 %%",
+        "Wasbeer Pete: It's, like, the size of my entire head, and I've… I've badly misjudged.",
+        "",
+        "%% u1120:0-168, u1121:0-125 %%",
+        "DM: Not actually moose sizes, but it's sort of in between. Something larger than you has made this thing as a reasonable portion size. And you… you do make contact with it, bobble it briefly between your two paws, and it launches back up into the air behind you, and lands with a thump in the moss.",
+        "",
+        "%% u1122:0-14, u1123:0-21, u1124:0-32, u1125:0-42, u1126:0-34, u1127:0-92, u1128:0-5, u1129:0-187, u1130:0-30 %%",
+        "((The party discusses whether the bird can catch it))",
+        "",
+        "%% u1131:0-51, u1132:0-36 %%",
+        "Merrin Sweetwater: Can my bird pick up the jam jar and bring it to me? ((Merrin considers retrieving the jar himself))",
+        "",
+        "%% u1133:0-77, u1134:0-28, u1135:0-126, u1136:0-11, u1137:0-16 %%",
+        "((Brief digression))",
+        "",
+        "%% u1138:0-162, u1139:0-15 %%",
+        "DM: The bird makes a quick course correction, as Wasbeer makes his bobble in the air, and follows the jar down to the ground, scoops it up, and brings it back to you. Do… inspect it?",
+        "",
+        "%% u1140:0-98, u1141:0-48 %%",
+        "Merrin Sweetwater: I would like to inspect it, yes, is it? And in particular, I'd like to try and understand if it's… regular jam, or some sort of magical potion jam?",
+        "",
+        "%% u1142:0-136, u1143:0-99 %%",
+        "DM: Does not appear to be regular jam. In fact, mixed in with the clearly fruit and honey-like substances is something that appears fibrous? Does your character have any kind of medical background, or received any kind of medical procedure?",
+        "",
+        "%% u1144:0-36, u1145:0-18, u1146:0-25, u1147:0-20 %%",
+        "((Herbalism proficiency))",
+        "",
+        "%% u1148:0-42, u1149:0-123, u1150:0-66 %%",
+        "Merrin Sweetwater: So it's not… it's not natural, it's not a… I mean, I probably know first aid, I don't have the first aid skill, because there isn't one in… but I used to be, like, a, you know, Coast Guard, first aid, EMT on the weekends kind of guy.",
+        "",
+        "%% u1151:0-77 %%",
+        "DM: Yeah, it's a bandage. There's, for some reason, mixed in with the strawberry.",
+        "",
+        "%% u1152:0-137 %%",
+        "Merrin Sweetwater: So it's, like, appears to be normal strawberry jam, it's not, like, strange colors or anything like that, but it has a bandage inside it.",
+        "",
+        "%% u1153:0-66, u1154:0-100, u1155:0-98, u1156:0-38, u1157:0-18 %%",
+        "DM: Yeah, I mean… It's not a typical jam jar. It's clearly been… been put into this container in this way for a special purpose. It's not got a label on it, for instance. You get the sense that it… has more… interesting energy about it, then… a typical food item would. Like, a hint that it's maybe a potion, I'm trying to say.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: So I'm gonna roll…",
+          "Merrin Sweetwater: You. I'm a classic us-type character with no strength.",
+          "DM: It's a 7… I got those.",
+          "Tevren: Yeah.",
+          "DM: Oh."
+        ],
+        "after": [
+          "DM: And so that ends your turn, probably, and now we go to onboard the excavator itself. Tevren.",
+          "Tevren: So when I… there's 3 levers, right? sort of, that I can see, looked like a middle one, and… there's a middle, like, mouth lever, and then there's some other levers on the side.",
+          "DM: Seriously.",
+          "Lyndria: Mouth levers.",
+          "DM: I don't know, [garbled]."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i009",
+      "title": "A yellow jar tumbles out of the excavator",
+      "entities": [
+        {
+          "id": "e022",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e009",
+          "role": "cameo",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u1256",
+        "endUid": "u1259"
+      },
+      "lines": [
+        "%% u1256:0-30, u1257:0-148, u1258:0-25, u1259:0-93 %%",
+        "DM: So this is a very strange one, another jar, but in this case, one that it's sort of cylindrical with spiral markings around it, and bright yellow with weird little objects inside, launches through the air in a straight line this time, just shooting straight out away from the excavator as it turns.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: Exactly.",
+          "DM: And that… Brings us to… oh man, what's the excavator gonna do? I think it wants to try… to… keep flying. But… Actually, what it's gonna try to do… Is fly back around toward… the entity that threw something at it which is directly behind it. How it knew that? It's hard to say, it doesn't have eyes, but… it felt something bump into the cabin, so it's gonna try to make a U-turn, and so it actually banks harder, even, than it was before. Tevren is thrown sideways in the cockpit and it starts making its turn as it uses its 40-foot flying speed to… Make a… a U-turn. I don't know what the radius of that would be with a 40-foot flying speed, but it's… 20, or something. So it's making a pretty tight turn.",
+          "Tevren: Yeah.",
+          "DM: Banked almost… almost vertically. Tevren and Steel Defender are sort of thrown back in the cockpit.",
+          "DM: And because of the tight turn that it's making, once again, the… the lid of the container in the back, the kind of trunk, It's hinged open sideways. And then I'll roll a D6 again for that. And once again, Something pops out. And I'll roll a d20… Damn. 17… oh, no, I just gotta re-roll. [garbled] so… Look at the table, there it is."
+        ],
+        "after": [
+          "DM: And that brings us to Ariel again. So the excavator is now headed in your direction, straight at you, with Tevren and the Steel Defender on board and another potion bottle shooting out. Right.",
+          "Ariel: Okay, so Ariel now is at full engineering… an engineer pilot mode. She takes control of Steel Defender, and, using her action and bonus action, well, we'll first… first, I guess, like, investigate and try to understand, like, how to, like, actually get this thing to slow down. The goal here is to either try to pilot this and or get it to land, or, like, figure out… so step one is to figure out how the thing works enough to actually try to get it to slow down, and then either potentially communicate that information, or actually have the Steel Defender try to do it, so…",
+          "Tevren: You gotta repair it. I can… I'm working on flying it, but it's tilting, because one wing is broken.",
+          "Ariel: All right, so, so let's, let's do a diagnostic first. What is broken here? What is broken, and how do I fix it?",
+          "DM: You'll… Defender has, rolled… after… bonking off of Tevren's back, and flopping down to the floor underneath the seat. It rolls to the side. And so what you see interpreting the video feed, which is flipping upside down repeatedly, is…"
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i010",
+      "title": "Skittle says where he got the potions",
+      "entities": [
+        {
+          "id": "e017",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e008",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e021",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e015",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e004",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e009",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u1389",
+        "endUid": "u1416"
+      },
+      "lines": [
+        "%% u1389:0-15, u1390:0-17, u1391:0-34 %%",
+        "Merrin Sweetwater: I mean… I will… take the jam jar. There's a bandage in it, you said?",
+        "",
+        "%% u1392:0-49, u1393:0-2, u1394:0-85, u1395:0-30, u1396:0-16, u1397:0-19, u1398:0-16, u1399:0-5, u1400:0-88, u1401:0-8, u1402:0-5, u1403:0-16 %%",
+        "((The party describes the bandage and identifies Skittle))",
+        "",
+        "%% u1404:0-24, u1405:0-61 %%",
+        "Merrin Sweetwater: No, no, no, no, Skittle, they're like, “Do you know where this came from? What is this?”",
+        "",
+        "%% u1406:0-47, u1407:0-55 %%",
+        "DM: “Oh, that's from… that's from the potion closet! More… There's a lot more in there where that came from.”",
+        "",
+        "%% u1408:0-35 %%",
+        "Merrin Sweetwater: Do you have any going-home potions?",
+        "",
+        "%% u1409:0-7 %%",
+        "((Brief interjection))",
+        "",
+        "%% u1410:0-87, u1411:0-93 %%",
+        "DM: No, I mean, I just came home, this is where I live, so… I don't need any of those, but… A lot of potions. The crew needs them, the mechanicals for the project. You know the project.",
+        "",
+        "%% u1412:0-23 %%",
+        "Merrin Sweetwater: What's the project now?",
+        "",
+        "%% u1413:0-24 %%",
+        "DM: Collecting all of these.",
+        "",
+        "%% u1414:0-8, u1415:0-251, u1416:0-82 %%",
+        "DM: Well, I… not really in on it, I just play my little role, obviously. Very important one, as you can see, flying down, smash, grab, pull them all into the machine, fly back, which is great, but there's a little bit of a hiccup here. Maybe you can help us, like… land that thing? What's… Why did… why did that person throw something at it? It's…",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: Wave it to the side a little bit, yeah.",
+          "Wasbeer Pete: Yeah. The main thing is I'm hoping that my direction will, like, mechanically, like, I'm sort of assisting the piloting this way and giving advantage to the piloting there. That's the plan.",
+          "DM: Yeah, yeah. So we'll give a small bonus to… whoever's in charge of the excavator's flight.",
+          "Tevren: [garbled] gonna be me.",
+          "DM: Yes, but next up is Merrin."
+        ],
+        "after": [
+          "DM: And now we're going to Tevren's turn.",
+          "Tevren: Okay. It's time to land this thing.",
+          "DM: Yeah, metagame, like… This is a funny scene. It took a little bit too long. I don't know, it was interesting, but…",
+          "Ariel: That's awesome.",
+          "Tevren: I'm gonna…"
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i011",
+      "title": "The party checks the spilled potions",
+      "entities": [
+        {
+          "id": "e008",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e004",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e021",
+          "role": "supporting",
+          "action": "observed"
+        },
+        {
+          "id": "e022",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u1507",
+        "endUid": "u1541"
+      },
+      "lines": [
+        "%% u1507:0-52, u1508:0-60, u1509:0-30 %%",
+        "Merrin Sweetwater: ((Reaction to the approaching Mookers)) What's the deal with the, like, potions that this jam jar came out of?",
+        "",
+        "%% u1510:0-156, u1511:0-37, u1512:0-77 %%",
+        "DM: Yeah, so there's at least a dozen that you can see, bottles of different shapes, sizes, and colors. All of them seem to have that glint of magic about them. They appear to be generally unharmed, and one of them has flown off to the side, so you could try to find that one.",
+        "",
+        "%% u1513:0-55 %%",
+        "Wasbeer Pete: Do any of them look like they might be go-home potions?",
+        "",
+        "%% u1514:0-18, u1515:0-41, u1516:0-95 %%",
+        "((Comparison to a video game))",
+        "",
+        "%% u1517:0-72, u1518:0-17 %%",
+        "DM: ((Reaction to the previous scene)) You don't know what a Going Home Potion looks like and no one… yeah.",
+        "",
+        "%% u1519:0-12 %%",
+        "((Quick agreement))",
+        "",
+        "%% u1520:0-68, u1521:0-43, u1522:0-151, u1523:0-14 %%",
+        "Merrin Sweetwater: I-I'm gonna, like, go over to the potion cabinet section, and, like… kinda, like, positioned myself, like… like… I'm not necessarily gonna loot it, but I don't really want somebody else to, like, go take all these potions without, like, having to talk to me first kind of thing.",
+        "",
+        "%% u1524:0-4, u1525:0-63 %%",
+        "DM: Hmm. Are you gonna… Okay. You're just standing there in front of it.",
+        "",
+        "%% u1526:0-5, u1527:0-38, u1528:0-52, u1529:0-81, u1530:0-55, u1531:0-32 %%",
+        "((Merrin clarifies his posture))",
+        "",
+        "%% u1532:0-33 %%",
+        "DM: What about the bird and the… jam?",
+        "",
+        "%% u1533:0-48 %%",
+        "Merrin Sweetwater: The bird gave me the jam, I have it in one hand.",
+        "",
+        "%% u1534:0-43 %%",
+        "DM: Okay, so you're holding it openly, alright.",
+        "",
+        "%% u1535:0-7 %%",
+        "DM: And so…",
+        "",
+        "%% u1536:0-47 %%",
+        "Lyndria: The yellow jar isn't far away, we get that too.",
+        "",
+        "%% u1537:0-29, u1538:0-108, u1539:0-50 %%",
+        "DM: You can go look for it, yeah. It flew quite a ways, actually, because it came out at high velocity as the excavator was making its U-turn so you can walk over in that direction to find it.",
+        "",
+        "%% u1540:0-38, u1541:0-29 %%",
+        "Lyndria: So maybe it's best if it's over there. Cause… Runa did say, oh dear.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: So there's… at least two other creatures sort of converging on the same location, and they will be here very shortly, so you have time for one quick action, say if any of you choose to take it.",
+          "Ariel: What's going on? What's going on?",
+          "DM: So no actions.",
+          "Merrin Sweetwater: Like, Rico.",
+          "DM: Steel Defender, I guess."
+        ],
+        "after": [
+          "DM: And so, at this point, we'll just say… ugh, there are… two Mookers arriving from… different directions. One of them… looks a little bit like Runa. Ayyy… I'm gonna change the music. An elderly Mooker clearly… It's less ability to… leap and jump about than the younger Mookers you've met. I guess only one so far. So more like Runa, an older creature but with big… ornate antlers, again, with… runes.",
+          "DM: And from the other side, a younger and… more muscular… Mooker, with something strange, kind of harness around its body with many pockets containing… glinting objects.",
+          "DM: And even… on the antlers, in addition to the runes, what appear to be attachments.",
+          "DM: And Runa looks over to you and says, “Yes, yes, now both sides converge. The Paleos… like me, and the Mechanicals, like poor Skittle over there, caught up in the middle of it all.”",
+          "DM: So, on one side, Asa, the paleo, and on the other side, Big Mook arrive."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i012",
+      "title": "The Paleos and Mechanicals lay claim to the potions",
+      "entities": [
+        {
+          "id": "e015",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e016",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e008",
+          "role": "supporting",
+          "action": "observed"
+        },
+        {
+          "id": "e014",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e023",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e024",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e017",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e025",
+          "role": "cameo",
+          "action": "observed"
+        },
+        {
+          "id": "e009",
+          "role": "cameo",
+          "action": "present"
+        }
+      ],
+      "source": {
+        "startUid": "u1542",
+        "endUid": "u1592"
+      },
+      "lines": [
+        "%% u1542:0-67, u1543:0-49, u1544:0-29, u1545:0-52, u1546:0-30, u1547:0-56, u1548:0-62, u1549:0-29, u1550:0-19 %%",
+        "DM: ((Music and arrival narration)) An elderly Mooker clearly… It's less ability to… leap and jump about than the younger Mookers you've met. I guess only one so far. So more like Runa, an older creature but with big… ornate antlers, again, with… runes.",
+        "",
+        "%% u1551:0-86, u1552:0-32, u1553:0-47 %%",
+        "DM: And from the other side, a younger and… more muscular… Mooker, with something strange, kind of harness around its body with many pockets containing… glinting objects.",
+        "",
+        "%% u1554:0-82 %%",
+        "DM: And even… on the antlers, in addition to the runes, what appear to be attachments.",
+        "",
+        "%% u1555:0-36, u1556:0-34, u1557:0-20, u1558:0-20, u1559:0-64 %%",
+        "DM: And Runa looks over to you and says, “Yes, yes, now both sides converge. The Paleos… like me, and the Mechanicals, like poor Skittle over there, caught up in the middle of it all.”",
+        "",
+        "%% u1560:0-65, u1561:0-7 %%",
+        "DM: So, on one side, Asa, the paleo, and on the other side, Big Mook arrive.",
+        "",
+        "%% u1562:0-14, u1563:0-5, u1564:0-19, u1565:0-37, u1566:0-33, u1567:0-38, u1568:0-44, u1569:0-10 %%",
+        "DM: Big Mook says, “Well, good work, Skittle! Let's bring them back to the factory.” And he… he starts to stride over, all his thousand pounds of moose body, towards where Merrin happens to be standing pointedly.",
+        "",
+        "%% u1570:0-27, u1571:0-33, u1572:0-54, u1573:0-69 %%",
+        "DM: And also… the Paleo Mooker coming from the other side, says, “Wait a minute, wait a minute… Oh, hello, Runa, listen. We've got to study these things. They belong with us… in the library.”",
+        "",
+        "%% u1574:0-33 %%",
+        "Ariel: I'm gonna check out this library.",
+        "",
+        "%% u1575:0-20 %%",
+        "Merrin Sweetwater: What is the library?",
+        "",
+        "%% u1576:0-19, u1577:0-25, u1578:0-40, u1579:0-19, u1580:0-20, u1581:0-15, u1582:0-55 %%",
+        "DM: And Runa says, “Yes. That is our headquarters, the Paleos, where we study the Ancients, learn their wisdom, and… grow the power of the Mookers in this slow and respectful way, unlike, you might say.",
+        "",
+        "%% u1583:0-39, u1584:0-145, u1585:0-208, u1586:0-12, u1587:0-5, u1588:0-20 %%",
+        "DM: the Mechanicals.” And Big Mook says, “Ha!” and starts to gesture towards you with his antlers, as though, like, making the motion of shoving you aside, but without actually contacting you because you're between him and the excavator and all the potions, it's a kind of primal moose. Not exactly a threat gesture, but just a sign of the intention of something much larger than you to get past you. ((Music change))",
+        "",
+        "%% u1589:0-46, u1590:0-40, u1591:0-22, u1592:0-109 %%",
+        "DM: And Skittle says, “Wait, wait, wait, everybody. There must be a way we can resolve this. Aren't there old ways?” ((Table aside))",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: Okay, so you're holding it openly, alright.",
+          "DM: And so…",
+          "Lyndria: The yellow jar isn't far away, we get that too.",
+          "DM: You can go look for it, yeah. It flew quite a ways, actually, because it came out at high velocity as the excavator was making its U-turn so you can walk over in that direction to find it.",
+          "Lyndria: So maybe it's best if it's over there. Cause… Runa did say, oh dear."
+        ],
+        "after": [
+          "Tevren: Yeah, I'm… Look around at everybody, like, anybody have an idea?",
+          "Ariel: I wanna fly another excavator. Let's go.",
+          "Wasbeer Pete: Wasbeer will chime in and say, yeah, why don't you use the old ways?",
+          "DM: And… and Runa… Now, takes the opportunity Using his limber ability to move with his magical boots to raise himself a little bit higher, and you notice that the other… moose, just a fraction, lower their antlers in respect of his age and wisdom, even the mechanicals. Because clearly there are two factions here, two sides. The paleos, the elders of the library and the mechanicals, the young and strong ones of the factory.",
+          "DM: And Runa says… Listen, travelers. We have a way here among the Mookers to resolve our disputes. It is an ancient and honorable way. We have not used it in many moons. But perhaps today… we can, for Skittle here has brought us something of great value, and the Paleos would like to have it. And the Mechanicals would like to have it."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i013",
+      "title": "Runa proposes Mookball and agrees to split the potions",
+      "entities": [
+        {
+          "id": "e014",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e008",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e024",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e023",
+          "role": "supporting",
+          "action": "observed"
+        },
+        {
+          "id": "e017",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e026",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e004",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e015",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e016",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e018",
+          "role": "cameo",
+          "action": "observed"
+        },
+        {
+          "id": "e027",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u1596",
+        "endUid": "u1751"
+      },
+      "lines": [
+        "%% u1596:0-68 %%",
+        "Wasbeer Pete: Wasbeer will chime in and say, yeah, why don't you use the old ways?",
+        "",
+        "%% u1597:0-52, u1598:0-46, u1599:0-37, u1600:0-30, u1601:0-179, u1602:0-77 %%",
+        "DM: And… and Runa… Now, takes the opportunity Using his limber ability to move with his magical boots to raise himself a little bit higher, and you notice that the other… moose, just a fraction, lower their antlers in respect of his age and wisdom, even the mechanicals. Because clearly there are two factions here, two sides. The paleos, the elders of the library and the mechanicals, the young and strong ones of the factory.",
+        "",
+        "%% u1603:0-33, u1604:0-19, u1605:0-43, u1606:0-35, u1607:0-34, u1608:0-84, u1609:0-80 %%",
+        "DM: And Runa says… Listen, travelers. We have a way here among the Mookers to resolve our disputes. It is an ancient and honorable way. We have not used it in many moons. But perhaps today… we can, for Skittle here has brought us something of great value, and the Paleos would like to have it. And the Mechanicals would like to have it.",
+        "",
+        "%% u1610:0-25, u1611:0-62, u1612:0-49, u1613:0-47, u1614:0-79, u1615:0-73, u1616:0-36, u1617:0-39, u1618:0-50 %%",
+        "DM: And so… The stories tell that the ancient Mookers played… A game. The game of Mookball. And it is said that the Mookball of ancient times was the size of this orb on which we stand now. But as we are in these smaller days with our smaller selves, we use a Mookball more like the size of that one, he says, gingering, gesturing at Wasbeer. It's also furry, that's interesting. Don't worry, you won't be the Mookball. I believe we've got one in the basement somewhere.",
+        "",
+        "%% u1619:0-23, u1620:0-99, u1621:0-39, u1622:0-30, u1623:0-47, u1624:0-33 %%",
+        "DM: At any rate… I propose… that the fate of the potions be resolved by a game of Mookball… tonight. Now… There is one problem. And Skittle says, haha, yeah, there is, and, and, the big, mechanical… whose name is Big Mook, just as… Snorting. Asa hangs his head just a little bit.",
+        "",
+        "%% u1625:0-40, u1626:0-8, u1627:0-25, u1628:0-37, u1629:0-13, u1630:0-7 %%",
+        "DM: As Runa says, as you can see, we Paleos are few. Our numbers have thinned. We are not so strong as we once were. Cannot field a team.",
+        "",
+        "%% u1631:0-43 %%",
+        "Lyndria: How many players do you need for your team?",
+        "",
+        "%% u1632:0-27 %%",
+        "DM: And… and Runa looks around.",
+        "",
+        "%% u1633:0-34 %%",
+        "Lyndria: Is it necessary to be quadrupedal?",
+        "",
+        "%% u1634:0-56, u1635:0-31, u1636:0-50, u1637:0-217, u1638:0-15 %%",
+        "DM: As you will see, said Runa, the ancient rules… are thin, but the game is richly complex, for the team of five takes the field on each side. I propose that you, our visitors, join us, the Paleos, to bring these potions to the library for study and preservations, rather than let them fall into the hands of the Mechanicals, who will smash them for their own… silly purposes.",
+        "",
+        "%% u1639:0-8 %%",
+        "Wasbeer Pete: Totally.",
+        "",
+        "%% u1640:0-66, u1641:0-20 %%",
+        "DM: And Big Mook snorts again. “You don't understand where we're going, but we'll get there.”",
+        "",
+        "%% u1642:0-86 %%",
+        "Ariel: The mechanicals just want to smash the potions, but you all want to study the potions.",
+        "",
+        "%% u1643:0-67, u1644:0-43 %%",
+        "DM: And Big Mook says, You wouldn't understand our… celestial pursuits but yes, if you'd like to join us, you may.",
+        "",
+        "%% u1645:0-88 %%",
+        "Ariel: Do you know the potion of going back to your world? Do you know how to make that potion?",
+        "",
+        "%% u1646:0-18 %%",
+        "DM: This is our world.",
+        "",
+        "%% u1647:0-132 %%",
+        "Ariel: I know, but we all come from different worlds, like, 5 different worlds. Do you know a potion that we could each individually drink?",
+        "",
+        "%% u1648:0-34 %%",
+        "Tevren: It's called the going home potion.",
+        "",
+        "%% u1649:0-32, u1650:0-20, u1651:0-13, u1652:0-23, u1653:0-21, u1654:0-23, u1655:0-5, u1656:0-80, u1657:0-5 %%",
+        "((Big Mook sniffs Ariel))",
+        "",
+        "%% u1658:0-39, u1659:0-33, u1660:0-57, u1661:0-33, u1662:0-100, u1663:0-17, u1664:0-11 %%",
+        "DM: And Runa says, look, I will adjudicate if these five will agree to play Mookball on behalf of the Paleos. Do you agree, Big Mook? And… and Mook just kind of, like… looks each of you over, noticeably bending low, to reach anywhere close to the eye level of Wasbeer and does a snort of a scent.",
+        "",
+        "%% u1665:0-34, u1666:0-96, u1667:0-22, u1668:0-19 %%",
+        "DM: And Runa says, “And you, travelers. Will you play this game? I'll tell you one thing. You'll learn more as it comes, but… the rules… are, at least in part of your own design.”",
+        "",
+        "%% u1669:0-64 %%",
+        "Ariel: But wait, do we get the going home potion, if we're in Mookball?",
+        "",
+        "%% u1670:0-151 %%",
+        "DM: Well, said Runa, we haven't even really looked carefully now, have we, yet? That's Mookers for you. There's quite a lot of potions in there, I believe.",
+        "",
+        "%% u1671:0-13, u1672:0-7 %%",
+        "((Brief fragments))",
+        "",
+        "%% u1673:0-75 %%",
+        "Ariel: One of the rules of Mookball, that if we win, we get the going home potion?",
+        "",
+        "%% u1674:0-1, u1675:0-4 %%",
+        "((Brief fragments))",
+        "",
+        "%% u1676:0-34, u1677:0-90, u1678:0-17, u1679:0-117 %%",
+        "DM: Runa says, “Here's what we will do. Together, we will bring the potions to the library, should we win the contest of Mookball. Investigate them and determine how best to serve the needs of both the Mookers and our friends here, with the powers of these potions.”",
+        "",
+        "%% u1680:0-29, u1681:0-51, u1682:0-109 %%",
+        "Ariel: Wait, so if we win Mook Ball we bring the potions, and then we potentially have… A research study where we figure out if maybe we can eventually, possibly have a potion that may get us home.",
+        "",
+        "%% u1683:0-23, u1684:0-36, u1685:0-14, u1686:0-14, u1687:0-16, u1688:0-106 %%",
+        "DM: “Most likely,” said Runa. “These others aren't so fi- familiar with the lore of the Teller among the Stars… I suspect your going-home potion has something to do with her. At any rate, we can find out if we need to.”",
+        "",
+        "%% u1689:0-95 %%",
+        "((Ariel says she is willing to play))",
+        "",
+        "%% u1690:0-64 %%",
+        "Wasbeer Pete: We maybe find ourselves in a world with no concept of contracts.",
+        "",
+        "%% u1691:0-47 %%",
+        "Ariel: This is what I'm trying to say, this agreement…",
+        "",
+        "%% u1692:0-10 %%",
+        "DM: Hell yeah.",
+        "",
+        "%% u1693:0-195 %%",
+        "Ariel: It's a little weird. Seems a little like we get to do you a solid and play in this, like, very important game that you want, but then if we win, it doesn't sound like we really get anything back.",
+        "",
+        "%% u1694:0-5 %%",
+        "Tevren: Yeah.",
+        "",
+        "%% u1695:0-17 %%",
+        "Ariel: Measurable value.",
+        "",
+        "%% u1696:0-55, u1697:0-4, u1698:0-27 %%",
+        "DM: And Runa lowers his antlers for a moment and considers. “Yes. We will divide the potions.”",
+        "",
+        "%% u1699:0-5 %%",
+        "Ariel: Dude!",
+        "",
+        "%% u1700:0-17, u1701:0-23 %%",
+        "DM: You'll take half and… we will take half.",
+        "",
+        "%% u1702:0-9 %%",
+        "Ariel: Who's we?",
+        "",
+        "%% u1703:0-67 %%",
+        "DM: The Paleos will take half the potions, and you travelers the other.",
+        "",
+        "%% u1704:0-47, u1705:0-32, u1706:0-24, u1707:0-68, u1708:0-38, u1709:0-4, u1710:0-31, u1711:0-59, u1712:0-70, u1713:0-50, u1714:0-109, u1715:0-12, u1716:0-69, u1717:0-102, u1718:0-56, u1719:0-56, u1720:0-75 %%",
+        "((The party and Skittle discuss the recovered jar))",
+        "",
+        "%% u1721:0-47, u1722:0-32, u1723:0-14 %%",
+        "DM: And Big Mook says… “Are we playing a game or no? If no, we will simply take them.” And Runa says…",
+        "",
+        "%% u1724:0-9 %%",
+        "Lyndria: The game.",
+        "",
+        "%% u1725:0-80 %%",
+        "Wasbeer Pete: And then we'll choose whether we take the top or the bottom half of each potion.",
+        "",
+        "%% u1726:0-44, u1727:0-84, u1728:0-25, u1729:0-158, u1730:0-67 %%",
+        "DM: And… With that, Runa… Oh, no, actually, Asa… who's the paleo that has been very quiet in this exchange, but is a key part of the… paleo side, and Big Mook do a complicated thing, approaching each other with their antlers, nearly touching, rotating relative to each other, and then making a quick sequence of taps, which… is perhaps, in the world of Mookers, the contract mentioned.",
+        "",
+        "%% u1731:0-68, u1732:0-49, u1733:0-16, u1734:0-24, u1735:0-15, u1736:0-47 %%",
+        "DM: And now, a different… posture comes over the whole group of Mookers as everyone now understands there to be… crucial coming together to resolve this dispute in a few hours on the Mookball fields, not far away from here.",
+        "",
+        "%% u1737:0-54, u1738:0-98, u1739:0-24, u1740:0-94, u1741:0-53, u1742:0-43 %%",
+        "DM: And so the mechanicals… Withdraw, of course, carrying… the chest full of potions, having unclipped it from the back of the excavator with Skittle's help who explains to you that the mechanicals are in charge of the grooming of the, ancient mookball grounds, and will place the chest full of potions, on the sidelines, so that… they are in a neutral area during the game.",
+        "",
+        "%% u1743:0-20, u1744:0-76, u1745:0-5 %%",
+        "((Runa offers to train the party))",
+        "",
+        "%% u1746:0-25, u1747:0-33, u1748:0-35 %%",
+        "Ariel: Aloha, just to summarize. If we win the ball, what happens? I'm just gonna make sure I got the…",
+        "",
+        "%% u1749:0-131, u1750:0-122, u1751:0-52 %%",
+        "DM: Not totally clear, a lot of terms are passed around, then the final signing was done in moose language, so you really have no idea. But clearly, this is an ages-old conflict between these two factions, for whom you are serving as a proxy for one of them so, perhaps you're just being manipulated here, but…",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: And Runa says, “Yes. That is our headquarters, the Paleos, where we study the Ancients, learn their wisdom, and… grow the power of the Mookers in this slow and respectful way, unlike, you might say.",
+          "DM: the Mechanicals.” And Big Mook says, “Ha!” and starts to gesture towards you with his antlers, as though, like, making the motion of shoving you aside, but without actually contacting you because you're between him and the excavator and all the potions, it's a kind of primal moose. Not exactly a threat gesture, but just a sign of the intention of something much larger than you to get past you. Wrong music. Yeah. Welcome to this one.",
+          "DM: And Skittle says, “Wait, wait, wait, everybody. There must be a way we can resolve this. Aren't there old ways?” You guys are just standing around in stunned silence, I guess, because you don't really know what's going on.",
+          "Tevren: Yeah, I'm… Look around at everybody, like, anybody have an idea?",
+          "Ariel: I wanna fly another excavator. Let's go."
+        ],
+        "after": [
+          "Ariel: Lawyer that can help us review the Moose contract?",
+          "DM: I mean, Runa promised you.",
+          "Lyndria: I don't…",
+          "Ariel: Well, which half? Which half of the…",
+          "Wasbeer Pete: We should ask for the top half."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i014",
+      "title": "Merrin and Skittle discuss the recovered potion",
+      "entities": [
+        {
+          "id": "e021",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e017",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e014",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e008",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e009",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e022",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u1704",
+        "endUid": "u1720"
+      },
+      "lines": [
+        "%% u1704:0-47, u1705:0-32 %%",
+        "DM: What's… what's that in your hand there, friend? he says, looking over at Merrin.",
+        "",
+        "%% u1706:0-24 %%",
+        "Merrin Sweetwater: This, fell from the sky.",
+        "",
+        "%% u1707:0-68, u1708:0-38 %%",
+        "DM: Oh, just from… perhaps from a cloud? Is that what you're suggesting? no, that's clearly one of the potions!",
+        "",
+        "%% u1709:0-4 %%",
+        "Merrin Sweetwater: Yes?",
+        "",
+        "%% u1710:0-31 %%",
+        "DM: Put it back, please. Of course.",
+        "",
+        "%% u1711:0-59 %%",
+        "Wasbeer Pete: Land your excavator, there would be zero potions right now.",
+        "",
+        "%% u1712:0-70, u1713:0-50, u1714:0-109 %%",
+        "DM: And… and Skittle chimes and says, you know, the raccoon's got a point. Never met a talking raccoon, but he's got a point. I'm a good pilot and everything, in the air, if you know what I mean. I got here from all the way down there!",
+        "",
+        "%% u1715:0-12 %%",
+        "Merrin Sweetwater: If we had a…",
+        "",
+        "%% u1716:0-69 %%",
+        "DM: It's gonna be a little tricky coming in smooth, you know what I mean?",
+        "",
+        "%% u1717:0-102 %%",
+        "Merrin Sweetwater: If we hadn't caught this… Well, caught this potion with some efforts, it would have smashed to pieces!",
+        "",
+        "%% u1718:0-56 %%",
+        "DM: And Skittle says, to be fair, it wasn't much of a catch.",
+        "",
+        "%% u1719:0-56 %%",
+        "Merrin Sweetwater: It was important for the not smashing to pieces, though.",
+        "",
+        "%% u1720:0-75 %%",
+        "DM: True. I think I saw another one come down, too. Did you guys find that one?",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: And Runa lowers his antlers for a moment and considers. “Yes. We will divide the potions.”",
+          "Ariel: Dude!",
+          "DM: You'll take half and… we will take half.",
+          "Ariel: Who's we?",
+          "DM: The Paleos will take half the potions, and you travelers the other."
+        ],
+        "after": [
+          "DM: And Big Mook says… “Are we playing a game or no? If no, we will simply take them.” And Runa says…",
+          "Lyndria: The game.",
+          "Wasbeer Pete: And then we'll choose whether we take the top or the bottom half of each potion.",
+          "DM: And… With that, Runa… Oh, no, actually, Asa… who's the paleo that has been very quiet in this exchange, but is a key part of the… paleo side, and Big Mook do a complicated thing, approaching each other with their antlers, nearly touching, rotating relative to each other, and then making a quick sequence of taps, which… is perhaps, in the world of Mookers, the contract mentioned.",
+          "DM: And now, a different… posture comes over the whole group of Mookers as everyone now understands there to be… crucial coming together to resolve this dispute in a few hours on the Mookball fields, not far away from here."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i015",
+      "title": "Hieronymus brings out the Mookball book",
+      "entities": [
+        {
+          "id": "e028",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e029",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e014",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e023",
+          "role": "cameo",
+          "action": "present"
+        },
+        {
+          "id": "e016",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u1814",
+        "endUid": "u1854"
+      },
+      "lines": [
+        "%% u1814:0-23, u1815:0-51, u1816:0-75, u1817:0-155 %%",
+        "DM: Runa and Asa bring you… beyond this gigantic fossil ribcage, to a building that is not very rectilinear. In fact, it's quite amorphous, bulbous, even. And as you blink, looking around at it from different angles, it suddenly comes into a focus as a gigantic skull. And you enter through the nasal chambers.",
+        "",
+        "%% u1818:0-55, u1819:0-6, u1820:0-20, u1821:0-42, u1822:0-33, u1823:0-64, u1824:0-17, u1825:0-19 %%",
+        "DM: Revealing a beautifully, and calmly decorated interior. Walls, curving as they are, lined with carefully constructed shelving and covered with book after book. And standing in the center are smaller, reconstructed skeletons of… fossil moose of different sizes.",
+        "",
+        "%% u1826:0-16, u1827:0-33, u1828:0-36, u1829:0-21, u1830:0-31 %%",
+        "DM: Toward the back, a wall covered with tiny drawers, and at the top, just at the… height of a pair of antlers, a pair of… little middle… nubs.",
+        "",
+        "%% u1831:0-50, u1832:0-60, u1833:0-15, u1834:0-23, u1835:0-14 %%",
+        "DM: And there… You see another paleomooker, the third. So, Runa and Asa leading you in, and this one says… “Welcome to the library. My name is… Hieronymus, the librarian.”",
+        "",
+        "%% u1836:0-53, u1837:0-79, u1838:0-5, u1839:0-22, u1840:0-9, u1841:0-24, u1842:0-73 %%",
+        "DM: And Runa says, “I know you'd like to show them around and teach them all about the ancient Mookers, but we haven't had a lot of time here. Just grab us that one. Duh, duh… the history of Mookball and the authoritative description of all of its rules over the centuries.”",
+        "",
+        "%% u1843:0-15, u1844:0-47, u1845:0-68, u1846:0-52, u1847:0-45, u1848:0-36, u1849:0-52, u1850:0-55, u1851:0-34 %%",
+        "DM: And Hieronymus turns and taps his antlers against the nubbins, and out floats from the one side a gigantic book, enormously thick. And it… as it floats down to the table, You realize… he's going to have to turn his pages somehow and… No, he doesn't use his antlers. He bends down with his face, and… And flips it open. All these Mooker books are quite… disgustingly stained but lovingly tended and preserved.",
+        "",
+        "%% u1852:0-39, u1853:0-37, u1854:0-19 %%",
+        "DM: And so Runa says, “Look here, look here,” and he shows you… a map of the field, the Mookball field.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Merrin Sweetwater: Out! Everything will work out!",
+          "Wasbeer Pete: This world is a horror.",
+          "Merrin Sweetwater: The moss is nice!",
+          "DM: Absolutely.",
+          "Wasbeer Pete: It's tasty."
+        ],
+        "after": [
+          "DM: Which I created, but I don't think we're gonna try to use, like, a VTT for this, because I wanted to… be a fairly snappy thing. I don't believe I don't know if we'll have time to even do it, but… Let me try to…",
+          "DM: So as you can see that ribcage you've walked past this is a wonderful field. At each end, Pair of antlers. The goal.",
+          "DM: The rules of Mookball are as follows. The Mookball begins in the center sitting on… a vertebra. Teams in… on each side. Play occurs.",
+          "DM: Did a lot of numerical simulations for this. Both? Did my… is my audio messed up?",
+          "Merrin Sweetwater: Uno. It briefly…"
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i016",
+      "title": "Runa explains the rules and customs of Mookball",
+      "entities": [
+        {
+          "id": "e029",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e026",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e014",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e028",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e015",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e024",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u1859",
+        "endUid": "u1964"
+      },
+      "lines": [
+        "%% u1859:0-18, u1860:0-32, u1861:0-66 %%",
+        "DM: So as you can see that ribcage you've walked past this is a wonderful field. At each end, Pair of antlers. The goal.",
+        "",
+        "%% u1862:0-22, u1863:0-15, u1864:0-34, u1865:0-23, u1866:0-23, u1867:0-12 %%",
+        "DM: The rules of Mookball are as follows. The Mookball begins in the center sitting on… a vertebra. Teams in… on each side. Play occurs.",
+        "",
+        "%% u1868:0-50, u1869:0-30, u1870:0-16, u1871:0-74, u1872:0-9, u1873:0-26, u1874:0-33, u1875:0-27, u1876:0-20, u1877:0-46, u1878:0-4, u1879:0-24 %%",
+        "((Playback interruption))",
+        "",
+        "%% u1880:0-54, u1881:0-20, u1882:0-16, u1883:0-14, u1884:0-35, u1885:0-18, u1886:0-25, u1887:0-39, u1888:0-60, u1889:0-19 %%",
+        "DM: On each round, One of the teams… determines the rules. Only the adjudicant can veto a rule. For this game? It would likely be Hieronymus here, who can trust him? we Mookers are honorable. [garbled] he can help you play, but he cannot himself, as you can see be a player, nor I.",
+        "",
+        "%% u1890:0-28, u1891:0-49, u1892:0-14, u1893:0-19, u1894:0-51, u1895:0-38, u1896:0-84, u1897:0-68, u1898:0-39, u1899:0-53, u1900:0-31, u1901:0-5 %%",
+        "DM: There are two teams of five. The mechanicals will field their strongest bulls with Big Mook. That's the captain. And in each round, the rule… that the team defines must involve the Mookball in some way. It must start on the field, and it must end on the field. But in all other respects anything may be done, and as you can see, this very, very thick book contains our history of Mookball games ((The DM checks his notes))",
+        "",
+        "%% u1902:0-46, u1903:0-112, u1904:0-16, u1905:0-20, u1906:0-34 %%",
+        "DM: For instance… Once, several hundred years ago, a team of Mookers declared the rule that no one may touch the mook ball at all, but it must pass through a goal. At another time, the ball was hidden and the other team had to find it.",
+        "",
+        "%% u1907:0-146, u1908:0-54, u1909:0-63, u1910:0-38, u1911:0-44 %%",
+        "DM: A very interesting one, which has been replicated many times because of the interestingness of the play resulting, we call the asteroid, in honor as you know, of our ancient history, And in that game each team drops the mook ball from as high as possible to make… the deepest crater. So as you can see the rules afford quite a lot of flexibility.",
+        "",
+        "%% u1912:0-68, u1913:0-160, u1914:0-30 %%",
+        "DM: And you travelers… appear to have some strange abilities, said Runa judging by what I've seen. So perhaps you can come up with a way to work around the enormous size and devastating power and intimidatingness of the mechanicals. At any rate, we wish you luck.",
+        "",
+        "%% u1915:0-53, u1916:0-53, u1917:0-27, u1918:0-18, u1919:0-35, u1920:0-13 %%",
+        "DM: Now then… With each round, there is one point played by one team's rule, then another by the other team's ((The DM checks how to win))",
+        "",
+        "%% u1921:0-44, u1922:0-24, u1923:0-21 %%",
+        "DM: Oh, when one team wins two rounds in a row. Mookball games can last for days, even weeks.",
+        "",
+        "%% u1924:0-8 %%",
+        "Wasbeer Pete: Century.",
+        "",
+        "%% u1925:0-15, u1926:0-79, u1927:0-70 %%",
+        "DM: Balanced teams, but in one direction or another, my guess is that these two teams, one of which will have 10 antlers, and the other none will not be so well-balanced.",
+        "",
+        "%% u1928:0-81, u1929:0-14, u1930:0-146, u1931:0-89, u1932:0-76 %%",
+        "((Runa offers the lending library))",
+        "",
+        "%% u1933:0-92 %%",
+        "Tevren: I wanna just flip through the book for a few minutes, like, what are the rules written down?",
+        "",
+        "%% u1934:0-15, u1935:0-17 %%",
+        "((Brief interruption))",
+        "",
+        "%% u1936:0-52, u1937:0-47, u1938:0-48, u1939:0-23, u1940:0-142 %%",
+        "DM: You've heard pretty much everything that's in there. You get the sense that… There's an emphasis on… fairness and creativity in the game of Mookball. There have been injury… over the centuries, even quite severe ones, but never through intentional harm. It's more through attempts at spectacular Mookball acrobatics.",
+        "",
+        "%% u1941:0-65, u1942:0-105, u1943:0-97, u1944:0-44, u1945:0-30, u1946:0-49, u1947:0-8 %%",
+        "((Field details and speculation about former challenges))",
+        "",
+        "%% u1948:0-73 %%",
+        "Tevren: And wait, what is the… Did I miss it? What is the goal of Mookball again?",
+        "",
+        "%% u1949:0-49, u1950:0-96 %%",
+        "DM: So, the winning team has won two rounds in a row. You alternate rounds, and in each round, you specify a rule that determines who wins that round.",
+        "",
+        "%% u1951:0-12 %%",
+        "Tevren: I see, okay.",
+        "",
+        "%% u1952:0-49 %%",
+        "Merrin Sweetwater: It all has to start and end on the playing field.",
+        "",
+        "%% u1953:0-9, u1954:0-9, u1955:0-10 %%",
+        "((Brief interjections))",
+        "",
+        "%% u1956:0-61 %%",
+        "Merrin Sweetwater: Is there any… The rule can't be something like, Be a raccoon.",
+        "",
+        "%% u1957:0-162, u1958:0-230 %%",
+        "DM: This is where the sort of principle… there is a philosophy of Mookball with an underlying principle of fairness, and there's a kind of built-in tit-for-tat thing where, you know, you wouldn't want… you want them to do that, because then the next round, the other team would be like, you win if your name is Big Mook! And then you just go back and forth like that, and nobody can win Mookball.",
+        "",
+        "%% u1959:0-17 %%",
+        "Tevren: Nobody ever wins.",
+        "",
+        "%% u1960:0-219 %%",
+        "DM: Because you just make up your own rule. It's just not interesting or fun. So there's an incentive to make up a rule that, like, at least potentially either side could win, and a kind of underlying principle of fairness.",
+        "",
+        "%% u1961:0-81 %%",
+        "Merrin Sweetwater: So the ideal rule is one, the other side thinks they can win, but actually can't.",
+        "",
+        "%% u1962:0-10, u1963:0-5 %%",
+        "DM: Precisely. Yeah.",
+        "",
+        "%% u1964:0-101 %%",
+        "DM: So that's what you learn leafing through, the history and philosophy of the ancient game of Mookball.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: And there… You see another paleomooker, the third. So, Runa and Asa leading you in, and this one says… “Welcome to the library. My name is… Hieronymus, the librarian.”",
+          "DM: And Runa says, “I know you'd like to show them around and teach them all about the ancient Mookers, but we haven't had a lot of time here. Just grab us that one. Duh, duh… the history of Mookball and the authoritative description of all of its rules over the centuries.”",
+          "DM: And Hieronymus turns and taps his antlers against the nubbins, and out floats from the one side a gigantic book, enormously thick. And it… as it floats down to the table, You realize… he's going to have to turn his pages somehow and… No, he doesn't use his antlers. He bends down with his face, and… And flips it open. All these Mooker books are quite… disgustingly stained but lovingly tended and preserved.",
+          "DM: And so Runa says, “Look here, look here,” and he shows you… a map of the field, the Mookball field.",
+          "DM: Which I created, but I don't think we're gonna try to use, like, a VTT for this, because I wanted to… be a fairly snappy thing. I don't believe I don't know if we'll have time to even do it, but… Let me try to…"
+        ],
+        "after": [
+          "DM: In the lending library items, there are things including a gigantic magnifying glass, but it's very singed, there's not an obvious way to hold it with your hand. Instead, once again, it… yeah, exactly, it has a mouth grip, but for a much larger mouth than yours, Wasbeer, there's a shovel, but instead of a handle, it's got straps.",
+          "DM: There's a very strange-looking rod with a glint to it, and again, a mouth grip with some kind of button. Looks like it's meant to be activated by… gigantic teeth? saddlebags… A kind of grabber, a lamp with clips on it, sort of brush and chisels. A harness and sledge. That's the Mooker Library lending equipment available. There might be other things if you ask, but…",
+          "Merrin Sweetwater: Marital.",
+          "Tevren: I won't…",
+          "Merrin Sweetwater: Borrow equipment from the lending library, whatever we want? Is that the… Or just a."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i017",
+      "title": "Runa describes the Mechanicals’ factory and project",
+      "entities": [
+        {
+          "id": "e015",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e014",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e008",
+          "role": "supporting",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u1988",
+        "endUid": "u1999"
+      },
+      "lines": [
+        "%% u1988:0-34, u1989:0-75 %%",
+        "Lyndria: Do the mechanicals have their own… supply of previous Mookball equipment that they will probably be employing?",
+        "",
+        "%% u1990:0-23, u1991:0-62, u1992:0-49, u1993:0-37, u1994:0-54, u1995:0-66 %%",
+        "DM: And Runa says, “Oh, yes! The… just across the field on the other side is their factory where they're working on their so-called project. That's why they want all the potions. Not just learn from them or use them for noble things. We've seen quite a few interesting contraptions come out of there.”",
+        "",
+        "%% u1996:0-50, u1997:0-77, u1998:0-79, u1999:0-45 %%",
+        "DM: And, there's also a bit of… Junk pile in the back where they've put all kinds of interesting, broken bits and pieces of things. You might manage to sneak around there and see if there's anything of interest, but we haven't got much time before the game.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Merrin Sweetwater: Borrow equipment from the lending library, whatever we want? Is that the… Or just a.",
+          "DM: Well, you can.",
+          "Merrin Sweetwater: Limited.",
+          "DM: Sada. And my randomness was like, well… I'm sure… I'm sure you have library cards in good standing? Well, perhaps you don't.",
+          "DM: We can make an exception. Two or three of these things you could borrow for the game as long as you bring them back fully intact."
+        ],
+        "after": [
+          "Tevren: One thing that I will do before the game is I will take out my sonic screwdriver. There's… is there, like, just paper? Is there any blank paper around?",
+          "DM: Not that you can see, but Hieronymus has a gigantic desk near the.",
+          "Tevren: I will ask him for 4 sheets of blank paper.",
+          "DM: He gives you, not paper, but a kind of leathery material that… clearly is designed to withstand handling by lips and teeth instead of hands.",
+          "Tevren: Okay, that's fine. I will… I will say…"
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i018",
+      "title": "Tevren gives the party four magical maps",
+      "entities": [
+        {
+          "id": "e030",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e028",
+          "role": "supporting",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u2000",
+        "endUid": "u2016"
+      },
+      "lines": [
+        "%% u2000:0-151 %%",
+        "Tevren: One thing that I will do before the game is I will take out my sonic screwdriver. There's… is there, like, just paper? Is there any blank paper around?",
+        "",
+        "%% u2001:0-66 %%",
+        "DM: Not that you can see, but Hieronymus has a gigantic desk near the.",
+        "",
+        "%% u2002:0-43 %%",
+        "Tevren: I will ask him for 4 sheets of blank paper.",
+        "",
+        "%% u2003:0-62, u2004:0-60, u2005:0-17 %%",
+        "DM: He gives you, not paper, but a kind of leathery material that… clearly is designed to withstand handling by lips and teeth instead of hands.",
+        "",
+        "%% u2006:0-38 %%",
+        "((Brief interjection))",
+        "",
+        "%% u2007:0-145, u2008:0-36, u2009:0-29, u2010:0-35, u2011:0-51 %%",
+        "Tevren: I will take my little sonic screwdriver, and I'll… I'll touch the four of you, and hand you each a piece of paper that suddenly turns into a map as you get it, that shows four dots all right next to each other, and I will say, a trick I picked up while learning to navigate. These are magical maps.",
+        "",
+        "%% u2012:0-57, u2013:0-91, u2014:0-77, u2015:0-87, u2016:0-56 %%",
+        "Tevren: While you hold one, you add 1D4 to your initiative rolls and you know the location of all other map holders that are in the same plane of existence and you can, without having to see them, and you can target them with spells regardless of sight or cover, so if your eyes are closed, you can still know where you… each other are, and target each other with spells. ((Table acknowledgment))",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: Sada. And my randomness was like, well… I'm sure… I'm sure you have library cards in good standing? Well, perhaps you don't.",
+          "DM: We can make an exception. Two or three of these things you could borrow for the game as long as you bring them back fully intact.",
+          "Lyndria: Do the mechanicals have their own… supply of previous Mookball equipment that they will probably be employing?",
+          "DM: And Runa says, “Oh, yes! The… just across the field on the other side is their factory where they're working on their so-called project. That's why they want all the potions. Not just learn from them or use them for noble things. We've seen quite a few interesting contraptions come out of there.”",
+          "DM: And, there's also a bit of… Junk pile in the back where they've put all kinds of interesting, broken bits and pieces of things. You might manage to sneak around there and see if there's anything of interest, but we haven't got much time before the game."
+        ],
+        "after": [
+          "Tevren: I don't know if it will come in handy but… it couldn't hurt.",
+          "DM: Situational awareness on the field.",
+          "Ariel: That's not as useful.",
+          "Lyndria: Who amongst us can speak in each other's minds?",
+          "Merrin Sweetwater: I can. Wasbeer can."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i019",
+      "title": "Ariel finds accounts of past Mookball challenges",
+      "entities": [
+        {
+          "id": "e029",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e026",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e015",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2093",
+        "endUid": "u2121"
+      },
+      "lines": [
+        "%% u2093:0-98, u2094:0-32, u2095:0-112 %%",
+        "Ariel: Ariel's gonna do, like, a statistical analysis using, like, a fast book reading tool that she has just to try to understand, like, trends, histories in Mookball, like, what has been effective? Did people… do they always play on the same field?",
+        "",
+        "%% u2096:0-71 %%",
+        "DM: Oh, there's… There is no other field. This is Mookball. This one place.",
+        "",
+        "%% u2097:0-120, u2098:0-71, u2099:0-62 %%",
+        "Ariel: Yeah, so just, like, what… what are… what are example things that people have done that are, like, effective strategies you know, just trying to, trying to, as quickly as possible, to try to… digest some of the previous history and do some analysis here.",
+        "",
+        "%% u2100:0-32, u2101:0-24, u2102:0-64, u2103:0-133, u2104:0-122, u2105:0-28 %%",
+        "DM: One thing quickly becomes clear, all past Mookball games have always been between two teams composed entirely of Mookers. So all of the strategy consists of manipulating a scenario that is quite symmetric with respect to the having of hooves and antlers. However, over the years, the different teams have had different athletic or intellectual prowess, so there have been some… word games and puzzle games.",
+        "",
+        "%% u2106:0-71, u2107:0-39, u2108:0-16, u2109:0-12, u2110:0-11 %%",
+        "DM: Even something like a… Haiku competition, except the Mooker equivalent which is a kind of antler-based poetry. There have been… complicated dance-offs.",
+        "",
+        "%% u2111:0-57 %%",
+        "Wasbeer Pete: That's exactly what I was thinking of, that's very funny.",
+        "",
+        "%% u2112:0-55, u2113:0-30, u2114:0-65, u2115:0-44, u2116:0-28 %%",
+        "DM: The equivalent of a human pyramid, but a moose pyramid. The, leaping… from rib to rib quite a dangerous one, actually. Not often… The running of races… all sorts of clerves, and musical showdowns. Hmm… Antler beauty contests.",
+        "",
+        "%% u2117:0-139, u2118:0-43 %%",
+        "Lyndria: Reshaping of the field, like, you have to move it through a tunnel, or not a ditch. Mookball can only move through a ditch that is at least half as deep as it, or something like that?",
+        "",
+        "%% u2119:0-138 %%",
+        "DM: Oh, absolutely, yes. And that's exactly why the mechanicals have the sacred responsibility of grooming the field, to make sure that it is.",
+        "",
+        "%% u2120:0-4 %%",
+        "Tevren: And…",
+        "",
+        "%% u2121:0-38 %%",
+        "DM: Simply free to dig potholes and stuff.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: Yes.",
+          "DM: Are you… Gonna look up anything in the library, note that that would be relevant, getting something, like books, or getting something out of the lending library, you could get two or three things they said, or trying to, like check out the factory and see if you can steal something from their junk pile.",
+          "Tevren: Yeah. I don't know, because…",
+          "DM: We're just gonna play.",
+          "Tevren: You might… might want some junk. You might be able to do something with junk."
+        ],
+        "after": [
+          "Tevren: How big is… how big is the mook ball?",
+          "DM: The ball itself is, 5 feet, I think… Is that big? It should be, like, impossible [garbled].",
+          "Tevren: It's very, very.",
+          "DM: No, so it's maybe, like, 3 feet of… it's like… it's like a yoga ball. 350.",
+          "Tevren: Equivalent."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i020",
+      "title": "Lyndria identifies the library’s immovable rod",
+      "entities": [
+        {
+          "id": "e031",
+          "role": "star",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u2255",
+        "endUid": "u2260"
+      },
+      "lines": [
+        "%% u2255:0-31, u2256:0-8, u2257:0-88, u2258:0-44, u2259:0-27, u2260:0-100 %%",
+        "DM: So, like, what might be useful? The rod… I don't know if anybody can detect magic, or would have a sense of what a magic item is, so Lyndria notices the rod as something odd. It is, we'll just tell you, a immovable rod. It's just that the button is kind of hard to press, because it's designed for jaws.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Wasbeer Pete: Yeah.",
+          "Ariel: What does that mean? They're what?",
+          "DM: They've always got their gigantic noses in very slimy books. Mmm.",
+          "Wasbeer Pete: Lots of ketones in their bloodstream.",
+          "DM: What does that mean? oh, paleo, yeah. Anyway."
+        ],
+        "after": [
+          "DM: There's… what else might be useful? the chisel caps? They're designed to attach to, you know hooves, but you could use them as a kind of hand axe. The hauling harness might be interesting.",
+          "Ariel: I, I…",
+          "DM: And while you're looking over the library lending area.",
+          "Ariel: I have a recurring thing on Always want to be playing Turok. Why am I not… why am I not, like, a massive Workman?",
+          "DM: Like I said you're about to play, basically, a no-rules rugby game, so… That's what I'm saying. Yeah."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i021",
+      "title": "Asa offers to coach the party",
+      "entities": [
+        {
+          "id": "e023",
+          "role": "star",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u2287",
+        "endUid": "u2322"
+      },
+      "lines": [
+        "%% u2287:0-35, u2288:0-18, u2289:0-15, u2290:0-102, u2291:0-39, u2292:0-4 %%",
+        "DM: And Asa says, “I will be your coach. When I call… ‘MOOK!’ that indicates… that you should try again.” ((Reroll mechanics))",
+        "",
+        "%% u2293:0-72, u2294:0-28, u2295:0-62, u2296:0-35, u2297:0-25, u2298:0-92, u2299:0-57, u2300:0-46, u2301:0-10, u2302:0-5, u2303:0-94, u2304:0-72, u2305:0-34, u2306:0-17, u2307:0-16, u2308:0-8, u2309:0-51, u2310:0-47, u2311:0-42, u2312:0-5, u2313:0-106, u2314:0-3, u2315:0-56, u2316:0-5, u2317:0-44, u2318:0-98 %%",
+        "((The party discusses equipment, Skittle, and whether to start))",
+        "",
+        "%% u2319:0-24, u2320:0-10, u2321:0-25, u2322:0-99 %%",
+        "DM: Asa says, “Alright, team. It's time. Antlers around. Oh, wait. Normally, we'd huddle up, touching antlers in a circle, if you know what I mean, but gather around.”",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Wasbeer Pete: Like a T-Rex.",
+          "Tevren: No, you… but you can't, because you're a… you're not a Moon Druid, you're a… so you can be a…",
+          "Wasbeer Pete: Blue whale.",
+          "Lyndria: No, I'm more limited.",
+          "Merrin Sweetwater: I would like some sort of club or bat."
+        ],
+        "after": [
+          "Wasbeer Pete: Is the ball inflated, Eric, real quick? Because if it is, like, shooting the ball might be an important tactic.",
+          "DM: Say again?",
+          "Wasbeer Pete: Shooting the ball.",
+          "Tevren: Filled with air, or is it…",
+          "Wasbeer Pete: We'll come back to that, we'll come back."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i022",
+      "title": "Lyndria meets Big Mook at the center of the field",
+      "entities": [
+        {
+          "id": "e024",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e014",
+          "role": "supporting",
+          "action": "observed"
+        },
+        {
+          "id": "e023",
+          "role": "supporting",
+          "action": "present"
+        },
+        {
+          "id": "e026",
+          "role": "supporting",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u2360",
+        "endUid": "u2500"
+      },
+      "lines": [
+        "%% u2360:0-42, u2361:0-44, u2362:0-58, u2363:0-44 %%",
+        "DM: And in the center field, is… the Mookball is covered with pink fur of unknown origin and 3 feet across, sitting on the ground. At the sidelines on your side, Asa sits waiting to coach you.",
+        "",
+        "%% u2364:0-57, u2365:0-20 %%",
+        "DM: In the center… Who did we decide would be the adjudicant? adjudicator? Anyway…",
+        "",
+        "%% u2366:0-130, u2367:0-61, u2368:0-26, u2369:0-19 %%",
+        "DM: We'll say Runa is the eldest, is adjudicating the match, essentially only to provide the veto power against rules, or up the plea for any reason that's necessary. On the other side… Big Mook leads team onto the field. They have no coach.",
+        "",
+        "%% u2370:0-16 %%",
+        "Ariel: We have a coach?",
+        "",
+        "%% u2371:0-10 %%",
+        "DM: Asa, yeah.",
+        "",
+        "%% u2372:0-9 %%",
+        "Ariel: Oh, yeah.",
+        "",
+        "%% u2373:0-28, u2374:0-62, u2375:0-7, u2376:0-5, u2377:0-74, u2378:0-25, u2379:0-4, u2380:0-21 %%",
+        "((Brief table discussion))",
+        "",
+        "%% u2381:0-36, u2382:0-82, u2383:0-12, u2384:0-35, u2385:0-41 %%",
+        "DM: You walk to the center of the field and, according to ancient practice, before the s- the speaking of… the first rule, tap antlers. So you should elect a team captain to be the… The one to accept this ritual.",
+        "",
+        "%% u2386:0-27 %%",
+        "DM: Who's got the best antlers?",
+        "",
+        "%% u2387:0-13 %%",
+        "Tevren: Hmm… A druid.",
+        "",
+        "%% u2388:0-58 %%",
+        "Lyndria: I mean, I'm not gonna shapeshift just to tap antlers, but…",
+        "",
+        "%% u2389:0-6 %%",
+        "Tevren: Right.",
+        "",
+        "%% u2390:0-118 %%",
+        "Lyndria: Just fine with my fingers and Runa's antler vision thing, so I think we can do that again. Sure, I'll… I'll antler up.",
+        "",
+        "%% u2391:0-106, u2392:0-65, u2393:0-100, u2394:0-31, u2395:0-5, u2396:0-84, u2397:0-27, u2398:0-167, u2399:0-67, u2400:0-120, u2401:0-5, u2402:0-99, u2403:0-4, u2404:0-4, u2405:0-3, u2406:0-30, u2407:0-79, u2408:0-73, u2409:0-15, u2410:0-5, u2411:0-46, u2412:0-61, u2413:0-20, u2414:0-70, u2415:0-15, u2416:0-66, u2417:0-6, u2418:0-3, u2419:0-25, u2420:0-5, u2421:0-27, u2422:0-11, u2423:0-51 %%",
+        "((The party talks through Tevren’s teleportation plan))",
+        "",
+        "%% u2424:0-15 %%",
+        "DM: And so Lyndria…",
+        "",
+        "%% u2425:0-5 %%",
+        "((Brief interjection))",
+        "",
+        "%% u2426:0-24, u2427:0-36, u2428:0-8, u2429:0-14, u2430:0-35, u2431:0-37 %%",
+        "DM: Strides bravely forward, as the enormous, muscular Big Mook strides to the center, stands… proudly above the Mookball. It leans forward to tap antlers with…",
+        "",
+        "%% u2432:0-12 %%",
+        "Lyndria: Elven proud…",
+        "",
+        "%% u2433:0-60, u2434:0-53, u2435:0-43, u2436:0-23, u2437:0-14, u2438:0-26 %%",
+        "DM: And… and Big Mook leans down several feet to reach… tapping his response… Raises enormous and… and says, “Round 1. Bring the ball… into the other team's goal by any means necessary. We will begin at the first call of MOOK.",
+        "",
+        "%% u2439:0-169 %%",
+        "DM: With each team gathered at their own goal.” So, in case it's not clear, like, your team is gonna be on the left, you're trying to get the ball into the goal on the right.",
+        "",
+        "%% u2440:0-5, u2441:0-3, u2442:0-132, u2443:0-84, u2444:0-4, u2445:0-64, u2446:0-92, u2447:0-26, u2448:0-34, u2449:0-83, u2450:0-88, u2451:0-61, u2452:0-72, u2453:0-8, u2454:0-35, u2455:0-55, u2456:0-24, u2457:0-79, u2458:0-51, u2459:0-77, u2460:0-40, u2461:0-93, u2462:0-10, u2463:0-20, u2464:0-114, u2465:0-54, u2466:0-113, u2467:0-46, u2468:0-62, u2469:0-75, u2470:0-36, u2471:0-121, u2472:0-22, u2473:0-164, u2474:0-9, u2475:0-6, u2476:0-12, u2477:0-115, u2478:0-74, u2479:0-185, u2480:0-32, u2481:0-187, u2482:0-65, u2483:0-6, u2484:0-84, u2485:0-64, u2486:0-118, u2487:0-73, u2488:0-80, u2489:0-36, u2490:0-28, u2491:0-36, u2492:0-12, u2493:0-25, u2494:0-16, u2495:0-9, u2496:0-3 %%",
+        "((The table works out how to resolve the round))",
+        "",
+        "%% u2497:0-94, u2498:0-17 %%",
+        "Merrin Sweetwater: So wait, are we racing… is the… is the… are we starting at our far end, or are we starting at… next to the ball?",
+        "",
+        "%% u2499:0-32 %%",
+        "DM: Let's have it start by the ball.",
+        "",
+        "%% u2500:0-8 %%",
+        "Ariel: Alright.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Merrin Sweetwater: All we have to do is win the first round, somehow, and then we will come up with a devious, obnoxious rule, which they can't possibly.",
+          "Tevren: Let's go, let's go.",
+          "Ariel: Stephen Miller of this shit. Let's go.",
+          "DM: Okay, so, Asa… leads you over… to the playing field where… looming high above you, ascending into the mist, are the great ancient fossil ribs of the ancient Mooker down the center of the field half buried in the dirt.",
+          "DM: Either end, enormous antlers, partway sticking up out of the ground, form two goals, and now… the ground has been… looks like maybe driven over by a gigantic tracked vehicle to make it relatively flat, so that the two sides are more or less similar in their level of, muddiness and traction."
+        ],
+        "after": [
+          "Tevren: Then it's who can grab… whoever can grab the ball, toss it to me. Everybody else run… as fast as you can towards the goal, spreading out as you go, and I will, if I can catch the ball, I will try and just teleport.",
+          "Ariel: Oh, are you strong enough to even pick up the ball?",
+          "DM: Could be. It's like 20 pounds, yeah, it's fine.",
+          "Tevren: Yeah, yeah, yeah, I have a… I have a 10 Strength, I'm not, like…",
+          "Ariel: Okay, okay, alright, cool, great. So you get the…"
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i023",
+      "title": "Tevren carries the Mookball through the teleport chain and scores",
+      "entities": [
+        {
+          "id": "e026",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e030",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e024",
+          "role": "supporting",
+          "action": "observed"
+        },
+        {
+          "id": "e023",
+          "role": "cameo",
+          "action": "observed"
+        },
+        {
+          "id": "e015",
+          "role": "supporting",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u2614",
+        "endUid": "u2688"
+      },
+      "lines": [
+        "%% u2614:0-125, u2615:0-17, u2616:0-137, u2617:0-44 %%",
+        "DM: The well-oiled machine that is the Mechanical Mookers' Mookball team forms up around the ball and swiftly gets themselves into a formation. And Big Mook, unwall, bows his head with the aim, apparently, of scooping the ball up in order to flip it up in the air, for some reason. But… he very slightly misses with his scoop.",
+        "",
+        "%% u2618:0-35, u2619:0-72 %%",
+        "DM: And Merrin slips in underneath all… the forest of hooves in order to grab the ball, and then what do you do?",
+        "",
+        "%% u2620:0-18, u2621:0-14, u2622:0-2, u2623:0-32 %%",
+        "((Merrin starts to describe throwing the ball))",
+        "",
+        "%% u2624:0-54 %%",
+        "Tevren: No, no, you don't have to throw it, I teleport to you.",
+        "",
+        "%% u2625:0-36, u2626:0-11 %%",
+        "((Brief table fragments))",
+        "",
+        "%% u2627:0-58 %%",
+        "Merrin Sweetwater: I run outside the hooves, right, and then just hand it to.",
+        "",
+        "%% u2628:0-86 %%",
+        "Tevren: And then… and then you see Tevren vanish from where he's standing, and appear next to…",
+        "",
+        "%% u2629:0-6 %%",
+        "Ariel: Ariel.",
+        "",
+        "%% u2630:0-124, u2631:0-33 %%",
+        "Tevren: No, first next to Merrin, grab the ball, then vanish again, appear next to Ariel, then vanish again, appear next to Lyndria, vanish again, and appear next to…",
+        "",
+        "%% u2632:0-30, u2633:0-128, u2634:0-36, u2635:0-74, u2636:0-23, u2637:0-15, u2638:0-26, u2639:0-5, u2640:0-50, u2641:0-118, u2642:0-5, u2643:0-5 %%",
+        "((Discussion of teleport and movement rules))",
+        "",
+        "%% u2644:0-125 %%",
+        "DM: So the Mookers are a little puzzled that you're, like, sprinting away from the ball. Exactly. They're converging on the ball.",
+        "",
+        "%% u2645:0-93 %%",
+        "Merrin Sweetwater: Merrin's running for the ball, the rest of the team is running away from the ball as fast as.",
+        "",
+        "%% u2646:0-6, u2647:0-79, u2648:0-17, u2649:0-5, u2650:0-14 %%",
+        "((Table reactions))",
+        "",
+        "%% u2651:0-12, u2652:0-106 %%",
+        "Merrin Sweetwater: Had a… yeah. Wasbeer could just… it's a little raccoon, he just goes flying across the field, he's 90 feet away before.",
+        "",
+        "%% u2653:0-35 %%",
+        "Wasbeer Pete: I'm on all fours for it, yep. Yeah.",
+        "",
+        "%% u2654:0-53 %%",
+        "Merrin Sweetwater: And, and Kate can Misty Step, I forget the character.",
+        "",
+        "%% u2655:0-35 %%",
+        "Lyndria: Lyndria Misty Steps and then runs.",
+        "",
+        "%% u2656:0-53, u2657:0-45 %%",
+        "DM: And so this turn of round one concludes with the ball right in front of the Mooker goal, basically?",
+        "",
+        "%% u2658:0-60, u2659:0-13 %%",
+        "((Distance from the goal))",
+        "",
+        "%% u2660:0-152 %%",
+        "Tevren: No, it's only 5 feet away, because I can teleport to within 5 feet of a creature that's within 30 feet of you, and holding one of your adventure's maps.",
+        "",
+        "%% u2661:0-73, u2662:0-16, u2663:0-132, u2664:0-8, u2665:0-17, u2666:0-77, u2667:0-50, u2668:0-79, u2669:0-8, u2670:0-45, u2671:0-5, u2672:0-57, u2673:0-8, u2674:0-14, u2675:0-82, u2676:0-9 %%",
+        "((Table reactions))",
+        "",
+        "%% u2677:0-101, u2678:0-67, u2679:0-92, u2680:0-39, u2681:0-8, u2682:0-50 %%",
+        "DM: And with Wasbeer panting beside him, having just sprinted the entire length of the field, basically right in front of these gigantic, towering antlers, Tevren casually almost 100 feet away from any opponent. They're looking over at you dazedly, mooking loudly. Asa sits back on his… on his haunches, looking, while Tevren lobs the ball right through the goal.",
+        "",
+        "%% u2683:0-9, u2684:0-31, u2685:0-13, u2686:0-52, u2687:0-25, u2688:0-23 %%",
+        "DM: Big Mook huffs and puffs in frustration and his team thunders back towards the goal to retrieve the ball, replace it in the center, begin the ritual again.",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Merrin Sweetwater: Almost to make up features and talents?",
+          "Lyndria: Yeah.",
+          "Tevren: I thought I forgot about that.",
+          "Merrin Sweetwater: But it actually has to be a scenario where somebody is in danger, so I'm not sure it counts, because there's not enough danger here.",
+          "DM: Yeah, this is a perfectly safe game, everybody's wearing padding, right? Right. So, the… the…"
+        ],
+        "after": [
+          "Ariel: But now we decide the term… the point, the rule.",
+          "DM: Round 2, that's correct.",
+          "Ariel: Okay, can we just right now and be like, the winner, his name is.",
+          "Tevren: We just need a rule that they can't… that they can't win.",
+          "Merrin Sweetwater: But they could veto the rule, the fairness."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "i024",
+      "title": "Big Mook still has a device on his harness",
+      "entities": [
+        {
+          "id": "e025",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e024",
+          "role": "supporting",
+          "action": "observed"
+        },
+        {
+          "id": "e019",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e026",
+          "role": "supporting",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2689",
+        "endUid": "u2741"
+      },
+      "lines": [
+        "%% u2689:0-48 %%",
+        "Ariel: But now we decide the term… the point, the rule.",
+        "",
+        "%% u2690:0-24 %%",
+        "DM: Round 2, that's correct.",
+        "",
+        "%% u2691:0-65, u2692:0-57, u2693:0-43, u2694:0-75, u2695:0-41, u2696:0-110, u2697:0-5, u2698:0-27, u2699:0-59, u2700:0-53, u2701:0-5, u2702:0-7, u2703:0-61, u2704:0-90, u2705:0-50, u2706:0-25, u2707:0-12, u2708:0-36, u2709:0-43, u2710:0-8, u2711:0-12, u2712:0-28, u2713:0-45, u2714:0-162, u2715:0-14, u2716:0-48, u2717:0-10, u2718:0-43, u2719:0-6, u2720:0-27, u2721:0-70, u2722:0-73, u2723:0-13, u2724:0-5, u2725:0-11, u2726:0-10, u2727:0-10 %%",
+        "((The party considers alternative rules))",
+        "",
+        "%% u2728:0-29 %%",
+        "Ariel: Steel Defender, get the ball.",
+        "",
+        "%% u2729:0-81, u2730:0-18 %%",
+        "Merrin Sweetwater: How about… how about you are not allowed to touch the ball with any part of your… your organic body.",
+        "",
+        "%% u2731:0-56 %%",
+        "Ariel: Oh, yeah. And that way, Steel Defender can just take it.",
+        "",
+        "%% u2732:0-21 %%",
+        "Tevren: But do they have any…",
+        "",
+        "%% u2733:0-47 %%",
+        "Wasbeer Pete: Did they bring any, like, tools or other sorts?",
+        "",
+        "%% u2734:0-18 %%",
+        "Tevren: Rope shovel there.",
+        "",
+        "%% u2735:0-82, u2736:0-33 %%",
+        "((Merrin proposes the Mechanicals could have picked up tools))",
+        "",
+        "%% u2737:0-58 %%",
+        "Lyndria: They probably brought shovels or something, we don't know.",
+        "",
+        "%% u2738:0-42 %%",
+        "Merrin Sweetwater: We might have shovels and bats, who knows?",
+        "",
+        "%% u2739:0-51, u2740:0-34, u2741:0-46 %%",
+        "DM: Big Mook is wearing a… intense-looking contraption on a harness around the shoulders. He just didn't get a chance to use it, did he?",
+        ""
+      ],
+      "reviewContext": {
+        "before": [
+          "Merrin Sweetwater: Totally.",
+          "DM: [garbled] appears, disappears, reappears, disappears, reappears, still holding the Mookball.",
+          "Tevren: And then…",
+          "DM: And with Wasbeer panting beside him, having just sprinted the entire length of the field, basically right in front of these gigantic, towering antlers, Tevren casually almost 100 feet away from any opponent. They're looking over at you dazedly, mooking loudly. Asa sits back on his… on his haunches, looking, while Tevren lobs the ball right through the goal.",
+          "DM: Big Mook huffs and puffs in frustration and his team thunders back towards the goal to retrieve the ball, replace it in the center, begin the ritual again."
+        ],
+        "after": [
+          "Lyndria: Boom.",
+          "Ariel: Guys, I'm running out of steam a little bit. Yeah.",
+          "Lyndria: W.",
+          "Merrin Sweetwater: We could also… we could start next time with our buffer idea.",
+          "Tevren: We could."
+        ]
+      },
+      "review": {
+        "status": "automatedReviewed",
+        "confidence": "medium",
+        "reason": "The pairing of the proposed rule with the harness description is supported by the party’s question about tools, though production of a countermeasure was only speculative."
+      }
+    }
+  ]
+}

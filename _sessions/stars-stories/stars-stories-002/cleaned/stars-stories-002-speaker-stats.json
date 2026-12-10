@@ -1,0 +1,68 @@
+{
+  "totalDurationSeconds": 9840.758,
+  "speakers": [
+    {
+      "transcriptIdentifier": "Audio shared by Eric Rosenbaum",
+      "name": null,
+      "gameRole": "Audio shared by Eric Rosenbaum",
+      "segmentCount": 20,
+      "durationSeconds": 53.822,
+      "fraction": 0.0055,
+      "wordCount": 93
+    },
+    {
+      "transcriptIdentifier": "David S. Kong",
+      "name": "David Kong",
+      "gameRole": "Ariel",
+      "segmentCount": 324,
+      "durationSeconds": 1039.064,
+      "fraction": 0.1056,
+      "wordCount": 3249
+    },
+    {
+      "transcriptIdentifier": "Eric Rosenbaum",
+      "name": "Eric Rosenbaum",
+      "gameRole": "DM",
+      "segmentCount": 1451,
+      "durationSeconds": 5560.16,
+      "fraction": 0.565,
+      "wordCount": 13423
+    },
+    {
+      "transcriptIdentifier": "Kate Sackton",
+      "name": "Kate Sackton",
+      "gameRole": "Lyndria",
+      "segmentCount": 159,
+      "durationSeconds": 488.922,
+      "fraction": 0.0497,
+      "wordCount": 1259
+    },
+    {
+      "transcriptIdentifier": "Mike",
+      "name": "Mike Sackton",
+      "gameRole": "Merrin Sweetwater",
+      "segmentCount": 384,
+      "durationSeconds": 1246.814,
+      "fraction": 0.1267,
+      "wordCount": 3634
+    },
+    {
+      "transcriptIdentifier": "Rev. David Schwartz (he/him)",
+      "name": "David Schwartz",
+      "gameRole": "Wasbeer Pete",
+      "segmentCount": 118,
+      "durationSeconds": 395.113,
+      "fraction": 0.0402,
+      "wordCount": 1164
+    },
+    {
+      "transcriptIdentifier": "Tim Sackton",
+      "name": "Tim Sackton",
+      "gameRole": "Tevren",
+      "segmentCount": 377,
+      "durationSeconds": 1056.863,
+      "fraction": 0.1074,
+      "wordCount": 2785
+    }
+  ]
+}
