@@ -1,10 +1,13 @@
 """Regression tests for the pronunciation guidance sidecar and its audit."""
 
 import json
+from pathlib import Path
 import os
+import sys
 from textwrap import dedent
 import time
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import generate_language_pronunciation_analogues as analogues
 from lint_fixture_vault import write_note
 

@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const test = require("node:test");
 
-const view = name => fs.readFileSync(path.join(__dirname, "view", name + ".js"), "utf8");
+const view = name => fs.readFileSync(path.join(__dirname, "../view", name + ".js"), "utf8");
 const builder = view("work-queues"), helper = view("review-evidence");
 const person = (name, tags, body, other = {}) => ({path: "People/" + name + ".md", tags, body, name, ...other});
 const notes = [
@@ -30,7 +30,7 @@ const files = new Map(notes.map(n => [n.path, n]));
 for (const [p, n] of Object.entries({"Campaigns/Dunmar.md":"Dunmari Frontier", "Campaigns/Library.md":"Great Library", "Events/Riots.md":"Riots", "Events/Uprising.md":"Uprising"})) files.set(p, {path:p,name:n,basename:n});
 files.set("_tools/Config/campaign-registry.json", {path:"_tools/Config/campaign-registry.json", body: JSON.stringify(registry)});
 
-const campaigns = new Function("dv", "input", fs.readFileSync(path.join(__dirname, "view", "campaign-registry.js"), "utf8"));
+const campaigns = new Function("dv", "input", fs.readFileSync(path.join(__dirname, "../view", "campaign-registry.js"), "utf8"));
 
 async function run(queue) {
     let result;

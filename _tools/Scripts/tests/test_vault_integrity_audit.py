@@ -6,7 +6,7 @@ import subprocess
 import sys
 
 
-SCRIPT = Path(__file__).with_name("vault_integrity_audit.py")
+SCRIPT = Path(__file__).resolve().parents[1] / "vault_integrity_audit.py"
 
 
 def run_audit(vault, output, *extra):

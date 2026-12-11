@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const test = require("node:test");
 
-const read = file => fs.readFileSync(path.join(__dirname, "../..", file), "utf8");
+const read = file => fs.readFileSync(path.join(__dirname, "../../..", file), "utf8");
 const checkView = new Function("dv", "input", read("_tools/Scripts/view/check-queues.js"));
 const sharedEvidence = new Function("dv", "input", read("_tools/Scripts/view/review-evidence.js"));
 

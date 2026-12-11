@@ -15,7 +15,7 @@ def write_note(root, relative_path, text):
 
 
 def write_catalog(root):
-    fixture = Path(__file__).parent / "tests/fixtures/lint-governance/_vault"
+    fixture = Path(__file__).parent / "fixtures/lint-governance/_vault"
     shutil.copytree(fixture, root / "_vault", dirs_exist_ok=True)
     write_note(root, catalog.OUTPUT_PATH, pretty_json(catalog.build(root)))
 

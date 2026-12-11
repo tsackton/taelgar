@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const {readFileSync} = require("node:fs");
 const path = require("node:path");
 
-const view = new Function("dv", "input", readFileSync(path.join(__dirname, "view/reference-queues.js"), "utf8"));
+const view = new Function("dv", "input", readFileSync(path.join(__dirname, "../view/reference-queues.js"), "utf8"));
 
 test("DM metadata reviews only entered values and accepts either field alone", () => {
     const cases = {

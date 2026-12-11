@@ -1,10 +1,13 @@
 """Selection filters, state authorization and repeatable samples on synthetic notes."""
 import json
+from pathlib import Path
 import random
 import stat
+import sys
 
 import pytest
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from lint_fixture_vault import write_note
 from lint_note_common import VERSION
 from select_taelgar_lint_notes import SelectionError, Selector, main

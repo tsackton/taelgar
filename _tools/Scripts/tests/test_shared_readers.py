@@ -2,11 +2,13 @@
 from io import StringIO
 import json
 from pathlib import Path
+import sys
 from urllib.parse import unquote
 
 import pytest
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import session_bundles
 from taelgar import campaigns, sessions
 from taelgar.frontmatter import read_header, split_frontmatter
@@ -44,7 +46,7 @@ def test_paths_are_resolved_inside_the_supplied_inventory():
     assert index.notes("Former/Port", source) == []
 
 
-LINKS = json.loads((Path(__file__).parent / "tests/fixtures/obsidian-links.json").read_text(encoding="utf-8"))
+LINKS = json.loads((Path(__file__).parent / "fixtures/obsidian-links.json").read_text(encoding="utf-8"))
 
 
 @pytest.mark.parametrize("style,raw,expected", LINKS["cases"])
@@ -70,7 +72,7 @@ def test_session_bundle_imports_use_the_current_implementations():
     assert session_bundles.session_identity is sessions.session_identity
 
 
-REGISTRIES = json.loads((Path(__file__).parent / "tests/fixtures/campaign-registry.json").read_text(encoding="utf-8"))
+REGISTRIES = json.loads((Path(__file__).parent / "fixtures/campaign-registry.json").read_text(encoding="utf-8"))
 
 
 @pytest.mark.parametrize("case", REGISTRIES, ids=lambda case: case["name"])

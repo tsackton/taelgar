@@ -10,9 +10,9 @@ const core = file => import(pathToFileURL(path.resolve(checkout, file)).href);
 
 if (checkout) {
     test("Core renders the same Obsidian destinations checked by Python", async () => {
-        const file = "tests/fixtures/obsidian-links.json";
+        const file = "fixtures/obsidian-links.json";
         const fixture = require("./" + file);
-        assert.deepEqual(JSON.parse(fs.readFileSync(path.join(checkout, file), "utf8")), fixture);
+        assert.deepEqual(JSON.parse(fs.readFileSync(path.join(checkout, "tests", file), "utf8")), fixture);
         const {ContentStore} = await core("src/content-store.mjs");
         const {authoredEntry} = await core("src/authored-links.mjs");
         const {indexImageEntry} = await core("src/index-images.mjs");
@@ -30,7 +30,7 @@ if (checkout) {
 
     test("the Core campaign reader agrees with the vault on registry and directory validity", async () => {
         const {parseCampaignIndex, campaignRegistry} = await core("src/campaign-registry.mjs");
-        for (const sample of require("./tests/fixtures/campaign-registry.json")) {
+        for (const sample of require("./fixtures/campaign-registry.json")) {
             const notes = new Map([["One.md", {name: "One", ...sample.one}], ["Two.md", {name: "Two", ...sample.two}]]);
             const read = () => campaignRegistry(parseCampaignIndex(sample.raw), path => notes.get(path));
             if (sample.valid) assert.deepEqual(Object.keys(read().campaigns), ["one", "two"], sample.name);
@@ -40,9 +40,9 @@ if (checkout) {
 
     test("Core and vault use the same map cases and agree on authored locations", async () => {
         const {readMapRecord, selectWorldLocation} = await core("src/map-locator-record.mjs");
-        const file = "tests/fixtures/map-locator-records.json";
+        const file = "fixtures/map-locator-records.json";
         const cases = require("./" + file);
-        assert.deepEqual(JSON.parse(fs.readFileSync(path.join(checkout, file), "utf8")), cases);
+        assert.deepEqual(JSON.parse(fs.readFileSync(path.join(checkout, "tests", file), "utf8")), cases);
         for (const sample of cases) {
             const record = readMapRecord(sample.source);
             assert.equal(record?.version, sample.version, sample.name);
@@ -52,7 +52,7 @@ if (checkout) {
 
     test("Core applies the DR calendar and the same before-state cutoffs as lint", async () => {
         const {filterComments} = await core("src/comments.mjs");
-        for (const {value, cutoff} of require("./tests/fixtures/date-blocks.json")) {
+        for (const {value, cutoff} of require("./fixtures/date-blocks.json")) {
             for (const suffix of ["", "b", "a"]) {
                 const marker = "%%^Date:" + value + suffix + "%%visible%%^End%%";
                 const render = () => filterComments(marker, {date: cutoff ?? "1721-01-01"});
@@ -64,7 +64,7 @@ if (checkout) {
 
     test("publication rejects the same unsupported spoiler forms as Git and AI Review", async () => {
         const {stripWebsiteSecrets} = await core("src/website-secrets.mjs");
-        for (const sample of require("./tests/fixtures/spoiler-placeholders.json")) {
+        for (const sample of require("./fixtures/spoiler-placeholders.json")) {
             const strip = () => stripWebsiteSecrets(sample.source, "Example.md");
             if (sample.reject) assert.throws(strip, error => !error.message.includes("HIDDEN"), sample.name);
             else {

@@ -5,7 +5,7 @@ const os = require("node:os");
 const {execFileSync} = require("node:child_process");
 const test = require("node:test");
 
-const script = fs.readFileSync(path.join(__dirname, "view", "recent-activity.js"), "utf8");
+const script = fs.readFileSync(path.join(__dirname, "../view", "recent-activity.js"), "utf8");
 const today = new Date(2026, 10, 2, 12); // Around the fall clock change in US time zones.
 const daysAgo = (days, hour = 12) => new Date(2026, 10, 2 - days, hour).getTime();
 class FixedDate extends Date {
@@ -88,7 +88,7 @@ test("desktop history preserves additions across renames and separates current w
         if (args.includes("log")) logReads++;
         return require("node:child_process").execFile(cmd,args,opts,cb);
     }})};
-    const history = fs.readFileSync(path.join(__dirname, "view", "activity-history.js"), "utf8");
+    const history = fs.readFileSync(path.join(__dirname, "../view", "activity-history.js"), "utf8");
     new Function("dv","input","window",history)({app:{vault}},helpers,win);
     const snapshots = await Promise.all([helpers.gitActivity(daysAgo(89,0)),helpers.gitActivity(daysAgo(89,0))]);
     assert.equal(logReads,1);

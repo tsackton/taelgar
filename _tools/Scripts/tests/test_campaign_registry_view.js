@@ -3,12 +3,12 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 
-const view = name => new Function("dv", "input", fs.readFileSync(path.join(__dirname, "view", name + ".js"), "utf8"));
+const view = name => new Function("dv", "input", fs.readFileSync(path.join(__dirname, "../view", name + ".js"), "utf8"));
 const campaigns = view("campaign-registry");
 const dmFilter = view("review-dm-filter");
 const registryPath = "_tools/Config/campaign-registry.json";
 const first = "Campaigns/_Index/First.md", second = "Campaigns/_Index/Second.md";
-for (const sample of require("./tests/fixtures/campaign-registry.json")) {
+for (const sample of require("./fixtures/campaign-registry.json")) {
     test("registry contract — " + sample.name, async () => {
         const {dv} = fixture(sample.raw), helper = {};
         const notes = new Map([["One.md", {name: "One", ...sample.one}], ["Two.md", {name: "Two", ...sample.two}]]);

@@ -14,7 +14,7 @@ import tempfile
 import unittest
 
 
-SCRIPT_PATH = Path(__file__).with_name("secret_filter.py")
+SCRIPT_PATH = Path(__file__).resolve().parents[1] / "secret_filter.py"
 GIT_EXECUTABLE = shutil.which("git") or "git"
 SPEC = importlib.util.spec_from_file_location("secret_filter", SCRIPT_PATH)
 if SPEC is None or SPEC.loader is None:

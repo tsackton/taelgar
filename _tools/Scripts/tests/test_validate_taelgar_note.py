@@ -9,11 +9,12 @@ import sys
 
 import pytest
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import generate_taelgar_lint_values as catalog
 from lint_fixture_vault import make_vault, write_note
 import validate_taelgar_note as lint
 
-FIXTURES = Path(__file__).parent / "tests/fixtures"
+FIXTURES = Path(__file__).parent / "fixtures"
 
 
 def rule_ids(report):
@@ -455,7 +456,7 @@ def test_date_blocks_use_the_fixed_dr_calendar_and_documented_before_suffix(tmp_
     from taelgar.calendar import date_block_cutoff
 
     validator = lint.Validator(root=make_vault(tmp_path), check_links=False)
-    cases = Path(__file__).parent / "tests/fixtures/date-blocks.json"
+    cases = Path(__file__).parent / "fixtures/date-blocks.json"
     for case in json.loads(cases.read_text(encoding="utf-8")):
         for suffix in ("", "b", "a"):
             value = case["value"] + suffix

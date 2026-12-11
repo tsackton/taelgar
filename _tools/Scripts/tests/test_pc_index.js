@@ -4,7 +4,7 @@ const path = require("node:path");
 const test = require("node:test");
 
 // Dataview 0.5.68 wraps views containing this keyword without returning the inner promise.
-const source = readFileSync(path.join(__dirname, "view/pc_index.js"), "utf8");
+const source = readFileSync(path.join(__dirname, "../view/pc_index.js"), "utf8");
 const view = new Function("dv", "input", source.includes("await") ? "(async () => { " + source + " })()" : source);
 function page(path, frontmatter) {
     const parts = path.split("/"), name = parts.pop().replace(/\.md$/, "");

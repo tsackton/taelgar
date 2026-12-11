@@ -7,12 +7,12 @@ const {execFileSync} = require("node:child_process");
 
 global.window = {require};
 function helper(name) {
-    const source = fs.readFileSync(path.join(__dirname, "customJS", name + ".js"), "utf8");
+    const source = fs.readFileSync(path.join(__dirname, "../customJS", name + ".js"), "utf8");
     return new (Function("return (" + source + ")")())();
 }
 const changes = helper("AIReviewChanges");
 test("AI Review matches Git spoiler placeholders after normalizing line endings", () => {
-    for (const example of require("./tests/fixtures/spoiler-placeholders.json")) {
+    for (const example of require("./fixtures/spoiler-placeholders.json")) {
         if (example.reject) {
             assert.throws(() => changes.safeSource(example.source), error => !error.message.includes("HIDDEN"), example.name);
             continue;

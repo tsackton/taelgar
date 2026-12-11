@@ -4,10 +4,10 @@ const path = require("node:path");
 const {pathToFileURL} = require("node:url");
 const test = require("node:test");
 
-const helper = fs.readFileSync(path.join(__dirname, "view", "review-evidence.js"), "utf8");
+const helper = fs.readFileSync(path.join(__dirname, "../view", "review-evidence.js"), "utf8");
 const helpers = {};
 const pages = {"Game Session": "Campaigns/Session.md", "Private file": "_DM_/Local.md"};
-const lintReport = new Function("dv", "input", fs.readFileSync(path.join(__dirname, "view", "lint-report.js"), "utf8"));
+const lintReport = new Function("dv", "input", fs.readFileSync(path.join(__dirname, "../view", "lint-report.js"), "utf8"));
 const reports = {};
 lintReport({}, reports);
 test.before(() => new Function("dv", "input", helper)({view: async (name, input) => {
@@ -17,7 +17,7 @@ test.before(() => new Function("dv", "input", helper)({view: async (name, input)
     return pages[name] && {path: pages[name], basename: name};
 }}}}, helpers));
 
-const cases = JSON.parse(fs.readFileSync(path.join(__dirname, "tests/fixtures/lint-reports.json"), "utf8"));
+const cases = JSON.parse(fs.readFileSync(path.join(__dirname, "fixtures/lint-reports.json"), "utf8"));
 for (const sample of cases) {
     test("shared Lint report — " + sample.name, () => {
         const parsed = reports.parse(sample.source);

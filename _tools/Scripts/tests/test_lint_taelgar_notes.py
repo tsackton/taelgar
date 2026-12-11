@@ -9,10 +9,12 @@ from pathlib import Path
 import re
 import stat
 import subprocess
+import sys
 import tempfile
 
 import pytest
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from lint_fixture_vault import make_vault
 from lint_json import compact_json, pretty_json
 import lint_taelgar_notes as batch
@@ -802,7 +804,7 @@ def test_workspace_and_finalizer_write_clean_and_open_states_together(tmp_path):
         assert batch.file_sha256(Path(root, record['path'])) == record['sha256']
 
 
-REPORT_CASES = json.loads((Path(__file__).parent / "tests/fixtures/lint-reports.json").read_text(encoding="utf-8"))
+REPORT_CASES = json.loads((Path(__file__).parent / "fixtures/lint-reports.json").read_text(encoding="utf-8"))
 
 
 @pytest.mark.parametrize("case", REPORT_CASES, ids=lambda case: case["name"])

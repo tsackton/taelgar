@@ -2,9 +2,9 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const source = fs.readFileSync(path.join(__dirname, "view", "filing-queues.js"), "utf8");
+const source = fs.readFileSync(path.join(__dirname, "../view", "filing-queues.js"), "utf8");
 const render = new Function("dv", "input", source);
-const campaigns = new Function("dv", "input", fs.readFileSync(path.join(__dirname, "view", "campaign-registry.js"), "utf8"));
+const campaigns = new Function("dv", "input", fs.readFileSync(path.join(__dirname, "../view", "campaign-registry.js"), "utf8"));
 
 function fixture() {
     const a = "Worldbuilding/Staging/A.md", b = "Worldbuilding/Staging/Great Library/B.md";

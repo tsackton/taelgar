@@ -7,8 +7,11 @@ explicit test fixtures. AI Review, Lint Review and Campaign Timeline contain
 executable dashboards. Their tests render synthetic notes and reports. Never seed a
 temporary vault from working data.
 
+Non-session tests for `_tools/Scripts` live in this directory. Skill-owned tests
+live with their skills.
+
 Use inline synthetic inputs or files under `tests/fixtures` or `tests/data`.
-The linter suites share [lint_fixture_vault.py](../lint_fixture_vault.py), which copies the small
+The linter suites share [lint_fixture_vault.py](lint_fixture_vault.py), which copies the small
 test-owned governance declarations and generates their catalog in each temporary
 vault. These declarations are not synchronized with the working `_vault` notes.
 The six-note trial JSON is also an independent fixture, not a live note lookup.
@@ -19,14 +22,14 @@ Node dependencies installed. The isolated runner inherits this setting. To
 run just the shared dashboard and editor checks, use
 
 ```sh
-TAELGARVERSE_CORE=/path/to/taelgarverse-core node --test _tools/Scripts/test_review_evidence.js
+TAELGARVERSE_CORE=/path/to/taelgarverse-core node --test _tools/Scripts/tests/test_review_evidence.js
 ```
 
 The dashboards display all open rules. Name Explorer can resolve a narrower
 set of name and pronunciation rules and declines ambiguous edits. The fixtures
 record those differences. All edits in this test operate on strings in memory.
 
-With `TAELGARVERSE_CORE` set, [the Core checks](../test_core_contracts.js)
+With `TAELGARVERSE_CORE` set, [the Core checks](test_core_contracts.js)
 also exercise [Date blocks](fixtures/date-blocks.json),
 [campaign registrations](fixtures/campaign-registry.json),
 [spoiler filtering](fixtures/spoiler-placeholders.json) and
@@ -48,7 +51,7 @@ with the older plugin API. Setting `TAELGARVERSE_CORE` also checks the shared
 Core comparator in the timeline.
 
 ```sh
-TAELGARVERSE_CORE=/path/to/taelgarverse-core node --test _tools/Scripts/test_core_contracts.js _tools/Scripts/test_session_numbers.js
+TAELGARVERSE_CORE=/path/to/taelgarverse-core node --test _tools/Scripts/tests/test_core_contracts.js _tools/Scripts/test_session_numbers.js
 ```
 
 Run all vault regression tests without copying any working notes, templates,
