@@ -153,21 +153,6 @@ def staged_candidate_path(review_dir, path):
 
 def lint_report(rule_id):
     return f"""%%^Lint%%
-- [ ] **Suggestion — {rule_id}:** Human review is still required.
-%%^End%%"""
-
-
-def underdeveloped_report(rule_id):
-    return f"""%%^Lint%%
-### Editorial assessment
-- **Underdeveloped** — The fixture omits its central account.
-
-- [ ] **Suggestion — {rule_id}:** Human review is still required.
-%%^End%%"""
-
-
-def full_underdeveloped_report(rule_id):
-    return f"""%%^Lint%%
 ## Taelgar note lint
 
 ### Applied changes
@@ -176,12 +161,16 @@ def full_underdeveloped_report(rule_id):
 ### Validated judgments
 - No additional validated judgments.
 
-### Editorial assessment
-- **Underdeveloped** — The fixture omits its central account.
-
 ### Open findings
 - [ ] **Suggestion — {rule_id}:** Human review is still required.
 %%^End%%"""
+
+
+def underdeveloped_report(rule_id):
+    return lint_report(rule_id).replace("### Open findings", """### Editorial assessment
+- **Underdeveloped** — The fixture omits its central account.
+
+### Open findings""")
 
 
 def expansion_candidate():
@@ -756,7 +745,7 @@ def test_snapshot_and_finalizer_write_clean_and_open_states_together(tmp_path):
             decision['editorialVerdict'] = 'Sufficient, worth expanding'
             decision['outcome'] = 'open'
             decision['expansionCandidate'] = expansion_candidate()
-            decision['lintReport'] = ('%%^Lint%%\n- [ ] **Suggestion — review.open:** Human review is still required.\n%%^End%%\n').strip()
+            decision['lintReport'] = lint_report('review.open')
     result = finalizer(root, manifest, manifest_sha, decisions).finalize(write=True)
     clean = clean_path.read_text(encoding='utf-8')
     open = Path(root, 'Meta', 'Open.md').read_text(encoding='utf-8')
@@ -773,6 +762,65 @@ def test_snapshot_and_finalizer_write_clean_and_open_states_together(tmp_path):
         assert batch.file_sha256(Path(root, record['path'])) == record['sha256']
 
 
+REPORT_CASES = json.loads((Path(__file__).parent / "tests/fixtures/lint-reports.json").read_text(encoding="utf-8"))
+
+
+@pytest.mark.parametrize("case", REPORT_CASES, ids=lambda case: case["name"])
+def test_shared_report_cases(case):
+    source = case["source"]
+    note = lint.ParsedNote("Meta/Trial.md", source)
+    report = note.lint_report
+    assert batch.report_rule_ids(source) == case["rules"]
+    if case.get("missing"):
+        assert report is None
+        assert batch.completion_state(note)["lintBlockCount"] == 0
+        return
+    if case.get("unsafe"):
+        assert report.boundary_error
+        assert note.text_without_lint == source
+        with pytest.raises(batch.BatchError, match="Cannot safely replace"):
+            batch.completion_state(note)
+        return
+    assert not report.boundary_error
+    block = note.body[report.start:report.end]
+    assert batch.completion_state(note)["lintBlockSha256"] == batch.sha256(block)
+    assert note.text_without_lint == source.replace(block, "", 1)
+    if case.get("rejectWrite"):
+        with pytest.raises(batch.BatchError):
+            batch.validate_report(block, "open", note.path)
+    else:
+        assert batch.validate_report(block, "open", note.path) == block
+
+
+@pytest.mark.parametrize("outcome", ["clean", "open"])
+def test_finalizer_preserves_examples_article_and_persistent_blocks(tmp_path, outcome):
+    root = make_batch_vault(tmp_path)
+    path = "Meta/Open.md"
+    examples = """The marker is `%%^Lint%%`.
+<!-- %%^Lint%% -->
+```md
+%%^Lint%%
+%%^Metadata:names:v1%%
+Example only.
+%%^End%%
+%%^End%%
+```
+Preserve this sentence.
+"""
+    original = meta_note("Open", version="2.2", open=True).replace("%%^povNotes:v1%%", examples + "\n%%^povNotes:v1%%")
+    write_note(root, path, original)
+    manifest, digest = manifest_for(root, [path])
+    decisions = snapshot(root, manifest, digest)
+    decisions["notes"][0].update(editorialVerdict="Sufficient", outcome=outcome,
+                                  lintReport=lint_report("review.current") if outcome == "open" else None)
+    finalizer(root, manifest, digest, decisions).finalize(write=True)
+    result = lint.ParsedNote(path, (root / path).read_bytes())
+    assert result.body_without_lint.rstrip() == original[original.index("# Open\n"):original.rindex("%%^Lint%%")].rstrip()
+    assert len(result.persistent_spans) == 1
+    assert ("status/check/lint" in result.tags) == (outcome == "open")
+    assert "old.review" not in result.text
+
+
 def test_finalizer_replaces_old_report_containing_copy_ready_block_markers(tmp_path):
     root = make_batch_vault(tmp_path)
     path = 'Meta/Open.md'
@@ -787,7 +835,7 @@ def test_finalizer_replaces_old_report_containing_copy_ready_block_markers(tmp_p
     decision = decisions['notes'][0]
     decision['editorialVerdict'] = 'Sufficient'
     decision['outcome'] = 'open'
-    decision['lintReport'] = ('%%^Lint%%\n- [ ] **Suggestion — review.current:** Human review is still required.\n%%^End%%\n').strip()
+    decision['lintReport'] = lint_report('review.current')
     finalizer(root, manifest, manifest_sha, decisions).finalize(write=True)
     result = (root / path).read_text(encoding='utf-8')
     assert 'old.review' not in result
@@ -1065,7 +1113,7 @@ def test_finalizer_adds_compact_discussion_route_only_to_underdeveloped_notes(tm
         if decision['path'] == underdeveloped_path:
             decision['editorialVerdict'] = 'Underdeveloped'
             decision['outcome'] = 'open'
-            decision['lintReport'] = full_underdeveloped_report('editorial.note_underdeveloped')
+            decision['lintReport'] = underdeveloped_report('editorial.note_underdeveloped')
             if legacy_route:
                 decision["lintReport"] = decision["lintReport"].replace(
                     "### Open findings", batch.LEGACY_DISCUSSION_RESEARCH_ROUTE + "\n\n### Open findings"
@@ -1100,7 +1148,7 @@ def test_underdeveloped_check_only_finalization_builds_missing_discussion_data_w
     decisions['notes'][0].update({
         'editorialVerdict': 'Underdeveloped',
         'outcome': 'open',
-        'lintReport': full_underdeveloped_report('editorial.note_underdeveloped'),
+        'lintReport': underdeveloped_report('editorial.note_underdeveloped'),
         'editorialAssessment': 'The fixture omits its central account.',
         'selfReview': completed_self_review(),
     })
@@ -1543,9 +1591,10 @@ def test_underdeveloped_note_can_carry_distinct_coverage_and_invention_findings(
     write_note(root, path, meta_note('Two Gaps', version='2.2'))
     manifest, manifest_sha = manifest_for(root, [path])
     decisions = snapshot(root, manifest, manifest_sha)
-    report = (
-        '%%^Lint%%\n### Editorial assessment\n'
+    report = underdeveloped_report('coverage.established_fact_missing').split('### Editorial assessment')[0] + (
+        '### Editorial assessment\n'
         '- **Underdeveloped** — The fixture omits one established fact and one separate uninvented dimension.\n\n'
+        '### Open findings\n'
         '- [ ] **Warning — coverage.established_fact_missing:** Add the established fixture fact.\n'
         '- [ ] **Suggestion — editorial.note_underdeveloped:** Develop the separate central dimension.\n'
         '%%^End%%'

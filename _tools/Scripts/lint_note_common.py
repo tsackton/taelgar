@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import re
 
+from taelgar.blocks import mask_examples
 from taelgar.lint_yaml import safe_load as yaml_load
 
 # Human-controlled. Change these versions only at explicit human direction.
@@ -26,10 +27,7 @@ METADATA_BLOCK_PATTERN = re.compile(r"%%\^Metadata:(names|map)(?::v(\d+))?%%(.*?
 POV_NOTES_BLOCK_PATTERN = re.compile(r"%%\^povNotes(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%", re.S)
 LEGACY_ARTICLE_BLOCK_PATTERN = re.compile(r"%%\^Metadata:article(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%", re.S)
 SCOPED_CONTENT_BLOCK_PATTERN = re.compile(r"%%\^(?:Campaign|Date):[^%\n]+%%.*?%%\^End%%", re.S)
-LINT_BLOCK_PATTERN = re.compile(r"%%\^Lint%%\s*(.*)\s*%%\^End%%", re.S)
-LINT_OWNED_BODY_PATTERNS = (
-    METADATA_BLOCK_PATTERN, POV_NOTES_BLOCK_PATTERN, LEGACY_ARTICLE_BLOCK_PATTERN, LINT_BLOCK_PATTERN,
-)
+PERSISTENT_BLOCKS = (METADATA_BLOCK_PATTERN, POV_NOTES_BLOCK_PATTERN, LEGACY_ARTICLE_BLOCK_PATTERN)
 SOURCE_PRIORITIES = dict(zip(
     ("beat-facts", "dm-note", "session-note", "campaign-note", "vault-note", "development-note"), range(6),
 ))
@@ -57,44 +55,7 @@ def source_lines(text):
 
 
 def mask_markdown_code(text):
-    fence = None
-    masked = []
-    for line in source_lines(text):
-        if fence:
-            if re.fullmatch(r" {0,3}" + re.escape(fence[0]) + "{" + str(len(fence)) + r",}[ \t]*(?:\r?\n)?", line):
-                fence = None
-            masked.append(blank_span(line))
-        elif match := re.match(r" {0,3}(`{3,}|~{3,})", line):
-            fence = match[1]
-            masked.append(blank_span(line))
-        else:
-            masked.append(line)
-    return re.sub(r"(`+)[^\r\n]*?\1", lambda m: blank_span(m[0]), "".join(masked))
-
-
-def text_without_lint_payload(text):
-    # The report can contain copy-ready replacement blocks with nested End markers.
-    depth = 0
-    lines = []
-    for line in source_lines(text):
-        if depth:
-            if re.fullmatch(r"\s*%%\^End%%\s*", line):
-                depth -= 1
-                if not depth:
-                    lines.append(line)
-                    continue
-            elif re.fullmatch(r"\s*%%\^[^%\n]+%%\s*", line):
-                depth += 1
-            lines.append(blank_span(line))
-        else:
-            if re.fullmatch(r"\s*%%\^Lint%%\s*", line):
-                depth = 1
-            lines.append(line)
-    return "".join(lines)
-
-
-def mask_block_examples(text):
-    return re.sub(r"<!--.*?(?:-->|\Z)", lambda m: blank_span(m[0]), mask_markdown_code(text), flags=re.S)
+    return mask_examples(text, mask_header=False, mask_html=False)
 
 
 def known_metadata_marker(value):
@@ -103,9 +64,7 @@ def known_metadata_marker(value):
 
 
 def authored_body_candidate_text(note):
-    text = note.body
-    for pattern in LINT_OWNED_BODY_PATTERNS:
-        text = pattern.sub("", text)
+    text = note.article_body
     for pattern in (r"!\[\[[^\]\n]+\]\]", r"!\[[^\]\n]*\]\([^\n)]*\)", r"!\[[^\]\n]*\]\[[^\]\n]*\]", r"<img\b[^>]*>"):
         text = re.sub(pattern, " ", text, flags=re.I)
     lines = source_lines(text)

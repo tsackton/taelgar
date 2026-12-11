@@ -1,0 +1,124 @@
+[
+  {
+    "name": "one editable task",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%^End%%\n",
+    "rules": [
+      "metadata.names_unresolved_status"
+    ],
+    "nameRules": [
+      "metadata.names_unresolved_status"
+    ]
+  },
+  {
+    "name": "private heading ends with its enclosing block",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Campaign:none%%\n## DM notes\nHIDDEN [[Private file]]\n%%^End%%\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — coverage.later_material_change:** See [[New evidence]].\n  Additional detail.\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n### DM evidence\n- [[_DM_/HIDDEN]]\n%%^End%%\n",
+    "rules": [
+      "coverage.later_material_change",
+      "metadata.names_unresolved_status"
+    ],
+    "nameRules": [
+      "metadata.names_unresolved_status"
+    ],
+    "laterLinks": "[[New evidence]]"
+  },
+  {
+    "name": "checked task and broader dashboard name category",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [x] **Warning — metadata.names_unresolved_status:** Check this.\n- [ ] **Warning — correctness.name_mismatch:** Check this.\n- [ ] **Warning — pronunciation.missing_or_exception:** Check this.\n%%^End%%\n",
+    "rules": [
+      "correctness.name_mismatch",
+      "pronunciation.missing_or_exception"
+    ],
+    "nameRules": [
+      "pronunciation.missing_or_exception"
+    ],
+    "rejectWrite": true
+  },
+  {
+    "name": "example markers in YAML, HTML, inline and quoted fenced code",
+    "source": "---\r\nexample: |\r\n  %%^Lint%%\r\n  %%^End%%\r\ntags: [meta, status/check/lint]\r\n---\r\n# Trial\r\n\r\n<!--\r\n%%^Lint%%\r\n%%^End%%\r\n-->\r\n`%%^Lint%%`\r\n> ```md\r\n> %%^Lint%%\r\n> ```\r\n~~~~md\r\n%%^Lint%%\r\n~~~\r\n%%^End%%\r\n~~~~\r\n\r\nPreserve this sentence.\r\n%%^Lint%%\r\n## Taelgar note lint\r\n\r\n### Applied changes\r\n- None.\r\n\r\n### Validated judgments\r\n- No additional validated judgments.\r\n\r\n### Open findings\r\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\r\n%%^End%%\r\n",
+    "rules": [
+      "metadata.names_unresolved_status"
+    ],
+    "nameRules": [
+      "metadata.names_unresolved_status"
+    ]
+  },
+  {
+    "name": "fenced sample in open findings",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n  ````md\n%%^End%%\n### Open findings\n- [ ] **Warning — coverage.later_material_change:** See [[New evidence]].\n```\n  ````\n- [ ] **Warning — correctness.name_mismatch:** Check this.\n%%^End%%\n",
+    "rules": [
+      "metadata.names_unresolved_status",
+      "correctness.name_mismatch"
+    ],
+    "coreProblem": true
+  },
+  {
+    "name": "nested copy-ready Date block",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%^Date:1748%%\n- [ ] **Warning — coverage.later_material_change:** See [[New evidence]].\n%%^End%%\n- [ ] **Warning — correctness.name_mismatch:** Check this.\n%%^End%%\n",
+    "rules": [
+      "metadata.names_unresolved_status",
+      "correctness.name_mismatch"
+    ],
+    "coreProblem": true
+  },
+  {
+    "name": "unindented continuation requires review for a selective edit",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\nMore detail.\n- [ ] **Warning — coverage.later_material_change:** See [[New evidence]].\n%%^End%%\n",
+    "rules": [
+      "metadata.names_unresolved_status",
+      "coverage.later_material_change"
+    ],
+    "coreProblem": true,
+    "laterLinks": "[[New evidence]]"
+  },
+  {
+    "name": "duplicated report",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%^End%%\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%^End%%\n",
+    "rules": [],
+    "unsafe": true,
+    "coreProblem": true
+  },
+  {
+    "name": "unclosed report",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.",
+    "rules": [],
+    "unsafe": true,
+    "coreProblem": true
+  },
+  {
+    "name": "article text after report",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%^End%%\n\nPreserve this sentence.\n",
+    "rules": [],
+    "unsafe": true,
+    "coreProblem": true
+  },
+  {
+    "name": "repeated Open findings",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n### Open findings\n- [ ] **Warning — coverage.later_material_change:** See [[New evidence]].\n%%^End%%\n",
+    "rules": [],
+    "rejectWrite": true,
+    "coreProblem": true
+  },
+  {
+    "name": "task outside Open findings",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- [ ] **Warning — coverage.later_material_change:** See [[New evidence]].\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%^End%%\n",
+    "rules": [
+      "metadata.names_unresolved_status"
+    ],
+    "rejectWrite": true,
+    "coreProblem": true
+  },
+  {
+    "name": "legacy bare task list",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n- [ ] **Warning — coverage.later_material_change:** See [[New evidence]].\n%%^End%%\n",
+    "rules": [],
+    "rejectWrite": true,
+    "coreProblem": true
+  },
+  {
+    "name": "only an example",
+    "source": "---\ntags: [meta]\n---\n```md\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%^End%%\n```\n",
+    "rules": [],
+    "missing": true
+  }
+]

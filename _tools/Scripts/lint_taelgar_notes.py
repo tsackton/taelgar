@@ -21,6 +21,7 @@ import generate_language_pronunciation_analogues as pronunciation
 import generate_worldbuilding_discussion_index as discussion
 from lint_json import pretty_json
 from lint_note_common import scalar_text as _text
+from taelgar import lint_reports
 from taelgar.lint_targets import (
     BatchError,
     canonical_state_value,
@@ -79,10 +80,6 @@ DISCUSSION_RESEARCH_ROUTE = (
     "path before developing the missing material."
 )
 LEGACY_DISCUSSION_RESEARCH_ROUTE = DISCUSSION_RESEARCH_ROUTE.replace("index.py", "index.rb")
-REPORT_RULE = re.compile(r"\*\*(?:Error|Warning|Suggestion)\s+—\s+([a-z0-9_.-]+):", re.I)
-PERSISTENT_BLOCKS = (
-    lint.METADATA_BLOCK_PATTERN, lint.POV_NOTES_BLOCK_PATTERN, lint.LEGACY_ARTICLE_BLOCK_PATTERN,
-)
 
 
 def sha256(text: str | bytes) -> str:
@@ -157,21 +154,15 @@ def non_lint_statuses(note) -> list[str]:
 
 
 def body_without_lint(note) -> str:
-    return _normalize_newlines(lint.LINT_BLOCK_PATTERN.sub("", note.body))
+    return _normalize_newlines(note.body_without_lint)
 
 
 def body_without_persistent_lint_metadata(note) -> str:
-    return _normalize_newlines(_remove_persistent_blocks(body_without_lint(note)))
-
-
-def _remove_persistent_blocks(body: str) -> str:
-    for pattern in PERSISTENT_BLOCKS:
-        body = pattern.sub("", body)
-    return body
+    return _normalize_newlines(note.article_body)
 
 
 def persistent_lint_metadata(note) -> list[str]:
-    return [match[0] for pattern in PERSISTENT_BLOCKS for match in pattern.finditer(note.body)]
+    return [note.text[start:end] for start, end in note.persistent_spans]
 
 
 def sensitive_content(note) -> tuple[list[str], list[str]]:
@@ -185,7 +176,7 @@ def sensitive_content(note) -> tuple[list[str], list[str]]:
 
 
 def shared_nonpublic_units(note) -> list[dict]:
-    body = _remove_persistent_blocks(body_without_lint(note))
+    body = body_without_persistent_lint_metadata(note)
     units = [
         shared_nonpublic_unit("Campaign:none", match[0])
         for match in lint.SCOPED_CONTENT_BLOCK_PATTERN.finditer(body)
@@ -210,7 +201,7 @@ def shared_nonpublic_review_template(note) -> list[dict]:
 
 
 def secret_units(note) -> list[dict]:
-    body = _remove_persistent_blocks(body_without_lint(note))
+    body = body_without_persistent_lint_metadata(note)
     return [
         {"kind": "SECRET", "ordinal": ordinal, "contentSha256": sha256(match[0])}
         for ordinal, match in enumerate(re.finditer(r"%%SECRET\b.*?%%", body, re.S), 1)
@@ -252,10 +243,6 @@ def dm_note_wikilink(path: str) -> str:
 
 def dm_note_wikilink_pattern(path: str) -> str:
     return r"\[\[" + re.escape(path.removesuffix(".md")) + r"(?:\.md)?(?:\|[^\]\r\n]+)?\]\]"
-
-
-def contains_dm_note_wikilink(text: str, path: str) -> bool:
-    return bool(re.search(dm_note_wikilink_pattern(path), _text(text)))
 
 
 def markdown_list_contains_wikilink(text: str, path: str) -> bool:
@@ -345,12 +332,14 @@ def introduced_whitespace_errors(before_text: str, after_text: str) -> list[str]
 
 
 def completion_state(note) -> dict:
-    blocks = [match[0] for match in lint.LINT_BLOCK_PATTERN.finditer(note.text)]
+    report = note.lint_report
+    if report and report.boundary_error:
+        raise BatchError(f"Cannot safely replace Lint report in {note.path}: {report.boundary_error}")
     return {
         **completion_identity(note),
         "lintTagged": "status/check/lint" in note.tags,
-        "lintBlockCount": len(blocks),
-        "lintBlockSha256": sha256("\0".join(blocks)) if blocks else None,
+        "lintBlockCount": int(report is not None),
+        "lintBlockSha256": sha256(note.body[report.start:report.end]) if report else None,
     }
 
 
@@ -1096,7 +1085,8 @@ def _blockquote(text: str) -> str:
 
 
 def report_rule_ids(report: str | None) -> list[str]:
-    return REPORT_RULE.findall(_text(report))
+    parsed = lint_reports.read_report(_text(report))
+    return parsed.rules if parsed else []
 
 
 class Finalizer:
@@ -1232,7 +1222,7 @@ class Finalizer:
         validate_shared_nonpublic_review(decision, staged_note, report, outcome, path)
         validate_documented_names_preserved(live_note, staged_note, path)
 
-        note = lint.ParsedNote(path, lint.LINT_BLOCK_PATTERN.sub("", staged_text))
+        note = lint.ParsedNote(path, staged_note.text_without_lint)
         if note.frontmatter_state != "present" or note.yaml_error:
             raise BatchError(f"Cannot finalize invalid frontmatter in {path}: {note.yaml_error or note.frontmatter_state}")
         tags = [tag for tag in note.tags if tag != "status/check/lint"]
@@ -1272,19 +1262,15 @@ class Finalizer:
         if subject.get("significant") is not True:
             return report
         text = _text(report).strip()
-        if LEGACY_DISCUSSION_RESEARCH_ROUTE in text:
-            return text.replace(LEGACY_DISCUSSION_RESEARCH_ROUTE, DISCUSSION_RESEARCH_ROUTE)
-        if DISCUSSION_RESEARCH_ROUTE in text:
+        parsed = lint_reports.read_report(text)
+        if not parsed or lint_reports.EDITORIAL not in parsed.offsets:
             return report
-        updated, count = re.subn(
-            r"^### Open findings\s*$", f"{DISCUSSION_RESEARCH_ROUTE}\n\n### Open findings",
-            text, count=1, flags=re.M,
-        )
-        if count:
-            return updated
-        return re.sub(
-            r"\n(?=\s*-\s+\[ \]\s+)", f"\n\n{DISCUSSION_RESEARCH_ROUTE}\n", text, count=1,
-        )
+        start = parsed.offsets[lint_reports.EDITORIAL]
+        end = parsed.offsets[lint_reports.OPEN]
+        section = text[start:end].replace(LEGACY_DISCUSSION_RESEARCH_ROUTE, DISCUSSION_RESEARCH_ROUTE)
+        if DISCUSSION_RESEARCH_ROUTE not in section:
+            section += f"{DISCUSSION_RESEARCH_ROUTE}\n\n"
+        return text[:start] + section + text[end:]
 
     def _review_summary(self, candidates: list[dict]) -> dict:
         changed = [
@@ -1389,16 +1375,19 @@ def validate_report(value, outcome: str, path: str) -> str | None:
             raise BatchError(f"A clean outcome cannot retain a Lint report: {path}")
         return None
     report = _text(value).strip()
-    match = re.fullmatch(r"%%\^Lint%%\s*(.*?)\s*%%\^End%%", report, re.S)
-    if not match or not re.search(r"^\s*-\s+\[ \]\s+", match[1], re.M):
+    parsed = lint_reports.read_report(report)
+    if (not parsed or parsed.start or parsed.boundary_error or parsed.end != len(report)
+            or not report.startswith("%%^Lint%%") or not report.endswith("%%^End%%")):
         raise BatchError(f"An open outcome requires one complete Lint block with an unchecked task: {path}")
-    if not report_rule_ids(match[1]):
-        raise BatchError(f"Open Lint tasks must include a severity and stable rule ID: {path}")
+    if parsed.format_error:
+        raise BatchError(f"Invalid Lint report in {path}: {parsed.format_error}")
+    if parsed.has_checked:
+        raise BatchError(f"New Lint reports must omit checked tasks: {path}")
     dm_link = re.compile(r"\[\[_DM_/[^\]]+\]\]")
     list_item = re.compile(r"\s*-\s+" + dm_link.pattern + r"(?:\s.*)?")
     for line in lint.source_lines(report):
         links = dm_link.findall(line)
-        if links and (len(links) != 1 or not list_item.fullmatch(line.rstrip("\n"))):
+        if links and (len(links) != 1 or not list_item.fullmatch(line.rstrip("\r\n"))):
             raise BatchError(f"Every _DM_ wikilink in a Lint report must be its own Markdown list item: {path}")
     return report
 
@@ -1450,9 +1439,13 @@ def validate_editorial_consistency(decision: dict, report: str | None) -> None:
         raise BatchError(f"Worth expanding cannot be represented as a persistent lint finding: {path}")
     if "editorial.note_underdeveloped" in rule_ids and verdict != "Underdeveloped":
         raise BatchError(f"editorial.note_underdeveloped requires an Underdeveloped verdict: {path}")
+    parsed = lint_reports.read_report(_text(report))
+    assessment = parsed.sections.get(lint_reports.EDITORIAL) if parsed else None
     if verdict != "Underdeveloped":
+        if assessment is not None:
+            raise BatchError(f"Only an Underdeveloped report may include an editorial assessment: {path}")
         return
-    if not re.search(r"^### Editorial assessment\s*$.*?\*\*Underdeveloped\*\*", _text(report), re.M | re.S):
+    if not assessment or "**Underdeveloped**" not in assessment:
         raise BatchError(f"An Underdeveloped report must include an explicit editorial assessment: {path}")
     if "editorial.note_underdeveloped" not in rule_ids and not any(rule.startswith("coverage.") for rule in rule_ids):
         raise BatchError(f"An Underdeveloped verdict requires a coverage or editorial.note_underdeveloped finding: {path}")
@@ -1566,13 +1559,19 @@ def add_dm_evidence_links(report, decision: dict, record: dict, staged_note, out
         return report
     reviews = _list(_dig(decision, "dmNotesReview", "clusterReviews"))
     paths = _reportable_dm_paths(reviews, record, _text(staged_note.data.get("dm_notes")))
-    missing = [path for path in paths if not contains_dm_note_wikilink(report, path)]
+    text = _text(report).strip()
+    parsed = lint_reports.read_report(text)
+    if not parsed or parsed.boundary_error:
+        return report
+    evidence = parsed.sections.get(lint_reports.DM, "")
+    missing = [path for path in paths if not markdown_list_contains_wikilink(evidence, path)]
     if not missing:
         return report
-    section = "### DM evidence\n" + "\n".join(f"- {dm_note_wikilink(path)}" for path in missing)
-    return re.sub(
-        r"\n?%%\^End%%\Z", lambda _: f"\n\n{section}\n%%^End%%", _text(report).strip(), count=1,
-    )
+    prefix = text.removesuffix("%%^End%%").rstrip()
+    if lint_reports.DM not in parsed.sections:
+        prefix += f"\n\n{lint_reports.DM}"
+    links = "\n".join(f"- {dm_note_wikilink(path)}" for path in missing)
+    return f"{prefix}\n{links}\n%%^End%%"
 
 
 def _review_keys(units, keys):

@@ -21,12 +21,12 @@ import generate_taelgar_lint_values as lint_values
 from lint_note_common import (
     DM_NOTES_REVIEW_VERSION, FRONTMATTER_CLASSIFICATION_FIELDS, FRONTMATTER_HEAD_FIELDS,
     FRONTMATTER_IDENTITY_FIELDS, FRONTMATTER_RELATIONSHIP_FIELDS, FRONTMATTER_TAIL_FIELDS,
-    LEGACY_ARTICLE_BLOCK_PATTERN, LINT_BLOCK_PATTERN, LINT_OWNED_BODY_PATTERNS, METADATA_BLOCK_PATTERN,
+    LEGACY_ARTICLE_BLOCK_PATTERN, PERSISTENT_BLOCKS, METADATA_BLOCK_PATTERN,
     METADATA_VERSIONS, NAME_REVIEW_VERSION, POV_NOTES_BLOCK_PATTERN, POV_REVIEW_VERSION, SCHEMA_VERSION,
     SCOPED_CONTENT_BLOCK_PATTERN, SOURCE_PRIORITIES, VERSION, authored_body_candidate,
     authored_body_candidate_text, blank_span, known_metadata_marker, line_number, map_block_template,
-    mask_block_examples, mask_markdown_code, normalize, read_text, relative_path, scalar_text,
-    source_lines, text_without_lint_payload, world_square, yaml_load,
+    mask_markdown_code, normalize, read_text, relative_path, scalar_text,
+    source_lines, world_square, yaml_load,
 )
 from lint_note_model import FrontmatterFormatter, ParsedNote
 from taelgar.campaigns import read_campaign_indexes
@@ -627,9 +627,8 @@ class Validator:
 
     def validate_content_blocks(self, note, findings):
         add = self.add
-        masked = mask_block_examples(note.text)
-        self.validate_lint_report_state(note, findings, masked)
-        text = text_without_lint_payload(masked)
+        self.validate_lint_report_state(note, findings)
+        text = note.metadata_text
         if "%%SECRET" in text:
             add(findings, "privacy.secret_block", "info", "required",
                 "A valid local-only SECRET block is present; its contents must remain excluded from GitHub and public artifacts.",
@@ -706,23 +705,25 @@ class Validator:
                      f"Campaign block value {value} resolves to {resolved}; use the canonical code.",
                      line=line, provisional=True)
 
-    def validate_lint_report_state(self, note, findings, searchable):
-        add = self.add
-        lint_match = LINT_BLOCK_PATTERN.search(searchable)
+    def validate_lint_report_state(self, note, findings):
+        report = note.lint_report
         tagged = "status/check/lint" in note.tags
-        if lint_match and not tagged:
-            add(findings, "lint.report_without_status", "error", "required",
-                "A Lint block with open work requires status/check/lint.",
-                line=line_number(searchable, lint_match.start()))
-        elif tagged and not lint_match:
-            add(findings, "lint.status_without_report", "error", "required",
-                "status/check/lint requires a Lint block with at least one open finding.",
-                line=note.field_line("tags") or 1)
-        if lint_match and not re.search(r"^\s*-\s+\[ \]\s+", lint_match[1], flags=re.M):
-            add(findings, "lint.report_without_open_findings", "error", "required",
-                "A Lint block must contain at least one unchecked error, warning, or suggestion; "
-                "remove the block and status/check/lint after a clean lint.",
-                line=line_number(searchable, lint_match.start()))
+        if not report:
+            if tagged:
+                self.add(findings, "lint.status_without_report", "error", "required",
+                         "status/check/lint requires a Lint block with at least one open finding.",
+                         line=note.field_line("tags") or 1)
+            return
+        line = note.body_start_line + note.body.count("\n", 0, report.start)
+        if report.boundary_error:
+            self.add(findings, "lint.report_boundaries", "error", "required", report.boundary_error, line=line)
+            return
+        if not tagged:
+            self.add(findings, "lint.report_without_status", "error", "required",
+                     "A Lint block with open work requires status/check/lint.", line=line)
+        if report.format_error:
+            rule = "lint.report_format" if report.rules else "lint.report_without_open_findings"
+            self.add(findings, rule, "error", "required", report.format_error, line=line)
 
     def validate_metadata_blocks(self, note, findings):
         add = self.add
@@ -797,12 +798,10 @@ class Validator:
         if not entries:
             return
         first_start = min(entry[3] for entry in entries)
-        last_end = max(entry[4] for entry in entries)
-        lint_match = LINT_BLOCK_PATTERN.search(searchable)
         residue = searchable[first_start:]
-        for pattern in LINT_OWNED_BODY_PATTERNS:
+        for pattern in PERSISTENT_BLOCKS:
             residue = pattern.sub("", residue)
-        if residue.strip() or (lint_match and lint_match.start() < last_end):
+        if residue.strip():
             self.add(findings, "metadata.position", "error", "required",
                      "Persistent metadata and povNotes blocks belong at the end of the note after article "
                      "text and comments, immediately before the Lint block when present.",
@@ -1215,7 +1214,7 @@ class Validator:
                          f"Repeated word: {word} {word}.", line=line_no)
 
     def validate_links(self, note, findings):
-        searchable = self.text_without_review_blocks(mask_markdown_code(note.text))
+        searchable = self.text_without_review_blocks(mask_markdown_code(note.text_without_lint))
         for match in re.finditer(r"(?<!!)\[\[([^\]\n]+)\]\]", searchable):
             raw = match[1]
             candidates = self._index.resolve_wikilink(raw, note.path)
@@ -1263,7 +1262,7 @@ class Validator:
     def visible_lines(self, note):
         result = []
         in_comment = in_fence = in_hidden_block = False
-        for line_no, original in enumerate(source_lines(note.body), note.body_start_line):
+        for line_no, original in enumerate(source_lines(note.body_without_lint), note.body_start_line):
             if in_hidden_block:
                 if self.structured_block_end(original):
                     in_hidden_block = False
@@ -1299,7 +1298,7 @@ class Validator:
             else:
                 lines.append(line)
                 continue
-            lines.append("\n" if line.endswith("\n") else "")
+            lines.append(blank_span(line))
         return "".join(lines)
 
     @staticmethod

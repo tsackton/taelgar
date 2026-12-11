@@ -11,6 +11,8 @@ import re
 import yaml
 
 import lint_note_common as common
+from taelgar.blocks import mask_examples
+from taelgar.lint_reports import read_report
 from taelgar.lint_yaml import iso_timestamp, yaml_error_message
 
 
@@ -88,9 +90,44 @@ class ParsedNote:
         return self.field_lines.get(field)
 
     @cached_property
+    def masked_body(self):
+        return mask_examples(self.body, mask_header=False)
+
+    @cached_property
+    def lint_report(self):
+        return read_report(self.body, masked=self.masked_body)
+
+    @property
+    def body_without_lint(self):
+        report = self.lint_report
+        if not report or report.boundary_error:
+            return self.body
+        return report.remove(self.body)
+
+    @property
+    def text_without_lint(self):
+        return self.text[:len(self.text) - len(self.body)] + self.body_without_lint
+
+    @cached_property
+    def persistent_spans(self):
+        return sorted(match.span() for pattern in common.PERSISTENT_BLOCKS
+                      for match in pattern.finditer(self.metadata_text))
+
+    @property
+    def article_body(self):
+        body = self.body_without_lint
+        offset = len(self.text) - len(self.body)
+        for start, end in reversed(self.persistent_spans):
+            body = body[:start - offset] + body[end - offset:]
+        return body
+
+    @cached_property
     def metadata_text(self):
         prefix = self.text[:len(self.text) - len(self.body)]
-        body = common.text_without_lint_payload(common.mask_block_examples(self.body))
+        body = self.masked_body
+        report = self.lint_report
+        if report and not report.boundary_error:
+            body = body[:report.start] + common.blank_span(body[report.start:])
         return common.blank_span(prefix) + body
 
     @cached_property

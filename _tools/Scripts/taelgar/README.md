@@ -10,6 +10,7 @@ decides which files to read, which findings to report, and when to write.
 | `notes` | Normalize tags and aliases and match names to notes. A unique alias can identify a note whose filename needs a path. |
 | `links` | Resolve filenames, vault paths, relative paths and partial paths within a supplied file inventory. Return every match so callers can report ambiguity. |
 | `blocks` | Mask examples without changing offsets and read structured comments outside lint reports. |
+| `lint_reports` | Locate the final Lint block, read its sections and identify open findings. Refuse ambiguous replacements. |
 | `maps` | Validate versioned map records and select a world locator. Cartography supplies the coordinate functions from Taelgarverse Core. |
 | `calendar` | Validate complete DR dates against the vault calendar. Use the returned date for sorting and display only. |
 | `campaigns` | Read campaign IDs and index notes and check that bundle directories do not overlap. |

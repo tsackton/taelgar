@@ -4,7 +4,7 @@ import re
 from .frontmatter import HEADER
 
 
-def mask_examples(text, *, mask_header=True):
+def mask_examples(text, *, mask_header=True, mask_html=True):
     """Keep example markers in Markdown code, frontmatter and HTML comments inert."""
     def blank(match):
         return re.sub(r"[^\r\n]", " ", match[0])
@@ -25,13 +25,44 @@ def mask_examples(text, *, mask_header=True):
             fence = candidate[0]
             lines.append(re.sub(r"[^\r\n]", " ", line))
             continue
-        lines.append(re.sub(r"(`+)[^`\n]*?\1", blank, line))
-    return re.sub(r"<!--.*?(?:-->|$)", blank, "".join(lines), flags=re.S)
+        lines.append(re.sub(r"(?<!`)(`+)(?!`).*?(?<!`)\1(?!`)", blank, line))
+    text = "".join(lines)
+    return re.sub(r"<!--.*?(?:-->|$)", blank, text, flags=re.S) if mask_html else text
 
 
 _STRUCTURED_MARKER = re.compile(r"%%\^([^%\r\n]+)%%")
-_REPORT_MARKER = re.compile(r"^[ \t]*" + _STRUCTURED_MARKER.pattern + r"[ \t]*\r?$", re.M)
 _COMMENT_MARKER = re.compile(_STRUCTURED_MARKER.pattern + "|%%")
+_LINE_END = re.compile(r"[ \t]*\r?$", re.M)
+
+
+def marker_lines(text, masked, start=0):
+    """Yield standalone structured tokens outside examples and ordinary comments."""
+    comment = False
+    for marker in _COMMENT_MARKER.finditer(masked, start):
+        if not marker[1]:
+            comment = not comment
+        elif not comment:
+            before = text[text.rfind("\n", 0, marker.start()) + 1:marker.start()]
+            if re.fullmatch(r" {0,3}", before) and _LINE_END.match(text, marker.end()):
+                yield marker
+
+
+def lint_end(markers):
+    """Pair a report with its End, recording any nested copy-ready examples."""
+    depth = 0
+    nested = []
+    for marker in markers:
+        if marker[1].strip().lower() == "end":
+            if not depth:
+                return marker, nested
+            depth -= 1
+            if not depth:
+                nested.append((start, marker.end()))
+        else:
+            if not depth:
+                start = marker.start()
+            depth += 1
+    raise ValueError("Unclosed lint report")
 
 
 def structured_blocks(text):
@@ -47,15 +78,8 @@ def structured_blocks(text):
             end += 2
             continue
         if name == "lint":
-            # The lint report may contain complete replacement blocks for a human to copy.
-            depth = 1
-            for nested in _REPORT_MARKER.finditer(masked, marker.end()):
-                depth += -1 if nested[1].strip().lower() == "end" else 1
-                if not depth:
-                    end = nested.end()
-                    break
-            else:
-                raise ValueError("Unclosed lint report")
+            closing, _ = lint_end(marker_lines(text, masked, marker.end()))
+            end = closing.end()
             continue
         closing = _STRUCTURED_MARKER.search(masked, marker.end())
         if not closing or closing[1].strip().lower() != "end":
