@@ -7,7 +7,6 @@ from urllib.parse import unquote
 import pytest
 import yaml
 
-import campaign_registry
 import session_bundles
 from taelgar import campaigns, sessions
 from taelgar.frontmatter import read_header, split_frontmatter
@@ -66,8 +65,7 @@ def test_review_keeps_alternatives_in_native_priority_order():
     assert index.authored("", LINKS["source"]) == [LINKS["source"]]
 
 
-def test_old_imports_use_the_current_implementations():
-    assert campaign_registry.load_campaigns is campaigns.load_campaigns
+def test_session_bundle_imports_use_the_current_implementations():
     assert session_bundles.resolve_bundle is sessions.resolve_bundle
     assert session_bundles.session_identity is sessions.session_identity
 

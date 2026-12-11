@@ -31,8 +31,9 @@ planner can hold a move based on a stale path, missing extension or encoded
 spelling without treating it as a valid link. An alias alone is a diagnostic in the
 integrity audit. Use `NoteIndex.resolve` for names or aliases in prose.
 
-`campaign_registry.py` and `session_bundles.py` keep existing imports working.
-The bundle command still runs at `python3 _tools/Scripts/session_bundles.py`.
+Import campaign registry functions from `taelgar.campaigns`.
+`session_bundles.py` keeps existing bundle imports working and provides the
+command `python3 _tools/Scripts/session_bundles.py`.
 
 ## Runtime boundaries
 
