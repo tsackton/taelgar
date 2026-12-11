@@ -63,7 +63,7 @@ def test_filenames_aliases_and_stale_paths_stay_distinct(tmp_path):
     (vault / "East" / "Only Note.md").write_text('\ufeff--- \r\naliases: ["Field, Port"]\r\n---\r\n')
     (vault / "East" / "Source.md").write_text(
         "\ufeff---\nimage: '[[view.png]]'\n---\n"
-        "[[Port]] [[West/Port#Town]] [[../West/Port.md]] [[./Only%20Note]]\n"
+        "[[Port]] [[West/Port#Town]] [[../West/Port.md]] [[./Only Note]]\n"
         "[[Old/Only Note]] [[Field, Port]] ![[Old/view.png]] ![[West/view.png]]\n"
         "<!-- [[Example]] -->\n> ~~~md\n> [[Example]]\n> ~~~\n"
     )
@@ -81,6 +81,23 @@ def test_filenames_aliases_and_stale_paths_stay_distinct(tmp_path):
     ]
     assert report["duplicate_note_stems"]["port"] == ["East/Port.md", "West/Port.md"]
     assert not report["fragment_issues"]
+
+
+def test_only_markdown_decodes_urls_and_stale_paths_do_not_fall_back(tmp_path):
+    vault = tmp_path / "vault"
+    (vault / "West").mkdir(parents=True)
+    (vault / "West/White Hart.md").write_text("---\naliases: [Stag]\n---\n")
+    (vault / "Percent%20Sign.md").write_text("Literal percent")
+    (vault / "Source.md").write_text(
+        "[[White%20Hart]] [[Percent%20Sign]] [Literal](Percent%2520Sign.md)\n"
+        "[Local](West/White%20Hart.md#A%20Heading) [Stale](Old/White%20Hart.md) [Alias](Stag.md)\n"
+    )
+    run_audit(vault, tmp_path / "reports")
+    report = json.loads((tmp_path / "reports/audit.json").read_text())
+    assert [r["raw_link"] for r in report["broken"]] == [
+        "[[White%20Hart]]", "[Stale](Old/White%20Hart.md)", "[Alias](Stag.md)"
+    ]
+    assert report["status_counts"]["resolved-markdown-path"] == 2
 
 
 def test_index_distinguishes_missing_aliases_from_literal_names(tmp_path):

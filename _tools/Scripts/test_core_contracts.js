@@ -9,6 +9,25 @@ const checkout = process.env.TAELGARVERSE_CORE;
 const core = file => import(pathToFileURL(path.resolve(checkout, file)).href);
 
 if (checkout) {
+    test("Core renders the same Obsidian destinations checked by Python", async () => {
+        const file = "tests/fixtures/obsidian-links.json";
+        const fixture = require("./" + file);
+        assert.deepEqual(JSON.parse(fs.readFileSync(path.join(checkout, file), "utf8")), fixture);
+        const {ContentStore} = await core("src/content-store.mjs");
+        const {authoredEntry} = await core("src/authored-links.mjs");
+        const {indexImageEntry} = await core("src/index-images.mjs");
+        const store = new ContentStore(fixture.files.map(id => ({
+            id, target:id, name:path.posix.basename(id, ".md"), extension:path.posix.extname(id),
+            ...(id.endsWith(".md") && {slug:id.slice(0,-3), note:{metadata:{aliases:fixture.aliases[id]}}}),
+        })));
+        for (const [style, raw, expected] of fixture.cases) {
+            const target = raw.split(/[|#]/)[0];
+            const entry = style === "image" ? indexImageEntry(store, raw, fixture.source)
+                : authoredEntry(store, style === "markdown" ? decodeURIComponent(target) : target, fixture.source);
+            assert.equal(entry?.id ?? null, expected, style + " " + raw);
+        }
+    });
+
     test("the Core campaign reader agrees with the vault on registry and directory validity", async () => {
         const {parseCampaignIndex, campaignRegistry} = await core("src/campaign-registry.mjs");
         for (const sample of require("./tests/fixtures/campaign-registry.json")) {

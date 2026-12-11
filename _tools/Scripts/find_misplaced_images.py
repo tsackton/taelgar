@@ -181,8 +181,10 @@ def scan(vault: Path, *, media: str = "all", consumer_roots: list[Path] | None =
     by_name = index.names
     names = re.compile(r"(?<![\w.-])(?:" + "|".join(re.escape(n) for n in sorted(by_name, key=lambda n: (-len(n), n))) + r")(?![\w.-])") if by_name else None
 
-    def resolve(raw: str, source: str):
-        target = unquote(raw).strip().strip('<>"\'').strip("[]").split("|")[0].split("#")[0].split("?")[0].strip()
+    def resolve(raw: str, source: str, style: str):
+        target = raw.strip().strip('<>"\'').strip("[]").split("|")[0].rstrip("\\").split("#")[0].strip()
+        if style in {"markdown", "markdown-reference", "html", "css"}:
+            target = unquote(target.split("?")[0])
         if target.startswith("file://"):
             target = target[7:]
         elif re.match(r"^[a-z][a-z0-9+.-]*:|^//", target, re.I):
@@ -191,14 +193,19 @@ def scan(vault: Path, *, media: str = "all", consumer_roots: list[Path] | None =
         if target.startswith(str(vault) + "/"):
             target = target[len(str(vault)) + 1:]
         if "/" in target:
-            matches = index.matches(target, source, partial=False)
+            matches = index.matches(target, source)
             if matches:
                 return matches, "path" if len(matches) == 1 else "ambiguous", target
         # Report stale references as blockers even when their original path no longer resolves.
         basename = Path(target).name
         if not Path(target).suffix and normalize(basename) in note_stems:
             return [], "note", target
-        matches = index.matches(basename, source, extensionless=True)
+        matches = index.matches(basename, source)
+        # A shorthand mention can still make an unattended move unsafe.
+        if not matches and not Path(target).suffix:
+            matches = index.stems.get(normalize(basename), [])
+            if matches:
+                return matches, "ambiguous" if len(matches) > 1 else "missing-extension", target
         if matches:
             ambiguous = len(matches) != 1
             return matches, "ambiguous" if ambiguous else "stale-path" if "/" in target else "bare", target
@@ -240,7 +247,11 @@ def scan(vault: Path, *, media: str = "all", consumer_roots: list[Path] | None =
             for start, end, style, value in tokens:
                 if any(a <= start and end <= b for a, b in spans):
                     continue
-                matches, resolution, target = resolve(value, source)
+                matches, resolution, target = resolve(value, source, style)
+                if not matches and resolution == "missing" and style in {"wiki", "field", "json"} and "%" in target:
+                    # An old URL-encoded reference is evidence for review only.
+                    matches, _, _ = resolve(unquote(target), source, style)
+                    resolution = "stale-path"
                 if matches or resolution in {"external", "note"}:
                     spans.append((start, end))
                 for relative in matches:

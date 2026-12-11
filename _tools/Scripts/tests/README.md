@@ -32,6 +32,13 @@ also exercise [Date blocks](fixtures/date-blocks.json),
 [spoiler filtering](fixtures/spoiler-placeholders.json) and
 [map records](fixtures/map-locator-records.json). Core keeps a frozen copy
 of the map cases for its independent suite. Update both copies together.
+
+The [authored link cases](fixtures/obsidian-links.json) record the link style,
+authored text inside the delimiters (or the entire image property), and first
+destination from Obsidian 1.15.1's metadata parser and link resolver. Plain
+image strings go directly to the resolver. Inventory order decides equal
+ranks. Python also tests the extra candidates retained for manual review.
+The Core check verifies its frozen copy and the shared destinations.
 Run the targeted checks with a Node version supported by Core.
 
 The [session numbers](fixtures/session-numbers.json) list pairs of input and

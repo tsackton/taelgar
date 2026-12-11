@@ -89,9 +89,20 @@ class ImageFrontmatterTests(unittest.TestCase):
         self.note("E.md", "document.pdf")
         self.note("F.md", '"[[document.pdf]]"')
         result = self.scan()
-        self.assertEqual(len(result["changes"]), 2)
-        self.assertEqual(result["summary"], {"missing": 2, "not-image": 2, "valid": 2})
+        self.assertEqual(len(result["changes"]), 1)
+        self.assertEqual(result["summary"], {"missing": 3, "not-image": 2, "valid": 1})
         self.assertTrue(all(c["after"] == "[[Café Scene.png]]" for c in result["changes"]))
+
+    def test_image_properties_are_literal_and_markdown_suggestions_decode_once(self):
+        self.put("assets/White Hart.png")
+        self.put("assets/White%20Hart.png")
+        self.note("A.md", '"[[White%20Hart.png]]"')
+        self.note("B.md", "White Hart.png")
+        self.note("C.md", "missing.png", body="![Hart](White%2520Hart.png)")
+        a, b, c = self.scan()["entries"]
+        self.assertEqual(a["matches"], ["assets/White%20Hart.png"])
+        self.assertEqual(b["matches"], ["assets/White Hart.png"])
+        self.assertEqual(c["suggestions"][0], {"image": "assets/White%20Hart.png", "reason": "embedded-in-note"})
 
     def test_duplicate_basenames_and_extensionless_note_collision_are_held(self):
         self.put("assets/a/p.png")
@@ -101,8 +112,16 @@ class ImageFrontmatterTests(unittest.TestCase):
         self.note("B.md", '"[[p]]"')
         self.note("C.md", "assets/a/p.png")
         result = self.scan()
-        self.assertEqual(result["summary"], {"ambiguous": 2, "valid": 1})
+        self.assertEqual(result["summary"], {"ambiguous": 1, "not-image": 1, "valid": 1})
         self.assertEqual(result["changes"][0]["after"], "[[assets/a/p.png]]")
+
+    def test_selecting_a_root_image_with_a_duplicate_name_uses_an_explicit_path(self):
+        self.put("p.png")
+        self.put("assets/p.png")
+        index = repair.ImageIndex(self.vault)
+        self.assertEqual(index.resolve("p.png", "A.md")["status"], "ambiguous")
+        self.assertEqual(index.link("p.png"), "[[/p.png]]")
+        self.assertEqual(index.resolve(index.link("p.png"), "A.md")["matches"], ["p.png"])
 
     def test_missing_properties_suggest_embedded_image_first_without_choosing(self):
         self.put("assets/something-different.png")

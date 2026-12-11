@@ -1,4 +1,4 @@
-"""Resolve local links against an explicit file inventory, without guessing among matches."""
+"""Rank authored paths as Obsidian does, keeping alternatives for review tools."""
 from __future__ import annotations
 
 from collections import defaultdict
@@ -6,11 +6,11 @@ from collections.abc import Iterable
 from pathlib import PurePosixPath
 import posixpath
 import unicodedata
-from urllib.parse import unquote
 
 
 def key(value: str) -> str:
-    return unicodedata.normalize("NFC", unquote(value)).casefold()
+    # Only URL destinations are decoded, by the caller. Inventory paths are literal.
+    return unicodedata.normalize("NFC", value).lower()
 
 
 class PathIndex:
@@ -26,26 +26,40 @@ class PathIndex:
             self.names[key(name.name)].append(path)
             self.stems[key(name.stem)].append(path)
 
-    def matches(self, target: str, source: str, *, partial=True, extensionless=False) -> list[str]:
-        """Prefer explicit paths. A stale path never becomes a bare filename here."""
-        if "/" not in target:
-            matches = self.names.get(key(target), [])
-            if not matches and extensionless and not PurePosixPath(target).suffix:
-                return self.stems.get(key(target), [])
-            return matches
-
-        relative = posixpath.normpath(posixpath.join(posixpath.dirname(source), target))
+    def matches(self, target: str, source: str) -> list[str]:
+        """Rank literal filenames. Retain duplicate bare names even for a root hit."""
+        target = key(target.strip())
+        folder = key(posixpath.dirname(source))
+        rooted = target.startswith("/")
+        if target.startswith("./../"):
+            target = target[2:]
         if target.startswith(("./", "../")):
-            return self.paths.get(key(relative), [])
-        exact = self.paths.get(key(target.lstrip("/")), [])
-        if exact or target.startswith("/"):
+            if target.startswith("./"):
+                target = target[2:]
+            else:
+                while target.startswith("../"):
+                    folder = posixpath.dirname(folder)
+                    target = target[3:]
+            folder = folder + "/" if folder else ""
+            target = folder + target
+        target = target.removeprefix("/")
+        exact = self.paths.get(target, [])
+        if rooted or (exact and "/" in target):
             return exact
-        local = self.paths.get(key(relative), [])
-        if local or not partial:
-            return local
-        # Obsidian also accepts a partial path. Keep every suffix match for ambiguity checks.
-        suffix = "/" + key(target)
-        return [p for p in self.names.get(key(posixpath.basename(target)), []) if key(p).endswith(suffix)]
+        candidates = self.names.get(posixpath.basename(target), [])
+        # Obsidian compares path strings and keeps input order for equal lengths.
+        return sorted((p for p in candidates if key(p).endswith(target)),
+                      key=lambda p: (key(p) != target, not key(p).startswith(folder), len(p.encode("utf-16-le"))))
+
+    def authored(self, target: str, source: str) -> list[str]:
+        """Resolve a link path after syntax-specific handling of labels, URLs and fragments."""
+        target = target.strip()
+        if not target:
+            return [source]
+        name = key(posixpath.basename(target))
+        if "." not in name or name not in self.names:
+            target += ".md"
+        return self.matches(target, source)
 
     def notes(self, target: str, source: str) -> list[str]:
         """Bare wikilinks resolve by filename. Names and aliases do not participate."""

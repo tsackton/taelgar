@@ -18,11 +18,18 @@ decides which files to read, which findings to report, and when to write.
 | `lint_targets` | Apply the same path eligibility and completion rules to selection and batch review. |
 | `sessions` | Resolve numbered bundles and manifests, preserve point sessions such as `12.10`, and parse generated component slots. |
 
-For an existing wikilink, use `PathIndex.notes`. A bare target names a file.
-An alias alone is a diagnostic in the integrity audit. For a name in prose,
-use `NoteIndex.resolve` to find a matching filename or alias. The asset move
-planner also checks the basename of a missing path so it can hold a move for
-review. The image repair command requires a valid path or unique filename.
+For an authored link, remove its label and fragment, then pass the path to
+`PathIndex.authored`. Decode a Markdown URL once. Keep percent characters
+literal in filenames, wikilinks and optional `image` values. The latter may
+be plain filenames or wikilinks. A note's body controls its illustrations.
+
+The first match follows Obsidian's path order. Exact vault paths win, then
+matching suffixes near the source, then shorter paths in inventory order.
+An initial slash requires a root match. Use `./` and `../` for relative paths.
+Review tools retain duplicate bare names and competing suffixes. The asset
+planner can hold a move based on a stale path, missing extension or encoded
+spelling without treating it as a valid link. An alias alone is a diagnostic in the
+integrity audit. Use `NoteIndex.resolve` for names or aliases in prose.
 
 `campaign_registry.py` and `session_bundles.py` keep existing imports working.
 The bundle command still runs at `python3 _tools/Scripts/session_bundles.py`.

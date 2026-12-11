@@ -259,11 +259,11 @@ def local_markdown_target(body):
         if not match:
             return None
         destination = match.group(1)
-    destination = unquote(destination).replace('\\', '/').strip()
-    parsed = urlsplit(destination)
-    if parsed.scheme or parsed.netloc or not parsed.path.casefold().endswith('.md'):
+    parsed = urlsplit(destination.strip())
+    path = unquote(parsed.path).replace('\\', '/')
+    if parsed.scheme or parsed.netloc or not path.casefold().endswith('.md'):
         return None
-    return parsed.path, unquote(parsed.fragment)
+    return path, unquote(parsed.fragment)
 
 
 def plain_markdown_links(line):
@@ -476,30 +476,9 @@ def main():
         return [], 'missing'
 
     def resolve_markdown_path(decoded_path, source):
-        """Resolve an old Markdown path locally, from vault root, or by note name."""
-        source_path = ROOT / source
-        candidates = []
-        if decoded_path.startswith('/'):
-            candidates.append(ROOT / decoded_path.lstrip('/'))
-        else:
-            candidates.extend((source_path.parent / decoded_path, ROOT / decoded_path))
-        for candidate in candidates:
-            candidate = candidate.resolve()
-            try:
-                candidate_rel = candidate.relative_to(ROOT).as_posix()
-            except ValueError:
-                continue
-            if candidate_rel in note_by_path:
-                return [note_by_path[candidate_rel]], 'resolved-markdown-path'
-        # Old OneNote links frequently retain only a filename. Once exact path
-        # checks fail, resolve its stem using the same names and aliases as a
-        # wikilink (for example, Halfling.md -> alias on Halflings.md).
-        matches, status = resolve_note(Path(decoded_path).stem, source)
-        if status == 'alias-only':
-            return matches, 'ambiguous' if len(matches) > 1 else 'resolved-markdown-name'
-        if status in {'resolved', 'resolved-path', 'resolved-self'}:
-            return matches, 'resolved-markdown-name'
-        return matches, status
+        paths = note_index.matches(decoded_path, source)
+        status = 'missing' if not paths else 'ambiguous' if len(paths) > 1 else 'resolved-markdown-path'
+        return [note_by_path[path] for path in paths], status
 
     for p in source_paths:
         r = rel(p)
@@ -516,7 +495,7 @@ def main():
                 # The backslash is not part of the target.
                 target_part = inside.split('|', 1)[0].rstrip('\\').strip()
                 base, frag, frag_kind = fragment_parts(target_part)
-                base = unquote(base).replace('\\', '/').strip()
+                base = base.replace('\\', '/').strip()
                 if excluded_source_target(r, base):
                     continue
                 link_count += 1

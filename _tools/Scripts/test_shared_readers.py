@@ -2,6 +2,7 @@
 from io import StringIO
 import json
 from pathlib import Path
+from urllib.parse import unquote
 
 import pytest
 import yaml
@@ -40,8 +41,29 @@ def test_paths_are_resolved_inside_the_supplied_inventory():
     assert index.notes("./Port", source) == ["East/Port.md"]
     assert index.notes("../West/Docks/Pier", source) == ["West/Docks/Pier.md"]
     assert index.notes("Docks/Pier", "Journal.md") == ["East/Docks/Pier.md", "West/Docks/Pier.md"]
-    assert index.notes("../../Port", source) == []
+    assert index.notes("../../Port", source)[0] == "Port.md"
     assert index.notes("Former/Port", source) == []
+
+
+LINKS = json.loads((Path(__file__).parent / "tests/fixtures/obsidian-links.json").read_text(encoding="utf-8"))
+
+
+@pytest.mark.parametrize("style,raw,expected", LINKS["cases"])
+def test_obsidian_destinations(style, raw, expected):
+    index = PathIndex(LINKS["files"])
+    target = raw.removeprefix("[[").removesuffix("]]").split("|")[0].split("#")[0]
+    if style == "markdown":
+        target = unquote(target)
+    choices = index.authored(target, LINKS["source"])
+    assert next(iter(choices), None) == expected
+
+
+def test_review_keeps_alternatives_in_native_priority_order():
+    index = PathIndex(LINKS["files"])
+    assert index.authored("Port", LINKS["source"]) == ["Port.md", "East/Port.md", "West/Port.md"]
+    assert index.authored("Docks/Pier", LINKS["source"]) == ["East/Docks/Pier.md", "West/Docks/Pier.md"]
+    assert index.authored("/Port", LINKS["source"]) == ["Port.md"]
+    assert index.authored("", LINKS["source"]) == [LINKS["source"]]
 
 
 def test_old_imports_use_the_current_implementations():

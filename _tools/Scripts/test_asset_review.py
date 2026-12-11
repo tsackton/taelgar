@@ -138,11 +138,24 @@ class AssetReviewTests(unittest.TestCase):
         self.assertIn("duplicate-filename", held["assets/duplicate.png"])
         self.assertIn("path-dependent-or-ambiguous-reference", held["assets/definition.png"])
 
-    def test_url_encoded_unicode_and_extensionless_wikilinks(self):
+    def test_encoded_wikilink_is_a_blocker_and_literal_unicode_still_resolves(self):
         self.put("assets/old/Café Scene.png")
         self.put("assets/old/short.png")
-        self.put("_sessions/recap.md", "![[Cafe\u0301%20Scene.png|400]]\n![[short]]")
-        self.assertEqual(len(self.scan()["moves"]), 2)
+        self.put("assets/old/Café.png")
+        self.put("_sessions/recap.md", "![[Cafe\u0301%20Scene.png|400]]\n![[short]]\n![[Cafe\u0301.png]]")
+        plan = self.scan()
+        self.assertEqual(set(self.proposed(plan)), {"assets/old/Café.png"})
+        self.assertEqual({r["source"] for r in plan["held"]}, {"assets/old/Café Scene.png", "assets/old/short.png"})
+        for row in plan["held"]:
+            self.assertIn("path-dependent-or-ambiguous-reference", row["blockers"])
+
+    def test_wiki_and_markdown_references_to_percent_names_are_distinct(self):
+        self.put("assets/White Hart.png")
+        self.put("assets/White%20Hart.png")
+        self.put("_sessions/recap.md", "![[White%20Hart.png]]\n![Hart](White%20Hart.png)")
+        plan = self.scan()
+        self.assertEqual(list(self.proposed(plan)), ["assets/White%20Hart.png"])
+        self.assertEqual([r["source"] for r in plan["held"]], ["assets/White Hart.png"])
 
     def test_external_urls_do_not_count_as_local_links(self):
         self.put("assets/remote.png")

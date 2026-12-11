@@ -60,12 +60,12 @@ class ImageIndex:
         match = WIKI.fullmatch(value.strip())
         linked = bool(match)
         target = (match.group(1).replace(r"\|", "|").split("|", 1)[0] if match else value).strip()
-        target = unquote(target).split("#", 1)[0]
+        target = target.split("#", 1)[0].strip()
         if re.match(r"^[a-z][a-z0-9+.-]*:|^//", target, re.I):
             return {"status": "external", "target": target, "matches": [], "linked": linked}
         if not target or any(c in target for c in "[]|\n\r"):
             return {"status": "unsupported", "target": target, "matches": [], "linked": linked}
-        matches = self.index.matches(target, note, extensionless=True)
+        matches = self.index.authored(target, note)
         status = "missing" if not matches else "ambiguous" if len(matches) > 1 else "valid"
         if status == "valid" and matches[0] not in self.images:
             status = "not-image"
@@ -73,7 +73,10 @@ class ImageIndex:
 
     def link(self, image: str) -> str:
         # Use a basename only when it uniquely identifies the file in the vault.
-        target = Path(image).name if len(self.index.names[key(Path(image).name)]) == 1 else image
+        name = Path(image).name
+        target = name
+        if len(self.index.names[key(name)]) > 1:
+            target = image if "/" in image else "/" + image
         if any(c in target for c in "[]|#\n\r"):
             raise ValueError("Image filename cannot be represented safely as a wikilink")
         return "[[" + target + "]]"
@@ -81,7 +84,7 @@ class ImageIndex:
     def suggestions(self, old: str, note: str, body: str, matches: list[str]) -> list[dict]:
         result = {}
         for match in re.finditer(r"!\[\[([^\]\n]+)\]\]|!\[[^\]\n]*\]\(([^)\n]+)\)", body):
-            raw = match.group(0) if match.group(1) else match.group(2).strip("<>")
+            raw = match.group(0) if match.group(1) else unquote(match.group(2).strip("<>").split("#", 1)[0])
             resolved = self.resolve(raw, note)
             if resolved["status"] == "valid":
                 result.setdefault(resolved["matches"][0], "embedded-in-note")
