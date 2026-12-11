@@ -1,0 +1,22 @@
+---
+tags: [place, status/stub, status/check/ai]
+typeOf: settlement
+typeOfAlias: village
+name: Hazelbeck
+whereabouts: Addermarch
+knownTo: [adma]
+---
+# Hazelbeck
+> [!taelgar-header]
+
+Hazelbeck is a village in [[Addermarch]] under the Earl of Westcliff. Its mill was built with stone taken from the ruined fort above the village. [[Tamsin Reed]] is the miller's widow.
+
+%% The village's precise location is still open. %%
+
+%% Sources:
+- [[Addermarch - Session 24]]
+%%
+
+%%^Metadata:names:v1%%
+- {name: Hazelbeck, language: unknown, pronunciation: HAY-zəl-beck, status: proposed, notes: Pronunciation suggested during session prep.}
+%%^End%%
