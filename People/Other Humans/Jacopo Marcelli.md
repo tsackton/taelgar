@@ -7,6 +7,7 @@ gender: male
 died: 1
 name: Jacopo Marcelli
 aliases: [J.M., J. M., ghost of J. M., ghost of J.M., pirate ghost of J. M.]
+pronunciation: "YAH-koh-poh mar-CHEL-lee"
 whereabouts:
   - {type: away, end: 1748-10-18, location: Perdoli Manor}
 knownTo: [lablost]
@@ -15,6 +16,7 @@ dm_notes: none
 POV: modern
 ---
 # Jacopo Marcelli
+*(YAH-koh-poh mar-CHEL-lee)*
 > [!taelgar-header]
 > (human, he/him)
 
@@ -23,8 +25,7 @@ Jacopo Marcelli was a pirate captain, active in [[Western Cymea]] in the early D
 When [[Grimstone]] occupied [[Perdoli Manor]], Jacopo's ghost served as a useful guard, kept under Grimstone's control by false promises. On October 18th, 1748, [[Gaudin]] and the [[Labyrinth Prisoners]] used magic to take Petrona's appearance, convincing Jacopo that Grimstone had lied to him. The sight of his lost love softened Jacopo: he refused to keep guarding the way below, and faded away.
 
 %%^Metadata:names:v1%%
-- {name: "Jacopo Marcelli", language: "unknown", pronunciation: "YAH-koh-poh mar-CHEL-lee", status: "proposed", notes: "Proposed Italian-influenced reading within the Cymean analogue in [[Languages]], which also allows Spanish and Portuguese: initial j as y, c before e as ch, stressed first syllable in Jacopo and middle syllable in Marcelli. The name language and stress are not independently established."}
-- {name: "J.M.", role: "initials", language: "unknown", status: "documented", notes: "The locket inscription and letters in [[Labyrinths of the Lost - Session 2]] identify this form with Jacopo."}
+- {name: "Jacopo Marcelli", language: "Cymean", pronunciation: "YAH-koh-poh mar-CHEL-lee", status: "documented", notes: "initial j as y, c before e as ch, stressed first syllable in Jacopo and middle syllable in Marcelli"}
 %%^End%%
 
 %%^povNotes:v1%%

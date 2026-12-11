@@ -9,6 +9,7 @@ born: 1714
 gender: male
 died: null
 name: Frankar
+pronunciation: "FRAHN-kar"
 whereabouts:
   - {type: home, start: "", end: 1730, location: Darakan}
 knownTo: [dufr]
@@ -17,6 +18,7 @@ dm_notes: important
 POV: modern
 ---
 # Frankar
+*(FRAHN-kar)*
 > [!taelgar-header]
 > (dwarf, he/him, b. 1714)
 
@@ -47,8 +49,7 @@ The machine was a secret, you see. He hid it carefully from all of us.  We only
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Frankar, language: unknown, pronunciation: "FRAHN-kar", status: proposed, notes: "Pronunciation proposal informed by the Dwarvish naming analogue in Languages: open ah vowels, a hard k, audible r consonants, and initial stress. The name's language and exact in-world phonology are not established."}
-- {name: Frank, role: nickname, language: unknown, status: documented, notes: "Seeker's quoted story records this family nickname."}
+- {name: Frankar, language: Dwarvish, pronunciation: "FRAHN-kar", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -82,7 +83,6 @@ Temporal coverage: broadly modern origin and interests, with a dated disappearan
 
   > A later vision seen by [[Seeker]] showed Frankar with an unidentified efreeti approaching a great flaming chalice. The vision did not establish his current whereabouts or whether he was free.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace the stored proposal `FRAHN-kar`. The Dwarvish naming analogue in [[Languages]] informs the open ah vowels, hard k, audible r consonants, and initial stress; these are proposed adaptations, not documented rules for this name. Its language remains `unknown` because dwarven identity alone does not establish the language of the name. If accepted, use `pronunciation: FRAHN-kar` in frontmatter and change the primary name entry to `status: documented`; the ordinary nickname Frank needs no pronunciation guide.
 
 ### DM evidence
 - [[_DM_/Brainstorming/Short Adventure Ideas (2025-2026)]]

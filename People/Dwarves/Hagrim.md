@@ -9,6 +9,7 @@ born: null
 died: 1748
 gender: male
 name: Hagrim of Morkalan
+pronunciation: "HAH-grim ov mor-KAH-lahn"
 whereabouts:
   - {type: home, end: 1545, location: Ardith}
   - {type: home, end: 1570, location: Nardith}
@@ -19,6 +20,7 @@ dm_notes: important
 POV: modern
 ---
 # Hagrim of Morkalan
+*(HAH-grim ov mor-KAH-lahn)*
 > [!taelgar-header]
 > (dwarf, he/him, d. 1748)
 
@@ -40,8 +42,8 @@ During the ensuing battle, [[Hagrim]] broke and turned on [[Nora Silverspark]], 
 %%SECRET[v2:d8d6df76a8bcffcecbeef5a3bc739b0f]%%
 
 %%^Metadata:names:v1%%
-- {name: Hagrim of Morkalan, language: unknown, pronunciation: HAH-grim ov MOR-kah-lahn, notes: 'Proposed from the Tolkien Dwarvish analogue in [[Languages]] for the dwarven personal name: open a, short i, hard g, and sounded r; first-syllable stress is tentative. The domain name uses a cautious spelling-based reading; no adopted Morkalan pronunciation is recorded.', status: proposed}
-- {name: Hagrim Firebrand, role: historical, language: unknown, notes: 'Name used before the creation of Morkalan, as recorded in this article and [[Chalice of the Runepriest]].', status: documented}
+- {name: Hagrim of Morkalan, language: Dwarvish, pronunciation: HAH-grim ov mor-KAH-lahn, status: documented}
+- {name: Hagrim Firebrand, role: historical, language: Dwarvish, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -71,7 +73,6 @@ Temporal coverage: a modern retrospective account of Hagrim’s Great War servic
 
 - [ ] **Warning — correctness.cross_note_conflict:** The whereabouts entry starts Hagrim’s home in Morkalan in DR 1571, but [[Chalice of the Runepriest#History of the Chalice]] dates the rescue expedition and Morkalan’s creation to DR 1575-09-19, corroborated by [[Morkalan]] and [[Dworic]]. If that chronology is adopted, replace the Morkalan entry with `{type: home, start: 1575-09-19, location: Morkalan}`. Separately clarify whether `died: 1748` intentionally records his ghost’s final defeat or should record his mortal death in 1575; both deaths must be distinguished in the account. No dates were changed automatically.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `HAH-grim ov MOR-kah-lahn` in `Metadata:names:v1`. [[Languages]] supplies Tolkien Dwarvish as the personal-name analogue: the proposal uses open a, short i, hard g and sounded r, with tentative initial stress. No adopted pronunciation of the domain name was found, so MOR-kah-lahn is a cautious spelling reading. If accepted, copy the full pronunciation to frontmatter and mark the primary entry `documented`; otherwise revise it.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Campaign Outline - Arcs and Levels]]

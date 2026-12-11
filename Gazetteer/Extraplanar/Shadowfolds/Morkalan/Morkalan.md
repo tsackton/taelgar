@@ -9,7 +9,7 @@ ancestry: Shadowfolds
 created: 1575
 destroyed: 1748-08-26
 name: Morkalan
-pronunciation: "MOR-kah-lahn"
+pronunciation: mor-KAH-lahn
 whereabouts:
   - {type: home, location: Hagrim, wOrigin: "<ancestry:UA> <subtypeof:UA> <typeof:UA>, brought into being in <startDate> by <origin:Px>"}
   - {type: home, location: Shadowfolds}
@@ -18,7 +18,7 @@ dm_notes: none
 POV: modern
 ---
 # Morkalan
-*(MOR-kah-lahn)*
+*(mor-KAH-lahn)*
 > [!taelgar-header]
 > (domain)
 
@@ -144,7 +144,7 @@ A wraith, two phantom warriors with spears and bows instead of longsword, and tw
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Morkalan", language: "Dwarvish", pronunciation: "MOR-kah-lahn", status: "documented"}
+- {name: "Morkalan", language: "Dwarvish", pronunciation: "mor-KAH-lahn", status: "documented"}
 - {name: "Land of the Dishonored Dead", role: "alias", language: "Common", status: "documented"}
 %%^End%%
 
