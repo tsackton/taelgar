@@ -6,6 +6,7 @@ species: stoneborn
 gender: male
 born: 1721
 name: Aglath
+pronunciation: "AA-glath"
 affiliations:
   - {org: Silver Tempests, end: 1747-11-22}
 whereabouts:
@@ -19,6 +20,7 @@ dm_notes: none
 POV: 1747
 ---
 # Aglath
+*(AA-glath)*
 > [!taelgar-header]
 > (stoneborn, he/him, b. 1721)
 
@@ -31,7 +33,7 @@ In [[Chardon]], Aglath was lost for a while, not sure what to do with himself, b
 After traveling with the [[Silver Tempests]] for almost nine months, Aglath departed the group after meeting the [[Deno'qai]] of [[Raha]], and headed into the [[Sentinel Range|Sentinels]] to search for meaning and a place to belong.
 
 %%^Metadata:names:v1%%
-- {name: Aglath, language: Stoneborn, pronunciation: AH-glat, notes: "Listed among Stoneborn birth names in [[Stoneborn#Stoneborn Names]]; proposed reading derived from the analogue in [[Languages#Stoneborn]], adapted to this constructed spelling with an aspirated final t and first-syllable prominence. No accepted pronunciation is recorded.", status: proposed}
+- {name: Aglath, language: Stoneborn, pronunciation: AA-glath, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -53,7 +55,6 @@ Temporal coverage: a DR 1747 biography ending with Aglath's departure for the Se
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry remains `proposed`. Proposed pronunciation: `AH-glat`, with the final t followed by a small puff of air. [[Languages#Stoneborn]] supplies the Xhosan analogue; the adaptation uses two open a vowels, a hard g, ordinary l, aspirated th rather than English th, and first-syllable prominence approximating penultimate lengthening. The consonant cluster and final consonant are adaptations of a constructed name, so this is not established in-world phonology. The aspiration distinction is documented in [this isiXhosa pronunciation guide](https://sweetvalleyprimary.co.za/wp-content/uploads/2020/01/Pronunciation-guide.pdf), and penultimate lengthening in [this Xhosa phonetics study](https://www.scielo.org.za/scielo.php?pid=S2224-33802017000200005&script=sci_arttext). Accept or correct the proposal; after acceptance, copy it to frontmatter and mark the name entry `documented`.
 - [ ] **Warning — correctness.chronology:** “After traveling with the Silver Tempests for almost nine months” does not agree with [[Great Library Session Notes - Arc 1]], which places Aglath's first meeting with Samso and Adrik on DR 1747-04-15, and this note's affiliation end and departure whereabouts on DR 1747-11-22: about seven months. Confirm the interval and replace `for almost nine months` with `for about seven months`, or use `for several months` if the exact interval is not intended. If the recorded departure date is retained, the smallest visibility proposal is to enclose only the corrected final paragraph in a `Date:1747-11-22` block; this remains a human choice and has not been applied.
 - [ ] **Warning — coverage.later_material_change:** The biography ends with Aglath seeking meaning and belonging in the Sentinels, while [[Silver Tempests]] states that he subsequently turned to a life of crime. This changes his later identity even though the existing biography is anchored to DR 1747. Choose whether to update the article and its temporal coverage, defer the update while retaining `status/gameupdate/gl`, or intentionally preserve the earlier biography and have a human remove that game-update tag. Bounded addition if updating: `After leaving the [[Silver Tempests]] to seek his kin in the [[Sentinel Range|Sentinels]], Aglath later turned to a life of crime.` The source does not date or explain that change; do not invent either or assign a narrower date block to it without evidence.
 %%^End%%

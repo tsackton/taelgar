@@ -6,6 +6,7 @@ species: kenku
 gender: male
 player: David Schwartz
 name: Aerin
+pronunciation: "AIR-in"
 affiliations:
   - {type: primary, org: Heroes of the Great War}
 knownTo: [dufr]
@@ -14,6 +15,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Aerin
+*(AIR-in)*
 > [!taelgar-header]
 > (kenku, he/him)
 
@@ -28,7 +30,7 @@ Current whereabouts are unknown.
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Aerin", language: "unknown", pronunciation: "AIR-in", status: "proposed", notes: "Cautious spelling proposal: ae as air, short i, retained r/n and first-syllable stress. [[Kenku]] limits the Sioux naming inspiration to islander examples and explicitly leaves wider application unsettled; no evidence ties Aerin to that pattern, so no exact Kenku phonology is inferred."}
+- {name: "Aerin", language: "Kenku", pronunciation: "AIR-in", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,7 +53,6 @@ Temporal coverage: a DR 1740s retrospective capsule of a Great War hero whose la
 - Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `AIR-in`: a cautious reading of ae as “air,” short i, retained r/n and first-syllable stress. Although [[Languages]] lists a Sioux analogue for Kenku, [[Kenku#Language and Naming]] explicitly restricts that inspiration to islander examples and leaves its wider application unsettled. No evidence connects Aerin's name to that pattern. Confirm the player's reading rather than presenting this spelling-based proposal as adopted Kenku phonology.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The middle sentence of the ordinary `NOTES` comment contains a developed character description absent from the short visible capsule. Consider adopting: “Aerin is remembered for shapeshifting, shielding his mind from outside influence, speaking telepathically, and hiding from both sight and magic.” This would distinguish him from a generic rogue. Keep the remaining cosmological claim in private guidance and preserve its unresolved status; trim the duplicated identity/whereabouts lines only if reorganizing that comment is approved.
 

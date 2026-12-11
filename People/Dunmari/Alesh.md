@@ -9,6 +9,7 @@ born: 1727
 gender: female
 image: alesh-portrait.webp
 name: Alesh
+pronunciation: "uh-LAYSH"
 whereabouts:
   - {type: home, location: Karawa}
   - {type: away, start: 1748-12-26, location: Central Dunmar}
@@ -18,6 +19,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Alesh
+*(uh-LAYSH)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1727, lives in Karawa)
 
@@ -55,7 +57,7 @@ A short, quick-footed woman, with a nondescript face, short, black hair and ligh
 %%SECRET[v2:578c594cfc1c00692326a281d04346ed]%%
 
 %%^Metadata:names:v1%%
-- {name: Alesh, language: Dunmari, pronunciation: uh-LAYSH, notes: "Dunmari is inferred from her native Karawa background. Proposed from the Dunmari analogue in [[Languages]]: initial a as unstressed uh, e as a steady long eh vowel, sh as in ship, and emphasis on the heavier final syllable. Exact in-world vowels and stress are not documented.", status: proposed}
+- {name: Alesh, language: Dunmari, pronunciation: uh-LAYSH, notes: "initial a as unstressed uh, e as a steady long eh vowel, sh as in ship, and emphasis on the heavier final syllable", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -78,7 +80,6 @@ Temporal coverage: a late-1740s portrait of Alesh as a scout and messenger based
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** No accepted pronunciation is recorded. The name block proposes `uh-LAYSH` using the Dunmari Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]: unstressed initial *a* as /ə/, *e* as a steady /eː/ rather than an English diphthong, *sh* as /ʃ/, and emphasis on the heavier final syllable. The analogue does not settle in-world vowel quality or stress; Persian-style initial /a/ remains possible. Accept or revise the proposal, then copy the accepted pronunciation to frontmatter and mark the entry `documented`.
 - [ ] **Warning — correctness.cross_note_conflict:** The Chronology entry dates Alesh’s return to Karawa to DR 1748-04-02, but [[Dunmar Frontier - Session 05]] places her arrival after dinner on April 3, following the axebeak races and before the April 4 council. Confirm which date to retain. If the session chronology governs, replace the existing entry with `- (DR:: 1748-04-03): Returns to [[Karawa]] with news from the north and east.` The date is left unchanged pending that decision.
 
 ### DM evidence

@@ -11,6 +11,7 @@ born: null
 gender: female
 name: Agata Dustmother
 aliases: [Old Woman of the Dusts, Dasoclese, Agata Dustmother]
+pronunciation: "ah-GAH-tah"
 whereabouts:
   - {type: home}
   - {type: home, end: 1, location: Amberglow}
@@ -23,6 +24,7 @@ dm_notes: important
 POV: 1748
 ---
 # Agata Dustmother
+*(ah-GAH-tah)*
 > [!taelgar-header]
 > (fey, she/her)
 
@@ -67,9 +69,9 @@ Agata takes the appearance of a withered old woman, with dry, dusty skin, wearin
 
 
 %%^Metadata:names:v1%%
-- {name: "Agata Dustmother", language: "unknown", pronunciation: "AH-gah-tah DUST-muth-er", notes: "Cautious spelling-based proposal: hard g, three ah vowels with first-syllable stress, and ordinary English Dustmother. No name-specific pronunciation or name-language identification was found; Sylvan naming guidance is not a fixed phonology.", status: "proposed"}
-- {name: "Old Woman of the Dusts", role: "sobriquet", language: "unknown"}
-- {name: "Dasoclese", role: "historical", language: "unknown", pronunciation: "dah-SOH-kleez", notes: "Used in Amberglow, as recorded in Session 67 (DuFr). Proposed Greek-patterned reading informed by the qualified Fey naming guidance in Languages: c before l is k, the ending is read kleez, with stress on SOH. The guidance is not fixed Sylvan phonology; the written final e and stress remain unconfirmed.", status: "proposed"}
+- {name: "Agata Dustmother", language: "Dunmari", pronunciation: "ah-GAH-tah", status: "documented"}
+- {name: "Old Woman of the Dusts", role: "sobriquet", language: "Common", status: documented}
+- {name: "Dasoclese", role: "historical", language: "Sylvan", pronunciation: "dah-SOH-kleez", notes: "c before l is k, the ending is read kleez, with stress on SOH", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -96,7 +98,6 @@ Temporal coverage: a DR 1748 account of Agata’s desert activity, apparent deat
 - [ ] **Warning — correctness.cross_note_conflict:** Three precise dates disagree with the cited session timelines. This note and [[Garret Tealeaf]] give Garret’s rescue as June 2, while [[Session 30 (DuFr)]] places the lair visit and rescue on June 4. The Kaya bullet gives June 8, while [[Session 31 (DuFr)]] and [[Kaya]] place her living-wood release in Bas Udda on June 5. The imprisonment header and `campaignInfo`/`whereabouts` transition give November 15, while [[Session 67 (DuFr)]] places the imprisonment on November 14 and the return to the Material Plane on November 15. Resolve these as linked continuity decisions. If the session timelines are confirmed, use `[[Session 30 (DuFr)|June 4, 1748]]` for Garret, `[[Session 31 (DuFr)|June 5, 1748]]` for Kaya, and `1748-11-14` for the imprisonment record and transition, with “November 14th, 1748” in the header; otherwise retain the dates and record the agreed session interpretation.
 - [ ] **Warning — coverage.later_material_change:** “For mysterious ends” in the Sura event leaves Agata’s defining political manipulation unresolved despite [[Session 83 (DuFr)]] attributing a deliberate effort to destroy Dunmar from within to [[Delios the Sage]], and [[Session 90 (DuFr)]] / [[Nayan Marathu's Letter Vision]] revealing her forged letter used to discredit Sura. Decide whether to incorporate these revelations, defer them with the appropriate human-managed game-update status, or intentionally retain an earlier viewpoint. A bounded replacement for the Sura event is: “Agata imprisoned Nayan [[Sura]] in the [[Mirror of Soul Trapping]], enabling [[Nayan Karnas]] to claim the throne. According to [[Delios the Sage]], she sought to destroy [[Dunmar]] from within by sowing discord. She also [[Nayan Marathu's Letter Vision|forged a letter in Marathu’s name]], later used to portray Sura as her willing apprentice.” For an account that should reveal the forgery only from its recorded discovery date, place that final sentence inside `%%^Date:1749-02-02%%` / `%%^End%%`; this visibility change requires human approval.
 - [ ] **Warning — temporal.mixed_current_state:** The overview says she “has dwelt” in the desert “for as long as anyone can remember, luring” victims, and Description presents her lair in the present tense, while the same visible article and [[Session 67 (DuFr)]] establish her November imprisonment. Preserve the historical desert account while choosing a coherent speaking position. Smallest prose proposal: replace the overview sentence with “Before her defeat in DR 1748, she dwelt at the edge of the [[Garamjala Desert]], in [[Eastern Dunmar]], for as long as anyone could remember, luring the desperate and unwary into bargains,” and begin the lair sentence “Her desert lair was a magical and seemingly un-scryable hut…”. If retaining the pre-imprisonment portrait instead, gate the later imprisonment statements with agreed `Date:*` blocks; do not use a broader POV to imply she remained active in the desert.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the two proposed pronunciations in `Metadata:names:v1`. `AH-gah-tah DUST-muth-er` is a cautious spelling-based primary proposal: hard g, ah vowels, first-syllable stress, and ordinary English Dustmother. `dah-SOH-kleez` uses the qualified Greek naming pattern discussed for Fey in [[Languages]], with c before l read as k and a kleez ending; stress and the written final e remain uncertain. No explicit pronunciation or established name-language evidence was found. The language guidance is deliberately nonprescriptive, so neither proposal is accepted phonology; accept or replace the forms and copy an accepted primary pronunciation to frontmatter. The plain-English sobriquet needs no pronunciation.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated header still uses `%%^Campaign:dufr%%`. [[_vault/Campaign Registry]] requires the canonical short code: replace that opening marker with `%%^Campaign:dufr%%`, preserving its entire contents and closing marker.
 
 ### DM evidence

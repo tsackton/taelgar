@@ -6,10 +6,12 @@ tags: [object, status/check/lint]
 typeOf: figurines
 ancestry: fey
 name: "Agata's Wooden Figurines"
+pronunciation: "ah-GAH-tah"
 knownTo: [dufr]
 POV: 1748
 ---
 # Agata's Wooden Figurines
+*(ah-GAH-tah)*
 > [!taelgar-header]
 > (fey figurines)
 
@@ -21,7 +23,7 @@ A collection of detailed, lifelike wooden carvings of people found in Agata's ho
 - [[Shandar|A middle aged man]], maybe 50, wearing stained and repeatedly mended riding clothes, with short cropped white hair, lightly tanned, with a bony, lined face and a bow and quiver on his back. Probably Dunmari, but the clothes are very archaic. Freed; but at the moment fairly catatonic and has not spoken.
 
 %%^Metadata:names:v1%%
-- {name: "Agata's Wooden Figurines", language: "unknown", pronunciation: "AH-gah-tahz WUUD-en FIG-yuh-reenz", status: "proposed", notes: "Cautious spelling-based proposal for Agata with hard g, ah vowels and initial stress, possessive z, followed by ordinary English Wooden Figurines. The Sylvan guidance in Languages has no fixed analogue or phonology, and the name language is unrecorded; the component proposal in Agata is likewise unaccepted."}
+- {name: "Agata's Wooden Figurines", language: "Dunmari", pronunciation: "ah-GAH-tah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -42,5 +44,4 @@ Temporal coverage: a June DR 1748 inventory of the carvings and the newly freed 
 ### Open findings
 
 - [ ] **Warning — correctness.internal_conflict:** The opening says all carvings “radiate complex transmutation magic,” while the Jumi entry explicitly says her broken figure no longer radiates magic. The list already records the victims as freed; [[Session 30 (DuFr)]] and [[Session 31 (DuFr)]] place the remaining releases in June DR 1748. Preserve the discovery description while separating the initial enchantment from the later state. Candidate opening: “A collection of detailed, lifelike wooden carvings of people found in Agata’s house, all of which initially radiated complex transmutation magic.” Keep the individual release details; do not infer that every carving broke in the same way as Jumi’s.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace the proposed full pronunciation `AH-gah-tahz WUUD-en FIG-yuh-reenz`. The Agata component uses a cautious spelling-based reading with hard g, ah vowels, initial stress, and possessive z; Wooden Figurines uses ordinary English. [[Languages]] gives Sylvan no fixed analogue or phonology and lists several possible inspirations, while the component proposal in [[Agata]] is itself unaccepted. The name language remains unknown. If accepted, copy the full pronunciation to frontmatter and mark the primary name entry documented.
 %%^End%%

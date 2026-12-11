@@ -8,12 +8,14 @@ subTypeOf: house
 typeOfAlias: lair
 campaignInfo: []
 name: "Agata's Lair"
+pronunciation: "ah-GAH-tah"
 whereabouts: Garamjala Desert
 dm_owner: tim
 dm_notes: important
 POV: 1748
 ---
 # Agata's Lair
+*(ah-GAH-tah)*
 > [!taelgar-header]
 > (lair, in Garamjala Desert)
 
@@ -35,7 +37,7 @@ Next to the house is a garden of thorns and rocks, tangled briars and such, but 
 Otherwise, the landscape is bleak, dusty, the barren rock only broken by the occasional dead tree, the cloudless sky only broken by the sight of a large bird circling high above. To the east about 100 feet, a small rocky outcrop stands, on top of which is a dense copse of dead trees.
 
 %%^Metadata:names:v1%%
-- {name: "Agata's Lair", language: unknown, pronunciation: "AH-gah-tahz lair", notes: "Complete-form proposal using the unaccepted AH-gah-tah component proposed in Agata, a regular voiced possessive ending, and ordinary English lair. The component is a cautious spelling-based reading with hard g, ah vowels, and first-syllable stress; the name's language and exact pronunciation are unestablished.", status: proposed}
+- {name: "Agata's Lair", language: Dunmari, pronunciation: "ah-GAH-tah", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -59,7 +61,6 @@ Temporal coverage: a DR 1748 encounter description; the opening records the loot
 ### Open findings
 
 - [ ] **Warning — temporal.mixed_current_state:** The introduction records the looted lair, but the garden still presents the wooden scarecrow as present. [[Session 30 (DuFr)]] records that the scarecrow was [[Garret Tealeaf]], whose enchantment was dispelled and who left with the Fellowship; [[Session 31 (DuFr)]] confirms that they did not return to destroy the hut. Preserve the pre-rescue scene or revise it into a retrospective account. The smallest visibility-sensitive proposal is to replace the scarecrow sentence with `%%^Date:1748-06-04b%%A wooden scarecrow sits on the wall watching over the chickens.%%^End%%` and add `%%^Date:1748-06-04%%The scarecrow, [[Garret Tealeaf]], was freed from Agata's enchantment and taken away by the [[Dunmar Fellowship]].%%^End%%`. Also place the introduction’s looting sentence inside `%%^Date:1748-06-04%%` / `%%^End%%` if it should be hidden before the raid. These blocks require human approval. The June 4 boundary follows the session timeline; [[Agata]] and [[Garret Tealeaf]] instead record June 2, so confirm that linked continuity decision before applying exact-day gates. The durable exterior could then receive a broader POV; the current candidate retains the encounter-year framing while this decision is open.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the complete pronunciation proposed in Metadata:names:v1: “AH-gah-tahz lair.” Its Agata component follows the unaccepted proposal in [[Agata]]: hard g, three ah vowels, and first-syllable stress; the possessive has a voiced z and lair is ordinary English. No established name-language or exact in-world pronunciation supports a stronger derivation. Accept or replace the proposal, then copy an accepted primary pronunciation to frontmatter.
 
 ### DM evidence
 - [[_DM_/Timelines/Old Timeline (Table)]]

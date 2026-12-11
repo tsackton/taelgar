@@ -9,6 +9,7 @@ born: 1731
 gender: male
 image: amil-small.webp
 name: Amil
+pronunciation: "AH-mil"
 affiliations: [Order of the Awakened Soul]
 whereabouts:
   - {type: home, start: 1747, end: 1749-01-30, location: "Pava and Avaras' House"}
@@ -19,6 +20,7 @@ dm_notes: important
 POV: 1748
 ---
 # Amil
+*(AH-mil)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1731)
 
@@ -49,7 +51,7 @@ A young monk, in training as an apprentice of the [[Order of the Awakened Soul]]
 >   *Amil*
 
 %%^Metadata:names:v1%%
-- {name: Amil, language: Dunmari, pronunciation: AH-mil, notes: "Proposed from the Dunmari Hindi/Indo-Iranian analogue in Languages: long open initial a, short i as in bit, plain m and l, with initial emphasis; a Persian-oriented reading could instead emphasize the final syllable. Vowel length and stress are not established for this name.", status: proposed}
+- {name: Amil, language: Dunmari, pronunciation: AH-mil, notes: " long open initial a, short i as in bit, plain m and l, with initial emphasis", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -76,7 +78,6 @@ Temporal coverage: a DR 1748 portrait of Amil as a young apprentice living with 
 
 ### Open findings
 - [ ] **Warning — coverage.later_material_change:** The sentence beginning “Lives with his masters” and the April–May 1748 event list leave the article before its defining later relationship. [[Session 89 (DuFr)]] records Pava asking Kenzo to take Amil as an apprentice and Amil joining Vindristjarna on January 30, 1749; [[Session 124 (DuFr)]] still identifies him as Kenzo’s student. [[Vindristjarna Bastion Rules]] identifies his later work with the Hall of Stories and his ability to train unarmed combat. Choose whether to update the article and `POV`, defer the update with the appropriate game-update status, or intentionally preserve the 1748 snapshot. Copy-ready update: `Amil trained under [[Pava]] and [[Avaras]] at their home on the edge of the [[Garamjala Desert]]. On January 30, 1749, at Pava’s request, he joined [[Vindristjarna]] as [[Kenzo]]’s apprentice. Aboard the ship, he helps tend the Hall of Stories and can train others in unarmed combat.` If preserving the earlier portrait with later information layered beneath it, put only the dated departure sentence in a `%%^Date:1749-01-30%%` block ending with `%%^End%%`, and date-bound or rephrase the earlier residence sentence. The later Hall of Stories role has no established starting day. These visibility changes require human approval.
-- [ ] **Warning — metadata.names_unresolved_status:** Review `AH-mil` in the name block. [[Languages]] gives Dunmari a Hindi or other Indo-Iranian (Persian) analogue. The preferred Hindi-informed reading uses a long open initial a, short i as in “bit,” plain m and l, and initial emphasis; a Persian-oriented reading could instead emphasize the last syllable. The source does not establish this name’s exact vowel length or stress. Accept the proposal by setting `pronunciation: AH-mil` in frontmatter and changing the entry to `status: documented`, or supply the intended pronunciation.
 
 ### DM evidence
 - [[_DM_/Dunmar Epilogues]]

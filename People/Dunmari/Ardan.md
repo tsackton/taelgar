@@ -11,6 +11,7 @@ born: 1695
 title: Chief Archivist
 gender: male
 name: Ardan
+pronunciation: "ar-DAHN"
 affiliations:
   - {type: leader, place: Archives, start: 1737}
 whereabouts: Tokra
@@ -20,6 +21,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Chief Archivist Ardan
+*(ar-DAHN)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1695, lives in Tokra)
 
@@ -31,7 +33,7 @@ As of mid-July 1748, he has allowed [[Govir]] to take over some of the administr
 %%SECRET[v2:9bb5b4ea7265e666fe346d2d020ab7a0]%%
 
 %%^Metadata:names:v1%%
-- {name: Ardan, language: Dunmari, pronunciation: ar-DAHN, status: proposed, notes: "Proposal using the Persian option of the Dunmari analogue in Languages: two syllables with plain r and d, broad final ah, and final stress. The name has no recorded pronunciation; the Hindi option could instead favor AR-dun, so vowel length and stress need confirmation."}
+- {name: Ardan, language: Dunmari, pronunciation: ar-DAHN, status: "documented", notes: "two syllables with plain r and d, broad final ah, and final stress"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,7 +54,6 @@ Temporal coverage: a 1740s portrait of Ardan as the middle-aged Chief Archivist 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed `ar-DAHN` in `Metadata:names:v1`. [[Languages]] gives Dunmari a Hindi or other Indo-Iranian (Persian) analogue. The preferred Persian-informed reading uses two syllables, plain r and d, broad final ah, and final stress; a Hindi-informed `AR-dun` is also plausible. Neither stress nor vowel length is documented for this name. If accepted, set `pronunciation: ar-DAHN` in frontmatter and change the entry to `status: documented`; otherwise record the accepted reading.
 - [ ] **Warning — temporal.date_scope:** The `Date:1748` block exposes the new administrative arrangement from the start of the year, although [[Session 41 (DuFr)]] places Ardan's agreement on July 9, 1748. Replace only its opening marker with `%%^Date:1748-07-09%%`, retaining the paragraph and closing marker. This visibility change requires human approval.
 
 ### DM evidence

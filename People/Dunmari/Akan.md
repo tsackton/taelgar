@@ -9,6 +9,7 @@ campaignInfo:
 born: 1693
 gender: male
 name: Akan
+pronunciation: "ah-KAHN "
 whereabouts:
   - {type: home, location: Karawa Desert}
   - {start: 1748-03-21, end: 1748-03-23, location: Gomat Oasis, type: away}
@@ -23,6 +24,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Akan
+*(ah-KAHN)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1693, lives in Karawa Desert)
 
@@ -46,7 +48,7 @@ A Dunmari sheep herder from the area outside [[Karawa]]. Pastoralist and nomad, 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Akan", language: "Dunmari", pronunciation: "uh-KUN", notes: "Proposed from the Hindi branch of the Dunmari Indo-Iranian guidance in Languages: both written a vowels read as short uh, with plain k and n and tentative second-syllable stress; a Persian-influenced ah-KAHN is an alternative, not an established pronunciation.", status: "proposed"}
+- {name: "Akan", language: "Dunmari", pronunciation: "ah-KAHN ", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -67,7 +69,6 @@ Temporal coverage: a 1740s portrait of a nomadic herder, with a separately date-
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `uh-KUN` in the persistent name block. The Hindi branch of the Dunmari guidance in [[Languages]] supports short, reduced “uh” vowels with plain `k` and `n`; second-syllable stress is tentative. The documented Persian alternative would instead suggest `ah-KAHN`. Neither is an established in-world pronunciation. Accept one in frontmatter and mark the entry `documented`, or supply the intended reading.
 - [ ] **Warning — correctness.cross_note_conflict:** The target’s chronology, Gomat whereabouts end, and campaign meeting metadata agree with [[Session 2 (DuFr)]]: attack on March 22 and meeting on March 23, 1748. [[Dunmar Frontier - Session 02]] instead dates the attack and lizard fight to March 23 and the meeting to March 24. Confirm which chronology governs; neither source record has been declared incorrect or edited. If adopting the latter chronology, use `campaignInfo: [{campaign: dufr, type: met, date: 1748-03-24}]`, change the Gomat entry’s `end` to `1748-03-24`, and change the first two chronology dates to `1748-03-23` and `1748-03-24`. Then regenerate the header as “March 24th, 1748.” If retaining the existing dates, preserve them and regenerate the header with the correct ordinal “March 23rd, 1748.”
 
 ### DM evidence

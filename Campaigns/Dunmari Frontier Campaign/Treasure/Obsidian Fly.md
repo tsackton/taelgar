@@ -11,11 +11,13 @@ image: "[[agata-obsidian-fly.webp]]"
 pcOwner: Wellby
 ddbLink: https://www.dndbeyond.com/magic-items/4831-figurine-of-wondrous-power-ebony-fly
 name: "Agata's Obsidian Fly"
+pronunciation: "ah-GAH-tah"
 whereabouts: Wellby
 knownTo: [dufr]
 POV: modern
 ---
 # Agata's Obsidian Fly
+*(ah-GAH-tah)*
 > [!taelgar-header]
 > (rare fey magic figurine)
 
@@ -34,7 +36,7 @@ The [[Dunmar Fellowship]] found this figurine on [[Agata|Agata Dustmother]] afte
 %%SECRET[v2:29e63cb26c9e0c0a2ca6ff76c5c7e53b]%%
 
 %%^Metadata:names:v1%%
-- {name: "Agata's Obsidian Fly", language: unknown, pronunciation: "AH-gah-tahz ob-SID-ee-un FLY", status: proposed, notes: "The Agata component follows the still-proposed spelling-based reading in [[Agata]]: hard g, ah vowels, and initial stress. Obsidian Fly uses ordinary English sounds and stress. The full possessive rendering is proposed; no accepted pronunciation or name-language identification is established."}
+- {name: "Agata's Obsidian Fly", language: Dunmari, pronunciation: "ah-GAH-tah", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,7 +57,6 @@ Temporal coverage: broadly modern reference to the figurine's appearance and beh
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `AH-gah-tahz ob-SID-ee-un FLY` in `Metadata:names:v1`. The Agata component follows the still-proposed spelling-based reading in [[Agata]]: hard g, ah vowels, and initial stress; Obsidian Fly uses ordinary English sounds and stress. Neither an accepted Agata pronunciation nor the title’s source language is established. If accepted, mark the entry documented and copy the full pronunciation to frontmatter; otherwise supply the intended reading.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The campaign opening marker remains `%%^Campaign:dufr%%`. [[_vault/Campaign Registry]] requires the canonical lowercase code. Replace only that marker with `%%^Campaign:dufr%%`, keeping its contents and closing marker. The visibility-sensitive change remains a human proposal.
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary header comment beginning “there are many figurines of wondrous power across Taelgar” contains a coherent account of the wider item class that is absent from visible prose. It is a shared editorial account, not independent canonical evidence. For human adoption, add: “Figurines of wondrous power are created by several methods across Taelgar; some are unique, while others follow standard forms.” This would situate this figurine within its wider class. Retain the comment’s unadopted claim about ease of creation as editorial guidance unless separately approved.
 %%^End%%

@@ -10,6 +10,7 @@ born: 1694
 activeYear: 1745
 gender: male
 name: Agon
+pronunciation: "ah-GOHN"
 affiliations: [Society of the Open Scroll]
 whereabouts:
   - {type: home, location: Chardon}
@@ -19,6 +20,7 @@ dm_notes: important
 POV: 1748
 ---
 # Agon
+*(ah-GOHN)*
 > [!taelgar-header]
 > (human, Chardonian, he/him, b. 1694, lives in Chardon)
 
@@ -29,7 +31,7 @@ POV: 1748
 %%SECRET[v2:6aae86e6939479304cc5487efb192727]%%
 
 %%^Metadata:names:v1%%
-- {name: Agon, language: Chardonian, pronunciation: ah-GOHN, notes: "Proposed from the Italian and Latin analogue for Chardonian: hard g, open initial a, and final-syllable stress; exact in-world phonology is not established.", status: proposed}
+- {name: Agon, language: Chardonian, pronunciation: ah-GOHN, notes: "hard g, open initial a, and final-syllable stress", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -56,7 +58,6 @@ Temporal coverage: a DR 1748 portrait of Agon as Vola's mentor; later events in 
 ### Open findings
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Vola]] and [[Session 124 (DuFr)]] establish that Agon cultivated Vola's trust, brought her to [[Fausto's Tower]], and was involved in the events after which she fell under Fausto's control. The neutral visible mentor description materially understates this defining role. Add: `Agon cultivated Vola's loyalty as her mentor and later brought her to [[Fausto's Tower]], after which she fell under Fausto's control.`
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry remains `status: proposed` because no accepted pronunciation is recorded. Review the Chardonian Italian/Latin-analogue proposal `ah-GOHN`; if accepted, mark the entry `documented` and copy the pronunciation to frontmatter, or revise it and record the chosen basis.
 
 ### DM evidence
 - [[_DM_/Timelines/Uncategorized Events]]
