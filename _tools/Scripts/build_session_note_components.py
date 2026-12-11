@@ -10,6 +10,7 @@ import re
 import tempfile
 from dataclasses import dataclass
 from datetime import datetime
+from functools import cache
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 
@@ -90,6 +91,7 @@ class VaultNoteIndex:
         self.by_basename: Dict[str, List[Dict[str, Any]]] = {}
         self.by_alias: Dict[str, List[Dict[str, Any]]] = {}
         self._autolink_candidates: Optional[List[Tuple[str, Dict[str, Any]]]] = None
+        self._autolink_pattern = cache(compile_autolink_pattern)
         self._load()
 
     def _load(self) -> None:
@@ -131,7 +133,7 @@ class VaultNoteIndex:
         for candidate, note in self.autolink_candidates():
             if is_single_word_candidate(candidate) and normalize_name(candidate) not in allowed_single_word_keys:
                 continue
-            pattern = compile_autolink_pattern(candidate)
+            pattern = self._autolink_pattern(candidate)
 
             def replace_match(match: re.Match[str], note: Dict[str, Any] = note) -> str:
                 token = f"\uE000{len(placeholders)}\uE000"
