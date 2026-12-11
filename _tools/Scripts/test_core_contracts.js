@@ -1,6 +1,7 @@
 // Exercise the maintained Core modules against vault-owned cases, without a live vault.
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
 const path = require("node:path");
 const {pathToFileURL} = require("node:url");
 
@@ -8,6 +9,18 @@ const checkout = process.env.TAELGARVERSE_CORE;
 const core = file => import(pathToFileURL(path.resolve(checkout, file)).href);
 
 if (checkout) {
+    test("Core and vault use the same map cases and agree on authored locations", async () => {
+        const {readMapRecord, selectWorldLocation} = await core("src/map-locator-record.mjs");
+        const file = "tests/fixtures/map-locator-records.json";
+        const cases = require("./" + file);
+        assert.deepEqual(JSON.parse(fs.readFileSync(path.join(checkout, file), "utf8")), cases);
+        for (const sample of cases) {
+            const record = readMapRecord(sample.source);
+            assert.equal(record?.version, sample.version, sample.name);
+            assert.deepEqual(selectWorldLocation(record)?.locator, sample.worldLocator, sample.name);
+        }
+    });
+
     test("Core applies the DR calendar and the same before-state cutoffs as lint", async () => {
         const {filterComments} = await core("src/comments.mjs");
         for (const {value, cutoff} of require("./tests/fixtures/date-blocks.json")) {
