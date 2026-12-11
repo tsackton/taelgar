@@ -30,8 +30,8 @@ On October 5, 1748 DR, [[Riswynn]] returned the Chalice of the Runepriest to Tha
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Nardith, language: dwarven, pronunciation: NAR-dith, meaning: new Ardith, derivedFrom: Ardith, status: documented}
-- {name: Nardikhun, role: demonym, language: dwarven, pronunciation: NAR-dih-khoon, status: documented}
+- {name: Nardith, language: Dwarvish, pronunciation: NAR-dith, meaning: new Ardith, derivedFrom: Ardith, status: documented}
+- {name: Nardikhun, role: demonym, language: Dwarvish, pronunciation: NAR-dih-khoon, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

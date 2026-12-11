@@ -19,7 +19,7 @@ The Traveler Thuhr is one of the seven traditional [[Dwarves|dwarven]] *thuhr*: 
 
 
 %%^Metadata:names:v1%%
-- {name: "Traveler Thuhr", language: "Dwarven", pronunciation: "TRAV-uh-ler THUR", notes: "The English role word is paired with thuhr; the language of the complete displayed title is not established. Thuhr is pronounced THUR, one syllable, like “third” without the final d; see [[Dwarves#Thuhr]].", status: "documented"}
+- {name: "Traveler Thuhr", language: "Dwarvish", pronunciation: "TRAV-uh-ler THUR", notes: "The English role word is paired with thuhr; the language of the complete displayed title is not established. Thuhr is pronounced THUR, one syllable, like “third” without the final d; see [[Dwarves#Thuhr]].", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

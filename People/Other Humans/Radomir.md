@@ -31,7 +31,7 @@ His ultimate fate is unknown. One tale of his adventures is recorded below.
 >Safri, a [[Deno'qai]] druid and sage living in the northern [[Sentinel Range|Sentinels]], spoke of Radomir to [[Delwath]], who recorded this tale. She said that 10 or 15 years ago, in the DR 1730s, she met a strange man. He was maybe 25 at the time, from somewhere faraway to the east, fleeing demons, he said. He spoke halting Common, with a strange accent, and said his home was called Ursk. He had fled, running a long way across empty plains and over the mountains, trying to outrun the voices in his dreams. He had found a [[Jade Piece of Rai's Hand|strange piece of jade]], he said, a mysterious and clearly magical object, in the ice. Soon after he found it, he began having terrible dreams. He believed the jade spoke to him, taunted him, and he wanted to destroy it. He asked about ways to destroy powerful artifacts. The full tale is his to tell, Safri said, and she did not know his ultimate fate. 
 
 %%^Metadata:names:v1%%
-- {name: Radomir, role: primary, language: Urksan, pronunciation: ra-duh-MEER, status: documented}
+- {name: Radomir, role: primary, language: "Urskan", pronunciation: ra-duh-MEER, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

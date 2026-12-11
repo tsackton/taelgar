@@ -23,8 +23,8 @@ The patron of those who wander, whether seeking new tunnels and ore deep undergr
 *See also: [[Traveler Thuhr]].*
 
 %%^Metadata:names:v1%%
-- {name: Maganna, language: Dwarven, pronunciation: MAH-gahn-nah, status: documented}
-- {name: The Traveler, role: epithet, language: Dwarven}
+- {name: Maganna, language: Dwarvish, pronunciation: MAH-gahn-nah, status: documented}
+- {name: The Traveler, role: epithet, language: Dwarvish}
 %%^End%%
 
 %%^povNotes:v1%%

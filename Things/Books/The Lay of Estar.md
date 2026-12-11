@@ -22,7 +22,7 @@ POV: modern
 *The Lay of Estar* is an ancient elven poem about Estar, a friend of wanderers and one of the first elves to discover, explore, and name the elemental planes. Its description of the [[Elemental Plane of Air]] presents the plane as a realm of endless skies, drifting clouds, howling winds, and floating earth motes.
 
 %%^Metadata:names:v1%%
-- {name: The Lay of Estar, language: Common and Elvish, pronunciation: ES-tahr, status: documented}
+- {name: The Lay of Estar, language: "Elvish", pronunciation: ES-tahr, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

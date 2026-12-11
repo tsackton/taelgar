@@ -22,7 +22,7 @@ The sister of [[Radomir]].
 %%SECRET[v2:9d6e654a90f7801b39d540bd2a95acea]%%
 
 %%^Metadata:names:v1%%
-- {name: "Yelena",language: "Urksan",notes: "The Urskan context and Russian-form ordinary given name support this language attribution; the familiar name does not require a pronunciation guide."}
+- {name: "Yelena", language: "Urskan", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

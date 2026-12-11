@@ -55,7 +55,7 @@ heading: false
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Am'khazar", language: Dwarven, pronunciation: ahm-KAH-zahr, meaning: rich-iron-mountains, status: documented}
+- {name: "Am'khazar", language: Dwarvish, pronunciation: ahm-KAH-zahr, meaning: rich-iron-mountains, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

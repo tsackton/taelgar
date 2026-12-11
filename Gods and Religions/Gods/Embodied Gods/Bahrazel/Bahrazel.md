@@ -46,7 +46,7 @@ The Bahrâzel sustain dwarven institutions and traditions, but these do not enco
 %%
 
 %%^Metadata:names:v1%%
-- {name: Bahrâzel, language: Dwarven, pronunciation: BAH-rah-zel, status: documented}
+- {name: Bahrâzel, language: Dwarvish, pronunciation: BAH-rah-zel, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

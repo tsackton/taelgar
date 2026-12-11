@@ -23,8 +23,8 @@ The patron of storytellers and those who keep the histories of clans and kingdom
 *See also: [[Priest Thuhr]].*
 
 %%^Metadata:names:v1%%
-- {name: Fanrukel, language: Dwarven, pronunciation: FAN-roo-kel, status: documented}
-- {name: The Priest, role: alias, language: Dwarven}
+- {name: Fanrukel, language: Dwarvish, pronunciation: FAN-roo-kel, status: documented}
+- {name: The Priest, role: alias, language: Dwarvish}
 %%^End%%
 
 %%^povNotes:v1%%

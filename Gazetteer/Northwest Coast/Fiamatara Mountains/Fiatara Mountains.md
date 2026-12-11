@@ -49,7 +49,7 @@ Campaign Notes (GL)
 - {name: Fiatara Mountains, language: Chardonian, pronunciation: fya-TAH-rah, derivedFrom: Fiam Tara, notes: Softened from the ancient Drankorian form by Chardonian mapmakers, status: documented}
 - {name: Fiam Tara, role: historical, language: Drankorian, meaning: Fire Crest, status: documented}
 - {name: Firepeaks, role: alias, language: unknown, notes: Used by common folk of Voltara, status: documented}
-- {name: Khûldram, role: historical, language: Dwarven, pronunciation: KOOL-drahm, meaning: Crown of Hidden Fire, notes: Abandoned Dwarven name; pronunciation recorded in the article's Names section, status: documented}
+- {name: Khûldram, role: historical, language: Dwarvish, pronunciation: KOOL-drahm, meaning: Crown of Hidden Fire, notes: Abandoned Dwarven name; pronunciation recorded in the article's Names section, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

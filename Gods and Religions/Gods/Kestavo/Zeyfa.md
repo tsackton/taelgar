@@ -30,7 +30,7 @@ my feeling - not canon - is that the existence of a real non-divine entity as th
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Zeyfa, language: Old Zimokovan, pronunciation: ZAY-fah, status: documented}
+- {name: Zeyfa, language: "Old Zimkovan", pronunciation: ZAY-fah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

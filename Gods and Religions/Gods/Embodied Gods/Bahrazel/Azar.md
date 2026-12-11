@@ -23,7 +23,7 @@ The patron of those who fight to defend dwarves and all those who need protectio
 *See also: [[Warrior Thuhr]].*
 
 %%^Metadata:names:v1%%
-- {name: Azar, language: Dwarven, pronunciation: AH-zahr, status: documented}
+- {name: Azar, language: Dwarvish, pronunciation: AH-zahr, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

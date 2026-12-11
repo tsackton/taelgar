@@ -48,8 +48,8 @@ See also: [[Dwarven Outpost (Raven's Hold)]] for additional context. This was pa
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Ardith, language: dwarven, pronunciation: AHR-dith, status: documented}
-- {name: Ardikhun, role: demonym, language: dwarven, pronunciation: AHR-dih-khoon, status: documented}
+- {name: Ardith, language: Dwarvish, pronunciation: AHR-dith, status: documented}
+- {name: Ardikhun, role: demonym, language: Dwarvish, pronunciation: AHR-dih-khoon, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

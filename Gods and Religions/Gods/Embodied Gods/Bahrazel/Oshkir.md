@@ -23,7 +23,7 @@ The patron of living things, growth, healing, and teaching, worshipped as the fi
 *See also: [[Farmer Thuhr]].*
 
 %%^Metadata:names:v1%%
-- {name: Oshkir, language: Dwarven, pronunciation: OSH-keer, status: documented}
+- {name: Oshkir, language: Dwarvish, pronunciation: OSH-keer, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

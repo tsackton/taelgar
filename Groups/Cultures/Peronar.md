@@ -20,7 +20,7 @@ One non-canonical possibility is that the Peronar began as elves who settled on 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Peronar, language: Elven, pronunciation: PER-oh-nahr, notes: "The note records an original intended sense of roughly half-elven, not literal human-elf offspring. Pronunciation is proposed using the Tolkien Elvish analogue in Languages as a cultural guide: three syllables, e as in pet, pure o, a as in father, lightly sounded r, and initial stress before a light penultimate syllable. The name's actual language and accepted pronunciation are not established.", status: documented}
+- {name: Peronar, language: "Elvish", pronunciation: PER-oh-nahr, notes: "The note records an original intended sense of roughly half-elven, not literal human-elf offspring.", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

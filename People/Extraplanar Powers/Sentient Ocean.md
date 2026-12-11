@@ -31,7 +31,7 @@ Those who have traveled among the [[Merfolk]] often report distinctive rumors an
 - {name: "Yi'weti", role: alias, language: Aquan, pronunciation: yee-WEH-tee, meaning: "from the living ocean", notes: "Language and meaning recorded in [[Wazir's Gloss on the Ciphered Scroll]].", status: documented}
 - {name: Ur Biyiak, role: alias, language: Lizardling, pronunciation: oor bee-YAHK, notes: "Recorded by [[Yaz]] as a name used by lizardfolk sages.", status: documented}
 - {name: Wanui Teora, role: alias, language: unknown, pronunciation: wah-NOO-ee teh-OH-rah, notes: "Recorded by [[Yaz]] as a name used by great beasts of the deep.", status: documented}
-- {name: "Ma'haya Kabir", role: alias, language: Mawarian, pronunciation: mah-HAH-yah kah-BEER, notes: "Recorded by [[Yaz]] in association with [[Guzo the Mariner]].", status: documented}
+- {name: "Ma'haya Kabir", role: alias, language: "Mawaran", pronunciation: mah-HAH-yah kah-BEER, notes: "Recorded by [[Yaz]] in association with [[Guzo the Mariner]].", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
