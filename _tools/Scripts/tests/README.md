@@ -12,8 +12,19 @@ The linter suites share [lint_fixture_vault.py](../lint_fixture_vault.py), which
 test-owned governance declarations and generates their catalog in each temporary
 vault. These declarations are not synchronized with the working `_vault` notes.
 The six-note trial JSON is also an independent fixture, not a live note lookup.
-Name Explorer tests live with the Taelgarverse plugin in the taelgarverse-core
-repository.
+The Python finalizer and both Dataview dashboards use the same
+[Lint report cases](fixtures/lint-reports.json). To check those cases against
+Name Explorer as well, point `TAELGARVERSE_CORE` at a Core checkout with its
+Node dependencies installed. The isolated runner inherits this setting. To
+run just the shared dashboard and editor checks, use
+
+```sh
+TAELGARVERSE_CORE=/path/to/taelgarverse-core node --test _tools/Scripts/test_review_evidence.js
+```
+
+The dashboards display all open rules. Name Explorer can resolve a narrower
+set of name and pronunciation rules and declines ambiguous edits. The fixtures
+record those differences. All edits in this test operate on strings in memory.
 
 Run all vault regression tests without copying any working notes, templates,
 registries, generated indexes, or skill prose:

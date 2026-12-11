@@ -1,14 +1,61 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const {pathToFileURL} = require("node:url");
 const test = require("node:test");
 
 const helper = fs.readFileSync(path.join(__dirname, "view", "review-evidence.js"), "utf8");
 const helpers = {};
 const pages = {"Game Session": "Campaigns/Session.md", "Private file": "_DM_/Local.md"};
-new Function("dv", "input", helper)({app: {metadataCache: {getFirstLinkpathDest(name) {
+const lintReport = new Function("dv", "input", fs.readFileSync(path.join(__dirname, "view", "lint-report.js"), "utf8"));
+const reports = {};
+lintReport({}, reports);
+test.before(() => new Function("dv", "input", helper)({view: async (name, input) => {
+    assert.equal(name, "_tools/Scripts/view/lint-report");
+    lintReport({}, input);
+}, app: {metadataCache: {getFirstLinkpathDest(name) {
     return pages[name] && {path: pages[name], basename: name};
-}}}}, helpers);
+}}}}, helpers));
+
+const cases = JSON.parse(fs.readFileSync(path.join(__dirname, "tests/fixtures/lint-reports.json"), "utf8"));
+for (const sample of cases) {
+    test("shared Lint report — " + sample.name, () => {
+        const parsed = reports.parse(sample.source);
+        assert.deepEqual(parsed.findings.map(f => f.rule), sample.rules);
+        if (!sample.rules.length) assert.ok(parsed.problem);
+        const evidence = helpers.readEvidence(sample.source);
+        assert.equal(evidence.laterChange, sample.rules.includes("coverage.later_material_change"));
+        assert.equal(evidence.laterChangeLinks, sample.laterLinks ?? "");
+        assert.doesNotMatch(JSON.stringify(evidence), /HIDDEN|Private file/);
+    });
+}
+
+// A vault checkout remains independently testable. With Core available, exercise
+// its actual selective editor on the same strings, including its refusal cases.
+if (process.env.TAELGARVERSE_CORE) {
+    test("Name Explorer reads and selectively resolves the shared Lint cases", async () => {
+        const file = path.resolve(process.env.TAELGARVERSE_CORE, "obsidian/taelgarverse/names/lint.mjs");
+        const {readNameLint, resolveNameLint} = await import(pathToFileURL(file).href);
+        for (const sample of cases) {
+            const result = readNameLint(sample.source);
+            assert.equal(result.hasReport, !sample.missing, sample.name);
+            assert.equal(Boolean(result.problem), !!sample.coreProblem, sample.name + " " + result.problem);
+            if (sample.coreProblem) {
+                assert.throws(() => resolveNameLint(sample.source, ["stale"]), sample.name);
+                continue;
+            }
+            const names = sample.nameRules ?? [];
+            assert.deepEqual(result.findings.map(f => f.rule), names, sample.name);
+            assert.equal(result.otherOpenCount, sample.rules.length - names.length, sample.name);
+            if (!names.length) continue;
+            const edited = resolveNameLint(sample.source, result.findings.map(f => f.id));
+            const remaining = sample.rules.filter(rule => !names.includes(rule));
+            assert.deepEqual(reports.parse(edited).findings.map(f => f.rule), remaining, sample.name);
+            assert.equal(edited.includes("status/check/lint"), remaining.length > 0, sample.name);
+            assert.equal(edited.includes("Preserve this sentence."), sample.source.includes("Preserve this sentence."));
+        }
+    });
+}
 
 test("reads shared instructions and separates temporal coverage", () => {
     const source = [

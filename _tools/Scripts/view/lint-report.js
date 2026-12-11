@@ -30,13 +30,19 @@ const category = rule => {
     if (/^coverage\.(established_fact_missing|later_material_change)/.test(rule)) return "coverage";
     return "other";
 };
-const parse = text => {
-    // A proposed passage can contain a complete Date block, a heading, or a task.
-    // Use the original lines for display and only unfenced lines for structure.
-    const lines = text.split(/\r?\n/);
+// Preserve line numbers for callers that apply their own visibility rules.
+function prepare(markdown) {
+    const lines = String(markdown ?? "").replace(/^\uFEFF/, "").split(/\r?\n/);
+    let start = 0;
+    if (/^---[ \t]*$/.test(lines[0])) {
+        start = lines.findIndex((line, i) => i > 0 && /^(?:---|\.\.\.)[ \t]*$/.test(line)) + 1;
+        if (!start) start = lines.length;
+    }
+    const blank = text => text.replace(/[^\n]/g, " ");
     let fence = "";
-    const structure = lines.map(line => {
-        const marker = line.match(/^\s*(`{3,}|~{3,})(.*)$/);
+    const masked = lines.map((line, i) => {
+        if (i < start) return "";
+        const marker = line.match(/^(?: {0,3}>[ \t]?)* {0,3}(`{3,}|~{3,})(.*)$/);
         if (fence) {
             if (marker && marker[1].startsWith(fence) && !marker[2].trim()) fence = "";
             return "";
@@ -45,29 +51,61 @@ const parse = text => {
             fence = marker[1];
             return "";
         }
-        return line.trimEnd();
-    });
-    const starts = structure.flatMap((line, i) => line === "%%^Lint%%" ? [i] : []);
-    if (starts.length !== 1) return {findings: [], problem: starts.length ? "Multiple Lint blocks" : "Missing or incomplete Lint block"};
-    const end = structure.indexOf("%%^End%%", starts[0] + 1);
-    if (end < 0) return {findings: [], problem: "Missing or incomplete Lint block"};
-    const headings = structure.flatMap((line, i) => i > starts[0] && i < end && line === "### Open findings" ? [i] : []);
-    if (headings.length !== 1) return {findings: [], problem: "Missing or repeated Open findings heading"};
-    const next = structure.findIndex((line, i) => i > headings[0] && /^#{1,3}\s/.test(line));
-    const limit = next >= 0 ? Math.min(next, end) : end;
-    const tasks = [];
-    for (let i = headings[0] + 1; i < limit; i++) {
-        if (/^- \[[ xX]\] /.test(structure[i])) tasks.push(i);
+        return line.replace(/(?<!`)(`+)(?!`).*?(?<!`)\1(?!`)/g, blank);
+    }).join("\n").replace(/<!--[\s\S]*?(?:-->|$)/g, blank).split("\n");
+    const markers = new Map();
+    let comment = false;
+    for (const [i, line] of masked.entries()) {
+        for (const token of line.matchAll(/%%\^([^%\n]+)%%|%%/g)) {
+            if (!token[1]) comment = !comment;
+            else if (!comment && token.index <= 3 && lines[i].trim() === token[0]) {
+                markers.set(i, token[1].trim().toLowerCase());
+            }
+        }
     }
-    const findings = tasks.flatMap((i, n) => {
-        if (!structure[i].startsWith("- [ ] ")) return [];
-        const body = lines.slice(i, tasks[n + 1] ?? limit).join("\n").slice(6).trim();
-        const match = body.match(/^\*\*(Error|Warning|Suggestion)\s*[—–-]\s*([^:*]+):\*\*\s*([\s\S]*)/i);
-        if (!match) return {severity: "unknown", rule: "Unparsed finding", category: "other", text: body};
-        const rule = match[2].trim();
-        return {severity: match[1].toLowerCase(), rule, category: category(rule), text: match[3].trim()};
-    });
-    const problem = !findings.length ? "No open tasks found" : findings.some(f => f.severity === "unknown") ? "Unrecognized finding format" : "";
-    return {findings, problem};
-};
-Object.assign(input, {has, collectPages, parse});
+    return {lines, masked, markers};
+}
+
+function readReport({lines, masked, markers}) {
+    const fail = problem => ({findings: [], problem});
+    const starts = [...markers].filter(([, name]) => name === "lint");
+    if (starts.length !== 1) return fail(starts.length ? "Multiple Lint blocks" : "Missing or incomplete Lint block");
+    const start = starts[0][0];
+    const headings = [], tasks = [];
+    let depth = 0, end = -1;
+    for (let i = 0; i < lines.length; i++) {
+        if (i === start && depth) return fail("Lint block overlaps another block");
+        if (markers.has(i)) {
+            depth += markers.get(i) === "end" ? -1 : 1;
+            if (depth < 0) return fail("Unmatched End marker");
+            if (i > start && !depth) { end = i; break; }
+        } else if (i > start && depth === 1) {
+            if (/^\s*#{1,6}(?:\s|$)/.test(masked[i])) headings.push(i);
+            if (/^\s*(?:[-+*]|\d+[.)])\s+\[[^\]]?\]/.test(masked[i])) tasks.push(i);
+        }
+    }
+    if (end < 0) return fail("Missing or incomplete Lint block");
+    if (lines.slice(end + 1).some(line => line.trim())) return fail("Content follows the Lint block");
+    const open = headings.filter(i => masked[i].trim() === "### Open findings");
+    if (open.length !== 1) return fail("Missing or repeated Open findings heading");
+    const limit = headings.find(i => i > open[0]) ?? end;
+    const findings = [];
+    let problem = "", indent;
+    for (const [n, i] of tasks.entries()) {
+        if (i <= open[0] || i >= limit) { problem = "Task outside Open findings"; continue; }
+        if (/^\s*- \[[xX]\]/.test(masked[i])) continue;
+        const match = lines[i].match(/^( {0,3})- \[ \][ \t]+\*\*(Error|Warning|Suggestion) [—–-] ([a-z][a-z0-9_]*(?:\.[a-z0-9_]+)+):\*\*[ \t]+(\S.*)$/);
+        if (!match) { problem = "Unrecognized finding format"; continue; }
+        indent ??= match[1];
+        if (indent !== match[1]) { problem = "Nested lint tasks"; continue; }
+        const rule = match[3];
+        // A proposed passage may itself contain complete headings, blocks or tasks.
+        const tail = lines.slice(i + 1, Math.min(tasks[n + 1] ?? limit, limit));
+        findings.push({severity: match[2].toLowerCase(), rule, category: category(rule),
+            text: [match[4], ...tail].join("\n").trim(), line: i});
+    }
+    return {findings, start, problem: problem || (findings.length ? "" : "No open tasks found")};
+}
+
+const parse = text => readReport(prepare(text));
+Object.assign(input, {has, collectPages, parse, prepare, readReport});

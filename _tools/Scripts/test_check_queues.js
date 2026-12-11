@@ -30,7 +30,8 @@ test("human name checks, provisional filenames and assigned errors stay distinct
         metadataCache: {getFileCache: file => ({frontmatter: samples[files.indexOf(file)][1]}),
             getFirstLinkpathDest: target => files.find(f => f.basename === target)}
     }, view: async (name, input) => {
-        if (name.endsWith("/review-evidence")) sharedEvidence(dv, input);
+        if (name.endsWith("/review-evidence")) return sharedEvidence(dv, input);
+        if (name.endsWith("/lint-report")) return lintReport(dv, input);
         else result = input;
     }};
     await checkView(dv, {queue: "names"});

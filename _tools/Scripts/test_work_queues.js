@@ -52,7 +52,8 @@ async function run(queue) {
             },
         },
         view: async (name, config) => {
-            if (name.endsWith("/review-evidence")) new Function("dv","input",helper)(dv, config);
+            if (name.endsWith("/review-evidence")) return new Function("dv","input",helper)(dv, config);
+            if (name.endsWith("/lint-report")) return new Function("dv","input",view("lint-report"))(dv, config);
             else if (name.endsWith("/campaign-registry")) return campaigns(dv, config);
             else if (name.endsWith("/review-queue")) result = config;
             else assert.fail(name);
