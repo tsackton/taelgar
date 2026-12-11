@@ -100,7 +100,7 @@ def _frontmatter_line_spans(data: bytes) -> List[Tuple[int, int, bytes]]:
     raise SecretFilterError("frontmatter opens with '---' but has no closing delimiter")
 
 
-def _collect_raw_block_spans(data: bytes, allow_unclosed: bool = False) -> List[SecretSpan]:
+def _collect_raw_block_spans(data: bytes) -> List[SecretSpan]:
     spans: List[SecretSpan] = []
     if RAW_BLOCK_START not in data:
         return spans
@@ -117,17 +117,6 @@ def _collect_raw_block_spans(data: bytes, allow_unclosed: bool = False) -> List[
 
         close_start = data.find(b"%%", start + len(RAW_BLOCK_START))
         if close_start < 0 or data.startswith(RAW_BLOCK_START, close_start):
-            if allow_unclosed:
-                spans.append(
-                    SecretSpan(
-                        start=start,
-                        end=len(data),
-                        kind="block",
-                        line=_line_number(data, start),
-                        raw=data[start:],
-                    )
-                )
-                return spans
             raise SecretFilterError(
                 "unclosed raw secret block at line {}".format(_line_number(data, start))
             )
@@ -180,8 +169,8 @@ def _collect_yaml_secret_spans(data: bytes) -> List[SecretSpan]:
     return spans
 
 
-def collect_raw_secret_spans(data: bytes, allow_unclosed: bool = False) -> List[SecretSpan]:
-    spans = _collect_raw_block_spans(data, allow_unclosed=allow_unclosed)
+def collect_raw_secret_spans(data: bytes) -> List[SecretSpan]:
+    spans = _collect_raw_block_spans(data)
     spans += _collect_yaml_secret_spans(data)
     spans.sort(key=lambda item: (item.start, item.end))
     for previous, current in zip(spans, spans[1:]):
@@ -330,15 +319,6 @@ def write_sidecar(
 
 def clean_bytes(data: bytes, git_path: str, store_root: Optional[Path]) -> bytes:
     spans = collect_raw_secret_spans(data)
-    return _clean_with_spans(data, git_path, store_root, spans)
-
-
-def _clean_with_spans(
-    data: bytes,
-    git_path: str,
-    store_root: Optional[Path],
-    spans: Sequence[SecretSpan],
-) -> bytes:
     replacements: List[Tuple[int, int, bytes]] = []
     entries: Dict[str, Dict[str, str]] = {}
     for span in spans:
@@ -351,11 +331,6 @@ def _clean_with_spans(
     if store_root is not None:
         write_sidecar(store_root, git_path, entries)
     return _apply_replacements(data, replacements)
-
-
-def clean_history_bytes(data: bytes) -> bytes:
-    spans = collect_raw_secret_spans(data, allow_unclosed=True)
-    return _clean_with_spans(data, "history.md", None, spans)
 
 
 def _v2_restore_replacements(
@@ -730,7 +705,6 @@ def build_parser() -> argparse.ArgumentParser:
         if command in {"smudge", "process"}:
             subparser.add_argument("--legacy-store", type=Path, default=Path(".secrets"))
 
-    subparsers.add_parser("history-clean")
     subparsers.add_parser("check-index")
     subparsers.add_parser("check-push")
     tree_parser = subparsers.add_parser("check-tree")
@@ -760,10 +734,6 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 args.store,
                 args.legacy_store,
             )
-            sys.stdout.buffer.write(output)
-            return 0
-        if args.command == "history-clean":
-            output = clean_history_bytes(sys.stdin.buffer.read())
             sys.stdout.buffer.write(output)
             return 0
         if args.command == "check-index":

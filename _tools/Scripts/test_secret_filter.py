@@ -137,19 +137,9 @@ class SecretFilterTest(unittest.TestCase):
         )
         self.assertEqual(secret_filter.clean_bytes(data, "Example.md", None), data)
 
-    def test_history_clean_is_deterministic_and_has_no_sidecar(self) -> None:
-        data = b"Public %%SECRETdetail%% text\n"
-        cleaned = secret_filter.clean_history_bytes(data)
-        self.assertEqual(cleaned, secret_filter.clean_history_bytes(data))
-        self.assertNotIn(b"detail", cleaned)
-        self.assertEqual(secret_filter.scan_raw_secrets(cleaned), [])
-
-    def test_history_clean_honors_legacy_secret_through_end_of_file(self) -> None:
-        data = b"Public\n%%SECRET legacy detail through EOF"
-        cleaned = secret_filter.clean_history_bytes(data)
-        self.assertNotIn(b"legacy detail", cleaned)
-        self.assertRegex(cleaned, rb"%%SECRET\[v2:[0-9a-f]{32}\]%%$")
-        with self.assertRaises(secret_filter.SecretFilterError):
+    def test_clean_rejects_unclosed_spoiler_at_end_of_file(self) -> None:
+        data = b"Public\n%%SECRET unclosed detail"
+        with self.assertRaisesRegex(secret_filter.SecretFilterError, "unclosed raw secret block at line 2"):
             secret_filter.clean_bytes(data, "Current.md", None)
 
     def test_invalid_sidecar_integrity_fails(self) -> None:
