@@ -58,6 +58,7 @@ module TaelgarNoteLint
     atlas && atlas.captures.all? { |axis| axis.to_i.between?(1, 36) }
   end
 
+  METADATA_VERSIONS = { "names" => %w[1], "map" => %w[1 2], "article" => %w[1] }.freeze
   METADATA_BLOCK_PATTERN = /%%\^Metadata:(names|map)(?::v(\d+))?%%(.*?)%%\^End%%/m
   POV_NOTES_BLOCK_PATTERN = /%%\^povNotes(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%/m
   LEGACY_ARTICLE_BLOCK_PATTERN = /%%\^Metadata:article(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%/m
@@ -125,6 +126,16 @@ module TaelgarNoteLint
         line
       end
     end.join
+  end
+
+  def mask_block_examples(text)
+    mask_markdown_code(text).gsub(/<!--.*?(?:-->|\z)/m) { |span| span.gsub(/[^\r\n]/, " ") }
+  end
+
+  def known_metadata_marker?(value)
+    kind, version = value.split(":v", 2)
+    versions = METADATA_VERSIONS[kind]
+    versions && (version.nil? || versions.include?(version))
   end
 
   # This is deliberately only the deterministic half of lint eligibility. It
@@ -247,7 +258,7 @@ module TaelgarNoteLint
     def metadata_text
       # Preserve offsets for diagnostics. Only the body can contain authored blocks.
       @metadata_text ||= @text[0, @text.length - @body.length].gsub(/[^\r\n]/, " ") +
-        TaelgarNoteLint.text_without_lint_payload(TaelgarNoteLint.mask_markdown_code(@body))
+        TaelgarNoteLint.text_without_lint_payload(TaelgarNoteLint.mask_block_examples(@body))
     end
 
     def metadata_blocks
@@ -1265,7 +1276,7 @@ module TaelgarNoteLint
     end
 
     def validate_content_blocks(note, findings)
-      masked = TaelgarNoteLint.mask_markdown_code(note.text)
+      masked = TaelgarNoteLint.mask_block_examples(note.text)
       validate_lint_report_state(note, findings, masked)
       text = TaelgarNoteLint.text_without_lint_payload(masked)
       if text.include?("%%SECRET")
@@ -1340,8 +1351,7 @@ module TaelgarNoteLint
         elsif kind == "Lint" && !value.empty?
           add(findings, "syntax.invalid_lint_marker", "error", "required",
               "The Lint marker does not take a value.", line: line)
-        elsif kind == "Metadata" && !value.match?(/\A(?:names|map)(?::v1)?\z/) &&
-              !value.match?(/\Aarticle(?::v1)?\z/)
+        elsif kind == "Metadata" && !TaelgarNoteLint.known_metadata_marker?(value)
           add(findings, "syntax.unknown_metadata_block", "error", "required",
               "Unknown Metadata block type: #{value}.", line: line)
         elsif kind == "povNotes" && !value.empty? && !value.match?(/\Av\d+\z/)
@@ -1402,7 +1412,7 @@ module TaelgarNoteLint
               "Only one Metadata:#{kind} block is allowed.", line: entries[1][1])
         end
         payload, line, version, _start_offset, _end_offset = entries.first
-        supported_versions = kind == "map" ? %w[1 2] : %w[1]
+        supported_versions = METADATA_VERSIONS.fetch(kind)
         unless supported_versions.include?(version)
           rule = version.nil? ? "metadata.legacy_#{kind}_marker" : "metadata.invalid_#{kind}_version"
           severity = version.nil? ? "suggestion" : "error"
@@ -1643,6 +1653,7 @@ module TaelgarNoteLint
     end
 
     def read_map_yaml_v2(payload)
+      map_yaml_error("map metadata block is too large") if payload.length > 262_144
       documents = Psych.parse_stream(payload).children
       map_yaml_error("use one YAML document") if documents.length > 1
       document = documents.first

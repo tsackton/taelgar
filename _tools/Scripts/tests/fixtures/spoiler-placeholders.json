@@ -1,0 +1,26 @@
+[
+  {
+    "name": "plain",
+    "source": "---\nmetadata:\n  field: caf\u00e9 ##secret detail\n---\nAfter %%SECRETtest%%\nOutside: literal ##secret\n",
+    "clean": "---\nmetadata:\n  ###secret[v2:6ca0670284fb5af311efa0ae48e1d78f]\n---\nAfter %%SECRET[v2:0cd8e6ea504e81a1c80fbca41f718195]%%\nOutside: literal ##secret\n",
+    "count": 2
+  },
+  {
+    "name": "byte order mark",
+    "source": "\ufeff---\nmetadata:\n  field: caf\u00e9 ##secret detail\n---\nAfter %%SECRETtest%%\nOutside: literal ##secret\n",
+    "clean": "\ufeff---\nmetadata:\n  ###secret[v2:6ca0670284fb5af311efa0ae48e1d78f]\n---\nAfter %%SECRET[v2:0cd8e6ea504e81a1c80fbca41f718195]%%\nOutside: literal ##secret\n",
+    "count": 2
+  },
+  {
+    "name": "whitespace and CRLF",
+    "source": "--- \t\r\nmetadata:\r\n  field: caf\u00e9 ##secret detail\r\n...  \r\nAfter %%SECRETtest%%\r\nOutside: literal ##secret\r\n",
+    "clean": "--- \t\r\nmetadata:\r\n  ###secret[v2:6ca0670284fb5af311efa0ae48e1d78f]\r\n...  \r\nAfter %%SECRET[v2:0cd8e6ea504e81a1c80fbca41f718195]%%\r\nOutside: literal ##secret\r\n",
+    "count": 2
+  },
+  {
+    "name": "body example",
+    "source": "Title\n---\nfield: example ##secret\n---\n",
+    "clean": "Title\n---\nfield: example ##secret\n---\n",
+    "count": 0
+  }
+]

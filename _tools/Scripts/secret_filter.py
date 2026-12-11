@@ -85,14 +85,14 @@ def _frontmatter_line_spans(data: bytes) -> List[Tuple[int, int, bytes]]:
     if not lines:
         return []
     first_content, _ = _line_content_and_ending(lines[0])
-    if first_content != b"---":
+    if not re.fullmatch(rb"(?:\xef\xbb\xbf)?---[ \t]*", first_content):
         return []
 
     result: List[Tuple[int, int, bytes]] = []
     offset = len(lines[0])
     for line in lines[1:]:
         content, _ = _line_content_and_ending(line)
-        if content in {b"---", b"..."}:
+        if content.rstrip(b" \t") in {b"---", b"..."}:
             return result
         result.append((offset, offset + len(content), content))
         offset += len(line)
@@ -148,8 +148,6 @@ def _collect_yaml_secret_spans(data: bytes) -> List[SecretSpan]:
     if b"##secret" not in data:
         return spans
     for start, end, content in _frontmatter_line_spans(data):
-        if V2_YAML_PLACEHOLDER_RE.search(content) or LEGACY_YAML_PLACEHOLDER_RE.search(content):
-            continue
         if YAML_SECRET_MARKER_RE.search(content) is None:
             continue
         spans.append(
@@ -353,7 +351,14 @@ def _v2_restore_replacements(
             entry = entries.get(token)
             if entry is None:
                 continue
-            replacements.append((match.start(), match.end(), _decode_entry(entry)))
+            raw = _decode_entry(entry)
+            start = match.start()
+            if pattern is V2_YAML_PLACEHOLDER_RE:
+                # Both the placeholder and its stored full line carry indentation.
+                indent = raw[:len(raw) - len(raw.lstrip(b" \t"))]
+                if data.endswith(indent, 0, start):
+                    start -= len(indent)
+            replacements.append((start, match.end(), raw))
     return replacements
 
 

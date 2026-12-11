@@ -1152,7 +1152,9 @@ class ValidateTaelgarNoteTest < Minitest::Test
       text = fixture.fetch("source")
       text = "---\ntags: [place]\ntypeOf: region\n---\n#{text}" unless text.start_with?("---")
       report = validator.validate_text("Gazetteer/Test.md", text)
-      ids = rule_ids(report).select { |id| id.match?(/\Ametadata\.(?:map_|invalid_map_|duplicate_map_)/) }
+      ids = rule_ids(report).select do |id|
+        id == "syntax.unknown_metadata_block" || id.match?(/\Ametadata\.(?:map_|invalid_map_|duplicate_map_)/)
+      end
       assert_equal fixture["lint"] == "valid", ids.empty?, "#{fixture['name']}: #{ids.join(', ')}"
     end
   end

@@ -11,6 +11,11 @@ function helper(name) {
     return new (Function("return (" + source + ")")())();
 }
 const changes = helper("AIReviewChanges");
+test("AI Review matches Git spoiler placeholders after normalizing line endings", () => {
+    for (const example of require("./tests/fixtures/spoiler-placeholders.json")) {
+        assert.equal(changes.safeSource(example.source), example.clean.replace(/\r\n?/g, "\n"), example.name);
+    }
+});
 const tag = "status/check/ai";
 // The runtime injects Obsidian's YAML parser. Fixtures use just scalar, flow,
 // and block-list tags so the isolated vault test needs only Node and Git.

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import importlib.util
 import io
+import json
 import os
 from pathlib import Path
 import re
@@ -24,6 +25,18 @@ SPEC.loader.exec_module(secret_filter)
 
 
 class SecretFilterTest(unittest.TestCase):
+    def test_shared_review_placeholders(self) -> None:
+        cases = SCRIPT_PATH.parent / "tests/fixtures/spoiler-placeholders.json"
+        store = self.make_directory()
+        for case in json.loads(cases.read_text(encoding="utf-8")):
+            with self.subTest(case=case["name"]):
+                source = case["source"].encode()
+                clean = secret_filter.clean_bytes(source, "Example.md", store)
+                self.assertEqual(clean, case["clean"].encode())
+                self.assertEqual(len(secret_filter.scan_raw_secrets(source)), case["count"])
+                self.assertEqual(secret_filter.scan_raw_secrets(clean), [])
+                self.assertEqual(secret_filter.smudge_bytes(clean, "Example.md", store, None), source)
+
     def make_directory(self, prefix: str = "secret-filter-test.") -> Path:
         path = Path(tempfile.mkdtemp(prefix=prefix))
         self.addCleanup(lambda: shutil.rmtree(path, ignore_errors=True))
