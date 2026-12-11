@@ -31,6 +31,14 @@ class SecretFilterTest(unittest.TestCase):
         for case in json.loads(cases.read_text(encoding="utf-8")):
             with self.subTest(case=case["name"]):
                 source = case["source"].encode()
+                if case.get("reject"):
+                    previous = self.make_directory()
+                    with self.assertRaises(secret_filter.SecretFilterError) as error:
+                        secret_filter.clean_bytes(source, "Example.md", previous)
+                    self.assertNotIn("HIDDEN", str(error.exception))
+                    self.assertEqual(list(previous.iterdir()), [])
+                    self.assertEqual(secret_filter.scan_raw_secrets(source)[0].kind, "malformed")
+                    continue
                 clean = secret_filter.clean_bytes(source, "Example.md", store)
                 self.assertEqual(clean, case["clean"].encode())
                 self.assertEqual(len(secret_filter.scan_raw_secrets(source)), case["count"])

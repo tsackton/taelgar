@@ -43,6 +43,7 @@ LEGACY_BLOCK_PLACEHOLDER_RE = re.compile(rb"%%SECRET\[(?P<number>[0-9]+)\]%%")
 V2_YAML_PLACEHOLDER_RE = re.compile(rb"###secret\[(?P<token>v2:[0-9a-f]{32})\]")
 LEGACY_YAML_PLACEHOLDER_RE = re.compile(rb"###secret\[(?P<number>[0-9]+)\]")
 YAML_SECRET_MARKER_RE = re.compile(rb"(?:^|[ \t])##secret(?:[ \t]|$)")
+YAML_SEQUENCE_RE = re.compile(rb"-(?:[ \t]|$)")
 ZERO_OID_RE = re.compile(r"^0+$")
 GIT_EXECUTABLE = shutil.which("git") or "git"
 
@@ -115,7 +116,7 @@ def _collect_raw_block_spans(data: bytes, allow_unclosed: bool = False) -> List[
             continue
 
         close_start = data.find(b"%%", start + len(RAW_BLOCK_START))
-        if close_start < 0:
+        if close_start < 0 or data.startswith(RAW_BLOCK_START, close_start):
             if allow_unclosed:
                 spans.append(
                     SecretSpan(
@@ -147,9 +148,26 @@ def _collect_yaml_secret_spans(data: bytes) -> List[SecretSpan]:
     spans: List[SecretSpan] = []
     if b"##secret" not in data:
         return spans
-    for start, end, content in _frontmatter_line_spans(data):
-        if YAML_SECRET_MARKER_RE.search(content) is None:
+    lines = _frontmatter_line_spans(data)
+    for index, (start, end, content) in enumerate(lines):
+        marker = YAML_SECRET_MARKER_RE.search(content)
+        if marker is None:
             continue
+        # Git replaces a whole line. Stripping a parent key alone would leave
+        # its value in the blob, including YAML's unindented list form.
+        item = content.lstrip(b" \t")
+        indent = len(content) - len(item)
+        block_scalar = re.search(rb"(?:^|[ \t])[|>][0-9+-]*[ \t]*$", content[:marker.start()])
+        for next_index in range(index + 1, len(lines)):
+            following = lines[next_index][2]
+            value = following.lstrip(b" \t")
+            if not value or (not block_scalar and value.startswith(b"#")):
+                continue
+            next_indent = len(following) - len(value)
+            if next_indent > indent or (next_indent == indent and YAML_SEQUENCE_RE.match(value)
+                                        and not YAML_SEQUENCE_RE.match(item)):
+                raise SecretFilterError(f"secret frontmatter must be on one line at line {index + 2}")
+            break
         spans.append(
             SecretSpan(
                 start=start,

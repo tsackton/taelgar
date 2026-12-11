@@ -33,15 +33,33 @@ class AIReviewChanges {
     // like, without displaying private text or invoking the sidecar-writing clean filter.
     safeSource(source) {
         const token = raw => "v2:" + window.require("crypto").createHash("sha256").update(raw).digest("hex").slice(0, 32);
-        let text = source.replace(/%%SECRET(?!\[(?:v2:[a-f0-9]{32}|\d+)\]%%)[\s\S]*?(?:%%|$)/g,
-            raw => "%%SECRET[" + token(raw) + "]%%");
-        if (text.includes("##secret")) {
-            text = text.replace(/^\uFEFF?---[ \t]*\r?\n[\s\S]*?^(?:(?:---|\.\.\.)[ \t]*\r?$|(?![\s\S]))/m,
-                (yaml, offset) => offset === 0 ? yaml.replace(/^[^\r\n]*/gm, line =>
-                    /(?:^|[ \t])##secret(?:[ \t]|$)/.test(line)
-                        ? line.match(/^[ \t]*/)[0] + "###secret[" + token(line) + "]" : line) : yaml);
+        const text = source.replace(/%%SECRET(?!\[(?:v2:[a-f0-9]{32}|\d+)\]%%)[\s\S]*?(?:%%|$)/g,
+            (raw, offset) => {
+                if (!raw.endsWith("%%") || source.startsWith("%%SECRET", offset + raw.length - 2))
+                    throw new Error("Unclosed SECRET block.");
+                return "%%SECRET[" + token(raw) + "]%%";
+            }).replace(/\r\n?/g, "\n");
+        if (!text.includes("##secret")) return text;
+        const {yaml} = this.frontmatter(text);
+        if (!yaml) return text;
+        const lines = yaml.split("\n");
+        const sequence = /^[ \t]*-(?:[ \t]|$)/;
+        const indent = line => line.match(/^[ \t]*/)[0].length;
+        for (const [i, line] of lines.entries()) {
+            const marker = /(?:^|[ \t])##secret(?:[ \t]|$)/.exec(line);
+            if (!marker) continue;
+            const scalar = /(?:^|[ \t])[|>][0-9+-]*[ \t]*$/.test(line.slice(0, marker.index));
+            for (let j = i + 1; j < lines.length; j++) {
+                const next = lines[j];
+                if (!next.trim() || (!scalar && /^[ \t]*#/.test(next))) continue;
+                if (indent(next) > indent(line) ||
+                    (indent(next) === indent(line) && sequence.test(next) && !sequence.test(line)))
+                    throw new Error("Secret frontmatter must be on one line.");
+                break;
+            }
+            lines[i] = line.slice(0, indent(line)) + "###secret[" + token(line) + "]";
         }
-        return text.replace(/\r\n?/g, "\n");
+        return text.replace(yaml, () => lines.join("\n"));
     }
 
     // Split the actual source, independent of the reviewer's active campaign/date.

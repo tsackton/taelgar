@@ -1,0 +1,22 @@
+// Exercise the maintained Core modules against vault-owned cases, without a live vault.
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const path = require("node:path");
+const {pathToFileURL} = require("node:url");
+
+const checkout = process.env.TAELGARVERSE_CORE;
+const core = file => import(pathToFileURL(path.resolve(checkout, file)).href);
+
+if (checkout) {
+    test("publication rejects the same unsupported spoiler forms as Git and AI Review", async () => {
+        const {stripWebsiteSecrets} = await core("src/website-secrets.mjs");
+        for (const sample of require("./tests/fixtures/spoiler-placeholders.json")) {
+            const strip = () => stripWebsiteSecrets(sample.source, "Example.md");
+            if (sample.reject) assert.throws(strip, error => !error.message.includes("HIDDEN"), sample.name);
+            else {
+                const expected = sample.clean.replace(/%%SECRET\[v2:[a-f0-9]{32}\]%%|^[ \t]*###secret\[v2:[a-f0-9]{32}\]/gm, "");
+                assert.equal(strip(), expected, sample.name);
+            }
+        }
+    });
+}

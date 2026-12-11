@@ -13,6 +13,10 @@ function helper(name) {
 const changes = helper("AIReviewChanges");
 test("AI Review matches Git spoiler placeholders after normalizing line endings", () => {
     for (const example of require("./tests/fixtures/spoiler-placeholders.json")) {
+        if (example.reject) {
+            assert.throws(() => changes.safeSource(example.source), error => !error.message.includes("HIDDEN"), example.name);
+            continue;
+        }
         assert.equal(changes.safeSource(example.source), example.clean.replace(/\r\n?/g, "\n"), example.name);
     }
 });

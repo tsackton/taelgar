@@ -22,5 +22,57 @@
     "source": "Title\n---\nfield: example ##secret\n---\n",
     "clean": "Title\n---\nfield: example ##secret\n---\n",
     "count": 0
+  },
+  {
+    "name": "sequence siblings",
+    "source": "---\nitems:\n  - HIDDEN ##secret\n  - visible\n---\n",
+    "clean": "---\nitems:\n  ###secret[v2:b80cd17bd04524c4e5f0eaa6a9c762bd]\n  - visible\n---\n",
+    "count": 1
+  },
+  {
+    "name": "adjacent keys",
+    "source": "---\nitem: HIDDEN ##secret\n# public comment\nnext: visible\n---\n",
+    "clean": "---\n###secret[v2:b080d0109c9430177550a72275f553d8]\n# public comment\nnext: visible\n---\n",
+    "count": 1
+  },
+  {
+    "name": "literal scalar",
+    "source": "---\nvalue: | ##secret\n  HIDDEN\n---\n",
+    "reject": true
+  },
+  {
+    "name": "folded scalar starting with a hash",
+    "source": "---\nvalue: >- ##secret\n  # HIDDEN\n---\n",
+    "reject": true
+  },
+  {
+    "name": "nested mapping",
+    "source": "---\nvalue: ##secret\n\n  # comment\n  key: HIDDEN\n---\n",
+    "reject": true
+  },
+  {
+    "name": "indentless sequence",
+    "source": "\ufeff--- \r\nvalue: ##secret\r\n# comment\r\n- HIDDEN\r\n...\r\n",
+    "reject": true
+  },
+  {
+    "name": "continued sequence item",
+    "source": "---\nitems:\n  - name: one ##secret\n    note: HIDDEN\n---\n",
+    "reject": true
+  },
+  {
+    "name": "unclosed header",
+    "source": "---\nvalue: HIDDEN ##secret\n",
+    "reject": true
+  },
+  {
+    "name": "unclosed block",
+    "source": "Before %%SECRET HIDDEN",
+    "reject": true
+  },
+  {
+    "name": "another opener instead of closing",
+    "source": "%%SECRET one %%SECRET HIDDEN%%",
+    "reject": true
   }
 ]
