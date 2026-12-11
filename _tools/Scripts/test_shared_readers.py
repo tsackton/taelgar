@@ -1,7 +1,10 @@
 """Contracts shared by vault commands and session skills."""
 from io import StringIO
+import json
+from pathlib import Path
 
 import pytest
+import yaml
 
 import campaign_registry
 import session_bundles
@@ -45,3 +48,21 @@ def test_old_imports_use_the_current_implementations():
     assert campaign_registry.load_campaigns is campaigns.load_campaigns
     assert session_bundles.resolve_bundle is sessions.resolve_bundle
     assert session_bundles.session_identity is sessions.session_identity
+
+
+REGISTRIES = json.loads((Path(__file__).parent / "tests/fixtures/campaign-registry.json").read_text(encoding="utf-8"))
+
+
+@pytest.mark.parametrize("case", REGISTRIES, ids=lambda case: case["name"])
+def test_campaign_registry_contract(tmp_path, case):
+    registry = tmp_path / "_tools/Config/campaign-registry.json"
+    registry.parent.mkdir(parents=True)
+    registry.write_text(case["raw"], encoding="utf-8")
+    for name in ("One", "Two"):
+        fields = {"name": name, **case.get(name.lower(), {})}
+        (tmp_path / f"{name}.md").write_text("---\n" + yaml.safe_dump(fields) + "---\n", encoding="utf-8")
+    if case["valid"]:
+        assert list(campaigns.load_campaigns(tmp_path)) == ["one", "two"]
+    else:
+        with pytest.raises(ValueError):
+            campaigns.read_campaign_indexes(tmp_path)

@@ -9,6 +9,16 @@ const checkout = process.env.TAELGARVERSE_CORE;
 const core = file => import(pathToFileURL(path.resolve(checkout, file)).href);
 
 if (checkout) {
+    test("the Core campaign reader agrees with the vault on registry and directory validity", async () => {
+        const {parseCampaignIndex, campaignRegistry} = await core("src/campaign-registry.mjs");
+        for (const sample of require("./tests/fixtures/campaign-registry.json")) {
+            const notes = new Map([["One.md", {name: "One", ...sample.one}], ["Two.md", {name: "Two", ...sample.two}]]);
+            const read = () => campaignRegistry(parseCampaignIndex(sample.raw), path => notes.get(path));
+            if (sample.valid) assert.deepEqual(Object.keys(read().campaigns), ["one", "two"], sample.name);
+            else assert.throws(read, Error, sample.name);
+        }
+    });
+
     test("Core and vault use the same map cases and agree on authored locations", async () => {
         const {readMapRecord, selectWorldLocation} = await core("src/map-locator-record.mjs");
         const file = "tests/fixtures/map-locator-records.json";

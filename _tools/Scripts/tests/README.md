@@ -26,6 +26,18 @@ The dashboards display all open rules. Name Explorer can resolve a narrower
 set of name and pronunciation rules and declines ambiguous edits. The fixtures
 record those differences. All edits in this test operate on strings in memory.
 
+With `TAELGARVERSE_CORE` set, [the Core checks](../test_core_contracts.js)
+also exercise [Date blocks](fixtures/date-blocks.json),
+[campaign registrations](fixtures/campaign-registry.json),
+[spoiler filtering](fixtures/spoiler-placeholders.json) and
+[map records](fixtures/map-locator-records.json). Core keeps a frozen copy
+of the map cases for its independent suite. Update both copies together.
+Run the targeted checks with a Node version supported by Core.
+
+```sh
+TAELGARVERSE_CORE=/path/to/taelgarverse-core node --test _tools/Scripts/test_core_contracts.js
+```
+
 Run all vault regression tests without copying any working notes, templates,
 registries, generated indexes, or skill prose:
 

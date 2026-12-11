@@ -28,8 +28,36 @@ def _read_index_note(path: Path, loader) -> dict[str, Any]:
     return fields
 
 
+def _vault_path(value: Any) -> bool:
+    """Check the authored spelling before pathlib can normalize away invalid segments."""
+    return (isinstance(value, str) and not re.search(r"[\\\x00-\x1f]|^[A-Za-z]:", value)
+            and all(part not in ("", ".", "..") and part == part.strip() for part in value.split("/")))
+
+
+def _check_directories(vault: Path, campaigns: dict[str, dict[str, Any]]) -> None:
+    bundles = {}
+    for campaign_id, fields in campaigns.items():
+        for key in ("campaignDirectory", "sessionBundleDirectory"):
+            directory = fields.get(key)
+            if directory is None or directory == "":
+                continue
+            if not _vault_path(directory):
+                raise ValueError(f"{campaign_id}: invalid {key} {directory!r}")
+            root = (vault / directory).resolve()
+            if vault not in root.parents:
+                raise ValueError(f"{campaign_id}: {key} points outside the vault")
+            if key == "sessionBundleDirectory":
+                # Article trees can nest. Each session bundle must have one owner.
+                logical = Path(directory.lower())
+                for owner, (other, resolved) in bundles.items():
+                    if (root.is_relative_to(resolved) or resolved.is_relative_to(root)
+                            or logical.is_relative_to(other) or other.is_relative_to(logical)):
+                        raise ValueError(f"Overlapping session bundle directories for {campaign_id} and {owner}")
+                bundles[campaign_id] = (logical, root)
+
+
 def read_campaign_indexes(vault_root: Path, *, loader=yaml.SafeLoader) -> dict[str, dict[str, Any]]:
-    """Check campaign IDs, index ownership and names independently of session configuration."""
+    """Validate registered identities and configured directories, which are optional."""
     vault_root = vault_root.resolve()
     registry_path = vault_root / "_tools/Config" / "campaign-registry.json"
     try:
@@ -41,40 +69,31 @@ def read_campaign_indexes(vault_root: Path, *, loader=yaml.SafeLoader) -> dict[s
 
     campaigns = {}
     owners = {}
+    resolved_owners = {}
     for campaign_id, target in entries.items():
         if not re.fullmatch(r"[a-z][a-z0-9]*", campaign_id):
             raise ValueError(f"{registry_path}: invalid campaign ID {campaign_id!r}")
-        if not isinstance(target, str) or Path(target).is_absolute() or Path(target).suffix != ".md":
+        if not _vault_path(target) or Path(target).suffix != ".md":
             raise ValueError(f"{campaign_id}: expected a vault-relative Markdown path, got {target!r}")
         path = (vault_root / target).resolve()
         if not path.is_relative_to(vault_root):
             raise ValueError(f"{campaign_id}: {target} points outside the vault")
-        if path in owners:
-            raise ValueError(f"{campaign_id}: {target} already belongs to {owners[path]}")
+        owner = owners.get(target.lower()) or resolved_owners.get(path)
+        if owner:
+            raise ValueError(f"{campaign_id}: {target} already belongs to {owner}")
         try:
             campaigns[campaign_id] = _read_index_note(path, loader)
         except (OSError, ValueError, yaml.YAMLError) as exc:
             raise ValueError(f"{campaign_id}: {target}: {exc}") from exc
-        owners[path] = campaign_id
+        owners[target.lower()] = campaign_id
+        resolved_owners[path] = campaign_id
+    _check_directories(vault_root, campaigns)
     return campaigns
 
 
 def load_campaigns(vault_root: Path) -> dict[str, dict[str, Any]]:
-    """Load registered campaigns and check any configured session bundle directories."""
-    vault_root = vault_root.resolve()
-    campaigns = read_campaign_indexes(vault_root)
-    bundle_roots = {}
-    for campaign_id, fields in campaigns.items():
-        directory = fields.get("sessionBundleDirectory")
-        if directory:
-            root = (vault_root / directory).resolve()
-            if Path(directory).is_absolute() or vault_root not in root.parents:
-                raise ValueError(f"{campaign_id}: invalid vault-relative bundle directory {directory!r}")
-            for other, owner in bundle_roots.items():
-                if root == other or root in other.parents or other in root.parents:
-                    raise ValueError(f"Overlapping session bundle directories for {campaign_id} and {owner}")
-            bundle_roots[root] = campaign_id
-    return campaigns
+    """Compatibility entry point for session tools."""
+    return read_campaign_indexes(vault_root)
 
 
 def containing_vault(path: Path) -> Path | None:

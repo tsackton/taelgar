@@ -8,6 +8,18 @@ const campaigns = view("campaign-registry");
 const dmFilter = view("review-dm-filter");
 const registryPath = "_tools/Config/campaign-registry.json";
 const first = "Campaigns/_Index/First.md", second = "Campaigns/_Index/Second.md";
+for (const sample of require("./tests/fixtures/campaign-registry.json")) {
+    test("registry contract — " + sample.name, async () => {
+        const {dv} = fixture(sample.raw), helper = {};
+        const notes = new Map([["One.md", {name: "One", ...sample.one}], ["Two.md", {name: "Two", ...sample.two}]]);
+        dv.app.vault.getAbstractFileByPath = path => notes.has(path) && {path};
+        dv.app.metadataCache.getFileCache = file => ({frontmatter: notes.get(file.path)});
+        await campaigns(dv, helper);
+        if (sample.valid) assert.deepEqual([...helper.registry.byCode.keys()], ["one", "two"]);
+        else assert.equal(helper.registry, null);
+    });
+}
+
 function fixture(raw = JSON.stringify({one: first, two: second})) {
     const fields = new Map([
         [first, {name: "First game", campaignDirectory: "Campaigns/First", campaign: "two", dm: "Tim Sackton",

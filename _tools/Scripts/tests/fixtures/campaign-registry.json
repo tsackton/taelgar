@@ -1,0 +1,216 @@
+[
+  {
+    "name": "optional directories",
+    "valid": true,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}"
+  },
+  {
+    "name": "nested articles and sibling bundles",
+    "valid": true,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "campaignDirectory": "Games",
+      "sessionBundleDirectory": "_sessions/sea"
+    },
+    "two": {
+      "campaignDirectory": "Games/Inner",
+      "sessionBundleDirectory": "_sessions/sea-two"
+    }
+  },
+  {
+    "name": "null and empty optional bundle roots",
+    "valid": true,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": null
+    },
+    "two": {
+      "sessionBundleDirectory": ""
+    }
+  },
+  {
+    "name": "empty",
+    "valid": false,
+    "raw": "{}"
+  },
+  {
+    "name": "non-object",
+    "valid": false,
+    "raw": "[]"
+  },
+  {
+    "name": "duplicate id",
+    "valid": false,
+    "raw": "{\"one\":\"Two.md\",\"one\":\"One.md\"}"
+  },
+  {
+    "name": "escaped duplicate",
+    "valid": false,
+    "raw": "{\"one\":\"Two.md\",\"\\u006fne\":\"One.md\"}"
+  },
+  {
+    "name": "invalid ID",
+    "valid": false,
+    "raw": "{\"One\":\"One.md\"}"
+  },
+  {
+    "name": "duplicate path",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"One.md\"}"
+  },
+  {
+    "name": "missing index",
+    "valid": false,
+    "raw": "{\"one\":\"Missing.md\"}"
+  },
+  {
+    "name": "non-string",
+    "valid": false,
+    "raw": "{\"one\":3}"
+  },
+  {
+    "name": "absolute",
+    "valid": false,
+    "raw": "{\"one\": \"/One.md\"}"
+  },
+  {
+    "name": "drive",
+    "valid": false,
+    "raw": "{\"one\": \"C:/One.md\"}"
+  },
+  {
+    "name": "backslash",
+    "valid": false,
+    "raw": "{\"one\": \"Games\\\\One.md\"}"
+  },
+  {
+    "name": "dot",
+    "valid": false,
+    "raw": "{\"one\": \"./One.md\"}"
+  },
+  {
+    "name": "traversal",
+    "valid": false,
+    "raw": "{\"one\": \"Games/../One.md\"}"
+  },
+  {
+    "name": "empty component",
+    "valid": false,
+    "raw": "{\"one\": \"Games//One.md\"}"
+  },
+  {
+    "name": "space",
+    "valid": false,
+    "raw": "{\"one\": \" One.md\"}"
+  },
+  {
+    "name": "extension",
+    "valid": false,
+    "raw": "{\"one\": \"One.txt\"}"
+  },
+  {
+    "name": "blank display name",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "name": "  "
+    }
+  },
+  {
+    "name": "boolean directory",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": false
+    }
+  },
+  {
+    "name": "array directory",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": []
+    }
+  },
+  {
+    "name": "root",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": "."
+    }
+  },
+  {
+    "name": "trailing slash",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": "Games/"
+    }
+  },
+  {
+    "name": "explicit parent",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": "_sessions/x/../y"
+    }
+  },
+  {
+    "name": "nested empty segment",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": "_sessions//x"
+    }
+  },
+  {
+    "name": "windows path",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": "_sessions\\x"
+    }
+  },
+  {
+    "name": "same tree",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": "_sessions/sea"
+    },
+    "two": {
+      "sessionBundleDirectory": "_sessions/sea"
+    }
+  },
+  {
+    "name": "ancestor",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": "_sessions/sea"
+    },
+    "two": {
+      "sessionBundleDirectory": "_sessions"
+    }
+  },
+  {
+    "name": "descendant",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "one": {
+      "sessionBundleDirectory": "_sessions/sea"
+    },
+    "two": {
+      "sessionBundleDirectory": "_sessions/SEA/year"
+    }
+  },
+  {
+    "name": "invalid article folder",
+    "valid": false,
+    "raw": "{\"one\":\"One.md\",\"two\":\"Two.md\"}",
+    "two": {
+      "campaignDirectory": "Games/./Inner"
+    }
+  }
+]
