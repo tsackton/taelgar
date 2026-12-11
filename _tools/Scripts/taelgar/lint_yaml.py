@@ -10,6 +10,26 @@ import yaml
 class _LintLoader(getattr(yaml, "CSafeLoader", yaml.SafeLoader)):
     """Keep invalid civil dates as text, as in the original note parser."""
 
+    @staticmethod
+    def _check_flow_scalars(nodes):
+        # The old scanner rejected unquoted colons within flow scalars. In
+        # particular, {start:1673} must not turn into a null "start:1673" key.
+        for node in nodes:
+            if isinstance(node, yaml.ScalarNode) and not node.style and ":" in node.value:
+                raise yaml.scanner.ScannerError(
+                    "while scanning a plain scalar", node.start_mark, "found unexpected ':'", node.start_mark,
+                )
+
+    def construct_mapping(self, node, deep=False):
+        if node.flow_style:
+            self._check_flow_scalars(item for pair in node.value for item in pair)
+        return super().construct_mapping(node, deep=deep)
+
+    def construct_sequence(self, node, deep=False):
+        if node.flow_style:
+            self._check_flow_scalars(node.value)
+        return super().construct_sequence(node, deep=deep)
+
 
 def yaml_error_message(error):
     """Use the same location and message order as the original libyaml diagnostics."""
