@@ -3,7 +3,9 @@
 Any working vault note, template, campaign registry, or generated index can be
 edited, rewritten, renamed, or deleted. Those changes must not change whether
 the code's regression tests pass. Tests may read implementation files and
-explicit test fixtures (including the executable Lint Review dashboard as a test subject); they must never seed a temporary vault from working data.
+explicit test fixtures. The AI Review and Lint Review dashboards are executable
+test subjects. Their tests render synthetic notes and reports. Never seed a
+temporary vault from working data.
 
 Use inline synthetic inputs or files under `tests/fixtures` or `tests/data`.
 The linter suites share `lint_fixture_vault.rb`, which copies the small

@@ -12,39 +12,17 @@ const scopes = [
 ];
 const filterValue = (name, scope) => `${name.toLowerCase()}-${scope}`;
 const valid = new Set([...dmNames.values()].flatMap(name => scopes.map(([scope]) => filterValue(name, scope))));
-const normalizePath = value => typeof value === "string" ? value.trim().replace(/\/+$/, "") : "";
-const longestFirst = (a, b) => b.path.length - a.path.length;
 const contains = (root, path) => path === root || path.startsWith(root + "/");
 
 function configure(registry) {
-    const owners = new Map();
-    const indexes = new Map();
-    const campaigns = [];
-    const dmNotes = [];
-    for (const [code, path] of Object.entries(registry)) {
-        const fm = metadata(path);
-        if (!fm) continue;
-        const owner = dmNames.get(fm.dm);
-        owners.set(code, owner);
-        indexes.set(path, owner);
-        const directory = normalizePath(fm.campaignDirectory);
-        if (directory) campaigns.push({path: directory, owner});
-        if (Array.isArray(fm.dmNotesPaths)) {
-            for (const value of fm.dmNotesPaths) {
-                const path = normalizePath(value);
-                if (path) dmNotes.push({path, owner});
-            }
-        }
-    }
-    campaigns.sort(longestFirst);
-    dmNotes.sort(longestFirst);
+    const dmNotes = registry.entries.flatMap(campaign => campaign.dmNotesPaths.map(path => ({path, campaign})))
+        .sort((a, b) => b.path.length - a.path.length);
 
     function classify(path) {
         const dm = dmNotes.find(entry => contains(entry.path, path));
-        if (dm) return {owner: dm.owner, scope: "dm"};
-        if (indexes.has(path)) return {owner: indexes.get(path), scope: "campaign"};
-        const code = metadata(path)?.campaign;
-        const owner = owners.has(code) ? owners.get(code) : campaigns.find(entry => contains(entry.path, path))?.owner;
+        if (dm) return {owner: dmNames.get(dm.campaign.dm), scope: "dm"};
+        const campaign = registry.forSource(path, metadata(path)?.campaign);
+        const owner = dmNames.get(campaign?.dm);
         const scope = /^_(?:dm_|dm_notes)\//i.test(path) ? "dm" : "campaign";
         return {owner, scope};
     }
@@ -84,8 +62,8 @@ function configure(registry) {
     };
 }
 
-return vault.adapter.read("_tools/Config/campaign-registry.json").then(raw => {
-    const registry = JSON.parse(raw);
-    if (!registry || typeof registry !== "object" || Array.isArray(registry)) throw new Error("Invalid campaign registry");
-    configure(registry);
-}).catch(() => { dv.paragraph("Campaign registry unavailable. Showing notes from all DMs."); });
+const load = "registry" in input ? Promise.resolve() : dv.view("_tools/Scripts/view/campaign-registry", input);
+return load.then(() => {
+    if (input.registry) configure(input.registry);
+    else dv.paragraph("Campaign registry unavailable. Showing notes from all DMs.");
+});

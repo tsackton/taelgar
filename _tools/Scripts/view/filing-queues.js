@@ -28,12 +28,11 @@ if (mode === "wip") {
     return displayFinishing("list", visible => [visible.map(link)], "No notes are tagged as work in progress.");
 }
 
-function displayFinishing(method, argsFor, emptyText) {
+function displayFinishing(method, argsFor, emptyText, helpers = {}) {
     if (!rows.length) {
         dv.paragraph(emptyText);
         return;
     }
-    const helpers = {};
     return dv.view("_tools/Scripts/view/review-dm-filter", helpers).then(() => {
         const filter = helpers.forRows?.(rows);
         if (!filter) return dv[method](...argsFor(rows));
@@ -94,7 +93,6 @@ function sourceArea(path) {
 const missingCampaign = "Unassigned campaign source";
 function display(registry) {
     if (registry === null) dv.paragraph("Campaign registry unavailable. Sources under Campaigns remain visible.");
-    const roots = [...(registry?.values() ?? [])].filter(c => c.root).sort((a, b) => b.root.length - a.root.length);
     const sourceCache = new Map();
     function sourceInfo(path) {
         if (sourceCache.has(path)) return sourceCache.get(path);
@@ -104,7 +102,8 @@ function display(registry) {
         let campaign;
         if (area === "Campaigns") {
             const declared = typeof data.campaign === "string" && data.campaign.trim();
-            campaign = declared ? registry?.get(declared)?.name : roots.find(c => path.startsWith(c.root + "/"))?.name;
+            // An unregistered authored ID is a filing issue even inside a registered folder.
+            campaign = (declared ? registry?.byCode.get(declared) : registry?.forSource(path))?.name;
             campaign ||= missingCampaign;
         }
         const info = {path, label: file ? noteName(file, data) : path, area, campaign};
@@ -141,7 +140,7 @@ function display(registry) {
         rows.sort((a, b) => b.backlinks - a.backlinks || collate(a.name, b.name));
         return displayFinishing("table", visible => [["Stub", "Folder", "Backlinks", "Linked campaigns (source notes)"],
             visible.map(row => [link(row), row.folder, row.backlinks, row.campaignCounts.join(", ") || "—"])],
-        "No notes are tagged as stubs.");
+        "No notes are tagged as stubs.", {registry});
     }
     return dv.view("_tools/Scripts/view/review-queue", {id: "staging", rows, detailsKey: "details",
         order: {key: "backlinks", label: "Most backlinks"},
@@ -151,13 +150,5 @@ function display(registry) {
             {key: "areas", label: "Source area"}, {key: "sourceFolders", label: "Reference folder"}, {key: "campaigns", label: "Linked campaign"},
             {key: "campaignScope", label: "Campaign coverage"}, {key: "status", label: "Status tag"}]});
 }
-return vault.adapter.read("_tools/Config/campaign-registry.json").then(raw => {
-    const registry = new Map();
-    for (const [code, path] of Object.entries(JSON.parse(raw))) {
-        const index = vault.getAbstractFileByPath(path);
-        const data = index ? fm(index) : {};
-        registry.set(code, {name: data.name || code, root: typeof data.campaignDirectory === "string"
-            ? data.campaignDirectory.trim().replace(/\/+$/, "") : ""});
-    }
-    return registry;
-}).catch(() => null).then(display);
+const helpers = {};
+return dv.view("_tools/Scripts/view/campaign-registry", helpers).then(() => display(helpers.registry ?? null));

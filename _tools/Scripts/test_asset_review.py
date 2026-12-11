@@ -71,6 +71,37 @@ class AssetReviewTests(unittest.TestCase):
         self.assertEqual({m["category"] for m in self.scan()["moves"]}, {"campaign"})
         self.assertEqual(len(self.scan()["moves"]), 4)
 
+    def test_registered_landing_page_can_differ_from_its_folder_name(self):
+        self.put("_tools/Config/campaign-registry.json", '{"sea": "Campaigns/_Index/Sea.md"}')
+        self.put("Campaigns/_Index/Sea.md",
+                 "---\nname: Sea\ncampaignDirectory: Campaigns/Sea\n"
+                 "campaignPage: Campaigns/Sea/Introduction.md\n---\n")
+        self.put("Campaigns/Sea/Introduction.md", "![[ship.png]] and ![[port.png]]")
+        self.put("Campaigns/Sea/Sea.md", "![[village.png]]")
+        self.put("assets/campaign/ship.png")
+        self.put("assets/port.png")
+        self.put("assets/village.png")
+
+        self.assertEqual(self.proposed(self.scan()), {"assets/port.png": "assets/campaign/port.png"})
+
+    def test_registry_does_not_guess_missing_pages_and_preserves_unregistered_hubs(self):
+        self.put("_tools/Config/campaign-registry.json",
+                 '{"sea": "Campaigns/_Index/Sea.md", "ice": "Campaigns/_Index/Ice.md"}')
+        self.put("Campaigns/_Index/Sea.md",
+                 "---\nname: Sea\ncampaignDirectory: Campaigns/Sea\n"
+                 "campaignPage: Campaigns/Sea/Old Page.md\n---\n")
+        self.put("Campaigns/_Index/Ice.md", "---\nname: Ice\ncampaignDirectory: Campaigns/Ice\n---\n")
+        for name in ("Campaigns/Sea/Sea.md", "Campaigns/Ice/Ice.md", "Campaigns/Sea/Renamed.md"):
+            self.put(name)
+        hubs = {"Campaigns/Campaigns.md", "Campaigns/Current Games.md", "Campaigns/Campaign Archive.md",
+                "Campaigns/Sky/Sky.md", "Campaigns/One Shots/One Shots.md", "Campaigns/One Shots/Fire/Fire.md"}
+        for name in hubs:
+            self.put(name)
+
+        landings = finder.landing_pages(self.vault)
+        self.assertTrue(hubs <= landings)
+        self.assertTrue({"Campaigns/Sea/Sea.md", "Campaigns/Sea/Renamed.md", "Campaigns/Ice/Ice.md"}.isdisjoint(landings))
+
     def test_mixed_special_uses_leave_private_folder_for_regular_root(self):
         self.put("assets/dm/mixed.png")
         self.put("_sessions/recap.md", "- Image: mixed.png")

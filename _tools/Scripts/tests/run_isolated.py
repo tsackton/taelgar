@@ -20,7 +20,9 @@ CODE_ROOTS = (
 )
 SOURCE_SUFFIXES = {".py", ".rb", ".js", ".mjs", ".swift", ".html"}
 CODE_RESOURCES = {
-    Path("_review/Lint Review.md"),  # The executable dashboard tested by test_check_queues.js.
+    # Executable dashboard blocks exercised against synthetic notes and a simulated Dataview pane.
+    Path("_review/AI Review.md"),
+    Path("_review/Lint Review.md"),
     Path(".agents/skills/extract-entity-passages/references/interactions.schema.json"),
     Path("_tools/Scripts/taelgar_environment/Prediction circulation areas.svg"),
 }

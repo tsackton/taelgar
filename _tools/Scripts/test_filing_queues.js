@@ -4,6 +4,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const source = fs.readFileSync(path.join(__dirname, "view", "filing-queues.js"), "utf8");
 const render = new Function("dv", "input", source);
+const campaigns = new Function("dv", "input", fs.readFileSync(path.join(__dirname, "view", "campaign-registry.js"), "utf8"));
 
 function fixture() {
     const a = "Worldbuilding/Staging/A.md", b = "Worldbuilding/Staging/Great Library/B.md";
@@ -35,7 +36,10 @@ function fixture() {
         vault: {getMarkdownFiles: () => [...files.values()], getAbstractFileByPath: p => files.get(p),
             adapter: {read: async () => JSON.stringify({first: "Campaigns/_Index/One.md", second: "Campaigns/_Index/Two.md"})}},
         metadataCache: {resolvedLinks: links, getFileCache: file => ({frontmatter: records.get(file.path)})}},
-        view: async (name, data) => {if (name === "_tools/Scripts/view/review-queue") result.queue = data;},
+        view: async (name, data) => {
+            if (name.endsWith("/campaign-registry")) return campaigns(dv, data);
+            if (name.endsWith("/review-queue")) result.queue = data;
+        },
         paragraph: msg => {result.message = msg;},
         fileLink: (p, embed, title) => ({path: p, label: title}), table: (_, rows) => {result.table = rows;},
         list: rows => {result.list = rows;}};

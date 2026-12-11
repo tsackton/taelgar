@@ -21,6 +21,7 @@ from urllib.parse import unquote
 
 import yaml
 
+from campaign_registry import load_campaigns
 
 SCHEMA_VERSION = 2
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif", ".bmp", ".tif", ".tiff", ".heic"}
@@ -97,22 +98,22 @@ def proposal_checksum(plan: dict) -> str:
     return hashlib.sha256(encoded(payload).encode()).hexdigest()
 
 
-from campaign_registry import load_campaigns
-
-
 def landing_pages(vault: Path) -> set[str]:
     result = {"Campaigns/Campaigns.md", "Campaigns/Current Games.md", "Campaigns/Campaign Archive.md"}
-    for path in (vault / "Campaigns").rglob("*.md"):
-        parts = path.relative_to(vault).parts
-        if path.stem == path.parent.name and (len(parts) == 3 or len(parts) == 4 and parts[1] == "One Shots"):
-            result.add(path.relative_to(vault).as_posix())
+    registered_folders = set()
     registry = vault / "_tools/Config/campaign-registry.json"
     if registry.exists():
         for entry in load_campaigns(vault).values():
-            if not entry.get("campaignDirectory"):
-                continue
-            folder = Path(entry["campaignDirectory"])
-            result.add((folder / (folder.name + ".md")).as_posix())
+            if folder := entry.get("campaignDirectory"):
+                registered_folders.add(Path(folder))
+            if page := entry.get("campaignPage"):
+                result.add(Path(page).as_posix())
+    # Unregistered campaign and one-shot folders may still have a same-name hub.
+    for pattern in ("Campaigns/*/*.md", "Campaigns/One Shots/*/*.md"):
+        for path in vault.glob(pattern):
+            relative = path.relative_to(vault)
+            if relative.parent not in registered_folders and relative.stem == relative.parent.name:
+                result.add(relative.as_posix())
     return result
 
 

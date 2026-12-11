@@ -1,6 +1,11 @@
+---
+tags: [status/check/ai]
+---
 # Javascript Notes
 
-Use the Taelgarverse note query API for campaign data, DR date normalization, and note display formatting in DataviewJS or Templater. In Taelgarverse 3.2.0, call `await globalThis.Taelgarverse.getNoteQueries()` to get the query helpers. See [[People Known To Review]] for an example.
+Use the Taelgarverse note query API for campaign names, DR date normalization, and note display formatting in DataviewJS or Templater. Call `await globalThis.Taelgarverse.getNoteQueries()` to get the query helpers. See [[Campaign Timeline]] for an example.
+
+For local dashboards that need campaign index, landing, or party pages, load `_tools/Scripts/view/campaign-registry` with `dv.view`. [[People Known To Review]] uses it to identify the campaign that owns a source note.
 
 Use [[taelgar-index]] for rosters and other generated tables.
 

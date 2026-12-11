@@ -2,33 +2,23 @@
 
 Choose a campaign and start with **Evidence, missing knownTo**. Filter to session links, other campaign pages, or interactions recorded only in `campaignInfo`. Expand a source count to open the pages that mention the person. Each row shows the authored `knownTo` value, including a missing field, a blank, or an explicit empty list.
 
-The list includes indexed `#person` notes throughout the vault. The campaign comes from each source’s authored `campaign` or its registered folder. Session notes, other campaign pages (including planning), and interaction records supply different evidence for a human decision about party knowledge. The **Marked known** group uses the authored `knownTo` field.
+The list includes indexed `#person` notes throughout the vault. A registered campaign index counts as evidence for its own campaign. Other sources use their authored `campaign` or their registered folder. Session notes, other campaign pages (including planning), and interaction records supply different evidence for a human decision about party knowledge. The **Marked known** group uses the authored `knownTo` field.
 
 Campaigns and directories come from [[_vault/Campaign Registry]] and its configuration. See [[Metadata Specification#Campaign Association and Party Knowledge|Campaign Association and Party Knowledge]] for the meaning of the field. Requires Dataview JavaScript queries; tables update when Dataview refreshes after note edits.
 
 ```dataviewjs
-const api = globalThis.Taelgarverse;
-const queries = api?.apiVersion === 1 ? await api.getNoteQueries() : null;
-if (!queries?.getCampaigns) {
-    dv.paragraph("This review requires Taelgarverse with the campaign query API.");
+const helpers = {};
+await dv.view("_tools/Scripts/view/campaign-registry", helpers);
+const registry = helpers.registry;
+if (!registry) {
+    dv.paragraph("Campaign registry unavailable.");
     return;
 }
-const registry = queries.getCampaigns();
-const campaigns = [...registry].sort((a, b) => a.name.localeCompare(b.name));
+const campaigns = [...registry.entries].sort((a, b) => a.name.localeCompare(b.name));
 if (!campaigns.length) {
     dv.paragraph("No registered campaigns are available.");
     return;
 }
-const campaignKey = value => String(value ?? "").trim().toLowerCase();
-const campaignCode = value => {
-    const key = campaignKey(value);
-    return registry.find(c => key === campaignKey(c.code) || key === campaignKey(c.name))?.code;
-};
-const normalizePath = path => (path ?? "").replaceAll("\\", "/").toLowerCase();
-const campaignFolders = registry
-    .map(c => ({code: c.code, path: normalizePath(c.campaignRoot).replace(/\/+$/, "")}))
-    .filter(c => c.path)
-    .sort((a, b) => b.path.length - a.path.length);
 const values = value => value == null ? [] : Array.isArray(value) ? value :
     typeof value.array === "function" ? value.array() : [value];
 const people = dv.pages("#person").array();
@@ -37,10 +27,7 @@ const sourceFor = path => {
     if (!sourceCache.has(path)) {
         const file = app.vault.getAbstractFileByPath(path);
         const fm = file && app.metadataCache.getFileCache(file)?.frontmatter;
-        const declared = fm?.campaign;
-        const declaredCode = typeof declared === "string" ? campaignCode(declared) : undefined;
-        const notePath = normalizePath(path);
-        const code = declaredCode ?? campaignFolders.find(c => notePath.startsWith(c.path + "/"))?.code;
+        const code = registry.forSource(path, registry.codeFor(fm?.campaign))?.code;
         const tags = values(fm?.tags).flatMap(tag => String(tag).toLowerCase().split(/[\s,#]+/));
         sourceCache.set(path, {path, code, session: tags.includes("session-note")});
     }
@@ -116,8 +103,8 @@ function peopleInCampaign(code) {
         const sources = [...new Set(values(person.file.inlinks).map(l => l.path))].sort()
             .map(sourceFor).filter(s => s.code === code);
         const sessionCount = sources.filter(s => s.session).length;
-        const known = values(fm.knownTo).some(value => typeof value === "string" && campaignCode(value) === code);
-        const interactions = values(fm.campaignInfo).filter(info => campaignCode(info?.campaign) === code);
+        const known = values(fm.knownTo).some(value => typeof value === "string" && registry.codeFor(value) === code);
+        const interactions = values(fm.campaignInfo).filter(info => registry.codeFor(info?.campaign) === code);
         const groups = [];
         if (known) groups.push("known");
         else if (sources.length || interactions.length) {

@@ -59,24 +59,15 @@ function reminderFor(tag, comments, singleCampaign) {
     });
 }
 function campaignRegistry() {
-    if (queue !== "gameupdate") return Promise.resolve(new Map());
-    const file = dv.app.vault.getAbstractFileByPath("_tools/Config/campaign-registry.json");
-    if (!file) return Promise.resolve(null);
-    return dv.app.vault.cachedRead(file).then(text => {
-        const registry = new Map();
-        for (const [code, path] of Object.entries(JSON.parse(text))) {
-            const index = dv.app.vault.getAbstractFileByPath(path);
-            const name = index && dv.app.metadataCache.getFileCache(index)?.frontmatter?.name;
-            registry.set(code, name || code);
-        }
-        return registry;
-    }).catch(() => null);
+    if (queue !== "gameupdate") return;
+    const helpers = {};
+    return dv.view("_tools/Scripts/view/campaign-registry", helpers).then(() => helpers.registry?.byCode ?? null);
 }
 function campaignName(tag, registry) {
     const code = tag.split("/").slice(2).join("/");
     if (!code) return "No campaign specified";
     if (registry === null) return code;
-    return registry.has(code) ? registry.get(code) + " (" + code + ")" : code + " (unregistered)";
+    return registry.has(code) ? registry.get(code).name + " (" + code + ")" : code + " (unregistered)";
 }
 function makeRow(file, fm, tags, registry, markdown, wasRead) {
     const path = file.path, privateNote = evidence.privatePath(path);

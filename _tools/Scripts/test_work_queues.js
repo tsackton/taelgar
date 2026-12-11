@@ -30,6 +30,8 @@ const files = new Map(notes.map(n => [n.path, n]));
 for (const [p, n] of Object.entries({"Campaigns/Dunmar.md":"Dunmari Frontier", "Campaigns/Library.md":"Great Library", "Events/Riots.md":"Riots", "Events/Uprising.md":"Uprising"})) files.set(p, {path:p,name:n,basename:n});
 files.set("_tools/Config/campaign-registry.json", {path:"_tools/Config/campaign-registry.json", body: JSON.stringify(registry)});
 
+const campaigns = new Function("dv", "input", fs.readFileSync(path.join(__dirname, "view", "campaign-registry.js"), "utf8"));
+
 async function run(queue) {
     let result;
     const dv = {
@@ -40,6 +42,7 @@ async function run(queue) {
             },
             vault: {
                 getAbstractFileByPath: p => files.get(p),
+                adapter: {read: async p => files.get(p).body},
                 getMarkdownFiles: () => [...files.values()].filter(f => f.path.endsWith(".md")),
                 cachedRead: async f => {
                     assert(!f.path.startsWith("_dm"));
@@ -50,6 +53,7 @@ async function run(queue) {
         },
         view: async (name, config) => {
             if (name.endsWith("/review-evidence")) new Function("dv","input",helper)(dv, config);
+            else if (name.endsWith("/campaign-registry")) return campaigns(dv, config);
             else if (name.endsWith("/review-queue")) result = config;
             else assert.fail(name);
         },
