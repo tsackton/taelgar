@@ -360,6 +360,18 @@ def test_invalid_utf8_in_markdown_is_reported_without_aborting_the_index(tmp_pat
     assert "file.invalid_utf8" in rule_ids(report)
     assert report["summary"]["errors"] == 1
 
+    damaged = path.read_bytes().replace(b"tags: [person]", b"tags:\n  - person")
+    path.write_bytes(damaged)
+    assert lint.CLI(["--root", str(root), "--no-links", "--fix-frontmatter", str(path)]).run() == 1
+    assert path.read_bytes() == damaged
+
+
+@pytest.mark.parametrize("zone", ["Z", "+00:00", "-04:00"])
+def test_formatter_preserves_unquoted_timestamp_zone(zone):
+    timestamp = "2026-08-20T09:00:00" + zone
+    note = lint.ParsedNote("Meta/Time.md", f"---\nlintedAt: {timestamp}\ntags: [meta]\n---\n")
+    assert f'lintedAt: "{timestamp}"' in lint.FrontmatterFormatter(note).format_text()
+
 
 def test_target_eligibility_rejects_only_objectively_blank_or_generated_bodies(tmp_path):
     root = make_vault(tmp_path)

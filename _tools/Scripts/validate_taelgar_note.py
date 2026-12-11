@@ -29,7 +29,8 @@ from lint_note_common import (
     source_lines, text_without_lint_payload, world_square, yaml_load,
 )
 from lint_note_model import FrontmatterFormatter, ParsedNote
-from taelgar.lint_yaml import parse_timestamp, version_key
+from taelgar.campaigns import read_campaign_indexes
+from taelgar.lint_yaml import LintLoader, parse_timestamp, version_key, yaml_error_message
 
 
 def unique(values):
@@ -49,31 +50,11 @@ class CampaignRegistry:
         path = root / "_tools/Config/campaign-registry.json"
         if not path.is_file():
             raise ValueError(f"Campaign registry not found: {path}")
-        try:
-            entries = json.loads(read_text(path))
-        except json.JSONDecodeError as exc:
-            raise ValueError(f"Campaign registry is invalid JSON: {exc}") from exc
-        if not isinstance(entries, dict) or not entries:
-            raise ValueError(f"{path}: expected a nonempty mapping of IDs to index notes")
         self.campaigns = []
         self._lookup = {}
-        owners = set()
-        for code, target in entries.items():
-            if (not re.fullmatch(r"[a-z][a-z0-9]*", code)
-                    or not isinstance(target, str) or not target.endswith(".md") or Path(target).is_absolute()):
-                raise ValueError(f"{path}: invalid campaign entry {code}: {target!r}")
-            note_path = root / target
-            resolved = note_path.resolve()
-            if not note_path.is_file() or root.resolve() not in resolved.parents:
-                raise ValueError(f"{code}: missing or external index note {target}")
-            if resolved in owners:
-                raise ValueError(f"{code}: duplicate index note {target}")
-            owners.add(resolved)
-            note = ParsedNote(target, read_text(note_path))
-            name = note.data.get("name")
-            if note.yaml_error or not isinstance(name, str) or not name.strip():
-                raise ValueError(f"{code}: invalid index frontmatter or missing name in {target}")
-            entry = {**note.data, "code": code}
+        for code, fields in read_campaign_indexes(root, loader=LintLoader).items():
+            name = fields["name"]
+            entry = {**fields, "code": code}
             self.campaigns.append(entry)
             for value in (code, name):
                 key = normalize(value)
@@ -766,7 +747,7 @@ class Validator:
                     data = yaml_load(payload)
             except yaml.YAMLError as exc:
                 add(findings, f"metadata.invalid_{kind}_yaml", "error", "required",
-                    f"Metadata:{kind} block is not valid YAML: {self.yaml_error_text(exc)}", line=line)
+                    f"Metadata:{kind} block is not valid YAML: {yaml_error_message(exc)}", line=line)
                 continue
             if version is None:
                 data = self.convert_legacy_metadata(kind, data)
@@ -811,12 +792,6 @@ class Validator:
     @staticmethod
     def block_entries(pattern, text):
         return [(m[2], line_number(text, m.start()), m[1], m.start(), m.end()) for m in pattern.finditer(text)]
-
-    @staticmethod
-    def yaml_error_text(error):
-        from taelgar.lint_yaml import yaml_error_message
-
-        return yaml_error_message(error)
 
     def validate_metadata_block_positions(self, searchable, entries, findings):
         if not entries:
@@ -1153,7 +1128,7 @@ class Validator:
                 details = {"candidate": f"%%^povNotes:v1%%\n{old_notes}\n%%^End%%"}
         except yaml.YAMLError as exc:
             self.add(findings, "metadata.invalid_legacy_article_yaml", "error", "required",
-                     f"The legacy Metadata:article block is not valid YAML: {self.yaml_error_text(exc)}", line=line)
+                     f"The legacy Metadata:article block is not valid YAML: {yaml_error_message(exc)}", line=line)
         if applicable:
             message = ("Replace the legacy Metadata:article block with %%^povNotes:v1%% plain text, use its "
                        "povNotes text as evidence when contextual POV review applies, and discard mode, "
@@ -1551,14 +1526,14 @@ class CLI:
                 for path in options.notes:
                     absolute = root / path
                     note = ParsedNote(path, absolute.read_bytes())
-                    if not authored_body_candidate(note):
+                    if not note.is_valid_encoding() or not authored_body_candidate(note):
                         continue
                     try:
                         formatted = FrontmatterFormatter(note).format_text()
                     except FrontmatterFormatter.UnsafeFrontmatter:
                         continue
                     if formatted != note.text:
-                        absolute.write_text(formatted, encoding="utf-8", newline="")
+                        absolute.write_bytes(formatted.encode("utf-8"))
                         fixes[relative_path(root, absolute)] = ["Normalized frontmatter order and collection formatting."]
             check_links = not options.no_links
             scan_freshness = options.since_ref is not None or options.linted_at is not None

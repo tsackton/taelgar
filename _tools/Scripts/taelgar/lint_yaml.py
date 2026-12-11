@@ -1,13 +1,13 @@
 """YAML scalars, completion timestamps and version comparisons used by the lint tools."""
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import re
 
 import yaml
 
 
-class _LintLoader(getattr(yaml, "CSafeLoader", yaml.SafeLoader)):
+class LintLoader(getattr(yaml, "CSafeLoader", yaml.SafeLoader)):
     """Keep invalid civil dates as text, as in the original note parser."""
 
     @staticmethod
@@ -40,11 +40,22 @@ def yaml_error_message(error):
     return f"(<unknown>): {error.problem}{context} at line {mark.line + 1} column {mark.column + 1}"
 
 
+# Preserve the original distinction between a UTC designator and a numeric zero offset.
+_ZULU = timezone(timedelta(0), "Z")
+
+
+def iso_timestamp(value: datetime) -> str:
+    text = value.isoformat(timespec="seconds")
+    return text.removesuffix("+00:00") + "Z" if value.tzinfo is _ZULU else text
+
+
 def _timestamp(loader, node):
     try:
         value = yaml.constructor.SafeConstructor.construct_yaml_timestamp(loader, node)
     except (ValueError, OverflowError, AttributeError):
         return node.value
+    if isinstance(value, datetime) and node.value.endswith("Z"):
+        return value.replace(tzinfo=_ZULU)
     if isinstance(value, datetime) and value.tzinfo is None:
         # An unzoned YAML timestamp represents UTC in the original parser.
         return value.replace(tzinfo=timezone.utc).astimezone()
@@ -61,12 +72,12 @@ def _number(loader, node):
     return yaml.constructor.SafeConstructor.construct_yaml_int(loader, node)
 
 
-_LintLoader.add_constructor("tag:yaml.org,2002:timestamp", _timestamp)
-_LintLoader.add_constructor("tag:yaml.org,2002:int", _number)
+LintLoader.add_constructor("tag:yaml.org,2002:timestamp", _timestamp)
+LintLoader.add_constructor("tag:yaml.org,2002:int", _number)
 
 
 def safe_load(text):
-    return yaml.load(text, Loader=_LintLoader)
+    return yaml.load(text, Loader=LintLoader)
 
 
 _TIME = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?(?:Z|[+-]\d\d(?::?\d\d)?)?", re.I | re.A)

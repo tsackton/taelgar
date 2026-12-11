@@ -11,7 +11,7 @@ import re
 import yaml
 
 import lint_note_common as common
-from taelgar.lint_yaml import yaml_error_message
+from taelgar.lint_yaml import iso_timestamp, yaml_error_message
 
 
 class ParsedNote:
@@ -123,7 +123,7 @@ def _quoted(value):
 
 def _canonical_lint_value(field, value):
     if field == "lintedAt" and isinstance(value, datetime):
-        return value.isoformat(timespec="seconds")
+        return iso_timestamp(value)
     return common.scalar_text(value)
 
 
@@ -147,7 +147,7 @@ def _flow(value):
     if value is None:
         return "null"
     if isinstance(value, datetime):
-        return "!!timestamp " + _quoted(value.isoformat(timespec="seconds"))
+        return "!!timestamp " + _quoted(iso_timestamp(value))
     if isinstance(value, date):
         return value.isoformat()
     if isinstance(value, float) and not math.isfinite(value):

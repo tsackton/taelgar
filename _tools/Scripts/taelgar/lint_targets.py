@@ -7,7 +7,7 @@ from pathlib import Path
 import tempfile
 
 from lint_note_common import authored_body_candidate as objectively_lintable_note
-from .lint_yaml import is_version, parse_timestamp
+from .lint_yaml import iso_timestamp, is_version, parse_timestamp
 
 
 class BatchError(ValueError):
@@ -46,7 +46,7 @@ def lint_target_exclusion(path):
 
 def canonical_state_value(value):
     if isinstance(value, datetime):
-        return value.isoformat(timespec="seconds")
+        return iso_timestamp(value)
     if value is None:
         return None
     return str(value).lower() if isinstance(value, bool) else str(value)
