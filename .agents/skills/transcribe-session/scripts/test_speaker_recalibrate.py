@@ -59,6 +59,7 @@ class RecalibrateTests(unittest.TestCase):
             np.savez(cache, ids=np.array(['one', 'two', 'three']), embeddings=vectors, metadata_json=np.array(json.dumps(meta)))
             ids, reused, _ = module.provenanced_cache(np, cache, review)
             self.assertTrue(np.array_equal(reused, vectors))
+            self.assertEqual(reused.dtype, vectors.dtype)
             self.assertEqual(list(ids), ['one', 'two', 'three'])
             altered = copy.deepcopy(review)
             altered['recordings'][0]['audioSha256'] = 'different-phone'
@@ -71,6 +72,23 @@ class RecalibrateTests(unittest.TestCase):
             source.write_text(json.dumps(altered))
             with self.assertRaises(module.SpeakerReviewError):
                 module.provenanced_cache(np, cache, altered)
+
+    def test_cache_reuse_rejects_invalid_vectors_before_writing_layers(self):
+        np = module.load_numpy()
+        review, attrs = self.fixture()
+        with tempfile.TemporaryDirectory() as raw:
+            root = Path(raw)
+            rp, ap, cp = (root / name for name in ('review.json', 'attrs.json', 'cache.npz'))
+            rp.write_text(json.dumps(review))
+            ap.write_text(json.dumps(attrs))
+            metadata = {'sourceType': 'speaker-review', 'sourcePath': str(rp), 'sourceSha256': module.sha256_file(rp),
+                        'complete': True, 'plannedCount': 1, 'completedCount': 1}
+            for row in ([0, 0], [np.nan, 1], [1, np.inf]):
+                with self.subTest(row=row):
+                    np.savez(cp, ids=['one'], embeddings=[row], metadata_json=json.dumps(metadata))
+                    self.assertEqual(module.main([str(rp), '--attributions', str(ap), '--embeddings', str(cp),
+                                                  '--output-dir', str(root / 'out'), '--review-id-prefix', 'test']), 2)
+                    self.assertFalse((root / 'out').exists())
 
     def audit_fixture(self):
         review, attrs = self.fixture()

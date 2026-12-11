@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any, Sequence
 
 from speaker_audit import validate_audit, validate_decisions
-from speaker_embeddings import load_embedding_metadata, validate_embedding_source
+from speaker_embeddings import read_embedding_archive, validate_embedding_source
 from speaker_review import (
     SpeakerReviewError, atomic_write_json, ensure_writable_outputs,
     load_json_object, load_numpy, normalize_identifier, resolve_input,
@@ -133,7 +133,7 @@ def recording_layer(
 
 
 def provenanced_cache(np: Any, path: Path, review: dict[str, Any]) -> tuple[Any, Any, dict[str, Any]]:
-    metadata = load_embedding_metadata(np, path)
+    ids, vectors, metadata = read_embedding_archive(np, path)
     if not metadata:
         raise SpeakerReviewError('cache reuse requires provenance metadata')
     source = resolve_input(Path(metadata.get('sourcePath', '')), 'embedding source review')
@@ -149,12 +149,8 @@ def provenanced_cache(np: Any, path: Path, review: dict[str, Any]) -> tuple[Any,
         old = source_utterances.get(u['id'])
         if old is None or any(old.get(k) != u.get(k) for k in ('recordingId', 'start', 'end', 'text')):
             raise SpeakerReviewError('embedding cache does not describe these exact utterances')
-    with np.load(path, allow_pickle=False) as cache:
-        ids, vectors = cache['ids'].copy(), cache['embeddings'].copy()
-    if vectors.ndim != 2 or len(ids) != len(vectors) or len(set(map(str, ids))) != len(ids):
-        raise SpeakerReviewError('embedding cache dimensions or ids are invalid')
-    if not set(map(str, ids)).issubset(source_utterances) or not np.isfinite(vectors).all():
-        raise SpeakerReviewError('embedding cache contains invalid vectors or unknown ids')
+    if not set(map(str, ids)).issubset(source_utterances):
+        raise SpeakerReviewError('embedding cache contains unknown utterance ids')
     if metadata.get('completedCount') != len(ids) or metadata.get('plannedCount') != len(ids):
         raise SpeakerReviewError('embedding cache counts do not match its vectors')
     return ids, vectors, metadata

@@ -183,10 +183,8 @@ def embed_review(args: argparse.Namespace) -> int:
         "maximumDurationSeconds": args.maximum_duration_seconds,
         "contextSeconds": args.context_seconds,
     }
-    output_path, cached = prepare_output(args, metadata, [item["id"] for item in plan])
-    pending = [item for item in plan if item["id"] not in cached]
+    output_path, cached, pending = prepare_output(args, metadata, plan)
     if not pending:
-        print(f"Embedding cache is complete: {output_path} ({len(cached)} vectors)")
         return 0
 
     np, torch, classifier = load_model(args)
@@ -239,11 +237,11 @@ def embed_review(args: argparse.Namespace) -> int:
                 batch_counter += 1
                 tracker.advance(len(batch))
                 tracker.print()
-                if batch_counter % args.checkpoint_batches == 0:
-                    write_cache(np, output_path, plan, cached, metadata, complete=False)
+                if batch_counter % args.checkpoint_batches == 0 and len(cached) < len(plan):
+                    write_cache(np, output_path, plan, cached, metadata)
             del samples
             pcm_path.unlink(missing_ok=True)
-    write_cache(np, output_path, plan, cached, metadata, complete=True)
+    write_cache(np, output_path, plan, cached, metadata)
     print(f"Wrote {output_path} ({len(cached)} vectors)")
     return 0
 
@@ -260,10 +258,8 @@ def embed_reference_bank(args: argparse.Namespace) -> int:
         model_source=args.model_source,
         planned_count=len(plan),
     )
-    output_path, cached = prepare_output(args, metadata, [item["id"] for item in plan])
-    pending = [item for item in plan if item["id"] not in cached]
+    output_path, cached, pending = prepare_output(args, metadata, plan)
     if not pending:
-        print(f"Embedding cache is complete: {output_path} ({len(cached)} vectors)")
         return 0
 
     np, torch, classifier = load_model(args)
@@ -300,9 +296,9 @@ def embed_reference_bank(args: argparse.Namespace) -> int:
             batch_counter += 1
             tracker.advance(len(batch))
             tracker.print()
-            if batch_counter % args.checkpoint_batches == 0:
-                write_cache(np, output_path, plan, cached, metadata, complete=False)
-    write_cache(np, output_path, plan, cached, metadata, complete=True)
+            if batch_counter % args.checkpoint_batches == 0 and len(cached) < len(plan):
+                write_cache(np, output_path, plan, cached, metadata)
+    write_cache(np, output_path, plan, cached, metadata)
     print(f"Wrote {output_path} ({len(cached)} vectors)")
     return 0
 
@@ -381,8 +377,8 @@ def base_metadata(
 def prepare_output(
     args: argparse.Namespace,
     metadata: dict[str, Any],
-    planned_ids: list[str],
-) -> tuple[Path, dict[str, Any]]:
+    plan: list[dict[str, Any]],
+) -> tuple[Path, dict[str, Any], list[dict[str, Any]]]:
     output_path = resolve_transcription_output(
         args.output,
         error_type=SpeakerReviewError,
@@ -391,9 +387,12 @@ def prepare_output(
     if output_path.suffix.lower() != ".npz":
         raise SpeakerReviewError("speaker embedding output must use the .npz suffix")
     if args.force or not output_path.exists():
-        return output_path, {}
+        return output_path, {}, plan
     np = load_numpy_for_cache()
-    cached, existing_metadata = load_cache_with_metadata(np, output_path)
+    ids, matrix, existing_metadata = read_embedding_archive(np, output_path)
+    if existing_metadata is None:
+        raise SpeakerReviewError("resuming an embedding cache requires provenance metadata")
+    cached = dict(zip(map(str, ids), matrix))
     compatibility_keys = (
         "schemaVersion",
         "sourceType",
@@ -406,14 +405,20 @@ def prepare_output(
         raise SpeakerReviewError(
             f"existing embedding cache is incompatible; inspect it or add --force: {output_path}"
         )
-    unexpected = sorted(set(cached) - set(planned_ids))
-    if unexpected:
+    if set(cached) - {item["id"] for item in plan}:
         raise SpeakerReviewError(
             "existing embedding cache contains ids outside the current source"
         )
     metadata["createdAt"] = existing_metadata.get("createdAt", metadata["createdAt"])
-    print(f"Resuming {output_path}: {len(cached)}/{len(planned_ids)} vectors present")
-    return output_path, cached
+    pending = [item for item in plan if item["id"] not in cached]
+    if pending:
+        print(f"Resuming {output_path}: {len(cached)}/{len(plan)} vectors present")
+    else:
+        # Older runs could checkpoint every vector before writing the completion flag.
+        if existing_metadata.get("complete") is not True:
+            write_cache(np, output_path, plan, cached, {**existing_metadata, **metadata})
+        print(f"Embedding cache is complete: {output_path} ({len(cached)} vectors)")
+    return output_path, cached, pending
 
 
 def load_model(args: argparse.Namespace) -> tuple[Any, Any, Any]:
@@ -500,11 +505,21 @@ def encode_signals(
         matrix = encoded.detach().cpu().numpy().reshape(len(signals), -1)
     except Exception as exc:
         raise SpeakerReviewError(f"speaker model failed to encode a batch: {exc}") from exc
-    matrix = np.asarray(matrix, dtype=np.float64)
-    norms = np.linalg.norm(matrix, axis=1, keepdims=True)
+    return checked_vectors(np, matrix, normalize=True).astype(np.float32)
+
+
+def checked_vectors(np: Any, matrix: Any, *, normalize: bool) -> Any:
+    """Check every vector, preserving the original array for cache reuse."""
+    if matrix.ndim != 2 or matrix.dtype.kind not in "fiu":
+        raise SpeakerReviewError("speaker embeddings must be a matrix of real numbers")
+    values = np.asarray(matrix, dtype=np.float64)
+    with np.errstate(over="ignore", invalid="ignore"):
+        norms = np.linalg.norm(values, axis=1, keepdims=True)
+    if not np.isfinite(norms).all():
+        raise SpeakerReviewError("speaker embeddings contain a nonfinite vector or norm")
     if np.any(norms <= 1e-12):
-        raise SpeakerReviewError("speaker model produced a zero embedding")
-    return (matrix / norms).astype(np.float32)
+        raise SpeakerReviewError("speaker embeddings contain a zero vector")
+    return values / norms if normalize else matrix
 
 
 def chunks(items: Sequence[Any], size: int) -> Iterable[list[Any]]:
@@ -522,23 +537,27 @@ def load_numpy_for_cache() -> Any:
     return np
 
 
-def load_embedding_metadata(np: Any, path: Path) -> dict[str, Any] | None:
+def read_embedding_archive(
+    np: Any, path: Path, *, normalize: bool = False,
+) -> tuple[Any, Any, dict[str, Any] | None]:
+    """Read vectors with their metadata in one pass. Only scoring needs unit vectors."""
     try:
         with np.load(path, allow_pickle=False) as payload:
-            return read_cache_metadata(payload)
-    except (OSError, ValueError, json.JSONDecodeError) as exc:
-        raise SpeakerReviewError(
-            f"could not read speaker embedding metadata {path}: {exc}"
-        ) from exc
-
-
-def read_cache_metadata(payload: Any) -> dict[str, Any] | None:
-    if "metadata_json" not in payload.files:
-        return None
-    metadata = json.loads(str(payload["metadata_json"].item()))
-    if not isinstance(metadata, dict):
-        raise SpeakerReviewError("speaker embedding metadata must be an object")
-    return metadata
+            if not {"ids", "embeddings"}.issubset(payload.files):
+                raise SpeakerReviewError("speaker embedding cache requires ids and embeddings arrays")
+            ids, matrix = payload["ids"], payload["embeddings"]
+            metadata = None
+            if "metadata_json" in payload.files:
+                metadata = json.loads(str(payload["metadata_json"].item()))
+                if not isinstance(metadata, dict):
+                    raise SpeakerReviewError("speaker embedding metadata must be an object")
+    except (OSError, ValueError) as exc:
+        raise SpeakerReviewError(f"could not read speaker embedding cache {path}: {exc}") from exc
+    if ids.ndim != 1 or matrix.ndim != 2 or len(ids) != len(matrix):
+        raise SpeakerReviewError("speaker embedding cache has inconsistent dimensions")
+    if len(set(map(str, ids))) != len(ids):
+        raise SpeakerReviewError("speaker embedding cache contains duplicate ids")
+    return ids, checked_vectors(np, matrix, normalize=normalize), metadata
 
 
 def validate_embedding_source(
@@ -560,49 +579,16 @@ def load_embedding_cache(
     np: Any, path: Path, *, source_type: str, source_sha256: str, allow_legacy: bool = False,
 ) -> tuple[dict[str, Any], int, dict[str, Any] | None]:
     """Read normalized scoring vectors and validate their source from the same archive."""
-    try:
-        with np.load(path, allow_pickle=False) as payload:
-            if "ids" not in payload.files or "embeddings" not in payload.files:
-                raise SpeakerReviewError("speaker embedding cache requires ids and embeddings arrays")
-            metadata = read_cache_metadata(payload)
-            if metadata is None:
-                if not allow_legacy:
-                    raise SpeakerReviewError(f"{source_type} embedding cache lacks provenance metadata")
-            else:
-                validate_embedding_source(metadata, source_type=source_type, source_sha256=source_sha256,
-                                          label=f"{source_type} embedding cache")
-            ids = [str(item) for item in payload["ids"]]
-            matrix = np.asarray(payload["embeddings"], dtype=np.float64)
-    except (OSError, ValueError) as exc:
-        raise SpeakerReviewError(f"could not read speaker embedding cache {path}: {exc}") from exc
-    if matrix.ndim != 2 or len(ids) != matrix.shape[0] or not len(ids):
-        raise SpeakerReviewError("speaker embedding cache has inconsistent dimensions")
-    if len(ids) != len(set(ids)):
-        raise SpeakerReviewError("speaker embedding cache contains duplicate utterance ids")
-    norms = np.linalg.norm(matrix, axis=1, keepdims=True)
-    if np.any(norms <= 1e-12):
-        raise SpeakerReviewError("speaker embedding cache contains a zero vector")
-    matrix = matrix / norms
-    return {utterance_id: matrix[index] for index, utterance_id in enumerate(ids)}, int(matrix.shape[1]), metadata
-
-
-def load_cache_with_metadata(
-    np: Any, path: Path
-) -> tuple[dict[str, Any], dict[str, Any]]:
-    try:
-        with np.load(path, allow_pickle=False) as payload:
-            if not {"ids", "embeddings", "metadata_json"}.issubset(payload.files):
-                raise SpeakerReviewError(
-                    "resumable speaker cache requires ids, embeddings, and metadata_json"
-                )
-            ids = [str(item) for item in payload["ids"]]
-            matrix = np.asarray(payload["embeddings"], dtype=np.float32)
-            metadata = read_cache_metadata(payload)
-    except (OSError, ValueError, json.JSONDecodeError) as exc:
-        raise SpeakerReviewError(f"could not resume embedding cache {path}: {exc}") from exc
-    if matrix.ndim != 2 or len(ids) != matrix.shape[0] or len(ids) != len(set(ids)):
-        raise SpeakerReviewError("resumable speaker cache has inconsistent dimensions")
-    return {item: matrix[index] for index, item in enumerate(ids)}, metadata
+    ids, matrix, metadata = read_embedding_archive(np, path, normalize=True)
+    if metadata is None:
+        if not allow_legacy:
+            raise SpeakerReviewError(f"{source_type} embedding cache lacks provenance metadata")
+    else:
+        validate_embedding_source(metadata, source_type=source_type, source_sha256=source_sha256,
+                                  label=f"{source_type} embedding cache")
+    if not len(ids):
+        raise SpeakerReviewError("speaker embedding cache contains no vectors")
+    return dict(zip(map(str, ids), matrix)), int(matrix.shape[1]), metadata
 
 
 def write_cache(
@@ -611,18 +597,16 @@ def write_cache(
     plan: Sequence[dict[str, Any]],
     cached: dict[str, Any],
     metadata: dict[str, Any],
-    *,
-    complete: bool,
 ) -> None:
     ordered_ids = [item["id"] for item in plan if item["id"] in cached]
     if not ordered_ids:
         return
-    matrix = np.vstack([cached[item] for item in ordered_ids]).astype(np.float32)
+    matrix = np.vstack([cached[item] for item in ordered_ids])
     payload_metadata = dict(metadata)
     payload_metadata.update(
         {
             "completedCount": len(ordered_ids),
-            "complete": bool(complete and len(ordered_ids) == len(plan)),
+            "complete": len(ordered_ids) == len(plan),
             "updatedAt": utc_now(),
         }
     )
