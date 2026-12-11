@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T06:59:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place]
+tags: [place, status/check/ai]
 typeOf: road
 typeOfAlias: street
 name: Scrollwright Street
@@ -25,8 +25,8 @@ A major thoroughfare linking [[Magus Street]] and the [[University of Tollen]] t
 locations:
   - map: world
     endpoints:
-      - {locator:  locator: {x: 6891, y: 4810}}
-      - {locator:  locator: {x: 6891, y: 4810}}
+      - {locator: {x: 6891, y: 4810}}
+      - {locator: {x: 6891, y: 4810}}
 %%^End%%
 
 %%^povNotes:v1%%

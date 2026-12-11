@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place]
+tags: [place, status/check/ai]
 typeOf: road
 name: Char Street
 whereabouts: Cleenseau
@@ -22,8 +22,8 @@ Char Street is a narrow dirt track along the inside of [[Cleenseau|Cleenseau's]]
 locations:
   - map: world
     endpoints:
-      - {locator: "Cleenseau"}
-      - {locator: "Cleenseau"}
+      - {feature: "Cleenseau"}
+      - {feature: "Cleenseau"}
 %%^End%%
 
 %%^povNotes:v1%%

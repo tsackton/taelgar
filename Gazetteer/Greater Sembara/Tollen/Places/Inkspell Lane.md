@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T06:59:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place]
+tags: [place, status/check/ai]
 typeOf: road
 typeOfAlias: street
 name: Inkspell Lane
@@ -25,8 +25,8 @@ Inkspell Lane is a street in [[Southbridge]] that forms the center of [[Tollen]]
 locations:
   - map: world
     endpoints:
-      - {locator: "Tollen"}
-      - {locator: "Tollen"}
+      - {feature: "Tollen"}
+      - {feature: "Tollen"}
 %%^End%%
 
 %%^povNotes:v1%%
