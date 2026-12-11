@@ -45,3 +45,11 @@ Start with synthetic bundles covering point sessions, overlapping timestamps, ga
 For a read-only comparison, use the [November 2026 combat study](../Analysis/sessions/combat/report.md) and its [encounter table](../Analysis/sessions/combat/encounters.csv). The study covered 160 sessions and 150 combat records across five campaigns. Compare matching records and explain differences from later classifications. Preserve the original snapshot.
 
 The study's reproduction instructions refer to the retired [analyzer at vault commit 87d09c2b4](https://github.com/tsackton/taelgar/blob/87d09c2b439255fc0d6a15a3efeb23cede55f088/_vault/Analysis/sessions/combat/analyze.py). It depended on the former scene mapper. Use the current transcript reader and provenance checks when implementing this proposal.
+
+## Possible extension for vault word counts
+
+How much text is in the vault, and how much of it repeats across notes? Allow a count over a selected folder, a campaign's session notes or the whole vault. This should work on Markdown alone, even when there are no transcripts.
+
+Report two figures for the same set of files. Count all words in the selected text, then count them again with each distinct line included only once across the entire selection. A five-word line that appears in ten notes contributes 50 words to the first figure and five to the second. Adding up separate folder counts would miss repetitions across folders.
+
+For comparison with the retired `count_words.py`, exclude opening YAML frontmatter and blockquote or callout lines from both counts. Use the shared frontmatter reader, split words on whitespace and ignore trailing whitespace when comparing lines. Report the scope, exclusions and any unreadable files with the totals. The difference measures exact line repetition. Rewrapping a paragraph can change it.
