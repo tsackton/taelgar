@@ -5,13 +5,17 @@ from pathlib import Path
 import re
 import unicodedata
 
-import yaml
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "_tools/Scripts"))
+from taelgar.frontmatter import read_markdown_frontmatter
+from taelgar.notes import note_names, normalize_name
 import transcript_core as core
 from session_artifacts import object_fields
 
 
 def normalized(value):
-    return unicodedata.normalize('NFC', str(value)).strip().casefold()
+    return normalize_name(str(value))
 
 
 def component(value):
@@ -95,29 +99,10 @@ def collisions(vault, name, note_index=None):
         return matches
     for path in candidates:
         try:
-            with path.open(encoding='utf-8') as stream:
-                if stream.readline().strip() != '---':
-                    continue
-                lines, size, closed = [], 0, False
-                for line in stream:
-                    size += len(line)
-                    if line.strip() in ('---', '...'):
-                        closed = True
-                        break
-                    if size > 65536:
-                        break
-                    lines.append(line)
-                if not closed:
-                    continue
-            data = yaml.safe_load(''.join(lines))
-        except (UnicodeError, yaml.YAMLError):
+            data = read_markdown_frontmatter(path, tolerant=True, max_chars=65536)
+        except UnicodeError:
             continue
-        if not isinstance(data, dict):
-            continue
-        aliases = data.get('aliases', [])
-        aliases = aliases if isinstance(aliases, list) else [aliases]
-        if any(isinstance(value, str) and normalized(value) == normalized(name)
-               for value in [data.get('name'), *aliases]):
+        if any(normalized(value) == normalized(name) for value in note_names(data)):
             matches.append(path)
     return matches
 

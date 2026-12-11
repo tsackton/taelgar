@@ -24,8 +24,8 @@ from transcript_core import (VERSION, EDITORIAL_POLICY, WORK, STATE, LINE, MARKE
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
-from campaign_registry import load_campaigns
-from session_bundles import registered_bundle_identity, resolve_bundle, session_manifest, session_number
+from taelgar.campaigns import load_campaigns
+from taelgar.sessions import registered_bundle_identity, resolve_bundle, session_manifest, session_number
 
 
 def resolve(vault, campaign, session):

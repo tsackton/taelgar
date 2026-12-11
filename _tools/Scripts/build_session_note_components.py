@@ -8,7 +8,6 @@ import argparse
 import json
 import re
 import tempfile
-from dataclasses import dataclass
 from datetime import datetime
 from functools import cache
 from pathlib import Path
@@ -16,8 +15,13 @@ from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 
 import yaml
 import audio_tools
-from campaign_registry import load_campaigns
-from session_bundles import resolve_bundle, session_manifest, session_number
+from taelgar.campaigns import load_campaigns
+from taelgar.frontmatter import split_frontmatter
+from taelgar.notes import NoteIndex, ResolutionResult, get_page_type, normalize_aliases, normalize_name
+from taelgar.sessions import (
+    COMPONENT_SPECS, ComponentSlotParseError, SlotRange, parse_component_slots,
+    render_note_filename, resolve_bundle, session_manifest, session_number, session_output_name,
+)
 from session_recap import (
     SessionRecapParseError,
     normalize_optional_string,
@@ -30,13 +34,6 @@ VAULT_ROOT = Path(__file__).resolve().parents[2]
 OBSIDIAN_METADATA_PATH = VAULT_ROOT / "_tools/Config" / "metadata.json"
 SESSION_NOTE_TAG = "session-note"
 SESSION_TEMPLATE_FIELD = "session-template"
-COMPONENT_SPECS = [
-    ("01-session-info.md", "Session Info", "info"),
-    ("02-technical-updates.md", "Technical Updates", "technical"),
-    ("03-narrative.md", "Narrative", "narrative"),
-]
-
-
 class FrontmatterDumper(yaml.SafeDumper):
     pass
 
@@ -49,70 +46,11 @@ def represent_frontmatter_list(dumper: yaml.SafeDumper, data: List[Any]) -> yaml
 FrontmatterDumper.add_representer(list, represent_frontmatter_list)
 
 
-@dataclass
-class SlotRange:
-    name: str
-    start: int
-    end: int
-
-
-class ComponentSlotParseError(Exception):
-    pass
-
-
-class ResolutionResult:
-    def __init__(self, name: str, note: Optional[Dict[str, Any]], warning: Optional[str] = None) -> None:
-        self.name = name
-        self.note = note
-        self.warning = warning
-
-    def link(self, display_name: str) -> str:
-        if self.note is None:
-            return display_name
-        basename = self.note["path"].stem
-        if basename == display_name:
-            return f"[[{basename}]]"
-        return f"[[{basename}|{display_name}]]"
-
-    def simple_whereabouts(self) -> Optional[str]:
-        if self.note is None:
-            return None
-        frontmatter = self.note.get("frontmatter", {})
-        where = frontmatter.get("whereabouts")
-        if isinstance(where, str):
-            return normalize_optional_string(where)
-        return None
-
-
-class VaultNoteIndex:
+class VaultNoteIndex(NoteIndex):
     def __init__(self, vault_root: Path, generated_root: Path) -> None:
-        self.vault_root = vault_root
-        self.generated_root = generated_root
-        self.by_basename: Dict[str, List[Dict[str, Any]]] = {}
-        self.by_alias: Dict[str, List[Dict[str, Any]]] = {}
+        super().__init__(vault_root, generated_root)
         self._autolink_candidates: Optional[List[Tuple[str, Dict[str, Any]]]] = None
         self._autolink_pattern = cache(compile_autolink_pattern)
-        self._load()
-
-    def _load(self) -> None:
-        for path in self.vault_root.rglob("*.md"):
-            if not should_index_path(path, self.vault_root, self.generated_root):
-                continue
-            note = {"path": path, "frontmatter": read_markdown_frontmatter(path)}
-            self.by_basename.setdefault(normalize_name(path.stem), []).append(note)
-            aliases = note["frontmatter"].get("aliases")
-            for alias in normalize_aliases(aliases):
-                self.by_alias.setdefault(normalize_name(alias), []).append(note)
-
-    def resolve(self, name: str) -> ResolutionResult:
-        key = normalize_name(name)
-        candidates = dedupe_notes([*self.by_basename.get(key, []), *self.by_alias.get(key, [])])
-        if not candidates:
-            return ResolutionResult(name, None, "no matching note found in the vault index")
-        if len(candidates) > 1:
-            paths = ", ".join(str(note["path"].relative_to(self.vault_root)) for note in candidates[:5])
-            return ResolutionResult(name, None, f"multiple matching notes found ({paths})")
-        return ResolutionResult(name, candidates[0])
 
     def autolink_text(self, text: str, *, autolink_terms: set[str]) -> str:
         if not text.strip():
@@ -318,28 +256,6 @@ def derive_session_recap_path(session_manifest: Path) -> Path:
     return recap_path
 
 
-def session_output_name(campaign_id: str, number: str) -> str:
-    return f"{campaign_id}-session-{session_number(number)}"
-
-
-def render_note_filename(pattern: str, session_number: str) -> str:
-    whole, *point = session_number.split(".")
-    padded = f"{int(whole):02d}" + (f".{point[0]}" if point else "")
-    return pattern.format(session=session_number, session_padded=padded)
-
-
-def split_frontmatter(text: str) -> Tuple[Dict[str, Any], str]:
-    lines = text.splitlines()
-    if not lines or lines[0].strip() != "---":
-        return {}, text
-    for index in range(1, len(lines)):
-        if lines[index].strip() == "---":
-            frontmatter = yaml.safe_load("\n".join(lines[1:index])) or {}
-            body = "\n".join(lines[index + 1 :])
-            return (frontmatter if isinstance(frontmatter, dict) else {}), body
-    return {}, text
-
-
 def normalize_tags(value: Any) -> List[str]:
     if isinstance(value, list):
         tags = [str(item).strip() for item in value if str(item).strip()]
@@ -354,8 +270,12 @@ def normalize_tags(value: Any) -> List[str]:
 
 
 def ensure_base_note(*, note_path: Path, campaign_id: str, number: str, template_name: str) -> str:
+    bom = ""
     if note_path.exists():
-        frontmatter, body = split_frontmatter(note_path.read_text(encoding="utf-8"))
+        source = note_path.read_text(encoding="utf-8")
+        if source.startswith("\ufeff"):
+            bom, source = source[0], source[1:]
+        frontmatter, body = split_frontmatter(source)
         frontmatter = dict(frontmatter)
         frontmatter.pop("headerVersion", None)
         frontmatter["tags"] = normalize_tags(frontmatter.get("tags"))
@@ -383,7 +303,7 @@ def ensure_base_note(*, note_path: Path, campaign_id: str, number: str, template
     else:
         text = f"---\n{frontmatter_text}\n---\n"
     note_path.parent.mkdir(parents=True, exist_ok=True)
-    note_path.write_text(text, encoding="utf-8", newline="\n")
+    note_path.write_text(bom + text, encoding="utf-8", newline="\n")
     return status
 
 
@@ -1066,23 +986,6 @@ def build_note_context(
     )
 
 
-def get_page_type(metadata: Dict[str, Any]) -> str:
-    tags = normalize_tag_list(metadata.get("tags"))
-    for tag in tags:
-        for page_type in ("person", "place", "object", "event", "group", "power", "ancestry", "creature"):
-            if tag.startswith(page_type):
-                return page_type
-    return "unknown"
-
-
-def normalize_tag_list(value: Any) -> List[str]:
-    if isinstance(value, list):
-        return [str(item).strip().lstrip("#") for item in value if str(item).strip()]
-    if isinstance(value, str):
-        return [value.strip().lstrip("#")] if value.strip() else []
-    return []
-
-
 def resolve_session_note_context_tokens(
     *,
     display_metadata: Dict[str, Any],
@@ -1328,14 +1231,6 @@ def format_dr_range_inline(dr_start: str, dr_end: str) -> str:
     return f"(DR:: {start})"
 
 
-SLOT_START = r"\s*<!--\s*SLOT:\s*(?P<name>[A-Za-z0-9._-]+)\s*-->"
-SLOT_END = r"<!--\s*/SLOT\s*-->\s*"
-SLOT_START_RE = re.compile(SLOT_START + r"\s*$")
-SLOT_END_RE = re.compile(r"\s*" + SLOT_END + "$")
-SLOT_INLINE_RE = re.compile(SLOT_START + r"(?P<body>.*?)" + SLOT_END + "$")
-SLOT_MARKER_RE = re.compile(r"<!--\s*/?SLOT\b")
-
-
 def ensure_component_files_writable(
     paths: Sequence[Path],
     *,
@@ -1397,51 +1292,6 @@ def render_component_file_text(*, title: str, session_manifest: str, slots: Dict
         lines.append("<!-- /SLOT -->")
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
-
-
-def parse_component_slots(text: str, path: Path) -> Dict[str, SlotRange]:
-    slots: Dict[str, SlotRange] = {}
-    open_name: Optional[str] = None
-    open_start: Optional[int] = None
-    for index, raw_line in enumerate(text.splitlines(keepends=True)):
-        line = raw_line.rstrip("\r\n")
-        inline = SLOT_INLINE_RE.match(line)
-        if inline and SLOT_MARKER_RE.search(inline["body"]):
-            raise ComponentSlotParseError(f"malformed slot markers in {path} on line {index + 1}")
-        start_match = inline or SLOT_START_RE.match(line)
-        end_match = SLOT_END_RE.match(line)
-        if start_match:
-            if open_name is not None:
-                raise ComponentSlotParseError(
-                    f"malformed slot markers in {path}: slot '{open_name}' is not closed before line {index + 1}"
-                )
-            name = start_match.group("name").strip()
-            if not name:
-                raise ComponentSlotParseError(f"malformed slot marker in {path}: empty slot name on line {index + 1}")
-            if name in slots:
-                raise ComponentSlotParseError(f"duplicate slot '{name}' in {path}")
-            if inline:
-                slots[name] = SlotRange(name=name, start=index, end=index + 1)
-                continue
-            open_name = name
-            open_start = index
-            continue
-        if end_match:
-            if open_name is None or open_start is None:
-                raise ComponentSlotParseError(
-                    f"malformed slot markers in {path}: stray closing marker on line {index + 1}"
-                )
-            slots[open_name] = SlotRange(name=open_name, start=open_start, end=index + 1)
-            open_name = None
-            open_start = None
-            continue
-        if re.search(r"<!--\s*SLOT\b", line):
-            raise ComponentSlotParseError(f"malformed slot start marker in {path} on line {index + 1}: {line.strip()}")
-        if re.search(r"<!--\s*/SLOT\b", line):
-            raise ComponentSlotParseError(f"malformed slot end marker in {path} on line {index + 1}: {line.strip()}")
-    if open_name is not None:
-        raise ComponentSlotParseError(f"malformed slot markers in {path}: slot '{open_name}' is missing a closing marker")
-    return slots
 
 
 def insert_missing_component_slots(text: str, path: Path, slots: Dict[str, str]) -> str:
@@ -1534,60 +1384,11 @@ def validate_no_frontmatter_wikilinks(lines: Sequence[str], path: Path) -> None:
         raise ValueError(f"Generated YAML frontmatter contains wikilinks: {path}")
 
 
-def dedupe_notes(notes: Iterable[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    seen: set[Path] = set()
-    result: List[Dict[str, Any]] = []
-    for note in notes:
-        path = note["path"]
-        if path in seen:
-            continue
-        seen.add(path)
-        result.append(note)
-    return result
-
-
-def normalize_aliases(value: Any) -> List[str]:
-    if value is None:
-        return []
-    if isinstance(value, str):
-        return [value]
-    if isinstance(value, list):
-        return [str(item).strip() for item in value if str(item).strip()]
-    return []
-
-
-def should_index_path(path: Path, vault_root: Path, generated_root: Path) -> bool:
-    if path.is_relative_to(generated_root):
-        return False
-    relative = path.relative_to(vault_root)
-    for part in relative.parts:
-        if part.startswith(".") or part == "_sessions" or part.startswith("_"):
-            return False
-    return True
-
-
-def read_markdown_frontmatter(path: Path) -> Dict[str, Any]:
-    text = path.read_text(encoding="utf-8")
-    lines = text.splitlines()
-    if not lines or lines[0].strip() != "---":
-        return {}
-    try:
-        end_index = lines[1:].index("---") + 1
-    except ValueError:
-        return {}
-    payload = yaml.safe_load("\n".join(lines[1:end_index])) or {}
-    return payload if isinstance(payload, dict) else {}
-
-
 def read_yaml_mapping(path: Path) -> Dict[str, Any]:
     payload = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     if not isinstance(payload, dict):
         raise SystemExit(f"Expected a YAML mapping in {path}")
     return payload
-
-
-def normalize_name(value: str) -> str:
-    return re.sub(r"\s+", " ", value.strip().lower())
 
 
 def normalize_autolink_candidate(value: str) -> Optional[str]:

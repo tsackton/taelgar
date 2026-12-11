@@ -10,7 +10,7 @@ from transcript_core import (WORK, STATE, MARKER, require, safe, sha, current_ha
     validate_turns, words)
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
-from session_bundles import session_identity
+from taelgar.sessions import session_identity
 
 HEADER = re.compile(r'^%% transcript-review:v1 (.+) %%$', re.M)
 ITEM = re.compile(r'^%% transcript-issue:v1 (.+) %%$', re.M)

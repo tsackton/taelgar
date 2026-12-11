@@ -40,8 +40,7 @@ class PrepareSourceTest(unittest.TestCase):
         scripts = SKILL_ROOT.parents[2] / "_tools/Scripts"
         shutil.copytree(scripts / "taelgar", shared_scripts / "taelgar")
         shutil.copyfile(scripts / "tests/fixtures/dr-calendar.json", workspace / "_tools/Config/Calendar Definitions.json")
-        for filename in ("campaign_registry.py", "session_bundles.py", "participant_roster.py"):
-            shutil.copyfile(SKILL_ROOT.parents[2] / "_tools/Scripts" / filename, shared_scripts / filename)
+        shutil.copyfile(scripts / "participant_roster.py", shared_scripts / "participant_roster.py")
         source_path = workspace / "email.md"
         source_path.write_text("First turn.\n\nSecond turn.\n", encoding="utf-8")
         participants_path = workspace / "participants.yaml"

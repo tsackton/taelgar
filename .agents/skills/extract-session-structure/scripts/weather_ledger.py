@@ -9,7 +9,7 @@ import sys
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript/scripts'))
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
-from campaign_registry import load_campaigns
+from taelgar.campaigns import load_campaigns
 from transcript_core import atomic, lock, require, safe, sha
 
 LEDGER = Path('Background/Climate and Environment/Weather in Play.md')

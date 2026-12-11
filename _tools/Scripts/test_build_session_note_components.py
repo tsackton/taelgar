@@ -36,6 +36,33 @@ TEST_DISPLAY_METADATA = {
 
 
 class SessionNoteComponentsTest(unittest.TestCase):
+    def test_unique_alias_of_duplicate_filename_uses_full_path(self):
+        with tempfile.TemporaryDirectory() as root:
+            vault = Path(root)
+            for folder in ["North", "South"]:
+                (vault / folder).mkdir()
+                (vault / folder / "Port.md").write_text(f"\ufeff--- \naliases: [{folder} Port]\n---\n")
+            index = components.VaultNoteIndex(vault, vault / "_generated")
+            self.assertIsNone(index.resolve("Port").note)
+            expected = "[[North/Port|North Port]]"
+            self.assertEqual(index.resolve("North Port").link("North Port"), expected)
+            self.assertEqual(index.autolink_text("North Port", autolink_terms=set()), expected)
+
+    def test_update_preserves_bom_and_refuses_malformed_headers(self):
+        with tempfile.TemporaryDirectory() as root:
+            path = Path(root) / "Note.md"
+            options = dict(note_path=path, campaign_id="test", number="1", template_name="test")
+            path.write_text("\ufeff--- \ncustom: true\n---\nBody\n")
+            components.ensure_base_note(**options)
+            text = path.read_text()
+            self.assertTrue(text.startswith("\ufeff---\n"))
+            self.assertTrue(components.split_frontmatter(text)[0]["custom"])
+            for malformed in ("---\ncustom: true\nBody\n", "---\n- broken\n---\nBody\n"):
+                path.write_text(malformed)
+                with self.assertRaises(ValueError):
+                    components.ensure_base_note(**options)
+                self.assertEqual(path.read_text(), malformed)
+
     def test_builder_and_templater_share_slot_grammar(self):
         cases = [
             ("<!--  SLOT: cast -->\r\nName\r\n<!--/SLOT-->", {"cast": "Name"}),

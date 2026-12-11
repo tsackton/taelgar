@@ -18,9 +18,9 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
 from taelgar.calendar import dr_date
-from campaign_registry import containing_vault
+from taelgar.campaigns import containing_vault
 from participant_roster import load_roster
-from session_bundles import resolve_bundle, session_manifest, session_number
+from taelgar.sessions import resolve_bundle, session_manifest, session_number
 
 
 SOURCE_TYPE_TRANSCRIPT = "transcript"

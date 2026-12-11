@@ -6,7 +6,7 @@ import yaml
 from transcript_core import WORK, VERSION, require, safe, sha, current_hash, atomic, encoded, read_json
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
-from session_bundles import session_manifest
+from taelgar.sessions import session_manifest
 
 PLAN = 'cleaned/transcript-finalization.json'
 KEY = 'transcriptProcessing'
