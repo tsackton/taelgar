@@ -27,6 +27,7 @@ from audio_tools import (
     prepare_clip_source,
     resolve_clip_backend,
 )
+from participant_roster import load_roster
 from transcription_io import atomic_write_bytes, atomic_write_text, sha256_file
 from workspace_paths import resolve_transcription_output
 
@@ -469,26 +470,13 @@ def build_output_paths(audio_path: Path, output_dir: Path) -> OutputPaths:
 
 def load_participant_terms(path: Path) -> tuple[list[str], int]:
     try:
-        payload = yaml.safe_load(path.read_text(encoding="utf-8"))
-    except (OSError, UnicodeError, yaml.YAMLError) as exc:
-        raise TranscriptionError(f"could not read participant roster {path}: {exc}") from exc
-
-    participants = payload.get("participants") if isinstance(payload, dict) else None
-    if not isinstance(participants, list) or not participants:
-        raise TranscriptionError(
-            f"participant roster must contain a non-empty 'participants' list: {path}"
-        )
-
+        participants = load_roster(path, yaml_module=yaml)
+    except ValueError as exc:
+        raise TranscriptionError(str(exc)) from exc
     terms: list[str] = []
-    for index, participant in enumerate(participants, start=1):
-        if not isinstance(participant, dict):
-            raise TranscriptionError(f"participant {index} is not a mapping in {path}")
-        name = normalize_term(participant.get("name"))
-        game_role = normalize_term(participant.get("gameRole"))
-        if not name or not game_role:
-            raise TranscriptionError(
-                f"participant {index} requires non-empty name and gameRole in {path}"
-            )
+    for participant in participants:
+        name = normalize_term(participant["name"])
+        game_role = normalize_term(participant["gameRole"])
         terms.append(name)
         terms.extend(participant_name_parts(name))
         terms.append(game_role)

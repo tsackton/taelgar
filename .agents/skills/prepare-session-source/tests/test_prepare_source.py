@@ -37,7 +37,7 @@ class PrepareSourceTest(unittest.TestCase):
         shutil.copyfile(SKILL_ROOT / "scripts" / helper.name, helper)
         shared_scripts = workspace / "_tools/Scripts"
         shared_scripts.mkdir(parents=True, exist_ok=True)
-        for filename in ("campaign_registry.py", "session_bundles.py"):
+        for filename in ("campaign_registry.py", "session_bundles.py", "participant_roster.py"):
             shutil.copyfile(SKILL_ROOT.parents[2] / "_tools/Scripts" / filename, shared_scripts / filename)
         source_path = workspace / "email.md"
         source_path.write_text("First turn.\n\nSecond turn.\n", encoding="utf-8")

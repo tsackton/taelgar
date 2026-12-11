@@ -20,6 +20,8 @@ from pathlib import Path
 from typing import Any, Sequence
 from urllib.parse import urlparse
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "_tools/Scripts"))
+from participant_roster import load_roster
 from transcription_io import atomic_write_text as write_utf8, sha256_file
 from workspace_paths import resolve_transcription_output
 
@@ -624,25 +626,12 @@ def normalize_identifier(value: str) -> str:
 
 def load_participants(path: Path) -> list[dict[str, str]]:
     try:
-        text = path.read_text(encoding="utf-8")
-        payload = yaml.safe_load(text) if yaml is not None else parse_simple_participant_yaml(text)
-    except (OSError, UnicodeError, ValueError) as exc:
-        raise SpeakerReviewError(f"could not read participant roster {path}: {exc}") from exc
-    except Exception as exc:
-        if yaml is not None and isinstance(exc, yaml.YAMLError):
-            raise SpeakerReviewError(f"could not read participant roster {path}: {exc}") from exc
-        raise
-    raw_participants = payload.get("participants") if isinstance(payload, dict) else None
-    if not isinstance(raw_participants, list) or not raw_participants:
-        raise SpeakerReviewError("participant roster must contain a non-empty participants list")
+        rows = load_roster(path, yaml_module=yaml, fallback=parse_simple_participant_yaml)
+    except ValueError as exc:
+        raise SpeakerReviewError(str(exc)) from exc
     participants: list[dict[str, str]] = []
-    for index, raw in enumerate(raw_participants, start=1):
-        if not isinstance(raw, dict):
-            raise SpeakerReviewError(f"participant {index} is not a mapping")
-        name = normalize_text(raw.get("name"))
-        game_role = normalize_text(raw.get("gameRole"))
-        if not name or not game_role:
-            raise SpeakerReviewError(f"participant {index} requires name and gameRole")
+    for index, row in enumerate(rows, start=1):
+        name, game_role = normalize_text(row["name"]), normalize_text(row["gameRole"])
         participants.append(
             {
                 "id": f"p{index:02d}",
@@ -656,8 +645,8 @@ def load_participants(path: Path) -> list[dict[str, str]]:
 
 def parse_simple_participant_yaml(text: str) -> dict[str, Any]:
     """Parse the skill's small participant-roster subset when PyYAML is unavailable."""
-    participants: list[dict[str, str]] = []
-    current: dict[str, str] | None = None
+    participants: list[dict[str, Any]] = []
+    current: dict[str, Any] | None = None
     saw_header = False
     for line_number, raw_line in enumerate(text.splitlines(), start=1):
         stripped = raw_line.strip()
@@ -676,6 +665,25 @@ def parse_simple_participant_yaml(text: str) -> dict[str, Any]:
         if match and current is not None:
             current["gameRole"] = parse_yaml_scalar(match.group(1))
             continue
+        match = re.fullmatch(r"transcriptIdentifiers:\s*(.*)", stripped)
+        if match and current is not None:
+            value = match.group(1).strip()
+            if not value:
+                current["transcriptIdentifiers"] = []
+            elif value.startswith("["):
+                bracketed = re.fullmatch(r"\[(.*)\](?:\s+#.*)?", value)
+                if not bracketed:
+                    raise ValueError(f"unterminated identifier list at line {line_number}")
+                inner = bracketed.group(1).strip()
+                fields = re.findall(r"""(?:"(?:\\.|[^"\\])*"|'(?:''|[^'])*'|[^,'"]+)+""", inner)
+                current["transcriptIdentifiers"] = [parse_yaml_scalar(item) for item in fields]
+            else:
+                current["transcriptIdentifiers"] = parse_yaml_scalar(value)
+            continue
+        if (current is not None and isinstance(current.get("transcriptIdentifiers"), list)
+                and stripped.startswith("- ")):
+            current["transcriptIdentifiers"].append(parse_yaml_scalar(stripped[2:]))
+            continue
         if saw_header and current is not None and re.fullmatch(r"[A-Za-z][A-Za-z0-9_-]*:\s*.*", stripped):
             continue
         raise ValueError(f"unsupported participant roster syntax at line {line_number}")
@@ -684,16 +692,19 @@ def parse_simple_participant_yaml(text: str) -> dict[str, Any]:
     return {"participants": participants} if saw_header else {}
 
 
-def parse_yaml_scalar(value: str) -> str:
+def parse_yaml_scalar(value: str) -> str | None:
     value = value.strip()
-    if len(value) >= 2 and value[0] == value[-1] and value[0] in {'"', "'"}:
+    quoted = re.fullmatch(r"""("(?:\\.|[^"\\])*"|'(?:''|[^'])*')(?:\s+#.*)?""", value)
+    if quoted:
+        value = quoted.group(1)
         if value[0] == '"':
             try:
                 return str(json.loads(value))
             except json.JSONDecodeError as exc:
                 raise ValueError(f"invalid quoted YAML scalar: {value}") from exc
         return value[1:-1].replace("''", "'")
-    return value.split(" #", 1)[0].rstrip()
+    value = value.split(" #", 1)[0].rstrip()
+    return None if value.lower() in ("null", "~") else value
 
 
 def load_scribe_payload(path: Path) -> dict[str, Any]:

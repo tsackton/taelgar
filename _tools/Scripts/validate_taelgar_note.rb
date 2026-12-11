@@ -58,7 +58,7 @@ module TaelgarNoteLint
     atlas && atlas.captures.all? { |axis| axis.to_i.between?(1, 36) }
   end
 
-  METADATA_BLOCK_PATTERN = /%%\^Metadata:(names|map)(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%/m
+  METADATA_BLOCK_PATTERN = /%%\^Metadata:(names|map)(?::v(\d+))?%%(.*?)%%\^End%%/m
   POV_NOTES_BLOCK_PATTERN = /%%\^povNotes(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%/m
   LEGACY_ARTICLE_BLOCK_PATTERN = /%%\^Metadata:article(?::v(\d+))?%%\s*(.*?)\s*%%\^End%%/m
   SCOPED_CONTENT_BLOCK_PATTERN = /%%\^(?:Campaign|Date):[^%\n]+%%.*?%%\^End%%/m
@@ -106,6 +106,25 @@ module TaelgarNoteLint
     end.join
 
     masked.gsub(/(`+)[^\r\n]*?\1/) { |span| span.gsub(/[^\r\n]/, " ") }
+  end
+
+  def text_without_lint_payload(text)
+    depth = 0
+    text.lines.map do |line|
+      if depth.positive?
+        # Copy-ready structured block examples can have their own end markers.
+        if line.match?(/^\s*%%\^End%%\s*$/)
+          depth -= 1
+          next line if depth.zero?
+        elsif line.match?(/^\s*%%\^[^%\n]+%%\s*$/)
+          depth += 1
+        end
+        line.gsub(/[^\r\n]/, " ")
+      else
+        depth = 1 if line.match?(/^\s*%%\^Lint%%\s*$/)
+        line
+      end
+    end.join
   end
 
   # This is deliberately only the deterministic half of lint eligibility. It
@@ -222,6 +241,40 @@ module TaelgarNoteLint
 
     def field_line(field)
       @field_lines[field]
+    end
+
+    def metadata_text
+      # Preserve offsets for diagnostics. Only the body can contain authored blocks.
+      @metadata_text ||= @text[0, @text.length - @body.length].gsub(/[^\r\n]/, " ") +
+        TaelgarNoteLint.text_without_lint_payload(TaelgarNoteLint.mask_markdown_code(@body))
+    end
+
+    def metadata_blocks
+      @metadata_blocks ||= begin
+        blocks = {}
+        metadata_text.to_enum(:scan, METADATA_BLOCK_PATTERN).each do
+          match = Regexp.last_match
+          # Find the markers outside Markdown examples, then read the actual YAML.
+          payload = @text[match.begin(3)...match.end(3)]
+          (blocks[match[1]] ||= []) << [payload, TaelgarNoteLint.line_number(metadata_text, match.begin(0)),
+                                        match[2], match.begin(0), match.end(0)]
+        end
+        blocks
+      end
+    end
+
+    def name_payloads
+      metadata_blocks.fetch("names", []).select { |entry| entry[2] == "1" }.map(&:first)
+    end
+
+    def name_entries
+      @name_entries ||= begin
+        payload = name_payloads.first
+        data = TaelgarNoteLint.yaml_load(payload) if payload
+        data.is_a?(Array) ? data : []
+      rescue Psych::Exception
+        [] # The validator and pronunciation audit report malformed YAML.
+      end
     end
 
     private
@@ -1220,7 +1273,7 @@ module TaelgarNoteLint
     def validate_content_blocks(note, findings)
       masked = TaelgarNoteLint.mask_markdown_code(note.text)
       validate_lint_report_state(note, findings, masked)
-      text = text_without_lint_payload(masked)
+      text = TaelgarNoteLint.text_without_lint_payload(masked)
       if text.include?("%%SECRET")
         add(findings, "privacy.secret_block", "info", "required",
             "A valid local-only SECRET block is present; its contents must remain excluded from GitHub and public artifacts.",
@@ -1346,18 +1399,8 @@ module TaelgarNoteLint
     end
 
     def validate_metadata_blocks(note, findings)
-      blocks = Hash.new { |hash, key| hash[key] = [] }
-      searchable = text_without_lint_payload(TaelgarNoteLint.mask_markdown_code(note.text))
-      searchable.to_enum(:scan, METADATA_BLOCK_PATTERN).each do
-        match = Regexp.last_match
-        blocks[match[1]] << [
-          match[3],
-          TaelgarNoteLint.line_number(searchable, match.begin(0)),
-          match[2],
-          match.begin(0),
-          match.end(0)
-        ]
-      end
+      blocks = note.metadata_blocks
+      searchable = note.metadata_text
 
       blocks.each do |kind, entries|
         if entries.length > 1
@@ -1452,7 +1495,7 @@ module TaelgarNoteLint
             "Temporal POV review requires a persistent %%^povNotes:v1%% text block.", line: 1)
       end
 
-      if map_required?(note) && blocks["map"].empty?
+      if map_required?(note) && !blocks.key?("map")
         add(findings, "metadata.map_missing", "error", "required",
             "Waterways, roads, and settlements require a Metadata:map block. Use the v2 skeleton and fill only supported positions.",
             line: note.field_line("typeOf") || 1,
@@ -1569,8 +1612,7 @@ module TaelgarNoteLint
     end
 
     def pov_notes_present?(note)
-      searchable = text_without_lint_payload(TaelgarNoteLint.mask_markdown_code(note.text))
-      searchable.match?(/%%\^povNotes(?::[^%\n]+)?%%/)
+      note.metadata_text.match?(/%%\^povNotes(?::[^%\n]+)?%%/)
     end
 
     def pov_notes_applicable?(note)
@@ -1581,25 +1623,21 @@ module TaelgarNoteLint
     end
 
     def valid_name_block_present?(note)
-      data = name_block_data(note)
-      data.is_a?(Array) && !data.empty? &&
+      data = note.name_entries
+      !data.empty? &&
         data.all? do |entry|
           entry.is_a?(Hash) && %w[name language].all? { |field| !entry[field].to_s.strip.empty? }
         end
-    rescue Psych::Exception
-      false
     end
 
     def name_block_has_pronunciation?(note)
-      data = name_block_data(note)
-      data.is_a?(Array) && data.any? do |entry|
+      note.name_entries.any? do |entry|
         entry.is_a?(Hash) && !entry["pronunciation"].to_s.strip.empty?
       end
     end
 
     def unresolved_name_block_present?(note)
-      data = name_block_data(note)
-      data.is_a?(Array) && data.any? do |entry|
+      note.name_entries.any? do |entry|
         entry.is_a?(Hash) && value_list("openNameStatuses").include?(entry["status"].to_s)
       end
     end
@@ -1608,16 +1646,6 @@ module TaelgarNoteLint
       pronunciation = value.to_s.strip.downcase
       value_list("pronunciationPlaceholders").include?(pronunciation) ||
         value_list("pronunciationPlaceholderPrefixes").any? { |prefix| pronunciation.start_with?(prefix) }
-    end
-
-    def name_block_data(note)
-      searchable = text_without_lint_payload(TaelgarNoteLint.mask_markdown_code(note.text))
-      match = searchable.match(/%%\^Metadata:names:v1%%\s*(.*?)\s*%%\^End%%/m)
-      return nil unless match
-
-      TaelgarNoteLint.yaml_load(match[1])
-    rescue Psych::Exception
-      nil
     end
 
     def read_map_yaml_v2(payload)
@@ -2101,25 +2129,6 @@ module TaelgarNoteLint
         elsif review_block_start?(line)
           hidden = true
           line.end_with?("\n") ? "\n" : ""
-        else
-          line
-        end
-      end.join
-    end
-
-    def text_without_lint_payload(text)
-      hidden = false
-      text.lines.map do |line|
-        if hidden
-          if structured_block_end?(line)
-            hidden = false
-            line
-          else
-            line.end_with?("\n") ? "\n" : ""
-          end
-        elsif line.match?(/^\s*%%\^Lint%%\s*$/)
-          hidden = true
-          line
         else
           line
         end

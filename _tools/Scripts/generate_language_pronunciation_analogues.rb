@@ -1,12 +1,11 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-require "date"
 require "digest"
 require "json"
 require "optparse"
 require "pathname"
-require "yaml"
+require_relative "validate_taelgar_note"
 
 module TaelgarLanguagePronunciationAnalogues
   SOURCE_PATH = "Background/Languages.md"
@@ -279,14 +278,11 @@ module TaelgarLanguagePronunciationAnalogues
       next if excluded_note_path?(relative)
 
       text = path.read(encoding: "UTF-8")
-      text.scan(/%%\^Metadata:names:v1%%\s*(.*?)\s*%%\^End%%/m).each do |match|
+      next unless text.include?("%%^Metadata:names:v1%%")
+
+      TaelgarNoteLint::ParsedNote.new(relative.to_s, text).name_payloads.each do |payload|
         begin
-          entries = YAML.safe_load(
-            match.first,
-            permitted_classes: [Date, Time],
-            permitted_symbols: [],
-            aliases: true
-          )
+          entries = TaelgarNoteLint.yaml_load(payload)
           next unless entries.is_a?(Array)
 
           entries.each do |entry|

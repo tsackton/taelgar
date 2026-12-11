@@ -272,16 +272,6 @@ module TaelgarNoteLint
       disposition == "public_candidate" ? "Destination: public" : "Destination: private"
     end
 
-    def name_block_data(note)
-      match = note.body.match(/%%\^Metadata:names:v1%%\s*(.*?)\s*%%\^End%%/m)
-      return [] unless match
-
-      data = TaelgarNoteLint.yaml_load(match[1])
-      data.is_a?(Array) ? data : []
-    rescue Psych::Exception
-      []
-    end
-
     def populated_documented_value?(value)
       return false if value.nil?
       return !value.strip.empty? if value.is_a?(String)
@@ -664,7 +654,7 @@ module TaelgarNoteLint
 
       def for(note)
         values = [note.path, note.data["name"], *Array(note.data["aliases"]), note.data["ancestry"], note.data["species"]]
-        Batch.name_block_data(note).each do |entry|
+        note.name_entries.each do |entry|
           values << entry["language"] if entry.is_a?(Hash)
         end
         haystack = values.compact.join("\n")
@@ -1821,8 +1811,8 @@ module TaelgarNoteLint
       end
 
       def validate_documented_names_preserved!(live_note, staged_note, path)
-        before = Batch.name_block_data(live_note).select { |entry| entry.is_a?(Hash) && entry["status"] == "documented" }
-        after = Batch.name_block_data(staged_note).select { |entry| entry.is_a?(Hash) }
+        before = live_note.name_entries.select { |entry| entry.is_a?(Hash) && entry["status"] == "documented" }
+        after = staged_note.name_entries.select { |entry| entry.is_a?(Hash) }
         before.each do |original|
           identity = Batch.documented_name_identity(original)
           candidate = after.find { |entry| Batch.documented_name_identity(entry) == identity }

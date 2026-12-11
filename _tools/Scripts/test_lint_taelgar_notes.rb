@@ -1599,6 +1599,14 @@ class BatchLintTaelgarNotesTest < Minitest::Test
       "- {name: Documented, language: Common, pronunciation: NAYM}",
       "- {name: Documented, language: Common, status: documented}"
     )
+    example = <<~MARKDOWN
+      ```yaml
+      %%^Metadata:names:v1%%
+      - {name: Example, language: Example}
+      %%^End%%
+      ```
+    MARKDOWN
+    note = note.sub("%%^Metadata:names:v1%%", "#{example}\n%%^Metadata:names:v1%%")
     write_note(root, path, note)
     manifest, manifest_sha, review_dir, = build_workspace(root, [path])
     candidate = staged_candidate_path(review_dir, path)

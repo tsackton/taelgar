@@ -16,6 +16,7 @@ from pathlib import Path
 import posixpath
 import re
 import subprocess
+import tempfile
 import unicodedata
 from urllib.parse import unquote
 
@@ -51,6 +52,22 @@ def under(path: str, directory: str) -> bool:
 
 def encoded(value: object) -> str:
     return json.dumps(value, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
+
+
+def write_receipt(path: Path, state: dict, *, create: bool = False) -> None:
+    """Create the first receipt exclusively and replace each subsequent checkpoint atomically."""
+    data = encoded(state)
+    if create:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("x", encoding="utf8") as stream:
+            stream.write(data)
+        return
+
+    with tempfile.TemporaryDirectory(prefix=".asset-receipt-", dir=path.parent) as directory:
+        checkpoint = Path(directory) / path.name
+        checkpoint.write_text(data, encoding="utf8")
+        checkpoint.chmod(path.stat().st_mode & 0o777)
+        checkpoint.replace(path)
 
 
 def digest_file(path: Path) -> str:

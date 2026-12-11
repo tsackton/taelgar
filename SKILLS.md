@@ -8,7 +8,7 @@ Describe the task in ordinary language, or name a skill explicitly with `$skill-
 
 For skills that write notes, [the vault tagging rules](AGENTS.md#status-lifecycle) apply to each destination. The [AI tag definitions](<_vault/Note Categorization.md#ai-tags>) explain how to use maintained references, research, and brainstorming.
 
-Session tools look up campaign IDs in `_tools/Config/campaign-registry.json` and use the bundle and note paths from the linked index notes.
+Session tools look up campaign IDs in `_tools/Config/campaign-registry.json` and use the bundle and note paths from the linked index notes. Transcription, speaker review, and source preparation require each roster participant to have a nonempty name and game role, each unique within the roster.
 
 ## Session preparation
 

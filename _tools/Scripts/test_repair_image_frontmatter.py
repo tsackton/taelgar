@@ -274,6 +274,26 @@ class ImageFrontmatterTests(unittest.TestCase):
             self.apply(report)
         self.assertEqual(before, path.read_bytes())
 
+    def test_interrupted_receipt_updates_preserve_last_checkpoint_and_note_backup(self):
+        self.put("assets/portrait.png")
+        path = self.note("A.md")
+        original = path.read_bytes()
+        plan = self.scan()
+
+        def interrupted_write(destination, data, encoding):
+            with destination.open("w", encoding=encoding) as stream:
+                stream.write(data[:12])
+            raise OSError("interrupted receipt write")
+
+        with patch.object(Path, "write_text", interrupted_write), self.assertRaisesRegex(OSError, "interrupted"):
+            self.apply(plan)
+
+        self.assertEqual(path.read_bytes(), original)
+        receipt = json.loads((self.root / "receipt.json").read_bytes())
+        self.assertEqual(receipt["status"], "in-progress")
+        self.assertEqual(receipt["completed"], [])
+        self.assertEqual(receipt["backups"]["A.md"].encode(), original)
+
     def test_cli_check_is_read_only_and_reports_replacements(self):
         self.put("assets/portrait.png")
         path = self.note(value="old.png")

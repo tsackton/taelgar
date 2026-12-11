@@ -1483,6 +1483,34 @@ class ValidateTaelgarNoteTest < Minitest::Test
     refute_includes rule_ids(report), "link.unresolved"
   end
 
+  def test_duplicate_and_invalid_names_report_the_authored_block_lines
+    validator = TaelgarNoteLint::Validator.new(root: make_vault, check_links: false)
+    text = <<~MARKDOWN
+      ---
+      tags: [person]
+      ---
+      # Names
+
+      An inline example: `%%^Metadata:names:v1%% - {name: Inline} %%^End%%`.
+      ```yaml
+      %%^Metadata:names:v1%%
+      - {name: Example}
+      %%^End%%
+      ```
+
+      %%^Metadata:names:v1%%
+      - {name: [
+      %%^End%%
+
+      %%^Metadata:names:v1%%
+      - {name: Second, language: Common}
+      %%^End%%
+    MARKDOWN
+    findings = validator.validate_text("People/Names.md", text).fetch("findings")
+    assert_equal [13], findings.select { |f| f["ruleId"] == "metadata.invalid_names_yaml" }.map { |f| f["line"] }
+    assert_equal [17], findings.select { |f| f["ruleId"] == "metadata.duplicate_names_block" }.map { |f| f["line"] }
+  end
+
   def test_dm_notes_review_uses_four_state_table_without_secret_block_influence
     root = make_vault
     write_note(

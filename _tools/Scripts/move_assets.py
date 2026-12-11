@@ -12,8 +12,8 @@ from pathlib import Path
 import shutil
 
 from find_misplaced_images import (
-    EXCLUDED_ASSET_DIRS, SCHEMA_VERSION, digest_file, encoded, ignored_paths,
-    outside_scan, proposal_checksum,
+    EXCLUDED_ASSET_DIRS, SCHEMA_VERSION, digest_file, ignored_paths,
+    outside_scan, proposal_checksum, write_receipt,
 )
 
 
@@ -86,19 +86,17 @@ def apply_plan(plan: dict, receipt: Path, *, sources: list[str] | None = None) -
     outside_scan(receipt, vault, consumers)
     if receipt.exists():
         raise ValueError(f"Receipt already exists: {receipt}. Inspect it before choosing a new receipt.")
-    receipt.parent.mkdir(parents=True, exist_ok=True)
     state = {"schemaVersion": SCHEMA_VERSION, "status": "in-progress", "vault": str(vault), "moves": []}
-    with receipt.open("x", encoding="utf8") as stream:
-        stream.write(encoded(state))
+    write_receipt(receipt, state, create=True)
     created_dirs = {str((vault / m["destination"]).parent) for m in moves if not (vault / m["destination"]).parent.exists()}
     try:
         for move in moves:
             state["pending"] = move
-            receipt.write_text(encoded(state), encoding="utf8")
+            write_receipt(receipt, state)
             transfer(vault / move["source"], vault / move["destination"], move["sha256"])
             state["moves"].append(move)
             state.pop("pending")
-            receipt.write_text(encoded(state), encoding="utf8")
+            write_receipt(receipt, state)
         for move in moves:
             if (vault / move["source"]).exists() or digest_file(vault / move["destination"]) != move["sha256"]:
                 raise ValueError(f"Post-move verification failed: {move['destination']}")
@@ -119,10 +117,10 @@ def apply_plan(plan: dict, receipt: Path, *, sources: list[str] | None = None) -
                 pass
         state["status"] = "recovery-required" if failures else "rolled-back"
         state["recoveryErrors"] = failures
-        receipt.write_text(encoded(state), encoding="utf8")
+        write_receipt(receipt, state)
         raise
     state["status"] = "verified"
-    receipt.write_text(encoded(state), encoding="utf8")
+    write_receipt(receipt, state)
     return state
 
 

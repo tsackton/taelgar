@@ -25,7 +25,7 @@ from urllib.parse import unquote
 
 import yaml
 
-from find_misplaced_images import IMAGE_EXTS, encoded, outside_scan, walk_files
+from find_misplaced_images import IMAGE_EXTS, encoded, outside_scan, walk_files, write_receipt
 
 
 SCHEMA = 1
@@ -299,11 +299,9 @@ def apply_plan(plan: dict, receipt: Path) -> dict:
             raise ValueError(f"Stale or unsafe repair: {change['note']}. Re-scan and review.")
     receipt = receipt.resolve()
     outside_scan(receipt, vault, [])
-    receipt.parent.mkdir(parents=True, exist_ok=True)
     state = {"status": "in-progress", "vault": str(vault), "changes": selected, "completed": [],
              "backups": {n: prepared[n][0].decode("utf8") for n in notes}}
-    with receipt.open("x", encoding="utf8") as stream:
-        stream.write(encoded(state))
+    write_receipt(receipt, state, create=True)
     attempted = []
     try:
         for change in selected:
@@ -314,7 +312,7 @@ def apply_plan(plan: dict, receipt: Path) -> dict:
             if (vault / note).read_bytes() != after:
                 raise ValueError(f"Post-write verification failed: {note}")
             state["completed"].append(note)
-            receipt.write_text(encoded(state), encoding="utf8")
+            write_receipt(receipt, state)
         final_index = ImageIndex(vault)
         for change in selected:
             if safe_path(vault, change["note"]).read_bytes() != prepared[change["note"]][1]:
@@ -335,10 +333,10 @@ def apply_plan(plan: dict, receipt: Path) -> dict:
             except (OSError, ValueError) as error:
                 errors.append(str(error))
         state.update(status="recovery-required" if errors else "rolled-back", recoveryErrors=errors)
-        receipt.write_text(encoded(state), encoding="utf8")
+        write_receipt(receipt, state)
         raise
     state["status"] = "verified"
-    receipt.write_text(encoded(state), encoding="utf8")
+    write_receipt(receipt, state)
     return state
 
 

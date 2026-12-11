@@ -168,12 +168,10 @@ def parse_timeline_section(lines: Sequence[str], errors: List[str]) -> List[Dict
                 "blockId": block_id,
                 "timelineKey": data.get("Timeline Key", ""),
                 "resolution": data.get("Resolution", ""),
-                "beatIds": parse_name_list(data.get("Beat IDs")),
                 "locations": parse_name_list(data.get("Locations")),
                 "npcs": parse_name_list(data.get("NPCs")),
                 "organizations": parse_name_list(data.get("Organizations")),
                 "items": parse_name_list(data.get("Items")),
-                "combatBeats": parse_name_list(data.get("Combat Beats")),
                 "short": parse_required_subsection(block_lines, "#### Short", f"timeline {block_id or heading}", errors),
                 "long": parse_subsection(block_lines, "#### Long") or "",
             }
@@ -195,7 +193,6 @@ def parse_recap_section(lines: Sequence[str], errors: List[str]) -> List[Dict[st
                 "blockId": match.group("block_id"),
                 "title": match.group("title").strip(),
                 "kind": data.get("Kind", ""),
-                "beatIds": parse_name_list(data.get("Beat IDs")),
                 "date": data.get("Date", ""),
                 "time": data.get("Time", ""),
                 "sourceRange": data.get("Source Range", ""),
@@ -246,7 +243,6 @@ def parse_combat_section(lines: Sequence[str], errors: List[str]) -> List[Dict[s
             {
                 "blockId": match.group("block_id"),
                 "title": match.group("title").strip(),
-                "beatIds": parse_name_list(data.get("Beat IDs")),
                 "enemies": parse_name_list(data.get("Enemies")),
                 "contextOutcome": data.get("Context / Outcome", ""),
             }

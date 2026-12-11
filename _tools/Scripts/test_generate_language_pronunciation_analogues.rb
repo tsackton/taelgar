@@ -105,4 +105,38 @@ class GenerateLanguagePronunciationAnaloguesTest < Minitest::Test
       assert_equal ["Amani"], audit.fetch("uncovered").map { |entry| entry.fetch("language") }
     end
   end
+
+  def test_audit_reads_all_authored_blocks_and_reports_their_yaml_errors
+    Dir.mktmpdir do |directory|
+      root = Pathname.new(directory)
+      root.join("Names.md").write(<<~MARKDOWN)
+        ```yaml
+        %%^Metadata:names:v1%%
+        - {language: Fenced}
+        %%^End%%
+        ```
+        %%^Metadata:names:v1%%
+        - {language: First}
+        %%^End%%
+        %%^Metadata:names:v1%%
+        - {language: [
+        %%^End%%
+        %%^Metadata:names:v1%%
+        - {language: Second}
+        %%^End%%
+        %%^Lint%%
+        Suggested examples:
+        %%^Metadata:names:v1%%
+        - {language: Report}
+        %%^End%%
+        %%^Metadata:names:v1%%
+        - {language: Another example}
+        %%^End%%
+        %%^End%%
+      MARKDOWN
+      audit = TaelgarLanguagePronunciationAnalogues.audit_name_languages(root, {"families" => [], "languages" => []})
+      assert_equal %w[First Second], audit.fetch("uncovered").map { |entry| entry.fetch("language") }
+      assert_equal ["Names.md"], audit.fetch("parseErrors").map { |entry| entry.fetch("path") }
+    end
+  end
 end

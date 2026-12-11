@@ -18,6 +18,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
 from campaign_registry import containing_vault
+from participant_roster import load_roster
 from session_bundles import resolve_bundle, session_manifest, session_number
 
 
@@ -336,70 +337,10 @@ def normalize_session_note_config(value: Any) -> Optional[Dict[str, str]]:
 
 
 def load_participants(path: Path) -> List[Dict[str, Any]]:
-    resolved = path.expanduser().resolve()
-    if not resolved.exists():
-        raise SystemExit(f"Participants file not found: {resolved}")
-
-    if resolved.suffix.lower() == ".json":
-        payload = json.loads(resolved.read_text(encoding="utf-8"))
-    else:
-        payload = yaml.safe_load(resolved.read_text(encoding="utf-8"))
-
-    if not isinstance(payload, dict) or "participants" not in payload:
-        raise SystemExit(f"Expected a mapping with a 'participants' list in {resolved}")
-    payload = payload["participants"]
-    if not isinstance(payload, list):
-        raise SystemExit(f"Expected 'participants' to be a list in {resolved}")
-
-    participants = [parse_participant(item) for item in payload]
-    ensure_unique_participants(participants)
-    return participants
-
-
-def parse_participant(raw: Any) -> Dict[str, Any]:
-    if not isinstance(raw, dict):
-        raise SystemExit(f"Invalid participant {raw!r}; expected a mapping.")
-
-    name = str(raw.get("name", "")).strip()
-    game_role = str(raw.get("gameRole", "")).strip()
-    transcript_identifiers = raw.get("transcriptIdentifiers", [])
-    if isinstance(transcript_identifiers, str):
-        transcript_identifiers = [transcript_identifiers]
-    if not isinstance(transcript_identifiers, list):
-        raise SystemExit(
-            f"Invalid participant {raw!r}; transcriptIdentifiers must be a list."
-        )
-
-    if not name or not game_role:
-        raise SystemExit(
-            f"Invalid participant {raw!r}; expected non-empty name and gameRole."
-        )
-
-    return {
-        "name": name,
-        "gameRole": game_role,
-        "transcriptIdentifiers": sorted(
-            {str(item).strip() for item in transcript_identifiers if str(item).strip()}
-        ),
-    }
-
-
-def ensure_unique_participants(participants: Sequence[Dict[str, Any]]) -> None:
-    seen_names: set[str] = set()
-    seen_roles: set[str] = set()
-    seen_transcript_ids: set[str] = set()
-
-    for participant in participants:
-        if participant["name"] in seen_names:
-            raise SystemExit(f"Duplicate participant name: {participant['name']}")
-        if participant["gameRole"] in seen_roles:
-            raise SystemExit(f"Duplicate participant gameRole: {participant['gameRole']}")
-        seen_names.add(participant["name"])
-        seen_roles.add(participant["gameRole"])
-        for transcript_identifier in participant["transcriptIdentifiers"]:
-            if transcript_identifier in seen_transcript_ids:
-                raise SystemExit(f"Duplicate transcript identifier: {transcript_identifier}")
-            seen_transcript_ids.add(transcript_identifier)
+    try:
+        return load_roster(path, yaml_module=yaml, allow_empty=True)
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc
 
 
 def build_participant_index(participants: Sequence[Dict[str, Any]]) -> Dict[str, Dict[str, Dict[str, Any]]]:
