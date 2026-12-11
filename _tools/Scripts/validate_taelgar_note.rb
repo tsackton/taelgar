@@ -181,7 +181,7 @@ module TaelgarNoteLint
   end
 
   def read_text(path)
-    decode_utf8(path).first
+    File.read(path, mode: "rb:UTF-8").scrub
   end
 
   def map_block_template(type)
@@ -199,21 +199,16 @@ module TaelgarNoteLint
     ["%%^Metadata:map:v2%%", "locations:", "  - map: world", *entry, "%%^End%%"].join("\n")
   end
 
-  def decode_utf8(path)
-    text = File.binread(path.to_s).force_encoding(Encoding::UTF_8)
-    valid = text.valid_encoding?
-    [valid ? text : text.scrub, valid]
-  end
-
   class ParsedNote
     attr_reader :body, :body_start_line, :data, :field_lines, :field_order,
                 :frontmatter_lines, :path, :text, :yaml_error
 
     def initialize(path, text)
       @path = path
-      @text = text
+      @valid_encoding = text.valid_encoding?
+      @text = @valid_encoding ? text : text.scrub
       @data = {}
-      @body = text
+      @body = @text
       @body_start_line = 1
       @frontmatter_lines = []
       @field_lines = {}
@@ -227,16 +222,22 @@ module TaelgarNoteLint
       @frontmatter_state
     end
 
+    def valid_encoding?
+      @valid_encoding
+    end
+
     def tags
       value = @data["tags"]
       value.is_a?(Array) ? value.map(&:to_s) : []
     end
 
     def identity_names
-      names = [Pathname.new(@path).basename(".md").to_s, @data["name"]]
       aliases = @data["aliases"]
-      names.concat(aliases) if aliases.is_a?(Array)
-      names.map(&:to_s).map(&:strip).reject(&:empty?).uniq
+      (primary_names + (aliases.is_a?(Array) ? aliases.map { |name| name.to_s.strip } : [])).reject(&:empty?).uniq
+    end
+
+    def primary_names
+      [Pathname.new(@path).basename(".md").to_s.strip, @data["name"].to_s.strip].reject(&:empty?).uniq
     end
 
     def field_line(field)
@@ -571,12 +572,12 @@ module TaelgarNoteLint
     # Matches the image formats supported by repair_image_frontmatter.py.
     IMAGE_EXTENSIONS = %w[.png .jpg .jpeg .gif .webp .svg .avif .bmp .tif .tiff .heic].freeze
 
-    def initialize(root)
+    def initialize(root, notes: {})
       @root = root
       @by_filename = Hash.new { |hash, key| hash[key] = [] }
       @by_identity = Hash.new { |hash, key| hash[key] = [] }
       @by_path = {}
-      build
+      build(notes)
     end
 
     def resolve(target, source_path = nil)
@@ -663,7 +664,7 @@ module TaelgarNoteLint
       end
     end
 
-    def build
+    def build(notes)
       Dir.glob(@root.join("**", "*.md").to_s, File::FNM_DOTMATCH).sort.each do |absolute|
         path = Pathname.new(absolute)
         rel = TaelgarNoteLint.relative_path(@root, path)
@@ -675,8 +676,7 @@ module TaelgarNoteLint
         filename = path.basename(".md").to_s
         @by_filename[TaelgarNoteLint.normalize(filename)] << rel
 
-        text = TaelgarNoteLint.read_text(path)
-        parsed = ParsedNote.new(rel, text)
+        parsed = notes.fetch(rel) { ParsedNote.new(rel, TaelgarNoteLint.read_text(path)) }
         names = parsed.identity_names
         names.each { |name| @by_identity[TaelgarNoteLint.normalize(name)] << rel }
       rescue Errno::ENOENT, Errno::EACCES
@@ -781,25 +781,19 @@ module TaelgarNoteLint
       absolute = Pathname.new(path)
       absolute = @root.join(absolute) unless absolute.absolute?
       rel = TaelgarNoteLint.relative_path(@root, absolute)
-      text, valid_encoding = TaelgarNoteLint.decode_utf8(absolute)
-      report = validate_text(rel, text)
-      unless valid_encoding
-        report["findings"] << {
-          "ruleId" => "file.invalid_utf8",
-          "severity" => "error",
-          "class" => "required",
-          "message" => "The Markdown file contains bytes that are not valid UTF-8.",
-          "line" => 1
-        }
-        report["findings"].sort_by! { |finding| finding_sort_key(finding) }
-        report["summary"] = summarize(report["findings"])
-      end
-      report
+      validate_text(rel, File.read(absolute, mode: "rb:UTF-8"))
     end
 
     def validate_text(path, text)
-      note = ParsedNote.new(path, text)
+      validate_note(ParsedNote.new(path, text))
+    end
+
+    def validate_note(note)
       findings = []
+      unless note.valid_encoding?
+        add(findings, "file.invalid_utf8", "error", "required",
+            "The Markdown file contains bytes that are not valid UTF-8.", line: 1)
+      end
       dm_applicable = local_dm_review_applicable?(note)
       dm_sources = @dm_scanner && dm_applicable ? @dm_scanner.mentions(note) : []
 
@@ -822,8 +816,8 @@ module TaelgarNoteLint
         "schemaVersion" => SCHEMA_VERSION,
         "validatorVersion" => VERSION,
         "note" => {
-          "path" => path,
-          "name" => note.data["name"] || Pathname.new(path).basename(".md").to_s,
+          "path" => note.path,
+          "name" => note.data["name"] || Pathname.new(note.path).basename(".md").to_s,
           "profile" => profile_for(note),
           "authority" => source_authority(note),
           "statuses" => statuses
@@ -2188,13 +2182,14 @@ module TaelgarNoteLint
       @working_tree_cache = {}
     end
 
-    def scan(note_report, linted_at: nil)
+    def scan(note_report, linted_at: nil, target: nil)
       return { "baselineRef" => nil, "candidates" => [], "skipped" => "No Git baseline supplied." } unless @baseline_ref
 
       freshness_time = linted_at || @default_linted_at
       target_path = note_report.fetch("note").fetch("path")
-      target_names = target_identity_names(target_path)
-      target_plain_names = target_primary_names(target_path)
+      target ||= ParsedNote.new(target_path, TaelgarNoteLint.read_text(@root.join(target_path)))
+      target_names = target.identity_names
+      target_plain_names = target.primary_names
       candidates = changed_paths.each_with_object([]) do |path, selected|
         next if path == target_path
         next unless invention_source?(path)
@@ -2245,17 +2240,6 @@ module TaelgarNoteLint
       return true if path.end_with?("beat-facts.json")
 
       path.end_with?(".md") && File.basename(path) != "AGENTS.md"
-    end
-
-    def target_identity_names(path)
-      parsed = ParsedNote.new(path, TaelgarNoteLint.read_text(@root.join(path)))
-      parsed.identity_names
-    end
-
-    def target_primary_names(path)
-      parsed = ParsedNote.new(path, TaelgarNoteLint.read_text(@root.join(path)))
-      [Pathname.new(path).basename(".md").to_s, parsed.data["name"]]
-        .map(&:to_s).map(&:strip).reject(&:empty?).uniq
     end
 
     def mention_lines(path, text, target_path, target_names, target_plain_names)

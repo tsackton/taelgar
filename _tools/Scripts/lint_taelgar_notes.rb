@@ -671,35 +671,57 @@ module TaelgarNoteLint
       end
     end
 
+    # Record the file identity before ParsedNote scrubs invalid UTF-8 for inspection.
+    class PreparationNote < ParsedNote
+      attr_reader :file_info
+
+      def self.read(root, path)
+        absolute = root.join(path)
+        raise BatchError, "Note does not exist: #{path}" unless absolute.file?
+
+        File.open(absolute, "rb:UTF-8") { |file| new(path, file.read, file.mtime) }
+      rescue Errno::ENOENT, Errno::EISDIR
+        raise BatchError, "Note does not exist: #{path}"
+      end
+
+      def self.read_paths(root, paths)
+        paths.map { |path| Batch.relative_note_path(root, path) }.uniq.sort.map do |path|
+          Batch.ensure_lintable_path!(path)
+          read(root, path)
+        end
+      end
+
+      def initialize(path, text, mtime)
+        @file_info = { "sha256" => Batch.sha256(text), "bytes" => text.bytesize, "modifiedAt" => mtime.iso8601(6) }
+        super(path, text)
+      end
+    end
+
     class Preparer
       def initialize(root:, force_dm_notes_review: false)
         @root = Pathname.new(root).expand_path
         @force_dm_notes_review = force_dm_notes_review
-        @index = NoteIndex.new(@root)
-        @validator = Validator.new(
-          root: @root,
-          check_links: true,
-          index: @index,
-          force_dm_notes_review: force_dm_notes_review
-        )
         @baselines = GitBaselineResolver.new(@root)
-        @freshness_scanners = {}
         @dm_dossiers = DMEvidenceDossier.new(@root)
         @language_guidance = LanguageGuidance.new(@root)
       end
 
       def prepare(paths)
-        relative_paths = paths.map { |path| Batch.relative_note_path(@root, path) }.uniq.sort
-        raise BatchError, "No notes were selected." if relative_paths.empty?
-        relative_paths.each { |path| Batch.ensure_lintable_path!(path) }
+        prepare_notes(PreparationNote.read_paths(@root, paths))
+      end
 
-        notes = relative_paths.map do |path|
-          absolute = @root.join(path)
-          raise BatchError, "Note does not exist: #{path}" unless absolute.file?
+      def prepare_notes(notes)
+        raise BatchError, "No notes were selected." if notes.empty?
 
-          ParsedNote.new(path, TaelgarNoteLint.read_text(absolute))
-        end
         notes.each { |note| Batch.ensure_objectively_lintable_note!(note) }
+        @index = NoteIndex.new(@root, notes: notes.to_h { |note| [note.path, note] })
+        @validator = Validator.new(
+          root: @root,
+          check_links: true,
+          index: @index,
+          force_dm_notes_review: @force_dm_notes_review
+        )
+        @freshness_scanners = {}
         @validator.preload_dm_notes(notes)
 
         records = notes.map { |note| prepare_note(note) }
@@ -717,8 +739,7 @@ module TaelgarNoteLint
       private
 
       def prepare_note(note)
-        absolute = @root.join(note.path)
-        report = @validator.validate_path(note.path)
+        report = @validator.validate_note(note)
         freshness = freshness_for(note, report)
         dm_sources = @validator.dm_sources(note)
         dm_evidence = @dm_dossiers.build(dm_sources)
@@ -727,11 +748,7 @@ module TaelgarNoteLint
         routing = routing_for(note, freshness, dm_freshness, report)
         {
           "path" => note.path,
-          "file" => {
-            "sha256" => Batch.file_sha256(absolute),
-            "bytes" => File.size(absolute),
-            "modifiedAt" => File.mtime(absolute).iso8601(6)
-          },
+          "file" => note.file_info,
           "priorCompletionState" => Batch.completion_state(note),
           "routing" => routing,
           "deterministic" => report,
@@ -762,7 +779,8 @@ module TaelgarNoteLint
           index: @index,
           baseline_ref: baseline.fetch("ref")
         )
-        scanner.scan(report, linted_at: Batch.canonical_state_value(linted_at)).merge("baselineKind" => baseline.fetch("kind"))
+        scanner.scan(report, linted_at: Batch.canonical_state_value(linted_at), target: note)
+               .merge("baselineKind" => baseline.fetch("kind"))
       end
 
       def dm_freshness_for(note, sources)
@@ -1964,34 +1982,18 @@ module TaelgarNoteLint
           raise BatchError, "Broad linted-note discovery cannot be combined with named targets; resolve the user's scope first."
         end
         root = options[:root].expand_path
-        paths = discover_paths(root, options)
-        paths.concat(@argv)
-        paths = paths.map { |path| Batch.relative_note_path(root, path) }.uniq.sort
-        paths.each { |path| Batch.ensure_lintable_path!(path) }
-        requested_count = paths.length
-        skipped_no_reviewable_prose = []
-        paths.reject! do |path|
-          absolute = root.join(path)
-          next false unless absolute.file?
-
-          note = ParsedNote.new(path, TaelgarNoteLint.read_text(absolute))
-          next false if Batch.objectively_lintable_note?(note)
-
-          skipped_no_reviewable_prose << path
-          true
-        end
-        lintable_candidate_count = paths.length
-        unless options[:re_lint]
-          paths.reject! do |path|
-            absolute = root.join(path)
-            next false unless absolute.file?
-
-            note = ParsedNote.new(path, TaelgarNoteLint.read_text(absolute))
-            Batch.valid_completion_pair?(note)
-          end
-        end
-        skipped_already_linted = lintable_candidate_count - paths.length
-        if paths.empty?
+        notes = if options[:all_linted] || options[:stale]
+                  discover_notes(root, options)
+                else
+                  PreparationNote.read_paths(root, @argv)
+                end
+        requested_count = notes.length
+        notes, skipped = notes.partition { |note| Batch.objectively_lintable_note?(note) }
+        skipped_no_reviewable_prose = skipped.map(&:path)
+        lintable_candidate_count = notes.length
+        notes.reject! { |note| Batch.valid_completion_pair?(note) } unless options[:re_lint]
+        skipped_already_linted = lintable_candidate_count - notes.length
+        if notes.empty?
           manifest = {
             "schemaVersion" => SCHEMA_VERSION,
             "validatorVersion" => VERSION,
@@ -2000,7 +2002,7 @@ module TaelgarNoteLint
             "notes" => []
           }
         else
-          manifest = Preparer.new(root: root, force_dm_notes_review: options[:force_dm_review]).prepare(paths)
+          manifest = Preparer.new(root: root, force_dm_notes_review: options[:force_dm_review]).prepare_notes(notes)
         end
         selected_count = manifest.fetch("notes").length
         review_count = manifest.fetch("notes").count { |record| record.dig("routing", "reviewRecommended") }
@@ -2114,20 +2116,18 @@ module TaelgarNoteLint
         0
       end
 
-      def discover_paths(root, options)
-        return [] unless options[:all_linted] || options[:stale]
-
-        Dir.glob(root.join("**", "*.md").to_s, File::FNM_DOTMATCH).sort.each_with_object([]) do |absolute, paths|
+      def discover_notes(root, options)
+        Dir.glob(root.join("**", "*.md").to_s, File::FNM_DOTMATCH).sort.each_with_object([]) do |absolute, notes|
           relative = TaelgarNoteLint.relative_path(root, absolute)
           next if File.basename(relative) == "AGENTS.md"
           next unless Batch.lintable_path?(relative)
 
-          note = ParsedNote.new(relative, TaelgarNoteLint.read_text(absolute))
+          note = PreparationNote.read(root, relative)
           has_lint_state = note.data.key?("lintedAt") || note.data.key?("lintVersion")
           next unless has_lint_state
           next if options[:stale] && Batch.canonical_state_value(note.data["lintVersion"]) == VERSION
 
-          paths << relative
+          notes << note
         end
       end
 

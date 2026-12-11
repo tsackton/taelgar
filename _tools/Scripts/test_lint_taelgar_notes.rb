@@ -232,6 +232,59 @@ class BatchLintTaelgarNotesTest < Minitest::Test
     assert_equal TaelgarNoteLint::VERSION, manifest.fetch("validatorVersion")
   end
 
+  def test_preparer_keeps_selected_note_evidence_and_hash_from_before_a_concurrent_edit
+    root = make_vault
+    path = "People/Scholar.md"
+    original = person_note("Alpha Person", linted: true)
+    changed = person_note("A Different Person").sub("language: Common", "language: Northros")
+    write_note(root, path, original)
+    git(root, "init", "-q")
+    git(root, "add", ".")
+    git(root, "-c", "user.name=Lint Test", "-c", "user.email=lint-test@example.invalid", "commit", "-qm", "base",
+        env: { "GIT_AUTHOR_DATE" => COMPLETED_AT, "GIT_COMMITTER_DATE" => COMPLETED_AT })
+    source = "Campaigns/New Evidence.md"
+    write_note(root, source, "Alpha Person gained a title.\n")
+    File.utime(Time.iso8601(COMPLETED_AT), Time.iso8601(COMPLETED_AT), File.join(root, source))
+    preparer = TaelgarNoteLint::Batch::Preparer.new(root: root)
+    batch = TaelgarNoteLint::Batch
+    check_eligibility = batch.method(:ensure_objectively_lintable_note!)
+    edit_after_check = lambda do |note|
+      check_eligibility.call(note).tap { write_note(root, path, changed) if note.path == path }
+    end
+    manifest = batch.stub(:ensure_objectively_lintable_note!, edit_after_check) { preparer.prepare([path]) }
+    record = manifest.fetch("notes").first
+
+    assert_equal ["Common"], record.dig("languageGuidance", "entries").map { |entry| entry.fetch("language") }
+    assert_equal [source], record.dig("freshness", "candidates").map { |entry| entry.fetch("path") }
+    assert_equal ["Alpha Person", original.bytesize, Digest::SHA256.hexdigest(original)],
+                 [record.dig("deterministic", "note", "name"), record.dig("file", "bytes"), record.dig("file", "sha256")]
+    Dir.mktmpdir("lint-review.") do |review_dir|
+      error = assert_raises(TaelgarNoteLint::Batch::BatchError) do
+        TaelgarNoteLint::Batch::WorkspaceBuilder.new(
+          root: root, manifest: manifest, manifest_sha256: Digest::SHA256.hexdigest(JSON.generate(manifest)),
+          output_dir: review_dir
+        ).build
+      end
+      assert_includes error.message, "Live note changed after preparation"
+      assert_empty Dir.children(review_dir)
+    end
+  end
+
+  def test_preparer_hashes_raw_bytes_and_reports_invalid_utf8
+    root = make_vault
+    path = "People/Alpha Person.md"
+    raw = person_note("Alpha Person").b + "A damaged byte follows: \xff.\n".b
+    write_note(root, path, raw)
+
+    manifest = TaelgarNoteLint::Batch::Preparer.new(root: root).prepare([path])
+    record = manifest.fetch("notes").first
+    assert_equal Digest::SHA256.hexdigest(raw), record.dig("file", "sha256")
+    assert_equal raw.bytesize, record.dig("file", "bytes")
+    findings = record.dig("deterministic", "findings")
+    assert_includes findings.map { |finding| finding.fetch("ruleId") }, "file.invalid_utf8"
+    assert_equal findings.count { |finding| finding["severity"] == "error" }, record.dig("deterministic", "summary", "errors")
+  end
+
   def test_preparer_carries_the_pov_review_gate_without_changing_linter_version
     root = make_vault
     path = "Campaigns/Great Library Campaign/Session Notes/Session 1.md"
@@ -450,11 +503,11 @@ class BatchLintTaelgarNotesTest < Minitest::Test
     write_note(root, "Campaigns/.chatgpt/Linted.md", meta_note("Hidden Lint", version: "2.2"))
     cli = TaelgarNoteLint::Batch::CLI.new([])
 
-    all = cli.send(:discover_paths, Pathname.new(root), all_linted: true, stale: false)
-    stale = cli.send(:discover_paths, Pathname.new(root), all_linted: false, stale: true)
+    all = cli.send(:discover_notes, Pathname.new(root), all_linted: true, stale: false)
+    stale = cli.send(:discover_notes, Pathname.new(root), all_linted: false, stale: true)
 
-    assert_equal ["Meta/Current.md", "Meta/Stale.md"], all
-    assert_equal ["Meta/Stale.md"], stale
+    assert_equal ["Meta/Current.md", "Meta/Stale.md"], all.map(&:path)
+    assert_equal ["Meta/Stale.md"], stale.map(&:path)
   end
 
   def test_preparer_rejects_any_worldbuilding_dot_or_underscore_directory_segment
