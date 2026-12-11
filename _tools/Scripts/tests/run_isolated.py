@@ -23,6 +23,7 @@ CODE_RESOURCES = {
     # Executable dashboard blocks exercised against synthetic notes and a simulated Dataview pane.
     Path("_review/AI Review.md"),
     Path("_review/Lint Review.md"),
+    Path("Campaigns/Campaign Timeline.md"),
     Path(".agents/skills/extract-entity-passages/references/interactions.schema.json"),
     Path("_tools/Scripts/taelgar_environment/Prediction circulation areas.svg"),
 }
@@ -38,19 +39,24 @@ def test_fixture(relative: Path) -> bool:
 
 
 def copy_test_tree(destination: Path) -> None:
+    def copy_resource(relative: Path) -> None:
+        source = ROOT / relative
+        if source.is_symlink():
+            raise ValueError(f"Test inputs must not link to working data: {relative}")
+        target = destination / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+
+    for resource in CODE_RESOURCES:
+        copy_resource(resource)
     for relative_root in CODE_ROOTS:
         for directory, children, filenames in os.walk(ROOT / relative_root):
             children[:] = sorted(name for name in children if name not in SKIP_DIRS)
             for name in sorted(filenames):
                 source = Path(directory) / name
                 relative = source.relative_to(ROOT)
-                if source.suffix not in SOURCE_SUFFIXES and relative not in CODE_RESOURCES and not test_fixture(relative):
-                    continue
-                if source.is_symlink():
-                    raise ValueError(f"Test inputs must not link to working data: {relative}")
-                target = destination / relative
-                target.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(source, target)
+                if source.suffix in SOURCE_SUFFIXES or test_fixture(relative):
+                    copy_resource(relative)
     config = destination / "_tools/Config"
     config.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(destination / "_tools/Scripts/tests/fixtures/dr-calendar.json",

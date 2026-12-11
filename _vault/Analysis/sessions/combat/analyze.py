@@ -27,7 +27,7 @@ OUTPUT = Path(__file__).resolve().parent
 VAULT = OUTPUT.parents[3]
 sys.path.insert(0, str(VAULT / '_tools/Scripts'))
 from campaign_registry import campaign_bundle_directory, load_campaigns
-from session_bundles import bundle_parts, numbered_bundles, session_manifest, session_number
+from taelgar.sessions import bundle_parts, numbered_bundles, session_manifest, session_number, session_sort_key
 sys.path.insert(0, str(VAULT / '.agents/skills/extract-session-structure/scripts'))
 import render_review as review
 
@@ -63,8 +63,7 @@ def session_key(value):
 
 
 def session_order(value):
-    whole, _, point = str(session_key(value)).partition('.')
-    return int(whole), int(point) if point else -1, point
+    return session_sort_key(session_key(value))
 
 
 def session_level(config, number, positions=None, uid=None, at_end=False):

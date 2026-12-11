@@ -3,8 +3,8 @@
 Any working vault note, template, campaign registry, or generated index can be
 edited, rewritten, renamed, or deleted. Those changes must not change whether
 the code's regression tests pass. Tests may read implementation files and
-explicit test fixtures. The AI Review and Lint Review dashboards are executable
-test subjects. Their tests render synthetic notes and reports. Never seed a
+explicit test fixtures. AI Review, Lint Review and Campaign Timeline contain
+executable dashboards. Their tests render synthetic notes and reports. Never seed a
 temporary vault from working data.
 
 Use inline synthetic inputs or files under `tests/fixtures` or `tests/data`.
@@ -34,8 +34,14 @@ also exercise [Date blocks](fixtures/date-blocks.json),
 of the map cases for its independent suite. Update both copies together.
 Run the targeted checks with a Node version supported by Core.
 
+The [session numbers](fixtures/session-numbers.json) list pairs of input and
+canonical identifiers in session order. Python tests bundle lookup and ordering.
+The JavaScript tests render a synthetic Templater note and run Campaign Timeline
+with the older plugin API. Setting `TAELGARVERSE_CORE` also checks the shared
+Core comparator in the timeline.
+
 ```sh
-TAELGARVERSE_CORE=/path/to/taelgarverse-core node --test _tools/Scripts/test_core_contracts.js
+TAELGARVERSE_CORE=/path/to/taelgarverse-core node --test _tools/Scripts/test_core_contracts.js _tools/Scripts/test_session_numbers.js
 ```
 
 Run all vault regression tests without copying any working notes, templates,

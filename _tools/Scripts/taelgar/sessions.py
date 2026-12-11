@@ -14,11 +14,17 @@ PREFIX = r"[a-z0-9]+(?:-[a-z0-9]+)*"
 BUNDLE = re.compile(rf"({PREFIX})-([0-9]{{3}}|[1-9][0-9]{{3,}})(\.[0-9]+)?")
 
 
-def session_number(value: str) -> str:
+def session_number(value: str | int) -> str:
     whole, dot, fraction = str(value).partition(".")
     if not re.fullmatch(r"[0-9]+", whole) or (dot and not re.fullmatch(r"[0-9]+", fraction)):
         raise ValueError(f"Invalid session number: {value!r}")
     return str(int(whole)) + dot + fraction
+
+
+def session_sort_key(value: str | int) -> tuple[int, int, int]:
+    """Order the whole session before its parts, preserving distinct suffix widths."""
+    whole, _, point = session_number(value).partition(".")
+    return int(whole), int(point) if point else -1, len(point)
 
 
 def bundle_parts(path: Path) -> tuple[str, str]:
@@ -66,11 +72,12 @@ def registered_bundle_identity(
 
 
 def numbered_bundles(directory: Path) -> Iterator[Path]:
-    """Yield numbered bundle folders after checking the directory for duplicates."""
+    """Yield folders in session order after checking the directory for duplicates."""
     numbered, _ = _bundle_inventory(directory)
     for number, paths in numbered.items():
         _unique_bundle(number, paths)
-    yield from sorted(paths[0] for paths in numbered.values())
+    for number in sorted(numbered, key=session_sort_key):
+        yield numbered[number][0]
 
 
 def session_identity(

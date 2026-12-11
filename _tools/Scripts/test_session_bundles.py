@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -5,7 +6,7 @@ from unittest.mock import patch
 
 from session_bundles import (
     bundle_parts, numbered_bundles, registered_bundle_identity, resolve_bundle,
-    select_bundle, session_identity, session_manifest,
+    select_bundle, session_identity, session_manifest, session_number,
 )
 
 
@@ -14,6 +15,14 @@ class BundleSelectionTest(unittest.TestCase):
         workspace = tempfile.TemporaryDirectory()
         self.addCleanup(workspace.cleanup)
         self.root = Path(workspace.name)
+
+    def test_bundle_order_compares_whole_session_then_point_number(self):
+        cases = json.loads((Path(__file__).parent / "tests/fixtures/session-numbers.json").read_text())
+        for raw, expected in reversed(cases):
+            self.assertEqual(session_number(raw), expected)
+            select_bundle(self.root, raw, create=True, prefix="example").mkdir()
+        self.assertEqual([bundle_parts(path)[1] for path in numbered_bundles(self.root)],
+                         [expected for _, expected in cases])
 
     def test_manifest_identity_requires_registration_and_preserves_fractions(self):
         vault = self.root.resolve()

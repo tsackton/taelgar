@@ -1,5 +1,5 @@
 ---
-tags: [meta]
+tags: [meta, status/check/ai]
 name: Campaign Session Timeline
 noPublish: true
 ---
@@ -46,7 +46,15 @@ const formatRealWorldDate = value => {
 const fmtDR = date => date?.display ?? "";
 const fmtList = value => asArray(value).map(String).join(", ");
 const fmtSessionNumber = value => value == null ? "" : value;
-const sessionSortValue = value => value == null || value === "" ? Number.MAX_SAFE_INTEGER : Number(value);
+// Older versions of the plugin lack the session comparator. Compare digit runs
+// independently so point sessions keep their suffix, including trailing zeros.
+const sessionCollator = new Intl.Collator("en", { numeric: true });
+const sessionKey = value => /^\d+(?:\.\d+)?$/.test(value) ? String(value).replace(/^0+(?=\d)/, "") : null;
+const compareSessions = queries.compareSessionNumbers ?? ((a, b) => {
+  const left = sessionKey(a), right = sessionKey(b);
+  if (!left || !right) return Number(!left) - Number(!right);
+  return sessionCollator.compare(left, right) || left.length - right.length;
+});
 const LONG_SPAN_DAYS = 14;
 
 const sessions = dv.pages('"Campaigns"')
@@ -89,7 +97,7 @@ for (const session of sessions) {
     sessionEnd > currentEnd ||
     (sessionEnd === currentEnd && session.start.sort > current.start.sort) ||
     (sessionEnd === currentEnd && session.start.sort === current.start.sort &&
-      sessionSortValue(session.sessionNumber) > sessionSortValue(current.sessionNumber))
+      compareSessions(session.sessionNumber, current.sessionNumber) > 0)
   ) {
     latestByCampaign.set(session.campaign, session);
   }
@@ -135,7 +143,7 @@ dv.table(
     .sort((a, b) =>
       a.sort - b.sort ||
       String(a.session.campaign).localeCompare(String(b.session.campaign)) ||
-      sessionSortValue(a.session.sessionNumber) - sessionSortValue(b.session.sessionNumber) ||
+      compareSessions(a.session.sessionNumber, b.session.sessionNumber) ||
       String(a.point).localeCompare(String(b.point)) ||
       String(a.session.page.file.name).localeCompare(String(b.session.page.file.name))
     )
@@ -157,6 +165,7 @@ const laneSessions = sessions
     String(a.campaign).localeCompare(String(b.campaign)) ||
     a.start.sort - b.start.sort ||
     a.end.sort - b.end.sort ||
+    compareSessions(a.sessionNumber, b.sessionNumber) ||
     String(a.page.file.name).localeCompare(String(b.page.file.name))
   );
 
