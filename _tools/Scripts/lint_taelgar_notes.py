@@ -1383,12 +1383,11 @@ def validate_report(value, outcome: str, path: str) -> str | None:
         raise BatchError(f"Invalid Lint report in {path}: {parsed.format_error}")
     if parsed.has_checked:
         raise BatchError(f"New Lint reports must omit checked tasks: {path}")
-    dm_link = re.compile(r"\[\[_DM_/[^\]]+\]\]")
-    list_item = re.compile(r"\s*-\s+" + dm_link.pattern + r"(?:\s.*)?")
-    for line in lint.source_lines(report):
-        links = dm_link.findall(line)
-        if links and (len(links) != 1 or not list_item.fullmatch(line.rstrip("\r\n"))):
-            raise BatchError(f"Every _DM_ wikilink in a Lint report must be its own Markdown list item: {path}")
+    dm_link = re.compile(r"\[\[_DM_/[^\]\r\n]+\]\]")
+    if dm_link.findall(report) != dm_link.findall(parsed.sections.get(lint_reports.DM, "")):
+        raise BatchError(f"Every _DM_ wikilink must be a list item in DM evidence: {path}")
+    if re.search(r"%%\s*SECRET\b", lint.mask_markdown_code(report), re.I):
+        raise BatchError(f"A Lint report cannot include SECRET content: {path}")
     return report
 
 

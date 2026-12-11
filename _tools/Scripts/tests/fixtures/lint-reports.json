@@ -120,5 +120,31 @@
     "source": "---\ntags: [meta]\n---\n```md\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%^End%%\n```\n",
     "rules": [],
     "missing": true
+  },
+  {
+    "name": "commented tasks and source links",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%\n- [ ] **Warning — coverage.later_material_change:** [[HIDDEN]]\n%%\n- [ ] **Warning — coverage.later_material_change:** [[Public]] %% [[HIDDEN]] %%\n%%^End%%\n",
+    "rules": [
+      "metadata.names_unresolved_status",
+      "coverage.later_material_change"
+    ],
+    "coreProblem": true,
+    "laterLinks": "[[Public]]"
+  },
+  {
+    "name": "private comment in a proposal",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%SECRET\n- [ ] **Warning — coverage.later_material_change:** [[HIDDEN]]\n%%\n%%^End%%\n",
+    "rules": [
+      "metadata.names_unresolved_status"
+    ],
+    "coreProblem": true,
+    "rejectWrite": true
+  },
+  {
+    "name": "comment following a report is still authored content",
+    "source": "---\ntags: [meta, status/check/lint]\n---\n# Trial\n\n%%^Lint%%\n## Taelgar note lint\n\n### Applied changes\n- None.\n\n### Validated judgments\n- No additional validated judgments.\n\n### Open findings\n- [ ] **Warning — metadata.names_unresolved_status:** Check this.\n%%^End%%\n%% Preserve this sentence. %%\n",
+    "rules": [],
+    "unsafe": true,
+    "coreProblem": true
   }
 ]

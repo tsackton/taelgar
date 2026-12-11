@@ -54,19 +54,33 @@ function prepare(markdown) {
         return line.replace(/(?<!`)(`+)(?!`).*?(?<!`)\1(?!`)/g, blank);
     }).join("\n").replace(/<!--[\s\S]*?(?:-->|$)/g, blank).split("\n");
     const markers = new Map();
+    const lastContent = lines.findLastIndex(line => line.trim());
     let comment = false;
-    for (const [i, line] of masked.entries()) {
+    // Keep reminders for the evidence queues, but never count a task or display
+    // a link in a comment as part of a finding. Preserve fenced proposals.
+    const structure = masked.map((line, i) => {
+        let begin = comment ? 0 : -1;
+        const hide = end => {
+            const spaces = " ".repeat(end - begin);
+            lines[i] = lines[i].slice(0, begin) + spaces + lines[i].slice(end);
+            line = line.slice(0, begin) + spaces + line.slice(end);
+        };
         for (const token of line.matchAll(/%%\^([^%\n]+)%%|%%/g)) {
-            if (!token[1]) comment = !comment;
-            else if (!comment && token.index <= 3 && lines[i].trim() === token[0]) {
+            if (!token[1]) {
+                if (comment) hide(token.index + 2);
+                else begin = token.index;
+                comment = !comment;
+            } else if (!comment && /^ {0,3}$/.test(line.slice(0, token.index)) && lines[i].trim() === token[0]) {
                 markers.set(i, token[1].trim().toLowerCase());
             }
         }
-    }
-    return {lines, masked, markers};
+        if (comment) hide(lines[i].length);
+        return line;
+    });
+    return {lines, masked, markers, structure, lastContent};
 }
 
-function readReport({lines, masked, markers}) {
+function readReport({lines, structure, markers, lastContent}) {
     const fail = problem => ({findings: [], problem});
     const starts = [...markers].filter(([, name]) => name === "lint");
     if (starts.length !== 1) return fail(starts.length ? "Multiple Lint blocks" : "Missing or incomplete Lint block");
@@ -80,20 +94,20 @@ function readReport({lines, masked, markers}) {
             if (depth < 0) return fail("Unmatched End marker");
             if (i > start && !depth) { end = i; break; }
         } else if (i > start && depth === 1) {
-            if (/^\s*#{1,6}(?:\s|$)/.test(masked[i])) headings.push(i);
-            if (/^\s*(?:[-+*]|\d+[.)])\s+\[[^\]]?\]/.test(masked[i])) tasks.push(i);
+            if (/^\s*#{1,6}(?:\s|$)/.test(structure[i])) headings.push(i);
+            if (/^\s*(?:[-+*]|\d+[.)])\s+\[[^\]]?\]/.test(structure[i])) tasks.push(i);
         }
     }
     if (end < 0) return fail("Missing or incomplete Lint block");
-    if (lines.slice(end + 1).some(line => line.trim())) return fail("Content follows the Lint block");
-    const open = headings.filter(i => masked[i].trim() === "### Open findings");
+    if (end !== lastContent) return fail("Content follows the Lint block");
+    const open = headings.filter(i => structure[i].trim() === "### Open findings");
     if (open.length !== 1) return fail("Missing or repeated Open findings heading");
     const limit = headings.find(i => i > open[0]) ?? end;
     const findings = [];
     let problem = "", indent;
     for (const [n, i] of tasks.entries()) {
         if (i <= open[0] || i >= limit) { problem = "Task outside Open findings"; continue; }
-        if (/^\s*- \[[xX]\]/.test(masked[i])) continue;
+        if (/^\s*- \[[xX]\]/.test(structure[i])) continue;
         const match = lines[i].match(/^( {0,3})- \[ \][ \t]+\*\*(Error|Warning|Suggestion) [—–-] ([a-z][a-z0-9_]*(?:\.[a-z0-9_]+)+):\*\*[ \t]+(\S.*)$/);
         if (!match) { problem = "Unrecognized finding format"; continue; }
         indent ??= match[1];

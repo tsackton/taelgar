@@ -35,16 +35,32 @@ _COMMENT_MARKER = re.compile(_STRUCTURED_MARKER.pattern + "|%%")
 _LINE_END = re.compile(r"[ \t]*\r?$", re.M)
 
 
+def mask_comments(masked):
+    """Blank ordinary Obsidian comments while keeping structured delimiters intact."""
+    result = []
+    offset = 0
+    inside = False
+    for marker in _COMMENT_MARKER.finditer(masked):
+        if marker[1]:
+            continue
+        if inside:
+            result.append(re.sub(r"[^\r\n]", " ", masked[offset:marker.end()]))
+            offset = marker.end()
+        else:
+            result.append(masked[offset:marker.start()])
+            offset = marker.start()
+        inside = not inside
+    tail = masked[offset:]
+    result.append(re.sub(r"[^\r\n]", " ", tail) if inside else tail)
+    return "".join(result)
+
+
 def marker_lines(text, masked, start=0):
-    """Yield standalone structured tokens outside examples and ordinary comments."""
-    comment = False
-    for marker in _COMMENT_MARKER.finditer(masked, start):
-        if not marker[1]:
-            comment = not comment
-        elif not comment:
-            before = text[text.rfind("\n", 0, marker.start()) + 1:marker.start()]
-            if re.fullmatch(r" {0,3}", before) and _LINE_END.match(text, marker.end()):
-                yield marker
+    """Yield standalone structured tokens from a masked document."""
+    for marker in _STRUCTURED_MARKER.finditer(masked, start):
+        before = text[text.rfind("\n", 0, marker.start()) + 1:marker.start()]
+        if re.fullmatch(r" {0,3}", before) and _LINE_END.match(text, marker.end()):
+            yield marker
 
 
 def lint_end(markers):
@@ -78,7 +94,7 @@ def structured_blocks(text):
             end += 2
             continue
         if name == "lint":
-            closing, _ = lint_end(marker_lines(text, masked, marker.end()))
+            closing, _ = lint_end(marker_lines(text, mask_comments(masked), marker.end()))
             end = closing.end()
             continue
         closing = _STRUCTURED_MARKER.search(masked, marker.end())

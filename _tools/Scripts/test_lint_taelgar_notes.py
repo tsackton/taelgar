@@ -821,6 +821,15 @@ Preserve this sentence.
     assert "old.review" not in result.text
 
 
+def test_dm_evidence_must_be_in_its_own_section_and_each_task_needs_a_rule():
+    report = lint_report("review.current")
+    literal = report.replace("Human review is still required.", "Check the `%%SECRET` delimiter.")
+    assert batch.validate_report(literal, "open", "Trial.md") == literal
+    for extra in ("- [[_DM_/Unscoped]]", "- [ ] Missing rule.", "### DM evidence\n- [[_DM_/Test]] plus details"):
+        with pytest.raises(batch.BatchError):
+            batch.validate_report(report.replace("%%^End%%", extra + "\n%%^End%%"), "open", "Trial.md")
+
+
 def test_finalizer_replaces_old_report_containing_copy_ready_block_markers(tmp_path):
     root = make_batch_vault(tmp_path)
     path = 'Meta/Open.md'

@@ -4,7 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 import re
 
-from .blocks import lint_end, marker_lines, mask_examples
+from .blocks import lint_end, marker_lines, mask_comments, mask_examples
 
 TITLE = "## Taelgar note lint"
 APPLIED = "### Applied changes"
@@ -45,6 +45,7 @@ def read_report(source, *, masked=None):
         return None
     if masked is None:
         masked = mask_examples(source)
+    masked = mask_comments(masked)
     markers = list(marker_lines(source, masked))
     starts = [i for i, m in enumerate(markers) if m[1].strip().lower() == "lint"]
     if not starts:

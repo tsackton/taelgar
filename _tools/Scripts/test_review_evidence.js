@@ -22,6 +22,7 @@ for (const sample of cases) {
     test("shared Lint report — " + sample.name, () => {
         const parsed = reports.parse(sample.source);
         assert.deepEqual(parsed.findings.map(f => f.rule), sample.rules);
+        assert.doesNotMatch(JSON.stringify(parsed.findings), /HIDDEN/);
         if (!sample.rules.length) assert.ok(parsed.problem);
         const evidence = helpers.readEvidence(sample.source);
         assert.equal(evidence.laterChange, sample.rules.includes("coverage.later_material_change"));

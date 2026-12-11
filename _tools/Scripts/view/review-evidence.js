@@ -29,7 +29,9 @@ function sharedLines({masked, markers}) {
 function readEvidence(markdown) {
     const document = reports.prepare(markdown);
     const lines = sharedLines(document);
-    const source = lines.join("\n");
+    const report = reports.readReport(document);
+    // The report reader owns any nested examples. Keep them out of article excerpts.
+    const source = lines.slice(0, report.start).join("\n");
     const comments = [], visible = [], blocks = [];
     let povNotes = "", cursor = 0, laterChange = false;
     const laterChangeLinks = new Set();
@@ -39,13 +41,12 @@ function readEvidence(markdown) {
         if (!blocks.length) visible.push(text);
         else if (blocks.at(-1).pov) blocks.at(-1).text += text;
     }
-    const report = reports.readReport(document);
     if (report.start !== undefined && !lines[report.start].startsWith(hiddenLine)) {
         for (const finding of report.findings) {
             if (finding.rule !== "coverage.later_material_change") continue;
             // Only link from the visible task header. Proposals and DM evidence stay in the report.
-            const line = lines[finding.line];
-            if (!line.trim() || line.startsWith(hiddenLine)) continue;
+            const line = document.structure[finding.line];
+            if (!line.trim() || lines[finding.line].startsWith(hiddenLine)) continue;
             laterChange = true;
             if (!privateWording.test(line)) {
                 for (const link of line.matchAll(/\[\[[^\]\n]+\]\]/g)) laterChangeLinks.add(link[0]);
