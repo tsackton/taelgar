@@ -11,35 +11,30 @@ Mechanical repairs preserve tags and all other metadata exactly.
 from __future__ import annotations
 
 import argparse
-from collections import Counter, defaultdict
+from collections import Counter
 import difflib
 import hashlib
 import json
 import os
 from pathlib import Path
-import posixpath
 import re
 import tempfile
-import unicodedata
 from urllib.parse import unquote
 
 import yaml
 
+from taelgar.frontmatter import HEADER, header_source
+from taelgar.links import PathIndex, key
 from find_misplaced_images import IMAGE_EXTS, encoded, outside_scan, walk_files, write_receipt
 
 
 SCHEMA = 1
 WIKI = re.compile(r"!?\[\[([^\]\n]+)\]\]")
-HEADER = re.compile(r"\A(?:\ufeff)?---[ \t]*\r?\n(?P<yaml>.*?)(?P<close>^---[ \t]*(?:\r?\n|$))", re.S | re.M)
 INFRASTRUCTURE = {".obsidian", ".agents", ".codex"}
 
 
 def digest(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
-
-
-def key(value: str) -> str:
-    return unicodedata.normalize("NFC", unquote(value)).casefold()
 
 
 def safe_path(vault: Path, relative: str) -> Path:
@@ -59,11 +54,7 @@ class ImageIndex:
         self.files = sorted(p.relative_to(vault).as_posix() for p in walk_files(vault)
                             if p.is_file() and not p.is_symlink())
         self.images = [p for p in self.files if Path(p).suffix.lower() in IMAGE_EXTS]
-        self.paths, self.names, self.stems = defaultdict(list), defaultdict(list), defaultdict(list)
-        for path in self.files:
-            self.paths[key(path)].append(path)
-            self.names[key(Path(path).name)].append(path)
-            self.stems[key(Path(path).stem)].append(path)
+        self.index = PathIndex(self.files)
 
     def resolve(self, value: str, note: str) -> dict:
         match = WIKI.fullmatch(value.strip())
@@ -74,18 +65,7 @@ class ImageIndex:
             return {"status": "external", "target": target, "matches": [], "linked": linked}
         if not target or any(c in target for c in "[]|\n\r"):
             return {"status": "unsupported", "target": target, "matches": [], "linked": linked}
-        if "/" in target:
-            candidates = [target.lstrip("/"), posixpath.normpath(posixpath.join(posixpath.dirname(note), target))]
-            if target.startswith(("./", "../")):
-                candidates.reverse()
-            matches = next((self.paths[key(p)] for p in candidates if self.paths.get(key(p))), [])
-            # Obsidian also accepts an unambiguous partial path such as maps/a.png.
-            if not matches and not target.startswith(("/", "./", "../")):
-                matches = [p for p in self.files if key(p).endswith("/" + key(target))]
-        else:
-            matches = self.names.get(key(target), [])
-            if not matches and not Path(target).suffix:
-                matches = self.stems.get(key(target), [])
+        matches = self.index.matches(target, note, extensionless=True)
         status = "missing" if not matches else "ambiguous" if len(matches) > 1 else "valid"
         if status == "valid" and matches[0] not in self.images:
             status = "not-image"
@@ -93,7 +73,7 @@ class ImageIndex:
 
     def link(self, image: str) -> str:
         # Use a basename only when it uniquely identifies the file in the vault.
-        target = Path(image).name if len(self.names[key(Path(image).name)]) == 1 else image
+        target = Path(image).name if len(self.index.names[key(Path(image).name)]) == 1 else image
         if any(c in target for c in "[]|#\n\r"):
             raise ValueError("Image filename cannot be represented safely as a wikilink")
         return "[[" + target + "]]"
@@ -158,15 +138,7 @@ def repair_text(text: str, value: str) -> str:
 def note_header(path: Path) -> str:
     # Read only the header until a relevant note needs its full bytes and body.
     with path.open(encoding="utf8", newline="") as stream:
-        first = stream.readline()
-        if first.lstrip("\ufeff").strip() != "---":
-            return ""
-        lines = [first]
-        for line in stream:
-            lines.append(line)
-            if line.strip() == "---":
-                break
-        return "".join(lines)
+        return header_source(stream)
 
 
 def infrastructure_note(note: str) -> bool:

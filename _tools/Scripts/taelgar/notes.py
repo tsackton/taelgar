@@ -6,7 +6,17 @@ import re
 from typing import Any, Dict, Iterable, List, Optional
 import unicodedata
 
+import yaml
+
 from .frontmatter import read_markdown_frontmatter
+
+
+class NameLoader(yaml.SafeLoader):
+    """Keep names such as On and No as text, while respecting unquoted YAML null."""
+    yaml_implicit_resolvers = {
+        key: [rule for rule in rules if rule[0] == "tag:yaml.org,2002:null"]
+        for key, rules in yaml.SafeLoader.yaml_implicit_resolvers.items()
+    }
 
 
 def get_page_type(metadata: Dict[str, Any]) -> str:
@@ -39,21 +49,13 @@ def dedupe_notes(notes: Iterable[Dict[str, Any]]) -> List[Dict[str, Any]]:
 
 
 def normalize_aliases(value: Any) -> List[str]:
-    if value is None:
-        return []
-    if isinstance(value, str):
-        return [value]
-    if isinstance(value, list):
-        return [str(item).strip() for item in value if str(item).strip()]
-    return []
+    values = value if isinstance(value, list) else [value]
+    return [alias.strip() for alias in values if isinstance(alias, str) and alias.strip()]
 
 
 def note_names(metadata: dict) -> list[str]:
     """Display names and aliases for identity searches, excluding empty/non-string fields."""
-    aliases = metadata.get("aliases", [])
-    if not isinstance(aliases, list):
-        aliases = [aliases]
-    return [name.strip() for name in [metadata.get("name"), *aliases] if isinstance(name, str) and name.strip()]
+    return normalize_aliases(metadata.get("name")) + normalize_aliases(metadata.get("aliases"))
 
 
 def should_index_path(path: Path, vault_root: Path, generated_root: Path) -> bool:
@@ -106,7 +108,7 @@ class NoteIndex:
         for path in self.vault_root.rglob("*.md"):
             if not should_index_path(path, self.vault_root, self.generated_root):
                 continue
-            note = {"path": path, "frontmatter": read_markdown_frontmatter(path, tolerant=True)}
+            note = {"path": path, "frontmatter": read_markdown_frontmatter(path, loader=NameLoader, tolerant=True)}
             self.by_basename.setdefault(normalize_name(path.stem), []).append(note)
             aliases = note["frontmatter"].get("aliases")
             for alias in normalize_aliases(aliases):

@@ -9,7 +9,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "_tools/Scripts"))
 from taelgar.frontmatter import read_markdown_frontmatter
-from taelgar.notes import note_names, normalize_name
+from taelgar.notes import NameLoader, note_names, normalize_name
 import transcript_core as core
 from session_artifacts import object_fields
 
@@ -99,7 +99,7 @@ def collisions(vault, name, note_index=None):
         return matches
     for path in candidates:
         try:
-            data = read_markdown_frontmatter(path, tolerant=True, max_chars=65536)
+            data = read_markdown_frontmatter(path, loader=NameLoader, tolerant=True, max_chars=65536)
         except UnicodeError:
             continue
         if any(normalized(value) == normalized(name) for value in note_names(data)):

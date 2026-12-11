@@ -28,11 +28,11 @@ from .paths import LOCAL, VAULT, local_path
 if __package__ == "taelgar_environment":
     from taelgar.frontmatter import read_header, read_markdown_frontmatter
     from taelgar.maps import world_locator
-    from taelgar.notes import normalize_name, note_names
+    from taelgar.notes import NameLoader, normalize_name, note_names
 else:  # Also support python -m _tools.Scripts.taelgar_environment.<module>.
     from ..taelgar.frontmatter import read_header, read_markdown_frontmatter
     from ..taelgar.maps import world_locator
-    from ..taelgar.notes import normalize_name, note_names
+    from ..taelgar.notes import NameLoader, normalize_name, note_names
 
 STEP = 4
 CACHE_VERSION = 1
@@ -81,7 +81,7 @@ def _frontmatter(lines, loader):
 
 
 def _note_names(path):
-    metadata = read_markdown_frontmatter(path, loader=yaml.BaseLoader, tolerant=True)
+    metadata = read_markdown_frontmatter(path, loader=NameLoader, tolerant=True)
     return [normalize_name(name) for name in note_names(metadata)]
 
 

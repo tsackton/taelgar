@@ -52,3 +52,46 @@ def test_compare_against_previous_audit_in_output_directory(tmp_path):
     assert [r["target"] for r in compared["new_broken"]] == ["After"]
     current = json.loads((output / "audit.json").read_text())
     assert [r["target"] for r in current["broken"]] == ["After"]
+
+
+def test_filenames_aliases_and_stale_paths_stay_distinct(tmp_path):
+    vault = tmp_path / "vault"
+    for area in ("East", "West"):
+        (vault / area).mkdir(parents=True)
+        (vault / area / "Port.md").write_text("# Town\n")
+        (vault / area / "view.png").write_bytes(b"image")
+    (vault / "East" / "Only Note.md").write_text('\ufeff--- \r\naliases: ["Field, Port"]\r\n---\r\n')
+    (vault / "East" / "Source.md").write_text(
+        "\ufeff---\nimage: '[[view.png]]'\n---\n"
+        "[[Port]] [[West/Port#Town]] [[../West/Port.md]] [[./Only%20Note]]\n"
+        "[[Old/Only Note]] [[Field, Port]] ![[Old/view.png]] ![[West/view.png]]\n"
+        "<!-- [[Example]] -->\n> ~~~md\n> [[Example]]\n> ~~~\n"
+    )
+    output = tmp_path / "reports"
+    run_audit(vault, output)
+    report = json.loads((output / "audit.json").read_text())
+    assert report["metadata"]["total_wikilinks"] == 9
+    assert [(r["target"], r["status"]) for r in report["broken"]] == [
+        ("Old/Only Note", "obsolete-path"), ("Field, Port", "alias-only"),
+        ("Old/view.png", "missing-attachment"),
+    ]
+    assert report["broken"][0]["candidates"] == report["broken"][1]["candidates"] == ["East/Only Note.md"]
+    assert [(r["target"], r["context"], r["line"]) for r in report["ambiguous"]] == [
+        ("view.png", "frontmatter", 2), ("Port", "visible", 4),
+    ]
+    assert report["duplicate_note_stems"]["port"] == ["East/Port.md", "West/Port.md"]
+    assert not report["fragment_issues"]
+
+
+def test_index_distinguishes_missing_aliases_from_literal_names(tmp_path):
+    vault = tmp_path / "vault"
+    vault.mkdir()
+    (vault / "Empty.md").write_text("---\naliases: null\n---\n")
+    (vault / "Named.md").write_text("---\naliases: [No, On, null, 'null']\n---\n")
+    (vault / "Source.md").write_text("[[No]] [[On]] [[null]]\n")
+    run_audit(vault, tmp_path / "reports")
+    report = json.loads((tmp_path / "reports/audit.json").read_text())
+    assert len(report["broken"]) == 3
+    for record in report["broken"]:
+        assert record["status"] == "alias-only"
+        assert record["candidates"] == ["Named.md"]

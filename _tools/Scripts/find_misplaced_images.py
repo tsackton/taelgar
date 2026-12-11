@@ -8,21 +8,21 @@ roots, then use move_assets.py to apply approved entries.
 from __future__ import annotations
 
 import argparse
-from collections import Counter, defaultdict
+from collections import Counter
 import hashlib
+from io import StringIO
 import json
 import os
 from pathlib import Path
-import posixpath
 import re
 import subprocess
 import tempfile
-import unicodedata
 from urllib.parse import unquote
 
-import yaml
-
-from campaign_registry import load_campaigns
+from taelgar.campaigns import load_campaigns
+from taelgar.frontmatter import read_header
+from taelgar.links import PathIndex, key as normalize
+from taelgar.notes import normalize_tag_list
 
 SCHEMA_VERSION = 2
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif", ".bmp", ".tif", ".tiff", ".heic"}
@@ -40,10 +40,6 @@ CSS = re.compile(r"url\(\s*(['\"]?)([^)\n]+?)\1\s*\)", re.I)
 FIELD = re.compile(r"^\s*(?:-\s*)?[^:\n]+:\s*(.+?)\s*$")
 JSON_VALUE = re.compile(r'"[^"\n]+"\s*:\s*("(?:[^"\\]|\\.)*")')
 EXTENSION = re.compile(r"\.(?:png|jpe?g|gif|webp|svg|avif|bmp|tiff?|heic|mp3|m4a|wav|ogg|flac|aac|opus|webm|aiff?)\b", re.I)
-
-
-def normalize(value: str) -> str:
-    return unicodedata.normalize("NFC", unquote(value)).casefold()
 
 
 def under(path: str, directory: str) -> bool:
@@ -146,18 +142,10 @@ def source_category(relative: str, text: str, landings: set[str]) -> str:
         return "support"
     if relative in landings:
         return "campaign"
-    if text.startswith("---\n"):
-        match = re.match(r"\A---\n(.*?)\n---(?:\n|$)", text, re.S)
-        if match:
-            try:
-                metadata = yaml.safe_load(match.group(1)) or {}
-                tags = metadata.get("tags", []) if isinstance(metadata, dict) else []
-                if isinstance(tags, str):
-                    tags = [tags]
-                if isinstance(tags, list) and "session-note" in tags:
-                    return "campaign"
-            except yaml.YAMLError:
-                pass  # Conservatively treat unrecognized note metadata as regular.
+    if text.startswith(("---", "\ufeff---")):
+        metadata = read_header(StringIO(text), tolerant=True)
+        if "session-note" in normalize_tag_list(metadata.get("tags")):
+            return "campaign"
     return "regular"
 
 
@@ -183,16 +171,14 @@ def scan(vault: Path, *, media: str = "all", consumer_roots: list[Path] | None =
     selected_exts = IMAGE_EXTS | AUDIO_EXTS if media == "all" else IMAGE_EXTS if media == "images" else AUDIO_EXTS
     files = list(walk_files(vault))
     assets = {}
-    by_name, by_stem, by_path = defaultdict(list), defaultdict(list), defaultdict(list)
     note_stems = {normalize(p.stem) for p in files if p.suffix.lower() == ".md"}
     for path in files:
         if path.suffix.lower() not in IMAGE_EXTS | AUDIO_EXTS:
             continue
         relative = path.relative_to(vault).as_posix()
         assets[relative] = {"source": relative, "references": [], "mentions": []}
-        by_name[normalize(path.name)].append(relative)
-        by_stem[normalize(path.stem)].append(relative)
-        by_path[normalize(relative)].append(relative)
+    index = PathIndex(assets)
+    by_name = index.names
     names = re.compile(r"(?<![\w.-])(?:" + "|".join(re.escape(n) for n in sorted(by_name, key=lambda n: (-len(n), n))) + r")(?![\w.-])") if by_name else None
 
     def resolve(raw: str, source: str):
@@ -205,19 +191,14 @@ def scan(vault: Path, *, media: str = "all", consumer_roots: list[Path] | None =
         if target.startswith(str(vault) + "/"):
             target = target[len(str(vault)) + 1:]
         if "/" in target:
-            candidates = [target.lstrip("/"), posixpath.normpath(posixpath.join(posixpath.dirname(source), target))]
-            if target.startswith(("./", "../")):
-                candidates.reverse()
-            for candidate in candidates:
-                matches = by_path.get(normalize(candidate), [])
-                if matches:
-                    return matches, "path" if len(matches) == 1 else "ambiguous", target
-        matches = by_name.get(normalize(posixpath.basename(target)), [])
-        extensionless = not Path(target).suffix
-        if extensionless and normalize(Path(target).name) in note_stems:
+            matches = index.matches(target, source, partial=False)
+            if matches:
+                return matches, "path" if len(matches) == 1 else "ambiguous", target
+        # Report stale references as blockers even when their original path no longer resolves.
+        basename = Path(target).name
+        if not Path(target).suffix and normalize(basename) in note_stems:
             return [], "note", target
-        if not matches and extensionless:
-            matches = by_stem.get(normalize(posixpath.basename(target)), [])
+        matches = index.matches(basename, source, extensionless=True)
         if matches:
             ambiguous = len(matches) != 1
             return matches, "ambiguous" if ambiguous else "stale-path" if "/" in target else "bare", target
@@ -253,7 +234,7 @@ def scan(vault: Path, *, media: str = "all", consumer_roots: list[Path] | None =
                         except json.JSONDecodeError:
                             value = value[1:-1].replace("\\/", "/")
                     if style == "markdown" and not value.startswith("<"):
-                        value = re.split(r"\s+['\"]", value, 1)[0]
+                        value = re.split(r"\s+['\"]", value, maxsplit=1)[0]
                     if style == "wiki" or EXTENSION.search(unquote(value)):
                         tokens.append((match.start(), match.end(), style, value))
             for start, end, style, value in tokens:

@@ -53,6 +53,15 @@ class ImageFrontmatterTests(unittest.TestCase):
         self.assertEqual(self.scan()["changes"], [])
         self.assertEqual(state["backups"]["People/Person.md"].encode(), original)
 
+    def test_header_offsets_preserve_bom_crlf_and_indented_delimiters(self):
+        self.put("assets/portrait.png")
+        text = "\ufeff--- \r\nsummary: |\r\n  ---\r\nimage: portrait.png\r\n...\r\nKeep this body.\r\n"
+        path = self.put("Note.md", text)
+        plan = self.scan()
+        self.assertEqual(len(plan["changes"]), 1)
+        self.apply(plan)
+        self.assertEqual(path.read_bytes(), text.replace("portrait.png", '"[[portrait.png]]"').encode())
+
     def test_existing_links_empty_and_external_are_unchanged(self):
         self.put("assets/portrait.png")
         self.note("A.md", '"[[portrait.png|Portrait]]"')

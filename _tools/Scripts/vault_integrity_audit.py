@@ -4,12 +4,13 @@
 The scan is read-only. It scans every Markdown note Obsidian indexes, apart
 from explicitly configured source exclusions, while excluding inline and
 fenced code. Both Obsidian wikilinks and local Markdown links ending in .md are
-checked. Reports are written as JSON and TSV files.
+checked. Reports are written as JSON and TSV files. Requires PyYAML.
 """
 
 import argparse
 import csv
 import json
+from io import StringIO
 import re
 from collections import Counter, defaultdict
 from datetime import date
@@ -17,6 +18,11 @@ from difflib import SequenceMatcher
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import unquote, urlsplit
+
+from taelgar.blocks import mask_examples
+from taelgar.frontmatter import HEADER, read_header
+from taelgar.links import PathIndex
+from taelgar.notes import NameLoader, normalize_aliases, normalize_name as norm
 
 ROOT = Path('.').resolve()
 OUT = Path('/tmp/taelgar-integrity-audit')
@@ -114,67 +120,22 @@ def scanned_source(path):
     return indexed_markdown(path)
 
 
-def split_frontmatter(text):
-    lines = text.splitlines()
-    if lines and lines[0].strip() == '---':
-        for i in range(1, min(len(lines), 500)):
-            if lines[i].strip() == '---':
-                return lines[1:i], i + 1
-    return [], 0
-
-
-def yaml_scalar(value):
-    value = value.strip()
-    if len(value) >= 2 and value[0] == value[-1] and value[0] in "'\"":
-        value = value[1:-1]
-    return value.strip()
-
-
 def parse_aliases(text):
-    fm, _ = split_frontmatter(text)
-    aliases = []
-    for i, line in enumerate(fm):
-        m = re.match(r'^aliases\s*:\s*(.*)$', line, re.I)
-        if not m:
-            continue
-        rest = m.group(1).strip()
-        if rest.startswith('[') and rest.endswith(']'):
-            body = rest[1:-1]
-            aliases.extend(yaml_scalar(x) for x in re.split(r'\s*,\s*', body) if yaml_scalar(x))
-        elif rest:
-            aliases.append(yaml_scalar(rest))
-        else:
-            for sub in fm[i + 1:]:
-                mm = re.match(r'^\s+-\s+(.*)$', sub)
-                if mm:
-                    aliases.append(yaml_scalar(mm.group(1)))
-                elif sub.strip() and not sub.startswith((' ', '\t')):
-                    break
-        break
-    return [a for a in aliases if a and a not in {'[]', 'none', 'null'}]
-
-
-def strip_code_line(line, in_fence):
-    if re.match(r'^\s*(```|~~~)', line):
-        return '', not in_fence
-    if in_fence:
-        return '', in_fence
-    return re.sub(r'(`+).*?\1', '', line), in_fence
+    metadata = read_header(StringIO(text), NameLoader, tolerant=True)
+    return normalize_aliases(metadata.get('aliases'))
 
 
 def contextual_lines(text):
-    lines = text.splitlines()
-    _, body_start = split_frontmatter(text)
-    in_fence = False
+    # Keep actual frontmatter links in the report. Only mask examples in the body.
+    header = HEADER.match(text)
+    body = text
+    body_start = 0
+    if header:
+        for body_start, line in enumerate(header[0].splitlines(), 1):
+            yield body_start, line, 'frontmatter'
+        body = text[header.end():]
     in_comment = False
-    for number, original in enumerate(lines, 1):
-        line, in_fence = strip_code_line(original, in_fence)
-        if not line:
-            yield number, '', 'frontmatter' if body_start and number <= body_start else ('comment' if in_comment else 'visible')
-            continue
-        if body_start and number <= body_start:
-            yield number, line, 'frontmatter'
-            continue
+    for number, line in enumerate(mask_examples(body, mask_header=False).splitlines(), body_start + 1):
         visible_parts = []
         comment_parts = []
         pos = 0
@@ -190,10 +151,6 @@ def contextual_lines(text):
             yield number, ''.join(visible_parts), 'visible'
         if comment_parts and ''.join(comment_parts).strip():
             yield number, ''.join(comment_parts), 'comment'
-
-
-def norm(s):
-    return re.sub(r'\s+', ' ', s.strip()).casefold()
 
 
 def norm_path(s):
@@ -467,8 +424,6 @@ def main():
     md_paths = sorted(p for p in ROOT.rglob('*.md') if indexed_markdown(p))
     all_files = sorted(p for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.parts and '.backups' not in p.parts)
     notes = []
-    stems = defaultdict(list)
-    paths = defaultdict(list)
     aliases = defaultdict(list)
     note_by_path = {}
     headings = {}
@@ -479,14 +434,10 @@ def main():
         item = {'path': r, 'stem': p.stem, 'aliases': parse_aliases(text)}
         notes.append(item)
         note_by_path[r] = item
-        stems[norm(p.stem)].append(item)
-        paths[norm_path(r)].append(item)
         for a in item['aliases']:
             aliases[norm(a)].append(item)
         hs, bs = set(), set()
-        in_fence = False
-        for line in text.splitlines():
-            clean, in_fence = strip_code_line(line, in_fence)
+        for clean in mask_examples(text).splitlines():
             if not clean:
                 continue
             m = HEADING_RE.match(clean)
@@ -498,17 +449,8 @@ def main():
         headings[r] = hs
         blocks[r] = bs
 
-    attachment_basenames = defaultdict(list)
-    attachment_paths = defaultdict(list)
-    for p in all_files:
-        if p.suffix.casefold() == '.md':
-            continue
-        try:
-            r = rel(p)
-        except ValueError:
-            continue
-        attachment_basenames[norm(p.name)].append(r)
-        attachment_paths[norm(r)].append(r)
+    note_index = PathIndex(note_by_path)
+    attachments = PathIndex(rel(p) for p in all_files if p.suffix.casefold() != '.md')
 
     source_paths = [p for p in md_paths if scanned_source(p)]
     broken, ambiguous, tentative, fragment_issues = [], [], [], []
@@ -524,27 +466,10 @@ def main():
         base = base.strip()
         if not base:
             return [note_by_path[source]], 'resolved-self'
-        np = norm_path(base)
-        exact = paths.get(np, [])
-        if exact:
-            return exact, 'resolved-path'
-        if '/' in base:
-            suffix = [n for n in notes if norm_path(n['path']).endswith('/' + np)]
-            if suffix:
-                return suffix, 'resolved-path'
-        by_stem = stems.get(norm(Path(base).name.removesuffix('.md')), [])
-        if by_stem:
-            if len(by_stem) == 1:
-                return by_stem, 'resolved'
-            source_parent = Path(source).parent.parts
-            ranked = sorted(by_stem, key=lambda n: -sum(a == b for a, b in zip(source_parent, Path(n['path']).parent.parts)))
-            if len(ranked) == 1:
-                return ranked, 'resolved'
-            best_score = sum(a == b for a, b in zip(source_parent, Path(ranked[0]['path']).parent.parts))
-            next_score = sum(a == b for a, b in zip(source_parent, Path(ranked[1]['path']).parent.parts))
-            if best_score > next_score:
-                return [ranked[0]], 'resolved'
-            return by_stem, 'ambiguous'
+        paths = note_index.notes(base, source)
+        if paths:
+            matches = [note_by_path[path] for path in paths]
+            return matches, 'ambiguous' if len(paths) > 1 else 'resolved'
         by_alias = aliases.get(norm(base), [])
         if by_alias:
             return by_alias, 'alias-only'
@@ -571,7 +496,7 @@ def main():
         # wikilink (for example, Halfling.md -> alias on Halflings.md).
         matches, status = resolve_note(Path(decoded_path).stem, source)
         if status == 'alias-only':
-            return matches, 'resolved-markdown-name'
+            return matches, 'ambiguous' if len(matches) > 1 else 'resolved-markdown-name'
         if status in {'resolved', 'resolved-path', 'resolved-self'}:
             return matches, 'resolved-markdown-name'
         return matches, status
@@ -591,6 +516,7 @@ def main():
                 # The backslash is not part of the target.
                 target_part = inside.split('|', 1)[0].rstrip('\\').strip()
                 base, frag, frag_kind = fragment_parts(target_part)
+                base = unquote(base).replace('\\', '/').strip()
                 if excluded_source_target(r, base):
                     continue
                 link_count += 1
@@ -606,10 +532,12 @@ def main():
                 category_counts[cat] += 1
                 context_counts[context] += 1
                 if is_attachment:
-                    matches = attachment_paths.get(norm(base), [])
-                    if not matches:
-                        matches = attachment_basenames.get(norm(Path(base).name), [])
-                    if matches:
+                    matches = attachments.matches(base, r)
+                    if len(matches) > 1:
+                        record['status'] = 'ambiguous'
+                        record['candidates'] = matches
+                        ambiguous.append(record)
+                    elif matches:
                         record['status'] = 'resolved-attachment'
                         record['resolved_path'] = matches[0]
                     else:
@@ -626,10 +554,12 @@ def main():
                     continue
                 if status == 'missing':
                     record['status'] = 'missing'
-                    record['candidates'] = candidate_names(base, notes)
-                    if '/' in base and stems.get(norm(Path(base).name.removesuffix('.md'))):
+                    moved = note_index.notes(Path(base).name, r) if '/' in base and Path(base).name else []
+                    if moved:
                         record['status'] = 'obsolete-path'
-                        record['candidates'] = [n['path'] for n in stems[norm(Path(base).name.removesuffix('.md'))]]
+                        record['candidates'] = moved
+                    else:
+                        record['candidates'] = candidate_names(base, notes)
                     broken.append(record)
                     status_counts[record['status']] += 1
                     continue
@@ -702,13 +632,13 @@ def main():
                             and ',' not in inner and ';' not in inner
                             and not inner.endswith('-')):
                         item['classification'] = 'probable-placeholder'
-                        item['matching_notes'] = [n['path'] for n in stems.get(norm(inner), [])]
+                        item['matching_notes'] = note_index.notes(inner, r)
                         placeholders.append(item)
                     else:
                         item['classification'] = 'other-tilde-usage'
                         other_tilde.append(item)
 
-    duplicates = {k: [n['path'] for n in v] for k, v in stems.items() if len(v) > 1}
+    duplicates = {k: v for k, v in note_index.stems.items() if len(v) > 1}
     metadata = {
         'root': str(ROOT), 'indexed_markdown_notes': len(md_paths),
         'scanned_source_markdown': len(source_paths),

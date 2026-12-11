@@ -71,6 +71,12 @@ class AssetReviewTests(unittest.TestCase):
         self.assertEqual({m["category"] for m in self.scan()["moves"]}, {"campaign"})
         self.assertEqual(len(self.scan()["moves"]), 4)
 
+    def test_bom_crlf_header_and_stale_explicit_paths(self):
+        self.put("assets/stale.png")
+        self.put("assets/current.png")
+        self.put("Campaigns/S.md", "\ufeff--- \r\ntags: [session-note]\r\n---\r\n![[current.png]] ![[Old/stale.png]]")
+        self.assertEqual(self.proposed(self.scan()), {"assets/current.png": "assets/campaign/current.png"})
+
     def test_registered_landing_page_can_differ_from_its_folder_name(self):
         self.put("_tools/Config/campaign-registry.json", '{"sea": "Campaigns/_Index/Sea.md"}')
         self.put("Campaigns/_Index/Sea.md",
