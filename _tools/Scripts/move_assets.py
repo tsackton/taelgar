@@ -12,8 +12,8 @@ from pathlib import Path
 import shutil
 
 from find_misplaced_images import (
-    EXCLUDED_ASSET_DIRS, SCHEMA_VERSION, digest_file, ignored_paths,
-    outside_scan, proposal_checksum, write_receipt,
+    EXCLUDED_ASSET_DIRS, SCHEMA_VERSION, core_checkout, digest_file, ignored_paths,
+    outside_scan, proposal_checksum, publication_states, write_receipt,
 )
 
 
@@ -24,7 +24,8 @@ def check_git_exposure(vault: Path, moves: list[dict]) -> None:
             raise ValueError(f"Move would expose a Git-ignored asset: {move['source']}")
 
 
-def validate_plan(plan: dict, *, sources: list[str] | None = None) -> tuple[Path, list[dict]]:
+def validate_plan(plan: dict, *, sources: list[str] | None = None,
+                  core_root: Path | None = None) -> tuple[Path, list[dict]]:
     if plan.get("schemaVersion") != SCHEMA_VERSION:
         raise ValueError("Unsupported move-plan schema. Scan again for a fresh proposal.")
     if plan.get("proposalSha256") != proposal_checksum(plan):
@@ -54,6 +55,14 @@ def validate_plan(plan: dict, *, sources: list[str] | None = None) -> tuple[Path
         if not (vault / move["source"]).is_file():
             raise ValueError(f"Move source no longer exists: {move['source']}")
     check_git_exposure(vault, selected)
+    if policy["coreRoot"]:
+        core = core_checkout(core_root, vault)
+        if core is None or str(core) != policy["coreRoot"]:
+            raise ValueError("Select the reviewed Core checkout with --core-root, or refresh the proposal.")
+        states = publication_states(vault, core, selected)
+        for move in selected:
+            if move["publication"] != {"before": states[move["source"]], "after": states[move["destination"]]}:
+                raise ValueError(f"Publication eligibility changed since review: {move['source']}. Refresh the proposal.")
     return vault, selected
 
 
@@ -78,11 +87,14 @@ def transfer(source: Path, destination: Path, sha256: str) -> None:
         raise
 
 
-def apply_plan(plan: dict, receipt: Path, *, sources: list[str] | None = None) -> dict:
-    vault, moves = validate_plan(plan, sources=sources)
+def apply_plan(plan: dict, receipt: Path, *, sources: list[str] | None = None,
+               core_root: Path | None = None) -> dict:
+    vault, moves = validate_plan(plan, sources=sources, core_root=core_root)
     if not moves:
         raise ValueError("The proposal has no moves to apply")
     consumers = [Path(p) for p in plan["policy"]["consumerRoots"]]
+    if plan["policy"]["coreRoot"]:
+        consumers.append(Path(plan["policy"]["coreRoot"]))
     outside_scan(receipt, vault, consumers)
     if receipt.exists():
         raise ValueError(f"Receipt already exists: {receipt}. Inspect it before choosing a new receipt.")
@@ -127,6 +139,7 @@ def apply_plan(plan: dict, receipt: Path, *, sources: list[str] | None = None) -
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("plan", type=Path)
+    parser.add_argument("--core-root", type=Path, help="Core checkout used by the folder review")
     parser.add_argument("--apply", action="store_true", help="Apply the reviewed moves (otherwise dry-run)")
     parser.add_argument("--source", action="append", help="Approved vault-relative source path; repeat for a subset")
     parser.add_argument("--receipt", type=Path, help="New private receipt outside the vault; defaults beside the plan")
@@ -137,10 +150,10 @@ def main() -> None:
             receipt = args.receipt or args.plan.with_name(args.plan.stem + "-applied.json")
             if receipt.resolve() == args.plan.resolve():
                 raise ValueError("Receipt must not overwrite the proposal")
-            state = apply_plan(plan, receipt, sources=args.source)
+            state = apply_plan(plan, receipt, sources=args.source, core_root=args.core_root)
             print(f"Moved and verified {len(state['moves'])} assets. Receipt: {receipt}")
         else:
-            vault, moves = validate_plan(plan, sources=args.source)
+            vault, moves = validate_plan(plan, sources=args.source, core_root=args.core_root)
             for move in moves:
                 if digest_file(vault / move["source"]) != move["sha256"]:
                     raise ValueError(f"Source changed: {move['source']}")

@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -189,12 +190,59 @@ class AssetReviewTests(unittest.TestCase):
         self.assertFalse(plan["moves"])
         self.assertTrue(all("code-or-config-reference" in m["blockers"] for m in plan["held"]))
 
-    def test_old_index_ignored_and_report_cannot_contaminate_vault(self):
-        self.put("assets/orphan.png")
-        self.put("_review/Reports/Data Cleaning/Unlinked Assets.md", "![[orphan.png]]")
-        self.assertEqual(self.scan()["moves"][0]["category"], "unlinked")
+    def test_report_cannot_contaminate_vault(self):
         with self.assertRaisesRegex(ValueError, "outside"):
             finder.outside_scan(self.vault / "review.json", self.vault, [])
+
+    def test_review_groups_pairs_with_held_and_stationary_members(self):
+        for name in ("map.png", "map.svg", "second/Map.PNG", "second/map.SVG"):
+            self.put("assets/" + name)
+        self.put("Places/Atlas.md", "![[assets/map.svg]]\n![[assets/second/Map.PNG]]")
+        plan = self.scan()
+        self.assertEqual(plan["companionGroups"], [
+            ["assets/map.png", "assets/map.svg"], ["assets/second/Map.PNG", "assets/second/map.SVG"]])
+        lines = list(finder.review_lines(plan))
+        self.assertIn("unchecked", lines[0])
+        self.assertIn("held", next(line for line in lines if "assets/map.png ->" in line))
+        self.assertIn("assets/map.svg (stays in place)", "\n".join(lines))
+        self.assertEqual(sum("assets/second/Map.PNG (stays in place)" in line for line in lines), 1)
+
+    def test_cli_checks_core_sources_and_publication_and_rechecks_selected_moves(self):
+        core = self.home / "core"
+        src = core / "src"
+        src.mkdir(parents=True)
+        (src / "folder-exclusions.mjs").write_text("""
+export const NO_PUBLISH_MARKER = '.nopublish';
+export const isPublicationEntry = (entry, relative) =>
+  !entry.isSymbolicLink() && !entry.name.startsWith('.') && !relative.startsWith('assets/dm') &&
+  !(entry.isDirectory() && entry.name.startsWith('_'));
+""")
+        (src / "content-store.mjs").write_text("export const ASSET_TYPES = new Set(['.png']);")
+        (src / "gallery.jsx").write_text('const item = {"image": "guard.png"};')
+        for name in ("dm/trade.png", "dm/trade.svg", "_unlinked/guard.png", "hide.png", "stay.png"):
+            self.put("assets/" + name)
+        self.put("Places/Trade.md", "![[trade.png]]")
+        self.put("_sessions/recap.md", "- Image: stay.png")
+        plan_file = self.home / "plan.json"
+        result = subprocess.run([sys.executable, "-B", finder.__file__, "--vault", str(self.vault),
+                                 "--output", str(plan_file)], capture_output=True, text=True, check=True,
+                                env={**os.environ, "TAELGARVERSE_CORE": str(core)})
+        plan = json.loads(plan_file.read_text())
+        rows = {r["source"]: r for r in plan["moves"] + plan["held"]}
+        self.assertEqual(rows["assets/dm/trade.png"]["publication"], {"before": False, "after": True})
+        self.assertEqual(rows["assets/hide.png"]["publication"], {"before": True, "after": False})
+        self.assertEqual(rows["assets/dm/trade.svg"]["publication"], {"before": False, "after": False})
+        self.assertEqual(rows["assets/stay.png"]["publication"], {"before": True, "after": True})
+        guard = rows["assets/_unlinked/guard.png"]
+        self.assertIn("code-or-config-reference", guard["blockers"])
+        self.assertEqual(guard["references"][0]["source"], str(src / "gallery.jsx"))
+        self.assertIn("BECOMES ELIGIBLE", result.stdout)
+        self.assertIn("BECOMES EXCLUDED", result.stdout)
+        self.assertIn("PNG/SVG companions", result.stdout)
+        mover.validate_plan(plan, sources=["assets/stay.png"], core_root=core)
+        self.put("assets/campaign/.nopublish", "")
+        with self.assertRaisesRegex(ValueError, "Publication eligibility changed"):
+            mover.validate_plan(plan, sources=["assets/stay.png"], core_root=core)
 
     def test_ignored_assets_cannot_be_exposed_by_move(self):
         subprocess.run(["git", "init", "-q", str(self.vault)], check=True)

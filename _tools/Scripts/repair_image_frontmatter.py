@@ -341,7 +341,13 @@ def main() -> None:
                 outside_scan(args.output, vault.resolve(), [])
                 args.output.parent.mkdir(parents=True, exist_ok=True)
                 args.output.write_text(encoded(report), encoding="utf8")
-            print(f"Read-only check: {len(report['changes'])} proposed repairs; {json.dumps(report['summary'], sort_keys=True)}")
+            statuses = report["summary"]
+            broken = statuses.get("missing", 0) + statuses.get("not-image", 0)
+            changes = Counter(change["kind"] for change in report["changes"])
+            counts = [(broken, "broken reference"), (changes["link"], "optional wikilink conversion"),
+                      (changes["replace"], "selected replacement")]
+            print("Read-only check: " + ", ".join(f"{n} {label}{'' if n == 1 else 's'}" for n, label in counts) + ".")
+            print(f"Property status counts: {json.dumps(statuses, sort_keys=True)}")
             for row in report["entries"]:
                 if row["status"] not in {"valid", "empty"}:
                     print(f"{row['status']}: {row['note']} — {row.get('current', '')}")

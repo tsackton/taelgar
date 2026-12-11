@@ -27,9 +27,13 @@ same way, including the width, and produce equivalent table Markdown. The two
 formats can coexist during a gradual conversion; no table-query rewrite is
 needed just for linking image properties.
 
-Present the safe conversion count and affected notes as one batch. These are
-mechanical frontmatter repairs: the user explicitly requires changing only the
-`image:` scalar and preserving every tag exactly. Do not add `status/check/ai`
+Report missing targets and targets that resolve to non-image files as broken
+references. Present valid bare filenames as optional wikilink conversions,
+with their count and affected notes. Report ambiguous targets, external URLs,
+and properties needing manual review under their own statuses.
+
+For an approved conversion or replacement, change only the
+`image:` scalar and preserve every tag exactly. Do not add `status/check/ai`
 or any other status marker for this operation. Read the affected notes and
 preserve all unrelated metadata, formatting, comments, and body text.
 Approval to write the tool is not approval to apply its newly discovered repairs.

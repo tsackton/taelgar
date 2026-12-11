@@ -24,14 +24,16 @@ from taelgar.frontmatter import read_header
 from taelgar.links import PathIndex, key as normalize
 from taelgar.notes import normalize_tag_list
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
+CORE_INPUTS = ("src", "obsidian", "packages", "scripts", "public", "schemas",
+               "config.json", "config.local.json", "wrangler.json")
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif", ".bmp", ".tif", ".tiff", ".heic"}
 AUDIO_EXTS = {".mp3", ".m4a", ".wav", ".ogg", ".flac", ".aac", ".opus", ".webm", ".aif", ".aiff"}
-TEXT_EXTS = {".md", ".canvas", ".json", ".yaml", ".yml", ".html", ".css", ".js", ".mjs", ".ts", ".py", ".rb", ".sh", ".txt", ".svg"}
+TEXT_EXTS = {".md", ".canvas", ".json", ".yaml", ".yml", ".html", ".css", ".js", ".mjs", ".cjs", ".jsx", ".ts", ".tsx", ".py", ".rb", ".sh", ".ps1", ".txt", ".svg"}
 EXCLUDED_ASSET_DIRS = ("assets/_incoming", "assets/pc-references")
 BUCKETS = {"campaign": "campaign", "dm": "dm", "worldbuilding": "worldbuilding", "unlinked": "_unlinked"}
 SKIP_DIRS = {".git", ".backups", ".secrets", ".secrets-v2", ".trash", ".venv", "node_modules", "__pycache__", ".pytest_cache"}
-CODE_EXTS = {".js", ".mjs", ".ts", ".py", ".rb", ".sh", ".css", ".txt"}
+CODE_EXTS = {".js", ".mjs", ".cjs", ".jsx", ".ts", ".tsx", ".py", ".rb", ".sh", ".ps1", ".css", ".txt"}
 WIKI = re.compile(r"!?\[\[([^\]\n]+)\]\]")
 MARKDOWN = re.compile(r"!?\[[^\]\n]*\]\((<[^>\n]+>|[^)\n]+)\)")
 MARKDOWN_REFERENCE = re.compile(r"^\s*\[[^\]\n]+\]:\s*(<[^>\n]+>|\S+)")
@@ -99,7 +101,7 @@ def walk_files(root: Path, *, external: bool = False):
 def is_source(path: Path, relative: str) -> bool:
     if path.suffix.lower() not in TEXT_EXTS or path.is_symlink():
         return False
-    if relative in {"_review/Reports/Data Cleaning/Unlinked Assets.md", "_tools/Cache/worldbuilding_discussion_index.json", "_tools/Config/metadata.json"}:
+    if relative == "_tools/Config/metadata.json":
         return False
     if relative.startswith(".obsidian/workspace"):
         return False
@@ -159,9 +161,41 @@ def ignored_paths(vault: Path, paths: list[str]) -> set[str]:
     return set(filter(None, result.stdout.split("\0")))
 
 
-def scan(vault: Path, *, media: str = "all", consumer_roots: list[Path] | None = None) -> dict:
+def core_checkout(requested: Path | None, vault: Path) -> Path | None:
+    configured = requested or os.environ.get("TAELGARVERSE_CORE")
+    candidates = [Path(configured).expanduser()] if configured else [
+        vault.resolve().parent / "taelgarverse-core", Path.home() / "RPGs/taelgarverse-core"]
+    for root in candidates:
+        if (root / "src/folder-exclusions.mjs").is_file() and (root / "src/content-store.mjs").is_file():
+            return root.resolve()
+    if configured:
+        raise ValueError(f"Core publication modules are missing in {configured}")
+    return None
+
+
+def publication_states(vault: Path, core: Path | None, moves: list[dict]) -> dict:
+    paths = sorted({move[key] for move in moves for key in ("source", "destination")})
+    if core is None or not paths:
+        return dict.fromkeys(paths)
+    helper = Path(__file__).with_name("asset_publication.mjs")
+    result = subprocess.run(["node", str(helper), str(core), str(vault)], input=json.dumps(paths),
+                            capture_output=True, text=True)
+    if result.returncode:
+        raise ValueError(f"Core publication check failed in {core}: {result.stderr.strip()}")
+    states = json.loads(result.stdout)
+    if set(states) != set(paths) or not all(isinstance(value, bool) for value in states.values()):
+        raise ValueError("Incomplete result from the Core publication check")
+    return states
+
+
+def scan(vault: Path, *, media: str = "all", consumer_roots: list[Path] | None = None,
+         core_root: Path | None = None) -> dict:
     vault = vault.resolve()
-    consumers = sorted({p.resolve() for p in (consumer_roots or [])}, key=str)
+    consumers = set(p.resolve() for p in (consumer_roots or []))
+    if core_root is not None:
+        core_root = core_root.resolve()
+        consumers.update(core_root / p for p in CORE_INPUTS if (core_root / p).exists())
+    consumers = sorted(consumers, key=str)
     if media not in {"all", "images", "audio"}:
         raise ValueError("media must be all, images, or audio")
     if not (vault / "assets").is_dir():
@@ -330,12 +364,54 @@ def scan(vault: Path, *, media: str = "all", consumer_roots: list[Path] | None =
         if move["source"] in ignored and move["destination"] not in ignored:
             moves.remove(move)
             held.append({**move, "blockers": ["would-expose-git-ignored-asset"]})
+    review = moves + held
+    publication = publication_states(vault, core_root, review)
+    for move in review:
+        move["publication"] = {"before": publication[move["source"]], "after": publication[move["destination"]]}
+    pairs = {}
+    for name in assets:
+        path = Path(name)
+        if under(name, "assets") and path.suffix.lower() in {".png", ".svg"}:
+            pairs.setdefault((path.parent, normalize(path.stem)), []).append(name)
+    proposed = {move["source"] for move in review}
+    groups = [sorted(members) for members in pairs.values() if proposed.intersection(members)
+              and len({Path(name).suffix.lower() for name in members}) == 2]
     plan = {"schemaVersion": SCHEMA_VERSION, "vault": str(vault),
-            "policy": {"media": media, "excludedAssetDirs": list(EXCLUDED_ASSET_DIRS), "consumerRoots": [str(p) for p in consumers]},
+            "policy": {"media": media, "excludedAssetDirs": list(EXCLUDED_ASSET_DIRS),
+                       "coreRoot": str(core_root) if core_root else None, "consumerRoots": [str(p) for p in consumers]},
+            "companionGroups": sorted(groups),
             "summary": dict(sorted(summary.items())), "moves": moves,
             "held": sorted(held, key=lambda m: m["source"])}
     plan["proposalSha256"] = proposal_checksum(plan)
     return plan
+
+
+def review_lines(plan: dict):
+    rows = {m["source"]: m for m in plan["moves"] + plan["held"]}
+    def describe(name):
+        move = rows.get(name)
+        if move is None:
+            return f"{name} (stays in place)"
+        before, after = move["publication"]["before"], move["publication"]["after"]
+        if before is None:
+            label = "publication unchecked"
+        elif before != after:
+            label = "BECOMES ELIGIBLE for publication" if after else "BECOMES EXCLUDED from publication"
+        else:
+            label = "eligible for publication" if after else "excluded from publication"
+        status = "held: " + ", ".join(move["blockers"]) if move.get("blockers") else "proposed"
+        return f"{name} -> {move['destination']} ({status}, {label})"
+
+    if plan["policy"]["coreRoot"] is None:
+        yield "Core checkout unavailable. Core references and publication eligibility are unchecked."
+    paired = set()
+    for members in plan["companionGroups"]:
+        yield "PNG/SVG companions"
+        for name in members:
+            paired.add(name)
+            yield "  " + describe(name)
+    for name in sorted(rows.keys() - paired):
+        yield describe(name)
 
 
 def main() -> None:
@@ -343,15 +419,18 @@ def main() -> None:
     parser.add_argument("--vault", type=Path, default=Path(__file__).resolve().parents[2])
     parser.add_argument("--output", type=Path, required=True, help="JSON move proposal outside the vault")
     parser.add_argument("--media", choices=("all", "images", "audio"), default="all")
+    parser.add_argument("--core-root", type=Path, help="Publisher checkout (default: TAELGARVERSE_CORE or local taelgarverse-core)")
     parser.add_argument("--consumer-root", type=Path, action="append", default=[], help="Also search an external code directory or config file; repeatable")
     args = parser.parse_args()
     try:
-        outside_scan(args.output, args.vault.resolve(), [p.resolve() for p in args.consumer_root])
-        result = scan(args.vault, media=args.media, consumer_roots=args.consumer_root)
+        core = core_checkout(args.core_root, args.vault)
+        outside_scan(args.output, args.vault, args.consumer_root + ([core] if core else []))
+        result = scan(args.vault, media=args.media, consumer_roots=args.consumer_root, core_root=core)
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(encoded(result), encoding="utf8")
     except (OSError, ValueError, KeyError) as error:
         parser.exit(1, f"Scan failed: {error}\n")
+    print(*review_lines(result), sep="\n")
     print(f"{len(result['moves'])} proposed moves; {len(result['held'])} held for review. {args.output}")
 
 

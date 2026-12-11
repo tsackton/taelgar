@@ -9,7 +9,8 @@ Help the user inspect real asset folders and approve concrete batches of directo
 moves, or repair frontmatter image references. Use the maintained scripts in the
 Taelgar vault's `_tools/Scripts` directory: `find_misplaced_images.py`, `move_assets.py`,
 and `repair_image_frontmatter.py`. Read their `--help` when needed.
-The scripts require Python 3.10+ and PyYAML.
+The scripts require Python 3.10+ and PyYAML. The folder review also uses the
+local `taelgarverse-core` checkout with its supported Node version and dependencies.
 
 ## Shared scope
 
@@ -29,7 +30,8 @@ discovered changes.
 Read the selected reference in full before executing its workflow:
 
 - **Folder organization:** read [folder-organization.md](references/folder-organization.md)
-  for classification, scans, approved directory moves, recovery, and verification.
+  to check Core references, review changes in publication eligibility, see
+  PNG/SVG companions together, and apply approved directory moves.
 - **Frontmatter image repair:** read [frontmatter-image-repair.md](references/frontmatter-image-repair.md)
   for property checks, replacement selection, approved repairs, recovery, and
   verification. For a property check, go directly to this workflow; do not run

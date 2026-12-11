@@ -326,13 +326,18 @@ class ImageFrontmatterTests(unittest.TestCase):
         self.put("assets/portrait.png")
         path = self.note(value="old.png")
         before = path.read_bytes()
+        self.put("Other.md", "---\nimage: portrait.png\n---\n")
         choices = self.root / "choices.json"
         choices.write_text(json.dumps({"People/Person.md": "assets/portrait.png"}))
         output = self.root / "review.json"
-        subprocess.run([sys.executable, "-B", repair.__file__, "--vault", str(self.vault), "--replacements", str(choices),
-                        "--output", str(output)], check=True, capture_output=True)
+        result = subprocess.run([sys.executable, "-B", repair.__file__, "--vault", str(self.vault),
+                                 "--replacements", str(choices), "--output", str(output)],
+                                check=True, capture_output=True, text=True)
+        self.assertIn("1 broken reference", result.stdout)
+        self.assertIn("1 optional wikilink conversion", result.stdout)
+        self.assertIn("1 selected replacement", result.stdout)
         self.assertEqual(path.read_bytes(), before)
-        self.assertEqual(json.loads(output.read_text())["changes"][0]["kind"], "replace")
+        self.assertEqual({change["kind"] for change in json.loads(output.read_text())["changes"]}, {"link", "replace"})
 
 
 if __name__ == "__main__":

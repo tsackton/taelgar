@@ -39,29 +39,31 @@ in a private scratch directory. They can contain private DM reference paths.
 Do not create an Obsidian asset-index note: its links would contaminate the next
 scan, and the user prefers folder previews for visual review.
 
-Locate the website checkout and include its real upstream consumers. The usual
-local checkout is `/Users/tim/RPGs/taelgarverse`. Search its `taelgar-utils`
-directory, `website.json`, `ignore_spec.txt`, and `autobuild_website.sh` with
-repeatable `--consumer-root` arguments. Vault `_tools/Scripts` and Obsidian plugin code
-are already searched. Do not treat generated `docs/` or `taelgar-static/` as
-authoritative consumers. If the website checkout is unavailable, disclose that
-gap before recommending moves that could depend on it.
+The scanner checks vault notes, scripts and Obsidian plugin code, plus the source
+and configuration of the current publisher, `taelgarverse-core`. It looks for
+Core beside the vault and then in `~/RPGs/taelgarverse-core`. Set
+`TAELGARVERSE_CORE` or pass `--core-root` to select another checkout. Use
+`--consumer-root` for additional active consumers. If the scanner cannot locate
+Core, report that Core references and publication eligibility are unchecked.
 
-Example, from the vault root, after resolving the actual paths:
+Run the read-only scan from the vault root.
 
 ```sh
 python3 -B _tools/Scripts/find_misplaced_images.py \
-  --output /private/tmp/taelgar-asset-review/potential-moves.json \
-  --consumer-root /Users/tim/RPGs/taelgarverse/taelgar-utils \
-  --consumer-root /Users/tim/RPGs/taelgarverse/website.json \
-  --consumer-root /Users/tim/RPGs/taelgarverse/ignore_spec.txt \
-  --consumer-root /Users/tim/RPGs/taelgarverse/autobuild_website.sh
+  --output /private/tmp/taelgar-asset-review/potential-moves.json
 ```
 
-Present counts by destination and a concrete file list for the batch under
-review. Explain held files separately. The reference evidence includes source
-paths and line numbers; use it to explain classifications without exposing
-private DM prose in a shared report.
+Present counts by destination and the concrete files under review. For each
+proposed or held move, the JSON records publication eligibility at both paths.
+The check uses Core's supported media types, directory rules and inherited
+`.nopublish` markers. Call out both gains and losses of eligibility. A gain
+means the website can include the asset in a future publication.
+
+Show a PNG and SVG with the same stem in the same folder together whenever
+either comes up for review. Show each file's destination or why it stays in
+place. Each proposed move can be approved independently. Explain blockers on
+held files. Source paths and line numbers in the proposal explain the
+classification without exposing private DM prose in a shared report.
 
 Facilitate review in the user's preferred surface. Offer to open the relevant
 folder in Finder for icon/gallery previews. When discussing individual images,
@@ -84,7 +86,8 @@ approval to move newly discovered assets.
 After approval, use the original proposal. Pass each approved source with
 `--source` for a subset. Omit `--source` only when the user approved every
 proposed move. The command writes one receipt beside the proposal by default.
-The standalone dry run is optional.
+The standalone dry run is optional. If the scan used an explicit Core path,
+supply the same checkout through `--core-root` or `TAELGARVERSE_CORE`.
 
 ```sh
 python3 -B _tools/Scripts/move_assets.py /private/tmp/taelgar-asset-review/potential-moves.json \
@@ -93,10 +96,10 @@ python3 -B _tools/Scripts/move_assets.py /private/tmp/taelgar-asset-review/poten
 
 The reference scan belongs to the review step. Apply the approved batch from
 that proposal during the same review. The mover checks the selected paths and
-file contents, refuses overwrites and Git-ignored file exposure, preserves
-basenames, and verifies the destinations. It uses content checksums so a
-timestamp change alone does not block a move. If a selected file has changed,
-refresh that proposal before proceeding. On transfer failure the mover attempts
+file contents, rechecks the reviewed publication eligibility, refuses overwrites
+and Git-ignored file exposure, preserves basenames, and verifies the
+destinations. Refresh the proposal if eligibility or file contents change.
+Checksums allow timestamp-only changes. On transfer failure the mover attempts
 to restore completed moves. Inspect any `recovery-required` receipt before
 further mutations.
 
@@ -108,15 +111,14 @@ files, and any incomplete checks. Do not stage, commit, or deploy unless asked.
 
 For campaign images, bare `Image:` fields in canonical session recaps are real
 references even though they are not wikilinks. The generator preserves these
-names in image embeds; the website resolves them through its recursive index.
-Directory moves preserve that lookup. A replacement with a different filename
+names in image embeds. Core can resolve a unique bare filename after a move
+between eligible folders. A move into an excluded folder removes the asset from
+that lookup on the next publication. A replacement with a different filename
 does not satisfy the old recap assignment. Check current filenames rather than
 assuming a missing image is caused by directory layout.
 
-When consumer code or exclusion rules changed, run the relevant targeted tests
-for the materializer, website lookup/export retention, and map selection.
-Respect the website checkout's separate approval requirement for a real
-materialization/full rebuild; prefer isolated fixtures for ordinary validation.
+When Core consumer code or publication rules change, verify the affected lookup
+or publication behavior against that checkout using isolated fixtures.
 
 The user handles ordinary image renames in Obsidian. Their testing confirmed that
 plain recap `Image:` values appear as Unlinked mentions and can be linked there
