@@ -704,13 +704,10 @@ class Preparer:
         }
 
 
-def _decision_template(record: dict, note, candidate_sha: str, eligibility: str, expected_sha=None) -> dict:
-    decision = {"path": record["path"]}
-    if expected_sha is not None:
-        decision["expectedSha256"] = expected_sha
+def _decision_template(record: dict, note) -> dict:
     return {
-        **decision,
-        "candidateSha256": candidate_sha, "eligibility": eligibility, "eligibilityReason": None,
+        "path": record["path"], "candidateSha256": record["file"]["sha256"],
+        "eligibility": "review_required", "eligibilityReason": None,
         "editorialVerdict": None, "outcome": "review_required", "lintReport": None, "handoff": None,
         "bodyEdits": [], "dmNotesReview": dm_notes_review_template(record),
         "secretReview": secret_review_template(note), "sharedNonpublicReview": shared_nonpublic_review_template(note),
@@ -718,12 +715,9 @@ def _decision_template(record: dict, note, candidate_sha: str, eligibility: str,
     }
 
 
-def _validate_manifest_version(manifest: dict, *, check_paths: bool = False) -> None:
+def _validate_manifest_version(manifest: dict) -> None:
     if manifest.get("schemaVersion") != SCHEMA_VERSION:
         raise BatchError(f"Unsupported batch manifest schema: {_inspect(manifest.get('schemaVersion'))}")
-    if check_paths:
-        for record in manifest["notes"]:
-            ensure_lintable_path(record["path"])
     if _text(manifest.get("validatorVersion")) != lint.VERSION:
         previous = _inspect(manifest.get("validatorVersion"))
         raise BatchError(f"Manifest validator version {previous} does not match {lint.VERSION}.")
@@ -731,33 +725,6 @@ def _validate_manifest_version(manifest: dict, *, check_paths: bool = False) -> 
 
 def _inspect(value) -> str:
     return "nil" if value is None else json.dumps(value, ensure_ascii=False)
-
-
-class Snapshotter:
-    def __init__(self, *, root: Path, manifest: dict, manifest_sha256: str):
-        self.root = _absolute_path(root)
-        self.manifest = manifest
-        self.manifest_sha256 = manifest_sha256
-
-    def snapshot(self) -> dict:
-        _validate_manifest_version(self.manifest, check_paths=True)
-        decisions = []
-        for record in self.manifest["notes"]:
-            path = record["path"]
-            if relative_note_path(self.root, path) != path:
-                raise BatchError(f"Manifest contains a noncanonical note path: {path}")
-            absolute = self.root / path
-            data = absolute.read_bytes()
-            note = lint.ParsedNote(path, data)
-            ensure_objectively_lintable_note(note)
-            if completion_state(note) != record["priorCompletionState"]:
-                raise BatchError(f"Lint completion state changed after preparation: {path}")
-            checksum = sha256(data)
-            decisions.append(_decision_template(record, note, checksum, "eligible", expected_sha=checksum))
-        return {
-            "schemaVersion": DECISION_SCHEMA_VERSION, "validatorVersion": lint.VERSION,
-            "manifestSha256": self.manifest_sha256, "snapshottedAt": _now(), "notes": decisions,
-        }
 
 
 class WorkspaceBuilder:
@@ -861,7 +828,7 @@ class WorkspaceBuilder:
             data, note = self._read_live_record(record)
             self._copy_candidate(relative, data)
             packet_notes.append(dict(record, candidateRelativePath=relative, estimatedInputTokens=estimate))
-            result_notes.append(_decision_template(record, note, record["file"]["sha256"], "review_required"))
+            result_notes.append(_decision_template(record, note))
         packet = {
             "schemaVersion": SCHEMA_VERSION, "validatorVersion": lint.VERSION,
             "manifestSha256": self.manifest_sha256, "shardId": shard_id,
@@ -913,7 +880,7 @@ class WorkspaceLoader:
             raise BatchError("Shard results must contain exactly one result for every manifest note.")
         return {
             "schemaVersion": DECISION_SCHEMA_VERSION, "validatorVersion": lint.VERSION,
-            "manifestSha256": self.manifest_sha256, "workspaceMode": True,
+            "manifestSha256": self.manifest_sha256,
             "notes": sorted(notes, key=lambda note: note["path"]),
         }
 
@@ -1173,25 +1140,23 @@ class Finalizer:
     def _build_candidate(self, decision: dict, record: dict, validator) -> dict:
         path = decision["path"]
         absolute = self.root / path
-        workspace_mode = self.decisions.get("workspaceMode")
-        expected_sha = _text(_dig(record, "file", "sha256")) if workspace_mode else decision["expectedSha256"]
+        expected_sha = _text(_dig(record, "file", "sha256"))
         live_data = absolute.read_bytes()
         if sha256(live_data) != expected_sha:
-            boundary = "preparation" if workspace_mode else "snapshot"
-            raise BatchError(f"Reviewed file changed after {boundary}: {path}")
+            raise BatchError(f"Reviewed file changed after preparation: {path}")
         live_note = lint.ParsedNote(path, live_data)
         live_text = live_note.text
         ensure_objectively_lintable_note(live_note)
         if completion_state(live_note) != record["priorCompletionState"]:
             raise BatchError(f"Lint completion state changed before finalization: {path}")
 
-        staged_path = decision.get("_candidatePath") if workspace_mode else None
-        staged_data = Path(staged_path).read_bytes() if staged_path else live_data
+        staged_path = decision.get("_candidatePath")
+        if not staged_path:
+            raise BatchError(f"Staged candidate path is missing: {path}")
+        staged_data = Path(staged_path).read_bytes()
         staged_note = lint.ParsedNote(path, staged_data)
         staged_text = staged_note.text
         candidate_sha = _text(decision.get("candidateSha256"))
-        if not candidate_sha and not workspace_mode:
-            candidate_sha = _text(decision.get("expectedSha256"))
         if not re.fullmatch(r"[0-9a-f]{64}", candidate_sha) or sha256(staged_text) != candidate_sha:
             raise BatchError(f"Staged candidate changed after its review result was completed: {path}")
         if decision["eligibility"] == "ineligible":
@@ -1658,7 +1623,7 @@ class CLI:
         command = self.argv.pop(0) if self.argv else None
         commands = {
             "prepare": self.prepare, "workspace": self.workspace,
-            "snapshot": self.snapshot, "finalize": self.finalize,
+            "finalize": self.finalize,
         }
         if command not in commands:
             print(self.usage(), file=sys.stderr, end="")
@@ -1731,17 +1696,6 @@ class CLI:
         self.write_json(manifest, options.output)
         return 0
 
-    def snapshot(self) -> int:
-        parser = self._parser("snapshot", "--manifest FILE [options]")
-        parser.add_argument("--manifest", type=Path, help="Prepared batch manifest")
-        options = self._parse_legacy_options(parser)
-        if options.manifest is None:
-            raise BatchError("--manifest is required.")
-        manifest, manifest_sha = self._read_manifest(options.manifest)
-        document = Snapshotter(root=options.root, manifest=manifest, manifest_sha256=manifest_sha).snapshot()
-        self.write_json(document, options.output)
-        return 0
-
     def workspace(self) -> int:
         parser = self._parser("workspace", "--manifest FILE --review-dir DIR [options]")
         parser.add_argument("--manifest", type=Path, help="Prepared batch manifest")
@@ -1762,24 +1716,18 @@ class CLI:
         return 0
 
     def finalize(self) -> int:
-        parser = self._parser("finalize", "--manifest FILE --decisions FILE [options]")
+        parser = self._parser("finalize", "--manifest FILE --review-dir DIR [options]")
         parser.add_argument("--manifest", type=Path, help="Prepared batch manifest")
-        parser.add_argument("--decisions", type=Path, help="Completed batch decisions")
         parser.add_argument("--review-dir", type=Path, help="Completed staged review workspace")
         parser.add_argument("--at", help="Completion timestamp; defaults to now")
         parser.add_argument("--write", action="store_true", help="Commit the prevalidated lint states")
         options = self._parse_legacy_options(parser)
-        if options.manifest is None:
-            raise BatchError("--manifest is required.")
-        if (options.decisions is None) == (options.review_dir is None):
-            raise BatchError("Provide exactly one of --decisions or --review-dir.")
+        if options.manifest is None or options.review_dir is None:
+            raise BatchError("--manifest and --review-dir are required.")
         manifest, manifest_sha = self._read_manifest(options.manifest)
-        if options.review_dir is not None:
-            decisions = WorkspaceLoader(
-                root=options.root, manifest=manifest, manifest_sha256=manifest_sha, review_dir=options.review_dir,
-            ).decisions()
-        else:
-            decisions = _read_json(options.decisions)
+        decisions = WorkspaceLoader(
+            root=options.root, manifest=manifest, manifest_sha256=manifest_sha, review_dir=options.review_dir,
+        ).decisions()
         result = Finalizer(
             root=options.root, manifest=manifest, manifest_sha256=manifest_sha,
             decisions=decisions, completed_at=options.at,
@@ -1820,7 +1768,6 @@ class CLI:
             "Usage: lint_taelgar_notes.py COMMAND [options]\n"
             "  prepare   Build shared deterministic and freshness evidence packets\n"
             "  workspace Create bounded shards and staged candidate copies\n"
-            "  snapshot  Compatibility mode for a legacy live-note review\n"
             "  finalize  Preflight and optionally write all lint completion states\n"
         )
 

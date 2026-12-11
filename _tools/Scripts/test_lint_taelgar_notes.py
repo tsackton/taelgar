@@ -120,11 +120,16 @@ def prepared_manifest_for(root, paths):
 
 def build_workspace(root, paths, *, max_tokens=40_000):
     manifest, manifest_sha = manifest_for(root, paths)
+    review_dir, workspace = stage_manifest(root, manifest, manifest_sha, max_tokens=max_tokens)
+    return manifest, manifest_sha, review_dir, workspace
+
+
+def stage_manifest(root, manifest, manifest_sha, *, max_tokens=40_000):
     review_dir = Path(tempfile.mkdtemp(prefix="lint-review-", dir=root.parent))
     workspace = batch.WorkspaceBuilder(
         root=root, manifest=manifest, manifest_sha256=manifest_sha, output_dir=review_dir, max_tokens=max_tokens,
     ).build()
-    return manifest, manifest_sha, review_dir, workspace
+    return review_dir, workspace
 
 
 def workspace_results(review_dir):
@@ -184,8 +189,13 @@ def expansion_candidate():
     }
 
 
-def snapshot(root, manifest, manifest_sha):
-    return batch.Snapshotter(root=root, manifest=manifest, manifest_sha256=manifest_sha).snapshot()
+def staged_decisions(root, manifest, manifest_sha):
+    """Load real staged copies for finalizer tests where every note is eligible."""
+    review_dir, _ = stage_manifest(root, manifest, manifest_sha)
+    decisions = load_workspace_decisions(root, manifest, manifest_sha, review_dir)
+    for decision in decisions["notes"]:
+        decision["eligibility"] = "eligible"
+    return decisions
 
 
 def finalizer(root, manifest, manifest_sha, decisions):
@@ -617,22 +627,22 @@ def test_cli_skips_objectively_sentence_less_notes_before_preparation(tmp_path):
     assert dig(manifest, 'selectionSummary', 'skippedAlreadyLinted') == 0
 
 
-def test_preparer_snapshot_and_finalizer_reject_objectively_sentence_less_notes(tmp_path):
+def test_preparer_workspace_and_finalizer_reject_objectively_sentence_less_notes(tmp_path):
     root = make_batch_vault(tmp_path)
     path = 'Meta/Heading Only.md'
     write_note(root, path, '---\ntags: [meta]\n---\n# Heading Only\n')
     with pytest.raises(batch.BatchError) as prepare_error:
         batch.Preparer(root=root).prepare([path])
     manifest, manifest_sha = manifest_for(root, [path])
-    with pytest.raises(batch.BatchError) as snapshot_error:
-        snapshot(root, manifest, manifest_sha)
+    with pytest.raises(batch.BatchError) as workspace_error:
+        stage_manifest(root, manifest, manifest_sha)
     decisions = {
         'schemaVersion': batch.DECISION_SCHEMA_VERSION,
         'validatorVersion': lint.VERSION,
         'manifestSha256': manifest_sha,
         'notes': [{
             'path': path,
-            'expectedSha256': batch.file_sha256((root / path)),
+            'candidateSha256': batch.file_sha256(root / path),
             'eligibility': 'eligible',
             'editorialVerdict': 'Sufficient',
             'outcome': 'clean',
@@ -643,24 +653,24 @@ def test_preparer_snapshot_and_finalizer_reject_objectively_sentence_less_notes(
     }
     with pytest.raises(batch.BatchError) as finalize_error:
         finalizer(root, manifest, manifest_sha, decisions).finalize()
-    for error in [prepare_error, snapshot_error, finalize_error]:
+    for error in [prepare_error, workspace_error, finalize_error]:
         assert 'no authored body candidate' in str(error.value)
 
 
-def test_snapshot_and_finalizer_reject_legacy_ineligible_manifests(tmp_path):
+def test_workspace_and_finalizer_reject_manifests_with_excluded_paths(tmp_path):
     root = make_batch_vault(tmp_path)
     path = 'Campaigns/_generated/Old Lint.md'
     write_note(root, path, meta_note('Old Lint', version=lint.VERSION))
     manifest, manifest_sha = manifest_for(root, [path])
-    with pytest.raises(batch.BatchError) as snapshot_error:
-        batch.Snapshotter(root=root, manifest=manifest, manifest_sha256=manifest_sha).snapshot()
+    with pytest.raises(batch.BatchError) as workspace_error:
+        stage_manifest(root, manifest, manifest_sha)
     decisions = {
         'schemaVersion': batch.DECISION_SCHEMA_VERSION,
         'validatorVersion': lint.VERSION,
         'manifestSha256': manifest_sha,
         'notes': [{
             'path': path,
-            'expectedSha256': batch.file_sha256((root / path)),
+            'candidateSha256': batch.file_sha256(root / path),
             'eligibility': 'eligible',
             'editorialVerdict': 'Sufficient',
             'outcome': 'clean',
@@ -669,8 +679,41 @@ def test_snapshot_and_finalizer_reject_legacy_ineligible_manifests(tmp_path):
     }
     with pytest.raises(batch.BatchError) as finalize_error:
         finalizer(root, manifest, manifest_sha, decisions).finalize()
-    assert 'outside Taelgar Note Linter scope' in str(snapshot_error.value)
+    assert 'outside Taelgar Note Linter scope' in str(workspace_error.value)
     assert 'outside Taelgar Note Linter scope' in str(finalize_error.value)
+
+
+def test_cli_rejects_retired_batch_commands(capsys):
+    assert cli(['snapshot']).run() == 2
+    usage = capsys.readouterr().err
+    assert 'workspace' in usage and 'snapshot' not in usage
+    assert cli(['finalize', '--manifest', 'manifest.json', '--decisions', 'decisions.json']).run() == 2
+    assert 'invalid option: --decisions' in capsys.readouterr().err
+    assert cli(['finalize', '--manifest', 'manifest.json']).run() == 2
+    assert '--review-dir' in capsys.readouterr().err
+
+
+def test_cli_finalizes_only_from_review_workspace(tmp_path, capsys):
+    root = make_batch_vault(tmp_path)
+    path = 'People/Scholar.md'
+    original = person_note('Scholar')
+    target = write_note(root, path, original)
+    manifest = tmp_path / 'manifest.json'
+    review_dir = tmp_path / 'review'
+    assert cli(['prepare', '--root', root, '--output', manifest, path]).run() == 0
+    args = ['--root', root, '--manifest', manifest, '--review-dir', review_dir]
+    assert cli(['workspace', *args]).run() == 0
+    capsys.readouterr()
+    for decision in workspace_results(review_dir):
+        decision.update(eligibility='eligible', editorialVerdict='Sufficient', outcome='clean')
+    assert cli(['finalize', *args]).run() == 0
+    result = json.loads(capsys.readouterr().out)
+    assert not result['wrote'] and [n['path'] for n in result['notes']] == [path]
+    assert target.read_text(encoding='utf-8') == original
+    assert cli(['finalize', *args, '--write']).run() == 0
+    written = json.loads(capsys.readouterr().out)
+    assert written['wrote'] and written['notes'][0]['sha256'] == batch.file_sha256(target)
+    assert target.read_text(encoding='utf-8') != original
 
 
 def test_cli_skips_valid_prior_lints_unless_relint_is_explicit(tmp_path):
@@ -726,18 +769,19 @@ def test_cli_returns_an_empty_manifest_when_no_stale_notes_exist(tmp_path):
     assert dig(manifest, 'selectionSummary', 'selected') == 0
 
 
-def test_snapshot_and_finalizer_write_clean_and_open_states_together(tmp_path):
+def test_workspace_and_finalizer_write_clean_and_open_states_together(tmp_path):
     root = make_batch_vault(tmp_path)
     write_note(root, 'Meta/Clean.md', meta_note('Clean', version='2.2'))
     write_note(root, 'Meta/Open.md', meta_note('Open', version='2.2', open=True))
-    manifest, manifest_sha = manifest_for(root, ['Meta/Clean.md', 'Meta/Open.md'])
-    clean_path = Path(root, 'Meta', 'Clean.md')
+    manifest, manifest_sha, review_dir, _ = build_workspace(root, ['Meta/Clean.md', 'Meta/Open.md'])
+    clean_path = root / 'Meta/Clean.md'
+    candidate = staged_candidate_path(review_dir, 'Meta/Clean.md')
     file_write(
-        clean_path,
-        clean_path.read_text(encoding='utf-8').replace('name: Clean\n', 'name: Clean\naliases: [Clean Note]\n', 1),
+        candidate,
+        candidate.read_text(encoding='utf-8').replace('name: Clean\n', 'name: Clean\naliases: [Clean Note]\n', 1),
     )
-    decisions = batch.Snapshotter(root=root, manifest=manifest, manifest_sha256=manifest_sha).snapshot()
-    for decision in decisions['notes']:
+    for decision in workspace_results(review_dir):
+        decision['eligibility'] = 'eligible'
         if decision['path'] == 'Meta/Clean.md':
             decision['editorialVerdict'] = 'Sufficient'
             decision['outcome'] = 'clean'
@@ -746,6 +790,8 @@ def test_snapshot_and_finalizer_write_clean_and_open_states_together(tmp_path):
             decision['outcome'] = 'open'
             decision['expansionCandidate'] = expansion_candidate()
             decision['lintReport'] = lint_report('review.open')
+    assert 'aliases: [Clean Note]' not in clean_path.read_text(encoding='utf-8')
+    decisions = load_workspace_decisions(root, manifest, manifest_sha, review_dir)
     result = finalizer(root, manifest, manifest_sha, decisions).finalize(write=True)
     clean = clean_path.read_text(encoding='utf-8')
     open = Path(root, 'Meta', 'Open.md').read_text(encoding='utf-8')
@@ -810,7 +856,7 @@ Preserve this sentence.
     original = meta_note("Open", version="2.2", open=True).replace("%%^povNotes:v1%%", examples + "\n%%^povNotes:v1%%")
     write_note(root, path, original)
     manifest, digest = manifest_for(root, [path])
-    decisions = snapshot(root, manifest, digest)
+    decisions = staged_decisions(root, manifest, digest)
     decisions["notes"][0].update(editorialVerdict="Sufficient", outcome=outcome,
                                   lintReport=lint_report("review.current") if outcome == "open" else None)
     finalizer(root, manifest, digest, decisions).finalize(write=True)
@@ -840,7 +886,7 @@ def test_finalizer_replaces_old_report_containing_copy_ready_block_markers(tmp_p
     ).replace('- [ ] **Suggestion — old.review:** Old review item.', '- [ ] **Suggestion — old.review:** Copy `%%^Campaign:dufr%% Example. %%^End%%`.', 1)
     write_note(root, path, text)
     manifest, manifest_sha = manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decision = decisions['notes'][0]
     decision['editorialVerdict'] = 'Sufficient'
     decision['outcome'] = 'open'
@@ -853,19 +899,45 @@ def test_finalizer_replaces_old_report_containing_copy_ready_block_markers(tmp_p
     assert 'review.current' in result
 
 
-def test_finalizer_rejects_a_file_changed_after_snapshot(tmp_path):
+def test_finalizer_rejects_a_live_file_changed_after_preparation(tmp_path):
     root = make_batch_vault(tmp_path)
     write_note(root, 'Meta/Clean.md', meta_note('Clean', version='2.2'))
     manifest, manifest_sha = manifest_for(root, ['Meta/Clean.md'])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decisions['notes'][0]['editorialVerdict'] = 'Sufficient'
     decisions['notes'][0]['outcome'] = 'clean'
     path = Path(root, 'Meta', 'Clean.md')
     file_write(path, path.read_text(encoding='utf-8').replace('# Clean', '# Clean changed elsewhere', 1))
     with pytest.raises(batch.BatchError) as error:
         finalizer(root, manifest, manifest_sha, decisions).finalize(write=True)
-    assert 'changed after snapshot' in str(error.value)
+    assert 'changed after preparation' in str(error.value)
     assert 'lintVersion: "2.2"' in path.read_text(encoding='utf-8')
+
+
+@pytest.mark.parametrize("missing", ["_candidatePath", "candidateSha256"])
+def test_finalizer_requires_staged_evidence_even_if_live_note_matches(tmp_path, missing):
+    root = make_batch_vault(tmp_path)
+    path = 'Meta/Clean.md'
+    original = meta_note('Clean', version='2.2')
+    target = write_note(root, path, original)
+    manifest, manifest_sha = manifest_for(root, [path])
+    decisions = staged_decisions(root, manifest, manifest_sha)
+    decision = decisions['notes'][0]
+    decision.update(editorialVerdict='Sufficient', outcome='clean', expectedSha256=batch.file_sha256(target))
+    del decision[missing]
+    with pytest.raises(batch.BatchError, match='Staged candidate'):
+        finalizer(root, manifest, manifest_sha, decisions).finalize(write=True)
+    assert target.read_text(encoding='utf-8') == original
+
+
+def test_workspace_rejects_missing_candidate_before_finalization(tmp_path):
+    root = make_batch_vault(tmp_path)
+    path = 'Meta/Clean.md'
+    write_note(root, path, meta_note('Clean', version='2.2'))
+    manifest, digest, review_dir, _ = build_workspace(root, [path])
+    staged_candidate_path(review_dir, path).unlink()
+    with pytest.raises(batch.BatchError, match="Staged candidate is missing"):
+        load_workspace_decisions(root, manifest, digest, review_dir)
 
 
 def test_finalizer_preflights_every_result_before_writing_any_note(tmp_path):
@@ -873,7 +945,7 @@ def test_finalizer_preflights_every_result_before_writing_any_note(tmp_path):
     write_note(root, 'Meta/First.md', meta_note('First', version='2.2'))
     write_note(root, 'Meta/Second.md', meta_note('Second', version='2.2'))
     manifest, manifest_sha = manifest_for(root, ['Meta/First.md', 'Meta/Second.md'])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decisions['notes'][0]['editorialVerdict'] = 'Sufficient'
     decisions['notes'][0]['outcome'] = 'clean'
     decisions['notes'][1]['editorialVerdict'] = 'Sufficient'
@@ -901,7 +973,9 @@ def test_workspace_loader_merges_shards_independently_of_workspace_order(tmp_pat
     file_write(Path(review_dir, 'workspace.json'), pretty_json(workspace))
     decisions = load_workspace_decisions(root, manifest, manifest_sha, review_dir)
     assert [decision['path'] for decision in decisions['notes']] == sorted(paths)
-    assert decisions['workspaceMode']
+    assert [Path(d['_candidatePath']) for d in decisions['notes']] == [
+        staged_candidate_path(review_dir, path) for path in sorted(paths)
+    ]
 
 
 def test_workspace_finalizer_uses_staged_candidates_and_leaves_ineligible_notes_unchanged(tmp_path):
@@ -1051,7 +1125,7 @@ def test_finalizer_accepts_the_supported_editorial_verdict_and_state_matrix(tmp_
         write_note(root, path, meta_note(name, version='2.2'))
         paths.append(path)
     manifest, manifest_sha = manifest_for(root, paths)
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     for decision in decisions['notes']:
         verdict, outcome, report = cases[Path(decision['path']).stem]
         decision['editorialVerdict'] = verdict
@@ -1073,12 +1147,12 @@ def test_finalizer_rejects_invalid_editorial_lifecycle_combinations(tmp_path):
     path = 'Meta/Editorial.md'
     write_note(root, path, meta_note('Editorial', version='2.2'))
     manifest, manifest_sha = manifest_for(root, [path])
-    underdeveloped_clean = snapshot(root, manifest, manifest_sha)
+    underdeveloped_clean = staged_decisions(root, manifest, manifest_sha)
     underdeveloped_clean['notes'][0].update({'editorialVerdict': 'Underdeveloped', 'outcome': 'clean'})
     with pytest.raises(batch.BatchError) as error:
         finalizer(root, manifest, manifest_sha, underdeveloped_clean).finalize()
     assert 'must remain open' in str(error.value)
-    worth_finding = snapshot(root, manifest, manifest_sha)
+    worth_finding = staged_decisions(root, manifest, manifest_sha)
     worth_finding['notes'][0].update({
         'editorialVerdict': 'Sufficient, worth expanding',
         'outcome': 'open',
@@ -1088,7 +1162,7 @@ def test_finalizer_rejects_invalid_editorial_lifecycle_combinations(tmp_path):
     with pytest.raises(batch.BatchError) as error:
         finalizer(root, manifest, manifest_sha, worth_finding).finalize()
     assert 'cannot be represented' in str(error.value)
-    self_reviewed = snapshot(root, manifest, manifest_sha)
+    self_reviewed = staged_decisions(root, manifest, manifest_sha)
     self_reviewed['notes'][0].update({
         'editorialVerdict': 'Underdeveloped',
         'outcome': 'open',
@@ -1117,7 +1191,7 @@ def test_finalizer_adds_compact_discussion_route_only_to_underdeveloped_notes(tm
         '# Second\n\nDiscussion Route and Reference Voice receive more discussion here.\n',
     )
     manifest, manifest_sha = manifest_for(root, [underdeveloped_path, sufficient_path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     for decision in decisions['notes']:
         if decision['path'] == underdeveloped_path:
             decision['editorialVerdict'] = 'Underdeveloped'
@@ -1153,7 +1227,7 @@ def test_underdeveloped_check_only_finalization_builds_missing_discussion_data_w
     path = 'People/Missing Discussion Sidecar.md'
     write_note(root, path, person_note('Missing Discussion Sidecar'))
     manifest, manifest_sha = manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decisions['notes'][0].update({
         'editorialVerdict': 'Underdeveloped',
         'outcome': 'open',
@@ -1181,7 +1255,7 @@ def test_finalizer_requires_worker_self_review_without_a_second_adjudicator(tmp_
     path = 'Meta/Self Review.md'
     write_note(root, path, meta_note('Self Review', version='2.2'))
     manifest, manifest_sha = manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decisions['notes'][0].update({'editorialVerdict': 'Sufficient', 'outcome': 'clean'})
     with pytest.raises(batch.BatchError) as error:
         batch.Finalizer(
@@ -1277,7 +1351,7 @@ def test_finalizer_reports_positive_dm_attestation_sources_mechanically(tmp_path
     source_path = '_DM_/DM Review Notes.md'
     write_note(root, source_path, '# DM Review Notes\n\n[[DM Review]] has private support.\n')
     manifest, manifest_sha = prepared_manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decision = decisions['notes'][0]
     source_review = dig(decision, 'dmNotesReview', 'clusterReviews', 0)
     assert dig(decision, 'dmNotesReview', 'required')
@@ -1382,7 +1456,7 @@ def test_finalizer_skips_older_dm_clusters_when_review_gate_is_not_required(tmp_
     record = manifest['notes'][0]
     assert dig(record, 'deterministic', 'reviewGates', 'dmNotes', 'required') is False
     assert len(dig(record, 'dmEvidence', 'clusters')) == 1
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decision = decisions['notes'][0]
     assert dig(decision, 'dmNotesReview', 'required') is False
     assert not dig(decision, 'dmNotesReview', 'clusterReviews')
@@ -1403,7 +1477,7 @@ def test_finalizer_omits_unhelpful_dm_notes_none_matches_from_mechanical_handoff
     source_path = '_DM_/No Recovery Notes.md'
     write_note(root, source_path, '# Notes\n\n[[No Recovery]] repeats the public note.\n')
     manifest, manifest_sha = prepared_manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decision = decisions['notes'][0]
     dig(
         decision,
@@ -1433,7 +1507,7 @@ def test_finalizer_generates_private_recovery_handoff_and_open_note_links(tmp_pa
         '# Recoverable\n\n%%^Campaign:none%%\nhuman\nsession notes\n[[Recoverable]] wears a silver badge.\n%%^End%%\n',
     )
     manifest, manifest_sha = prepared_manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decision = decisions['notes'][0]
     chat_summary = 'The private note adds a distinctive silver badge absent from the public article.'
     candidate = 'Recoverable wears a distinctive silver badge.'
@@ -1468,7 +1542,7 @@ def test_finalizer_generates_recoverable_secret_handoff(tmp_path):
     )
     write_note(root, path, note)
     manifest, manifest_sha = prepared_manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decision = decisions['notes'][0]
     secret_review = decision['secretReview'][0]
     summary = 'The SECRET block contains a short access code absent from the visible article.'
@@ -1502,7 +1576,7 @@ def test_finalizer_ignores_links_in_the_old_lint_block_and_supports_identical_se
     write_note(root, path, note)
     write_note(root, source_path, '# Notes\n\n[[Old Private Link]] has a recoverable bronze clasp.\n')
     manifest, manifest_sha = prepared_manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decision = decisions['notes'][0]
     summary = 'The private source adds a bronze clasp absent from the article.'
     candidate = 'Old Private Link wears a bronze clasp.'
@@ -1539,7 +1613,7 @@ def test_finalizer_requires_no_local_evidence_finding_when_every_dm_candidate_is
     )
     write_note(root, '_DM_/Rejected DM Candidate Notes.md', '# Notes\n\n[[Rejected DM Candidate]] is a collision.\n')
     manifest, manifest_sha = prepared_manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decision = decisions['notes'][0]
     source_review = dig(decision, 'dmNotesReview', 'clusterReviews', 0)
     source_review['disposition'] = 'not_matching'
@@ -1599,7 +1673,7 @@ def test_underdeveloped_note_can_carry_distinct_coverage_and_invention_findings(
     path = 'Meta/Two Gaps.md'
     write_note(root, path, meta_note('Two Gaps', version='2.2'))
     manifest, manifest_sha = manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     report = underdeveloped_report('coverage.established_fact_missing').split('### Editorial assessment')[0] + (
         '### Editorial assessment\n'
         '- **Underdeveloped** — The fixture omits one established fact and one separate uninvented dimension.\n\n'
@@ -1806,7 +1880,7 @@ def test_finalizer_rolls_back_a_post_write_checksum_mismatch(tmp_path):
     original = meta_note("Clean", version="2.2")
     target = write_note(root, path, original)
     manifest, manifest_sha = manifest_for(root, [path])
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     decisions["notes"][0].update(editorialVerdict="Sufficient", outcome="clean", selfReview=completed_self_review())
 
     class CorruptingFinalizer(batch.Finalizer):
@@ -1832,7 +1906,7 @@ def test_incomplete_rollback_retains_original_and_restores_other_notes(tmp_path,
         originals[path] = meta_note(Path(path).stem, version="2.2")
         write_note(root, path, originals[path])
     manifest, manifest_sha = manifest_for(root, paths)
-    decisions = snapshot(root, manifest, manifest_sha)
+    decisions = staged_decisions(root, manifest, manifest_sha)
     for decision in decisions["notes"]:
         decision.update(editorialVerdict="Sufficient", outcome="clean")
     replace = os.replace
