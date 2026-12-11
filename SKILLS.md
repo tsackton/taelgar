@@ -10,6 +10,8 @@ For skills that write notes, [the vault tagging rules](AGENTS.md#status-lifecycl
 
 Session tools look up campaign IDs in `_tools/Config/campaign-registry.json` and use the bundle and note paths from the linked index notes. Transcription, speaker review, and source preparation require each roster participant to have a nonempty name and game role, each unique within the roster.
 
+The speaker review page and VTT exporter share the same checks for unresolved cues and current verification samples. An ungrouped cue can remain unlabeled. An explicit Unknown or Mixed decision counts toward unresolved speech.
+
 ## Session preparation
 
 Start with **transcribe-session** for a recording and **prepare-session-source** for an incoming transcript. Once the bundle is ready, **session-note-prep** finalizes the transcript as needed and runs the full structured extraction package by default. Use **process-transcript** for transcript work alone, **correct-transcript** for later targeted fixes, and **generate-legacy-recap** for written-source recaps. Excerpts, entity review, and structured extraction share the polished transcript reader for UID ranges and source links.

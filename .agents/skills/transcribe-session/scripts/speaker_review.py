@@ -1092,6 +1092,11 @@ def serve_review(args: argparse.Namespace) -> int:
             if parsed.path == "/api/review":
                 self.send_json(public_review)
                 return
+            if parsed.path == "/api/review-state":
+                labels = load_json_object(attributions_path, "speaker attributions")
+                validate_attributions(review, labels)
+                self.send_json({"labels": labels, "readiness": review_readiness(review, labels)})
+                return
             if parsed.path == "/api/attributions":
                 self.send_json(load_json_object(attributions_path, "speaker attributions"))
                 return
@@ -1113,12 +1118,13 @@ def serve_review(args: argparse.Namespace) -> int:
                 validate_attributions(review, payload)
                 if reference_ids:
                     validate_reference_changes(load_json_object(attributions_path, "speaker attributions"), payload, reference_ids)
+                readiness = review_readiness(review, payload)
                 payload["updatedAt"] = utc_now()
                 atomic_write_json(attributions_path, payload)
             except (UnicodeError, json.JSONDecodeError, SpeakerReviewError) as exc:
                 self.send_json({"error": str(exc)}, status=HTTPStatus.BAD_REQUEST)
                 return
-            self.send_json({"ok": True, "updatedAt": payload["updatedAt"]})
+            self.send_json({"ok": True, "updatedAt": payload["updatedAt"], "readiness": readiness})
 
         def send_json(self, payload: Any, status: HTTPStatus = HTTPStatus.OK) -> None:
             data = (json.dumps(payload, ensure_ascii=False) + "\n").encode("utf-8")
@@ -1233,6 +1239,48 @@ def validate_attributions(review: dict[str, Any], payload: Any) -> None:
             raise SpeakerReviewError("speaker verification contains an unknown utterance id")
 
 
+def effective_label(cue: dict, attributions: dict) -> dict | None:
+    group = cue.get("groupId")
+    return attributions["utteranceOverrides"].get(cue["id"]) or (
+        attributions["groupLabels"].get(group) if group else None
+    )
+
+
+def review_readiness(review: dict, attributions: dict) -> dict:
+    """Derive the browser's review state and the export gates from the same decisions."""
+    counts = dict.fromkeys(("assigned", "mixed", "unknown", "unreviewedGroup", "unclustered"), 0)
+    blocking, assigned = [], {}
+    for cue in review["utterances"]:
+        group = cue.get("groupId")
+        label = effective_label(cue, attributions)
+        status = label["status"] if label else ("unreviewedGroup" if group else "unclustered")
+        counts[status] += 1
+        if status == "assigned":
+            assigned.setdefault(label["participantId"], []).append(cue)
+        elif status != "unclustered":
+            blocking.append(cue["id"])
+
+    target = int(review.get("verification", {}).get("samplesPerParticipant", DEFAULT_VERIFICATION_SAMPLES))
+    validate_verification_sample_count(target)
+    verified, samples = [], {}
+    for person, cues in assigned.items():
+        eligible = [cue for cue in cues if float(cue.get("durationSeconds", 0)) >= 1.5
+                    and int(cue.get("wordCount", 0)) >= 4]
+        candidates = sorted(eligible or cues, key=lambda cue: (cue["start"], cue["id"]))
+        count = min(target, len(candidates))
+        saved = attributions.get("verification", {}).get(person, {})
+        ids = saved.get("sampleUtteranceIds", [])
+        if (saved.get("status") == "confirmed" and len(ids) >= count
+                and set(ids).issubset(cue["id"] for cue in candidates)):
+            verified.append(person)
+            samples[person] = ids
+        else:
+            # Preserve the browser's evenly spaced sampling, rounding half up.
+            samples[person] = [candidates[int(i * (len(candidates) - 1) / max(1, count - 1) + 0.5)]["id"]
+                               for i in range(count)]
+    return {"counts": counts, "blockingIds": blocking, "samples": samples, "verified": verified}
+
+
 def render_review(args: argparse.Namespace) -> int:
     review_path = resolve_input(args.review, "speaker review")
     attributions_path = resolve_input(args.attributions, "speaker attributions")
@@ -1246,90 +1294,27 @@ def render_review(args: argparse.Namespace) -> int:
     )
     ensure_writable_outputs([output_path], force=args.force)
     participant_by_id = {item["id"]: item for item in review["participants"]}
-    group_labels = attributions["groupLabels"]
-    overrides = attributions["utteranceOverrides"]
+    readiness = review_readiness(review, attributions)
+    counts = readiness["counts"]
     lines = ["WEBVTT", ""]
-    counts = {
-        "assigned": 0,
-        "mixed": 0,
-        "unknown": 0,
-        "unreviewedGroup": 0,
-        "unclustered": 0,
-    }
-    effective_labels: dict[str, dict[str, Any] | None] = {}
     for utterance in review["utterances"]:
-        label = overrides.get(utterance["id"])
-        if label is None and utterance.get("groupId"):
-            label = group_labels.get(utterance["groupId"])
-        effective_labels[utterance["id"]] = label
-        if label is None:
-            status = "unreviewedGroup" if utterance.get("groupId") else "unclustered"
-            display = "Unknown"
-        elif label["status"] == "assigned":
-            status = "assigned"
+        label = effective_label(utterance, attributions)
+        display = "Unknown"
+        if label and label["status"] == "assigned":
             participant = participant_by_id[label["participantId"]]
             display = participant["gameRole"] if args.label_mode == "game-role" else participant["name"]
-        elif label["status"] == "mixed":
-            status = "mixed"
-            display = "Unknown"
-        else:
-            status = "unknown"
-            display = "Unknown"
-        counts[status] += 1
         lines.append(f"{format_vtt_time(utterance['start'])} --> {format_vtt_time(utterance['end'])}")
         lines.append(f"{display}: {utterance['text']}")
         lines.append("")
-    blocking_unresolved = (
-        counts["mixed"] + counts["unknown"] + counts["unreviewedGroup"]
-    )
+    blocking_unresolved = len(readiness["blockingIds"])
     total_unresolved = blocking_unresolved + counts["unclustered"]
     if blocking_unresolved and not args.allow_unresolved:
         raise SpeakerReviewError(
             f"refusing pipeline VTT with {blocking_unresolved} utterances in unreviewed, mixed, or unknown groups; finish calibration or add --allow-unresolved for a draft"
         )
-    verification_target = int(
-        review.get("verification", {}).get(
-            "samplesPerParticipant", DEFAULT_VERIFICATION_SAMPLES
-        )
-    )
-    validate_verification_sample_count(verification_target)
-    confirmations = attributions.get("verification", {})
-    verification_failures: list[str] = []
-    verified_participants = 0
-    for participant_id, participant in participant_by_id.items():
-        assigned = [
-            utterance
-            for utterance in review["utterances"]
-            if (effective_labels.get(utterance["id"]) or {}).get("status")
-            == "assigned"
-            and effective_labels[utterance["id"]]["participantId"] == participant_id
-        ]
-        if not assigned:
-            continue
-        eligible = [
-            utterance
-            for utterance in assigned
-            if float(utterance.get("durationSeconds", 0.0)) >= 1.5
-            and int(utterance.get("wordCount", 0)) >= 4
-        ]
-        candidates = eligible or assigned
-        required_count = min(verification_target, len(candidates))
-        confirmation = confirmations.get(participant_id)
-        if not isinstance(confirmation, dict) or confirmation.get("status") != "confirmed":
-            verification_failures.append(participant["gameRole"])
-            continue
-        sample_ids = confirmation.get("sampleUtteranceIds", [])
-        valid_ids = {
-            utterance["id"]
-            for utterance in candidates
-            if (effective_labels.get(utterance["id"]) or {}).get("status")
-            == "assigned"
-            and effective_labels[utterance["id"]]["participantId"] == participant_id
-        }
-        if len(sample_ids) < required_count or not set(sample_ids).issubset(valid_ids):
-            verification_failures.append(participant["gameRole"])
-            continue
-        verified_participants += 1
+    verified_participants = len(readiness["verified"])
+    verification_failures = [participant["gameRole"] for person, participant in participant_by_id.items()
+                             if person in readiness["samples"] and person not in readiness["verified"]]
     if verification_failures and not args.allow_unverified:
         raise SpeakerReviewError(
             "refusing pipeline VTT without current verification samples for: "

@@ -54,7 +54,7 @@ function reject(p) {
 }
 
 function accept(p) {
-  p.context.fetch = async () => ({ok: true, json: async () => ({updatedAt: 'saved'})});
+  p.context.fetch = async () => ({ok: true, json: async () => ({updatedAt: 'saved', readiness: {blockingIds: []}})});
 }
 
 test('failed speaker save restores labels and confirmations without advancing', async () => {
@@ -97,7 +97,7 @@ test('a second speaker click cannot change a pending save', async () => {
   const first = p.run("setLabel({id: 'cue'}, 'assigned', 'p02')");
   await p.run("setLabel({id: 'other'}, 'unknown', null)");
   assert.equal(p.run("'other' in state.labels.utteranceOverrides"), false);
-  complete({ok: true, json: async () => ({updatedAt: 'saved'})});
+  complete({ok: true, json: async () => ({updatedAt: 'saved', readiness: {blockingIds: []}})});
   await first;
   assert.equal(p.run('moves'), 1);
 });
@@ -177,4 +177,18 @@ test('a failed focused-reference correction preserves the saved answer and posit
   assert.deepEqual(p.value('state.labels'), before);
   assert.equal(p.run('state.index'), 0);
   assert.equal(p.run('moves'), 0);
+});
+
+test('server readiness controls blockers, optional counts and current verification samples', () => {
+  const p = reviewPage();
+  p.run(`
+    state.utteranceById = {cue: {id: 'cue'}, other: {id: 'other'}};
+    state.review = {exceptions: {unclusteredUtteranceIds: ['cue']}};
+    state.blockingOnly = true;
+    applyReadiness({blockingIds: ['cue'], counts: {unclustered: 0}, samples: {p01: ['other']}, verified: []});
+  `);
+  assert.equal(p.run('blockingExceptionCount()'), 1);
+  assert.equal(p.run('optionalExceptionCount()'), 0);
+  assert.deepEqual(p.value('exceptionItems()'), [{id: 'cue'}]);
+  assert.deepEqual(p.value("verificationSamples('p01')"), [{id: 'other'}]);
 });

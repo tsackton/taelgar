@@ -134,7 +134,7 @@
       unreviewedFirst: true,
       stopTimer: null,
       saving: false,
-      verificationSamples: {},
+      readiness: null,
     };
 
     const byId = (items) => Object.fromEntries(items.map(item => [item.id, item]));
@@ -149,11 +149,13 @@
 
     async function load() {
       const [reviewResponse, labelsResponse] = await Promise.all([
-        fetch('/api/review'), fetch('/api/attributions')
+        fetch('/api/review'), fetch('/api/review-state')
       ]);
       if (!reviewResponse.ok || !labelsResponse.ok) throw new Error('Could not load review data');
       state.review = await reviewResponse.json();
-      state.labels = await labelsResponse.json();
+      const current = await labelsResponse.json();
+      state.labels = current.labels;
+      applyReadiness(current.readiness);
       state.labels.verification ||= {};
       state.savedLabels = JSON.stringify(state.labels);
       state.utteranceById = byId(state.review.utterances);
@@ -188,6 +190,9 @@
           for (const id of state.groupById[groupId].memberUtteranceIds) ids.add(id);
         }
       }
+      for (const id of state.readiness.blocking) {
+        if (state.labels.utteranceOverrides[id]) ids.add(id);
+      }
       const values = [...ids].map(id => state.utteranceById[id]);
       return state.blockingOnly ? values.filter(isBlockingException) : values;
     }
@@ -198,50 +203,24 @@
         || null;
     }
 
+    function applyReadiness(readiness) {
+      state.readiness = {...readiness, blocking: new Set(readiness.blockingIds)};
+    }
+
     function isBlockingException(utterance) {
-      if (!utterance.groupId) return false;
-      const label = effectiveLabel(utterance);
-      return !label || label.status === 'mixed' || label.status === 'unknown';
+      return state.readiness.blocking.has(utterance.id);
     }
 
     function blockingExceptionCount() {
-      return state.review.utterances.filter(isBlockingException).length;
+      return state.readiness.blocking.size;
     }
 
     function optionalExceptionCount() {
-      return (state.review.exceptions.unclusteredUtteranceIds || []).filter(id => !state.labels.utteranceOverrides[id]).length;
-    }
-
-    function verificationCandidates(participantId) {
-      const assigned = state.review.utterances.filter(utterance => {
-        const label = effectiveLabel(utterance);
-        return label?.status === 'assigned' && label.participantId === participantId;
-      });
-      const eligible = assigned.filter(utterance => utterance.durationSeconds >= 1.5 && utterance.wordCount >= 4);
-      return (eligible.length ? eligible : assigned).sort((a, b) => a.start - b.start || a.id.localeCompare(b.id));
-    }
-
-    function spreadSamples(candidates, count) {
-      if (candidates.length <= count) return [...candidates];
-      const selected = [];
-      for (let index = 0; index < count; index += 1) {
-        const position = Math.round(index * (candidates.length - 1) / Math.max(1, count - 1));
-        if (!selected.includes(candidates[position])) selected.push(candidates[position]);
-      }
-      return selected;
+      return state.readiness.counts.unclustered;
     }
 
     function verificationSamples(participantId) {
-      const saved = state.labels.verification[participantId];
-      if (saved?.sampleUtteranceIds?.length) {
-        const restored = saved.sampleUtteranceIds.map(id => state.utteranceById[id]).filter(Boolean);
-        if (restored.every(utterance => effectiveLabel(utterance)?.participantId === participantId)) return restored;
-      }
-      if (!state.verificationSamples[participantId]) {
-        const target = state.review.verification?.samplesPerParticipant || 10;
-        state.verificationSamples[participantId] = spreadSamples(verificationCandidates(participantId), target);
-      }
-      return state.verificationSamples[participantId];
+      return (state.readiness.samples[participantId] || []).map(id => state.utteranceById[id]);
     }
 
     function items() {
@@ -350,8 +329,8 @@
     function renderVerification() {
       const content = document.getElementById('card-content');
       const blocking = blockingExceptionCount();
-      const confirmations = Object.keys(state.labels.verification).length;
-      const totalParticipants = state.review.participants.filter(person => verificationCandidates(person.id).length).length;
+      const confirmations = state.readiness.verified.length;
+      const totalParticipants = Object.keys(state.readiness.samples).length;
       document.getElementById('progress-text').textContent = `${confirmations} of ${totalParticipants} people verified`;
       document.getElementById('progress-fill').style.width = `${totalParticipants ? 100 * confirmations / totalParticipants : 0}%`;
       document.getElementById('mode-groups').classList.toggle('active', false);
@@ -369,7 +348,7 @@
       const blocks = state.review.participants.map(person => {
         const samples = verificationSamples(person.id);
         if (!samples.length) return '';
-        const confirmed = state.labels.verification[person.id]?.status === 'confirmed';
+        const confirmed = state.readiness.verified.includes(person.id);
         return `<section class="verification-person">
           <div class="verification-head"><div><div class="eyebrow">Participant verification</div><h2>${escapeHtml(person.gameRole)}</h2><p class="muted">${escapeHtml(person.name)} · ${samples.length} time-spread samples</p></div>
           <button class="${confirmed ? 'active' : 'primary'}" data-confirm-person="${person.id}" ${confirmed ? 'disabled' : ''}>${confirmed ? 'Verified' : 'Confirm samples'}</button></div>
@@ -464,12 +443,13 @@
           method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(state.labels)
         });
         if (!response.ok) throw new Error((await response.json()).error || 'Save failed');
-        state.labels.updatedAt = (await response.json()).updatedAt;
+        const saved = await response.json();
+        applyReadiness(saved.readiness);
+        state.labels.updatedAt = saved.updatedAt;
         state.savedLabels = JSON.stringify(state.labels);
         return true;
       } catch (error) {
         state.labels = JSON.parse(state.savedLabels);
-        state.verificationSamples = {};
         render();
         alert(`Could not save speaker decision: ${error.message}`);
         return false;
@@ -484,7 +464,6 @@
         .map(label => label.participantId));
       for (const participantId of participantIds) {
         delete state.labels.verification[participantId];
-        delete state.verificationSamples[participantId];
       }
     }
 

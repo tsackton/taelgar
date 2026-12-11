@@ -21,6 +21,28 @@ SPEC.loader.exec_module(MODULE)
 
 
 class SpeakerReviewTests(unittest.TestCase):
+    def test_unclustered_is_optional_only_without_an_explicit_unresolved_decision(self):
+        review, labels = self.review_fixture(), self.attribution_fixture()
+        cue = review["utterances"][0]
+        cue["groupId"] = None
+        self.assertEqual(MODULE.review_readiness(review, labels)["blockingIds"], [])
+        for status in ("mixed", "unknown"):
+            labels["utteranceOverrides"][cue["id"]] = {"status": status, "participantId": None}
+            self.assertEqual(MODULE.review_readiness(review, labels)["blockingIds"], [cue["id"]])
+
+    def test_stale_samples_must_be_reconfirmed_using_eligible_cues(self):
+        review, labels = self.review_fixture(), self.attribution_fixture()
+        cue = review["utterances"][0]
+        labels["groupLabels"][cue["groupId"]] = {"status": "assigned", "participantId": "p01"}
+        review["utterances"].append(dict(cue, id="long", durationSeconds=1.5, wordCount=4))
+        labels["verification"]["p01"] = {"status": "confirmed", "sampleUtteranceIds": [cue["id"]]}
+        state = MODULE.review_readiness(review, labels)
+        self.assertEqual(state["verified"], [])
+        self.assertEqual(state["samples"], {"p01": ["long"]})
+        labels["verification"]["p01"]["sampleUtteranceIds"] = ["long"]
+        self.assertEqual(MODULE.review_readiness(review, labels)["verified"], ["p01"])
+
+
     def test_reference_focus_preserves_review_and_rejects_unknown_cues(self) -> None:
         review = self.review_fixture()
         original = json.loads(json.dumps(review))
