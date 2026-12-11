@@ -17,10 +17,20 @@ from prepare_source import (  # noqa: E402
     SOURCE_TYPE_TRANSCRIPT,
     infer_source_audio_path,
     resolve_source_audio_path,
+    validate_config,
 )
 
 
 class PrepareSourceTest(unittest.TestCase):
+    def test_preserves_incomplete_dr_dates_and_checks_complete_dates(self):
+        config = dict(sourceType=SOURCE_TYPE_NARRATIVE, sourcePath="recap.md", participantsPath="party.yaml",
+                      campaign="test", sessionNumber=1, realWorldDate="2024-02-29")
+        for value in (None, "", "unknown", "1716-02", "1716-02-28"):
+            self.assertEqual(validate_config(dict(config, drStart=value))["drStart"], value)
+        for value in ("1716-02-29", "1716-13", "not a date"):
+            with self.assertRaises(SystemExit):
+                validate_config(dict(config, drEnd=value))
+
     def test_prepares_decimal_session_bundle_from_external_config(self) -> None:
         scratch = self.make_workspace()
         workspace = scratch / "vault"

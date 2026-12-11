@@ -1,4 +1,6 @@
 """Validate complete DR dates against the vault's fixed civil calendar."""
+from __future__ import annotations
+
 from datetime import date
 from functools import lru_cache
 import json
@@ -27,3 +29,13 @@ def dr_date(value: str, *, definitions: Path = DEFINITIONS) -> date:
     if day.day > _month_lengths(definitions)[day.month - 1]:
         raise ValueError(f"Invalid DR date: {value}")
     return day
+
+
+def source_dr_date(value: object) -> date | None:
+    """Validate a source date without inventing a day for an incomplete legacy record."""
+    if value is None or value == "" or value == "unknown":
+        return None
+    text = str(value)
+    if re.fullmatch(r"[0-9]{4}-(?:0[1-9]|1[0-2])", text):
+        return None
+    return dr_date(text)

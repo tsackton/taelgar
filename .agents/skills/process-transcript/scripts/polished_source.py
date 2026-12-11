@@ -12,7 +12,7 @@ from transcript_core import parse_units, require, safe, sha
 
 VAULT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(VAULT / '_tools/Scripts'))
-from taelgar.calendar import dr_date
+from taelgar.calendar import source_dr_date
 
 SOURCE_ID = 'transcriptProcessing.artifacts.polishedMarkdown'
 SPAN = re.compile(r'^%% ([^\n%]+) %%\n', re.M)
@@ -108,11 +108,14 @@ def load_transcript(bundle, *, allow_unknown_dates=False, allow_source_changes=F
         if allow_unknown_dates and data.get(field) is None:
             continue
         value = str(data.get(field, ''))
-        require(bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}', value)), f'YAML needs a known {field} date (YYYY-MM-DD)')
+        if field == 'realWorldDate' or not allow_unknown_dates:
+            require(bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}', value)), f'YAML needs a known {field} date (YYYY-MM-DD)')
         try:
-            dates[field] = date.fromisoformat(value) if field == 'realWorldDate' else dr_date(value)
+            day = date.fromisoformat(value) if field == 'realWorldDate' else source_dr_date(value)
         except ValueError as exc:
             raise ValueError(f'Invalid {field}: {value}') from exc
+        if day is not None:
+            dates[field] = day
     if 'drStart' in dates and 'drEnd' in dates:
         require(dates['drEnd'] >= dates['drStart'], 'YAML drEnd precedes drStart')
     artifacts = data.get('transcriptProcessing', {}).get('artifacts', {})

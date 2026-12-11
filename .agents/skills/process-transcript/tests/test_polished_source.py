@@ -16,6 +16,16 @@ class PolishedSourceTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'must register'):
             reader.load_transcript(dict(root=Path('.'), data=data))
 
+    def test_incomplete_legacy_dates_only_work_for_readers_allowing_unknown_dates(self):
+        data = dict(sourceType='transcript', realWorldDate='2024-02-29', drStart='1716-02', drEnd='unknown')
+        bundle = dict(root=Path('.'), data=data)
+        with self.assertRaisesRegex(ValueError, 'known drStart'):
+            reader.load_transcript(bundle)
+        with self.assertRaisesRegex(ValueError, 'must register'):
+            reader.load_transcript(bundle, allow_unknown_dates=True)
+        data['drStart'] = '1716-02-29'
+        with self.assertRaisesRegex(ValueError, 'Invalid drStart'):
+            reader.load_transcript(bundle, allow_unknown_dates=True)
 
     def test_reading_expands_shared_uids_while_evidence_requires_complete_groups(self):
         text = ('# Transcript\n\n%% u0001:0-1 %%\nDM: Before.\n\n'
