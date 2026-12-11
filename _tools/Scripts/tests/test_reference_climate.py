@@ -97,9 +97,9 @@ def test_water_can_be_described_without_loading_earth_land_data(monkeypatch):
     def unexpected():
         raise AssertionError("A water query requested the land data")
     monkeypatch.setattr(climate, "ReferenceEarth", unexpected)
-    r = climate.ClimateReference(MODEL_FIXTURE).predict(None, 0, 0)
-    assert r["estimate"] is None and r["earth"] is None
-    assert "Eastern Isles storm zone" in r["circulation"]["departures"]
+    result = climate.ClimateReference(MODEL_FIXTURE).evidence(None, 0, 0)
+    assert result["earth_comparison"] is None and result["earth"] is None
+    assert "Eastern Isles storm zone" in result["circulation"]["departures"]
 
 
 def test_map_only_skips_earth_and_requests_cover_only_on_reveal(monkeypatch):

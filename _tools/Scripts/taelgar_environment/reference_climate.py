@@ -230,9 +230,3 @@ class ClimateReference:
                     "reason": "" if comparable else "The eligible coastal sample changed. A like-for-like comparison is unavailable."
                 })
         return result
-
-    def predict(self, atlas, x, y, elevation_m=None):
-        """Legacy API. 'estimate' names the Earth selection used in the original report."""
-        result = self.evidence(atlas, x, y, elevation_m)
-        result["estimate"] = result["earth_comparison"]
-        return result
