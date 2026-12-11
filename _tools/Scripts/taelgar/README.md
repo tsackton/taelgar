@@ -13,6 +13,8 @@ decides which files to read, which findings to report, and when to write.
 | `maps` | Validate versioned map records and select a world locator. Cartography supplies the coordinate functions from Taelgarverse Core. |
 | `calendar` | Validate complete DR dates against the vault calendar. Use the returned date for sorting and display only. |
 | `campaigns` | Read campaign IDs and index notes and check that bundle directories do not overlap. |
+| `lint_yaml` | Interpret historical YAML scalars, completion timestamps and lint versions. |
+| `lint_targets` | Apply the same path eligibility and completion rules to selection and batch review. |
 | `sessions` | Resolve numbered bundles and manifests, preserve point sessions such as `12.10`, and parse generated component slots. |
 
 For an existing wikilink, use `PathIndex.notes`. A bare target names a file.
@@ -26,8 +28,23 @@ The bundle command still runs at `python3 _tools/Scripts/session_bundles.py`.
 
 ## Runtime boundaries
 
-The Ruby validator and Python cartography reader share
-[map examples](../tests/fixtures/map-locator-records.json). The Git filter
+The validator and cartography reader share the map v2 YAML loader and
+[map examples](../tests/fixtures/map-locator-records.json). Lint commands use
+`lint_note_model.ParsedNote` to retain source offsets, encoding errors, and
+original body bytes for proposed edits. The lint index keeps filename matches
+separate from name and alias matches for relationship checks.
+
+Older lint reports may give the former Ruby command for discussion research.
+Run the Python command from the vault root with the same target path.
+
+```sh
+python3 _tools/Scripts/generate_worldbuilding_discussion_index.py --query "PATH/TO/NOTE.md"
+```
+
+Use `--no-cache` for a read-only query. The first ordinary query refreshes
+the local cache when the implementation digest changes.
+
+The Git filter
 processes raw bytes without a YAML dependency. It shares
 [spoiler examples](../tests/fixtures/spoiler-placeholders.json) with the
 JavaScript review dashboard. Templater runs in Obsidian, so the component

@@ -1,6 +1,6 @@
 # Taelgar Skills
 
-Last reviewed: **2026-12-10**
+Last reviewed: **2026-12-11**
 
 This guide covers the 34 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
 
@@ -68,7 +68,7 @@ extracted exchange; it does not yet have an Obsidian review interface or history
 | Skill | What it does | Example use case |
 | --- | --- | --- |
 | [review-stub-staging](.agents/skills/review-stub-staging/SKILL.md) | Works with you to complete a person or place page from evidence and your corrections, including identity information, pronunciation, supported v2 map records, and a native Taelgarverse header preview. After you approve the full page, it applies your reviewer choice, retires stub status, and files Staging pages where appropriate. Full linting is a separate choice. | “Help me complete this person stub,” or “Review this place in Staging and prepare it for filing.” |
-| [lint-taelgar-note](.agents/skills/lint-taelgar-note/SKILL.md) | Reviews eligible notes for metadata, structure, links, source support, and editorial completeness or currency. Records open findings or a completed clean review. Worldbuilding and dot/underscore directories are excluded. | “Lint these three reference notes,” or “Re-lint this previously reviewed page.” |
+| [lint-taelgar-note](.agents/skills/lint-taelgar-note/SKILL.md) | Uses Python to check metadata, structure, and links, then reviews source support and editorial completeness or currency. Records open findings or a completed clean review. Worldbuilding and dot/underscore directories are excluded. | “Lint these three reference notes,” or “Re-lint this previously reviewed page.” |
 | [lint-cleanup](.agents/skills/lint-cleanup/SKILL.md) | Resolves existing findings that concern only names, language, or pronunciation in small reviewed batches, including native header refresh. It does not perform a new full lint. | “Find a batch of name-only lint findings and work through them with me.” |
 | [batch-lint-cleanup](.agents/skills/batch-lint-cleanup/SKILL.md) | Presents name-only lint proposals and full original reports in an open review document, with language guesses for adoption, batch approval, native header refresh, and selective row regeneration. It does not re-lint. | “Prepare ten name-only lint reviews; let me approve the batch or redo selected rows.” |
 | [review-linked-notes](.agents/skills/review-linked-notes/SKILL.md) | Collects the context pages linked from selected notes or session recaps, presents the scope, and coordinates approved creation and linting. It reviews the surrounding pages rather than rewriting the source note. A named ready subset can proceed with approval while blocked pages remain pending. | “Review the people and places linked from this session.” |

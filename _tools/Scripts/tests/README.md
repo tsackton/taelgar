@@ -8,7 +8,7 @@ test subjects. Their tests render synthetic notes and reports. Never seed a
 temporary vault from working data.
 
 Use inline synthetic inputs or files under `tests/fixtures` or `tests/data`.
-The linter suites share `lint_fixture_vault.rb`, which copies the small
+The linter suites share [lint_fixture_vault.py](../lint_fixture_vault.py), which copies the small
 test-owned governance declarations and generates their catalog in each temporary
 vault. These declarations are not synchronized with the working `_vault` notes.
 The six-note trial JSON is also an independent fixture, not a live note lookup.
@@ -22,14 +22,13 @@ registries, generated indexes, or skill prose:
 PYTHONPATH=.agents/skills/process-transcript/scripts python3 _tools/Scripts/tests/run_isolated.py
 ```
 
-This runner discovers the Python, Ruby, and JavaScript tests in the first-party
+This runner discovers the Python and JavaScript tests in the first-party
 code directories and runs them in a temporary tree with the source, test
 fixtures, and required code resources. It runs Python tests through pytest,
 which collects both standalone test functions and `unittest.TestCase` methods.
 The relative `PYTHONPATH` lets the transcript tests import their scripts inside
 that copy. Python needs pytest, PyYAML, Pillow, jsonschema, NumPy, SciPy, and
-Markdown. Ruby and Node.js must
-be available. Use `--python`, `--ruby`, or `--node` to select runtimes.
+Markdown. The JavaScript tests use Node.js. Use `--python` or `--node` to select runtimes.
 The caller's environment is inherited, so Python packages
 can also be supplied through `PYTHONPATH`. This is data isolation for regression
 testing, not an operating-system sandbox against arbitrary file access.
@@ -46,10 +45,10 @@ These existing read-only commands check the current vault. Their results can
 legitimately change after an edit, and they are not regression tests:
 
 ```sh
-ruby _tools/Scripts/generate_taelgar_lint_values.rb --check --root .
-ruby _tools/Scripts/generate_language_pronunciation_analogues.rb --check --root .
-ruby _tools/Scripts/generate_language_pronunciation_analogues.rb --audit --root .
-ruby _tools/Scripts/generate_worldbuilding_discussion_index.rb --check --root .
+python3 _tools/Scripts/generate_taelgar_lint_values.py --check --root .
+python3 _tools/Scripts/generate_language_pronunciation_analogues.py --check --root .
+python3 _tools/Scripts/generate_language_pronunciation_analogues.py --audit --root .
+python3 _tools/Scripts/generate_worldbuilding_discussion_index.py --check --root .
 ```
 
 Use a diagnostic when its generated data is needed, and review its report in

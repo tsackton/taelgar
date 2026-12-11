@@ -18,7 +18,7 @@ CODE_ROOTS = (
     "_review",
     ".agents/skills",
 )
-SOURCE_SUFFIXES = {".py", ".rb", ".js", ".mjs", ".swift", ".html"}
+SOURCE_SUFFIXES = {".py", ".js", ".mjs", ".swift", ".html"}
 CODE_RESOURCES = {
     # Executable dashboard blocks exercised against synthetic notes and a simulated Dataview pane.
     Path("_review/AI Review.md"),
@@ -60,7 +60,6 @@ def copy_test_tree(destination: Path) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--python", default=sys.executable)
-    parser.add_argument("--ruby", default="ruby")
     parser.add_argument("--node", default="node")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix="taelgar-regression-") as temporary:
@@ -70,9 +69,8 @@ def main() -> int:
         env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", TMPDIR=str(root.parent))
         copy_test_tree(root)
         python_tests = sorted(root.rglob("test_*.py"))
-        ruby_tests = sorted(root.rglob("test_*.rb"))
         js_tests = sorted([*root.rglob("test_*.js"), *root.rglob("test-*.js"), *root.rglob("*.test.mjs")])
-        count = len(python_tests) + len(ruby_tests) + len(js_tests)
+        count = len(python_tests) + len(js_tests)
         if not count:
             raise RuntimeError("No regression tests found")
         # Separate processes keep suites with same-named modules isolated.
@@ -84,7 +82,6 @@ def main() -> int:
             [args.python, "-m", "pytest", "-q", *python_groups[directory]]
             for directory in sorted(python_groups)
         ]
-        commands.extend([args.ruby, str(test.relative_to(root))] for test in ruby_tests)
         commands.extend(
             [args.node, *(["--test"] if test.name.endswith(".test.mjs") else []), str(test.relative_to(root))]
             for test in js_tests
