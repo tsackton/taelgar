@@ -7,6 +7,16 @@ import polished_source as reader
 
 
 class PolishedSourceTests(unittest.TestCase):
+    def test_real_world_leap_day_is_valid_but_dr_leap_day_is_not(self):
+        data = dict(sourceType='transcript', realWorldDate='2024-02-29',
+                    drStart='1716-02-29', drEnd='1716-03-01')
+        with self.assertRaisesRegex(ValueError, 'Invalid drStart'):
+            reader.load_transcript(dict(root=Path('.'), data=data))
+        data['drStart'] = '1716-02-28'
+        with self.assertRaisesRegex(ValueError, 'must register'):
+            reader.load_transcript(dict(root=Path('.'), data=data))
+
+
     def test_reading_expands_shared_uids_while_evidence_requires_complete_groups(self):
         text = ('# Transcript\n\n%% u0001:0-1 %%\nDM: Before.\n\n'
                 '%% u0002:0-3, u0004:0-2 %%\nNPC: First.\n\n'

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import importlib.util
+import json
 import re
 import shutil
 import subprocess
@@ -35,6 +36,33 @@ TEST_DISPLAY_METADATA = {
 
 
 class SessionNoteComponentsTest(unittest.TestCase):
+    def test_builder_and_templater_share_slot_grammar(self):
+        cases = [
+            ("<!--  SLOT: cast -->\r\nName\r\n<!--/SLOT-->", {"cast": "Name"}),
+            ("<!--SLOT:a.b-->value<!-- /SLOT -->", {"a.b": "value"}),
+            ("<!-- SLOT: a -->\n<!-- /SLOT -->", {"a": ""}),
+            ("<!-- SLOT: a -->\n<!-- SLOT: b -->\n<!-- /SLOT -->", None),
+            ("<!-- SLOT: a -->\n<!-- /SLOT -->\n<!-- SLOT: a --><!--/SLOT-->", None),
+            ("<!-- SLOT: a --><!-- SLOT: b --><!-- /SLOT --><!-- /SLOT -->", None),
+            ("<!-- SLOT: bad name -->\n<!-- /SLOT -->", None),
+            ("<!-- SLOT: a -->", None), ("<!-- /SLOT -->", None),
+        ]
+        for source, expected in cases:
+            with self.subTest(source=source):
+                if expected is None:
+                    with self.assertRaises(components.ComponentSlotParseError):
+                        components.parse_component_slots(source, Path("example"))
+                else:
+                    self.assertEqual(list(components.parse_component_slots(source, Path("example"))), list(expected))
+        js = """const renderer = require(process.argv[1])._test;
+        const cases = JSON.parse(require('fs').readFileSync(0, 'utf8'));
+        console.log(JSON.stringify(cases.map(([source]) => {
+            try {return renderer.extractSlots(source, 'example');} catch {return null;}
+        })));"""
+        actual = subprocess.check_output(["node", "-e", js, str(SCRIPT_PATH.parent / "templater/renderSessionNote.js")],
+                                         input=json.dumps(cases), text=True)
+        self.assertEqual(json.loads(actual), [expected for _, expected in cases])
+
     def test_render_session_note_extract_slots_handles_crlf(self) -> None:
         node = shutil.which("node")
         if node is None:

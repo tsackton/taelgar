@@ -166,21 +166,33 @@ function resolveTemplatePath(sessionTemplateValue) {
 }
 
 function extractSlots(markdownText, sourcePath) {
-    const slotPattern = /<!-- SLOT: ([A-Za-z0-9._-]+) -->([\s\S]*?)<!-- \/SLOT -->/g;
-    const slots = {};
-    let match = slotPattern.exec(markdownText);
-
-    while (match) {
-        const slotName = match[1];
-        if (Object.prototype.hasOwnProperty.call(slots, slotName)) {
-            throw new Error(`Duplicate slot '${slotName}' found in ${sourcePath}.`);
-        }
-        slots[slotName] = match[2]
-            .replace(/^(?:\r?\n)+/, "")
-            .replace(/(?:\r?\n)+$/, "");
-        match = slotPattern.exec(markdownText);
+    const slots = Object.create(null);
+    const lines = markdownText.split(/\r\n?|\n/);
+    let open = null;
+    function fail(reason, index) {
+        throw new Error(reason + " in " + sourcePath + " at line " + (index + 1));
     }
-
+    for (const [index, line] of lines.entries()) {
+        const start = /^\s*<!--\s*SLOT:\s*([A-Za-z0-9._-]+)\s*-->(.*)$/.exec(line);
+        if (start) {
+            const [, name, rest] = start;
+            if (open || Object.hasOwn(slots, name)) fail("Nested or duplicate slot " + name, index);
+            if (!rest.trim()) {
+                open = {name, index};
+                continue;
+            }
+            const inline = /^(.*?)<!--\s*\/SLOT\s*-->\s*$/.exec(rest);
+            if (!inline || /<!--\s*\/?SLOT\b/.test(inline[1])) fail("Malformed inline slot", index);
+            slots[name] = inline[1];
+        } else if (/^\s*<!--\s*\/SLOT\s*-->\s*$/.test(line)) {
+            if (!open) fail("Unexpected slot end", index);
+            slots[open.name] = lines.slice(open.index + 1, index).join("\n").replace(/^\n+|\n+$/g, "");
+            open = null;
+        } else if (/<!--\s*\/?SLOT\b/.test(line)) {
+            fail("Malformed slot marker", index);
+        }
+    }
+    if (open) fail("Unclosed slot " + open.name, open.index);
     return slots;
 }
 
@@ -399,7 +411,7 @@ async function renderSessionNote(tp) {
         const componentDir = joinVaultPaths(
             campaign.campaignRoot, "_generated", "session-notes", `${campaign.code}-session-${number}`
         );
-        const slots = {};
+        const slots = Object.create(null);
 
         const templateText = await readVaultText(templatePath, "Session note template");
         for (const componentFilename of COMPONENT_FILENAMES) {

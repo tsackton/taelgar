@@ -1328,8 +1328,12 @@ def format_dr_range_inline(dr_start: str, dr_end: str) -> str:
     return f"(DR:: {start})"
 
 
-SLOT_START_RE = re.compile(r"^\s*<!--\s*SLOT:\s*(?P<name>[^>]+?)\s*-->\s*$")
-SLOT_END_RE = re.compile(r"^\s*<!--\s*/SLOT\s*-->\s*$")
+SLOT_START = r"\s*<!--\s*SLOT:\s*(?P<name>[A-Za-z0-9._-]+)\s*-->"
+SLOT_END = r"<!--\s*/SLOT\s*-->\s*"
+SLOT_START_RE = re.compile(SLOT_START + r"\s*$")
+SLOT_END_RE = re.compile(r"\s*" + SLOT_END + "$")
+SLOT_INLINE_RE = re.compile(SLOT_START + r"(?P<body>.*?)" + SLOT_END + "$")
+SLOT_MARKER_RE = re.compile(r"<!--\s*/?SLOT\b")
 
 
 def ensure_component_files_writable(
@@ -1401,7 +1405,10 @@ def parse_component_slots(text: str, path: Path) -> Dict[str, SlotRange]:
     open_start: Optional[int] = None
     for index, raw_line in enumerate(text.splitlines(keepends=True)):
         line = raw_line.rstrip("\r\n")
-        start_match = SLOT_START_RE.match(line)
+        inline = SLOT_INLINE_RE.match(line)
+        if inline and SLOT_MARKER_RE.search(inline["body"]):
+            raise ComponentSlotParseError(f"malformed slot markers in {path} on line {index + 1}")
+        start_match = inline or SLOT_START_RE.match(line)
         end_match = SLOT_END_RE.match(line)
         if start_match:
             if open_name is not None:
@@ -1413,6 +1420,9 @@ def parse_component_slots(text: str, path: Path) -> Dict[str, SlotRange]:
                 raise ComponentSlotParseError(f"malformed slot marker in {path}: empty slot name on line {index + 1}")
             if name in slots:
                 raise ComponentSlotParseError(f"duplicate slot '{name}' in {path}")
+            if inline:
+                slots[name] = SlotRange(name=name, start=index, end=index + 1)
+                continue
             open_name = name
             open_start = index
             continue
@@ -1425,9 +1435,9 @@ def parse_component_slots(text: str, path: Path) -> Dict[str, SlotRange]:
             open_name = None
             open_start = None
             continue
-        if "<!-- SLOT:" in line:
+        if re.search(r"<!--\s*SLOT\b", line):
             raise ComponentSlotParseError(f"malformed slot start marker in {path} on line {index + 1}: {line.strip()}")
-        if "<!-- /SLOT" in line:
+        if re.search(r"<!--\s*/SLOT\b", line):
             raise ComponentSlotParseError(f"malformed slot end marker in {path} on line {index + 1}: {line.strip()}")
     if open_name is not None:
         raise ComponentSlotParseError(f"malformed slot markers in {path}: slot '{open_name}' is missing a closing marker")

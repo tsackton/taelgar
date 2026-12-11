@@ -51,6 +51,10 @@ def copy_test_tree(destination: Path) -> None:
                 target = destination / relative
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(source, target)
+    config = destination / "_tools/Config"
+    config.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(destination / "_tools/Scripts/tests/fixtures/dr-calendar.json",
+                    config / "Calendar Definitions.json")
 
 
 def main() -> int:

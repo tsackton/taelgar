@@ -17,6 +17,7 @@ from typing import Any, Dict, List, Optional, Sequence, Tuple
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / '_tools/Scripts'))
+from taelgar.calendar import dr_date
 from campaign_registry import containing_vault
 from participant_roster import load_roster
 from session_bundles import resolve_bundle, session_manifest, session_number
@@ -312,6 +313,9 @@ def validate_config(config: Dict[str, Any]) -> Dict[str, Any]:
         raise SystemExit("Use an integer or a quoted point session for sessionNumber, such as '12.10'.")
     try:
         options["sessionNumber"] = session_number(number)
+        for field in ("drStart", "drEnd"):
+            if options[field] not in (None, ""):
+                dr_date(str(options[field]))
     except ValueError as exc:
         raise SystemExit(str(exc)) from exc
     if options["transcriptFormat"] not in TRANSCRIPT_FORMAT_CHOICES:

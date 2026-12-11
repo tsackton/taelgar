@@ -2,7 +2,6 @@
 """Render an editorial review from the session’s current structured extractions."""
 import argparse
 from collections import Counter
-from datetime import date
 import hashlib
 import json
 import os
@@ -14,6 +13,7 @@ from urllib.parse import quote
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'process-transcript/scripts'))
 import polished_source
+from taelgar.calendar import dr_date
 import session_artifacts as artifacts
 import observation_io
 import environment_observations as environment
@@ -237,13 +237,13 @@ def check_rows(edit, sources, bundle):
         require(row.get('clock', 'adventure') in {'adventure', 'local'}, 'Unknown clock')
         for start, end in row.get('sourceRanges', []):
             polished_source.evidence_bounds(bundle, start, end, 'Supplementary watch evidence')
-        dates = [date.fromisoformat(row[k]) for k in ('startDate', 'endDate') if row.get(k)]
+        dates = [dr_date(row[k]) for k in ('startDate', 'endDate') if row.get(k)]
         require(dates == sorted(dates), 'Reversed civil date range')
         if 'dateWindow' in row:
             window = row['dateWindow']
             require(not dates and isinstance(window, list) and len(window) == 2,
                     'Use dateWindow only for an event somewhere within two bounds')
-            require(date.fromisoformat(window[0]) <= date.fromisoformat(window[1]), 'Reversed date window')
+            require(dr_date(window[0]) <= dr_date(window[1]), 'Reversed date window')
         primary.extend(row['markers'])
     require(Counter(primary) == Counter({ident: 1 for ident in all_times}), 'Missing, extra, or repeated primary time marker')
     location_data = sources['location-markers']
@@ -361,12 +361,12 @@ def date_range(first, last):
 
 def watch_day(row):
     if 'dateWindow' in row:
-        return 'During ' + date_range(*(date.fromisoformat(v) for v in row['dateWindow']))
+        return 'During ' + date_range(*(dr_date(v) for v in row['dateWindow']))
     first, last = (row.get(k) for k in ('startDate', 'endDate'))
     if first and last:
-        return date_range(date.fromisoformat(first), date.fromisoformat(last))
+        return date_range(dr_date(first), dr_date(last))
     if first or last:
-        day = date.fromisoformat(first or last)
+        day = dr_date(first or last)
         return ('From ' if first else 'Through ') + date_range(day, day)
     return row['day']
 
