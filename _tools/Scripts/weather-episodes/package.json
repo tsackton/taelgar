@@ -1,0 +1,7 @@
+{
+  "name": "taelgar-weather-episodes",
+  "private": true,
+  "dependencies": {
+    "sharp": "0.35.5"
+  }
+}

@@ -10,7 +10,7 @@ from taelgar_environment.cartography import MapAtlas
 from taelgar_environment.paths import CLIMATE_MAPS, local_path
 from taelgar_environment.reference_map import DIAGRAM_ORIGIN, DIAGRAM_SCALE, DIAGRAM_SIZE
 
-ART = CLIMATE_MAPS / "Worldbuilding"
+ART = CLIMATE_MAPS / "atlas-figures"
 CHARTS = {
     "Continental summer circulation": "continental-pressure-summer-v2",
     "Continental winter circulation": "continental-pressure-winter-v2",

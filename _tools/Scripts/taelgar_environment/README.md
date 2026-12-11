@@ -49,7 +49,7 @@ This downloads and verifies the pinned Earth sources, reusing files that already
 
 ## Refresh the vault maps
 
-After editing the master or one of the seven circulation SVGs in `assets/climate-maps/Worldbuilding`, run:
+After editing the master or one of the seven circulation SVGs in `assets/climate-maps/atlas-figures`, run:
 
 ```sh
 python _tools/Scripts/publish_prediction_maps.py
@@ -57,7 +57,14 @@ python _tools/Scripts/publish_prediction_maps.py
 
 The publisher extracts terrain from the master on the first run and after the master changes. It renders all seven charts before replacing the published files in [assets/climate-maps](../../../assets/climate-maps). The skills add markers to temporary copies.
 
-The older five-episode illustrations have a separate Node builder. To regenerate them, copy `assets/climate-maps/Worldbuilding/connected-weather-v1/build.cjs` to a working directory, install `sharp` there with `npm install sharp`, and run `node build.cjs path/to/taelgar-basemap.jpg output-directory` from that directory. These illustrations use the original full-extent JPG.
+The five weather episodes use a separate Node builder and a full-extent basemap JPG. From the vault root:
+
+```sh
+npm ci --prefix _tools/Scripts/weather-episodes
+node _tools/Scripts/weather-episodes/build.cjs path/to/taelgar-basemap.jpg
+```
+
+The builder prints the temporary directory containing the new maps, previews and manifest. To choose another destination, pass a new directory path as the second argument. The overlays use the original 1907 × 1280 reference frame. When the basemap changes, check their alignment before replacing any figures in `assets/climate-maps/weather-episodes`. The checked-in manifest includes the basemap hash and editorial review notes. Update those when adopting a rebuild.
 
 ## Gather evidence
 

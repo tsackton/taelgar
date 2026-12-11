@@ -10,7 +10,7 @@ from pathlib import Path
 import xml.etree.ElementTree as E
 
 ROOT = Path(__file__).resolve().parents[2]
-ASSETS = ROOT / 'assets/climate-maps/Worldbuilding'
+ASSETS = ROOT / 'assets/climate-maps/atlas-figures'
 NS = 'http://www.w3.org/2000/svg'
 E.register_namespace('', NS)
 C = {'ink':'#233745', 'muted':'#64747d', 'cold':'#478bbc',

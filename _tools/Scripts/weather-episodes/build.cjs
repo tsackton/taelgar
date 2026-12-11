@@ -1,18 +1,19 @@
 /* Taelgar qualitative weather-pattern atlas, 2026-09-26.
- * Build: node build.cjs basemap.jpg output-directory
+ * Build: node build.cjs basemap.jpg [new-output-directory]
  * Requires sharp. All overlays use the existing 1907 x 1280 map reference frame.
  * Geometry is schematic: it does not assign pressure contours, rain boundaries,
  * snowlines, storm frequency, exact passes, or a synchronized continental cycle.
  */
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
-const [base, out] = process.argv.slice(2);
-if (!base || !out || base === '--help') {
-  console.error('Usage: node build.cjs basemap.jpg output-directory');
+const [base, requestedOut, extra] = process.argv.slice(2);
+if (!base || base === '--help' || extra !== undefined) {
+  console.error('Usage: node build.cjs basemap.jpg [new-output-directory]');
+  console.error('Defaults to a fresh temporary directory. An explicit output directory must be new.');
   process.exit(base === '--help' ? 0 : 2);
 }
 const sharp = require('sharp');
-fs.mkdirSync(out, {recursive:true});
 const C = {paper:'#faf9f4', ink:'#243b43', muted:'#63777d', rule:'#c3cecd', wind:'#703e91', track:'#293a48', high:'#bb5a2f', low:'#467bb2', wet:'#21806b', snow:'#238bac', magic:'#976689'};
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 function text(x,y,s,size=14,color=C.ink,weight=600,anchor='start',halo=3) {
@@ -182,6 +183,15 @@ function legend() {
   return s;
 }
 async function main(){
+  fs.accessSync(base, fs.constants.R_OK);
+  let out;
+  if (requestedOut) {
+    out = path.resolve(requestedOut);
+    fs.mkdirSync(out);
+  } else {
+    out = fs.mkdtempSync(path.join(os.tmpdir(), 'taelgar-weather-episodes-'));
+  }
+  console.log('Writing weather episodes to', out);
   const raw=await sharp(base).resize(3300,2215,{fit:'fill'}).jpeg({quality:88}).toBuffer();
   const image=`<image x="0" y="0" width="1907" height="1280" href="data:image/jpeg;base64,${raw.toString('base64')}"/><rect width="1907" height="1280" fill="${C.paper}" opacity=".48"/>`;
   const manifest={title:'Taelgar connected weather patterns',date:'2026-09-26',source:'Background/Climate and Environment/Taelgar Climatic Model.md and the accompanying Sentinel integration discussion',basemap:path.basename(base),frame:[1907,1280],status:'Qualitative review diagrams. Sentinel integration is proposed development; areas and arrows are schematic.',maps:[]};
