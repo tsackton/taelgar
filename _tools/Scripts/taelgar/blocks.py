@@ -11,7 +11,6 @@ def mask_examples(text, *, mask_header=True):
 
     if mask_header:
         text = HEADER.sub(blank, text, count=1)
-    text = re.sub(r"<!--.*?(?:-->|$)", blank, text, flags=re.S)
     fence = None
     lines = []
     for line in text.splitlines(keepends=True):
@@ -27,10 +26,11 @@ def mask_examples(text, *, mask_header=True):
             lines.append(re.sub(r"[^\r\n]", " ", line))
             continue
         lines.append(re.sub(r"(`+)[^`\n]*?\1", blank, line))
-    return "".join(lines)
+    return re.sub(r"<!--.*?(?:-->|$)", blank, "".join(lines), flags=re.S)
 
 
 _STRUCTURED_MARKER = re.compile(r"%%\^([^%\r\n]+)%%")
+_REPORT_MARKER = re.compile(r"^[ \t]*" + _STRUCTURED_MARKER.pattern + r"[ \t]*\r?$", re.M)
 _COMMENT_MARKER = re.compile(_STRUCTURED_MARKER.pattern + "|%%")
 
 
@@ -45,6 +45,17 @@ def structured_blocks(text):
             if end < 0:
                 break
             end += 2
+            continue
+        if name == "lint":
+            # The lint report may contain complete replacement blocks for a human to copy.
+            depth = 1
+            for nested in _REPORT_MARKER.finditer(masked, marker.end()):
+                depth += -1 if nested[1].strip().lower() == "end" else 1
+                if not depth:
+                    end = nested.end()
+                    break
+            else:
+                raise ValueError("Unclosed lint report")
             continue
         closing = _STRUCTURED_MARKER.search(masked, marker.end())
         if not closing or closing[1].strip().lower() != "end":
