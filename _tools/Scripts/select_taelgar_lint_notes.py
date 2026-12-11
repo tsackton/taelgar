@@ -35,9 +35,15 @@ def _sample_generator(seed):
     """
     seed = abs(seed)
     if seed >= 2**32:
-        high = ((seed.bit_length() - 1) // 32) * 32
+        words = min(624, (seed.bit_length() + 31) // 32)
+        seed &= (1 << (32 * words)) - 1
+        high = (words - 1) * 32
         if seed >> high == 1:
+            # Ruby drops the leading guard word, preserving any zero words below it.
             seed -= 1 << high
+            words -= 1
+        if words > 1 and seed.bit_length() <= (words - 1) * 32:
+            seed = _preserve_zero_words(seed, words)
         return random.Random(seed)
     state = [seed]
     for index in range(1, 624):
@@ -46,6 +52,22 @@ def _sample_generator(seed):
     generator = random.Random(0)
     generator.setstate((3, (*state, 624), None))
     return generator
+
+
+def _preserve_zero_words(seed, words):
+    """Keep leading zeros that Python would discard from a multi-word seed.
+
+    The MT19937 initialization adds key[j] + j on each of 624 rounds,
+    cycling j through the key. Expand the cycle and compensate for the new
+    index so Python sees the same sequence of 32-bit additions.
+    """
+    key = seed.to_bytes(4 * words, "little")
+    expanded = bytearray()
+    for index in range(624):
+        position = index % words
+        word = int.from_bytes(key[4 * position:4 * position + 4], "little")
+        expanded.extend(((word + position - index) & 0xFFFFFFFF).to_bytes(4, "little"))
+    return int.from_bytes(expanded, "little")
 
 
 def _shuffle(paths, seed):

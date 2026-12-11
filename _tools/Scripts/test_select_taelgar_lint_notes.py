@@ -46,14 +46,17 @@ def test_alphabetical_cap_applies_after_filtering(tmp_path):
     assert summary["omittedByState"] == 1
 
 
-def test_seeded_sample_reproduces_previous_selector(tmp_path):
+@pytest.mark.parametrize(("seed", "expected"), [
+    (340, (5, 0, 7)), (2**32 + 23, (3, 1, 2)), (2**64 + 23, (0, 5, 7)), (2**96, (2, 6, 0)),
+])
+def test_seeded_sample_reproduces_previous_selector(tmp_path, seed, expected):
     for number in range(8):
         write_note(tmp_path, f"People/Person {number}.md", note(f"Person {number}"))
-    selector = Selector(tmp_path, order="random", limit=3, seed=340)
+    selector = Selector(tmp_path, order="random", limit=3, seed=seed)
     first = selector.select(["People"])
     assert first["paths"] == selector.select(["People"])["paths"]
-    assert first["paths"] == [f"People/Person {n}.md" for n in (5, 0, 7)]
-    assert first["selection"]["seed"] == 340
+    assert first["paths"] == [f"People/Person {n}.md" for n in expected]
+    assert first["selection"]["seed"] == seed
     assert first["selectionSummary"]["omittedByCap"] == 5
 
 
