@@ -40,8 +40,6 @@ For a batch, the manifest is the reusable result of link, relationship, `_DM_`, 
 
 `../../../Background/Languages.md` remains the ordinary prose authority for language analogues. `../../../_tools/Scripts/generate_language_pronunciation_analogues.py` records every level-five language heading, direct language and family analogue statements, family membership, explicit parent-language inheritance, lookup terms, and exact provenance in the generated JSON. It preserves each analogue statement's complete wording and mapping status; qualified or undefined mappings can still carry useful naming guidance and must not be reduced to their most conspicuous real-world language. Normal lint preparation reads the existing sidecar and performs only a filesystem freshness check. Run the generator with `--write` only when `Languages.md` is newer than the sidecar; `--check` tests that inexpensive boundary, and `--audit` reports name-block language values not covered by any entry or lookup term without inventing guidance for them. Workers use the packet's matched language and family entries, including inherited fallbacks, and do not parse the prose note repeatedly. The sidecar supplies guidance and provenance, not pronunciation rules; the worker still makes the contextual pronunciation judgment. If it is missing, stale, or insufficient for a name, regenerate it or read the authoritative language note rather than guessing.
 
-`../../../_tools/Scripts/generate_worldbuilding_discussion_index.py` maintains the Git-ignored local discussion cache at `../../../_tools/Cache/worldbuilding_discussion_index.json`. It excludes `Worldbuilding/Agentic Review` and all `Staging` directory segments. Queries automatically rebuild missing or stale data using source content hashes and the complete canonical identity inventory; timestamp-only changes do not require rebuilding. Keep it outside ordinary evidence packets and do not load or use it to decide editorial sufficiency. Only after a note is independently judged **Underdeveloped** may a single-note lint query it. In a batch, workers do nothing with it: the finalizer loads it lazily only when an Underdeveloped result exists and inserts the compact research route mechanically. Check-only finalization computes fresh data in memory; single-note check-only queries use `--no-cache`. Do not manually regenerate or stage the cache as part of a lint. The route is informational note-local output, not a finding or chat handoff.
-
 ## Select samples and collections mechanically
 
 For a random sample, capped alphabetical collection, directory-wide collection, or lint-state-based collection, run the read-only selector from the vault root instead of hand-building the target list:
@@ -56,11 +54,14 @@ python3 _tools/Scripts/select_taelgar_lint_notes.py --cap 10 People/Chardonians
 # Every unlinted note under one directory (no cap means all matches)
 python3 _tools/Scripts/select_taelgar_lint_notes.py People/Chardonians
 
+# All previously linted notes in the vault
+python3 _tools/Scripts/select_taelgar_lint_notes.py --re-lint --state linted .
+
 # Ten random stale completed notes from the vault
 python3 _tools/Scripts/select_taelgar_lint_notes.py --re-lint --state stale --random --cap 10 .
 ```
 
-The default state is `unlinted`, meaning no valid `lintedAt`/`lintVersion` pair. `linted` means any valid pair, `stale` means a valid pair whose version differs from the live validator version, `current` means a valid pair at that exact version, and `all` ignores completion state. The completed-note states require `--re-lint`; use that flag only when the user explicitly authorized re-linting. With `--re-lint` and no explicit state, the selector uses `all`. Alphabetical order is the default. `--random` records its effective seed in the JSON, and an explicit `--seed` reproduces a sample. Omit `--cap`/`--limit` to select the entire matching scope. Multiple file or directory scopes form one deduplicated collection.
+The default state is `unlinted`, meaning no valid `lintedAt`/`lintVersion` pair. `linted` means any valid pair, `stale` means a valid pair whose version differs from the live validator version, `current` means a valid pair at that exact version, and `all` ignores completion state. The completed-note states require `--re-lint`; use that flag only when the user explicitly authorized re-linting. With `--re-lint` and no explicit state, the selector uses `all`. Alphabetical order is the default. `--random` records the seed in the JSON. To repeat a sample from the same candidate list, pass that seed with `--random --seed SEED`. For an exact historical selection, reuse the saved paths. Omit `--cap`/`--limit` to select the entire matching scope. Multiple file or directory scopes form one deduplicated collection.
 
 The selector recursively discovers Markdown files, applies the batch linter's path exclusions and objective authored-body screen, filters completion state, orders the survivors, and applies the cap last. Its default JSON reports counts, state breakdown, exclusions, random seed, and exact selected paths; `--format paths` emits only those paths. It never edits notes and does not replace the editorial worker's semantic eligibility judgment. Run it once per requested collection, show the user the exact paths before review when they requested that gate, and reuse the same list for preparation rather than drawing another random sample.
 
@@ -89,7 +90,7 @@ Run from the vault root:
 python3 _tools/Scripts/validate_taelgar_note.py --format json "PATH/TO/NOTE.md"
 ```
 
-For an authorized re-lint with a valid previous timestamp, add `--linted-at "PREVIOUS_TIMESTAMP"`. Require `validatorVersion` to equal the adopted `linterVersion`. Read and judge the complete note and perform the integrated review below. Check-only stops after reporting that review and leaves the target unchanged. In write mode, apply only safe lint-owned changes; use `--fix-frontmatter` only after the eligibility and preservation checks. After assigning an Underdeveloped verdict, and never before, query `python3 _tools/Scripts/generate_worldbuilding_discussion_index.py --query "PATH/TO/NOTE.md"` from the vault root; append `--no-cache` for check-only. When the returned record has `significant: true`, add the specification's one informational discussion-research line to `### Editorial assessment`; do not include its source list in the Lint report or chat handoff.
+For an authorized re-lint with a valid previous timestamp, add `--linted-at "PREVIOUS_TIMESTAMP"`. Require `validatorVersion` to equal the adopted `linterVersion`. Read and judge the complete note and perform the integrated review below. Check-only stops after reporting that review and leaves the target unchanged. In write mode, apply only safe lint-owned changes; use `--fix-frontmatter` only after the eligibility and preservation checks.
 
 In write mode, write completion state as the final scoped edit. Run the validator again with link checks enabled; if it fails, restore the prior completion state. Never perform a version-only migration or carry an old report forward without re-evaluating it.
 
@@ -102,7 +103,7 @@ python3 _tools/Scripts/lint_taelgar_notes.py prepare --output /tmp/taelgar-lint-
 python3 _tools/Scripts/lint_taelgar_notes.py workspace --manifest /tmp/taelgar-lint-manifest.json --review-dir /tmp/taelgar-lint-review
 ```
 
-Authorization remains exact: `--re-lint`, `--all-linted`, and `--stale` require explicit re-lint permission; `--only-needs-review` may narrow that scope. Inspect `selectionSummary`, including `skippedNoReviewableProse`. Use `--force-dm-review` only with `--re-lint` and explicitly named targets when the user requests repair of a completed `dm_notes` evidence review; it reopens only that contextual gate.
+Pass only the named paths or the selector's exact `paths` list to `prepare`, one argument per path. An empty selection needs no review. For authorized re-linting, use `--re-lint` on both the selector and `prepare`. Use `--only-needs-review` to narrow a collection only when the request allows it. Inspect `selectionSummary`, including `skippedNoReviewableProse`. Use `--force-dm-review` only with `--re-lint` and explicitly named targets when the user requests repair of a completed `dm_notes` evidence review. It reopens only that contextual gate.
 
 The workspace uses largest-estimate-first balanced bins under a 40,000 estimated input-token cap, including packet size and complexity allowances. Oversized notes receive singleton shards; path locality is only a tie-breaker. Sharding balances the user-selected run and never broadens its scope.
 
@@ -128,7 +129,7 @@ python3 _tools/Scripts/lint_taelgar_notes.py finalize --manifest /tmp/taelgar-li
 python3 _tools/Scripts/lint_taelgar_notes.py finalize --write --manifest /tmp/taelgar-lint-manifest.json --review-dir /tmp/taelgar-lint-review
 ```
 
-The finalizer is fail-closed and all-or-nothing. It requires every manifest path exactly once with completed self-review and matching `candidateSha256`; rejects schema/version/assignment errors, changed live targets or prior state, changed ineligible candidates, invalid verdict/outcome/report combinations, and new whitespace errors; and validates every candidate before writing any. It lazily adds the discussion route only to an already-Underdeveloped result. A write uses one timestamp and validator version, same-directory atomic replacements, verified hashes, and rollback on ordinary failure. Its generated `handoff` renders structured recoveries and expansion candidates; `reviewSummary` separates `mechanicalOnlyPaths` from `targetedReviewPaths` and classifies the changed risks for verification. Keep every manifest, workspace, result, and finalization JSON owner-only. Never bypass the finalizer.
+The finalizer is fail-closed and all-or-nothing. It requires every manifest path exactly once with completed self-review and matching `candidateSha256`; rejects schema/version/assignment errors, changed live targets or prior state, changed ineligible candidates, invalid verdict/outcome/report combinations, and new whitespace errors; and validates every candidate before writing any. A write uses one timestamp and validator version, same-directory atomic replacements, verified hashes, and rollback on ordinary failure. Its generated `handoff` renders structured recoveries and expansion candidates; `reviewSummary` separates `mechanicalOnlyPaths` from `targetedReviewPaths` and classifies the changed risks for verification. Keep every manifest, workspace, result, and finalization JSON owner-only. Never bypass the finalizer.
 
 ## Perform one integrated contextual review
 
@@ -136,7 +137,7 @@ Use one evidence set rather than restarting discovery for each rule family. Appl
 
 1. Resolve every actual deterministic error, warning, and suggestion; informational output does not become open work.
 2. Apply **Source authority and correctness**, **Freshness and later invention**, and **Coverage and suggestions** to the packet and any necessary bounded follow-up search.
-3. Assign exactly one verdict under **Editorial sufficiency** and apply **Reference voice and stylistic judgment**. Do not consult the Worldbuilding discussion index before assigning the verdict.
+3. Assign exactly one verdict under **Editorial sufficiency** and apply **Reference voice and stylistic judgment**.
 4. Obey the packet's POV review gate and [[Temporal POV Metadata]]; visibility-changing `Date:*` changes remain proposal-only.
 5. Apply **Privacy and DM metadata** and **Shared nonpublic content review**. Record private recoveries only in structured private fields, never in Git-shared report prose, and never change a human attestation automatically.
 6. Apply the name, classification, campaign, map, persistent-metadata, and status rules. Preserve `status/check/name` as independent human-review state and never use it as evidence for name metadata; only the report lifecycle may change `status/check/lint`.

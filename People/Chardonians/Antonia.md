@@ -65,8 +65,6 @@ Temporal coverage: a discontinuous DR 1748 portrait spanning the July road encou
 ### Editorial assessment
 - **Underdeveloped**. The visible article does not provide a reliable central account of Antonia: it gives her appearance and an early encounter, but omits her established role as an artificer, member of the Society of the Open Scroll, and follower of Kadmos, while its latest visible state is superseded by her capture, interrogation, and possible future exile. The smallest useful development scope is one campaign-scoped replacement paragraph covering those established facts.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.later_material_change:** The visible DuFr prose says Antonia is still traveling with Kadmos, but [[Session 78 (DuFr)]] records Kadmos's death and Antonia's capture in the [[Mirror of Soul Trapping]], and [[Session 79 (DuFr)]] records her interrogation, cooperation after learning the truth about [[Apollyon]], and the party's conditional plan for eventual exile. [[Dunmar Fellowship Associates]] also identifies the central role missing from the article: she is an artificer, member of the [[Society of the Open Scroll]], and follower of [[Kadmos]]. Decide whether to update the article and POV, defer the update while retaining `status/gameupdate/dufr`, or intentionally preserve an earlier snapshot and then remove that status after human review. Copy-ready replacement for the existing campaign prose:
 

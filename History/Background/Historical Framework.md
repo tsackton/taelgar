@@ -339,8 +339,6 @@ Temporal coverage: a broadly modern retrospective development framework, from th
 ### Editorial assessment
 **Underdeveloped** — The framework promises the world before and after four cataclysms, but its final three sections—“The Rise of Cha'mutte and the Great War,” “The Blood Years,” and “The Present Day”—remain labels and reminders instead of a usable account of the resulting world order. Complete a bounded late-history scaffold using the established war and aftermath, then link regional histories for the modern states.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The three terminal sections contain no substantive framework for the Great War’s outcome, the Blood Years, or the modern order. [[Great War]] and [[Blood Years]] already establish a minimum scaffold. Copy-ready starting account: “The [[Great War]] ended in DR 1545 with Cha'mutte’s defeat at the [[Battle of Urlich Pass]]. The war and its aftermath reshaped Dunmar, left the Plaguelands in the Green Sea region, destroyed several northern realms, and helped turn Chardon into an imperial capital. The [[Blood Years]] were the roughly fifty years of continuing conflict that followed.” Place these facts in the appropriate sections and complete the modern regional cross-links without presenting still-uninvented transitions as settled.
 

@@ -39,8 +39,6 @@ Temporal coverage: broadly modern retrospective reference to undead attacks in t
 ### Editorial assessment
 **Underdeveloped**. There is no visible reference account: the note lacks the marches’ location, frontier freehold system, and the enduring consequences of hobgoblin occupation. These central dimensions are established in [[Western Marches]]. The smallest useful scope is one sourced identifying paragraph covering those three dimensions, rather than a new regional history.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Review `MAR-chiz uhv EN-ford` in `Metadata:names:v1`. The English side of the Sembaran analogue in [[Languages]] supports ordinary Marches of and Enford with initial stress, short e, sounded n, and conventional ford. This is an analogue-informed complete-name proposal; the source language and exact in-world reading are unrecorded. Accept or revise the complete reading; if accepted, copy it to frontmatter and mark the entry `documented`.
 

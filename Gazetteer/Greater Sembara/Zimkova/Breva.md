@@ -48,8 +48,6 @@ Temporal coverage: broadly modern identification as a highland kingdom; the hidd
 ### Editorial assessment
 **Underdeveloped** — The kingdom lacks a usable visible geographical and cultural identity beyond its generic type. A short, source-checked account of its position and distinguishing culture is the smallest useful repair.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The visible article identifies only "A highlander kingdom." [[Zimkova]] describes the realm between the Teft and Volta, occupying the populated part of the Breva Forest, with a blended culture and continued kestavo worship. This is the central geographical and cultural account the realm note lacks. That source is itself marked for review, so confirm its details before adopting: `Breva is a highland kingdom of [[Zimkova]], between the [[Teft]] and [[Volta]]. Much of the realm lies within the populated part of the Breva Forest, where worship of the [[Kestavo]] remains prominent.` Keep the target's expressly provisional political notes unadopted.
 - [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `BREH-vah` pronunciation in the name block. It uses the Zimkovan Baltic analogue in [[Languages]]: direct b/r/v consonants, e as eh, a as ah, and initial stress as in Latvian; Lithuanian stress is variable. The source language of the specific name is not established, so `language: unknown` is retained and the proposal remains uncertain. Accept a pronunciation into frontmatter or supply the intended form.

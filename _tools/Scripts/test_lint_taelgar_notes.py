@@ -10,11 +10,9 @@ import re
 import stat
 import subprocess
 import tempfile
-from types import SimpleNamespace
 
 import pytest
 
-import generate_worldbuilding_discussion_index as discussion
 from lint_fixture_vault import make_vault
 from lint_json import compact_json, pretty_json
 import lint_taelgar_notes as batch
@@ -687,8 +685,9 @@ def test_cli_rejects_retired_batch_commands(capsys):
     assert cli(['snapshot']).run() == 2
     usage = capsys.readouterr().err
     assert 'workspace' in usage and 'snapshot' not in usage
-    assert cli(['finalize', '--manifest', 'manifest.json', '--decisions', 'decisions.json']).run() == 2
-    assert 'invalid option: --decisions' in capsys.readouterr().err
+    args = ['finalize', '--manifest', 'manifest.json', '--review-dir', 'review']
+    assert cli([*args, '--decisions', 'decisions.json']).run() == 2
+    assert '--decisions' in capsys.readouterr().err
     assert cli(['finalize', '--manifest', 'manifest.json']).run() == 2
     assert '--review-dir' in capsys.readouterr().err
 
@@ -702,8 +701,8 @@ def test_cli_finalizes_only_from_review_workspace(tmp_path, capsys):
     review_dir = tmp_path / 'review'
     assert cli(['prepare', '--root', root, '--output', manifest, path]).run() == 0
     args = ['--root', root, '--manifest', manifest, '--review-dir', review_dir]
-    assert cli(['workspace', *args]).run() == 0
-    capsys.readouterr()
+    assert cli(['workspace', *args, '--max-tokens', '040000']).run() == 0
+    assert json.loads(capsys.readouterr().out)['maxEstimatedInputTokens'] == 40000
     for decision in workspace_results(review_dir):
         decision.update(eligibility='eligible', editorialVerdict='Sufficient', outcome='clean')
     assert cli(['finalize', *args]).run() == 0
@@ -742,31 +741,26 @@ def test_cli_skips_valid_prior_lints_unless_relint_is_explicit(tmp_path):
     assert sorted([note['path'] for note in relint['notes']]) == sorted([current, stale])
 
 
-def test_cli_requires_explicit_relint_for_linted_discovery_flags(tmp_path, capsys):
-    root = make_batch_vault(tmp_path)
-    result = cli(['prepare', '--root', root, '--all-linted']).run()
-    assert result == 2
-    _stdout, stderr = capsys.readouterr()
-    assert 'require --re-lint' in stderr
+@pytest.mark.parametrize("flag", ["--all-linted", "--stale"])
+def test_prepare_rejects_retired_discovery_flags(tmp_path, capsys, flag):
+    output = tmp_path / "manifest.json"
+    assert cli(["prepare", "--root", tmp_path, "--re-lint", flag, "--output", output]).run() == 2
+    assert flag in capsys.readouterr().err
+    assert not output.exists()
 
 
-def test_cli_rejects_broad_discovery_mixed_with_named_scope(tmp_path, capsys):
-    root = make_batch_vault(tmp_path)
-    result = cli(['prepare', '--root', root, '--re-lint', '--all-linted', 'Meta/Named.md']).run()
-    assert result == 2
-    _stdout, stderr = capsys.readouterr()
-    assert 'cannot be combined with named targets' in stderr
+@pytest.mark.parametrize("command", ["workspace", "finalize"])
+def test_cli_rejects_unexpected_positional_arguments(tmp_path, capsys, command):
+    args = [command, "--manifest", tmp_path / "manifest.json", "--review-dir", tmp_path / "review"]
+    assert cli([*args, "unassigned.md"]).run() == 2
+    assert "unassigned.md" in capsys.readouterr().err
 
 
-def test_cli_returns_an_empty_manifest_when_no_stale_notes_exist(tmp_path):
-    root = make_batch_vault(tmp_path)
-    write_note(root, 'Meta/Current.md', meta_note('Current', version=lint.VERSION))
-    output = (root / 'empty-stale-manifest.json')
-    result = cli(['prepare', '--root', root, '--re-lint', '--stale', '--output', output]).run()
-    manifest = json.loads(output.read_text(encoding='utf-8'))
-    assert result == 0
-    assert manifest['notes'] == []
-    assert dig(manifest, 'selectionSummary', 'selected') == 0
+def test_empty_selection_prepares_an_empty_manifest(tmp_path, capsys):
+    assert cli(["prepare", "--root", tmp_path, "--re-lint"]).run() == 0
+    manifest = json.loads(capsys.readouterr().out)
+    assert manifest["notes"] == []
+    assert manifest["selectionSummary"]["requested"] == 0
 
 
 def test_workspace_and_finalizer_write_clean_and_open_states_together(tmp_path):
@@ -1171,83 +1165,6 @@ def test_finalizer_rejects_invalid_editorial_lifecycle_combinations(tmp_path):
     })
     result = finalizer(root, manifest, manifest_sha, self_reviewed).finalize()
     assert result['notes'][0]['editorialVerdict'] == 'Underdeveloped'
-
-
-@pytest.mark.parametrize("legacy_route", [False, True])
-def test_finalizer_adds_compact_discussion_route_only_to_underdeveloped_notes(tmp_path, legacy_route):
-    root = make_batch_vault(tmp_path)
-    underdeveloped_path = 'People/Discussion Route.md'
-    sufficient_path = 'People/Reference Voice.md'
-    write_note(root, underdeveloped_path, person_note('Discussion Route'))
-    write_note(root, sufficient_path, person_note('Reference Voice'))
-    write_note(
-        root,
-        'Worldbuilding/Talk/First Discussion.md',
-        '# First\n\n[[Discussion Route]] and [[Reference Voice]] are discussed here.\n',
-    )
-    write_note(
-        root,
-        'Worldbuilding/Brainstorming/Second Discussion.md',
-        '# Second\n\nDiscussion Route and Reference Voice receive more discussion here.\n',
-    )
-    manifest, manifest_sha = manifest_for(root, [underdeveloped_path, sufficient_path])
-    decisions = staged_decisions(root, manifest, manifest_sha)
-    for decision in decisions['notes']:
-        if decision['path'] == underdeveloped_path:
-            decision['editorialVerdict'] = 'Underdeveloped'
-            decision['outcome'] = 'open'
-            decision['lintReport'] = underdeveloped_report('editorial.note_underdeveloped')
-            if legacy_route:
-                decision["lintReport"] = decision["lintReport"].replace(
-                    "### Open findings", batch.LEGACY_DISCUSSION_RESEARCH_ROUTE + "\n\n### Open findings"
-                )
-            decision['editorialAssessment'] = 'The fixture omits its central account.'
-        else:
-            decision['editorialVerdict'] = 'Sufficient'
-            decision['outcome'] = 'open'
-            decision['lintReport'] = lint_report('editorial.reference_voice')
-    cache_path = Path(root, discussion.OUTPUT_PATH)
-    assert not Path(cache_path).exists()
-    result = finalizer(root, manifest, manifest_sha, decisions).finalize(write=True)
-    assert Path(cache_path).is_file()
-    route = batch.DISCUSSION_RESEARCH_ROUTE
-    underdeveloped = (root / underdeveloped_path).read_text(encoding='utf-8')
-    sufficient = (root / sufficient_path).read_text(encoding='utf-8')
-    assert len(re.findall(re.escape(route), underdeveloped)) == 1
-    assert batch.LEGACY_DISCUSSION_RESEARCH_ROUTE not in underdeveloped
-    assert underdeveloped.index('### Editorial assessment') < underdeveloped.index(route)
-    assert underdeveloped.index(route) < underdeveloped.index('### Open findings')
-    assert route not in sufficient
-    assert 'Discussion research' not in result['handoff']
-    assert 'Worldbuilding/Talk/First Discussion' not in underdeveloped
-
-
-def test_underdeveloped_check_only_finalization_builds_missing_discussion_data_without_writing(tmp_path):
-    root = make_batch_vault(tmp_path)
-    path = 'People/Missing Discussion Sidecar.md'
-    write_note(root, path, person_note('Missing Discussion Sidecar'))
-    manifest, manifest_sha = manifest_for(root, [path])
-    decisions = staged_decisions(root, manifest, manifest_sha)
-    decisions['notes'][0].update({
-        'editorialVerdict': 'Underdeveloped',
-        'outcome': 'open',
-        'lintReport': underdeveloped_report('editorial.note_underdeveloped'),
-        'editorialAssessment': 'The fixture omits its central account.',
-        'selfReview': completed_self_review(),
-    })
-    cache_path = Path(root, discussion.OUTPUT_PATH)
-    original = (root / path).read_bytes()
-    assert not Path(cache_path).exists()
-    result = batch.Finalizer(
-        root=root,
-        manifest=manifest,
-        manifest_sha256=manifest_sha,
-        decisions=decisions,
-        completed_at=COMPLETED_AT,
-    ).finalize()
-    assert result['wrote'] is False
-    assert not Path(cache_path).exists()
-    assert (root / path).read_bytes() == original
 
 
 def test_finalizer_requires_worker_self_review_without_a_second_adjudicator(tmp_path):
@@ -1862,16 +1779,14 @@ def test_preparer_keeps_selected_note_evidence_and_hash_from_before_a_concurrent
     assert not list(review_dir.iterdir())
 
 
-def test_cli_discovers_current_and_stale_linted_notes(tmp_path):
+def test_invalid_prior_timestamp_still_needs_review(tmp_path, capsys):
     root = make_batch_vault(tmp_path)
-    write_note(root, "Meta/Current.md", meta_note("Current", version=lint.VERSION))
-    write_note(root, "Meta/Stale.md", meta_note("Stale", version="2.2"))
-    for path in ("Worldbuilding/Linted.md", "Campaigns/_generated/Linted.md", "Campaigns/.chatgpt/Linted.md"):
-        write_note(root, path, meta_note("Excluded", version="2.2"))
-    all_linted = batch.CLI.discover_notes(root, SimpleNamespace(stale=False))
-    stale = batch.CLI.discover_notes(root, SimpleNamespace(stale=True))
-    assert [note.path for note in all_linted] == ["Meta/Current.md", "Meta/Stale.md"]
-    assert [note.path for note in stale] == ["Meta/Stale.md"]
+    path = "Meta/Invalid.md"
+    text = meta_note("Invalid", version=lint.VERSION).replace("2026-08-19T09:00:00-04:00", "invalid")
+    write_note(root, path, text)
+    assert cli(["prepare", "--root", root, "--only-needs-review", path]).run() == 0
+    manifest = json.loads(capsys.readouterr().out)
+    assert [(n["path"], n["routing"]["reason"]) for n in manifest["notes"]] == [(path, "unlinted")]
 
 
 def test_finalizer_rolls_back_a_post_write_checksum_mismatch(tmp_path):

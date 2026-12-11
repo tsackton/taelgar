@@ -49,8 +49,6 @@ Temporal coverage: a broadly modern retrospective identification of the DR 423 t
 ### Editorial assessment
 **Underdeveloped**. The visible entry identifies signatories and a year but omits the treaty’s established political effect and any adopted account of the core bargain. Add the established Drankorian protectorship first; separately settle the minimum reciprocal obligations with Mike before using the explicitly dubious draft.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Historical Framework#Expansion East]] states that Tyrwingha came under Drankorian protectorship through the treaty; [[Goristo]] describes it as establishing Drankor’s formal relationship with Tyrwingha. This central political effect is absent. Add the bounded established sentence: “The treaty brought [[Tyrwingha]] under the protectorship of the [[Drankorian Empire]].” Do not use this to imply that the detailed tribute, religious, or emigration terms in the dubious draft are adopted.
 - [ ] **Suggestion — editorial.note_underdeveloped:** The core bargain remains undeveloped: what Goristo and Ethlenn each promised and what constraints that placed on Drankorian rule. The note itself marks the full proposed account “DUBIOUS CANON” and reserves the relationship for Mike’s campaign. The smallest useful next step is to agree a short statement of reciprocal obligations with Mike, leaving detailed origin stories and later rights unresolved unless separately adopted.

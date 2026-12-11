@@ -50,8 +50,6 @@ Temporal coverage: a DR 1740s retrospective capsule of a Great War hero whose la
 ### Editorial assessment
 **Underdeveloped**: the visible capsule does not explain Aerin's individual role or remembered contribution as one of the four Heroes of the Great War. The smallest useful scope is one short, public-facing identity-and-contribution paragraph; the existing hidden ability notes may help distinguish him, but his private cosmological status must remain separate and uncertain.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The middle sentence of the ordinary `NOTES` comment contains a developed character description absent from the short visible capsule. Consider adopting: “Aerin is remembered for shapeshifting, shielding his mind from outside influence, speaking telepathically, and hiding from both sight and magic.” This would distinguish him from a generic rogue. Keep the remaining cosmological claim in private guidance and preserve its unresolved status; trim the duplicated identity/whereabouts lines only if reorganizing that comment is approved.

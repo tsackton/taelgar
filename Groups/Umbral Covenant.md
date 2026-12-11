@@ -39,8 +39,6 @@ Temporal coverage: a modern retrospective of the War of the Dark Rift in DR 1584
 ### Editorial assessment
 **Underdeveloped** — The historical sketch omits the name’s earlier use and the established evidence connecting the apparent Dark Rift enemy to Yeshara and the Shemra Azem across successive wars. A brief attributed identity/history paragraph and a qualified account of the DR 1597 defeat and DR 1748 evidence would close the central gap.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The article confines the name to the War of the Dark Rift. [[Letter from Chardon for Samso on the Umbral Covenant]] explicitly reports that the name was already used during the War of the Severed Dreams, while [[War of the Severed Dreams]] and [[Cairn Dor]] connect it to Yeshara’s forces. Candidate: “The name was already used during the [[War of the Severed Dreams]] and was later reused during the [[War of the Dark Rift]]. Archivist [[Lyra]] connects the Covenant with [[Yeshara]] and the [[Shemra Azem]], though official histories and folk traditions differ over the continuity of these enemies.” Preserve the attribution instead of treating every historical identification as equally certain.
 

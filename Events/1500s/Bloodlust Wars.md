@@ -41,8 +41,6 @@ Temporal coverage: a modern retrospective account of the post-Great-War raids da
 ### Editorial assessment
 **Underdeveloped**. The visible note identifies the attackers and their advance, but lacks the established outcome and the consequential death of Sembara’s king. The smallest useful scope is one concluding paragraph recording the Iron Fang defeat, survival of remnants, and Derik III’s death near Valarin, while preserving the uncertainty over exact campaign boundaries.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The Iron Fang section of [[Hobgoblin Movements After Cha'Mutte]] establishes that the clan was defeated but survived, and that Derik III died fighting near Valarin. Those are central outcome and consequence facts omitted by this event account. Candidate: “The Iron Fang were defeated, but not eliminated; some survivors fled into the [[Plaguelands]]. [[Derik III]] died fighting near [[Valarin]] during the war.” Retain the existing uncertainty about the northern limit and avoid adopting the speculative alternative destinations for survivors.
 %%^End%%

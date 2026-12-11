@@ -128,8 +128,6 @@ Temporal coverage: broadly modern geography and civic institutions, with histori
 ### Editorial assessment
 **Underdeveloped**: The article describes Tokra's landmarks and early history, but omits its central modern political state: Sura's victory in the Sibling War, the subsequent attack and defense during the Chardon-Dunmar War, and the settlement placing central Dunmar under Sura. One compact, dated recent-history paragraph would close this established gap. No separate uninvented central dimension is asserted.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `TOHK-raa` in the persistent name entry. The name's source language is not established, so `language: unknown` is retained. The Dunmari cultural context supplies the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]; this proposal favors a Hindi-like reading with unaspirated t and k, o as oh, a tapped r, and final a as ah. Initial prominence and vowel lengths are tentative, and the Persian alternative does not establish exact in-world phonology. Accept or revise the proposal; if accepted, set frontmatter `pronunciation: TOHK-raa` and mark the name entry `status: documented`.
 

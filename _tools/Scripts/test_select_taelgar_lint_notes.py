@@ -1,5 +1,6 @@
 """Selection filters, state authorization and repeatable samples on synthetic notes."""
 import json
+import random
 import stat
 
 import pytest
@@ -46,18 +47,40 @@ def test_alphabetical_cap_applies_after_filtering(tmp_path):
     assert summary["omittedByState"] == 1
 
 
-@pytest.mark.parametrize(("seed", "expected"), [
-    (340, (5, 0, 7)), (2**32 + 23, (3, 1, 2)), (2**64 + 23, (0, 5, 7)), (2**96, (2, 6, 0)),
-])
-def test_seeded_sample_reproduces_previous_selector(tmp_path, seed, expected):
-    for number in range(8):
-        write_note(tmp_path, f"People/Person {number}.md", note(f"Person {number}"))
-    selector = Selector(tmp_path, order="random", limit=3, seed=seed)
-    first = selector.select(["People"])
-    assert first["paths"] == selector.select(["People"])["paths"]
-    assert first["paths"] == [f"People/Person {n}.md" for n in expected]
-    assert first["selection"]["seed"] == seed
+@pytest.mark.parametrize("seed", [0, 340, 2**96, None])
+def test_random_sample_can_be_replayed_with_its_recorded_seed(tmp_path, seed):
+    paths = [f"People/Person {number}.md" for number in range(8)]
+    for number, path in enumerate(paths):
+        write_note(tmp_path, path, note(f"Person {number}"))
+    first = Selector(tmp_path, order="random", limit=3, seed=seed).select(["People"])
+    recorded = first["selection"]["seed"]
+    assert isinstance(recorded, int)
+    if seed is not None:
+        assert recorded == seed
+    replay = Selector(tmp_path, order="random", limit=3, seed=recorded).select(["People"])
+    random.Random(recorded).shuffle(paths)
+    assert first["paths"] == replay["paths"] == paths[:3]
     assert first["selectionSummary"]["omittedByCap"] == 5
+
+
+def test_cli_discovers_only_completed_notes_in_linted_and_stale_collections(tmp_path, capsys):
+    write_note(tmp_path, "Meta/Current.md", note("Current", VERSION))
+    write_note(tmp_path, "Meta/Stale.md", note("Stale", "2.2"))
+    for path in ("Worldbuilding/Linted.md", "Campaigns/_generated/Linted.md", "Campaigns/.chatgpt/Linted.md"):
+        write_note(tmp_path, path, note("Excluded", "2.2"))
+    for field in ("lintedAt", "lintVersion"):
+        text = "".join(line for line in note("Partial", "2.2").splitlines(True) if not line.startswith(field + ":"))
+        write_note(tmp_path, f"Meta/Missing-{field}.md", text)
+    for state, expected in {
+        "unlinted": ["Meta/Missing-lintedAt.md", "Meta/Missing-lintVersion.md"],
+        "linted": ["Meta/Current.md", "Meta/Stale.md"],
+        "stale": ["Meta/Stale.md"],
+    }.items():
+        args = ["--root", str(tmp_path), "--state", state, "."]
+        if state != "unlinted":
+            args.append("--re-lint")
+        assert main(args) == 0
+        assert json.loads(capsys.readouterr().out)["paths"] == expected
 
 
 def test_state_filters_require_valid_completion_pairs(tmp_path):

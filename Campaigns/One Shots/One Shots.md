@@ -51,8 +51,6 @@ Non-canon not mentioned here:
 ### Editorial assessment
 - **Underdeveloped** — The index describes two adventures but offers neither a link nor a premise for the other two series it names.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The Lost in the Feywild heading has no route to the adventure or account of its premise. Add “In [[Lost in the Feywild]], the [[Tollen Misfits]] follow a strange inheritance from Dandelion House into the Feywild, where a bargain binds a revel to a house that moves through space and time.”
 - [ ] **Warning — coverage.established_fact_missing:** The Into the Chasm heading is also empty. Add “In [[Into the Chasm]], a storm casts five travelers into [[Zeyfa's Labyrinth]]. Their search for a way home leads to a village trapped beyond the world and failing machinery in the [[Great Chasm]].”

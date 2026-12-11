@@ -18,7 +18,6 @@ import sys
 import tempfile
 
 import generate_language_pronunciation_analogues as pronunciation
-import generate_worldbuilding_discussion_index as discussion
 from lint_json import pretty_json
 from lint_note_common import scalar_text as _text
 from taelgar import lint_reports
@@ -74,12 +73,6 @@ OPEN_SHARED_NONPUBLIC_RULES = {
     "public_adoption_candidate": "editorial.public_material_candidate",
 }
 EXPANSION_CERTAINTIES = {"established", "reported", "assumed", "provisional", "uninvented"}
-DISCUSSION_RESEARCH_ROUTE = (
-    "- Discussion research: multiple indexed Worldbuilding notes discuss this subject. "
-    "Use `_tools/Scripts/generate_worldbuilding_discussion_index.py --query` with this note's "
-    "path before developing the missing material."
-)
-LEGACY_DISCUSSION_RESEARCH_ROUTE = DISCUSSION_RESEARCH_ROUTE.replace("index.py", "index.rb")
 
 
 def sha256(text: str | bytes) -> str:
@@ -345,10 +338,6 @@ def completion_state(note) -> dict:
 
 def completion_identity(note) -> dict:
     return {field: canonical_state_value(note.data.get(field)) for field in COMPLETION_FIELDS}
-
-
-def lintable_path(path: str) -> bool:
-    return lint_target_exclusion(path) is None
 
 
 def ensure_lintable_path(path: str) -> None:
@@ -684,7 +673,7 @@ class Preparer:
     def _routing_for(note, freshness: dict, dm_freshness: dict, report: dict) -> dict:
         prior_version = canonical_state_value(note.data.get("lintVersion"))
         candidates = freshness.get("candidates", [])
-        if note.data.get("lintedAt") is None or prior_version is None:
+        if not valid_completion_pair(note):
             reason = "unlinted"
         elif prior_version != lint.VERSION:
             reason = "stale_linter_version"
@@ -1073,8 +1062,6 @@ class Finalizer:
             raise BatchError("--at must be an ISO 8601 timestamp with an offset.") from error
 
     def finalize(self, *, write: bool = False) -> dict:
-        self._persist_discussion_cache = write
-        self._discussion_index = None
         self._validate_documents()
         records = {record["path"]: record for record in self.manifest["notes"]}
         decisions = self.decisions["notes"]
@@ -1172,8 +1159,7 @@ class Finalizer:
         if completion_state(staged_note) != record["priorCompletionState"]:
             raise BatchError(f"Staged lint completion state changed before finalization: {path}")
         outcome = decision["outcome"]
-        report = self._add_worldbuilding_discussion_route(decision.get("lintReport"), decision, live_note)
-        report = add_dm_evidence_links(report, decision, record, staged_note, outcome)
+        report = add_dm_evidence_links(decision.get("lintReport"), decision, record, staged_note, outcome)
         report = validate_report(report, outcome, path)
         validate_editorial_consistency(decision, report)
         validate_declared_body_edits(decision, live_note, staged_note, path)
@@ -1214,28 +1200,6 @@ class Finalizer:
             "outcome": outcome, "expectedSha256": expected_sha, "text": formatted,
             "review": classify_change(live_text, formatted),
         }
-
-    def _add_worldbuilding_discussion_route(self, report, decision: dict, live_note):
-        if decision.get("editorialVerdict") != "Underdeveloped":
-            return report
-        try:
-            if self._discussion_index is None:
-                self._discussion_index = discussion.Sidecar(self.root, persist=self._persist_discussion_cache)
-            subject = self._discussion_index.for_note(live_note)
-        except discussion.Error as error:
-            raise BatchError(str(error)) from error
-        if subject.get("significant") is not True:
-            return report
-        text = _text(report).strip()
-        parsed = lint_reports.read_report(text)
-        if not parsed or lint_reports.EDITORIAL not in parsed.offsets:
-            return report
-        start = parsed.offsets[lint_reports.EDITORIAL]
-        end = parsed.offsets[lint_reports.OPEN]
-        section = text[start:end].replace(LEGACY_DISCUSSION_RESEARCH_ROUTE, DISCUSSION_RESEARCH_ROUTE)
-        if DISCUSSION_RESEARCH_ROUTE not in section:
-            section += f"{DISCUSSION_RESEARCH_ROUTE}\n\n"
-        return text[:start] + section + text[end:]
 
     def _review_summary(self, candidates: list[dict]) -> dict:
         changed = [
@@ -1592,29 +1556,6 @@ def validate_documented_names_preserved(live_note, staged_note, path: str) -> No
                 raise BatchError(f"A populated documented name value changed ({key}): {path}")
 
 
-def _cli_integer(value: str) -> int:
-    if re.fullmatch(r"[+-]?0[0-7_]+", value):
-        return int(value, 8)
-    try:
-        return int(value, 0)
-    except ValueError as error:
-        raise argparse.ArgumentTypeError(value) from error
-
-
-class _ArgumentParser(argparse.ArgumentParser):
-    def error(self, message):
-        if message.startswith("unrecognized arguments: "):
-            option = message.removeprefix("unrecognized arguments: ").split()[0]
-            raise BatchError(f"invalid option: {option}")
-        if match := re.fullmatch(r"argument (.+): expected one argument", message):
-            raise BatchError(f"missing argument: {match[1]}")
-        if match := re.fullmatch(r"argument (--max-tokens): (.*)", message):
-            raise BatchError(f"invalid argument: {match[1]} {match[2]}")
-        if match := re.match(r"ambiguous option: (\S+)", message):
-            raise BatchError(f"ambiguous option: {match[1]}")
-        raise BatchError(message)
-
-
 class CLI:
     def __init__(self, argv: list[str]):
         self.argv = list(argv)
@@ -1630,43 +1571,36 @@ class CLI:
             return 2
         try:
             return commands[command]()
+        except SystemExit as error:
+            return error.code
         except (OSError, KeyError, ValueError) as error:
             message = f'key not found: "{error.args[0]}"' if isinstance(error, KeyError) else str(error)
             print(message, file=sys.stderr)
             return 2
 
     @staticmethod
-    def _parser(command: str, usage: str) -> argparse.ArgumentParser:
-        parser = _ArgumentParser(prog=f"lint_taelgar_notes.py {command}", usage=f"%(prog)s {usage}")
+    def _parser(command: str) -> argparse.ArgumentParser:
+        parser = argparse.ArgumentParser(prog=f"lint_taelgar_notes.py {command}")
         parser.add_argument("--root", type=Path, default=Path.cwd(), help="Vault root")
         parser.add_argument("--output", type=Path, help="Write JSON to a file instead of stdout")
+        if command in ("workspace", "finalize"):
+            parser.add_argument("--manifest", type=Path, required=True, help="Prepared batch manifest")
+            parser.add_argument("--review-dir", type=Path, required=True, help="Staged review workspace")
         return parser
 
-    def _parse_legacy_options(self, parser: argparse.ArgumentParser) -> argparse.Namespace:
-        # OptionParser left unused positional arguments untouched for these commands.
-        parser.add_argument("_unused", nargs="*", help=argparse.SUPPRESS)
-        return parser.parse_intermixed_args(self.argv)
-
     def prepare(self) -> int:
-        parser = self._parser("prepare", "[options] [NOTE ...]")
+        parser = self._parser("prepare")
         parser.add_argument("--re-lint", action="store_true", help="Include notes with valid prior lint completion state")
         parser.add_argument("--force-dm-review", action="store_true", help="Re-run dm_notes evidence review for named re-lint targets")
-        parser.add_argument("--all-linted", action="store_true", help="Select every note with lint completion state")
-        parser.add_argument("--stale", action="store_true", help="Select notes whose lintVersion is not current")
         parser.add_argument("--only-needs-review", action="store_true", help="Exclude current notes with no freshness candidates")
         parser.add_argument("notes", nargs="*", metavar="NOTE")
         options = parser.parse_intermixed_args(self.argv)
-        discovery = options.all_linted or options.stale
-        if discovery and not options.re_lint:
-            raise BatchError("--all-linted and --stale require --re-lint because completed notes are excluded by default.")
         if options.force_dm_review and not options.re_lint:
             raise BatchError("--force-dm-review requires --re-lint.")
         if options.force_dm_review and not options.notes:
             raise BatchError("--force-dm-review requires explicitly named targets.")
-        if discovery and options.notes:
-            raise BatchError("Broad linted-note discovery cannot be combined with named targets; resolve the user's scope first.")
         root = _absolute_path(options.root)
-        selected = self.discover_notes(root, options) if discovery else PreparationNote.read_paths(root, options.notes)
+        selected = PreparationNote.read_paths(root, options.notes)
         notes, skipped = [], []
         for note in selected:
             if objectively_lintable_note(note):
@@ -1697,16 +1631,12 @@ class CLI:
         return 0
 
     def workspace(self) -> int:
-        parser = self._parser("workspace", "--manifest FILE --review-dir DIR [options]")
-        parser.add_argument("--manifest", type=Path, help="Prepared batch manifest")
-        parser.add_argument("--review-dir", type=Path, help="Temporary staged review workspace")
+        parser = self._parser("workspace")
         parser.add_argument(
-            "--max-tokens", type=_cli_integer, default=DEFAULT_MAX_TOKENS,
+            "--max-tokens", type=int, default=DEFAULT_MAX_TOKENS,
             help=f"Maximum estimated input tokens per shard (default {DEFAULT_MAX_TOKENS})",
         )
-        options = self._parse_legacy_options(parser)
-        if options.manifest is None or options.review_dir is None:
-            raise BatchError("--manifest and --review-dir are required.")
+        options = parser.parse_args(self.argv)
         manifest, manifest_sha = self._read_manifest(options.manifest)
         document = WorkspaceBuilder(
             root=options.root, manifest=manifest, manifest_sha256=manifest_sha,
@@ -1716,14 +1646,10 @@ class CLI:
         return 0
 
     def finalize(self) -> int:
-        parser = self._parser("finalize", "--manifest FILE --review-dir DIR [options]")
-        parser.add_argument("--manifest", type=Path, help="Prepared batch manifest")
-        parser.add_argument("--review-dir", type=Path, help="Completed staged review workspace")
+        parser = self._parser("finalize")
         parser.add_argument("--at", help="Completion timestamp; defaults to now")
         parser.add_argument("--write", action="store_true", help="Commit the prevalidated lint states")
-        options = self._parse_legacy_options(parser)
-        if options.manifest is None or options.review_dir is None:
-            raise BatchError("--manifest and --review-dir are required.")
+        options = parser.parse_args(self.argv)
         manifest, manifest_sha = self._read_manifest(options.manifest)
         decisions = WorkspaceLoader(
             root=options.root, manifest=manifest, manifest_sha256=manifest_sha, review_dir=options.review_dir,
@@ -1734,21 +1660,6 @@ class CLI:
         ).finalize(write=options.write)
         self.write_json(result, options.output)
         return 0
-
-    @staticmethod
-    def discover_notes(root: Path, options) -> list[PreparationNote]:
-        notes = []
-        for absolute in sorted(root.rglob("*.md")):
-            relative = lint.relative_path(root, absolute)
-            if absolute.name == "AGENTS.md" or not lintable_path(relative):
-                continue
-            note = PreparationNote.read(root, relative)
-            if not {"lintedAt", "lintVersion"}.intersection(note.data):
-                continue
-            if options.stale and canonical_state_value(note.data.get("lintVersion")) == lint.VERSION:
-                continue
-            notes.append(note)
-        return notes
 
     @staticmethod
     def _read_manifest(path: Path) -> tuple[dict, str]:

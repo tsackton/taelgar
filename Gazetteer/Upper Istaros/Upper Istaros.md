@@ -140,8 +140,6 @@ Temporal coverage: broadly modern regional overview before the late-DR 1749 rest
 ### Editorial assessment
 **Underdeveloped**. The regional overview lacks a visible historical account connecting the Istabor heartland’s destruction to its modern successor communities, and its Climate section remains a placeholder. It also has no disposition for the late-DR 1749 recovery at Isingue. The smallest useful scope is a short sourced history and climate summary plus a decision whether to update the current state or retain this earlier overview; unsupported climate detail and unfinished historical possibilities should remain open.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The public Major Historical Eras section has no historical account, although [[Istabor Alliance]] establishes the region’s prewar polity, agricultural and trade role, destruction, and refugee legacy. Copy-ready bounded summary: “Before the [[Great War]], the fertile upper Istaros supported the [[Istabor Alliance]], a loose confederation centered culturally and spiritually on [[Isingue]]. Its agricultural communities also prospered from trade between Cymea, Dunmar, and Sembara. The destruction of Isingue during [[Cha'mutte's Plague]] broke the alliance; many descendants of its refugees now live in the [[Refounded Alliance of Aurbez]].” This does not adopt the hidden draft’s additional unconfirmed early history.
 

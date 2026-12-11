@@ -62,8 +62,6 @@ Temporal coverage: a modern retrospective account of Cece’s completed reign an
 ### Editorial assessment
 **Underdeveloped**. The account of peace and recovery omits Cece’s personal command of the Radiant Alliance, the military victory that enabled the recovery, and the division of the crowns after her death. Add one compact reign-and-succession paragraph and reconcile the exact death date.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Radiant Alliance]] and [[Third Hobgoblin War (Sembara)]] establish Cece’s personal military command and the campaign that enabled southern recovery; [[The Election of Elaine II]] establishes the ensuing split succession. These central acts are absent from the visible account. Copy-ready addition: “Cece assembled and personally commanded the [[Radiant Alliance]] during the [[Third Hobgoblin War (Sembara)]], beginning the reconquest of southern [[Sembara]]. Its campaigns ended in the defeat of the [[Shattered Ice Clan]] in DR 1653. After her death in DR 1713, [[Robert I]] succeeded her in Sembara, while the [[Oracle of the Riven|Oracles of Tyrwingha]] chose [[Elaine II]], separating the two crowns.”
 - [ ] **Warning — correctness.cross_note_conflict:** The frontmatter records `died: 1713-09-12`, but [[The Election of Elaine II]] explicitly says Cece died on June 3rd, 1713, after months of illness. Preserve the current value pending a human decision; align the death date and election chronology together rather than treating election and death as interchangeable dates.

@@ -41,8 +41,6 @@ Temporal coverage: broadly modern divine identity and offerings; the closing cap
 ### Editorial assessment
 **Underdeveloped** — The captivity account lacks K'onisati’s established release and subsequent return. The smallest useful revision is to distinguish the Great War captivity from the DR 1748 release; no new divine domains or ritual lore are needed.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.later_material_change:** The final sentence says K'onisati is trapped and ‘silent since’ the [[Great War]], but [[Session 55 (DuFr)]] records the release with [[Midri]], and [[Meswati]] records the return and renewed celebration among the [[Ko'zula]]. Choose to update the account and its temporal treatment, defer it with the appropriate game-update status, or intentionally preserve an earlier view. Copy-ready replacement for the closing paragraph: ‘During the [[Great War]], K'onisati fell silent and became one of the [[Meswati]]. In DR 1748, [[Delwath]], [[Aristaea]], and [[Iascaire]] [[Session 55 (DuFr)|freed K'onisati]]; the lost tanshi subsequently returned to the [[Ko'zula]].’ If date filtering is desired, approve the boundary before adding a Date block: [[Meswati]] uses 1748-10-15, while Session 55’s header and timeline disagree about individual October dates. The year-level candidate does not resolve that date uncertainty.
 

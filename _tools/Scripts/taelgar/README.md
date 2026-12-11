@@ -55,16 +55,6 @@ duplicate IDs and paths with empty, `.` or `..` segments. Registered article
 folders can nest. Session bundle roots must be disjoint even when compared
 without regard to case. Both directory fields are optional.
 
-Older lint reports may give the former Ruby command for discussion research.
-Run the Python command from the vault root with the same target path.
-
-```sh
-python3 _tools/Scripts/generate_worldbuilding_discussion_index.py --query "PATH/TO/NOTE.md"
-```
-
-Use `--no-cache` for a read-only query. The first ordinary query refreshes
-the local cache when the implementation digest changes.
-
 The Git filter processes raw bytes without a YAML dependency. It shares
 [spoiler examples](../tests/fixtures/spoiler-placeholders.json) with the
 JavaScript review dashboard and Core publisher. Mark only a complete

@@ -136,8 +136,6 @@ Temporal coverage: broadly modern geography and trade, with attributed regional 
 ### Editorial assessment
 **Underdeveloped** — The visible article offers geography and trade but lacks the established eight-rodnya government, magical guard, and relationship with the Vargaldi/novja. It also omits the documented spring DR 1749 political and western-border changes. Add a short sourced institutions/people section and choose a dated treatment of the later changes; no general origin story or religion needs to be invented for this bounded repair.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise the persistent proposal `OORSK`, one syllable, with `oo` as in “food,” an optionally lightly rolled `r`, and the final `sk` cluster retained. The strongest available basis is the Urskan cultural context and the Russian analogue supplied by [[Languages]]; neither the name's source language nor an exact in-world pronunciation is established. If accepted, add `pronunciation: OORSK` to frontmatter and mark the primary name entry `documented`, or replace the proposal with the intended reading.
 

@@ -179,8 +179,6 @@ Temporal coverage: broadly modern; working assumptions about magic and society, 
 ### Editorial assessment
 **Underdeveloped**. The note supplies a useful human-cleric baseline, but its promised account of magic’s effects on society lacks two central dimensions: ordinary non-divine and Firstborn magic, and common/rare magic items. Its opening review list and “Other Cantrips to Consider” preserve those gaps as planning rather than an account. The smallest useful scope is one bounded section on those non-clerical everyday effects and one on item availability and social uses; keep unresolved metaphysics explicitly unresolved.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Suggestion — editorial.note_underdeveloped:** The opening review comment explicitly lists non-clerics, magic items, and other species, while the visible practical account develops only human clerics. Complete one bounded account of everyday non-divine/Firstborn magic and one of common versus rare magic items, addressing availability and societal uses. [[Magic in Taelgar - Open Questions]] is provisional discussion, not an adopted replacement metaphysics; preserve those choices for human development. These are the two central missing dimensions identified in the editorial assessment, not a request for a general rewrite.
 

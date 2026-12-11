@@ -24,7 +24,7 @@ The March 2026 campaign glossary is a useful example of the first case. Its expo
 
 ## How to rebuild a reference
 
-Add one command under `_tools/Scripts` with a short list of available references. Each entry names its source, the function that builds and validates its records, and any maintained output. Reuse `taelgar.frontmatter` and `taelgar.notes` for the name index. Call the existing language and vocabulary builders directly. Keep their current JSON files in `_vault/Reference Data` and preserve the formats their readers expect.
+Add one command under `_tools/Scripts` with a short list of available references. Each entry names its source, the function that builds and validates its records, and any maintained output. Reuse `taelgar.frontmatter` and `taelgar.notes` for the name index. Initially, call the existing language and vocabulary builders directly. Keep their current JSON files in `_vault/Reference Data` and preserve the formats their readers expect.
 
 ```sh
 python3 _tools/Scripts/vault_reference.py names --tag person --tag place --format json
@@ -36,6 +36,15 @@ python3 _tools/Scripts/vault_reference.py languages --write
 - Build the requested reference in memory. With no filters, return the full set. Repeated tags select any of those tags. Allow repeated `--lookup` terms so a single call can check all twelve names. Return each matching note once, show which terms matched it and flag missing or ambiguous terms.
 - Write the selection to standard output as JSON or YAML, with diagnostics on standard error. Use the same records for both formats. Keep identifiers and spellings intact, including accents. Include the reference name, schema version and selection so a reader can tell what the extract covers.
 - For a maintained file, `--check` rebuilds the complete reference and reports missing, invalid or stale output without writing. Only `--write` replaces it, after validation. Reject filters in either mode. Leave the last good file intact if a source is missing or malformed.
+
+## When the general tool could replace the two generators
+
+Keep both scripts for now. As the export command takes over each reference, its standalone generator could be retired. Move the reusable functions into shared modules and migrate the callers, tests and documented commands first.
+
+- `generate_language_pronunciation_analogues.py` builds `language_pronunciation_analogues.json`. Preserve the language and family lookup used during batch preparation, the source of each analogue and the audit of name records with no matching language guidance.
+- `generate_taelgar_lint_values.py` builds `taelgar_lint_values.json`. Preserve the validator's checks on accepted values, aliases and hashes of the source declarations.
+
+Compare each replacement with the existing generator on the same inputs. Verify that the validator and batch linter can still read the resulting files and detect outdated references.
 
 ## What to maintain
 

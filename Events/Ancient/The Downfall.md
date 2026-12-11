@@ -55,8 +55,6 @@ Temporal coverage: undated; no visible article establishes a modern, decade, or 
 ### Editorial assessment
 **Underdeveloped**: The visible note lacks a definition of the event, its relationship to the Downfall Wars, and its principal consequences. The smallest useful scope is a short sourced public summary; the hidden draft is not authority for adopting its wider historical claims.
 
-- Discussion research: multiple non-Staging Worldbuilding notes discuss this subject. Query `_tools/Cache/worldbuilding_discussion_index.json` before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** No visible prose explains the subject. [[Downfall Wars]] identifies the Downfall as the culmination of those wars, the fall of Hkar, and the shattering of much of the old world; [[Hkar]] preserves the account of the island sinking, and the public History section of [[Drankorian Empire]] identifies refugees from Hkar as the principal founders of Drankor. Add a short visible account, for example: “The Downfall was the cataclysm at the end of the [[Downfall Wars]], remembered for the sinking of [[Hkar]] and the reshaping of much of Taelgar. Refugees from Hkar founded [[Drankor]], from which the [[Drankorian Empire]] grew.” This supplies the central definition and consequence without publishing the withheld draft or resolving its unadopted details.
 

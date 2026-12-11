@@ -51,8 +51,6 @@ Temporal coverage: modern retrospective summary of the founder of the House of S
 ### Editorial assessment
 **Underdeveloped**. The note names Derik as the founder of modern Sembara but omits his rise in Tyrwingha and victory over Avatus, the established events that explain that founding role. A short account of those two linked developments is sufficient; the unsettled campaign-by-campaign chronology need not be adopted.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The opening jumps directly to the Treaty of Wisford. [[Derik I's Arrival in Tyrwingha]], [[Stories of Tyrwingha for Profit]], [[Dominion of Avatus]], and [[Army of Mostreve]] establish the rise and military victory behind his foundational role. Add a bounded paragraph: `Derik rose to prominence during the wars against [[Avatus]]. In DR 1425 he [[Derik I's Arrival in Tyrwingha|arrived in Tyrwingha]], where tradition describes [[Archfey Ethlenn|Ethlenn]] blessing him before his proclamation as king. He organized the Iron Guard and led the forces that defeated Avatus, whose dominion collapsed before the [[Treaty of Wisford]] established the new kingdom.` Keep the miracle attributed to tradition and avoid the conflicting detailed battle dates in [[Timeline of Sembaran History]].
 %%^End%%

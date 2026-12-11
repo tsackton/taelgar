@@ -53,8 +53,6 @@ Temporal coverage: broadly modern description of the ruined fort, with Northern 
 ### Editorial assessment
 **Underdeveloped**. The visible account omits the defining spring-1748 demonic reuse and its aftermath, and gives no account of the fort's physical connection to the separately documented dwarven outpost. A brief connection paragraph and a short dated account of the later use and defeat would address these central established gaps. No new fortress history needs to be invented for that scope.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The visible article does not identify or link the nearby [[Dwarven Outpost (Raven's Hold)]], although [[Session 9 (DuFr)]] and [[Session 10 (DuFr)]] establish an underground passage from that outpost into this fort. This connection is central to understanding the paired ruins and the map. Consider adding: “An underground passage connects Raven's Hold with the nearby [[Dwarven Outpost (Raven's Hold)|dwarven outpost]].” Keep the two structures distinct; the dwarven trading post and mine are not the Dunmari fort itself.
 

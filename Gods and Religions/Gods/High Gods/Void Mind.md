@@ -43,8 +43,6 @@ Temporal coverage: broadly modern theological reference with mythic creation bac
 ### Editorial assessment
 **Underdeveloped**: the article omits the central relationship between the Void Mind and the Three Despairs, leaving its categorical powerlessness unexplained. The smallest useful revision distinguishes inability to create directly from the indirect agency described in the creation myth.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The first sentence says the Void Mind is "without power, without any ability to reach the material world", but the Mos Numena myth in [[High Gods]] describes it stealing divine power and bringing forth the [[Three Despairs]] as its agents. [[Three Despairs]] likewise identifies them as its fragments with stolen divine power. The omitted relationship makes the absolute limitation misleading. Revise the first sentence to preserve the distinction between direct creation and indirect agency, for example: "The Void Mind is an alien high god opposed to the creation of the multiverse and the work of the [[Divine Presence]], distant and uncaring of prayer and belief. In the creation myths of [[High Gods|Mos Numena]], it cannot create directly, but steals divine power and brings forth the [[Three Despairs]], through whom it acts against creation." Retain the separate statement about the absence of recorded cult lore; this proposal does not establish the myths as omniscient fact.
 %%^End%%

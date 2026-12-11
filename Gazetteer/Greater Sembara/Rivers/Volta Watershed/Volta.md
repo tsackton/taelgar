@@ -55,8 +55,6 @@ Temporal coverage: broadly modern geography and use; no narrower temporal readin
 ### Editorial assessment
 **Underdeveloped** — The central missing dimension is the geographical frame of this major regional river: the upper lake country, passage past Tollen, and outlet. A single sourced course sentence fills the identified reference gap; no invented source location or detailed route is required.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [x] **Warning — metadata.map_location_missing:** The required river source and outlet entries in Metadata:map:v1 still have blank locator values. The reviewed sources establish identifying features but no verified world-map hexes for these positions. Supply each verified coordinate in its existing `locator` field, for example `locator: "<verified world hex>"`; retain the typed entries and do not infer a hex from a nearby place.
 

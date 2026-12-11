@@ -1,7 +1,7 @@
 # ignore .DS_Store
 .DS_Store
 
-# Generated local Worldbuilding research cache
+# Local tool caches
 /_tools/Cache/
 
 # ignore DM STUFF

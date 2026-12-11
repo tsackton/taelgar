@@ -49,8 +49,6 @@ Temporal coverage: broadly modern geography and economic role, with historical b
 ### Editorial assessment
 **Underdeveloped**: the article omits Songara’s established DR 1749 military outcome and its place in Sura’s central and eastern kingdom after Dunmar’s division. A short recent-history/current-allegiance paragraph and an agreed temporal viewpoint are the smallest useful addition. The existing geography and horse-trade account provides a useful foundation; no separate uninvented central dimension is asserted.
 
-- Discussion research: multiple indexed Worldbuilding notes discuss this subject. Use `_tools/Scripts/generate_worldbuilding_discussion_index.rb --query` with this note's path before developing the missing material.
-
 ### Open findings
 - [ ] **Warning — metadata.map_location_missing:** The required settlement map block is now present, but its `locator` is blank. Supply the supported world-map position in `- {map: world, locator: <coordinate>}`; no coordinate was established by the consulted textual sources.
 
