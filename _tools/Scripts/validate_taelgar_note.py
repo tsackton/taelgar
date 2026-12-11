@@ -29,6 +29,7 @@ from lint_note_common import (
     source_lines, world_square, yaml_load,
 )
 from lint_note_model import FrontmatterFormatter, ParsedNote
+from taelgar.calendar import date_block_cutoff
 from taelgar.campaigns import read_campaign_indexes
 from taelgar.lint_yaml import LintLoader, parse_timestamp, version_key, yaml_error_message
 
@@ -662,9 +663,12 @@ class Validator:
                     f"Unknown structured content marker: {kind}.", line=line)
             elif kind == "Campaign":
                 self.validate_campaign_marker(value, findings, line)
-            elif kind == "Date" and not re.fullmatch(r"\d{4}(?:-\d{2}(?:-\d{2})?)?b?", value, re.A):
-                add(findings, "syntax.invalid_date_block", "error", "required",
-                    f"Date block value is not in an accepted Taelgar date form: {value}.", line=line)
+            elif kind == "Date":
+                try:
+                    date_block_cutoff(value)
+                except ValueError:
+                    add(findings, "syntax.invalid_date_block", "error", "required",
+                        f"Expected a valid DR year, year-month or date with optional b suffix: {value}.", line=line)
             elif kind == "Lint" and value:
                 add(findings, "syntax.invalid_lint_marker", "error", "required",
                     "The Lint marker does not take a value.", line=line)

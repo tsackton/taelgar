@@ -8,6 +8,18 @@ const checkout = process.env.TAELGARVERSE_CORE;
 const core = file => import(pathToFileURL(path.resolve(checkout, file)).href);
 
 if (checkout) {
+    test("Core applies the DR calendar and the same before-state cutoffs as lint", async () => {
+        const {filterComments} = await core("src/comments.mjs");
+        for (const {value, cutoff} of require("./tests/fixtures/date-blocks.json")) {
+            for (const suffix of ["", "b", "a"]) {
+                const marker = "%%^Date:" + value + suffix + "%%visible%%^End%%";
+                const render = () => filterComments(marker, {date: cutoff ?? "1721-01-01"});
+                if (!cutoff || suffix === "a") assert.throws(render, {status: 422}, marker);
+                else assert.equal(render(), suffix === "b" ? "" : "visible", marker);
+            }
+        }
+    });
+
     test("publication rejects the same unsupported spoiler forms as Git and AI Review", async () => {
         const {stripWebsiteSecrets} = await core("src/website-secrets.mjs");
         for (const sample of require("./tests/fixtures/spoiler-placeholders.json")) {

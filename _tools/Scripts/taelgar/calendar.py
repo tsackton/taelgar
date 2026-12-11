@@ -31,6 +31,15 @@ def dr_date(value: str, *, definitions: Path = DEFINITIONS) -> date:
     return day
 
 
+def date_block_cutoff(value: str) -> date:
+    """Resolve a canonical Date marker to the start of its stated day, month or year."""
+    match = re.fullmatch(r"([0-9]{4})(?:-([0-9]{2})(?:-([0-9]{2}))?)?b?", value)
+    if not match:
+        raise ValueError(f"Invalid Date block: {value}")
+    year, month, day = match.groups("01")
+    return dr_date(f"{year}-{month}-{day}")
+
+
 def source_dr_date(value: object) -> date | None:
     """Validate a source date without inventing a day for an incomplete legacy record."""
     if value is None or value == "" or value == "unknown":

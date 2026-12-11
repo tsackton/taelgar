@@ -451,24 +451,26 @@ def test_unknown_structured_content_marker_is_an_error(tmp_path):
     assert report["summary"]["errors"] == 1
 
 
-def test_date_blocks_accept_documented_before_suffix_and_reject_after_suffix(tmp_path):
-    root = make_vault(tmp_path)
-    validator = lint.Validator(root=root, check_links=False)
+def test_date_blocks_use_the_fixed_dr_calendar_and_documented_before_suffix(tmp_path):
+    from taelgar.calendar import date_block_cutoff
 
-    for date in ["1721", "1721-01", "1721-01-02"]:
-        for value in [date, f"{date}b"]:
+    validator = lint.Validator(root=make_vault(tmp_path), check_links=False)
+    cases = Path(__file__).parent / "tests/fixtures/date-blocks.json"
+    for case in json.loads(cases.read_text(encoding="utf-8")):
+        for suffix in ("", "b", "a"):
+            value = case["value"] + suffix
             report = validator.validate_text(
                 "Meta/Dated Account.md",
                 f"---\ntags: [meta]\n---\n# Dated Account\n\n%%^Date:{value}%%\nA substantive dated account.\n%%^End%%\n"
             )
-            assert "syntax.invalid_date_block" not in rule_ids(report), f"{value} is documented date-block syntax"
-
-        value = f"{date}a"
-        report = validator.validate_text(
-            "Meta/Dated Account.md",
-            f"---\ntags: [meta]\n---\n# Dated Account\n\n%%^Date:{value}%%\nA substantive dated account.\n%%^End%%\n"
-        )
-        assert "syntax.invalid_date_block" in rule_ids(report), f"{value} is not documented date-block syntax"
+            valid = "cutoff" in case and suffix != "a"
+            assert ("syntax.invalid_date_block" not in rule_ids(report)) == valid, value
+            if valid:
+                assert date_block_cutoff(value).isoformat() == case["cutoff"]
+    # The renderer tolerates legacy widths. Lint still requires the documented spelling.
+    for value in ("1", "1721-1", "1721-01-2", "1721B"):
+        with pytest.raises(ValueError):
+            date_block_cutoff(value)
 
 
 def test_campaign_identity_applies_to_documents_not_entities_in_campaign_directories(tmp_path):
