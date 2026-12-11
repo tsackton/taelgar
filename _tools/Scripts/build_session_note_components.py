@@ -569,7 +569,6 @@ def render_entity_slot(
     entries: Sequence[Dict[str, Any]],
     note_index: VaultNoteIndex,
     *,
-    include_history: bool = False,
     campaign_slug: str,
     display_metadata: Dict[str, Any],
 ) -> Tuple[str, List[str]]:
@@ -580,19 +579,14 @@ def render_entity_slot(
         if resolution.warning:
             review_lines.append(f"- {entry['name']}: {resolution.warning}")
         display_name = resolution.link(entry.get("displayName") or entry["name"])
-        note_context, context_reviews = build_note_context(
-            entry,
+        note_context = build_note_context(
             resolution,
             campaign_slug=campaign_slug,
             display_metadata=display_metadata,
         )
-        review_lines.extend(context_reviews)
         if note_context:
             display_name = f"{display_name} ({note_context})"
         lines.append(f"- {display_name}: {ensure_sentence(entry['context'])}")
-        if include_history:
-            for history in entry.get("history", []):
-                lines.append(f"  - {history['raw']}")
     return "\n".join(lines).strip(), dedupe_lines(review_lines)
 
 
@@ -610,13 +604,11 @@ def render_location_slot(
         if resolution.warning:
             review_lines.append(f"- {entry['name']}: {resolution.warning}")
         display_name = resolution.link(entry.get("displayName") or entry["name"])
-        note_context, context_reviews = build_note_context(
-            entry,
+        note_context = build_note_context(
             resolution,
             campaign_slug=campaign_slug,
             display_metadata=display_metadata,
         )
-        review_lines.extend(context_reviews)
         context_text = normalize_optional_string(entry.get("summary")) or normalize_optional_string(entry.get("context")) or "TODO"
         sublocations = normalize_optional_string(entry.get("sublocations"))
         if note_context:
@@ -1057,20 +1049,19 @@ def split_captioned_image_render(render: str) -> Tuple[str, str]:
 
 
 def build_note_context(
-    entry: Dict[str, Any],
     resolution: ResolutionResult,
     *,
     campaign_slug: str,
     display_metadata: Dict[str, Any],
-) -> Tuple[str, List[str]]:
+) -> str:
     if resolution.note is None:
-        return "", []
+        return ""
     page_type = get_page_type(resolution.note.get("frontmatter", {}))
     return resolve_session_note_context_tokens(
         display_metadata=display_metadata,
         page_type=page_type,
         campaign_slug=campaign_slug,
-    ), []
+    )
 
 
 def get_page_type(metadata: Dict[str, Any]) -> str:

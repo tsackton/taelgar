@@ -2,7 +2,11 @@
 
 from __future__ import annotations
 
+from contextlib import redirect_stderr, redirect_stdout
 import importlib.util
+import io
+import json
+import tempfile
 import sys
 import unittest
 from pathlib import Path
@@ -15,6 +19,79 @@ assert SPEC and SPEC.loader
 MODULE = importlib.util.module_from_spec(SPEC)
 sys.modules[SPEC.name] = MODULE
 SPEC.loader.exec_module(MODULE)
+
+
+class AuditCacheTests(unittest.TestCase):
+    def setUp(self):
+        try:
+            self.np = MODULE.load_numpy()
+        except MODULE.SpeakerReviewError as exc:
+            self.skipTest(str(exc))
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name)
+        self.output = root / "output"
+        self.review = root / "review.json"
+        self.cache = root / "cache.npz"
+        labels = root / "labels.json"
+        # Two reference groups per speaker allow leave-group-out scoring. Five
+        # of the other ten utterances match their assigned speaker.
+        self.ids = [f"r01-u{i:05d}" for i in range(14)]
+        groups = [{"id": f"g{i}", "representativeUtteranceIds": [uid] if i < 4 else []}
+                  for i, uid in enumerate(self.ids)]
+        self.vectors = [[1, 0], [1, 0], [0, 1], [0, 1]] + [[1, 0], [0, 1]] * 5
+        self.review.write_text(json.dumps({
+            "reviewId": "fixture", "recordings": [{"id": "r01", "audioPath": "demo.m4a"}],
+            "participants": [{"id": "one"}, {"id": "two"}], "groups": groups,
+            "utterances": [{"id": uid, "recordingId": "r01", "groupId": g["id"],
+                            "start": i * 3, "end": i * 3 + 2, "durationSeconds": 2, "wordCount": 5}
+                           for i, (uid, g) in enumerate(zip(self.ids, groups))],
+        }))
+        labels.write_text(json.dumps({
+            "schemaVersion": 1, "reviewId": "fixture", "utteranceOverrides": {},
+            "groupLabels": {g["id"]: {"status": "assigned", "participantId": "two" if i in (2, 3) else "one"}
+                            for i, g in enumerate(groups)},
+        }))
+        self.metadata = {"sourceType": "speaker-review", "sourceSha256": MODULE.sha256_file(self.review),
+                         "complete": True, "modelName": "actual-model"}
+        self.args = ["prepare", str(self.review), "--attributions", str(labels),
+                     "--embeddings", str(self.cache), "--output-dir", str(self.output),
+                     "--audit-id", "fixture", "--sample-count", "10", "--disagreement-count", "5",
+                     "--model-name", "cli-label", "--force"]
+
+    def run_audit(self, **entries):
+        self.np.savez(self.cache, ids=self.ids, embeddings=self.vectors, **entries)
+        with redirect_stderr(io.StringIO()) as error, redirect_stdout(io.StringIO()):
+            status = MODULE.main(self.args)
+        return status, error.getvalue()
+
+    def test_cache_model_is_authoritative_and_legacy_label_is_unverified(self):
+        for entries, label, provenance in (
+            ({"metadata_json": json.dumps(self.metadata)}, "actual-model", "cache-metadata"),
+            ({}, "cli-label", "unverified-legacy"),
+        ):
+            with self.subTest(provenance=provenance):
+                status, warning = self.run_audit(**entries)
+                self.assertEqual(status, 0, warning)
+                self.assertEqual("cannot be verified" in warning, not entries)
+                audit = json.loads((self.output / "fixture.speaker-audit.json").read_bytes())
+                self.assertEqual(audit["sourceEmbeddings"]["modelName"], label)
+                self.assertEqual(audit["sourceEmbeddings"]["provenance"], provenance)
+
+    def test_invalid_metadata_stops_before_creating_audit_files(self):
+        for record, message in (
+            (dict(self.metadata, sourceSha256="another-review"), "different source file"),
+            (dict(self.metadata, sourceType="reference-bank"), "wrong source type"),
+            (dict(self.metadata, complete=False), "incomplete"),
+            (dict(self.metadata, modelName=""), "model name"),
+            ({}, "wrong source type"),
+            (None, "metadata must be an object"),
+        ):
+            with self.subTest(metadata=record):
+                status, error = self.run_audit(metadata_json=json.dumps(record))
+                self.assertEqual(status, 2)
+                self.assertIn(message, error)
+                self.assertFalse(self.output.exists())
 
 
 class SpeakerAuditTests(unittest.TestCase):

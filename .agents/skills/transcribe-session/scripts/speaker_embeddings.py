@@ -522,6 +522,70 @@ def load_numpy_for_cache() -> Any:
     return np
 
 
+def load_embedding_metadata(np: Any, path: Path) -> dict[str, Any] | None:
+    try:
+        with np.load(path, allow_pickle=False) as payload:
+            return read_cache_metadata(payload)
+    except (OSError, ValueError, json.JSONDecodeError) as exc:
+        raise SpeakerReviewError(
+            f"could not read speaker embedding metadata {path}: {exc}"
+        ) from exc
+
+
+def read_cache_metadata(payload: Any) -> dict[str, Any] | None:
+    if "metadata_json" not in payload.files:
+        return None
+    metadata = json.loads(str(payload["metadata_json"].item()))
+    if not isinstance(metadata, dict):
+        raise SpeakerReviewError("speaker embedding metadata must be an object")
+    return metadata
+
+
+def validate_embedding_source(
+    metadata: dict[str, Any],
+    *,
+    source_type: str,
+    source_sha256: str,
+    label: str,
+) -> None:
+    if metadata.get("sourceType") != source_type:
+        raise SpeakerReviewError(f"{label} has the wrong source type")
+    if metadata.get("sourceSha256") != source_sha256:
+        raise SpeakerReviewError(f"{label} was created from a different source file")
+    if metadata.get("complete") is not True:
+        raise SpeakerReviewError(f"{label} is incomplete; resume embedding before use")
+
+
+def load_embedding_cache(
+    np: Any, path: Path, *, source_type: str, source_sha256: str, allow_legacy: bool = False,
+) -> tuple[dict[str, Any], int, dict[str, Any] | None]:
+    """Read normalized scoring vectors and validate their source from the same archive."""
+    try:
+        with np.load(path, allow_pickle=False) as payload:
+            if "ids" not in payload.files or "embeddings" not in payload.files:
+                raise SpeakerReviewError("speaker embedding cache requires ids and embeddings arrays")
+            metadata = read_cache_metadata(payload)
+            if metadata is None:
+                if not allow_legacy:
+                    raise SpeakerReviewError(f"{source_type} embedding cache lacks provenance metadata")
+            else:
+                validate_embedding_source(metadata, source_type=source_type, source_sha256=source_sha256,
+                                          label=f"{source_type} embedding cache")
+            ids = [str(item) for item in payload["ids"]]
+            matrix = np.asarray(payload["embeddings"], dtype=np.float64)
+    except (OSError, ValueError) as exc:
+        raise SpeakerReviewError(f"could not read speaker embedding cache {path}: {exc}") from exc
+    if matrix.ndim != 2 or len(ids) != matrix.shape[0] or not len(ids):
+        raise SpeakerReviewError("speaker embedding cache has inconsistent dimensions")
+    if len(ids) != len(set(ids)):
+        raise SpeakerReviewError("speaker embedding cache contains duplicate utterance ids")
+    norms = np.linalg.norm(matrix, axis=1, keepdims=True)
+    if np.any(norms <= 1e-12):
+        raise SpeakerReviewError("speaker embedding cache contains a zero vector")
+    matrix = matrix / norms
+    return {utterance_id: matrix[index] for index, utterance_id in enumerate(ids)}, int(matrix.shape[1]), metadata
+
+
 def load_cache_with_metadata(
     np: Any, path: Path
 ) -> tuple[dict[str, Any], dict[str, Any]]:
@@ -533,7 +597,7 @@ def load_cache_with_metadata(
                 )
             ids = [str(item) for item in payload["ids"]]
             matrix = np.asarray(payload["embeddings"], dtype=np.float32)
-            metadata = json.loads(str(payload["metadata_json"].item()))
+            metadata = read_cache_metadata(payload)
     except (OSError, ValueError, json.JSONDecodeError) as exc:
         raise SpeakerReviewError(f"could not resume embedding cache {path}: {exc}") from exc
     if matrix.ndim != 2 or len(ids) != matrix.shape[0] or len(ids) != len(set(ids)):

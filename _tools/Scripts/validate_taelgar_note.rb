@@ -224,11 +224,6 @@ module TaelgarNoteLint
       @field_lines[field]
     end
 
-    def raw_field_line(field)
-      line = field_line(field)
-      line ? @text.lines[line - 1].to_s.chomp : nil
-    end
-
     private
 
     def parse
@@ -427,11 +422,6 @@ module TaelgarNoteLint
 
     def canonical_name(value)
       resolve_entry(value)&.fetch("name")
-    end
-
-    def canonical?(value)
-      resolved = resolve(value)
-      resolved && resolved == value.to_s
     end
 
     def campaign_for_path(path)
@@ -2065,12 +2055,6 @@ module TaelgarNoteLint
               "#{field} target is ambiguous: #{target}.", line: line,
               details: { "field" => field, "target" => target, "candidates" => candidates })
         end
-      end
-    end
-
-    def generic_comment_segments(text)
-      text.scan(/%%(.*?)%%/m).map(&:first).reject do |segment|
-        segment.strip.match?(/\A(?:SECRET|\^(?:Campaign|Date|Lint|Metadata|povNotes|End)(?::|\z))/)
       end
     end
 

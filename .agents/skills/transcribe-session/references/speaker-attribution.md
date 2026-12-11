@@ -330,6 +330,8 @@ python3 .agents/skills/transcribe-session/scripts/speaker_audit.py prepare \
   --audit-id "session-embedding-audit"
 ```
 
+For caches with metadata, the audit checks the source type, review file hash, and completion flag, and records the model named in the cache. Older archives with only `ids` and `embeddings` still work. The audit warns that their source and model cannot be verified and records `unverified-legacy` in the output. Use `--model-name` to supply the label for a legacy cache.
+
 The default selects 35 model-versus-review disagreements and 15 agreement controls. Disagreements are allocated across current-to-model speaker pairs, controls across participants, and samples within each stratum are spread over session time and model margin. The audit JSON retains the hidden comparison data; the localhost review API omits it.
 
 Scale a warranted audit to the recording and available candidate population with

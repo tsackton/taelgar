@@ -19,7 +19,8 @@ from audio_tools import (
     prepare_clip_source,
     resolve_clip_backend,
 )
-from speaker_audit import build_profile_references, load_embedding_cache, validate_audit, validate_decisions
+from speaker_audit import build_profile_references, validate_audit, validate_decisions
+from speaker_embeddings import load_embedding_cache
 from speaker_review import (
     SpeakerReviewError,
     atomic_write_json,
@@ -165,16 +166,11 @@ def apply_model(args: argparse.Namespace) -> int:
     attributions = load_json_object(attributions_path, "speaker attributions")
     validate_attributions(review, attributions)
     np = load_numpy()
-    embedding_by_id, embedding_dimension = load_embedding_cache(np, embeddings_path)
-    embedding_metadata = load_embedding_metadata(np, embeddings_path)
+    embedding_by_id, embedding_dimension, embedding_metadata = load_embedding_cache(
+        np, embeddings_path, source_type="speaker-review", source_sha256=sha256_file(review_path), allow_legacy=True,
+    )
     resolved_model_name = args.model_name
     if embedding_metadata:
-        validate_embedding_source(
-            embedding_metadata,
-            source_type="speaker-review",
-            source_sha256=sha256_file(review_path),
-            label="review embedding cache",
-        )
         resolved_model_name = str(
             embedding_metadata.get("modelName") or resolved_model_name
         )
@@ -193,27 +189,13 @@ def apply_model(args: argparse.Namespace) -> int:
             args.reference_embeddings, "reference-bank embeddings"
         )
         reference_bank = load_json_object(reference_bank_path, "reference-bank manifest")
-        reference_embedding_by_id, reference_dimension = load_embedding_cache(
-            np, reference_embeddings_path
+        reference_embedding_by_id, reference_dimension, reference_embedding_metadata = load_embedding_cache(
+            np, reference_embeddings_path, source_type="reference-bank", source_sha256=sha256_file(reference_bank_path),
         )
         if reference_dimension != embedding_dimension:
             raise SpeakerReviewError(
                 "review and reference-bank embedding dimensions do not match"
             )
-        reference_embedding_metadata = load_embedding_metadata(
-            np, reference_embeddings_path
-        )
-        if not reference_embedding_metadata:
-            raise SpeakerReviewError(
-                "reference-bank embedding cache lacks provenance metadata; recreate it "
-                "with speaker_embeddings.py"
-            )
-        validate_embedding_source(
-            reference_embedding_metadata,
-            source_type="reference-bank",
-            source_sha256=sha256_file(reference_bank_path),
-            label="reference-bank embedding cache",
-        )
         if (
             embedding_metadata
             and resolved_model_name
@@ -930,36 +912,6 @@ def score_participant(
         else float("inf")
     )
     return predicted_id, margin, float(scores[order[-1]])
-
-
-def load_embedding_metadata(np: Any, path: Path) -> dict[str, Any] | None:
-    try:
-        with np.load(path, allow_pickle=False) as payload:
-            if "metadata_json" not in payload.files:
-                return None
-            metadata = json.loads(str(payload["metadata_json"].item()))
-    except (OSError, ValueError, json.JSONDecodeError) as exc:
-        raise SpeakerReviewError(
-            f"could not read speaker embedding metadata {path}: {exc}"
-        ) from exc
-    if not isinstance(metadata, dict):
-        raise SpeakerReviewError("speaker embedding metadata must be an object")
-    return metadata
-
-
-def validate_embedding_source(
-    metadata: dict[str, Any],
-    *,
-    source_type: str,
-    source_sha256: str,
-    label: str,
-) -> None:
-    if metadata.get("sourceType") != source_type:
-        raise SpeakerReviewError(f"{label} has the wrong source type")
-    if metadata.get("sourceSha256") != source_sha256:
-        raise SpeakerReviewError(f"{label} was created from a different source file")
-    if metadata.get("complete") is not True:
-        raise SpeakerReviewError(f"{label} is incomplete; resume embedding before use")
 
 
 def build_reference_bank_references(

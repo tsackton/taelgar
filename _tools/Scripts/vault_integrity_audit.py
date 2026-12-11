@@ -10,13 +10,12 @@ checked. Reports are written as JSON and TSV files.
 import argparse
 import csv
 import json
-import os
 import re
-import shutil
 from collections import Counter, defaultdict
 from datetime import date
 from difflib import SequenceMatcher
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path('.').resolve()
@@ -441,7 +440,7 @@ def parse_args():
     )
     parser.add_argument(
         '-o', '--output-dir', default='/tmp/taelgar-integrity-audit',
-        help='Directory for audit.json and TSV reports.'
+        help='Replace the generated reports in this directory and preserve its other files.'
     )
     parser.add_argument(
         '--compare',
@@ -461,9 +460,9 @@ def main():
     OUT = Path(args.output_dir).expanduser().resolve()
     OLD = Path(args.compare).expanduser().resolve() if args.compare else None
     OBSIDIAN_IGNORE_FILTERS = load_obsidian_ignore_filters()
-    if OUT.exists():
-        shutil.rmtree(OUT)
-    OUT.mkdir(parents=True)
+    OUT.mkdir(parents=True, exist_ok=True)
+    # The previous audit may be the very report this run will replace.
+    old = json.loads(OLD.read_text(encoding='utf-8')) if OLD and OLD.exists() else None
 
     md_paths = sorted(p for p in ROOT.rglob('*.md') if indexed_markdown(p))
     all_files = sorted(p for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.parts and '.backups' not in p.parts)
@@ -727,26 +726,8 @@ def main():
         'tentative_targets': tentative, 'fragment_issues': fragment_issues,
         'duplicate_note_stems': duplicates
     }
-    (OUT / 'audit.json').write_text(json.dumps(audit, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-    write_tsv(OUT / 'placeholders.tsv', placeholders,
-              ['classification', 'context', 'line', 'matching_notes', 'placeholder', 'snippet', 'source'])
-    write_tsv(OUT / 'other_tilde_usage.tsv', other_tilde,
-              ['classification', 'context', 'line', 'placeholder', 'snippet', 'source'])
-    write_tsv(OUT / 'broken.tsv', broken,
-              ['candidates', 'context', 'embed', 'fragment', 'line', 'link_style',
-               'markdown_destination', 'raw_link', 'snippet', 'source',
-               'source_category', 'status', 'target'])
     canon_broken = [x for x in broken if x['source_category'] == 'canon']
-    write_tsv(OUT / 'canon_broken.tsv', canon_broken,
-              ['candidates', 'context', 'embed', 'fragment', 'line', 'link_style',
-               'markdown_destination', 'raw_link', 'snippet', 'source',
-               'source_category', 'status', 'target'])
-    write_tsv(OUT / 'tentative_targets.tsv', tentative,
-              ['context', 'embed', 'fragment', 'line', 'raw_link', 'resolved_path', 'source', 'source_category', 'status', 'target'])
-    write_tsv(OUT / 'fragment_issues.tsv', fragment_issues,
-              ['context', 'fragment', 'fragment_status', 'line', 'raw_link', 'resolved_path', 'source', 'source_category', 'status', 'target'])
 
-    old = json.loads(OLD.read_text()) if OLD and OLD.exists() else None
     def sig(x):
         return (x.get('source'), x.get('raw_link'), x.get('status'))
     comparison = {}
@@ -775,7 +756,27 @@ def main():
             'old_broken_now_absent': [x for x in old['broken'] if sig(x) not in {sig(y) for y in broken}],
             'new_broken': [x for x in broken if sig(x) not in {sig(y) for y in old['broken']}]
         }
-    (OUT / 'comparison.json').write_text(json.dumps(comparison, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    # Replace each report by name without following existing links or removing
+    # any other entries in the output directory.
+    with TemporaryDirectory(dir=OUT) as temporary:
+        reports = Path(temporary)
+        (reports / 'audit.json').write_text(json.dumps(audit, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+        write_tsv(reports / 'placeholders.tsv', placeholders,
+                  ['classification', 'context', 'line', 'matching_notes', 'placeholder', 'snippet', 'source'])
+        write_tsv(reports / 'other_tilde_usage.tsv', other_tilde,
+                  ['classification', 'context', 'line', 'placeholder', 'snippet', 'source'])
+        broken_fields = ['candidates', 'context', 'embed', 'fragment', 'line', 'link_style',
+                         'markdown_destination', 'raw_link', 'snippet', 'source',
+                         'source_category', 'status', 'target']
+        write_tsv(reports / 'broken.tsv', broken, broken_fields)
+        write_tsv(reports / 'canon_broken.tsv', canon_broken, broken_fields)
+        write_tsv(reports / 'tentative_targets.tsv', tentative,
+                  ['context', 'embed', 'fragment', 'line', 'raw_link', 'resolved_path', 'source', 'source_category', 'status', 'target'])
+        write_tsv(reports / 'fragment_issues.tsv', fragment_issues,
+                  ['context', 'fragment', 'fragment_status', 'line', 'raw_link', 'resolved_path', 'source', 'source_category', 'status', 'target'])
+        (reports / 'comparison.json').write_text(json.dumps(comparison, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+        for report in reports.iterdir():
+            report.replace(OUT / report.name)
     if args.unresolved_note:
         report_path = Path(args.unresolved_note).expanduser()
         if not report_path.is_absolute():

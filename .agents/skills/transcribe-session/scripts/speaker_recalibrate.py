@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any, Sequence
 
 from speaker_audit import validate_audit, validate_decisions
-from speaker_model import load_embedding_metadata, validate_embedding_source
+from speaker_embeddings import load_embedding_metadata, validate_embedding_source
 from speaker_review import (
     SpeakerReviewError, atomic_write_json, ensure_writable_outputs,
     load_json_object, load_numpy, normalize_identifier, resolve_input,

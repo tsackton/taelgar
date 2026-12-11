@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Any, Sequence
 from urllib.parse import urlparse
 
+from speaker_embeddings import DEFAULT_MODEL_NAME, load_embedding_cache
 from speaker_review import (
     SpeakerReviewError,
     atomic_write_json,
@@ -61,7 +62,8 @@ def build_parser() -> argparse.ArgumentParser:
     )
     prepare.add_argument("--seed", type=int, default=DEFAULT_SEED)
     prepare.add_argument(
-        "--model-name", default="speechbrain/spkrec-ecapa-voxceleb"
+        "--model-name", default=DEFAULT_MODEL_NAME,
+        help="Model label for legacy caches without metadata."
     )
     prepare.add_argument("--force", action="store_true")
 
@@ -103,7 +105,18 @@ def prepare_audit(args: argparse.Namespace) -> int:
     attributions = load_json_object(attributions_path, "speaker attributions")
     validate_attributions(review, attributions)
     np = load_numpy()
-    embedding_by_id, embedding_dimension = load_embedding_cache(np, embeddings_path)
+    review_sha256 = sha256_file(review_path)
+    embedding_by_id, embedding_dimension, metadata = load_embedding_cache(
+        np, embeddings_path, source_type="speaker-review", source_sha256=review_sha256, allow_legacy=True,
+    )
+    if metadata is None:
+        model_name = args.model_name
+        print("Warning: legacy cache has no metadata. Its source and model name cannot be verified.",
+              file=sys.stderr)
+    else:
+        model_name = metadata.get("modelName")
+        if not isinstance(model_name, str) or not model_name.strip():
+            raise SpeakerReviewError("speaker-review embedding metadata is missing its model name")
 
     participants = review.get("participants", [])
     participant_ids = [item["id"] for item in participants]
@@ -205,7 +218,7 @@ def prepare_audit(args: argparse.Namespace) -> int:
         "sourceReview": {
             "reviewId": review.get("reviewId"),
             "path": str(review_path),
-            "sha256": sha256_file(review_path),
+            "sha256": review_sha256,
         },
         "sourceAttributions": {
             "path": str(attributions_path),
@@ -214,7 +227,8 @@ def prepare_audit(args: argparse.Namespace) -> int:
         "sourceEmbeddings": {
             "path": str(embeddings_path),
             "sha256": sha256_file(embeddings_path),
-            "modelName": args.model_name,
+            "modelName": model_name,
+            "provenance": "cache-metadata" if metadata is not None else "unverified-legacy",
             "dimension": embedding_dimension,
         },
         "method": {
@@ -269,28 +283,6 @@ def validate_sample_counts(sample_count: int, disagreement_count: int) -> None:
         raise SpeakerReviewError(
             "audit disagreement count must be positive and smaller than the total sample count"
         )
-
-
-def load_embedding_cache(np: Any, path: Path) -> tuple[dict[str, Any], int]:
-    try:
-        with np.load(path, allow_pickle=False) as payload:
-            if "ids" not in payload.files or "embeddings" not in payload.files:
-                raise SpeakerReviewError("speaker embedding cache requires ids and embeddings arrays")
-            ids = [str(item) for item in payload["ids"]]
-            matrix = np.asarray(payload["embeddings"], dtype=np.float64)
-    except (OSError, ValueError) as exc:
-        raise SpeakerReviewError(f"could not read speaker embedding cache {path}: {exc}") from exc
-    if matrix.ndim != 2 or len(ids) != matrix.shape[0] or not len(ids):
-        raise SpeakerReviewError("speaker embedding cache has inconsistent dimensions")
-    if len(ids) != len(set(ids)):
-        raise SpeakerReviewError("speaker embedding cache contains duplicate utterance ids")
-    norms = np.linalg.norm(matrix, axis=1, keepdims=True)
-    if np.any(norms <= 1e-12):
-        raise SpeakerReviewError("speaker embedding cache contains a zero vector")
-    matrix = matrix / norms
-    return {utterance_id: matrix[index] for index, utterance_id in enumerate(ids)}, int(
-        matrix.shape[1]
-    )
 
 
 def build_profile_references(

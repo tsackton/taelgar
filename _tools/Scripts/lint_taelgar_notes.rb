@@ -218,10 +218,6 @@ module TaelgarNoteLint
       end
     end
 
-    def dm_notes_candidate_sources(record)
-      Array(record.dig("dmEvidence", "sources")).map { |source| source["path"].to_s }.reject(&:empty?).uniq.sort
-    end
-
     def dm_notes_review_template(record)
       required = record.dig("deterministic", "reviewGates", "dmNotes", "required") == true
       {
