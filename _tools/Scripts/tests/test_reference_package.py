@@ -104,6 +104,7 @@ def test_cli_uses_place_metadata_and_external_master_cache_in_isolation(tmp_path
     package = scripts / "taelgar_environment"
     package.mkdir(parents=True)
     shutil.copy(SCRIPTS / "predict_climate.py", scripts)
+    shutil.copytree(SCRIPTS / "taelgar", scripts / "taelgar", ignore=shutil.ignore_patterns("__pycache__"))
     for name in ("cartography", "earth_index", "paths", "reference_climate", "reference_earth", "reference_map"):
         shutil.copy(SCRIPTS / "taelgar_environment" / f"{name}.py", package)
     model = tmp_path / REFERENCE.relative_to(SCRIPTS.parents[1])
