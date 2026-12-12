@@ -2,69 +2,35 @@
 tags: [meta, status/check/ai]
 ---
 
-# E05 — Krauzeth's Watchpost
-
-%% Selected revision, 2026-10-25: a light signal-lens encounter with one handler, one signaler, and a manageable glass-skull hound. This replaces the runner/kiln-beast alternative and the tougher hound. The alarm determines the barricade's starting state; E06 carries the route's main combat difficulty. NPCs remain unnamed encounter characters, not established individuals. Statistics are running drafts for four level 9 PCs, not tested CR assignments. %%
-
-## Read aloud
+# Back • Krauzeth's Watchpost
 
 > A hound with a glass-clear skull strains against a chain across the ledge. One kobold rests a hand on its release pin. Farther back, another crouches beside a hooded lens.
 >
 > “Stay there. Tell us who sent you.”
 
-## Run it
+**Before they step out.** The ridge gives cover 60 ft from the beast. If the smith came along, this is where he turns back. Show the chain, the exposed lens and two aligned reflectors. A single flash warns the barricade through two bends where shouting won't carry.
 
-- **Goal:** pass the post and prevent a warning. **Next:** [[VBL E06 - Save the Passage]].
-- **Power target:** a brief alarm encounter costing little health, with perhaps one voluntarily spent resource. Ordinary attacks and skills should be sufficient; a spell can simplify it without being required. Total defender HP is **52**.
-- **Ledge:** 80 feet long, 40 feet wide. Hound and handler at 30 feet; signaler at 60 behind waist-high cover; passage at 80. Lens is exposed on the cover, providing a clear target.
-- Side cleft skirts the beast but remains visible to the kobolds. A safe ridge 60 feet from the beast permits observation of the post, chain, and alarm before entering the defended space.
-- **Talk:** kobolds fear losing their refuge. Credible offer, lie, authority, or existing kobold contact: **DC 15 Persuasion, Deception, or Intimidation** when uncertain. Success allows passage without alarm; failure brings a demand to withdraw. Advancing then starts alarm preparations.
-- They do not automatically know the party killed Krauzeth.
-- **Sneak:** group **DC 14 Stealth**, at least half succeed. Effective concealment or control may bypass the check; the hound has no special ability to detect invisibility.
-- Roll initiative when detected intrusion, warning preparations, or an attack starts. Handler releases the hound only when the situation turns hostile.
-- **Alarm timing:** first preparation cannot transmit before the start of that operator's next turn. Everyone gets a full response window. Changing operators cannot shorten it. Ordinary shouting cannot carry through the intervening bends.
+**Ledge** 80 × 40 ft. From the near edge, handler and hound at 30 ft, signaler behind waist-high cover at 60 ft, passage at 80 ft. A cleft skirts the hound in sight of the guards.
 
-## Kobolds — handler and signaler
+- **Talk.** They fear losing their refuge. They don't automatically know who killed Krauzeth. An explanation of where the party is headed, an offer, a contact or a bluff might work. If uncertain **DC 15 Persuasion, Deception or Intimidation**. Success buys passage without a signal. Failure brings a demand to withdraw.
+- **Pass unseen.** Group **DC 14 Stealth**, at least half succeed. Good concealment or effective magic can bypass the roll. No special sight.
+- **If they press on after refusal, attack or are detected sneaking**, roll initiative. The handler releases the hound if threatened. The signaler heads straight for the lens.
 
-*Two Small humanoids; AC 13; HP 10 each; initiative +2; speed 30 feet; Intelligence 10.*
+## Stop the flash
 
-| STR | DEX | CON | INT | WIS | CHA |
-| --- | --- | --- | --- | --- | --- |
-| +0 | +2 | +1 | +0 | +1 | +0 |
+1. **Prepare.** An operator spends an action aligning and uncovering the light-shard. Describe the thin line of light at the shutter.
+2. **Respond.** Everyone gets a turn. An adjacent action covers the lens or removes the shard. The lens has **AC 13, 12 HP**, immune poison/psychic. A physical obstruction, fog or magical darkness across the line works while in place.
+3. **Transmit.** A later action opens the shutter if the path is clear. No change of operator shortens the window. Covering it forces fresh preparation. Breaking the lens or removing the shard ends the threat.
 
-- **Spear or sling:** +4 to hit; reach 5 feet or range 30/120; **5 (1d6 + 2) piercing/bludgeoning**.
-- One attack per action. No Pack Tactics, spells, or bonus-action disengage.
-- **Handler:** manages the hound, releasing it if threatened or calming it when conceding. May spend actions on the beast or helping the signaler rather than attacking.
-- **Signaler:** prioritizes the alarm over dealing damage.
-- Once the warning is prevented and they are clearly outmatched, they surrender or withdraw; the hound backs down with its handler. Do not require the party to clear every remaining hit point. They do not attack downed characters.
+| Creature | AC / HP | Action |
+| --- | --- | --- |
+| Handler and signaler, Small humanoids | 13 / 10 each | One spear or sling +4, 5 ft or 30/120 ft, 5 (1d6 + 2) piercing or bludgeoning |
+| Glass-skull hound, Medium beast | 13 / 32 | Bite +5, 5 ft, 7 (1d8 + 3) piercing |
 
-## Lens alarm
+All act at +2 initiative. **Kobolds** speed 30 ft, Str/Dex/Con/Int/Wis/Cha +0/+2/+1/+0/+1/+0. **Hound** speed 40 ft, +3/+2/+3/−3/+2/−2. Chain reaches 15 ft either way (AC 16, 15 HP, action at pin to release). Food and **DC 14 Animal Handling** occupy it for a round. At 10 HP or if the handler yields, it flees or cowers.
 
-- Hooded magic light-shard and two fixed reflectors; no sunlight required.
-- **First action:** align and uncover. **Later action, after the full response window:** open the shutter to transmit.
-- An adjacent action covers the lens; an operator must spend an action uncovering it.
-- **Lens:** AC 13, HP 12, immune poison/psychic. Breaking it or removing its secured shard with an adjacent action stops transmission. Fog or magical darkness across the beam also blocks it.
-- A good ranged hit, a physical obstruction, or reaching and covering the lens can solve the immediate alarm problem. Temporary obstruction lasts only while the beam remains blocked.
-- Shard is apparatus, not treasure.
+## Follow through
 
-## Glass-skull hound
+Outmatched with the signal lost, the guards surrender or withdraw. If the flash gets through they can withdraw too. If the party openly retreats after detection, the crew seals up once warned. Survivors escape by a bolt-hole. None join the crew inside.
 
-*Medium beast altered by chaos; AC 13; HP 32; initiative +2; speed 40 feet; Intelligence 4.*
-
-| STR | DEX | CON | INT | WIS | CHA |
-| --- | --- | --- | --- | --- | --- |
-| +3 | +2 | +3 | −3 | +2 | −2 |
-
-- **Bite:** one attack per action, +5 to hit, reach 5 feet; **7 (1d8 + 3) piercing**. No grapple, breath weapon, or spellcasting.
-- Chain is 15 feet long; beast threatens the 15–45-foot stretch. **Chain:** AC 16, HP 15. An adjacent action pulls the release pin without a check.
-- Ration plus **DC 14 Animal Handling** occupies it for one round. Effective calming magic needs no extra check. Once released, treatment and visible threats determine its target.
-- At **10 HP or fewer**, flees if free or cowers if chained. Also backs down when its handler concedes. Preserve its strange appearance and partly tamed behavior without increasing durability.
-
-## End and transition
-
-- **Warning prevented:** when the defenders concede or are bypassed, finish the scene promptly. No compulsory cleanup fight. E06 starts with all assemblies parked and the doorway open.
-- **Warning transmitted:** defenders have accomplished their main task and can withdraw when able. E06 starts with grille closed, wicket open, and plate/frame still parked.
-- Preventing the alarm earns an open doorway and one extra uninterrupted round before full closure; it also delays the plate covering the wicket by a round.
-- About one minute through two bends to E06. Brief conversation or searching bodies adds no sealing progress. Before a deliberate rest or longer excursion, explain that warned defenders could finish sealing.
-- Surviving kobolds can withdraw by a separate bolt-hole; the beast remains outside. **No watchpost survivors reinforce E06.**
-- If the party withdraws after detection, defenders seal the route and stop pursuing.
+**One minute to [[VBL E06 - Save the Passage|the barricade]].** No flash → open. Flash → grille shut, wicket open. A quick search or conversation costs no additional progress. Warn before resting or abandoning the approach that alerted defenders can seal it. [[VBL E04 - The Arborean Gatekeeper|The grand road]] remains available.

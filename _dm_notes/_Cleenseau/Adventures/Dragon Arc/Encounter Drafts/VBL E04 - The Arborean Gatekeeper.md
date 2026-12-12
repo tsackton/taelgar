@@ -2,95 +2,42 @@
 tags: [meta, status/check/ai]
 ---
 
-# E04 — The Arborean Gatekeeper
+# Front • The Arborean Gatekeeper
 
-%% Draft encounter mechanics. Choose A or B; both use the rules below. The maker's celestial type is a targeting ruling for this encounter, not established cosmology. %%
-
-## Read aloud — A: The Maker in the Bronze Dragon
-
-> A bronze dragon's head projects from the cliff. Beneath it, a claw large enough to crush a wagon rests beside a sealed door. Green shoots force their way between the gold bands around its wrist.
+> A bronze dragon's head projects from the cliff. Beneath it, a claw large enough to crush a wagon rests beside a sealed door. Green shoots force their way between gold bands around the wrist.
 >
 > “Come closer,” says the head. Its claw twitches. “Not beneath the hand.”
 
-## Read aloud — B: The Orchard of Gold
+**Goal.** Get the door open. A captive grower of wonders from Arborea animates the gate. Limbo has left it living three incompatible experiences. The maker speaks Common. Its bronze body sometimes moves against its will.
 
-> Metal bones support branches heavy with golden fruit. One fruit resembles a hand; another, a face. A claw curls around the doorway. A voice speaks from the leaves.
->
-> “I have made so much for her. Show me what you have made.”
+**Ground.** Exposed 60 ft square forecourt. Offering place 20 ft before the door. Visible service hatch left of the claw. The wrist and a service recess at ground level each bear a gold collar. A third circles the throat 15 ft up, reached by maintenance grips.
 
-## Run it
-
-- **Goal:** gain admission. **Next:** [[VBL E08 - The Death View]].
-- **Ground:** 60-foot-square forecourt; door in the far wall opens into a roofed mountain passage; offering place 20 feet from the threshold. Defenses reach the threshold and offering place.
-- **Approaches:** pay, bargain with the maker, disable the bindings, sneak through the service hatch, or overcome the apparatus.
-- Establish a shared language before play. The keeper has no automatic universal telepathy.
-- **Admission:** door stays open for 10 minutes and defenses cease, even if temporary suppression ends sooner. The inside handle always permits exit. A later approach from outside faces any surviving defenses.
-
-### Tribute
+## If they offer tribute
 
 > “What have you brought that should survive you?”
 
-- Explain acceptable payment **before taking it**: a useful permanent uncommon magic item; a rarer permanent item; or crafted treasure/combined valuables worth about **3,000 gp**. Strange or cruel workmanship may compensate for lower value; no cruelty by the party is required.
-- Sufficient payment works without a roll. It passes into a locked, unreachable recess; the whole party is admitted.
-- Insufficient payment is returned with an explanation of what is missing.
+Name the price before taking anything. A useful permanent uncommon or rarer magic item, or valuables totaling about **3,000 gp**. Strange or cruel workmanship can make up a shortfall. Insufficient gifts come back with an explanation. A fitting gift vanishes into a locked recess and admits everyone immediately. No roll.
 
-### Three voices
+## If they engage the maker
 
-Show all three before danger. Only one speaks at a time.
+One voice at a time. Give them the response matching what they do. Use the other voices as interruptions if they hesitate. A concrete appeal works. If contested, **DC 15 Persuasion** or similar. Failure brings a warning and a chance to change tack.
 
-| Voice | Read aloud | Respond with |
-| --- | --- | --- |
-| Guardian; claw poised | “The mistress does not receive disappointments.” | Offering, admission, authority. |
-| Arborea; birdsong, growing fingers | “Do not cut that. It has only just learned to flower.” | Water, seeds, creative engagement. |
-| Truth; claw flinches | “That is not my hand. Let me show you where it closes.” | Notice a binding, involuntary movement, or contradiction. |
-
-- A concrete response shifts the voice without a roll. A contested or hostile appeal uses **DC 15 Persuasion** or another fitting check; failure brings a guardian warning, not an immediate attack.
-- **In combat:** shifting to Truth takes an action and cancels the next apparatus attack before that character's next turn. Only one cancellation may be pending; it cannot undo an attack.
-- Truth recalls a workshop, white flash, and impact; believes Vraedhul died. It has not seen her remains and cannot explain the eruption.
-
-## Free the mechanism
-
-- Truth exposes **two bindings in sequence**. An exposed binding takes an action: **DC 15 Arcana or thieves' tools**, a sound wedge with **DC 15 Athletics**, or damage.
-- Failed practical attempt: apparatus reaction, **+8 to hit, 15 bludgeoning**, at most once per round. Binding remains exposed; progress remains.
-- Engaging the Arborean voice grants advantage on one practical attempt.
-- **Two disconnected bindings:** admission; defenses stop. **All three:** maker freed. Freedom grants no automatic wish or portal home.
-
-| Version | Bindings and access |
+| Attention | Response |
 | --- | --- |
-| A | Gold collars at wrist, throat, service recess. Wrist/recess at ground level; throat 15 feet up, reachable by maintenance grips. |
-| B | Wire cages around hand-fruit, claw-root, sounding branch; all within 20 feet of threshold. Fruit 15 feet up, with a ladder. Fruit remains bound machinery, not loose treasure. |
+| The offering, its authority | **Guardian.** Claw poised. “The mistress does not receive disappointments.” |
+| New growth, water, a seed | **Arborea.** Birdsong. “Do not cut that. It has only just learned to flower.” Gain advantage on the next attempt at a collar. |
+| The involuntary flinch, a binding | **Truth.** “That is not my hand. Let me show you where it closes.” Exposes a catch. Remembers a workshop, white flash and impact. Believes her dead. |
 
-**Each binding:** AC 16; HP 25; immune poison/psychic. **Dispel Magic:** special 5th-level effect; DC 15 below a 5th-level slot, automatic with 5th or higher. Suppresses one binding for 1 minute. Two suppressed bindings grant admission, not permanent freedom. **Knock** opens only a service cover.
+**Work a catch.** Truth exposes the collars one by one. Action at a catch, **DC 15 Arcana, thieves' tools or Athletics with a wedge**. Failure leaves it exposed and triggers a swipe at the worker (+8, 15 bludgeoning, once per round). Or break a collar directly (AC 16, 25 HP, immune poison/psychic). *Dispel Magic* against a 5th-level effect suppresses one for 1 minute. *Knock* opens the service cover.
 
-### Apparatus
+**Two collars off or suppressed together** grant entry. They can continue in safety. **Disconnect all three permanently** to free the maker. It can leave. No boon assumed.
 
-| AC | HP | Initiative | Movement |
-| --- | --- | --- | --- |
-| 17 | 145 | +0 | Immobile |
+## If they slip past or fight
 
-- **Multiattack:** two strikes, +8 to hit, reach 20 feet from threshold/offering place; **15 (2d10 + 4) bludgeoning** each. One hit may replace damage with a 10-foot push away.
-- **Flare, initiative 20:** mark one 10-foot square. At the next initiative 20 it flares: **DC 15 Dex**, **13 (3d8) force**, half on success; then mark the next square. Initial mark deals no damage.
-- B uses branch strikes and a pollen flare with identical rules.
-- Leaving the forecourt ends pursuit. At 0 HP, apparatus stops for 10 minutes and door opens; maker is unharmed.
-- Optional tougher version: **HP 170**.
+- **Hatch.** A scout gets behind the claw with **DC 17 Stealth** (advantage with good concealment), then **DC 15 thieves’ tools** or suitable magic opens the passage for everyone. Failure brings a warning and a marked square. Allow withdrawal.
+- **Trigger.** If they attack or push past a warning, roll initiative. The bronze apparatus is immobile, **AC 17, 145 HP, initiative +0**. Twice on its turn, **+8**, reach 20 ft from threshold or offering place, **15 (2d10 + 4) bludgeoning**. Replace one hit's damage with a 10 ft push if useful.
+- **Flare.** Initiative 20, mark a 10 ft square in the forecourt. At the next 20 it erupts for **13 (3d8) force, DC 15 Dex half**, then mark another. A warning mark flares on the **second** count 20 of combat. Everyone gets a turn to move.
+- **Cooperate.** An action to call Truth forward exposes a catch and cancels the next apparatus strike before that character's next turn. No stacking. Working the catch is a separate action.
+- **Targeting.** Hits on bronze spare the maker. Exposed growth is the captive (Large celestial for targeting, AC 15, 100 HP, speed 0 bound or 30 ft free, saves Str +7 Dex +1 Con +7 Int +4 Wis +8 Cha +4). Incapacitation, death or banishment stops the gate and opens it. At 0 apparatus HP the door opens and the maker survives. Nothing pursues outside.
 
-### Bound maker
-
-*Large celestial; AC 15; HP 100; speed 0 while bound, 30 feet freed.*
-
-| STR | DEX | CON | INT | WIS | CHA |
-| --- | --- | --- | --- | --- | --- |
-| +3 | +1 | +4 | +4 | +5 | +4 |
-
-**Saves:** Con +7, Wis +8, Cha +7.
-
-- Exposed living growth is the creature; bronze/gold are separate objects. Declare the target; one attack does not hit both. Areas follow their normal text. Apparatus damage does not harm the maker.
-- Normal creature targeting, charm, mortality, and banishment rules apply. No construct immunities or legendary resistance.
-- Incapacitating or banishing the maker stops attacks and pending flare, and opens the catch. Banishment's duration and native-plane rules still apply.
-- B's Truth voice: “She made me give them useful shapes. She kept the ones that hurt.”
-
-### Service hatch
-
-- Visible rubble seam along the left wall leads behind the claw; no Perception check to find it.
-- **DC 17 Stealth**, advantage with suitable concealment, then **DC 15 thieves' tools** or suitable magic opens a low passage for the party.
-- Failure reveals the intruder. First response is a warning and an outlined target square; retreat remains possible.
+**Through.** Admission opens the door and stops the defenses for 10 minutes. Cancel pending flares. Exit handle always works. Hatch or gate → [[VBL E08 - The Death View]]. If they withdraw, [[VBL E05 - Krauzeth's Watchpost|back route]].

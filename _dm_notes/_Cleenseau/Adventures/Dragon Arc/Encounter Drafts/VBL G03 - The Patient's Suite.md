@@ -1,64 +1,26 @@
 ---
-tags: [meta]
+tags: [meta, status/check/ai]
 ---
 
-# G03 — The Patient's Suite
+# 5 • The Patient's Suite
 
-%% Optional guest suite. Choose A or B. The former patient is gone; this room introduces no new captive. %%
+[[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 Hall]] · [[VBL G01 - The Generous Table|4 Dining]]
 
-## Read aloud — A: The Cure in the Cabinet
+> A sharp crack comes from beside the bed. A fracture runs the length of a clear crystal in a padded silver cradle. Inside, something dark clenches. The arms of the chair beside it bear the deep impressions of a gripping hand.
 
-> Six silver feet tap inside a glass cabinet. Tiny crutches lean beside it. A painted dragon watches a limping guest kneel.
->
-> An empty seventh outline waits in the middle.
+**The joke.** She really did take the pain away. If the crystal shattered, every bit would return tenfold. The patient had to live watching it come within a hair of breaking, again and again. The guest is gone.
 
-## Read aloud — B: Pain Kept in Crystal
+**Inspect.** A silver engraving shows pain leaving a body in a single thread, then ten threads returning from a broken stone. A new crack crawls over an old one. The first has disappeared. Pressing the crystal to a sore spot makes the pain ease and the darkness swell. Release it and the sensation returns normally. The cradle opens easily. Touch, transport, a fall or an ordinary blow won't break the crystal.
 
-> A clear crystal rests in a padded frame. Something dark contracts within it when the light changes. The bed is spotless.
->
-> The chair beside it bears the deep impression of a gripping hand.
+**Turn it into a prize.** Have someone hold the crystal and concentrate on the instant of relief, or reproduce that instant and keep the dark knot still while another lifts it free. A hairline stops advancing. Let any clear effort to hold the absorption steady succeed. They can take the cradle and try later. Until stabilized it's a curiosity. Once still, only the item rules below apply.
 
-## Room
+## Crystal of Borrowed Respite
 
-- **30-foot square:** bed, cabinet, stool.
-- Second open passage leads to the antechamber or another suite.
-- No initiative unless needed. Exits stay open.
+*Wondrous item • requires attunement • 3 charges, initially full*
 
-## A — Complete the recovery
+- Spend **1 charge before rolling** a Constitution saving throw to gain advantage, including a save to maintain concentration.
+- **At dawn** regain **1d4** expended charges, to a maximum of 3. Roll only if charges are missing.
+- **Only if it started that dawn empty** and the recharge die shows **1**, the crystal shatters instead. The attuned creature has **disadvantage on all saving throws for 24 hours**. *Remove Curse* ends that penalty early. The item is destroyed.
+- A roll of 1 with a charge left restores a charge safely. Spending the last charge does nothing immediately. If unattuned at dawn, an empty crystal still risks destruction, with nobody to suffer the penalty.
 
-- Mural shows a cruel cure: the leg repeatedly altered for relief.
-- Inspect the seventh outline to find a clear bottle; no check.
-- Put the stool before the cabinet and attend to a completed recovery: **action**, no roll. Feet still; bottle becomes obvious.
-- Covering the feet, using tools, or **Dispel Magic (3rd-level effect)** also works.
-
-### Grasping feet
-
-- Feet tap toward an approaching wrist: warn and allow safe withdrawal.
-- Continue: **DC 14 Dex** or grappled. Action, **DC 14 Athletics or Acrobatics** to escape; ally's action turning the soles upward ends the grip.
-- No attacks or damage.
-- **Glass:** AC 12, HP 5. Breaking it grants access but does not stop the feet.
-- **Wooden base:** AC 13, HP 12. Breaking it stops them.
-- Both immune poison/psychic.
-
-### Treasure — Three Draughts of Sure Footing
-
-- Action to drink one dose; lasts **10 minutes**.
-- Advantage on checks/saves against being physically moved against the drinker's will or knocked prone; does not protect against banishment.
-- Climb speed equal to walking speed on ordinary stone; no ceiling movement or support on nonsolid matter.
-- Three doses total; no stacking, refilling, or curse.
-
-## B — Handle with care
-
-- Crystal contains stored pain, not a person. Three clips hold it in its padded frame.
-- Touching it gives a harmless warning sting. Lifting it barehanded deals **7 (2d6) psychic once**; holder can put it down immediately.
-- Gloves, cloth, tongs, or Mage Hand handle it safely.
-- Close the frame's shutters while attending to the clear outer shell: calms it for **1 minute**. **DC 14 Arcana** identifies this early; optional.
-
-### Treasure — Vessel of the Lesser Hurt
-
-- Padded carrying frame included; requires **one hand**. No attunement.
-- **3 charges; never recharge.**
-- Reaction **after damage is rolled, before HP loss, concentration, or death checks**: spend one charge to reduce one damage instance by **2d8**, minimum 0, for self or an ally within **30 feet and line of sight**.
-- After last charge: inert quartz worth **25 gp**.
-- **Crystal:** AC 13, HP 8; immune poison/psychic. Hairline cracks warn of breakage.
-- Breaking it while charged destroys the item and releases one burst: creatures within **10 feet**, **DC 14 Wis**, **7 (2d6) psychic**, half on success.
+**Tell the player the full risk before attunement.** Keeping a charge in reserve always works. After the first use, the crystal cracks loudly, even when safe.

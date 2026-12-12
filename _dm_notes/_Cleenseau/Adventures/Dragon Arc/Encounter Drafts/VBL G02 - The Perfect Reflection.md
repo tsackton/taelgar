@@ -2,59 +2,26 @@
 tags: [meta, status/check/ai]
 ---
 
-# G02 — The Perfect Reflection
+# 7 • The Favorite's Suite
 
-%% Optional guest suite. Choose A or B; B's curse is disclosed before attunement. %%
+[[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 Hall]] · [[VBL G04 - The Ambassador's Suite|6 Ambassador]]
 
-## Read aloud — A: A Flattering Mirror
+> In a frame taller than the door, a figure stands before a sunset. The strokes of yellow and orange project a hand's breadth from the canvas, solid as glass. Look past one and the sitter has a different face. A fine silver brush is touching up the eyes. A single chair faces the painting.
 
-> The mirror makes the whole room look finer. Its reflection of you is rested, unscarred, perfectly dressed.
->
-> A small lens rests in the frame. As you reach for it, your reflection reaches first.
+**Why she kept this guest.** A changeling from [[Sunward Reach]] sought help as their ability to change slipped away. Vraedhul could preserve every face they showed her. She kept each one in the portrait, beyond the changeling's reach. When a face slipped away she could point to it, perfectly preserved, and invite them back for another sitting. No sitter remains here. Leave their name, office and ultimate fate open.
 
-## Read aloud — B: The Portrait That Improves Its Guest
+## What they can do
 
-> An unfinished portrait almost has your face. A brush moves by itself, correcting the expression. A silver brooch like an open eye is fastened to the frame.
+- **Look from the side.** Let anyone who crossed at [[Evensong Spire]] recognize the solid colors of the [[Sunset Gate]]. Beyond them are the sunset castles of the Reach. The party heard of the realm while tracing Ianto's feathers. No identification of the feather's owner is implied.
+- **Look closely.** Different faces, same body, same pressure of a thumb against a clenched finger. Each face occupies a separate layer of solid paint. Tilt one and the sitter tries to make the same face, failing as the last stroke dries. At the back is a plain charcoal study of the sitter with a blank oval for a face. A silver brooch shaped like an open eye pins it to the frame. Written beneath the oval, “I asked her to save my faces. She showed me where she keeps them.”
+- **Take the chair.** The brush starts sketching the volunteer. Their reflected mouth goes blank in the polished gold. Warn them and let them step away safely. If they stay until the brush finishes, their likeness joins the others. They can still see, eat and speak, but their features appear smooth and anonymous. No change to their abilities.
+- **Recover a face.** Moving a painted layer toward the study makes its eyes open. Hold attention on that face and slide it into the empty oval. It leaves the painting. A present owner regains their features immediately. Repeat for the old layers if desired. Let the traces fade without declaring the guest's fate.
+- **Other ways out.** Cover the painting or turn it to the wall to pause the brush. *Remove Curse* restores one victim. *Dispel Magic* (4th level) or destroying the canvas (AC 12, 15 HP) ends the effect and releases every likeness. The exits stay open.
 
-## Room
+**Reward.** When a layer comes free, the brooch unpins itself. Pause the brush to take it safely. Reaching while it works, the brush starts sketching the reaching character. Use the same warning as the chair. Breaking the painting leaves brooch and study intact.
 
-- **20 by 30 feet.** Open door at near end; mirror or portrait at far end; low dressing screen.
-- Exits remain open.
+### Brooch of the Admired Guest
 
-## A — Turn the mirror
+*Wondrous item • attunement • 3 charges, all return at dawn.* Before a Persuasion check in conversation, spend 1 charge for **+1d4**. The first time someone lifts it, their voice becomes cloyingly agreeable for a sentence. Explain the curse before they attune.
 
-- Frame's back shows a plain face beside a polished one. Rotate the pivot to the plain face: **action**, no roll; lens releases.
-- Attend to an accurate, unflattering detail: glamour stills **1 minute**, revealing the pivot.
-- Covering, turning, a suitable trick, or **Dispel Magic (3rd-level effect)** also works.
-
-### Taking an active lens
-
-- Reflected hand reaches out first: warn and allow safe withdrawal.
-- Continue: action, **DC 14 Wis**. Success releases the lens. Failure: **7 (2d6) psychic**; lens remains, handler **restrained within 5 feet** of intact mirror.
-- Ally's action frees them; victim may repeat the save with an action. Covering, turning, or breaking mirror ends restraint. No recurring damage.
-- **Frame:** AC 13, HP 15; immune poison/psychic. Breaking it leaves lens intact.
-- Smashing while adjacent gives one warned **DC 14 Wis** save: **7 psychic** on failure, none on success; broken mirror cannot restrain. Smash from beyond 5 feet or cover/still it first to avoid this.
-
-### Treasure — Lens of Inconvenient Clarity
-
-- No attunement or curse; **once per dawn**.
-- Action to look through it for **1 minute**: see invisible creatures/objects within **30 feet** that would otherwise be in line of sight.
-- Does not see through walls, darkness, or all illusions. Always shows the user's ordinary appearance.
-
-## B — Finish the portrait
-
-- Sitting is voluntary; portrait flatters the sitter.
-- Attend to the plain study on its back: brush stills. A helper can remove the brooch with an action.
-- Turning it to the wall or **Dispel Magic (3rd-level effect)** also permits safe removal.
-- Removing or carrying the brooch does not curse anyone.
-
-### Treasure — Brooch of the Admired Guest
-
-- **Attunement; 3 charges, all return at dawn.**
-- While wearing it, before a Persuasion check in conversation, spend a charge to add **1d4**. No mind control.
-- **Disclose before attunement:** closed-eye motif pricks its painted tongue; wearing it makes the voice ingratiating. Explain the mechanical curse. Identify reveals it; **DC 14 Arcana** can identify it by study, but failure does not hide the warning.
-- **Curse:** while attuned, worn or not, voice remains ingratiating and spoken Intimidation checks have disadvantage. Speech and choices remain free. Cannot end attunement normally.
-- **Remove Curse:** ends attunement and its restriction; does not permanently cleanse the item.
-- **Destroy:** AC 15, HP 10, immune poison/psychic; ends curse.
-- **Permanent cure:** 1 uninterrupted hour restoring the plain study with chalk, charcoal, or paint while brooch is present; no proficiency required. Keeps the benefit. Study is on a removable **2-foot-square panel** whose magic works outside the room.
-- Optional gentler version: retain the altered voice and omit the curse.
+**Curse.** While attuned, speech sounds ingratiating and spoken Intimidation checks have disadvantage, even with the brooch off. Attunement cannot end voluntarily. *Remove Curse* ends attunement. Destroying the brooch (AC 15, 10 HP) ends the curse. To keep the benefit and lift the curse permanently, spend an uninterrupted hour restoring the plain study with charcoal, chalk or paint while the brooch is present. The two-foot panel is removable. No proficiency needed.

@@ -2,57 +2,31 @@
 tags: [meta, status/check/ai]
 ---
 
-# G01 — The Generous Table
+# 4 • The Generous Table
 
-%% Optional guest suite. Choose A or B and its treasure. %%
+[[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 Hall]] · [[04 Encounter Packet - Vraedhul's Broken Lair#2 • Ordinary suite|2 Ordinary]] · [[VBL G03 - The Patient's Suite|5 Patient]]
 
-## Read aloud — A: Excessive Hospitality
+> The bread is still steaming. A knife stands upright in the roast. Your fingers go through the crust, through the loaf, and come to rest on warm porcelain.
 
-> Four chairs surround a table laid with a cloth embroidered with tiny balconies and stairs. A pear squeezes up through a full platter, then another. A little bell rings.
+**Walk past freely.** Even the crumbs are insubstantial. Guests had no other food here. Vraedhul could look into a diner's mind and choose a triumph to celebrate or a terrible moment to make them relive in company.
 
-## Read aloud — B: The Feast of Borrowed Senses
+## The first bite
 
-> Six little dishes hold stone, coiled copper, and black salt. Their labels read “Summer Rain,” “First Applause,” and “An Enemy's Defeat.” A cup waits beside them. None of it is food.
+1. **Make it real.** At a place setting, imagine the taste, smell or texture. As the flavor comes to mind, the crust pushes back against the fingers. Before it becomes solid, the diner hears a familiar voice from a moment of glory or distress. Explain that a memory is coming out with the food. They can stop.
+2. **Commit.** The meal becomes real and nourishing. Ask the player for a moment the character would love to tell or hate to perform. Offer the ambush of [[Cleenseau - Session 30|Krauzeth]] if they want a prompt. The table chooses the most vivid moment unless they deliberately hold another in mind.
+3. **Play one exchange.** The room becomes the scene. For the ambush, ask the lookout to call the approach as the others take their old positions. Everyone present who was there finds their body starting the old gestures and their mouth forming the old words. Illusions supply absent people and scenery. The rest of the party watches. Ask a participant what they find themselves doing. Let the player summarize or fade out. Nothing expends actual magic, harms anyone or changes history.
+4. **Break or direct it.** One pass around the table, then the scene fades. A participant can break free early with a **DC 14 Wis save**, or anyone can end the scene by covering the setting. A deliberate focus on a different detail shifts the performance visibly, even on a failed save.
 
-## Room
+## Someone else's supper
 
-- **25-foot square.** Door stays open. Service alcove may connect to another guest suite.
-- Optional exploration and treasure; no mandatory combat.
+**Clue.** When anyone reaches for a cup, a ghostly hand at an empty place copies them a heartbeat late. It repeats the gesture even if nobody eats. A guest who attends to the *previous diner* can draw out the earlier memory instead of supplying their own. Mimicking the grip works. No check.
 
-## A — Still the table
+> The cup jumps. The wine hangs behind in the shape of the cup. You feel yourself running, though your chair is still beneath you. Through someone else’s eyes you see the overlook, and a mountain of ash. For a moment the whole cloud has knuckles. Somewhere below the roar you hear a single voice struggling to hold one long note.
 
-- Food is fresh and wholesome. Uneaten food carried more than **20 feet** away becomes ash; eaten food remains nourishing. No portable ration supply.
-- Alcove contains a bowl engraved with an empty table. Place it at a setting and attend to the finished meal: **action**, stills that setting for **1 minute**, no check.
-- Other clear demonstrations of a completed meal, such as clearing or turning a plate, work. **DC 14 Arcana or Investigation** identifies the method early.
-- **Two settings stilled together:** whole table pauses. An action folds and removes the cloth safely.
+**Let them choose where to look.** They recognize the view from the entrance. Set down the cup to rewind. Each replay follows their attention.
 
-### Chairs
+- **The cloud.** As Vraedhul holds the note, a wrist, elbow and immense shoulder take shape behind the fist. Each break in her voice costs the figure its outline. When she tries again, Zaurmath's peak is caught in its grip.
+- **Vraedhul.** Her own outline keeps coming apart. She draws herself back together and squares up to the forming giant. Give the inference freely. She is trying to make the eruption into a single opponent she can fight.
+- **The other peaks.** Zaurmath tries to reach her. While the shape holds, Krauzeth gets clear. The cup falls. The memory ends before the witness can see her die.
 
-- Leaving with a full plate or lifting the cloth while active makes chair arms begin closing. Show this warning; withdrawing is safe.
-- Continuing: **grappled, escape DC 13**. Ally's action releases a latch. No damage; no renewed grab while moving away.
-- **Chair:** AC 13, HP 10; immune poison/psychic.
-- Smashing the table stops it but tears the cloth; **1 hour of sewing** repairs it.
-
-### Treasure — Cloth of the Offered Seat
-
-- No attunement or curse; **once per dawn**.
-- Action to unfold: create a stationary, horizontal **5-foot-square platform**, visible within **30 feet**, lasting **10 minutes**, supporting **500 pounds**.
-- Cannot intersect creatures or objects, move, or crush. Cloth remains in the user's hands; action to fold ends the platform.
-- Border fades **one round before expiry**; unsupported creatures fall normally when it ends.
-
-## B — Taste and clear
-
-> “First taste. Then understand what was done to it.”
-
-- Willing sampling conveys sensations; swallowing is unnecessary. No stolen memories or trapped souls.
-- First sample is exhilarating. Sampling again before clearing the cup: **DC 13 Con**; failure gives disadvantage on the next taste/smell Perception check within **1 minute**, then ends.
-- Washing the cup with water or attending to its possibility as an empty cup clears the effect immediately.
-- Cut-and-rejoined copper and cracked stone reveal materials damaged and reshaped into luxuries.
-- Destroying the dishes makes their contents ordinary and safe. Sensations fade when carried out. No chair trap in B.
-
-### Treasure — Cup of the Distant Taste
-
-- Works outside after being washed once. No attunement or curse.
-- **3 charges; regain 1d3 at dawn.**
-- Action and one charge: sample a visible substance within **30 feet**. Learn its actual present taste and whether it is poisonous to the user, without suffering its effects.
-- Does not identify spells, curses, safe doses, all ingredients, concealed substances, or future transformations.
+**Payoff.** The smith saw the fist, the party saw the bones, and now they can see what she was trying to do. The eruption and its lingering transformations connect to what they've seen in the Plaguelands. The memory settles neither the initial trigger nor the diner's identity. No essential exit or item depends on taking part.
