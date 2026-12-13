@@ -6,21 +6,44 @@ tags: [meta, status/check/ai]
 
 [[VBL G01 - The Generous Table#Upper gallery|Upper gallery]]
 
-**From the gallery.** The private door opens into a quiet upper room. A narrow stair drops 20 ft to the west doorway of the lower room. Show the scene below only when they reach that doorway.
+**The drapes are awake and pinned.** Let the party explore both rooms freely. The race starts when the bodies fall.
 
-> Two streams of purple velvet pour down from the rails and run across the floor. They cross beneath a gold-bound case in the middle of the room. The case jerks toward a pool against the east wall. One handle has already dissolved into a trail of gold flakes.
+## Upper reception room
+
+> An open wardrobe displays rows of formal robes. On a desk beneath a gilded mirror, discarded drafts of a letter lie among drawings of crystalline structures. A leather traveling case holds a row of mineral samples, each with a tiny handwritten label.
+
+The [[Iron Fang]] ambassador brought a veteran bodyguard and a powerful arcanist, personal adviser to the [[Empress of Chaos]]. The [[04 Encounter Packet - Vraedhul's Broken Lair#2 • Ordinary suite|dead hobgoblin in room 2]] was their attendant. The drafts give the gist of the petition below. Leave Vraedhul’s answer open.
+
+## Lower chamber
+
+A private stair descends 20 ft to the west door. Read from the landing.
+
+> Three hobgoblins stand around a gold-bound case. It takes a moment to see they’re dead.
 >
-> A folded petition lies at your feet. The stair behind you is the only way out.
+> The ambassador leans back on his heels, gold robes hanging straight down. An armored guard hangs almost horizontal, one hand on his shoulder. Between them a woman in black and silver balances on the toes of one foot, her fingers locked with theirs. Her other foot rests on the lid.
+>
+> Two lengths of purple velvet cross beneath the case. One pulls tight toward a pool along the east wall. A flake of gold comes loose. The velvet goes slack.
 
 ![[vbl-r06-grid.png|585]]
 
-**Objective.** Get the [[Iron Fang]] tribute out before it dissolves. The drapes are one awakened creature. They defend the suite, separating intruders and swallowing loose valuables. The petition asks Vraedhul to teach the hobgoblin delegation her magic. Leave the subject open.
+**Petition.** The signed petition lies just inside the west door. It and the case bear the shattered crown and three curling blades from room 2.
 
-**Ground.** Lower room, 40 ft square. The west door opens onto a clear 5 ft landing at the foot of the stair. The 15 lb case lies in the middle, 20 ft from the door. The case’s gold inlay and the petition by the west door both show the shattered crown and three curling blades from [[04 Encounter Packet - Vraedhul's Broken Lair#2 • Ordinary suite|the hobgoblin’s tunic in room 2]]. The pool runs the length of the east wall. Two 40 ft curtains cross at the case, one north–south and one east–west. Both share a turn and HP. In velvet they hang floor to ceiling. In liquid they skim the floor. Either line can be targeted. A single area effect damages the creature once.
+> To Her Magnificence Vraedhul, the Burning Shadow, Mistress of the Hidden Forms of Things.
+>
+> My sovereign, the Empress of Chaos, offers this tribute in recognition of your incomparable mastery of the arcane arts. She begs that you instruct her servant in the mysteries of those metals which may change their substance and form without surrendering the enchantments laid upon them.
+
+**Show the balance.** The arcanist tried to shield the delegation during the eruption. For six months their weight on the lid has pinned both drapes. Each tug lifts her heel a fraction and all three sway together. One handle has dissolved down to a trail of gold flakes. Give these clues freely before anyone moves the case.
+
+- **Keep them upright.** Brace the bodies or slide a support under her foot as the case comes out. A sound plan works. If the weight stays on the cloth, the party can leave with the tribute without a fight.
+- **Break the balance.** Disturb a body or shift the case without support and all three fall. If someone has already secured the case, it stays secured.
+
+> Something snaps. The bodies fold inward in a clatter of bone and iron. An armored hand sinks into the velvet as though into deep water. Both curtains surge toward the pool.
 
 ## Run the race
 
-Show the ruined handle and the trail of gilding before starting. Allow scouting from the doorway. Entering the lower room or interfering starts initiative. The drapes stay downstairs. Start **liquid**. From its second turn on, it switches form before moving. The water gathers into pleats before rising. Wet beads appear along the hem before it falls.
+**On collapse, roll initiative.** Start **liquid**. The drapes stay downstairs. From their second turn on, switch form before moving. Water gathers into pleats before rising. Beads appear along the hem before it falls.
+
+**Ground.** 40 ft square. The 15 lb case starts in the middle, 20 ft from the west door. The pool runs the length of the east wall. Two 40 ft curtains cross at the case, one north–south and one east–west. They share a turn and HP. In velvet they hang floor to ceiling. In liquid they skim the floor. Either line can be targeted. An area effect damages the creature once.
 
 **At each round end** pull the loose case 10 ft east, in either form. If undisturbed, count three beats.
 
@@ -30,7 +53,7 @@ Show the ruined handle and the trail of gilding before starting. Allow scouting 
 
 **Save it.** Adjacent action to pull it free. Carry normally. Held or anchored, it stays put and the count pauses, even at the wall. If dropped, track from its new spot. It dissolves only after a full round loose at the wall. Magic or a sound plan that gets it out works. Killing the drapes saves what's left. If the party retreats mid-fight, the drapes finish taking any loose case and stay inside.
 
-**Track the drapes.** Lay two strings along the middle grid lines. Slide them in 5 ft steps. The cloth stops short of the west landing.
+**Track the drapes.** Lay two strings along the middle grid lines. Slide them in 5 ft steps. The cloth stops short of the clear 5 ft landing at the west door.
 
 ## Awakened drapes
 
@@ -53,7 +76,7 @@ Show the ruined handle and the trail of gilding before starting. Allow scouting 
 
 *Weapon (warhammer), rare • requires attunement*
 
-Generations of Iron Fang commanders carried this hammer. The delegation brought it to Vraedhul in exchange for instruction in magic.
+Generations of Iron Fang commanders carried this hammer. The delegation offered it to Vraedhul for her knowledge of enchanted metals.
 
 **Strength of the Legion.** On a hit, the hammer deals an extra **1d6 Force damage**. Faint silhouettes of armored soldiers strike in unison with you.
 
