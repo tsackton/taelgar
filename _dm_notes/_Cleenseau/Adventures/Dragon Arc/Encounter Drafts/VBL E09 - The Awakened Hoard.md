@@ -10,7 +10,7 @@ tags: [meta, status/check/ai]
 >
 > The same break runs through the library on your left, just beyond two broad plinths. Shelves jut out over the gulf. A book hangs open at the edge, its pages fused into a single slab.
 >
-> On the right, a black worktable curves around a space big enough for her head. Beyond it sit three open cases lined with crimson velvet.
+> On the right, a black worktable curves around a space big enough for her head. Beyond it sit two open cases lined with crimson velvet.
 
 **Ask where they go first.** Let them see that the gold is fused right down into the mountain. Choose the ending before they carry off their first find.
 
@@ -85,10 +85,10 @@ Tell the players the gaps make it easier to hit and the coins are about to rush 
 | Map | Ready to take | Buried or fused |
 | --- | --- | --- |
 | **1 • Bed** | Loose coins and gems **300 gp** | Crown beneath solid gold **2,500 gp**. Emerald seam **1,500 gp**. |
-| **2 • Collection** | Miniature gold palace with hundreds of tiny inhabitants **1,200 gp**. Pair of ruby-eyed jade dragons **600 gp total**. [[05 Treasure Review - Vraedhul's Broken Lair#Shadowthief\|Shadowthief]], Wind Fan, Brooch of Shielding. | Silver tree bearing sapphires inside clear stone **2,000 gp**. |
+| **2 • Collection** | Miniature gold palace with hundreds of tiny inhabitants **1,200 gp**. Pair of ruby-eyed jade dragons **600 gp total**. Wind Fan, Brooch of Shielding. | Silver tree bearing sapphires inside clear stone **2,000 gp**. |
 | **3 • Worktable** | Platinum jeweler’s tools **400 gp**. [[05 Treasure Review - Vraedhul's Broken Lair#Vraedhul’s Lens\|Vraedhul’s Lens]], [[05 Treasure Review - Vraedhul's Broken Lair#Consumables\|A Drop of Dragonfire]]. | — |
 | **4 • Library** | On the surviving shelves, Deck of Illusions, [[05 Treasure Review - Vraedhul's Broken Lair#Consumables\|Potion of Superior Healing and Potion of Speed]]. | Gold-leaf manuscript **1,500 gp** trapped between layers of petrified parchment. |
-| **5 • Gifts** | Three pristine cases. Gold bracelets trailing [[05 Treasure Review - Vraedhul's Broken Lair#The Broken Chains\|broken chains]], a [[05 Treasure Review - Vraedhul's Broken Lair#Mastery of Death\|gold necklace with empty settings]] and a [[05 Treasure Review - Vraedhul's Broken Lair#The Philosopher’s Stone\|crimson crystal]]. All cursed. Vraedhul wanted them taken. | — |
+| **5 • Gifts** | Two pristine cases. Gold bracelets trailing [[05 Treasure Review - Vraedhul's Broken Lair#The Broken Chains\|broken chains]] and a [[05 Treasure Review - Vraedhul's Broken Lair#The Philosopher’s Stone\|crimson crystal]]. Both cursed. Vraedhul wanted them taken. | — |
 | **6 • Breach** | Eversmoking Bottle caught in a crack just short of the edge. | Whole galleries glitter in the broken cliff across the gulf. |
 
 **Before they leave.** Ask what they take and what they leave behind. Remind them of the [[04 Encounter Packet - Vraedhul's Broken Lair#One audience|single audience]] before they cross out of the lair. The route back to the gong is up the south stairs.

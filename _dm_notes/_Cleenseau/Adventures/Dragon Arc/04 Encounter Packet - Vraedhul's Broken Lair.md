@@ -29,9 +29,9 @@ Five deserted suites and a dining balcony flank a broken crystal bridge. Deep re
 | 2. [[#2 • Ordinary suite\|Ordinary suite]] | Immaculate sitting room, warm ruby light | Find the Iron Fang guest, learn the hearth controls |
 | 3. [[#3 • Disrupted suite\|Disrupted suite]] | Burnt carpet, gold suspended beyond the arch | Retrieve the Borrowed Hour between flares |
 | 4. [[VBL G01 - The Generous Table\|Dining balcony]] | A spotless feast in a dark, ash-covered hall | One bite shelters everyone for a Short Rest. The cup replays a memory. |
-| 5. [[VBL G03 - The Patient's Suite\|Patient's suite]] | A sharp crack beside an empty bed | Crystal of Borrowed Respite |
+| 5. [[VBL G03 - The Patient's Suite\|Patient's suite]] | Scratched doorframe, a body beside the bed | False escape, Shadowthief and Mastery of Death |
 | 6. [[VBL G04 - The Ambassador's Suite\|Ambassador's suite]] | A curtain drawing a gift into its folds | Recover the Iron Fang tribute |
-| 7. [[VBL G02 - The Perfect Reflection\|Favorite's suite]] | A portrait in the colors of the Sunset Gate | See how Vraedhul kept her promise to the changeling |
+| 7. [[VBL G02 - The Perfect Reflection\|Favorite's suite]] | A portrait in the colors of the Sunset Gate | Discover what the spy traded for a cure |
 
 **At the table.** Fifth edition, four level 9–10 PCs. Let them bypass any room. Start the [[#Ash tide|ash tide]] pool in room 1. The gatekeeper alone responds to focused attention.
 

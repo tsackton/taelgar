@@ -27,24 +27,24 @@ Level 9, planning for 10. Good mobility, scouting, magical detection and group r
 | --- | --- |
 | 2 • Ordinary | Two 25 gp silver combs. Hearth rubies worth 250 gp. |
 | 3 • Disrupted | [[#Consumables\|The Borrowed Hour]] in a 50 gp silver case. Suspended coins worth 100 gp. Hearth rubies worth 250 gp once safe. |
-| [[VBL G03 - The Patient's Suite\|5 • Patient]] | Crystal of Borrowed Respite. Stabilize it first. Attunement, three charges for advantage on Con saves. At dawn, only an empty crystal risks shattering on a recharge roll of 1. Disadvantage on all saves for 24 hours. |
+| [[VBL G03 - The Patient's Suite\|5 • Patient]] | [[#Shadowthief\|Shadowthief]] and [[#Mastery of Death\|Mastery of Death]] on the supplicant’s remains. Enchanted studded leather ruined. |
 | [[VBL G04 - The Ambassador's Suite\|6 • Ambassador]] | [[VBL G04 - The Ambassador's Suite#The Unbroken Line\|The Unbroken Line]] for Robin. Rare warhammer, attunement, +1d6 Force on a hit. Stand Together helps nearby allies and the wielder resist being knocked prone, forcibly moved or grappled. Lost if the drapes dissolve the case. |
 
 **200 gp portable + 500 gp salvage** at one hour per hearth. The optional [[VBL E04 - The Arborean Gatekeeper|front gate]] payment costs about 3,000 gp or a useful permanent uncommon or better item. No treasure in rooms 1, 4, [[VBL G02 - The Perfect Reflection|7 • Favorite]] or [[VBL E08 - The Death View|8 • Audience chamber]].
 
 ## Hoard plan
 
-**Agreed.** Robin’s hammer in room 6, Shadowthief for Celyn in the final treasury, Vraedhul’s Lens for Izgil, four consumables, four uncommon wondrous items, and three powerful cursed items. Limbo ruined much of the hoard. Its former scale should still be obvious amid the wreckage.
+**Agreed.** Robin’s hammer in room 6, Shadowthief for Celyn in room 5, Vraedhul’s Lens for Izgil, four consumables, four uncommon wondrous items, and three powerful cursed items. Limbo ruined much of the hoard. Its former scale should still be obvious amid the wreckage.
 
-**Run [[VBL E09 - The Awakened Hoard|9 • Vraedhul’s treasury]].** The [[VBL E09 - The Awakened Hoard#What survives|treasure key]] covers all three endings. **2,500 gp** portable plus **7,500 gp** possible salvage, in addition to the guest wing and the magic items. The three cursed gifts are separate from the patient’s crystal.
+**Run [[VBL E09 - The Awakened Hoard|9 • Vraedhul’s treasury]].** The [[VBL E09 - The Awakened Hoard#What survives|treasure key]] covers all three endings. **2,500 gp** portable plus **7,500 gp** possible salvage, in addition to the guest wing and the magic items. Of the three recoverable curses, one is in the Patient’s Suite and two are in the treasury.
 
 | Map | Magic items |
 | --- | --- |
 | 1 • Bed of gold | The optional guardian rises here. Its gold fuses back into the bed. |
-| 2 • Collection | [[#Shadowthief\|Shadowthief]], Wind Fan, Brooch of Shielding (requires attunement) |
+| 2 • Collection | Wind Fan, Brooch of Shielding (requires attunement) |
 | 3 • Worktable | [[#Vraedhul’s Lens\|Vraedhul’s Lens]], [[#Consumables\|A Drop of Dragonfire]] |
 | 4 • Library | Deck of Illusions, [[#Consumables\|Potion of Superior Healing and Potion of Speed]] |
-| 5 • Gifts | [[#The Broken Chains\|The Broken Chains]], [[#Mastery of Death\|Mastery of Death]], [[#The Philosopher’s Stone\|The Philosopher’s Stone]] |
+| 5 • Gifts | [[#The Broken Chains\|The Broken Chains]], [[#The Philosopher’s Stone\|The Philosopher’s Stone]] |
 | 6 • Breach | Eversmoking Bottle |
 
 **Open.** How can the curses be lifted now that Vraedhul is dead?
@@ -66,7 +66,7 @@ Level 9, planning for 10. Good mobility, scouting, magical detection and group r
 
 ## Shadowthief
 
-*Rapier, rare • requires attunement • final treasury, among Vraedhul’s collection*
+*Rapier, rare • requires attunement • room 5, beside the patient*
 
 A slender rapier of dark, polished steel. The blade casts no shadow. The wielder’s shadow occasionally moves on its own. You gain **+1 to attack and damage rolls** with this weapon.
 
@@ -129,9 +129,9 @@ If you fall short, the need to acquire wealth consumes you. Until you make up th
 
 ## Mastery of Death
 
-*Gold necklace • final treasury, among the gifts*
+*Gold necklace • room 5, on the patient*
 
-An exquisite necklace, strangely unfinished. Every setting is empty.
+Blood-red rubies fill several settings. The rest are empty. Track losses separately for each wearer.
 
 **Gift.** Whenever you would drop to 0 HP, you drop to **1 HP** instead. This happens automatically, even if you were already at 1 HP.
 
