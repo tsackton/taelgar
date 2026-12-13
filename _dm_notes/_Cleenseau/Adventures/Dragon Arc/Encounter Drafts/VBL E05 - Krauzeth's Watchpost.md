@@ -4,17 +4,21 @@ tags: [meta, status/check/ai]
 
 # Back • Krauzeth's Watchpost
 
-> A hound with a glass-clear skull strains against a chain across the ledge. One kobold rests a hand on its release pin. Farther back, another crouches beside a hooded lens.
+> Thirty feet beyond the lip of the ledge a hound strains against a chain. You can see its teeth right through its glass skull. A kobold has one hand on the release pin. Another crouches behind a low wall twice as far back, beside a hooded lens. Beyond it the ledge ends at a tunnel.
+>
+> A narrow cleft skirts the ledge on your left. The second kobold is looking straight down the cleft. Two small mirrors glint between the lens and the tunnel.
 >
 > “Stay there. Tell us who sent you.”
 
-**Before they step out.** The ridge gives cover 60 ft from the beast. If the smith came along, this is where he turns back. Show the chain, the exposed lens and two aligned reflectors. A single flash warns the barricade through two bends where shouting won't carry.
+![[vbl-e05-grid.png|640]]
 
-**Ledge** 80 × 40 ft. From the near edge, handler and hound at 30 ft, signaler behind waist-high cover at 60 ft, passage at 80 ft. A cleft skirts the hound in sight of the guards.
+**Before they step out.** The ridge gives cover 30 ft short of the ledge, **60 ft from the hound**. The smith turns back there. Show the exposed lens and two reflectors. One flash carries through two bends where shouting won’t.
+
+**80 × 40 ft ledge.** Approach from the south. From the lip, pin and hound at 30 ft, signaler and lens at 60 ft, tunnel at 80 ft. The low wall gives the signaler half cover. The west cleft skirts the chain but stays in sight. A clear line from the lens to both reflectors carries the flash.
 
 - **Talk.** They fear losing their refuge. They don't automatically know who killed Krauzeth. An explanation of where the party is headed, an offer, a contact or a bluff might work. If uncertain **DC 15 Persuasion, Deception or Intimidation**. Success buys passage without a signal. Failure brings a demand to withdraw.
 - **Pass unseen.** Group **DC 14 Stealth**, at least half succeed. Good concealment or effective magic can bypass the roll. No special sight.
-- **If they press on after refusal, attack or are detected sneaking**, roll initiative. The handler releases the hound if threatened. The signaler heads straight for the lens.
+- **If they press on after refusal, attack or are detected sneaking**, roll initiative. The handler uses the pin if threatened. The signaler goes for the shutter.
 
 ## Stop the flash
 
@@ -22,12 +26,25 @@ tags: [meta, status/check/ai]
 2. **Respond.** Everyone gets a turn. An adjacent action covers the lens or removes the shard. The lens has **AC 13, 12 HP**, immune poison/psychic. A physical obstruction, fog or magical darkness across the line works while in place.
 3. **Transmit.** A later action opens the shutter if the path is clear. No change of operator shortens the window. Covering it forces fresh preparation. Breaking the lens or removing the shard ends the threat.
 
-| Creature | AC / HP | Action |
-| --- | --- | --- |
-| Handler and signaler, Small humanoids | 13 / 10 each | One spear or sling +4, 5 ft or 30/120 ft, 5 (1d6 + 2) piercing or bludgeoning |
-| Glass-skull hound, Medium beast | 13 / 32 | Bite +5, 5 ft, 7 (1d8 + 3) piercing |
+## Watchpost defenders
 
-All act at +2 initiative. **Kobolds** speed 30 ft, Str/Dex/Con/Int/Wis/Cha +0/+2/+1/+0/+1/+0. **Hound** speed 40 ft, +3/+2/+3/−3/+2/−2. Chain reaches 15 ft either way (AC 16, 15 HP, action at pin to release). Food and **DC 14 Animal Handling** occupy it for a round. At 10 HP or if the handler yields, it flees or cowers.
+Use the modifiers below for checks and saves.
+
+### Two kobolds • one handler, one signaler
+*Small humanoids • AC 13 • HP 10 each • initiative +2 • speed 30 ft*
+
+STR +0, DEX +2, CON +1, INT +0, WIS +1, CHA +0.
+
+- **Handler** releases the hound as an action at the pin. **Signaler** prepares, then transmits. Either can take over.
+- **Spear or sling.** One attack, +4 to hit, reach 5 ft or range 30/120 ft. Hit for **5 (1d6 + 2)** piercing or bludgeoning respectively.
+
+### Glass-skull hound
+*Medium beast • AC 13 • HP 32 • initiative +2 • speed 40 ft*
+
+STR +3, DEX +2, CON +3, INT −3, WIS +2, CHA −2.
+
+- **Bite.** +5 to hit, reach 5 ft. Hit for **7 (1d8 + 3) piercing**.
+- **Chain.** AC 16, HP 15. Stay within 15 ft of the pin until released. Food and **DC 14 Animal Handling** occupy it for one round. At 10 HP or fewer, or if the handler yields, it flees or cowers.
 
 ## Follow through
 

@@ -11,12 +11,14 @@ He's looking for his bundle. As soon as he learns which way they came, he wants 
 
 | If asked | What he gives them |
 | --- | --- |
-| Why now? | “We kept moving the beds. Every time another room went wrong, we moved the beds. Yesterday my blanket was sinking into the floor.” They still have food and shelter. They moved the beds deeper. He took his bundle and slipped out. |
+| Why now? | “We kept moving the beds. First the ceiling cracked. Then the lamps went out. Yesterday I had to dig my blanket out from under the stones.” They still have food and shelter. They moved the beds deeper. He took his bundle and slipped out. |
 | Couldn't they come too? | “They want to go where Vraedhul is.” Even if she's dead. Even if Limbo took her. He loves them and believes they're beyond persuasion. He is ashamed that he can't follow. Let the silence stretch before “I just don't want to die.” |
 | The attack | “I thought it was what I deserved. But then you came.” Their rescue means he may try again. |
 | His work | “Silver. Her designs. I only made them.” Then, with enormous pride, “She came to see my work. Twice.” He knew the magic often trapped the unworthy or unwary. He believes anyone she cursed deserved it. |
 | Was she cruel? Is she dead? | “You never saw the things she could make.” He won't hear a word against her. He has never seen the remains. He can't confirm her fate. |
 | Can we take her treasure? | “You shouldn't do that.” If pressed, “Well. I warned you.” He expects her creations to punish them. He'll gladly explain the **approach** and evade questions about the interior. |
+
+**If endangered • silversmith.** Small humanoid, AC 13, HP 10, initiative +2, speed 30 ft. STR +0, DEX +2, CON +1, INT +0, WIS +1, CHA +0 for checks and saves. He Disengages or Dashes for cover.
 
 ## What he remembers
 

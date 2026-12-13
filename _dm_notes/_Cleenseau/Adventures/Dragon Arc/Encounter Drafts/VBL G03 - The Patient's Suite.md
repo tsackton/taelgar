@@ -12,7 +12,7 @@ tags: [meta, status/check/ai]
 
 **Inspect.** A silver engraving shows pain leaving a body in a single thread, then ten threads returning from a broken stone. A new crack crawls over an old one. The first has disappeared. Pressing the crystal to a sore spot makes the pain ease and the darkness swell. Release it and the sensation returns normally. The cradle opens easily. Touch, transport, a fall or an ordinary blow won't break the crystal.
 
-**Turn it into a prize.** Have someone hold the crystal and concentrate on the instant of relief, or reproduce that instant and keep the dark knot still while another lifts it free. A hairline stops advancing. Let any clear effort to hold the absorption steady succeed. They can take the cradle and try later. Until stabilized it's a curiosity. Once still, only the item rules below apply.
+**Free the crystal.** Press it to a sore spot. As the pain lifts, the crack stops and two silver catches on the cradle line up. Pinch them together and lift out the stone while the pain is gone. No check. Any way of keeping the catches aligned works. Pulled out too soon, the crystal starts cracking again. Reseat it to retry or take the cradle along. Once stable, use the rules below.
 
 ## Crystal of Borrowed Respite
 

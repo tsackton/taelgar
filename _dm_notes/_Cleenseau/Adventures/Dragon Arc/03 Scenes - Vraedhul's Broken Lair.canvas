@@ -28,7 +28,7 @@
       "width": 520,
       "height": 255,
       "color": "3",
-      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair|Encounter packet]]\n\nRead upward from the rescue. Click any heading to run that scene. Plain lines are two-way passages."
+      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair|Encounter packet]]\n\nRead upward. Both routes cross the guest ward. Anyone who leaves needs a fresh invitation."
     },
     {
       "id": "formal",
@@ -68,7 +68,7 @@
       "width": 570,
       "height": 245,
       "color": "5",
-      "text": "## [[VBL E08 - The Death View|8 • Audience chamber]]\n\nBeyond the empty dais, Vraedhul’s remains span the workshops. Pause. A passage behind the dais leads into her private lair."
+      "text": "## [[VBL E08 - The Death View|8 • Audience chamber]]\n\nBeyond the empty dais, Vraedhul’s remains span the workshops. Gong records departures. Passage to private lair."
     },
     {
       "id": "hall",
@@ -78,7 +78,7 @@
       "width": 440,
       "height": 660,
       "color": "5",
-      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 • Antechamber]]\n\nSix independent passages. Each opens directly onto the hall.\n\nNear pair • silver basin and scorched velvet.\n\nMiddle • the feast and the delegation.\n\nFar pair • a crystal cracking and a sunset in oil.\n\nStraight ahead • audience chamber."
+      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 • Antechamber]]\n\nBefore entry, read the warning. Pull either cord to leave. No second audience.\n\nNear pair • silver basin and scorched velvet.\n\nMiddle • the feast and the delegation.\n\nFar pair • a crystal cracking and a sunset in oil.\n\nStraight ahead • audience chamber."
     },
     {
       "id": "r2",
@@ -88,7 +88,7 @@
       "width": 540,
       "height": 245,
       "color": "#6b7280",
-      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#2 • Ordinary suite|2 • Ordinary]]\n\nFeel the dry velvet. Steady a fold. Silver combs."
+      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#2 • Ordinary suite|2 • Ordinary]]\n\nSilver tap, hearth damper, running velvet. Silver combs."
     },
     {
       "id": "r3",
@@ -118,7 +118,7 @@
       "width": 540,
       "height": 245,
       "color": "#6b7280",
-      "text": "## [[VBL G03 - The Patient's Suite|5 • Patient]]\n\nThe patient is gone. Hold the moment of relief. Crystal of Borrowed Respite."
+      "text": "## [[VBL G03 - The Patient's Suite|5 • Patient]]\n\nThe patient is gone. Pinch the cradle catches as the pain lifts. Crystal of Borrowed Respite."
     },
     {
       "id": "r6",

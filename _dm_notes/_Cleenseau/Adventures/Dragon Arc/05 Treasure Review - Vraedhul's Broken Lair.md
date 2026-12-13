@@ -45,7 +45,7 @@ Level 9, planning for 10. Good mobility, scouting, magical detection and group r
 | Treasury • Bed of gold | Alchemy Jug, Eversmoking Bottle, loose coin, gems and art | Recoverable gp. Much of the bed is fused together. |
 | Treasury • Library | Consumables 3–4 among ruined works | What survived and what it does. |
 | Treasury • Gifts | [[#The Broken Chains\|The Broken Chains]], [[#The Philosopher’s Stone\|The Philosopher’s Stone]], [[#Mastery of Death\|Mastery of Death]], consumable 5 and possibly 6 | Decide how the curses can be lifted. |
-| Treasury • Breach | Treasure still changing shape | Is anything salvageable? Main danger or guardian still open. |
+| Treasury • Breach | Treasure fused into the wreckage | Is anything salvageable? Main danger or guardian still open. |
 
 ## Shadowthief
 

@@ -13,19 +13,27 @@ tags: [meta, status/check/ai]
 
 A quiet approach gives time to look or talk before detection. If warned defenders had time to finish, start locked. Otherwise start initiative **before** advancing. Times assume two uninterrupted pullers. Announce progress each round.
 
-**When the crew reacts**
+## At the entrance
 
-> Two broad-backed figures take up the slack on heavy chains. Between them a kobold reaches for three levers. Two guards block your way. A third looks back at the tracks cut into the stone.
->
-> “Back through! Before the plate!”
+**Already locked?** Use only the locked description below. Otherwise read the arrival and add the relevant line.
 
-**If warned**, show the barred grille already across the opening, a small door open in its left side and the edge of a solid plate poised to slide over it. **If quiet**, all the steel is still parked in the side walls.
+> Two kobolds stand halfway across a square chamber. A third is stationed at the opening in the far wall. Steel tracks run across it from deep bays on either side. Through the opening you can see a kobold at a bank of levers. Heavy chains run off to either side. Beyond the levers the tunnel continues into darkness.
+
+**Quiet.** “You can see straight through. A barred grille rests in the left bay, a solid steel plate in the right.”
+
+**Flash.** “The grille is already across. A little door in the bottom left stands open. The edge of the solid plate gleams in the right bay.”
+
+**Locked.** “Tracks lead out of two side bays across the far end of a square chamber. A single slab of steel fills the opening between them. A heavy frame grips it on all four sides.”
+
+**As they get a view to either side.** “A spellcaster and a kobold with a rack of green and red flasks flank the levers. Farther out, two broad-backed figures grip the chains.”
+
+**When they react.** “The chains snap taut. The kobold at the levers calls out, ‘Back through! Before the plate!’”
 
 ## Ground
 
-![[vbl-e06-kobold-barricade.png|560]]
+![[vbl-e06-grid.png|600]]
 
-*Add the third guard at the wicket. Behind the grille, put the spellcaster to the director's left and the bombardier to the right.*
+Use the grid for all eight starting positions. [[vbl-e06-kobold-barricade.png|Original machinery diagram]] for the closing sequence only.
 
 - **Outer room** 40 ft square. Two guards halfway across. The third covers the 10 ft wide, 12 ft high opening. Side bays hold machinery and exposed chains.
 - **Rear room** 20 ft deep. Lever platform 10 ft past the opening between two pulling stations. Tunnel onward behind it.
@@ -50,20 +58,31 @@ A quiet approach gives time to look or talk before detection. If warned defender
 
 ## Eight defenders
 
-Speed 30 ft. Pullers Medium, others Small kobolds. Use listed modifiers for saves.
+All are humanoids, speed **30 ft**. Pullers are Medium, the six kobolds Small. Use ability modifiers for checks and saves. Each takes one action, including operating the machinery.
 
-| Creature | AC | HP | Initiative | STR | DEX | CON | INT | WIS | CHA |
+| Creature | AC | HP each | Init | STR | DEX | CON | INT | WIS | CHA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Chain-puller ×2 | 15 | 75 each | +0 | +5 | +0 | +4 | +0 | +1 | +0 |
+| Chain-puller ×2 | 15 | 75 | +0 | +5 | +0 | +4 | +0 | +1 | +0 |
 | Director | 15 | 40 | +3 | +0 | +3 | +1 | +2 | +1 | +1 |
-| Guard ×3 | 16 | 32 each | +2 | +3 | +2 | +2 | +0 | +1 | +0 |
+| Guard ×3 | 16 | 32 | +2 | +3 | +2 | +2 | +0 | +1 | +0 |
 | Spellcaster | 14 | 36 | +2 | +0 | +2 | +1 | +3 | +1 | +0 |
 | Bombardier | 15 | 40 | +3 | +0 | +3 | +2 | +1 | +1 | +0 |
 
-- **Pullers.** Haul or make two +7 attacks, 5 ft, **12 (2d6 + 5) bludgeoning** each. Can swap either for grapple or shove. One peels off if the platform is threatened.
-- **Director.** Controls first. Usually stops to let a stranded guard escape. Crossbow +5, 80/320 ft, **6 (1d6 + 3) piercing**.
-- **Guards.** Two hooked spear attacks each, +6, 5 ft, **7 (1d8 + 3) piercing**. Once per turn pull 5 ft instead of damage on a hit. When the plate is halfway across, disengage and retreat through the wicket, third guard last.
-- **Spellcaster.** Open with *Web* once (DC 14, concentration), leave a retreat lane. *Ray of Frost* +6, 60 ft, **9 (2d8) cold** and −10 ft speed until next turn. *Shield* once.
-- **Bombardier.** One throw up to 60 ft per action. **DC 15 Dex, 10 (3d6), half on success**. Two smoking fire bombs (10 ft radius, ignite flammables including webs), two green acid bombs (5 ft radius, also damage exposed unattended objects including chains). Allies at risk. Otherwise sling +5, 30/120 ft, **5 (1d4 + 3) bludgeoning**.
+**Chain-puller.** Haul or strike **twice**, +7 to hit, reach 5 ft, **12 (2d6 + 5) bludgeoning** each. May replace either strike with a grapple or shove (DC 15 Str or Dex save). One peels off if the platform is threatened.
 
-**Stop when resolved.** Survivors yield or withdraw when sealing becomes impossible. A split party can reverse from inside (anyone can haul at an intact station) or pry from outside before locking. A stopped plate still blocks its covered area. Locked out? Suitable magic, hours dismantling, or [[VBL E04 - The Arborean Gatekeeper|the front]]. Retreat gives the crew time to finish. Once through, follow the underground network to [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 • Antechamber]].
+**Director.** Work the levers or fire a crossbow, +5 to hit, range 80/320 ft, **6 (1d6 + 3) piercing**. Usually stops the work to let a stranded guard escape.
+
+**Guard.** Two hooked spear attacks, +6 to hit, reach 5 ft, **7 (1d8 + 3) piercing** each. Once per turn pull a target 5 ft instead of damage on a hit. At half plate, Disengage and retreat through the wicket, third guard last.
+
+**Spellcaster.** Open with *Web*, leaving a retreat lane. Then use *Ray of Frost*.
+
+- *Web* once, range 60 ft, 20 ft cube, concentration up to 1 hour. Difficult terrain, lightly obscured. On entering during your turn or starting there, make a **DC 14 Dex save** or become restrained while in the webs. Action to escape, **DC 14 Strength check**. Each ignited 5 ft cube burns away in 1 round, dealing **5 (2d4) fire** to anyone starting a turn in the flames.
+- *Ray of Frost* +6 to hit, range 60 ft, **9 (2d8) cold** and −10 ft speed until the caster’s next turn.
+- *Shield* once, reaction when hit or targeted by *Magic Missile*. **+5 AC** including the triggering attack, and immune to *Magic Missile* until the start of the caster’s next turn.
+
+**Bombardier.** Throw one bomb up to 60 ft. All creatures in the area, allies included, **DC 15 Dex save, 10 (3d6) damage**, half on success. Or use sling, +5 to hit, range 30/120 ft, **5 (1d4 + 3) bludgeoning**.
+
+- **Fire ×2.** 10 ft radius, fire damage, ignites flammables including webs.
+- **Acid ×2.** 5 ft radius, acid damage. Exposed unattended objects including chains take full damage.
+
+**Stop when resolved.** Survivors yield or withdraw when sealing becomes impossible. A split party can reverse from inside (anyone can haul at an intact station) or pry from outside before locking. A stopped plate still blocks its covered area. Locked out? Suitable magic, hours dismantling, or [[VBL E04 - The Arborean Gatekeeper|the front]]. Retreat gives the crew time to finish. Once through, follow the tunnels to the [[04 Encounter Packet - Vraedhul's Broken Lair#One audience|guest threshold]]. Read the warning before crossing. Guests leaving via the tunnels reach the levers from behind.
