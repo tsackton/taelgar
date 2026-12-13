@@ -6,11 +6,11 @@ tags: [meta, status/check/ai]
 
 [[VBL E08 - The Death View|8 • Audience chamber]] · [[#The Awakened Hoard|Stat block]] · [[#What survives|Treasure key]] · [[05 Treasure Review - Vraedhul's Broken Lair#Hoard plan|Item rules]] · [[vbl-treasury.pdf|Print finale]]
 
-> From the head of a broad stair you look down on a bed of gold eighty feet across. You can see exactly how she slept. The hollow of her shoulder. The long groove where she curled her tail. At the edge, a wave of coins stands frozen in the act of spilling over.
+> From the top of the stairs you look down on half a dragon’s bed. The gold is eighty feet across. You can trace the groove where she curled her tail right up to the point where it ends in empty air.
 >
-> To your left, two broad plinths stand before shelves of books reaching almost to the roof. To your right, a black worktable curves around a space big enough for her head. Beyond it, three open cases lined with crimson velvet.
+> The same break runs through the library on your left, just beyond two broad plinths. Shelves jut out over the gulf. A book hangs open at the edge, its pages fused into a single slab.
 >
-> The far end of the cavern is gone. High in the broken face of the rock, whole galleries of treasure glitter in the ash.
+> On the right, a black worktable curves around a space big enough for her head. Beyond it sit three open cases lined with crimson velvet.
 
 **Ask where they go first.** Let them see that the gold is fused right down into the mountain. Choose the ending before they carry off their first find.
 
@@ -32,7 +32,7 @@ tags: [meta, status/check/ai]
 
 ![[vbl-e09-grid.png|720]]
 
-**Draw 32 × 24 squares.** South stairs descend 10 ft from room 8. The gold bed is solid footing. Start the dragon on the central 4 × 4 squares, shifting to the nearest clear part of the bed if occupied. Keep the PCs where they explored. The west plinths and east table give half cover. The solid banks of books block sight and movement. The broken north edge drops into the gulf. All six finds are on this side.
+**Draw 32 × 24 squares.** South stairs descend 10 ft from room 8. The breach cuts through the west shelves and takes the northern half of the gold bed. Its surviving semicircle is solid footing, 80 ft wide and 40 ft deep. Start the dragon on **H**, a 4 × 4 footprint two squares back from the drop. Shift to the nearest clear part of the bed if occupied. Keep the PCs where they explored. The west plinths and east table give half cover. The solid banks of books block sight and movement. The red line marks the drop. Dashed outlines show what fell. All six finds remain on solid ground.
 
 ## The Awakened Hoard
 
@@ -87,8 +87,8 @@ Tell the players the gaps make it easier to hit and the coins are about to rush 
 | **1 • Bed** | Loose coins and gems **300 gp** | Crown beneath solid gold **2,500 gp**. Emerald seam **1,500 gp**. |
 | **2 • Collection** | Miniature gold palace with hundreds of tiny inhabitants **1,200 gp**. Pair of ruby-eyed jade dragons **600 gp total**. [[05 Treasure Review - Vraedhul's Broken Lair#Shadowthief\|Shadowthief]], Wind Fan, Brooch of Shielding. | Silver tree bearing sapphires inside clear stone **2,000 gp**. |
 | **3 • Worktable** | Platinum jeweler’s tools **400 gp**. [[05 Treasure Review - Vraedhul's Broken Lair#Vraedhul’s Lens\|Vraedhul’s Lens]], [[05 Treasure Review - Vraedhul's Broken Lair#Consumables\|A Drop of Dragonfire and The Borrowed Hour]]. | — |
-| **4 • Library** | Deck of Illusions, [[05 Treasure Review - Vraedhul's Broken Lair#Consumables\|Potion of Superior Healing and Potion of Speed]]. | Gold-leaf manuscript **1,500 gp** trapped between layers of petrified parchment. |
+| **4 • Library** | On the surviving shelves, Deck of Illusions, [[05 Treasure Review - Vraedhul's Broken Lair#Consumables\|Potion of Superior Healing and Potion of Speed]]. | Gold-leaf manuscript **1,500 gp** trapped between layers of petrified parchment. |
 | **5 • Gifts** | Three pristine cases. Gold bracelets trailing [[05 Treasure Review - Vraedhul's Broken Lair#The Broken Chains\|broken chains]], a [[05 Treasure Review - Vraedhul's Broken Lair#Mastery of Death\|gold necklace with empty settings]] and a [[05 Treasure Review - Vraedhul's Broken Lair#The Philosopher’s Stone\|crimson crystal]]. All cursed. Vraedhul wanted them taken. | — |
-| **6 • Breach** | Eversmoking Bottle caught in a crack just short of the edge. | Whole upper galleries lost in the cliff. |
+| **6 • Breach** | Eversmoking Bottle caught in a crack just short of the edge. | Whole galleries glitter in the broken cliff across the gulf. |
 
 **Before they leave.** Ask what they take and what they leave behind. Remind them of the [[04 Encounter Packet - Vraedhul's Broken Lair#One audience|single audience]] before they cross out of the lair. The route back to the gong is up the south stairs.
