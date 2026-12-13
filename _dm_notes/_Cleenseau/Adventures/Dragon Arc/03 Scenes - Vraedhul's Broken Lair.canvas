@@ -61,6 +61,16 @@
       "text": "## [[VBL E06 - Save the Passage|Back • Steel barricade]]\n\nOpen → grille → half plate → shut → locked. A truce can stop the crew.\n\nSealed out? Return to the grand road."
     },
     {
+      "id": "hoard",
+      "type": "text",
+      "x": -305,
+      "y": -1830,
+      "width": 610,
+      "height": 285,
+      "color": "5",
+      "text": "## [[VBL E09 - The Awakened Hoard|9 • Vraedhul’s treasury]]\n\nReward, cliffhanger at the ruby eyes or fight the golden dragon. Same [[VBL E09 - The Awakened Hoard#What survives|treasure]] either way."
+    },
+    {
       "id": "view",
       "type": "text",
       "x": -285,
@@ -189,6 +199,14 @@
       "toNode": "view",
       "toSide": "bottom",
       "label": "Beyond the guest quarters"
+    },
+    {
+      "id": "view-hoard",
+      "fromNode": "view",
+      "fromSide": "top",
+      "toNode": "hoard",
+      "toSide": "bottom",
+      "label": "Behind the dais"
     },
     {
       "id": "hall-r2",

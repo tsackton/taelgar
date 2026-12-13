@@ -6,7 +6,7 @@ tags: [meta, status/check/ai]
 
 **Open with [[VBL E03 - The Hidden Kobold|the rescued silversmith]].** The river is behind them. He wants to know how to get across it alive. Let him explain why he left, then give the warning about the lens.
 
-[[03 Scenes - Vraedhul's Broken Lair.canvas|Route map]] · [[02 Backstory - Vraedhul's Broken Lair|DM background]] · [[vbl-battle-maps.pdf|Print five battle maps]]
+[[03 Scenes - Vraedhul's Broken Lair.canvas|Route map]] · [[02 Backstory - Vraedhul's Broken Lair|DM background]] · [[vbl-battle-maps.pdf|Print six battle maps]]
 
 ## Two ways in
 
@@ -17,7 +17,7 @@ tags: [meta, status/check/ai]
 
 If a route fails, the other remains. The ash cloud hides the broken peaks. Stones fall through it without warning. Neither the road nor the outskirts offer ready tribute.
 
-**Either entrance → [[#One audience|read the warning]] → [[#1 • Antechamber|1 • Antechamber]].** The hall leads straight through the guest quarters to [[VBL E08 - The Death View|8 • Audience chamber]].
+**Either entrance → [[#One audience|read the warning]] → [[#1 • Antechamber|1 • Antechamber]].** The hall leads straight through the guest quarters to [[VBL E08 - The Death View|8 • Audience chamber]], then [[VBL E09 - The Awakened Hoard|9 • Treasury]].
 
 ## The guest quarters
 
@@ -104,4 +104,4 @@ The center line is all room 1. Side doors connect **2–4–5** and **3–6–7*
 
 ---
 
-**Far end of the hall → [[VBL E08 - The Death View|8 • Audience chamber]].** Show Vraedhul’s remains across the gap. The passage behind the dais leads into her private lair.
+**Far end of the hall → [[VBL E08 - The Death View|8 • Audience chamber]].** Show Vraedhul’s remains across the gap. Behind the dais → [[VBL E09 - The Awakened Hoard|9 • Treasury]]. Take the treasure, end on the ruby eyes or run the fight.

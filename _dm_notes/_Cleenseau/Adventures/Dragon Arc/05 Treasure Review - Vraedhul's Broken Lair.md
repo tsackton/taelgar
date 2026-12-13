@@ -34,18 +34,32 @@ Level 9, planning for 10. Good mobility, scouting, magical detection and group r
 
 ## Hoard plan
 
-**Agreed.** Robin’s hammer in room 6, Shadowthief for Celyn in the final treasury, Vraedhul’s Lens for Izgil, a handful each of consumables and random uncommon items, and three powerful cursed items. Limbo ruined much of the hoard. Its former scale should still be obvious amid the wreckage.
+**Agreed.** Robin’s hammer in room 6, Shadowthief for Celyn in the final treasury, Vraedhul’s Lens for Izgil, four consumables, four uncommon wondrous items, and three powerful cursed items. Limbo ruined much of the hoard. Its former scale should still be obvious amid the wreckage.
 
-**Proposed placement.** Only the guest rooms above are keyed. The three major curses are in addition to the crystal.
+**Run [[VBL E09 - The Awakened Hoard|9 • Vraedhul’s treasury]].** The [[VBL E09 - The Awakened Hoard#What survives|treasure key]] covers all three endings. **2,500 gp** portable plus **7,500 gp** possible salvage, in addition to the guest wing and the magic items. The three cursed gifts are separate from the patient’s crystal.
 
-| Where | What goes there | Still to decide |
-| --- | --- | --- |
-| Treasury • Collection | [[#Shadowthief\|Shadowthief]], Wind Fan, Brooch of Shielding | What Izgil could transfer to Silverthorn. |
-| Treasury • Personal effects | [[#Vraedhul’s Lens\|Vraedhul’s Lens]], consumables 1–2 | Which consumables survived. |
-| Treasury • Bed of gold | Alchemy Jug, Eversmoking Bottle, loose coin, gems and art | Recoverable gp. Much of the bed is fused together. |
-| Treasury • Library | Consumables 3–4 among ruined works | What survived and what it does. |
-| Treasury • Gifts | [[#The Broken Chains\|The Broken Chains]], [[#The Philosopher’s Stone\|The Philosopher’s Stone]], [[#Mastery of Death\|Mastery of Death]], consumable 5 and possibly 6 | Decide how the curses can be lifted. |
-| Treasury • Breach | Treasure fused into the wreckage | Is anything salvageable? Main danger or guardian still open. |
+| Map | Magic items |
+| --- | --- |
+| 1 • Bed of gold | The optional guardian rises here. Its gold fuses back into the bed. |
+| 2 • Collection | [[#Shadowthief\|Shadowthief]], Wind Fan, Brooch of Shielding (requires attunement) |
+| 3 • Worktable | [[#Vraedhul’s Lens\|Vraedhul’s Lens]], [[#Consumables\|A Drop of Dragonfire and The Borrowed Hour]] |
+| 4 • Library | Deck of Illusions, [[#Consumables\|Potion of Superior Healing and Potion of Speed]] |
+| 5 • Gifts | [[#The Broken Chains\|The Broken Chains]], [[#Mastery of Death\|Mastery of Death]], [[#The Philosopher’s Stone\|The Philosopher’s Stone]] |
+| 6 • Breach | Eversmoking Bottle |
+
+**Open.** How can the curses be lifted now that Vraedhul is dead?
+
+## Consumables
+
+**Worktable • Vraedhul’s personal effects**
+
+- **A Drop of Dragonfire.** A single incandescent drop in a ruby vial. Drink it for **immunity to fire for 1 minute**, followed by **vulnerability to fire for 1 hour**.
+- **The Borrowed Hour.** Crush the little golden hourglass of red sand to gain the benefits of a **Short Rest immediately**. **2d4 hours later**, you fall into an enchanted sleep for **1 hour**. The DM rolls secretly when the glass breaks. Tell the player they have at least two hours.
+
+**Library • among the ruined books**
+
+- **Potion of Superior Healing.** Regain **8d4 + 8 HP**.
+- **Potion of Speed.** Gain *Haste* for **1 minute** without concentration or lethargy afterward.
 
 ## Shadowthief
 

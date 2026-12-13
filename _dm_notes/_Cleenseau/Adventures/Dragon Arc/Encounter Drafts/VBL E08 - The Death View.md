@@ -18,4 +18,4 @@ tags: [meta, status/check/ai]
 
 **Dismissal.** Every guest’s name stands out in gold on the gong. A striker hangs beside it. One stroke opens both doors to the hall’s approaches for **10 minutes**. Each name is struck through only as its owner leaves. Tell them before anyone goes. [[04 Encounter Packet - Vraedhul's Broken Lair#One audience|Only a fresh invitation lets them back in.]]
 
-**Onward.** Behind the dais, a passage in the side wall leads into Vraedhul’s private lair.
+**Onward.** Behind the dais, a passage in the side wall leads to the stairs above [[VBL E09 - The Awakened Hoard|9 • Vraedhul’s treasury]].
