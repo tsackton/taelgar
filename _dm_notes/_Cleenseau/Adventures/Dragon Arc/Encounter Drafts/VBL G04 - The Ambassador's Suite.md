@@ -19,7 +19,7 @@ Show the ruined handle and the trail of gilding before starting. Allow scouting 
 **At each round end** pull the loose case 10 ft east, in either form. If undisturbed, count three beats.
 
 - **1** • Gilding comes away in strips.
-- **2** • At the pool. The lid peels back. Warn them they have one round left.
+- **2** • At the pool. The lid peels back, revealing a warhammer. Warn them they have one round left.
 - **3** • Lost if still at the wall. The gift dissolves.
 
 **Save it.** Adjacent action to pull it free. Carry normally. Held or anchored, it stays put and the count pauses, even at the wall. If dropped, track from its new spot. It dissolves only after a full round loose at the wall. Magic or a sound plan that gets it out works. Killing the drapes saves what's left. If the party retreats mid-fight, the drapes finish taking any loose case and stay inside.
@@ -39,4 +39,16 @@ Slide each line sideways up to 15 ft inside the room. In velvet, leave a captive
 
 **Escape.** A captive or adjacent ally can spend an action to free them with **DC 14 Athletics or Acrobatics**. Dealing 10 slashing damage to that curtain in a turn also frees them. Liquid frees everyone but costs the chance to cut the cloth. At 0 HP both curtains fall as ordinary wet velvet.
 
-**End.** Once the case and party are clear, end the fight. The petition survives even if the gift is lost. If saved, record **Iron Fang tribute** (substantial magic item, specifics deferred).
+**End.** Once the case and party are clear, end the fight. The petition survives even if the gift is lost. If the party saves the case, they recover **the Unbroken Line**.
+
+## The Unbroken Line
+
+*Weapon (warhammer), rare • requires attunement*
+
+Generations of Iron Fang commanders carried this hammer. The delegation brought it to Vraedhul in exchange for instruction in magic.
+
+**Strength of the Legion.** On a hit, the hammer deals an extra **1d6 Force damage**. Faint silhouettes of armored soldiers strike in unison with you.
+
+**Stand Together.** While you wield the hammer and have a conscious ally within 5 feet of you, you and all allies within 5 feet of you have advantage on saving throws and ability checks to resist being knocked prone, forcibly moved or grappled.
+
+When that advantage turns a failure into a success, spectral soldiers appear shoulder to shoulder beside those holding the line. Iron-shod boots strike the ground in unison.

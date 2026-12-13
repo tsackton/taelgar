@@ -30,6 +30,6 @@ She sent curses into the world, then sometimes charged the victims gold and gems
 | Old banquet memory | Who was shaping the giant, and why Krauzeth could flee. |
 | Audience chamber | Death, eruption and continuing change. No check. |
 
-**DM running choices.** The bronze gate, spine view, floor plan, small finds, rules, images in the previous diner's memory and the stolen faces and the brooch are playable interpretations. The Iron Fang sought magical knowledge. Leave the subject of the request and the nature of their tribute open. The Sunward Reach changeling is a proposed guest. No named fey, office or fate assigned.
+**DM running choices.** The bronze gate, spine view, floor plan, small finds, rules, images in the previous diner's memory and the stolen faces are playable interpretations. The Iron Fang offered [[VBL G04 - The Ambassador's Suite#The Unbroken Line|the Unbroken Line]] for magical knowledge. Leave the precise request and the hammer’s earlier history open. The unnamed changeling from Sunward Reach likely perished in the eruption. The portrait preserves only their likenesses.
 
 **Background links** · [[Dragon Arc - Backstory|Original family notes]] · [[Dragon Arc - Details|Krauzeth in the north]] · [[Sunset Gate]] · [[Cleenseau - Session 34|Greymalkin and Snikket]] · [[Cleenseau - Session 35|The trophies]]

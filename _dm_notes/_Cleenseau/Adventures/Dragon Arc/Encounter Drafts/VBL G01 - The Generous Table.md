@@ -21,12 +21,12 @@ tags: [meta, status/check/ai]
 
 **Clue.** When anyone reaches for a cup, a ghostly hand at an empty place copies them a heartbeat late. It repeats the gesture even if nobody eats. A guest who attends to the *previous diner* can draw out the earlier memory instead of supplying their own. Mimicking the grip works. No check.
 
-> The cup jumps. The wine hangs behind in the shape of the cup. You feel yourself running, though your chair is still beneath you. Through someone else’s eyes you see the overlook, and a mountain of ash. For a moment the whole cloud has knuckles. Somewhere below the roar you hear a single voice struggling to hold one long note.
+> The cup jumps. The wine hangs behind in the shape of the cup. You feel yourself running, though your chair is still beneath you. Through someone else’s eyes you look out over the workshops at a mountain of ash. For a moment the whole cloud has knuckles. Somewhere below the roar you hear a single voice struggling to hold one long note.
 
-**Let them choose where to look.** They recognize the view from the entrance. Set down the cup to rewind. Each replay follows their attention.
+**Let them choose where to look.** If the smith described the fist, they recognize it as the fingers close. Set down the cup to rewind. Each replay follows their attention.
 
 - **The cloud.** As Vraedhul holds the note, a wrist, elbow and immense shoulder take shape behind the fist. Each break in her voice costs the figure its outline. When she tries again, Zaurmath's peak is caught in its grip.
 - **Vraedhul.** Her own outline keeps coming apart. She draws herself back together and squares up to the forming giant. Give the inference freely. She is trying to make the eruption into a single opponent she can fight.
 - **The other peaks.** Zaurmath tries to reach her. While the shape holds, Krauzeth gets clear. The cup falls. The memory ends before the witness can see her die.
 
-**Payoff.** The smith saw the fist, the party saw the bones, and now they can see what she was trying to do. The eruption and its lingering transformations connect to what they've seen in the Plaguelands. The memory settles neither the initial trigger nor the diner's identity. No essential exit or item depends on taking part.
+**Payoff.** Vraedhul was shaping the giant. Her resistance bought Krauzeth time to escape. Leave the cause of the eruption and the diner's identity open. Even if the party skips the meal, the view from the [[VBL E08 - The Death View|audience chamber]] confirms her death.

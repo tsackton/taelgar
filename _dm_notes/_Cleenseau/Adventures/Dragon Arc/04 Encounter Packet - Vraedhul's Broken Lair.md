@@ -31,7 +31,7 @@ Five deserted suites, one dining room, one shared hall. Deep reds and purples, h
 | 4. [[VBL G01 - The Generous Table\|Common dining room]] | A banquet you can put your hand through | Direct the reenactment, see a former diner's memory |
 | 5. [[VBL G03 - The Patient's Suite\|Patient's suite]] | A sharp crack beside an empty bed | Crystal of Borrowed Respite |
 | 6. [[VBL G04 - The Ambassador's Suite\|Ambassador's suite]] | A curtain drawing a gift into its folds | Recover the Iron Fang tribute |
-| 7. [[VBL G02 - The Perfect Reflection\|Favorite's suite]] | A portrait in the colors of the Sunset Gate | Discover the changeling's predicament, recover a face |
+| 7. [[VBL G02 - The Perfect Reflection\|Favorite's suite]] | A portrait in the colors of the Sunset Gate | See how Vraedhul kept her promise to the changeling |
 
 **At the table.** Fifth edition, four level 9–10 PCs. Let them leave a room alone. If they hurry, describe only what's visible and ask where they stop. Short or long rests on stable ground are possible. A prolonged absence lets the unmaking spread. No running clock between rooms.
 
