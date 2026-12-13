@@ -4,11 +4,13 @@ tags: [meta, status/check/ai]
 
 # 7 • The Favorite's Suite
 
-[[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 Hall]] · [[VBL G04 - The Ambassador's Suite|6 Ambassador]]
+[[VBL G01 - The Generous Table#Upper gallery|Upper gallery]] · [[VBL E08 - The Death View|8 Audience]]
 
 > In a frame taller than the door, a figure stands before the sunset castles of the Reach. Strokes of yellow and orange stand out a hand’s breadth from the canvas, solid as glass. As you walk past, you see one face after another. In every portrait the sitter presses a thumb hard against the same clenched finger.
 >
 > A charcoal study rests against the foot of the frame. The artist has left the face blank. In a small hand beneath it someone has written, “I asked her to save my faces. She showed me where she keeps them.”
+
+**Through.** The upper gallery ends here. Beyond the portrait a private stair descends 20 ft to the east side of the audience dais. The favorite could step straight into Vraedhul’s presence.
 
 **Recognition.** Anyone who crossed at [[Evensong Spire]] knows the solid colors of the [[Sunset Gate]]. The castles belong to [[Sunward Reach]], the realm the party heard about while tracing Ianto’s feathers.
 

@@ -3,12 +3,12 @@
     {
       "id": "wing",
       "type": "group",
-      "label": "Guest quarters • explore either side or walk straight through",
+      "label": "Guest wing • bridge over the chasm and two routes around the rim",
       "color": "6",
-      "x": -1060,
-      "y": -1040,
-      "width": 2120,
-      "height": 1100
+      "x": -1180,
+      "y": -1930,
+      "width": 2360,
+      "height": 2030
     },
     {
       "id": "start",
@@ -64,91 +64,111 @@
       "id": "hoard",
       "type": "text",
       "x": -305,
-      "y": -1830,
+      "y": -2720,
       "width": 610,
-      "height": 285,
+      "height": 290,
       "color": "5",
       "text": "## [[VBL E09 - The Awakened Hoard|9 • Vraedhul’s treasury]]\n\nReward, cliffhanger at the ruby eyes or fight the golden dragon. Same [[VBL E09 - The Awakened Hoard#What survives|treasure]] either way."
     },
     {
       "id": "view",
       "type": "text",
-      "x": -285,
-      "y": -1420,
-      "width": 570,
-      "height": 245,
+      "x": -305,
+      "y": -2310,
+      "width": 610,
+      "height": 265,
       "color": "5",
       "text": "## [[VBL E08 - The Death View|8 • Audience chamber]]\n\nBeyond the empty dais, Vraedhul’s remains span the workshops. Gong records departures. Passage to private lair."
     },
     {
       "id": "hall",
       "type": "text",
-      "x": -220,
-      "y": -810,
-      "width": 440,
-      "height": 660,
+      "x": -295,
+      "y": -290,
+      "width": 590,
+      "height": 300,
       "color": "5",
-      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 • Antechamber]]\n\nBefore entry, read the warning. Pull either cord to leave. No second audience.\n\nNear pair • silver basin and scorched velvet.\n\nMiddle • the feast and the delegation.\n\nFar pair • a crystal cracking and a sunset in oil.\n\nStraight ahead • audience chamber."
+      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 • Antechamber]]\n\nRead the warning before they enter. Gold inlay leads to the broken bridge. Left to the banquet, directly or via 2. Right to 3.\n\nStart the [[04 Encounter Packet - Vraedhul's Broken Lair#Ash tide|ash tide]] pool. Pull either cord to leave. No second audience."
     },
     {
       "id": "r2",
       "type": "text",
-      "x": -1000,
-      "y": -260,
+      "x": -1090,
+      "y": -255,
       "width": 540,
-      "height": 245,
+      "height": 235,
       "color": "#6b7280",
-      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#2 • Ordinary suite|2 • Ordinary]]\n\nSilver tap, hearth damper, running velvet. Silver combs."
+      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#2 • Ordinary suite|2 • Ordinary]]\n\nPristine sitting room. Iron Fang corpse beyond the arch. Crown matches 6. Show the hearth damper."
     },
     {
       "id": "r3",
       "type": "text",
-      "x": 460,
-      "y": -260,
+      "x": 550,
+      "y": -255,
       "width": 540,
-      "height": 245,
+      "height": 235,
       "color": "#6b7280",
-      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#3 • Disrupted suite|3 • Disrupted]]\n\nSuspended case and charred bed. Ruby flare at the end of round two."
+      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#3 • Disrupted suite|3 • Disrupted]]\n\nDead end. Fire through the arch every third round. The Borrowed Hour hangs 40 ft inside."
     },
     {
       "id": "r4",
       "type": "text",
-      "x": -1000,
-      "y": -610,
+      "x": -1090,
+      "y": -800,
       "width": 540,
-      "height": 245,
+      "height": 235,
       "color": "#6b7280",
-      "text": "## [[VBL G01 - The Generous Table|4 • Common dining room]]\n\nSolidify the meal. Follow the hand at an empty place into an older memory."
+      "text": "## [[VBL G01 - The Generous Table|4 • The Generous Table]]\n\nOne bite calls up a memory and shelters the whole table for a Short Rest. The cup alone replays the last diner’s memory."
     },
     {
       "id": "r5",
       "type": "text",
-      "x": -1000,
-      "y": -960,
+      "x": -1090,
+      "y": -1800,
       "width": 540,
-      "height": 245,
+      "height": 235,
       "color": "#6b7280",
-      "text": "## [[VBL G03 - The Patient's Suite|5 • Patient]]\n\nThe patient is gone. Pinch the cradle catches as the pain lifts. Crystal of Borrowed Respite."
+      "text": "## [[VBL G03 - The Patient's Suite|5 • Patient]]\n\nSilver cradle. Secret door behind the east curtain leads to 8."
     },
     {
       "id": "r6",
       "type": "text",
-      "x": 460,
-      "y": -610,
+      "x": 550,
+      "y": -800,
       "width": 540,
-      "height": 245,
+      "height": 235,
       "color": "#6b7280",
-      "text": "## [[VBL G04 - The Ambassador's Suite|6 • Ambassador]]\n\nThe curtains have awakened. Save the Iron Fang gift before it dissolves."
+      "text": "## [[VBL G04 - The Ambassador's Suite|6 • Ambassador]]\n\nEnter from the gallery only. Private stair down 20 ft to the drapes and tribute."
     },
     {
       "id": "r7",
       "type": "text",
-      "x": 460,
-      "y": -960,
+      "x": 550,
+      "y": -1800,
       "width": 540,
-      "height": 245,
+      "height": 235,
       "color": "#6b7280",
-      "text": "## [[VBL G02 - The Perfect Reflection|7 • Favorite]]\n\nA changeling’s many faces preserved in the sunset. Read the inscription beneath the charcoal sketch."
+      "text": "## [[VBL G02 - The Perfect Reflection|7 • Favorite]]\n\nA changeling’s faces in the sunset. Private steps down to the east side of the dais."
+    },
+    {
+      "id": "bridge",
+      "type": "text",
+      "color": "1",
+      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|Crystal bridge]]\n\n60 ft of open air between sound ends. Fly, teleport or span the gap. The great doors are unlocked.",
+      "x": -260,
+      "y": -1410,
+      "width": 520,
+      "height": 238
+    },
+    {
+      "id": "gallery",
+      "type": "text",
+      "color": "5",
+      "text": "## [[VBL G01 - The Generous Table#Upper gallery|Upper gallery]]\n\n20 ft above the banquet. Curves around the near rim and along the east wall. Connects 4, 6 and 7.",
+      "x": 560,
+      "y": -1310,
+      "width": 520,
+      "height": 238
     }
   ],
   "edges": [
@@ -193,14 +213,6 @@
       "label": "Admitted"
     },
     {
-      "id": "hall-view",
-      "fromNode": "hall",
-      "fromSide": "top",
-      "toNode": "view",
-      "toSide": "bottom",
-      "label": "Beyond the guest quarters"
-    },
-    {
       "id": "view-hoard",
       "fromNode": "view",
       "fromSide": "top",
@@ -233,34 +245,8 @@
       "toNode": "r4",
       "toSide": "right",
       "fromEnd": "none",
-      "toEnd": "none"
-    },
-    {
-      "id": "hall-r5",
-      "fromNode": "hall",
-      "fromSide": "left",
-      "toNode": "r5",
-      "toSide": "right",
-      "fromEnd": "none",
-      "toEnd": "none"
-    },
-    {
-      "id": "hall-r6",
-      "fromNode": "hall",
-      "fromSide": "right",
-      "toNode": "r6",
-      "toSide": "left",
-      "fromEnd": "none",
-      "toEnd": "none"
-    },
-    {
-      "id": "hall-r7",
-      "fromNode": "hall",
-      "fromSide": "right",
-      "toNode": "r7",
-      "toSide": "left",
-      "fromEnd": "none",
-      "toEnd": "none"
+      "toEnd": "none",
+      "label": "Dining passage"
     },
     {
       "id": "r2-r4",
@@ -281,17 +267,66 @@
       "toEnd": "none"
     },
     {
-      "id": "r3-r6",
-      "fromNode": "r3",
+      "id": "hall-bridge",
+      "fromNode": "hall",
       "fromSide": "top",
-      "toNode": "r6",
+      "toNode": "bridge",
       "toSide": "bottom",
       "fromEnd": "none",
       "toEnd": "none"
     },
     {
-      "id": "r6-r7",
+      "id": "bridge-view",
+      "fromNode": "bridge",
+      "fromSide": "top",
+      "toNode": "view",
+      "toSide": "bottom",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "label": "60 ft gap"
+    },
+    {
+      "id": "r5-view",
+      "fromNode": "r5",
+      "fromSide": "top",
+      "toNode": "view",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "label": "Secret door"
+    },
+    {
+      "id": "r7-view",
+      "fromNode": "r7",
+      "fromSide": "top",
+      "toNode": "view",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "label": "Private stair"
+    },
+    {
+      "id": "r4-gallery",
+      "fromNode": "r4",
+      "fromSide": "right",
+      "toNode": "gallery",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "r6-gallery",
       "fromNode": "r6",
+      "fromSide": "top",
+      "toNode": "gallery",
+      "toSide": "bottom",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "label": "Upper room"
+    },
+    {
+      "id": "gallery-r7",
+      "fromNode": "gallery",
       "fromSide": "top",
       "toNode": "r7",
       "toSide": "bottom",

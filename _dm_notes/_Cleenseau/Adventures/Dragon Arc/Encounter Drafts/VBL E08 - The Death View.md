@@ -4,7 +4,9 @@ tags: [meta, status/check/ai]
 
 # 8 • Audience chamber
 
-> A purple marble avenue runs between black columns wound with golden dragons. The gold line in the floor ends at a dais large enough for a dragon many times the size of Krauzeth. A bronze gong hangs within reach of the top step.
+**Arrivals.** The [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|crystal bridge]] reaches the great doors at the south end of the avenue. Behind the west columns, a passage ends at the secret door into [[VBL G03 - The Patient's Suite|5 • Patient]]. The private stair from [[VBL G02 - The Perfect Reflection|7 • Favorite]] comes down beside the dais on the east.
+
+> A purple marble avenue runs between black columns wound with golden dragons. A line of gold joins the great doors to a dais large enough for a dragon many times the size of Krauzeth. A bronze gong hangs within reach of the top step.
 >
 > Behind the dais the entire wall of the mountain is gone.
 >
@@ -16,6 +18,6 @@ tags: [meta, status/check/ai]
 
 **If they go closer.** The dais is stable. The remains are hundreds of feet away across open air. Grit blinds anyone entering the cloud and rocks fall out of it. Show a slab crashing through a roof before they commit. *Commune* can confirm death and eruption. *Speak with Dead* needs a reachable, qualifying mouth and can reveal her struggle to hold her shape. Leave the trigger open.
 
-**Dismissal.** Every guest’s name stands out in gold on the gong. A striker hangs beside it. One stroke opens both doors to the hall’s approaches for **10 minutes**. Each name is struck through only as its owner leaves. Tell them before anyone goes. [[04 Encounter Packet - Vraedhul's Broken Lair#One audience|Only a fresh invitation lets them back in.]]
+**Dismissal.** Every guest’s name stands out in gold on the gong. A striker hangs beside it. One stroke opens both exit doors in the antechamber for **10 minutes**. Each name is struck through only as its owner leaves. Tell them before anyone goes. [[04 Encounter Packet - Vraedhul's Broken Lair#One audience|Only a fresh invitation lets them back in.]]
 
 **Onward.** Behind the dais, a passage in the side wall leads to the stairs above [[VBL E09 - The Awakened Hoard|9 • Vraedhul’s treasury]].

@@ -26,11 +26,11 @@ Level 9, planning for 10. Good mobility, scouting, magical detection and group r
 | Where | Recoverable treasure |
 | --- | --- |
 | 2 • Ordinary | Two 25 gp silver combs. Hearth rubies worth 250 gp. |
-| 3 • Disrupted | Two 100 gp garnet pins in a 50 gp silver case. Hearth rubies worth 250 gp once safe. |
+| 3 • Disrupted | [[#Consumables\|The Borrowed Hour]] in a 50 gp silver case. Suspended coins worth 100 gp. Hearth rubies worth 250 gp once safe. |
 | [[VBL G03 - The Patient's Suite\|5 • Patient]] | Crystal of Borrowed Respite. Stabilize it first. Attunement, three charges for advantage on Con saves. At dawn, only an empty crystal risks shattering on a recharge roll of 1. Disadvantage on all saves for 24 hours. |
 | [[VBL G04 - The Ambassador's Suite\|6 • Ambassador]] | [[VBL G04 - The Ambassador's Suite#The Unbroken Line\|The Unbroken Line]] for Robin. Rare warhammer, attunement, +1d6 Force on a hit. Stand Together helps nearby allies and the wielder resist being knocked prone, forcibly moved or grappled. Lost if the drapes dissolve the case. |
 
-**300 gp portable + 500 gp salvage** at one hour per hearth. The optional [[VBL E04 - The Arborean Gatekeeper|front gate]] payment costs about 3,000 gp or a useful permanent uncommon or better item. No treasure in rooms 1, 4, [[VBL G02 - The Perfect Reflection|7 • Favorite]] or [[VBL E08 - The Death View|8 • Audience chamber]].
+**200 gp portable + 500 gp salvage** at one hour per hearth. The optional [[VBL E04 - The Arborean Gatekeeper|front gate]] payment costs about 3,000 gp or a useful permanent uncommon or better item. No treasure in rooms 1, 4, [[VBL G02 - The Perfect Reflection|7 • Favorite]] or [[VBL E08 - The Death View|8 • Audience chamber]].
 
 ## Hoard plan
 
@@ -42,7 +42,7 @@ Level 9, planning for 10. Good mobility, scouting, magical detection and group r
 | --- | --- |
 | 1 • Bed of gold | The optional guardian rises here. Its gold fuses back into the bed. |
 | 2 • Collection | [[#Shadowthief\|Shadowthief]], Wind Fan, Brooch of Shielding (requires attunement) |
-| 3 • Worktable | [[#Vraedhul’s Lens\|Vraedhul’s Lens]], [[#Consumables\|A Drop of Dragonfire and The Borrowed Hour]] |
+| 3 • Worktable | [[#Vraedhul’s Lens\|Vraedhul’s Lens]], [[#Consumables\|A Drop of Dragonfire]] |
 | 4 • Library | Deck of Illusions, [[#Consumables\|Potion of Superior Healing and Potion of Speed]] |
 | 5 • Gifts | [[#The Broken Chains\|The Broken Chains]], [[#Mastery of Death\|Mastery of Death]], [[#The Philosopher’s Stone\|The Philosopher’s Stone]] |
 | 6 • Breach | Eversmoking Bottle |
@@ -54,6 +54,9 @@ Level 9, planning for 10. Good mobility, scouting, magical detection and group r
 **Worktable • Vraedhul’s personal effects**
 
 - **A Drop of Dragonfire.** A single incandescent drop in a ruby vial. Drink it for **immunity to fire for 1 minute**, followed by **vulnerability to fire for 1 hour**.
+
+**[[04 Encounter Packet - Vraedhul's Broken Lair#3 • Disrupted suite|Room 3 • Disrupted suite]] • displaced from the worktable**
+
 - **The Borrowed Hour.** Crush the little golden hourglass of red sand to gain the benefits of a **Short Rest immediately**. **2d4 hours later**, you fall into an enchanted sleep for **1 hour**. The DM rolls secretly when the glass breaks. Tell the player they have at least two hours.
 
 **Library • among the ruined books**

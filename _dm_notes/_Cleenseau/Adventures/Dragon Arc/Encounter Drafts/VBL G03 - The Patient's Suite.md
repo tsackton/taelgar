@@ -4,9 +4,11 @@ tags: [meta, status/check/ai]
 
 # 5 • The Patient's Suite
 
-[[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 Hall]] · [[VBL G01 - The Generous Table|4 Dining]]
+[[VBL G01 - The Generous Table|4 Dining]] · [[VBL E08 - The Death View|Secret door to 8]]
 
 > A sharp crack comes from beside the bed. A fracture runs the length of a clear crystal in a padded silver cradle. Inside, something dark clenches. The arms of the chair beside it bear the deep impressions of a gripping hand.
+
+**Secret door to 8.** The only visible door leads back to the banquet. The hem of the east curtain stirs in a draft. Pull it aside and a thin seam outlines a panel in the wall. A push swings it open onto a passage behind the western columns of the audience chamber.
 
 **The joke.** She really did take the pain away. If the crystal shattered, every bit would return tenfold. The patient had to live watching it come within a hair of breaking, again and again. The guest is gone.
 
