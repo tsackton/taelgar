@@ -26,9 +26,9 @@ She sent curses into the world, then sometimes charged the victims gold and gems
 | --- | --- |
 | Silversmith | The ash, the fist, the beds. He can't account for it. |
 | Front gate | Attention can bring one version of the maker forward. The captive suspects she died. |
-| Inward view, either route | Death, eruption and continuing change. No check. |
 | Two ordinary rooms | A magical property can spread. Holding one possibility steady gives leverage. |
 | Old banquet memory | Who was shaping the giant, and why Krauzeth could flee. |
+| Audience chamber | Death, eruption and continuing change. No check. |
 
 **DM running choices.** The bronze gate, spine view, floor plan, small finds, rules, images in the previous diner's memory and the stolen faces and the brooch are playable interpretations. The Iron Fang sought magical knowledge. Leave the subject of the request and the nature of their tribute open. The Sunward Reach changeling is a proposed guest. No named fey, office or fate assigned.
 

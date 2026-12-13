@@ -17,7 +17,7 @@ tags: [meta, status/check/ai]
 
 If a route fails, the other remains. Zaurmath's mountain is coming apart in the cloud. Neither the road nor the outskirts offer ready tribute.
 
-**Either way → [[VBL E08 - The Death View|the inward view]].** Show her remains. Give them the death and the eruption freely. An ordinary passage continues to **1**.
+**Either entrance → [[#1 • Antechamber|1 • Antechamber]].** The hall leads straight through the guest quarters to [[VBL E08 - The Death View|8 • Audience chamber]].
 
 ## The guest quarters
 
@@ -44,7 +44,7 @@ Five deserted suites, one dining room, one shared hall. Deep reds and purples, h
 From the entrance, give them the straight route and the nearest pair. Offer the other threshold details as they move up the hall. Inside the rooms, the smaller service doors are plainly visible.
 
 ```text
-                onward • stop here
+            8 • Audience chamber
                         |
            5 -----------+----------- 7
            |            |            |
@@ -52,7 +52,7 @@ From the entrance, give them the straight route and the nearest pair. Offer the 
            |            |            |
            2 -----------+----------- 3
                         |
-                   death view
+                both entrances
 ```
 
 The center line is all room 1. Side doors connect **2–4–5** and **3–6–7**. Everyone can return to the hall directly. The onward route is open.
@@ -81,4 +81,4 @@ The center line is all room 1. Side doors connect **2–4–5** and **3–6–7*
 
 ---
 
-**End of prepared play** at the far end of the hall. Leave the audience chamber and personal lair for discussion.
+**Far end of the hall → [[VBL E08 - The Death View|8 • Audience chamber]].** Show Vraedhul’s remains across the gap. The passage behind the dais leads into her private lair.

@@ -64,11 +64,11 @@
       "id": "view",
       "type": "text",
       "x": -285,
-      "y": 225,
+      "y": -1420,
       "width": 570,
       "height": 245,
       "color": "5",
-      "text": "## [[VBL E08 - The Death View|The death view]]\n\nThe spine across the workshops. Confirm her death and the eruption. The mountain is still changing."
+      "text": "## [[VBL E08 - The Death View|8 • Audience chamber]]\n\nBeyond the empty dais, Vraedhul’s remains span the workshops. Pause. A passage behind the dais leads into her private lair."
     },
     {
       "id": "hall",
@@ -78,7 +78,7 @@
       "width": 440,
       "height": 660,
       "color": "5",
-      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 • Antechamber]]\n\nSix independent passages. Each opens directly onto the hall.\n\nNear pair • silver basin and scorched velvet.\n\nMiddle • the feast and the delegation.\n\nFar pair • a crystal cracking and a sunset in oil.\n\nThe far end of the hall marks the end of prepared play."
+      "text": "## [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 • Antechamber]]\n\nSix independent passages. Each opens directly onto the hall.\n\nNear pair • silver basin and scorched velvet.\n\nMiddle • the feast and the delegation.\n\nFar pair • a crystal cracking and a sunset in oil.\n\nStraight ahead • audience chamber."
     },
     {
       "id": "r2",
@@ -167,28 +167,28 @@
       "label": "Flash starts crew at grille"
     },
     {
-      "id": "gate-view",
+      "id": "gate-hall",
       "fromNode": "gate",
       "fromSide": "top",
-      "toNode": "view",
+      "toNode": "hall",
       "toSide": "bottom",
       "label": "Tunnel secured"
     },
     {
-      "id": "formal-view",
+      "id": "formal-hall",
       "fromNode": "formal",
       "fromSide": "top",
-      "toNode": "view",
+      "toNode": "hall",
       "toSide": "bottom",
       "label": "Admitted"
     },
     {
-      "id": "view-hall",
-      "fromNode": "view",
+      "id": "hall-view",
+      "fromNode": "hall",
       "fromSide": "top",
-      "toNode": "hall",
+      "toNode": "view",
       "toSide": "bottom",
-      "label": "Enter the guest quarters"
+      "label": "Beyond the guest quarters"
     },
     {
       "id": "hall-r2",

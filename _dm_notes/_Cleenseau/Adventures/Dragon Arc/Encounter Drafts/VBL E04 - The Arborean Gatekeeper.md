@@ -40,4 +40,4 @@ One voice at a time. Give them the response matching what they do. Use the other
 - **Cooperate.** An action to call Truth forward exposes a catch and cancels the next apparatus strike before that character's next turn. No stacking. Working the catch is a separate action.
 - **Targeting.** Hits on bronze spare the maker. Exposed growth is the captive (Large celestial for targeting, AC 15, 100 HP, speed 0 bound or 30 ft free, saves Str +7 Dex +1 Con +7 Int +4 Wis +8 Cha +4). Incapacitation, death or banishment stops the gate and opens it. At 0 apparatus HP the door opens and the maker survives. Nothing pursues outside.
 
-**Through.** Admission opens the door and stops the defenses for 10 minutes. Cancel pending flares. Exit handle always works. Hatch or gate → [[VBL E08 - The Death View]]. If they withdraw, [[VBL E05 - Krauzeth's Watchpost|back route]].
+**Through.** Admission opens the door and stops the defenses for 10 minutes. Cancel pending flares. Exit handle always works. Hatch or gate → [[04 Encounter Packet - Vraedhul's Broken Lair#1 • Antechamber|1 • Antechamber]]. If they withdraw, [[VBL E05 - Krauzeth's Watchpost|back route]].
