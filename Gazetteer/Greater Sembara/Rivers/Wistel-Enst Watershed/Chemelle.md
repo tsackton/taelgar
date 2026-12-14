@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Chemelle
@@ -26,8 +26,9 @@ The Chemelle is a tributary of the [[Wistel]] that flows south from the [[Aine H
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Aine Hills", locator: "131.154"}
-      - {role: outlet, feature: "Wistel", locator: "134.155"}
+      - {role: source, feature: "Aine Hills", locator: {x: 6119, y: 5202}}
+      - {role: outlet, feature: "Wistel", locator: {x: 6188, y: 5327}}
+    label: {at: {x: 6149, y: 5238}, angle: 56}
 %%^End%%
 
 %%^povNotes:v1%%

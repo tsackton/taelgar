@@ -2,7 +2,7 @@
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: brook
 name: Cedar Brook

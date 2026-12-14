@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/name, status/check/metadata]
+tags: [place, status/check/name]
 typeOf: waterway
 typeOfAlias: river
 name: Corvessa
@@ -22,8 +22,9 @@ One of the major rivers of the [[Coastlands]], rising from the [[Beacon Hills]] 
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Beacon Hills", locator: "133.096"}
-      - {role: outlet, feature: "Endless Ocean", locator: "136.088"}
+      - {role: source, feature: "Beacon Hills", locator: {x: 3823, y: 5300}}
+      - {role: outlet, feature: "Endless Ocean", locator: {x: 3502, y: 5413}}
+    label: {at: {x: 3665, y: 5329}, angle: -19}
 %%^End%%
 
 %%^Metadata:names:v1%%

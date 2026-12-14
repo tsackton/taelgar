@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint, status/check/metadata]
+tags: [place, status/cleanup/text, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Darba
@@ -53,7 +53,7 @@ heading: false
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "177.113"}
+  - {map: world, locator: {x: 4502, y: 7063}, symbol: auto, label: true, importance: regional}
 %%^End%%
 
 %%^povNotes:v1%%

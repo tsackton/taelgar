@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Clavert
@@ -27,8 +27,10 @@ The Clavert flows north from the flanks of [[Westcliff]] to the [[Enst]].
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Westcliff", locator: "143.159"}
-      - {role: outlet, feature: "Enst", locator: "139.162"}
+      - {role: source, feature: "Westcliff", locator: {x: 6323, y: 5669}}
+      - {role: outlet, feature: "Enst", locator: {x: 6477, y: 5501}}
+    label: {at: {x: 6401, y: 5614}, angle: -22}
+    importance: realm
 %%^End%%
 
 %%^povNotes:v1%%

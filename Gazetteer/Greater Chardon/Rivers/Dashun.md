@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Dashun
@@ -26,8 +26,9 @@ A minor river in the [[Coastlands]], south of the [[Chasa]], flowing from the [[
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Chardon Hills", locator: "156.102"}
-      - {role: outlet, feature: "Gulf of Chardon", locator: "154.098"}
+      - {role: source, feature: "Chardon Hills", locator: {x: 4058, y: 6198}}
+      - {role: outlet, feature: "Gulf of Chardon", locator: {x: 3894, y: 6128}}
+    label: {at: {x: 3967, y: 6117}, angle: -16}
 %%^End%%
 
 %%^povNotes:v1%%

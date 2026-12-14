@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T15:25:54-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: settlement
 typeOfAlias: city
 name: Castrella
@@ -34,7 +34,7 @@ this is supposed to feel a little like a version of the Italian port cities, e.g
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "157.084"}
+  - {map: world, locator: {x: 3350, y: 6260}, symbol: auto, label: true, importance: regional}
 %%^End%%
 
 %%^Metadata:names:v1%%

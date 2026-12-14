@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/name, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Breakrock River
@@ -20,8 +20,9 @@ The northernmost river in the [[Coastlands]], rising in the [[Beacon Hills]] and
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Beacon Hills", locator: "125.097"}
-      - {role: outlet, feature: "Endless Ocean", locator: "122.086"}
+      - {role: source, feature: "Beacon Hills", locator: {x: 3844, y: 4974}}
+      - {role: outlet, feature: "Endless Ocean", locator: {x: 3450, y: 4834}}
+    label: {at: {x: 3747, y: 4842}, angle: 29}
 %%^End%%
 
 %%^Metadata:names:v1%%

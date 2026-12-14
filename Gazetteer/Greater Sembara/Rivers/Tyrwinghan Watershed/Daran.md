@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Daran
@@ -29,8 +29,9 @@ The Daran is a small river of [[Tyrwingha]]. Rising in the [[Tyrwinghan Hills]],
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Tyrwinghan Hills", locator: "142.172"}
-      - {role: outlet, feature: "Aben", locator: "141.172"}
+      - {role: source, feature: "Tyrwinghan Hills", locator: {x: 6864, y: 5659}}
+      - {role: outlet, feature: "Aben", locator: {x: 6836, y: 5613}}
+    label: {at: {x: 6840, y: 5647}, angle: 67}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T15:25:54-04:00"
 lintVersion: "3.5"
-tags: [place, status/review, status/check/lint, status/check/metadata]
+tags: [place, status/review, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Chardon
@@ -165,7 +165,7 @@ Thieves guild type? Other guilds? Artisans?
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "149.096"}
+  - {map: world, locator: {x: 3816, y: 5932}, symbol: auto, label: true, importance: world}
 %%^End%%
 
 %%^Metadata:names:v1%%
