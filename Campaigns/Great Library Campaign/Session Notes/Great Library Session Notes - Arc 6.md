@@ -1,10 +1,10 @@
 ---
 lintedAt: "2026-11-12T19:02:10-05:00"
 lintVersion: "3.5"
-tags: [session-note]
+tags: [session-note, status/check/ai]
 campaign: grli
 DR: 1752-06-29
-DR_end: 1752-07-05
+DR_end: 1752-07-09
 name: "Chronicles of Zadkai's Return and the Scouring Wind"
 POV: 1752
 ---
@@ -115,4 +115,63 @@ As the conversation finishes, an awkward, scholarly djinn wizard arrives to take
 -  (DR:: 1752-07-03), midday: Enter the lair, descend to the vault level. Explore the air realm and defeat [[Zadkai]]'s minions, taking the key and the air gemhearts. Use the air gemhearts, enter the water realm. Descend through the water, destroy the ice plug, enter the ice cave.
 - (DR:: 1752-07-03), afternoon: Defeat the ice guardian in [[Airion's Secret Lair]], recover its elemental key and gemheart, and escape the melting caves. [[Samso]] revives [[Mabist]] with the party’s last diamonds. After a short rest, open the fire realm’s entrance and reach the fire guardian’s lair. Defeat the fire guardian, explore the fire chambers, and then enter the earth tunnel. Kill a patrol of Zadkai's warriors, then enter the crystal geode heart of the earth guardian.Destroy the earth guardian crystal in [[Airion's Secret Lair]] and recover the fourth elemental key. Open the vault and take Airion's astrolabe, notebook, and treasure. Escape on [[Silverstorm]] before [[Zadkai]] reaches the summit in [[Airion's Floating Tower]], then pass through a cloud into the [[Elemental Plane of Air]].
 - (DR:: 1752-07-03) - (DR_end:: 1752-07-05): Travel on [[Silverstorm]] through the [[Elemental Plane of Air]] toward [[Orumei]]'s hidden refuge, spending two nights on the roc's back and flying through parts of three days.
-- (DR:: 1752-07-05), late afternoon: Arrive at [[Orumei]]'s forest refuge, hidden in fog and growing on clouds. Learn from Orumei of [[Azravan]]'s rise, the overthrow of the Duke of the Brittle Wind, and Orumei's expulsion from [[Sulmana]]. Hand Airion's astrolabe and notes to a djinn scholar for study, and accept an invitation to rest at court. 
+- (DR:: 1752-07-05), late afternoon: Arrive at [[Orumei]]'s forest refuge, hidden in fog and growing on clouds. Learn from Orumei of [[Azravan]]'s rise, the overthrow of the Duke of the Brittle Wind, and Orumei's expulsion from [[Sulmana]]. Hand Airion's astrolabe and notes to a djinn scholar for study, and accept an invitation to rest at court.
+
+## Adventure 22: The Plane of Air
+
+### Session 69
+
+%% initial AI generated summary %%
+
+%% Editorial review:
+- Played December 12, 2026. Counting two nights at [[Orumei]]'s refuge from the inferred arrival on 1752-07-05 puts the audience and conclave on 1752-07-07. The party leaves that afternoon and spends two more nights in flight, arriving on 1752-07-09.
+- Sources: [[_sessions/great-library/great-library-069/sources/raw-transcript|Raw dictation]] and [[great-library-069-transcript|polished transcript]].
+- The dictation names the Vanishing Wind during the private audience, although [[Orumei]] is Duke of the Returning Wind. It is unclear who is swept from the room, whom the wind sees returning when the duke speaks to Blue, and which duke sent the scouts. The final blow is recalled as probably Adrik's.
+%%
+
+We begin after the [[Silver Tempests]] have spent two nights enjoying the hospitality of [[Orumei]] at their refuge on the [[Elemental Plane of Air]]. In the morning, Orumei asks to speak with the party privately. Their court wizard, having studied [[Airion]]'s astrolabe and notes, has discovered that the astrolabe can be used to open a gate large enough to move an army through to the [[Material Plane]]. Normally large gates between the two planes are quite unstable, and it would take rather a long time to march an army through a gate one person at a time.
+
+The Dukes of the Singing Wind and the Vanishing Wind are expected shortly for a conclave to discuss what to do about [[Azravan]]. Orumei asks the party to attend, largely to listen, but also to explain, if necessary, what they have learned.
+
+As Orumei talks about the beauty of [[Sulmana]], and how much they miss their home, a wind blows through the room, apparently acting quite independently of the duke. Each of the Silver Tempests, as the wind blows past, is suddenly overcome with homesickness and has a brief vision of home.
+
+For [[Adrik]], home is apparently the middle of a battle at the portal to [[Cairn Dor]], with the rest of the party lying dead around him and Adrik reveling in the fight. [[Blue]] sees a group of people, presumably [[Rangers]], sitting around a campfire telling stories in [[Duchy of Maseau|Maseau]]. [[Mabist]] sees nothing at first, and then a shimmering, indistinct jumble of purples, gradually shading into deep blues. [[Samso]] sees a feast in [[Urkabi]], as it was before the kidnappings. Having spent so much time alone as a child, Samso never really learned to cook, as anyone who has tried his cakes can attest. There is quite a variety of other food at the feast.
+
+The duke speaks to each of the party in turn, assuring Adrik that there will be plenty of time for battle, hinting at Mabist's fey ancestry, telling Blue that the wind has foreseen a return someday, and sharing in Samso's delight at having his village back.
+
+Around midday the other two dukes arrive, bringing their palaces with them. The Duke of the Singing Wind's palace is a magnificent castle of swirling clouds, with spiraling towers. The duke himself is a large, round, boisterous man, floating on a cloud, elaborately dressed, with rings on every finger. Everything he says he sings in a deep bass, accompanied in a much higher register by his hair, a long streaming cloud which at one point splits into a dozen separate strands, all singing in harmony.
+
+The palace of the Duke of the Vanishing Wind looks almost like a sandstorm, with elaborately sculpted details continually disintegrating into red sand and blowing away. The duke is ancient, elegant, and quite beautiful, the color of reddish copper, and so still she might almost be a statue. Looking into her eyes, one sees only swirling sand.
+
+The dukes and their retinues assemble in the great hall, where Orumei explains what their court wizard has learned from Airion's research. It seems clear that Azravan intends to bring an army to the Material Plane. There is some discussion of the evils of punishing all humanity for the sins of a few hundred wizards, and how poorly the [[djinn]] might fare if judged by the same standard. Now that the party has recovered the astrolabe, Azravan will have to find some other way to bring his army through, but this is by no means impossible. Orumei asks for help retaking Sulmana.
+
+The Duke of the Vanishing Wind has already promised Azravan her neutrality, and offers Orumei the same. Mabist makes a fairly convincing argument that there is nothing wrong with breaking a promise to do the right thing. The duke's expression softens a bit. She herself might like to help, but she has been the Vanishing Wind for centuries upon centuries, and the wind never breaks its promises. She leaves the conclave, unwilling even to risk learning anything of Orumei's plans.
+
+At the mention of the Duke of the Brittle Wind, the Duke of the Singing Wind lets out a great sob. His daughter, Nazeleen, is betrothed to Shourana, the Duke of the Brittle Wind. When the [[Scouring Wind]] deposed Shourana, the two fled, and he has no idea where they are, or even if they are still alive. Azravan is looking for them, and until his daughter and future daughter-in-law are safe, the duke cannot risk moving against him. The Silver Tempests readily agree to look for them.
+
+The party learns, however, that the scouts sent to Shourana's Crystal Palace, the last place the two women were seen, have had their winds stripped from them. The winds are, in some sense, the souls of the Plane of Air. Some, like the Vanishing Wind, are so ancient and powerful as to almost entirely take over the person who bonds with them. Others, like the Singing Wind, start out quite weak and grow powerful with care and attention. Apparently the Silver Tempests, having quite different sorts of souls, are in no danger of having them eaten in the same fashion. The Duke of the Singing Wind remarks that Mabist has a fey soul.
+
+After lunch, the party sets off in a cloud carriage drawn by a pair of giant eagles, provided by the Duke of the Singing Wind. They fly all afternoon, through the night, the next day and the following night, arriving the next morning at the shattered remains of the Crystal Palace. Only one tower is still intact.
+
+The eagles refuse to go any closer, so the party takes the flying carpet to the courtyard. Here they find the two dead djinn scouts, their faces frozen in terror. Their bodies look almost as if they have melted, but show no sign of a wound. Their souls have been eaten. A great brass door has been blown off its hinges. Rather than attempt to pass through an archway full of shards of glass, the party flies up to a window of the outer gallery.
+
+Unfortunately, Adrik picks a particularly bad time to break the window. The palace seems to be breathing, and as it exhales, the broken glass flies out at the party. On the next inhalation several of the Silver Tempests are sucked into the gallery.
+
+Here they discover a cloud fox, Pipri, caught by his silk leash under a long bench. Adrik lifts the bench and grabs the leash to keep Pipri from blowing away. Talking to Pipri is rather like talking to a small child. He is convinced that he was somehow holding the palace together, and that he hasn't done a very good job. He tells the party a little about the horrible wind, and about Nazy and Shuri, as he calls Nazeleen and Shourana.
+
+Entering the main hall, the Silver Tempests find themselves fighting the Devouring Wind. With a great inhalation the storm pulls the entire party into melee, then exhales a cone of freezing air. Things go rather badly at first, with Mabist missing all their attacks and Adrik missing as well. Samso turns into an elephant and summons a fey, who, as it turns out, is quite capable of frightening a storm. With the Devouring Wind thus held in place, Mabist lands a critical hit with an _Eldritch Smite_, and Adrik discovers that the storm has no particular resistance to thunder damage.
+
+Blue casts _Psychic Lance_, triggering a wild magic surge which makes the Devouring Wind vulnerable to piercing damage. As it happens, the party has an elephant handy, and Samso proceeds to do a tremendous amount of damage.
+
+Even so, the storm recovers some of its strength, and between its lightning maw and another blast of freezing air, Mabist is knocked unconscious and Blue is left with a single hit point. Luckily, the Devouring Wind itself is soon down to a single hit point as well, and a switch to _Graze_ means that even a miss will finish it off.
+
+As the storm dies, the party has a vision of the two women, and of the death of the Brittle Wind. Light pours out of Shourana as her power and her soul are stripped from her.
+
+We end with the [[Silver Tempests]] in the great hall of the Crystal Palace, having healed Mabist, trying to figure out where Nazeleen and Shourana have gone and how to find them.
+
+### Events
+
+- (DR:: 1752-07-07), morning: Meet privately with [[Orumei]] after two nights at their refuge. Learn what [[Airion]]'s astrolabe can do and have visions of home.
+- (DR:: 1752-07-07), midday: Attend the conclave at Orumei's palace. The Duke of the Vanishing Wind remains neutral. Agree to find Nazeleen and Shourana for the Duke of the Singing Wind.
+- (DR:: 1752-07-07) - (DR_end:: 1752-07-09): Travel by cloud carriage to the Crystal Palace, spending two nights in flight.
+- (DR:: 1752-07-09): Arrive at the Crystal Palace in the morning. Find the dead scouts in the courtyard, free Pipri in the outer gallery, and defeat the Devouring Wind in the great hall. See a vision of the death of the Brittle Wind.
