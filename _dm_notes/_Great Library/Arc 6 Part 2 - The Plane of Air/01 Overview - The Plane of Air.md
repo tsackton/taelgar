@@ -1,9 +1,7 @@
----
-tags: [status/check/ai]
----
 # Adventure Overview - The Plane of Air
 
 Brainstorming source [[Arc 6 Part 2 - Initial Brainstorming]].
+Background [[02 Backstory - The Plane of Air]]
 
 ## Design context
 
@@ -67,6 +65,8 @@ Azravan can afford to wait in Sulmana. His forces and Orumei’s are evenly matc
 
 Azravan can act if useful news reaches him. When designing encounters, look for occasions when someone could learn a specific fact and pass it to him. Work out who could carry the news, what the players can discover about that route, and what Azravan could do with the report. For example, a message to Zaranesa that his daughter is alive would confirm she survived. A messenger followed back to the swans could put both women within Azravan’s reach.
 
+Put another way, the inertia here is really about keeping news from reaching [[Azravan]]. The longer the party stomps around the plane of air accomplishing nothing, the more likely news will eventually reach Azravan, and eventually lead him to Nazeleen and Shourana. 
+
 ## Momentum
 
 References: [Momentum: Building Victory](https://theangrygm.com/momentum-building-victory/); [Momentous and Inertial Adventure Design](https://theangrygm.com/momentous-and-inertial-adventure-design/).
@@ -77,29 +77,17 @@ When developing an encounter, look for something a denizen could show or tell th
 
 ## Failure handling
 
-What happens when the PCs fail a local challenge or make a poor choice?
-
-- Does play continue, and by what route?
-- What immediate cost or changed situation follows?
-- How do repeated failures compound?
-- How many failures should be required before severe or unrecoverable consequences become plausible?
-- Can the PCs recover, and what does recovery cost?
-
-Do not default to stalled play, character death, or an improvised rescue. If a fallback or bargain exists, establish what it preserves and what meaningful cost it imposes.
+This is going to be a kind of a mystery, so we'll use a kind of three-clue-rule style failure recovery plan. 
 
 ## Design statement
 
 Reference: [Scenario Design That Makes a Statement](https://theangrygm.com/scenario-design-that-makes-a-statement/).
 
-After working through the design, summarize the assignment in whatever concise form is useful. One possible form is:
-
-The PCs must `_____` because `_____`, but `_____`.
-
-This is a summary of the pre-design, not a substitute for it.
+The Silver Tempests must find Nazeleen and Shourana and bring them home to secure the aid of the Singing Wind, but the women have forgotten who they are, Shourana is dying, and Azravan is looking for them too.
 
 ## Dramatic question
 
-State the central uncertainty that should sustain the adventure. For example: Will the PCs `_____` despite or before `_____`?
+Can the Silver Tempests bring the two lovers safely home?
 
 ## Alignment check
 

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:55:52-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: settlement
 typeOfAlias: village
 ancestry: lizardfolk
@@ -32,7 +32,7 @@ Source links:
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "106.065"}
+  - {map: world, locator: "106.080"}
 %%^End%%
 
 %%^Metadata:names:v1%%

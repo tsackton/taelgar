@@ -43,5 +43,4 @@ Temporal coverage: broadly modern account of the town’s communication, market,
 ### Open findings
 
 - [ ] **Warning — metadata.names_unresolved_status:** Review the persistent proposed pronunciation `AYN-wik`. [[Languages]] supplies both English and French analogues for Sembaran, but the name’s source language is unestablished. The preferred English adaptation uses ai as in rain, pronounced w, short i, hard k, and initial stress; a French-influenced reading could instead nasalize Ain and use an ee-like final vowel. Accept it by copying `pronunciation: AYN-wik` to frontmatter and marking the entry documented, or revise the persistent proposal.
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map block now contains `{map: world, locator: }`. A human must supply Ainwick’s verified world-map locator; leave it blank until established.
 %%^End%%

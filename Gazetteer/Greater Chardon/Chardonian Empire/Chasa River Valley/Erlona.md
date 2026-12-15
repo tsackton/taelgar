@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T11:35:40-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: settlement
 typeOfAlias: city
 name: Erlona
@@ -30,7 +30,7 @@ Architecturally a new city. Vibe is rich/cultured/theater/decadence.
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "146.104"}
+  - {map: world, locator: {x: 4139, y: 5824}, symbol: auto, label: true, importance: realm}
 %%^End%%
 
 %%^Metadata:names:v1%%

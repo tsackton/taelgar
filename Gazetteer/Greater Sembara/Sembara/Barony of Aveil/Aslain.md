@@ -56,5 +56,4 @@ Temporal coverage: broadly modern town description with a dated account of the N
 ### Open findings
 
 - [ ] **Warning — content.internal_conflict:** The second paragraph says there is “a small and still once-active temple” to the Night Queen, but the last paragraph says that temple was destroyed in DR 1720 and never rebuilt. Clarify the undated description without silently choosing a different period. For the post-destruction account, replace the second paragraph with: `There is a large temple to [[The Mother]] here. Across the river lie the ruins of a former temple to [[The Night Queen]]. The town also has two inns: [[The Resting Ox]] and [[The Setting Sun]].` If the earlier state is wanted instead, explicitly frame it before destruction and retain the dated aftermath separately; any new Date block needs human approval.
-- [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` block has a blank `locator`. No supported position was found in the reviewed sources. Supply the settlement’s world-map locator in `locations: [{map: world, locator: <verified locator>}]`; do not infer a coordinate from prose distances.
 %%^End%%

@@ -76,7 +76,6 @@ heading: false
 locations:
   - {map: world, locator: {x: 6120, y: 5647}, symbol: auto, label: true, importance: local}
 %%^End%%
-%% Map review. 141.154. I used the village labeled “Asineau” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a January DR 1720 village snapshot just after Lorin Valbert's departure, before Robin's later stewardship and the spring rebuilding; the article has not incorporated those later changes.
@@ -96,7 +95,6 @@ Temporal coverage: a January DR 1720 village snapshot just after Lorin Valbert's
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map entry has `map: world` and a blank `locator`; no supported world-map coordinate was established by this review. Supply the verified locator in `Metadata:map:v1`, retaining the existing entry rather than adding a second one.
 
 - [ ] **Warning — coverage.later_material_change:** The residents list still describes Lorin as `recently fled`, and the village description says there is no blacksmith. [[Cleenseau - Session 28]] records Robin's acceptance of stewardship, and [[Cleenseau - Session 29]] records the new guard and village rebuilding; its finalized beat-facts `b01` also establishes new smithing, workshop, and glassmaking projects. This later civic state materially changes the article. A bounded dated addition is `From April DR 1720, [[Robin of Abenfyrd|Robin]] took stewardship of Asineau. The village gained a new guard under [[Odo Cordwaner]] and new smithing, workshop, and glassmaking projects.` If updating, reconcile the obsolete no-blacksmith sentence and residents list and approve an appropriate `Date:1720-04-01` layer; alternatively defer with the applicable game-update tag or intentionally retain this January snapshot. Do not change status or visibility until that decision.
 

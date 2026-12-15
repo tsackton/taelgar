@@ -121,8 +121,6 @@ As the conversation finishes, an awkward, scholarly djinn wizard arrives to take
 
 ### Session 69
 
-%% initial AI generated summary %%
-
 %% Editorial review:
 - Played December 12, 2026. Counting two nights at [[Orumei]]'s refuge from the inferred arrival on 1752-07-05 puts the audience and conclave on 1752-07-07. The party leaves that afternoon and spends two more nights in flight, arriving on 1752-07-09.
 - Sources: [[_sessions/great-library/great-library-069/sources/raw-transcript|Raw dictation]] and [[great-library-069-transcript|polished transcript]].

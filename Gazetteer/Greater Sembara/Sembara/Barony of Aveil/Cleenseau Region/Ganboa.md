@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint, status/check/ai, status/check/mike]
 typeOf: settlement
 typeOfAlias: village
 ancestry: lizardfolk
@@ -17,6 +17,8 @@ POV: modern
 *(Gan-bo-a)*
 > [!taelgar-header]
 > (village, in Barony of Aveil)
+
+%% @Mike: confirm map location - easiest on the Aveil map %%
 
 A small lizardfolk village a few miles downstream on the Enst, known in [[Cleenseau Region]] as a good source of healing herbs. Several lizardfolk from Ganboa are regulars at the markets in [[Cleenseau]] and [[Beury]].  Ganboa is built on a cul-de-sac in the [[Enst]] where the banks become very marshy and the river splits and a northerly channel meanders through several large marshy flats. It is a small village of only about two dozen huts, about half scattered across the semi-permanent marsh islands, and the other half along the banks of the river.
 
@@ -45,7 +47,6 @@ heading: false
 locations:
   - {map: world, locator: "141.154"}
 %%^End%%
-%% Map review. 141.154. I used the village labeled “Ganboa” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; describes the village and its usual regional relations, without dating individual residents or claiming continuous coverage of their lives.
@@ -63,6 +64,5 @@ Temporal coverage: broadly modern; describes the village and its usual regional 
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The settlement’s `Metadata:map:v1` entry has a blank `locator`; the consulted sources do not establish its world-map hex. Supply the verified coordinate as a string in `  - {map: world, locator: "<verified world hex>"}`. Do not infer the position from a nearby river, settlement, or regional map.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated People section opens with the legacy `%%^Campaign:None%%`. [[_vault/Campaign Registry]] specifies `%%^Campaign:none%%`. Review the existing block’s intended filtering and replace only the opener with that canonical sentinel; preserve its query and closing marker. The block has been left unchanged for this visibility-sensitive decision.
 %%^End%%
