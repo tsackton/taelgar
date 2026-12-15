@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint, status/check/mike]
+tags: [person, status/check/lint]
 species: human
 ancestry: Mawaran
 gender: male
@@ -20,7 +20,6 @@ POV: 1747
 > [!taelgar-header]
 > (human, Mawaran, he/him)
 
-%%@ confirm pronunciation %%
 > [!image|right standard]
 > ![[abelard.webp]]
 > *Abelard*

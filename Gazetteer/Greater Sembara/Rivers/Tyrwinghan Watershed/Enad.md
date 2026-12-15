@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/mike, status/check/metadata]
+tags: [place, status/check/metadata]
 typeOf: waterway
 typeOfAlias: brook
 name: Enad
@@ -17,10 +17,6 @@ POV: modern
 *(EH-nad)*
 > [!taelgar-header]
 > (brook, in Tyrwingha / Tyrwinghan Watershed)
-
-%% @check/mike : Please confirm name and pronunciation. %%
-
-%% status/check for dm frontmatter, any missing details %%
 
 %% unmapped, source 12.12.H.09, confluence with the Rhewin 12.12.H.14%%
 

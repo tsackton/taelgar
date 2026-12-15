@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:02:51-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/mike, status/check/lint]
+tags: [person, status/check/lint]
 species: human
 ancestry: Sembaran
 born: 1673
@@ -14,25 +14,17 @@ affiliations:
   - {org: Sembara, type: leader, title: Queen, start: 1720-03-26}
 knownTo: [clee]
 dm_owner: mike
-dm_notes: none
+dm_notes: important
 POV: modern
 ---
 # Elaine II
 > [!taelgar-header]
 > (human, Sembaran, she/her, b. 1673, d. 1745)
 
-%% tagging check/mike just to confirm putting the gloss on her reign as a time of peace and prosperity should be commented out; Sembara 1720 - 1750 needs a little more thought before we should commit to that, IMO. I agree the vibe of Sembara is clearly fairly stable in the 1720-1749 timeframe, and I think it is sensible to commit to the House of Lis as it stands, but maybe soften the "her reign was a time of peace and prosperity" and the connection to Cece %%
-
 The first monarch of the [[House of Lils]], descended from Derik, the youngest son of [[Elaine I]], and [[Morgaine]], a Tyrwinghan [[Oracle of the Riven|oracle]]. She was succeeded by her son [[Arryn III]] in DR 1745.
 
 %%
-
-Her reign was a time of peace and prospertity, and an intentional throwback to the glorious years of [[Cece I]]. 
-
-%%
-
-%%
-There are some notes for Cleenseau Campaign that I have not incorporated here, but nothing canonical yet
+Note: There are some events around the transition from Robert I to Elaine II as well as her Tyrwinghan attitude and background that have briefly come up in some Cleenseau games, and for which I have some thoughts but no actual development. She is likely to be somewhat important in the 2nd half of the Cleenseau Campaign. 
 %%
 
 %%^Metadata:names:v1%%

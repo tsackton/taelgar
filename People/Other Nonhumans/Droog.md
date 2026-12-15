@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-18T23:43:15-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/mike]
+tags: [person]
 species: goblin
 gender: male
 name: Droog
@@ -19,12 +19,6 @@ Droog is a fat, oddly friendly goblin cook who speaks in loud whispers. He was f
 %%^Date:1720%%
 After the death of [[Ianto]], he fled and disappeared in the [[Grey Mists]] on the borders of [[Twilight's Edge|Serenveil’s realm]]. Whether he survived is not known.
 %%^End%%
-
-%% Sources:
-- [[Cleenseau - Session 33]]
-- [[Cleenseau - Session 34]]
-- [[Feywild Adventure]]
-%%
 
 %%^Metadata:names:v1%%
 - {name: Droog, language: Goblin, pronunciation: DROOG, status: documented}
