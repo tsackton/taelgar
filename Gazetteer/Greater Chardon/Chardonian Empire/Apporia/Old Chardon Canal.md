@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T15:25:54-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: canal
 name: Old Chardon Canal
@@ -56,8 +56,10 @@ Thus, it is possible to make the transit in one day, by departing [[Fort Ameli]]
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Emerald Bay", locator: "164.090"}
-      - {role: outlet, feature: "Gulf of Chardon", locator: "160.091"}
+      - {role: source, feature: "Emerald Bay", locator: "164.089/03"}
+      - {role: outlet, feature: "Gulf of Chardon", locator: "160.091/30"}
+    label: {at: "162.090/02"}
+    importance: regional
 %%^End%%
 
 %%^Metadata:names:v1%%

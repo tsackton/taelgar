@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Sevros
@@ -22,8 +22,10 @@ One of the rivers of the [[Coastlands]], rising in the [[Beacon Hills]] and flow
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Beacon Hills", locator: "127.094"}
-      - {role: outlet, feature: "Endless Ocean", locator: "128.086"}
+      - {role: source, feature: "Beacon Hills", locator: "127.095/10"}
+      - {role: outlet, feature: "Endless Ocean", locator: "128.087/01"}
+    label: {at: "127.092/01", angle: -15}
+    importance: realm
 %%^End%%
 
 %%^Metadata:names:v1%%

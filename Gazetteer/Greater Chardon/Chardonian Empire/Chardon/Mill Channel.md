@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T15:25:54-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 created: 1366
 typeOf: waterway
 typeOfAlias: canal

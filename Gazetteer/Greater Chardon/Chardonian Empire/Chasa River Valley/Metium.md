@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T12:50:50-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: settlement
 typeOfAlias: city
 name: Metium
@@ -26,7 +26,7 @@ The city is famous for its annual wine festival, held each autumn after the harv
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "148.098"}
+  - {map: world, locator: {x: 3927, y: 5898}, symbol: auto, label: true, importance: regional}
 %%^End%%
 
 %%^Metadata:names:v1%%

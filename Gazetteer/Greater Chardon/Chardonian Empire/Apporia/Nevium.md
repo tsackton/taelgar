@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T15:25:54-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: settlement
 typeOfAlias: city
 population: 5300
@@ -29,7 +29,7 @@ Nevium is a prosperous city. In addition to the productive fisheries, and alchem
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "161.091"}
+  - {map: world, locator: {x: 3617, y: 6395}, symbol: auto, importance: regional}
 %%^End%%
 
 %%^Metadata:names:v1%%

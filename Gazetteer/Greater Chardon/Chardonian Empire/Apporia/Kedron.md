@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T11:35:40-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Kedron
@@ -27,8 +27,10 @@ See:  [[GL - Session 62 - DM Notes]]  and [[Great Library Session Notes - Arc 5]
 locations:
   - map: world
     endpoints:
-      - {role: source, locator: "156.077"}
+      - {role: source, locator: {x: 3056, y: 6210}}
       - {role: outlet, feature: "Castrella Bay", locator: "157.084"}
+    label: {at: {x: 3118, y: 6281}, angle: 33}
+    importance: regional
 %%^End%%
 
 %%^Metadata:names:v1%%

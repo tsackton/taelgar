@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T17:36:36-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Yeraad
@@ -34,8 +34,10 @@ most tributaries are not yet named. probably could use a watershed pages at some
 locations:
   - map: world
     endpoints:
-      - {role: source, locator: "154.123"}
-      - {role: outlet, feature: "Emerald Bay", locator: "168.093"}
+      - {role: source, locator: {x: 4896, y: 6132}}
+      - {role: outlet, feature: "Emerald Bay", locator: "167.093/32"}
+    label: {at: "161.101/01", angle: -27}
+    importance: regional
 %%^End%%
 
 %%^povNotes:v1%%

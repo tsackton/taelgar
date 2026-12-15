@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T12:50:50-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: waterway
 typeOfAlias: river
 name: Zar
@@ -26,8 +26,10 @@ One of the major rivers of the [[Coastlands]], rising from the [[Beacon Hills]] 
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Beacon Hills", locator: "135.098"}
-      - {role: outlet, feature: "Gulf of Chardon", locator: "143.091"}
+      - {role: source, feature: "Beacon Hills", locator: "135.098/03"}
+      - {role: outlet, feature: "Gulf of Chardon", locator: "143.091/20"}
+    label: {at: "137.093/33", angle: -30}
+    importance: realm
 %%^End%%
 
 %%^povNotes:v1%%

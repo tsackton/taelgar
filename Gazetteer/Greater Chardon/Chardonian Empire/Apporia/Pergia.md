@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T11:35:40-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: settlement
 typeOfAlias: city
 name: Pergia
@@ -22,7 +22,7 @@ Pergia is a small coastal city in [[Portalia]], near the southern entrance to th
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "164.089"}
+  - {map: world, locator: {x: 3546, y: 6521}, symbol: auto, label: true, importance: regional}
 %%^End%%
 
 %%^Metadata:names:v1%%

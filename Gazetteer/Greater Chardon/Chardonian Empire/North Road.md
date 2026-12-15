@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T16:50:31-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/metadata]
+tags: [place]
 typeOf: road
 name: North Road
 whereabouts: Chardonian Empire
@@ -20,7 +20,9 @@ locations:
   - map: world
     endpoints:
       - {feature: "Chardon", locator: "149.096"}
-      - {locator: "119.090"}
+      - {locator: "118.090"}
+    label: {at: {x: 3640, y: 5251}, angle: -81}
+    importance: realm
 %%^End%%
 
 %%^Metadata:names:v1%%

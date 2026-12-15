@@ -2,7 +2,7 @@
 lintedAt: "2026-08-23T15:25:54-04:00"
 lintVersion: "3.5"
 displayDefaults: {endStatus: mysteriously vanished in}
-tags: [place, status/gameupdate/grli, status/check/metadata]
+tags: [place, status/gameupdate/grli]
 typeOf: settlement
 typeOfAlias: village
 ancestry: lizardfolk
@@ -29,7 +29,7 @@ Some details of disappearance are developed in [[Great Library Session Notes - A
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "162.088"}
+  - {map: world, locator: "161.088"}
 %%^End%%
 
 %%^Metadata:names:v1%%
