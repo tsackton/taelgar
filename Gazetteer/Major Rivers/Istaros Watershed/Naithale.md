@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint, status/check/tim]
 typeOf: waterway
 typeOfAlias: river
 name: Naithalë
@@ -16,6 +16,8 @@ POV: modern
 *(NY-thah-lay)*
 > [!taelgar-header]
 > (river, in Istaros Watershed)
+
+%% @Tim: fix outlet name to Velasse confluence %%
 
 The Naithalë flows south from the [[Mostreve Hills]] to [[Lathirion Lake]] through largely uninhabited and desolate land. It is a border of sorts for the elves, and the elves of [[Orenlas]] rarely cross the Naithalë, or if they do, only with strength of arms and magic. 
 
@@ -35,10 +37,11 @@ This river is well-known in Tyrwingha, where it is called the Arianrith and ofte
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Mostreve Hills"}
-      - {role: outlet, feature: "Lathirion Lake", locator: "151.179"}
+      - {role: source, feature: "Mostreve Hills", locator: {x: 6916, y: 5681}}
+      - {role: outlet, feature: "Lathirion Lake", locator: {x: 7123, y: 5986}}
+    label: {at: {x: 7035, y: 5922}, angle: 41}
+    importance: realm
 %%^End%%
-%% Map review. Outlet 151.179. The Upper Istaros map shows the western and central streams merging just north of Lathirion Lake. I used their shared entry into the lake. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; the article describes the drainage system in its current-era geographic reference role, with no narrower speaking position required.
@@ -60,7 +63,6 @@ Temporal coverage: broadly modern; the article describes the drainage system in 
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required map block now has typed entries, but its source and outlet locator values remain blank. Supply the two verified map coordinates in those entries; do not infer positions from the prose or assign arbitrary coordinates.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The Campaign:none paragraph beginning “For many years after the Great War” preserves a coherent account of the river’s dragon lair that would explain the danger associated with its southern reaches. Confirm this shared hidden history for public adoption; the Vraedhul staging stub does not independently establish its chronology. Candidate: “For many years after the [[Great War]], the red dragon [[Vraedhul]] maintained a lair along the southern reaches of the Naithalë, where smoke and steam rose from the waters. Unknown forces destroyed the lair in DR 1720 during the [[War of the Ashen Horde]].” If adopted, replace only this hidden paragraph with the approved public prose and retain the uncertainty about who destroyed the lair.
 %%^End%%

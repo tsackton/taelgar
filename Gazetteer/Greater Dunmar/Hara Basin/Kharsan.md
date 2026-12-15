@@ -2,7 +2,7 @@
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {dPast: ""}
-tags: [place, status/gameupdate/dufr, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/gameupdate/dufr, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 ancestry: Dunmari
@@ -43,9 +43,8 @@ Although of varying sizes and designs, all share some common architectural featu
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "176.151"}
+  - {map: world, locator: {x: 5996, y: 7023}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 176.151. The settlement symbol beside “Kharsan” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a modern description of the surviving ruins, treating Grash's rule retrospectively after his DR 1749 defeat; the visible account does not yet incorporate the January 1749 change to the orc warren.
@@ -75,7 +74,6 @@ Temporal coverage: a modern description of the surviving ruins, treating Grash's
 
 - [ ] **Warning — metadata.names_unresolved_status:** Review the persistent proposal `KHUR-sun`. No accepted pronunciation or source language was found. The Dunmari context supports the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]: the preferred Hindi-informed reading uses an aspirated `kh`, short `uh` for both written `a` vowels, sounded `r`, `s`, and `n`, and tentative first-syllable stress. A Persian-informed alternative uses a throaty `kh` and could favor final `ah` and final stress. Exact in-world vowels and stress remain uncertain. Accept or revise the proposal; if accepted, set `pronunciation: KHUR-sun` in frontmatter and mark the entry `status: documented`.
 
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map block now has `{map: world, locator: }`; no supported world-map locator was found in the reviewed evidence. Supply the verified coordinate in that existing locator field, for example `{map: world, locator: VERIFIED_COORDINATE}`, replacing the example token with the actual location rather than inventing one.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

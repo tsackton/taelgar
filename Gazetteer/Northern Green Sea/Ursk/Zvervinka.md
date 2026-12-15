@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Zvervinka
@@ -55,9 +55,8 @@ Religion - NOT CANON
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "105.244"}
+  - {map: world, locator: {x: 9757, y: 4161}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 105.244. The settlement symbol beside “Zvervinka” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern city geography, trade, and civic practices, corroborated by DR 1749 accounts; no narrower citywide boundary is established.
@@ -77,7 +76,6 @@ Temporal coverage: broadly modern city geography, trade, and civic practices, co
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** Supply the settlement’s `locator` in `Metadata:map:v1` from an established world-map reference. The lower Ket location is established, but an exact world hex was not; the typed locator remains blank.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The ordinary “Meta/DM notes and campaign interactions” comment substantially repeats visible prose in the bullets beginning “Color and layout,” “Economy and trade,” and “Law and magic.” Make a bounded split: remove only their already-public layout, trade, tax, market-day, casting-law, and Spire-entry summaries; retain exact source pointers and any distinct private guidance. Keep the other DM guidance and the explicitly “NOT CANON” religion material pending separate human disposition. A compact source-pointer replacement for the duplicated factual summaries is: “Layout, trade, and civic practices: see [[Session 94 (DuFr)]], [[Session 95 (DuFr)]], [[Philosopher's Information Concerning Ursk]], and [[Ket]].” This proposal does not adopt or reorganize the distinct hidden material automatically.
 
 ### DM evidence

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Yamgov
@@ -28,9 +28,8 @@ Meta/DM notes and campaign interactions:
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "112.233"}
+  - {map: world, locator: {x: 9296, y: 4441}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 112.233. The settlement symbol beside “Yamgov” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: "Yamgov",language: "unknown",pronunciation: "YAHM-guhf",status: "proposed",notes: "Proposed using the Russian analogue for Urskan in [[Languages]] as a cultural guide: initial y is consonantal, a is ah, g is hard, unstressed o reduces toward uh, and final v devoices to f. First-syllable stress is provisional; the name's specific language and pronunciation are unrecorded."}
@@ -53,7 +52,6 @@ Temporal coverage: broadly modern settlement geography and reference description
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The world-map locator is blank. Supply a verified Yamgov coordinate in the existing settlement entry; the Dalinka valley and road description do not determine a hex.
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed `YAHM-guhf` in `Metadata:names:v1`. Its cultural basis is the Russian analogue for Urskan in [[Languages]]: initial y is consonantal, a is ah, g stays hard, unstressed o reduces toward uh, and final v devoices to f. First-syllable stress and exact in-world pronunciation are unrecorded. If accepted, add `pronunciation: YAHM-guhf` to frontmatter and set the entry to `status: documented`; otherwise provide the intended form.
 
 ### DM evidence

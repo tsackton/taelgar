@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T18:00:33-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/mike, status/check/metadata, status/check/ai]
+tags: [place, status/check/mike]
 typeOf: settlement
 typeOfAlias: city
 name: Tafolwern
@@ -33,7 +33,6 @@ The city draws traders and traveling performers from across Tyrwingha and beyond
 locations:
   - {map: world, locator: {x: 6933, y: 5511}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 138.174. Photoshop hex 12.12.B15 centers on 139.174. The Sembara Detail Photoshop map identifies the coastal symbol east of Eskbridge as the Tyrwinghan capital. I used the corresponding world-map symbol for Tafolwern. %%
 
 %%^Metadata:names:v1%%
 - {name: Tafolwern, language: Tyrwinghan, pronunciation: Tav-ol-WERN, status: documented}

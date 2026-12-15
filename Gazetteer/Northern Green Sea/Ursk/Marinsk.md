@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Marinsk
@@ -28,9 +28,8 @@ Meta/DM notes and campaign interactions:
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "117.243"}
+  - {map: world, locator: {x: 9707, y: 4648}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 117.243. The settlement symbol beside “Marinsk” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: "Marinsk",language: "unknown",pronunciation: "muh-REENSK",status: "proposed",notes: "Proposed using the Russian analogue for Urskan in [[Languages]] as a cultural guide: reduce unstressed a toward uh, read stressed i as ee, and retain the final nsk cluster. The name's specific language and stress are unrecorded."}
@@ -53,6 +52,5 @@ Temporal coverage: broadly modern settlement geography and reference description
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The settlement’s world-map locator is blank. Supply a verified Marinsk coordinate in the existing `Metadata:map:v1` entry; the Sovo/coastal description does not provide a hex.
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm `muh-REENSK`, stored in `Metadata:names:v1`. The Russian analogue for Urskan in [[Languages]] supplies the cultural basis: unstressed a reduces toward uh, stressed i is ee, and the final nsk cluster is retained. The specific name language and stress are unrecorded, so this remains proposed. If accepted, add `pronunciation: muh-REENSK` to frontmatter and set the name entry to `status: documented`; otherwise provide the intended pronunciation.
 %%^End%%

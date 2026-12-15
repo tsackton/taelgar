@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Vedmakov
@@ -27,9 +27,8 @@ Meta/DM notes and campaign interactions:
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "112.239"}
+  - {map: world, locator: {x: 9553, y: 4469}, symbol: auto, label: true, importance: realm}
 %%^End%%
-%% Map review. 112.239. The settlement symbol beside “Vedmakov” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: "Vedmakov", language: "unknown", pronunciation: "vyid-MAH-kuhf", status: "proposed", notes: "The Urskan context supplies the Russian analogue in [[Languages]]. Proposed soft v before e, reduced unstressed first and final vowels, tentative stress on mak, and final v devoiced to f. The exact in-world name language and stress are unrecorded."}
@@ -51,7 +50,6 @@ Temporal coverage: broadly modern city geography and institutional role, support
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` single-location entry has an empty locator. Supply the settlement's verified world-map position as `- {map: world, locator: "<verified coordinate>"}`; the available prose does not establish a hex, so no coordinate was guessed.
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `vyid-MAH-kuhf` in the persistent name entry. The Urskan cultural context supplies the Russian analogue in [[Languages]]: soft v before e, reduced unstressed vowels, a tentative stress on mak, and final v devoiced to f. These are analogue-informed choices; the name's actual language and stress remain unrecorded. If accepted, set `pronunciation: vyid-MAH-kuhf` and mark the entry `documented`.
 - [ ] **Warning — correctness.unsupported_claim:** The visible text generalizes from one caravan journey to “Caravans bound for [[Yamgov]] often skirt the city” and asserts routine confiscation of contraband magic plus archives and administrative halls in the inner districts. [[Session 95 (DuFr)]] establishes the road, a transit-paper inspection, and the party passing without entry; [[Philosopher's Information Concerning Ursk]] warns against infiltration. Neither establishes the frequency of caravan bypasses, a confiscation policy, or the stated interior institutions. Verify these details, or replace only the unsupported clauses with: “Patrols inspect transit papers on the roads approaching Vedmakov. A maintained road connects the city with [[Yamgov]] to the west.” Do not infer a common merchant practice from the party's route.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The comment's `- Practical:` bullet repeats the visible patrol, archive, and bypass claims. Remove that bullet while retaining the first bullet's links to [[Session 95 (DuFr)]] and [[Philosopher's Information Concerning Ursk]] as a source pointer. Resolve the unsupported generalizations above before treating the repeated material as established.

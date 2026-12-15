@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai, status/check/errors, status/check/mike]
+tags: [place, status/check/lint, status/check/errors, status/check/mike]
 typeOf: settlement
 typeOfAlias: free city
 population: 2341
@@ -16,6 +16,8 @@ POV: 1720s
 *(Rin-burg)*
 > [!taelgar-header]
 > (free city, in Barony of Aveil)
+
+%% @Mike: confirm map location %%
 
 %% @Mike -> distances are wrong per the registered maps, up to you to decide what to do about it.
 Errors in this note:
@@ -86,7 +88,6 @@ The wards of Rinburg are:
 locations:
   - {map: world, locator: {x: 6207, y: 5577}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 140.156. The settlement symbol beside “Rinburg” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: an early-1720s account of Rinburg under Lord Mayor Alaric Benec, with the DR 1648 refounding and earlier destruction treated retrospectively; the bounds of Alaric's tenure are not established.
@@ -106,7 +107,6 @@ Temporal coverage: an early-1720s account of Rinburg under Lord Mayor Alaric Ben
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map entry has `map: world` and a blank `locator`; no supported world-map coordinate was established by this review. Supply the verified locator in `Metadata:map:v1`, retaining the existing entry rather than adding a second one.
 
 - [ ] **Suggestion — editorial.name_spelling:** The Governance list calls all five organizations minor guilds, but one is written `the Clothier's Guide`. Confirm whether the intended name is `the Clothier's Guild`; that is the copy-ready correction if so. The proper organization name is left unchanged because ordinary lint does not decide names without confirmation.
 %%^End%%

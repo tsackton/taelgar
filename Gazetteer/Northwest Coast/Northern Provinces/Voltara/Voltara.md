@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-24T09:25:51-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/gameupdate/grli, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/cleanup/text, status/gameupdate/grli, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 campaignInfo: []
@@ -69,9 +69,8 @@ The premier lodging in Voltara. Can stay in private rooms with more modest food 
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "110.114"}
+  - {map: world, locator: {x: 4529, y: 4376}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 110.114. The settlement symbol beside “Voltara” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^Metadata:names:v1%%
 - {name: Voltara, language: unknown, pronunciation: vol-TAH-rah, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}
@@ -99,7 +98,6 @@ Temporal coverage: a late DR 1747 portrait of the walled chalyte city after Grum
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** As a settlement, Voltara requires a world-map locator, but neither the note nor the reviewed sources establish one. In `Metadata:map:v1`, replace the blank value with `locator: "<confirmed world-map locator>"` after the coordinate is supplied.
 - [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `vol-TAH-rah` only as a cautious spelling-based reading because the sources do not establish the name's language or pronunciation. Review the proposal; if accepted, add `pronunciation: vol-TAH-rah` to frontmatter and change the entry to `status: documented`, or replace it with the accepted form and derivation.
 - [ ] **Warning — coverage.established_fact_missing:** [[Battle of Voltara]] and [[Grumella's War]] establish a defining DR 1747 siege and victory that the city article reduces to the unexplained destruction of one inn. Add after the overview: `In DR 1747, [[Grumella's Horde]] besieged Voltara. The city's defenders, aided by the [[Silver Tempests]] and their allies, broke the siege at the [[Battle of Voltara]], where [[Grumella]] was killed.`
 - [ ] **Warning — coverage.later_material_change:** [[Great Library Session Notes - Arc 5]] records that by DR 1752 the [[Northern Provinces]] had split from the [[Chardonian Empire]] and Voltara was in political chaos, while the opening still presents Voltara as an imperial city. Choose one: update the article and `POV`; defer the change and retain `status/gameupdate/gl`; or intentionally preserve the DR 1747 snapshot and then review that status tag. If updating, revise the opening into a historical frame and add: `By DR 1752, the [[Northern Provinces]] had split from the [[Chardonian Empire]], and Voltara was in political chaos. The city's resulting government and physical condition are not yet established.`

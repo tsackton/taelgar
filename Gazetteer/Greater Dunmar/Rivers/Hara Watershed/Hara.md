@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Hara
@@ -58,10 +58,11 @@ Real world: Indus River Valley, Brahmaputra River Basin, general area of the [In
 locations:
   - map: world
     endpoints:
-      - {role: source, locator: "163.133"}
-      - {role: outlet}
+      - {role: source, locator: {x: 5295, y: 6513}}
+      - {role: outlet, locator: {x: 5966, y: 7810}}
+    label: {at: {x: 5206, y: 6976}}
+    importance: continent
 %%^End%%
-%% Map review. Source 163.133. I followed the Hara north from labeled Tokra to the end of the river drawn in the Sentinel foothills on the world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern, describing the post-Great-War river and its seasonal flow; earlier courses are historical, and the present course beyond the Hara Gorge remains uncertain.
@@ -84,7 +85,6 @@ Temporal coverage: broadly modern, describing the post-Great-War river and its s
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The source and outlet `locator` values in `Metadata:map:v1` remain blank. The article locates the source in the [[Sentinel Range]] foothills but does not establish an exact world-map position, and the modern outlet remains uncertain. Supply verified positions for the existing `role: source` and `role: outlet` entries when known; retain `map: world`. No coordinate can safely be supplied from the consulted text, and the former confluence with the [[Istaros]] must not be substituted for an unverified modern outlet.
 
 - [ ] **Warning — link.incorrect_target:** In the paragraph beginning “Beyond [[Askandi]],” the phrase “cuts through the [[highlands]]” resolves to [[Highlands]], a region of [[Sembara]] north and west of Cheimen. This paragraph instead describes the meeting of the [[Garamjala Plateau]] and [[Yuvanti Mountains]]. Remove that misleading link without changing the geography: replace `the [[highlands]] via the [[Hara Gorge]]` with `the highlands via the [[Hara Gorge]]`.
 

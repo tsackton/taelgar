@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place, status/check/lint]
 typeOf: waterway
 subTypeOf: null
 typeOfAlias: intermittent river
@@ -30,8 +30,10 @@ The now mostly dry riverbed that flows past [[Kharsan]], eventually joining with
 locations:
   - map: world
     endpoints:
-      - {role: source}
-      - {role: outlet}
+      - {role: source, locator: {x: 6032, y: 6733}}
+      - {role: outlet, locator: {x: 6328, y: 8380}}
+    label: {at: {x: 6007, y: 7175}, angle: -43}
+    importance: regional
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,7 +56,6 @@ Temporal coverage: broadly modern description of the largely dry Kharja riverbed
 ### Open findings
 
 - [ ] **Warning — correctness.cross_note_conflict:** The visible description says the Kharja is “eventually joining with the [[Hara]] river,” but [[Hara#In Dunmari Culture]] says its route has not been traced through the Garamjala and that it is presumed no longer to meet the Hara; [[Garamjala Desert#River Systems]] likewise treats its stopping before the confluence as a suspicion. The historical confluence in [[Report of the Aagiri to Samraat Dasa]] does not establish the current course. Reconcile the present-day claim without turning uncertainty into certainty. Copy-ready candidate reflecting the public sources: “The Kharja is a mostly dry riverbed that passes [[Kharsan]]. It flows fitfully after rare storms and is presumed to stop before reaching the [[Hara]], though its route through the [[Garamjala Desert]] has not been fully traced.”
-- [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` block now has `source` and `outlet` entries, but both `locator` values remain blank. Supply verified positions for `source.locator` and `outlet.locator` on `map: world`; resolve the current-course question above before assigning an outlet from a historical confluence.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

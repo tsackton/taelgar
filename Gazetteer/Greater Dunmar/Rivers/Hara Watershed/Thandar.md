@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Thandar
@@ -36,10 +36,11 @@ Probably doesn't belong in this note (rather in the Sentinels note) but I think 
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Sentinel Range", locator: "164.139"}
-      - {role: outlet, feature: "Hara", locator: "169.132"}
+      - {role: source, feature: "Sentinel Range", locator: {x: 5562, y: 6557}}
+      - {role: outlet, feature: "Hara", locator: {x: 5272, y: 6730}}
+    label: {at: {x: 5458, y: 6671}, angle: -67}
+    importance: regional
 %%^End%%
-%% Map review. Source 164.139. I traced the eastern tributary entering the Hara upstream of Tokra back to its headwater in the Sentinels, following the sequence in the Hara article. Outlet 169.132. I used the junction of the eastern tributary with the Hara upstream of labeled Tokra. The Hara article places the Thandar on this stretch. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography; the article describes the course, terrain, and confluence without an established narrower historical state.
@@ -59,6 +60,5 @@ Temporal coverage: broadly modern river geography; the article describes the cou
 ### Open findings
 
 - [ ] **Warning — correctness.internal_conflict:** Frontmatter and filename use “Thandar,” while the title and article use “Tandar.” [[Hara]], [[Hara Watershed]], and [[Hara Basin]] use `[[Thandar]]`. Confirm the intended displayed form. If Thandar is intended, use `# Thandar` and replace the four article occurrences of Tandar, including the existing comment, with Thandar; otherwise change metadata `name` and the primary name entry to Tandar and explicitly record any intended alternate form. Preserve the filename and existing accepted pronunciation until that decision is made.
-- [ ] **Warning — metadata.map_location_missing:** The typed waterway block identifies the [[Sentinel Range]] source and the [[Hara]] outlet, but both `locator` values are blank. Supply their established positions on the world map in the existing source and outlet entries; no coordinates are established by the textual sources reviewed, so none were inferred.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The search checked filenames, names and aliases, backlinks, and the Thandar, Tandar, and Tandhar variants in local DM and relevant shared sources. Keep `dm_notes: color` unless the human attestation is deliberately revised; it may represent remembered information or another off-vault source.
 %%^End%%

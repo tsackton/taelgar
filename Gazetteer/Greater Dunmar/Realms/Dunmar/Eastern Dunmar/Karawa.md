@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/cleanup/text, status/check/lint, status/check/metadata]
+tags: [place, status/cleanup/text, status/check/lint]
 typeOf: settlement
 typeOfAlias: town
 name: Karawa
@@ -49,7 +49,7 @@ The fields: To the southeast of town, some small scale agriculture provides a bi
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "173.141"}
+  - {map: world, locator: {x: 5607, y: 6911}, symbol: auto, label: true, importance: regional}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -72,7 +72,6 @@ Temporal coverage: a rebuilding-era DR 1748 snapshot after the gnoll attacks, wi
 ### Open findings
 
 - [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `kuh-RAH-wah` for Karawa. [[Languages]] gives Dunmari a Hindi or other Indo-Iranian (Persian) analogue; the proposal favors Hindi-style k, a tapped r, a v/w-like consonant, a reduced first a, and open ah vowels. Penultimate prominence is a reading aid, while a Persian-oriented final prominence is an alternative. The name's language, vowel lengths, and stress are not explicitly established. Accept or revise the proposal, then copy the accepted pronunciation to frontmatter and mark the entry `documented`.
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map entry has a blank `locator`. Supply Karawa's verified world-map coordinate in the existing `{map: world, locator: }` entry; the embedded village plan does not establish a world-map hex.
 - [ ] **Warning — temporal.mixed_viewpoints:** The Oasis says “Palm trees provide shade and shelter,” while the rest of the article describes rebuilding after the attacks. [[Session 17 (DuFr)]] records the oasis shade trees chopped down or burned, and [[Scrying Delwath Oct 26]] shows new date palms only beginning to grow in late DR 1748. Clarify the pre-attack and rebuilding states. Copy-ready replacement for that sentence: “Before the gnoll attacks, palms shaded the oasis square. By late DR 1748, new date palms were beginning to grow after the burned trees had been cleared.” No visibility-changing block was applied.
 - [ ] **Warning — coverage.later_material_change:** The caravanserai entry still says a new building “is under construction.” [[Ikram's#Events|Ikram's dated events]] records its completion on January 11th, DR 1749; [[Scrying Delwath Oct 26]] corroborates construction during the article's DR 1748 rebuilding phase. Decide whether to update the account and POV, defer with `status/gameupdate/dufr`, or intentionally retain the DR 1748 snapshot. If updating, the bounded replacement is: “[[Ikram's|The caravanserai]] was largely destroyed in the gnoll attacks. A larger, better-fortified replacement was completed on January 11th, DR 1749.” Alternatively, retain the existing reconstruction account and propose the dated completion as a separate layer: `%%^Date:1749-01-11%%` followed by “The new [[Ikram's|caravanserai]] is complete.” and `%%^End%%`; a human must authorize that visibility change. No game-update tag or Date block was changed automatically.
 

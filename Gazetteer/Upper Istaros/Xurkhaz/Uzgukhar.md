@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Uzgukhar
@@ -41,9 +41,8 @@ Outside the hall of ancestors is the Plaza of Freedom, the central public square
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "179.168"}
+  - {map: world, locator: {x: 6702, y: 7151}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 179.168. I used the city symbol between the Kulthul and Istaros on the Upper Istaros map, matching the two rivers named in the article. %%
 
 %%^Metadata:names:v1%%
 - {name: "Uzgukhar", language: "unknown", pronunciation: "ooz-goo-KHAR", status: "proposed", notes: "A cultural-pattern proposal informed by the Orcish Turkic analogue inherited by Free Orcish in [[Languages]]: u as oo, hard g, kh as a rough back-of-mouth fricative, open ah, and tentative final stress. The People of the Rainbow context supports consulting that naming pattern, but it does not prove the name language or exact in-world phonology; no accepted pronunciation was found in the city, realm, or relevant session records."}
@@ -71,7 +70,6 @@ Temporal coverage: broadly modern description of the city and its durable landma
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map block has an empty `locator`. The reviewed direct sources do not establish a verified world-map hex. Fill the existing entry with the verified coordinate as a quoted string; do not infer it from the realm whereabouts.
 
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `ooz-goo-KHAR` in the persistent name entry. A cultural-pattern proposal informed by the Orcish Turkic analogue inherited by Free Orcish in [[Languages]]: u as oo, hard g, kh as a rough back-of-mouth fricative, open ah, and tentative final stress. The People of the Rainbow context supports consulting that naming pattern, but it does not prove the name language or exact in-world phonology; no accepted pronunciation was found in the city, realm, or relevant session records. If accepted, copy it into frontmatter and mark the existing entry `documented`.
 

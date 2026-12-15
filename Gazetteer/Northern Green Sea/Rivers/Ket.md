@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/ai, status/check/lint, status/check/metadata]
+tags: [place, status/check/ai, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Ket
@@ -34,10 +34,11 @@ A dangerous place - white dragons often lair on the northern shore, and in the w
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Svinjo Mountains"}
-      - {role: outlet, feature: "Green Sea", locator: "106.248"}
+      - {role: source, feature: "Svinjo Mountains", locator: "091.184/30"}
+      - {role: outlet, feature: "Green Sea", locator: "106.248/31"}
+    label: {at: "091.220/30"}
+    importance: continent
 %%^End%%
-%% Map review. Outlet 106.248. I traced the lower Ket from the labeled town of Zvervinka to its mouth on the world map. %%
 
 %%^Metadata:names:v1%%
 - {name: "Ket",language: "unknown",pronunciation: "KET",status: "proposed",notes: "Cautious spelling-based proposal: one syllable, hard k, short e as in set, final t. No source establishes the name's language or pronunciation."}
@@ -61,7 +62,6 @@ Temporal coverage: broadly modern river geography and seasonal conditions; preci
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** Both world-map locators in `Metadata:map:v1` are blank. Supply verified source and outlet coordinates for the Svinjo Mountains and Green Sea endpoints; retain the two directional roles and do not infer coordinates from the river description.
 - [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `KET` in the persistent name entry. It is a cautious one-syllable spelling reading, with hard k, short e as in set, and final t; the name’s language and an explicit pronunciation are unrecorded. If accepted, copy `pronunciation: KET` to frontmatter and set the entry to `status: documented`; otherwise supply the preferred form.
 - [ ] **Warning — correctness.cross_note_conflict:** The climate paragraph fixes freezing to late October–early April, ice depth to four feet, and clearance to early June. [[Climate and Weather Constraints#Green Sea, Skaerhem and Ursk|K27 and its supporting limits]] explicitly leave exact freeze/thaw dates and ice thickness open and reject the old Ket precision. The dated local conditions summarized there and in [[Session 94 (DuFr)]] do not establish a recurring calendar. Reconcile the later adopted constraints with this paragraph. A bounded replacement, retaining the image embed, is: “The river's climate is harsh and highly seasonal. The Ket freezes during the long winter, and the late spring thaw brings weakening ice and flooding. Melting ice and mountain runoff swell the river, flooding nearby lowlands and creating temporary marshes teeming with life. During the warmer months, it runs swift and cold, carrying meltwater and sediment toward the Green Sea.” No exact annual schedule or ice depth is supplied.
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary comment beginning “A dangerous place” contains a coherent public-safe hazard description, while the visible account omits these distinctive dangers. [[Great Northern Forest]] publicly corroborates winter dragon raids and ice worms, but the comment’s more specific lairs and river-road details remain an adoption candidate. Decide whether to add: “White dragons often lair on the Ket’s northern shore, and ice worms use the frozen river as a road in winter.” If adopted, remove the now-duplicated comment; otherwise retain it as unadopted guidance. No encounter mechanics or private local source content is included in this candidate.

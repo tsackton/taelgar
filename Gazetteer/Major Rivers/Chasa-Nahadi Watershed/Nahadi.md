@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Nahadi
@@ -54,12 +54,11 @@ Irrigation ditches and simple norias lift water onto terraced vineyards (produci
 locations:
   - map: world
     endpoints:
-      - {role: source, feature: "Lake Valandros", locator: "135.102"}
-      - {role: outlet, feature: "Metium", locator: "148.098"}
+      - {role: source, feature: "Lake Valandros", locator: {x: 4068, y: 5378}}
+      - {role: outlet, feature: "Metium", locator: {x: 3918, y: 5887}}
     label: {at: {x: 3962, y: 5571}, angle: -82}
     importance: regional
 %%^End%%
-%% Map review. Source 135.102. I used the southern opening of Lake Valandros, where the labeled Nahadi leaves the lake on the V3 world map. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern river geography, navigation, and trade role; the older name derivation is not dated.
@@ -80,7 +79,6 @@ Temporal coverage: broadly modern river geography, navigation, and trade role; t
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The existing map block lacks verified world-map `locator` values for source. Fill those blank values with confirmed coordinates, preserving recorded features and roles.
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** The Geography & Terrain paragraph in the raw-notes Campaign:none block repeats the public natural-levees, western irrigated-fields, and eastern oak-pine-foothills sentence. Remove that duplicated sentence from the hidden paragraph; retain the distinct river-width, backwater, climate, agriculture, and fauna ideas as clearly unadopted planning. Do not promote those ideas into public prose.
 %%^End%%

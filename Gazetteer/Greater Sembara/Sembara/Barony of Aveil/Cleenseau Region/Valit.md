@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint, status/check/mike]
 typeOf: settlement
 typeOfAlias: village
 population: 249
@@ -16,6 +16,8 @@ POV: 1720
 *(Val-le)*
 > [!taelgar-header]
 > (village, in Manor of Valit)
+
+%% @Mike: confirm map location %%
 
 A small village overseen by the castellan of the [[Manor of Valit]] of about 50 houses scattered a little more widely than most of the other villages in the region. There are no walls, although the manor complex is walled and fortified and can shelter the population of the village in times of need. The most notable features of the village are the wooden bridge over the [[Amance Brook]], and the three mills built along the brook, as well as the large two-story wooden manor with several outbuildings, rebuilt about 30 years ago after a fire. The manor complex includes a land registry, a temple to the Wildling, a stable, and a blacksmith. Just under the eaves of the [[Cleenseau Wood]], is another small ancient shrine to the Wildling, said to date back
 ### Notable People
@@ -45,7 +47,6 @@ heading: false
 locations:
   - {map: world, locator: {x: 6117, y: 5639}, symbol: auto, label: true}
 %%^End%%
-%% Map review. 141.154. I used the village labeled “Valit” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1720 village snapshot after Alix Degwyn’s June 12 installation; the current offices and the manor’s relative rebuilding age are read from that point, while earlier history is selective.
@@ -67,5 +68,4 @@ Temporal coverage: a DR 1720 village snapshot after Alix Degwyn’s June 12 inst
 - [ ] **Warning — editorial.prose_clarity:** The first paragraph ends “Just under the eaves of the [[Cleenseau Wood]], is another small ancient shrine to the Wildling, said to date back” with no date or completed claim. Complete it from established evidence, or use the bounded candidate “Just under the eaves of the [[Cleenseau Wood]] is another small ancient shrine to the Wildling.” This preserves the shrine without inventing an age.
 - [ ] **Warning — correctness.cross_note_conflict:** The village describes “the three mills” beside the brook, whereas [[Manor of Valit#Economy]] names a small papermill and “three other mills” grinding grain; that same source’s opening also says three mills. Confirm whether the papermill is included in the three or is a fourth mill before changing either account. Nearby review-comment candidate: `%% Mill count unresolved: [[Valit]] and the opening of [[Manor of Valit]] say three mills; [[Manor of Valit#Economy]] describes a papermill plus three other grain mills. Confirm whether these describe the same set. %%`
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing `%%^Campaign:None%%` marker is a noncanonical spelling. Proposed marker: `%%^Campaign:none%%`, with its existing body and end marker preserved exactly. Apply only after human approval or proof of equivalent filtered visibility; this lint preserves the original sentinel.
-- [ ] **Warning — metadata.map_location_missing:** The settlement map entry has a blank locator. Supply `locations: [{map: world, locator: <confirmed locator>}]` from an established map position.
 %%^End%%

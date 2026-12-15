@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:04:00-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Songara
@@ -26,9 +26,8 @@ Songara's economy is based on trade, but it has seen its wealth and power dimini
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "167.122"}
+  - {map: world, locator: {x: 4845, y: 6677}, symbol: auto, label: true, importance: regional}
 %%^End%%
-%% Map review. 167.122. The settlement symbol beside “Songara” on the labeled Taelgar V3 world map gives this square. %%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern geography and economic role, with historical background; the DR 1749 war and division of Dunmar are not incorporated.
@@ -50,7 +49,6 @@ Temporal coverage: broadly modern geography and economic role, with historical b
 **Underdeveloped**: the article omits Songara’s established DR 1749 military outcome and its place in Sura’s central and eastern kingdom after Dunmar’s division. A short recent-history/current-allegiance paragraph and an agreed temporal viewpoint are the smallest useful addition. The existing geography and horse-trade account provides a useful foundation; no separate uninvented central dimension is asserted.
 
 ### Open findings
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map block is now present, but its `locator` is blank. Supply the supported world-map position in `- {map: world, locator: <coordinate>}`; no coordinate was established by the consulted textual sources.
 
 - [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `sohn-GAH-rah`. No name-specific pronunciation or language attestation was found in the target, regional references, or the place-name draft. The Dunmari cultural context supplies the Hindi or Persian analogue in [[Languages]]; this proposal favors Hindi: `o` is read oh, `ng` is the voiced cluster in “finger”, `g` is hard, and the two `a` vowels are rendered ah. Stress and vowel lengths remain tentative; a Persian-informed adaptation could stress the final syllable. Confirm or revise the complete pronunciation, then mark the entry documented and copy the accepted primary pronunciation to frontmatter. Keep `language: unknown` unless the name’s language is established.
 
