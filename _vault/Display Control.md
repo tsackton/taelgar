@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # Display Control
 *last update: Dec 15th 2025*
 
@@ -339,7 +336,7 @@ These keys are templates for party‑meeting lines driven by `campaignInfo`:
 
 Per‑entry overrides in `campaignInfo`, using `format`, replace the defaults. 
 
-Canonical campaign codes and party-page mappings are maintained in [[_vault/Campaign Registry]] and `_tools/Config/campaign-registry.json`. `campaignInfo`, `knownTo`, and campaign blocks use the registry's lowercase codes.
+Canonical campaign codes and party-page mappings are maintained in [[Campaign Registry]] and `_tools/Config/campaign-registry.json`. `campaignInfo`, `knownTo`, and campaign blocks use the registry's lowercase codes.
 
 ---
 

@@ -44,7 +44,7 @@ Use the following `status/check/*` tags for open reviews.
 
 The Taelgar note linter preserves `status/check/name` as independent human-review state. It never uses the tag as evidence for `Metadata:names:v1` or as the basis of a name-metadata finding.
 
-- `check/ai` marks an agent-created or agent-edited note awaiting human review. Even a one-word body edit on an ordinary note qualifies. A human can instead designate a note to be kept in generated form using the [[_vault/Note Categorization#AI tags|AI tag family]]. Routine edits to designated notes skip this review flag.
+- `check/ai` marks an agent-created or agent-edited note awaiting human review. Even a one-word body edit on an ordinary note qualifies. A human can instead designate a note to be kept in generated form using the [[Note Categorization#AI tags|AI tag family]]. Routine edits to designated notes skip this review flag.
 - `check/lint`: indicates the Taelgar Note Linter found issues to correct on this page; see the lint block for more. 
 - `check/mike`, `check/tim`: indicates the page is staged for review and might have questions about what is canonical. *Should usually have a comment indicating what needs to be checked.*
 - `check/metadata` marks a specific metadata value awaiting human confirmation, whoever entered it. For a frontmatter-only edit, add the tag when an agent independently chooses a value. Skip adding it when the user approved the values, approved an exact rule that determines them, or explicitly accepted the agent’s judgment for the batch. Clear it after a human has reviewed the outstanding values. A note can also have `status/cleanup/metadata` for separate work still to do.
@@ -53,7 +53,7 @@ The Taelgar note linter preserves `status/check/name` as independent human-revie
 
 Use `status/gameupdate/<campaign ID>` when play established a material change and a human decided to update the article later. Record the event and its source in a short `%%` comment so the task survives replacement of the Lint block. Each campaign tag needs its own reason. For an older tag with no recorded reason, confirm what update was intended.
 
-Use the ID from [[_vault/Campaign Registry]]. Examples include `adma` for [[Addermarch Campaign]], `clee` for [[Cleenseau Campaign]], `dufr` for [[Dunmari Frontier Campaign]], `grli` for [[Great Library Campaign]], and `chasm` for Into the Chasm.
+Use the ID from [[Campaign Registry]]. Examples include `adma` for [[Addermarch Campaign]], `clee` for [[Cleenseau Campaign]], `dufr` for [[Dunmari Frontier Campaign]], `grli` for [[Great Library Campaign]], and `chasm` for Into the Chasm.
 
 A session can prompt a re-lint of affected notes. An older `POV` helps identify candidates. When lint finds a later material change, the human can update the article, defer the update with this tag, or keep the earlier snapshot. Completing the update or choosing to keep the snapshot closes that campaign’s task. See [[Taelgar Note Linter#Status disposition]].
 

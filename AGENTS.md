@@ -87,7 +87,7 @@ If the user explicitly requests preservation for review, put **all pre-edit body
 
 If the new metadata would make an existing statement inaccurate, preserve the statement and identify the discrepancy in a short nearby `%%` comment. Adding that comment counts as a body edit on that note.
 
-Before changing metadata, review [[_vault/Note Categorization]] and [[Metadata Specification]].
+Before changing metadata, review [[Note Categorization]] and [[Metadata Specification]].
 
 - Frontmatter occurs once, at the top. Use the current appropriate template for new notes.
 - Follow the exact field-group order and YAML list/dictionary formatting in [[Taelgar Note Linter#Frontmatter]]. This formatting reference does not authorize a lint or unrelated normalization.
@@ -97,7 +97,7 @@ Before changing metadata, review [[_vault/Note Categorization]] and [[Metadata S
 
 ### Status lifecycle
 
-Apply these rules to the destination Markdown content note. An `ai` designation is the YAML tag `ai` or any `ai/…` descendant. See [[_vault/Note Categorization#AI tags|AI tags]] for their meanings. Only a human may add, remove, or change an existing note’s designation.
+Apply these rules to the destination Markdown content note. An `ai` designation is the YAML tag `ai` or any `ai/…` descendant. See [[Note Categorization#AI tags|AI tags]] for their meanings. Only a human may add, remove, or change an existing note’s designation.
 
 Keep the review dashboards in `_review/` and their index `_vault/Map of Content.md` tagless. Their queries can reference the tags they display.
 
@@ -113,7 +113,7 @@ Keep the review dashboards in `_review/` and their index `_vault/Map of Content.
 
 Preserve any `status/check/ai` tag that was present before the batch. Apply the normal body-edit rule to any additional edits.
 
-**Metadata review.** For an authorized frontmatter-only edit, add or retain `status/check/metadata` when an agent independently chooses a value that awaits human confirmation. Skip adding the tag when the user approved the values, approved an exact rule that determines them, or explicitly accepted the agent’s judgment for the batch. Permission to carry out a batch leaves independently chosen values subject to review unless the user also accepts those judgments. Use `status/cleanup/metadata` for identified work still to do. See [[_vault/Note Status]].
+**Metadata review.** For an authorized frontmatter-only edit, add or retain `status/check/metadata` when an agent independently chooses a value that awaits human confirmation. Skip adding the tag when the user approved the values, approved an exact rule that determines them, or explicitly accepted the agent’s judgment for the batch. Permission to carry out a batch leaves independently chosen values subject to review unless the user also accepts those judgments. Use `status/cleanup/metadata` for identified work still to do. See [[Note Status]].
 
 Preserve existing status tags unless the user or an approved workflow explicitly authorizes a change. Flag apparently obsolete tags for human review. In `review-stub-staging`, the human’s choice after full-page approval applies to the text being saved. Discord source exports follow their existing trimming rule. Support files such as `AGENTS.md`, `SKILLS.md`, scripts, and configuration are outside content-note tagging.
 

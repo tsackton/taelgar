@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T11:22:11-04:00"
 lintVersion: "3.5"
-tags: [meta, status/check/mike, status/check/ai]
+tags: [meta, status/check/mike]
 name: "Player's Guide"
 dm_owner: joint
 dm_notes: none

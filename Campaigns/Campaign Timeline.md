@@ -1,5 +1,5 @@
 ---
-tags: [meta, status/check/ai]
+tags: [meta]
 name: Campaign Session Timeline
 noPublish: true
 ---

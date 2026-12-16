@@ -1,6 +1,3 @@
----
-tags: [meta, status/check/ai]
----
 # Session Statistics Utility Proposal
 
 > [!info] Implementation proposal · 11 December 2026
@@ -29,7 +26,7 @@ Keep source paths and fingerprints with the rows. A fight that continues into th
 
 ## How to calculate the numbers
 
-1. Follow [[_vault/Campaign Registry#Session bundles and notes|the registry conventions]] through `taelgar.campaigns` and `taelgar.sessions`. Use the actual manifest stem for adjacent files. Preserve point identifiers such as `12.10` and sort them with `session_sort_key`.
+1. Follow [[Campaign Registry#Session bundles and notes|the registry conventions]] through `taelgar.campaigns` and `taelgar.sessions`. Use the actual manifest stem for adjacent files. Preserve point identifiers such as `12.10` and sort them with `session_sort_key`.
 2. Validate the transcript, segment and combat references against their source files. Report missing or stale inputs by session and identify the affected measures. Keep valid independent results. A verified session with no combat has zero encounters. Missing evidence leaves the corresponding value blank.
 3. Share the timing calculation with [the session review renderer](../../.agents/skills/extract-session-structure/scripts/render_review.py). Move its timing functions into a shared module and expose elapsed time per segment as well as category totals. Count internal pauses, assign overlap once to the earlier block, and report gaps separately. Keep legacy gameplay totals intact when finer classifications are unavailable.
 4. Divide combat time by recording length and by classified elapsed time in separately labeled columns. Divide encounter duration by recorded rounds for average pace. For the per-PC measure, divide again by the number of distinct roster PCs matched to regular turns. Flag uncertain matches and leave undefined ratios blank. Individual rounds have no measured start and end times.

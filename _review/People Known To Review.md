@@ -4,7 +4,7 @@ Choose a campaign and start with **Evidence, missing knownTo**. Filter to sessio
 
 The list includes indexed `#person` notes throughout the vault. A registered campaign index counts as evidence for its own campaign. Other sources use their authored `campaign` or their registered folder. Session notes, other campaign pages (including planning), and interaction records supply different evidence for a human decision about party knowledge. The **Marked known** group uses the authored `knownTo` field.
 
-Campaigns and directories come from [[_vault/Campaign Registry]] and its configuration. See [[Metadata Specification#Campaign Association and Party Knowledge|Campaign Association and Party Knowledge]] for the meaning of the field. Requires Dataview JavaScript queries; tables update when Dataview refreshes after note edits.
+Campaigns and directories come from [[Campaign Registry]] and its configuration. See [[Metadata Specification#Campaign Association and Party Knowledge|Campaign Association and Party Knowledge]] for the meaning of the field. Requires Dataview JavaScript queries; tables update when Dataview refreshes after note edits.
 
 ```dataviewjs
 const helpers = {};

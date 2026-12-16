@@ -30,4 +30,4 @@
 - [[Link Cleanup]], [[Dangling Links]], and [[Unresolved Links]] — inspect links into development material and missing targets.
 - [[Recent Changes]] and [[Recently Created]] — browse recently edited or added notes.
 
-See [[_vault/Note Status]] for the tag definitions.
+See [[Note Status]] for the tag definitions.

@@ -18,12 +18,38 @@ POV: 1748
 The Chasa river valley is a broad, fertile basin extending some 500 miles east from [[Chardon]] along the [[Chasa|Chasa River]], to the borders of the [[Elderwood]]. It is one of the oldest and most prosperous parts of the [[Chardonian Empire]], and one of its primary agricultural heartlands, where terraced vineyards, fruit trees, fields of grain, and cattle pastures spread from banks of the river. The valley is densely settled and largely peaceful; the Chasa sees a busy river trade connecting the productive interior to the [[Gulf of Chardon]]. Towards the eastern edge of the empire, the land is increasingly wooded, sparsely populated, and occasionally militarized. 
 
 %% think Willamette Valley, Burgundy, Central Valley, etc. Climate is mild, a mix of Mediterranean and oceanic (Koppen Cfb/Csb), with wet winters and warm, sunny summers. %%
-
 ## Geography and Climate
 
 The [[Chasa]] flows west from the foothills of the [[Sentinel Range|Sentinels]], passing through the outskirts of the [[Elderwood]] before reaching the agricultural heartlands, then gathering the [[Nahadi]] at [[Metium]], where the river turns broad and slow as it passes [[Chardon]] and empties into the [[Gulf of Chardon]]. Numerous smaller tributaries join the Chasa along its route, carving the broad, gently sloping countryside and watering the fields, pastures, and woodlots that dot the valley. Winters are mild and rainy; summers are dry and sunny. By late summer, the river is low, but the orchards and vineywards drip with fruit. In the upper Chasa, the Elderwood forms an extensive evergreen forest, strangely misty even in the height of summer, where towering trees are prized for their great beauty and their economic potential to feed the needs of the great Chardon navy and the merchant fleet it protects. 
 
 ## Agriculture and Settlement
+
+The entire Chasa valley is highly productive agricultural land, though the specific crops and settled landscapes change over its length. In the broad rolling hills of the lower Chasa, vineyards and terraced hillsides share space with rolling fields of grain, especially near [[Metium]] which is famed for its wine. Across the middle Chasa, vineyard gradually give way to orchards, apricots, and berries, with cattle pasture and dairy farms around [[Erlona]]. The drier land of the upper Chasa is home to pasture, sheep, and cattle, and mixed forests that give way to the timber country around [[Arendum]]. 
+
+Much of the land of the Chasa valley is farmed by independent smallholders, though tenant farms and large agricultural estates are not exactly rare. The valley is a patchwork: a smallhold pastureland of a retired soldier, a long-established family-owned orchard, and a large aristocratic cattle estate and dairy worked by paid labor and tenant farmers all may share space along the Chasa. 
+
+%% The general idea here is a relatively commercialized agricultural economy, with more or less free movement of money, goods, and labor. While wealthy landowners exist, and close to Chardon many large country estates may be found, this isn't a feudal economy and serfdown does not exist %%
+
+### Villages, Market Towns, and Cities
+
+The Chasa valley is densely settled, and villages can be found every few miles, often just a small collection of houses around a common pasture and a temple or shrine, occasionally supporting a smith or brewer. Villages, unsurprisingly, cluster near water, and more than few day's walk from the river and its tributaries, the land grows emptier and wilder. Temple stewards often serve as the principle local authority here, albeit an informal one. 
+
+Imperial chartered market towns are common, too, often every 15 miles or so, putting most villages within a few hours walk of a market. These larger towns are often styled after Chardonian legion camps: regular street grids, market squares, public baths, a central temple of the [[Mos Numena Pantheon|Eight Divines]], and sometimes a garrison, though only the larger towns can support a wooden pallisade. Many of these market towns trace their history to the aftermath of the [[Conclave War]] and the reconquest of the Chasa valley. 
+
+%% The basic idea here is that the market towns are usually imperial charters not manor-style estates, and typically have some imperial bureaucracy to support them, including things like garrisons and local magistrates, who collect tax; there are probably tax farmers too. Defense is provided by the legions, along with things like road maintenance, but the vibe is supposed to feel more bureaucratic than feudal. Some notes suggest election of town magistrates, though appointment by provincial governors is also possible. %%
+
+There are four large cities east of Chardon along the river: [[Metium]], [[Erlona]], [[Arkad]], and [[Arendum]]. 
+
+### Provincial Adminstration
+
+The Chasa valley broadly speaking is divided into three imperial provinces, each ruled by a proconsul appointed by the Magistros. The lower Chasa, including the city of [[Chardon]] and [[Metium]], is part of the Chardon province. The middle Chasa, from east of Metium, is part of the Chasa province, with a provincial captial at [[Erlona]]. The upper Chasa is part of the [[Elderwood]] province, with a provincial captial at [[Arkad]]. 
+
+%% this probably needs to be checked with Curia of 42 and Chardonian politics notes %%
+
+%% provincial boundaries are deliberately loose pending a detailed regional map. provincial names could be spun as the Common translations if desired %%
+
+## Trade and Industry
+
 
 
 ---

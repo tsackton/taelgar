@@ -57,6 +57,6 @@ Temporal coverage: broadly modern reference to the figurine's appearance and beh
 
 ### Open findings
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The campaign opening marker remains `%%^Campaign:dufr%%`. [[_vault/Campaign Registry]] requires the canonical lowercase code. Replace only that marker with `%%^Campaign:dufr%%`, keeping its contents and closing marker. The visibility-sensitive change remains a human proposal.
+- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The campaign opening marker remains `%%^Campaign:dufr%%`. [[Campaign Registry]] requires the canonical lowercase code. Replace only that marker with `%%^Campaign:dufr%%`, keeping its contents and closing marker. The visibility-sensitive change remains a human proposal.
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary header comment beginning “there are many figurines of wondrous power across Taelgar” contains a coherent account of the wider item class that is absent from visible prose. It is a shared editorial account, not independent canonical evidence. For human adoption, add: “Figurines of wondrous power are created by several methods across Taelgar; some are unique, while others follow standard forms.” This would situate this figurine within its wider class. Retain the comment’s unadopted claim about ease of creation as editorial guidance unless separately approved.
 %%^End%%

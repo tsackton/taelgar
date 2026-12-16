@@ -39,7 +39,7 @@ Each list entry is a mapping. Every field within an entry must match the same so
 | --- | --- |
 | `folder` | A vault-relative folder and its descendants. |
 | `note` | A note name, path, or quoted wikilink. |
-| `type` | The source note’s descriptive tag, such as `event`, `person`, `place`, or `session-note`. Use the canonical type names from [[_vault/Note Categorization]]. |
+| `type` | The source note’s descriptive tag, such as `event`, `person`, `place`, or `session-note`. Use the canonical type names from [[Note Categorization]]. |
 | `knownTo` | A campaign from the source note’s authored `knownTo` list. |
 | `campaign` | The campaign recorded in the source note’s `campaign` field. |
 

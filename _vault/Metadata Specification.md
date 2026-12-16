@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # Metadata Specification
 *last update: Dec 1st 2026*
 
@@ -13,23 +10,23 @@ Some brainstorming and ideas:
 
 ### Core Universal Fields
 
-- `tags` is an inline YAML list, for example `tags: [person]`. Most notes require a descriptive tag from [[_vault/Note Categorization]]. Add [[_vault/Note Status|status tags]] when applicable. The optional [[_vault/Note Categorization#AI tags|AI tag family]] identifies notes intentionally kept in generated form.
-- `dm_owner`: String indicating who is responsible for the page. The reviewable accepted-value list lives in [[_vault/Note Status]].
-- `dm_notes`: Human attestation indicating whether useful private, non-shared DM information remains that is not already captured in the shared or public note or its shared backlinks. The reviewable accepted-value list lives in [[_vault/Note Status]]; linting does not adjudicate between the positive values or automatically change an attestation. Batch preparation mechanically dossiers matching `_DM_` Markdown notes and clusters duplicate contexts without discarding source paths. For the negative value, a genuine cluster with plausible recoverable material receives a private chat-only summary and copy-ready candidate so the human can judge both the material and the continued accuracy of the attestation; matching but unhelpful clusters remain traceable temporary evidence without user-facing output. A positive value plus no confirmed matches receives a verification suggestion. Confirmed positive-attestation matches are always reported as exact source links: mechanically inserted as separate dash-bulleted wikilinks in an independently open Lint block, or listed in the mechanically generated private handoff when the note is clean. Private content never enters the Git-shared report, and privacy review is a quick semantic sanity check rather than raw-text overlap proof. Once reviewed under the adopted `dmNotesReviewVersion`, `lintedAt` validates the attestation until a matching `_DM_` file is modified later or the minimum review version is raised. In-note `%%SECRET[v2:2813636d58fe60b6f07f9b3fae26e409]%%`, ordinary comments, and `Campaign:none` blocks never count as positive external evidence and never affect the candidate-based review. `SECRET` blocks are nevertheless eligible for the same private chat-only recovery handoff. See: [[_vault/Note Status]] and [[Taelgar Note Linter]].
-- `name`: Canonical page name used by display code. If omitted, the file name is used. This frontmatter field does not replace the persistent `Metadata:names:v1` block required when the note's subject is a named in-world thing or work; see [[_vault/Name Metadata]].
+- `tags` is an inline YAML list, for example `tags: [person]`. Most notes require a descriptive tag from [[Note Categorization]]. Add [[Note Status|status tags]] when applicable. The optional [[Note Categorization#AI tags|AI tag family]] identifies notes intentionally kept in generated form.
+- `dm_owner`: String indicating who is responsible for the page. The reviewable accepted-value list lives in [[Note Status]].
+- `dm_notes`: Human attestation indicating whether useful private, non-shared DM information remains that is not already captured in the shared or public note or its shared backlinks. The reviewable accepted-value list lives in [[Note Status]]; linting does not adjudicate between the positive values or automatically change an attestation. Batch preparation mechanically dossiers matching `_DM_` Markdown notes and clusters duplicate contexts without discarding source paths. For the negative value, a genuine cluster with plausible recoverable material receives a private chat-only summary and copy-ready candidate so the human can judge both the material and the continued accuracy of the attestation; matching but unhelpful clusters remain traceable temporary evidence without user-facing output. A positive value plus no confirmed matches receives a verification suggestion. Confirmed positive-attestation matches are always reported as exact source links: mechanically inserted as separate dash-bulleted wikilinks in an independently open Lint block, or listed in the mechanically generated private handoff when the note is clean. Private content never enters the Git-shared report, and privacy review is a quick semantic sanity check rather than raw-text overlap proof. Once reviewed under the adopted `dmNotesReviewVersion`, `lintedAt` validates the attestation until a matching `_DM_` file is modified later or the minimum review version is raised. In-note `%%SECRET[v2:2813636d58fe60b6f07f9b3fae26e409]%%`, ordinary comments, and `Campaign:none` blocks never count as positive external evidence and never affect the candidate-based review. `SECRET` blocks are nevertheless eligible for the same private chat-only recovery handoff. See: [[Note Status]] and [[Taelgar Note Linter]].
+- `name`: Canonical page name used by display code. If omitted, the file name is used. This frontmatter field does not replace the persistent `Metadata:names:v1` block required when the note's subject is a named in-world thing or work; see [[Name Metadata]].
 - `aliases`: List of alternate names for the subject, including accented forms and alternate identities. Useful for search, display, and metadata matching. Obsidian bare wikilinks resolve filenames, not frontmatter aliases.
-- `pronunciation`: Human‑readable pronunciation guide (e.g. `yoo-VAHN-tee`). The value must be an actual pronunciation. Accepted primary pronunciations belong here; language, derivation, alternate forms, and proposed pronunciations are recorded in the persistent block described by [[_vault/Name Metadata]]. An obvious name, descriptive title, or other contextual exemption omits the pronunciation field rather than using `obvious`, `title`, `meta`, or `inherited from ...` as a value; that exemption does not remove a required name block.
+- `pronunciation`: Human‑readable pronunciation guide (e.g. `yoo-VAHN-tee`). The value must be an actual pronunciation. Accepted primary pronunciations belong here; language, derivation, alternate forms, and proposed pronunciations are recorded in the persistent block described by [[Name Metadata]]. An obvious name, descriptive title, or other contextual exemption omits the pronunciation field rather than using `obvious`, `title`, `meta`, or `inherited from ...` as a value; that exemption does not remove a required name block.
 - `image`: Lead image filename (and optionally path) associated with the page (e.g. `egnir-small.webp`). Not used by any core header generation functions but very useful in data view tables, i.e. of items.
 
 ### Classification and Type Fields
 
-- `typeOf`: Primary type classification for the page (e.g. `settlement`, `region`, `war`, `mirror`, `mystery cult`, `skyship`). Required for many descriptive tags and used by header scripts and dataview queries. Controlled vocabulary; see: [[_vault/Note Categorization]].
-- `species`: Species of a person or creature (e.g. `human`, `elf`, `orc`). Used as an alias for typeOf on `person` pages. This should usually match the name or an alias of a creature page, and will generate a link in the header if it matches. See: [[_vault/Note Categorization]].
-- `typeOfAlias`: Human‑friendly display string for `typeOf` (e.g. “mountain range”, “city”). Free text, not controlled. Used to provide more specific and more useful header text than a plain `typeOf` value. See: [[_vault/Note Categorization]].
-- `subTypeOf`: Optional secondary classification within a note’s `typeOf`. See [[_vault/Note Categorization]].
-- `subspecies`: A distinct subdivision of a person’s `species`. Use `ancestry` for a cultural distinction. See [[_vault/Note Categorization]].
-- `speciesAlias`: Display wording for a person’s species when the header needs a different label from the stored `species` value. See [[_vault/Note Categorization]].
-- `ancestry`:Cultural or ancestry descriptor (e.g. `Chardonian`, `Sembaran`, `Dunmari`, `Dwarven`). Can potentially be used on any note. This should usually match the name or alias of a culture or realm page, and will generate a link in the header if it matches. See: [[_vault/Note Categorization]].
+- `typeOf`: Primary type classification for the page (e.g. `settlement`, `region`, `war`, `mirror`, `mystery cult`, `skyship`). Required for many descriptive tags and used by header scripts and dataview queries. Controlled vocabulary; see: [[Note Categorization]].
+- `species`: Species of a person or creature (e.g. `human`, `elf`, `orc`). Used as an alias for typeOf on `person` pages. This should usually match the name or an alias of a creature page, and will generate a link in the header if it matches. See: [[Note Categorization]].
+- `typeOfAlias`: Human‑friendly display string for `typeOf` (e.g. “mountain range”, “city”). Free text, not controlled. Used to provide more specific and more useful header text than a plain `typeOf` value. See: [[Note Categorization]].
+- `subTypeOf`: Optional secondary classification within a note’s `typeOf`. See [[Note Categorization]].
+- `subspecies`: A distinct subdivision of a person’s `species`. Use `ancestry` for a cultural distinction. See [[Note Categorization]].
+- `speciesAlias`: Display wording for a person’s species when the header needs a different label from the stored `species` value. See [[Note Categorization]].
+- `ancestry`:Cultural or ancestry descriptor (e.g. `Chardonian`, `Sembaran`, `Dunmari`, `Dwarven`). Can potentially be used on any note. This should usually match the name or alias of a culture or realm page, and will generate a link in the header if it matches. See: [[Note Categorization]].
 
 ### Temporal and Chronology Fields
 
@@ -95,7 +92,7 @@ For session notes to generate headers and indexes:
 
 #### Campaign Association and Party Knowledge
 
-The website and Taelgarverse Obsidian plugin resolve campaign IDs against [[_vault/Campaign Registry]]. The registered campaign directory supplies a default according to the note's primary descriptive tag. These rules compute values when reading the note. The vault validator checks authored fields, and raw Dataview field queries read the YAML.
+The website and Taelgarverse Obsidian plugin resolve campaign IDs against [[Campaign Registry]]. The registered campaign directory supplies a default according to the note's primary descriptive tag. These rules compute values when reading the note. The vault validator checks authored fields, and raw Dataview field queries read the YAML.
 
 | Note type | `campaign` | `knownTo` |
 | --- | --- | --- |
@@ -186,7 +183,7 @@ Authorial campaign stories typically have:
 
 ## Map Metadata Specification
 
-Use one persistent `Metadata:map:v2` block per place note, following the article and immediately before the Lint block when present. The block is required for the place types declared by `linterMapRequiredPlaceTypes` in [[_vault/Note Categorization]]. Its `locations` list has at most one entry for each map. Write a single YAML document using plain values, mappings and lists. Use `true` for a visible label and quote square addresses. Omit YAML directives, tags and aliases.
+Use one persistent `Metadata:map:v2` block per place note, following the article and immediately before the Lint block when present. The block is required for the place types declared by `linterMapRequiredPlaceTypes` in [[Note Categorization]]. Its `locations` list has at most one entry for each map. Write a single YAML document using plain values, mappings and lists. Use `true` for a visible label and quote square addresses. Omit YAML directives, tags and aliases.
 
 Each entry names its `map`. On the world map, `locator` is either an exact native Photoshop pixel, with X increasing east and Y increasing south, or a quoted square. `"002.002"` and `"01.01.11"` identify the same 40-pixel square. Add a suffix such as `/03` to select a 10-pixel square. Omit `locator` or leave its value blank when the geographic position is unknown.
 
@@ -461,7 +458,7 @@ Use `campaignInfo` to record when and how a campaign interacted with a subject. 
 ### Object Fields
 
 The following object fields are used to define a campaignInfo entry; see Derived Campaign Interactions, below:
-- `campaign` (required): canonical lowercase short code for the campaign (e.g., `dufr`, `clee`, `grli`) from [[_vault/Campaign Registry]]. Used both for display and to match campaign configuration. Output lines are wrapped in campaign blocks with this code.
+- `campaign` (required): canonical lowercase short code for the campaign (e.g., `dufr`, `clee`, `grli`) from [[Campaign Registry]]. Used both for display and to match campaign configuration. Output lines are wrapped in campaign blocks with this code.
 - `date` (required for display): the in-world date of the interaction. Use the standard date format.
 - `type`: describes the interaction itself (e.g., `met`, `killed`, `freed`, `seen`, `attended his lecture`). Defaults to `seen` when omitted. 
 - `person`: optional override for who did the interacting. If omitted, defaults to the `campaign` code (which is then resolved to a page via NameManager and linkmap). Typically used when only a specific PC should appear in the output line. 

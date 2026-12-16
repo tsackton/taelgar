@@ -11,7 +11,7 @@ Put at most one roster fence on the campaign’s registered index. An empty fenc
 ```
 ````
 
-On another note, give the lowercase ID from the [[_vault/Campaign Registry|Campaign Registry]]. Display options apply to that copy. The following example lists the member characters of core Addermarch players.
+On another note, give the lowercase ID from the [[Campaign Registry|Campaign Registry]]. Display options apply to that copy. The following example lists the member characters of core Addermarch players.
 
 ````markdown
 ```taelgar-roster

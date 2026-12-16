@@ -1,6 +1,3 @@
----
-tags: [meta, status/check/ai]
----
 # Event Timeline Mention Filter Proposal
 
 > [!info] Deferred proposal · 11 December 2026

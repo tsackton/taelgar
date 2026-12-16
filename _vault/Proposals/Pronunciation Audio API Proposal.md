@@ -11,7 +11,7 @@ The API supplies speech generation, a capability beyond the existing text-based 
 
 ## Existing foundation
 
-[[_vault/Name Metadata]] defines accepted pronunciations and the distinction between documented, inferred, proposed, disputed, and unresolved name information. Accepted primary pronunciations belong in frontmatter; alternate forms and proposals can appear in `Metadata:names:v1` blocks.
+[[Name Metadata]] defines accepted pronunciations and the distinction between documented, inferred, proposed, disputed, and unresolved name information. Accepted primary pronunciations belong in frontmatter; alternate forms and proposals can appear in `Metadata:names:v1` blocks.
 
 Use those existing conventions. This tool does not invent pronunciations or adopt pending proposals. When the written sources disagree or a name lacks an accepted pronunciation, return it for ordinary name review. Placeholder values such as “obvious” are not speech-generation instructions.
 

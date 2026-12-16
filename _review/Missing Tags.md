@@ -2,7 +2,7 @@
 
 Excludes pages in assets and pages in `_` directories. Includes campaigns. 
 
-See [[_vault/Note Categorization]] for the list of well-known tags. When changing that list, please update the data-query here.
+See [[Note Categorization]] for the list of well-known tags. When changing that list, please update the data-query here.
 
 ```dataview
 TABLE split(file.path,"/",1)[0] as Folder, length(file.inlinks) as Backlinks

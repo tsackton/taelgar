@@ -4,7 +4,7 @@ Use the singular `taelgar-session` fence to show a campaign’s play history in 
 
 ## Define a history and reuse it
 
-Put at most one session fence on the registered campaign index. An empty fence there derives the history from the vault. On other notes, supply the lowercase ID from the [[_vault/Campaign Registry|Campaign Registry]]. Display options apply to that copy. For example, this view shows only Addermarch adventures and solos alongside selected campaign summary fields.
+Put at most one session fence on the registered campaign index. An empty fence there derives the history from the vault. On other notes, supply the lowercase ID from the [[Campaign Registry|Campaign Registry]]. Display options apply to that copy. For example, this view shows only Addermarch adventures and solos alongside selected campaign summary fields.
 
 ````markdown
 ```taelgar-session

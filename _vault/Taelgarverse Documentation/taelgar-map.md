@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # `taelgar-map`
 
 Use a `taelgar-map` block to embed an interactive map in Obsidian and on the Taelgarverse website. Use a version 2 manifest for artwork registered to the Taelgar world map, or an image-and-bounds block for a standalone map with its own coordinate scale.

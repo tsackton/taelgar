@@ -19,7 +19,7 @@ Other notes could reuse either view. A campaign introduction might show just the
 | Session-specific attendance | Record it with the session. Both the sessions view and the roster’s appearance links read that evidence. A substitute at one sitting leaves the PC’s usual player intact. |
 | Estimates, disputes, and research citations | Keep the qualification and source with the fact. Detailed reconstructions and private correspondence can stay in their existing nonpublic sections of the index. |
 
-The lowercase ID in `_tools/Config/campaign-registry.json` identifies the owning index. Each block type would have one defining block on that page. An empty defining block asks for the ordinary derived view. Elsewhere, `campaign: grli` means “read Great Library’s definition and render it here.” Display options apply only to that occurrence. The renderer should flag overrides entered on a secondary page or two competing definitions on the index. See [[_vault/Campaign Registry|Campaign Registry]].
+The lowercase ID in `_tools/Config/campaign-registry.json` identifies the owning index. Each block type would have one defining block on that page. An empty defining block asks for the ordinary derived view. Elsewhere, `campaign: grli` means “read Great Library’s definition and render it here.” Display options apply only to that occurrence. The renderer should flag overrides entered on a secondary page or two competing definitions on the index. See [[Campaign Registry|Campaign Registry]].
 
 ## `taelgar-roster`
 

@@ -1,6 +1,6 @@
 # AI Designations
 
-Within each [[_vault/Note Categorization#AI tags|AI designation]], notes are grouped by top-level folder and listed alphabetically. A note with two designations appears under both. Open [[AI Review]] for edits awaiting human review.
+Within each [[Note Categorization#AI tags|AI designation]], notes are grouped by top-level folder and listed alphabetically. A note with two designations appears under both. Open [[AI Review]] for edits awaiting human review.
 
 ```dataviewjs
 const groups = new Map();
