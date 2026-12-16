@@ -8,12 +8,14 @@ pronunciation: CHA-sa
 whereabouts: Chardonian Empire
 dm_owner: tim
 dm_notes: color
-POV: 1748
+POV: 1750
 ---
 # The Chasa River Valley
 *(CHA-sa)*
 > [!taelgar-header]
 > (region, in Chardonian Empire)
+
+%% @Codex: add links anywhere it is useful %%
 
 The Chasa river valley is a broad, fertile basin extending some 500 miles east from [[Chardon]] along the [[Chasa|Chasa River]], to the borders of the [[Elderwood]]. It is one of the oldest and most prosperous parts of the [[Chardonian Empire]], and one of its primary agricultural heartlands, where terraced vineyards, fruit trees, fields of grain, and cattle pastures spread from banks of the river. The valley is densely settled and largely peaceful; the Chasa sees a busy river trade connecting the productive interior to the [[Gulf of Chardon]]. Towards the eastern edge of the empire, the land is increasingly wooded, sparsely populated, and occasionally militarized. 
 
@@ -32,49 +34,92 @@ Much of the land of the Chasa valley is farmed by independent smallholders, thou
 
 ### Villages, Market Towns, and Cities
 
-The Chasa valley is densely settled, and villages can be found every few miles, often just a small collection of houses around a common pasture and a temple or shrine, occasionally supporting a smith or brewer. Villages, unsurprisingly, cluster near water, and more than few day's walk from the river and its tributaries, the land grows emptier and wilder. Temple stewards often serve as the principle local authority here, albeit an informal one. 
+The Chasa valley is densely settled, and villages can be found every few miles, often just a small collection of houses around a common pasture and a temple or shrine, occasionally supporting a smith or brewer. Villages, unsurprisingly, cluster near water, and more than few day's walk from the river and its tributaries, the land grows emptier and wilder. Temple stewards often serve as the principle local authority here, albeit an informal one. Though few villages have anything as formal as an inn, travelers can usually find lodging in a barn-loft for the night, and often one of the local farmers doubles as a brewer, and their home often becomes a place to gather. 
 
-Imperial chartered market towns are common, too, often every 15 miles or so, putting most villages within a few hours walk of a market. These larger towns are often styled after Chardonian legion camps: regular street grids, market squares, public baths, a central temple of the [[Mos Numena Pantheon|Eight Divines]], and sometimes a garrison, though only the larger towns can support a wooden pallisade. Many of these market towns trace their history to the aftermath of the [[Conclave War]] and the reconquest of the Chasa valley. 
+Imperial chartered market towns are common, too, often every 15 miles or so, putting most villages within a few hours walk of a market. These larger towns are often styled after Chardonian legion camps: regular street grids, market squares, public baths, a central temple of the [[Mos Numena Pantheon|Eight Divines]], and sometimes a garrison, though only the larger towns can support a wooden pallisade. Many of these market towns trace their history to the aftermath of the [[Conclave War]] and the reconquest of the Chasa valley. Most travelers can spend every night at a comfortable inn in a market town, if they wish. 
 
 %% The basic idea here is that the market towns are usually imperial charters not manor-style estates, and typically have some imperial bureaucracy to support them, including things like garrisons and local magistrates, who collect tax; there are probably tax farmers too. Defense is provided by the legions, along with things like road maintenance, but the vibe is supposed to feel more bureaucratic than feudal. Some notes suggest election of town magistrates, though appointment by provincial governors is also possible. %%
 
 There are four large cities east of Chardon along the river: [[Metium]], [[Erlona]], [[Arkad]], and [[Arendum]]. 
 
+%% @Codex presumably many other smaller cities, but so far undeveloped. there are probably not any more very large cities? %%
+
+The Chasa valley suffered terribly during the [[Great War]] and the [[Conclave War]], and was heavily depopulated. A good many of the people living here are now are Chardonian, often tracing their ancestry originally to the city or is near hinterlands, though many others trace a mixed ancestry to the patchwork of city states and small kingdoms that occupied this region before the [[Great War]]. In either case, this region retains little of the culture, language, or religion from before the Great War. 
+
 ### Provincial Adminstration
 
 The Chasa valley broadly speaking is divided into three imperial provinces, each ruled by a proconsul appointed by the Magistros. The lower Chasa, including the city of [[Chardon]] and [[Metium]], is part of the Chardon province. The middle Chasa, from east of Metium, is part of the Chasa province, with a provincial captial at [[Erlona]]. The upper Chasa is part of the [[Elderwood]] province, with a provincial captial at [[Arkad]]. 
 
-%% this probably needs to be checked with Curia of 42 and Chardonian politics notes %%
+%% @Codex this probably needs to be checked with Curia of 42 and Chardonian politics notes %%
 
 %% provincial boundaries are deliberately loose pending a detailed regional map. provincial names could be spun as the Common translations if desired %%
 
+### The Elderwood Frontier
+
+In the upper Chasa, around Arendum and beyond, the pastures and fields of the valley give way to dense forests, once the ancient heartland of the elven kingdom of [[Ainumarya]]. Now, the [[Crimson Forest]] to the north is rumored to be dangerous and haunted, beyond the protected edges of the Empire, while the [[Elderwood]] to the south is home to various [[Deno'qai]] tribes. For many years, as written about by [[Gnaeus]], a Chardonian scholar and [[Arendum]] native in [[On the Lost People of the Forests]], trade with the [[Baz'aku]], one of the [[Elderwood Tribes]] of the [[Deno'qai]], was common; the [[Baz'aku]] traditionally acted as intermediaries between the river towns and the peoples of the deeper forest, exchanging worked wood, rare herbs, furs, and other products of the forest for metalwork and manufactured goods. 
+
+A combination of [[Chardonian Empire|Chardonian]] expansion into the forests and the malign influence of [[Mezzar|Grimbaskal]], a green dragon lairing deep in the [[Elderwood]] drove a period of increasing tension during the DR 1730s and DR 1740s. [[Deno'qai]] raids on Chardonian logging camps became, if not exactly common, a real worry, and contacts between Chardonians and the forest tribes nearly ceased amid increasingly a war-like posture and a growing Chardonian legion presence. Since the defeat of Grimbaskal at the hand of the Dunmar Fellowship %%@Codex link to session note here and add date%%, tensions have eased, though underlying conflict over resources and land has not vanished entirely. 
+
 ## Trade and Industry
 
+The Chasa is the region's spine, navigable along nearly its entire length. Though the [[Chardon Bridge]] marks the height of navigation for tall-masted ocean-going ships, river boats ply their trade up and down the Chasa valley. Grain, fruit, hides, leather, and cheese from the middle Chasa, timber from the Elderwood, fine dwarven steel from the Sentinels, wine from the lower Chasa, and more move along the river. 
 
+Timber and logging are one of the principal source of wealth for the upper Chasa: the Elderwood and Crimson Forest provide vast tracts of dense forest to fuel the ships and industry of the Chardonian Empire. Though the center of the frontier trade is in [[Arendum]], scattered logging camps -- whereever there is water to transport enormous trunks, which cannot practically be moved overland -- dot the upper Chasa valley. In the winter and spring, when the water runs high, rafts of bundled trunks, sixty feet or more in length, are a common sight on the Chasa and its tributaries. Many of these rafts are bound for [[Arkad]], where a concentration of sawmills process raw timber for distribution, though many logs continue downstream to Chardon as well. 
 
----
+%% 
+The vibe is a frontier - anyone who can establish a claim can start a logging camp, and independent foresters and settlers are common. Arendum is a major organizing center, with Arkad a major processing center with sawmills and such. there needs to be a swift-flowing tributary near Arkad to provide water power for sawmills; given there were not major sawmill industry along the [[Kayan]] during the Dunmar elderwood arc, Arendum itself probably has less sawmills and more timber yards that gather and raft whole trunks for downstream transport (though some local milling could use mill streams off the Chasa). The exact imperial taxation and organizational details are left a bit blurry for now but presumably there is some connection to the charcoal monopoly regulated by the Chamber of Stamps somehow 
 
+there is a lot of detail about Arkad that never got introduced and/or kinda just lives in my head, the idea was it was a provincial capital and a big timber processor - think riverfronts lined with mills and warehouses, etc. though of course some things like masts would continue downriver, and some processing takes place in Chardon
+
+there is also the whole imperial timber policy that is mostly undeveloped: presumably there is some degree of regulation, some trees are reserved for the navy, and at least charcoal is regulated by the chamber of stamps. 
+%%
 
 ## Travel and Landmarks
 
-The river is the region’s spine, navigable along its entire length, carrying grain, casks, and cut wood toward larger ports. Settlements are sparser far from water; hamlets thin and the landscape gives way to forest and range. 
+A major imperial road runs along the Chasa, from [[Chardon]] to [[Arendum]], which is usually busy with traffic: farmers trundling grain and fruit to the next market town, halfling peddlers with bright carts, couriers riding hard along message routes, and temple stewards, priests, and clusters of pilgrims make steady progress between shrines. Smaller roads and wagon tracks dot the landscape, connecting villages and market towns to the trade corridors along the river. Along the Chasa itself, river traffic is constant: boats heading downriver benefit from the current and often travel into the night, while upriver journeys are aided by the tow-lines pulled by horses along the well-maintained tow path that extends along much of the river banks. 
 
-A major road runs along the Chasa, from [[Chardon]] to [[Arendum]], which is usually busy with traffic: farmers trundling grain and fruit to the next market town, halfling peddlers with bright carts, couriers riding hard along message routes, and temple stewards, priests, and clusters of pilgrims make steady progress between shrines. Nearer the Elderwood, small soldier detachments patrol or march to reinforce Arendum’s garrison. The river is livelier still: timber rafts and barges of hides, leather, and dwarven goods glide downstream, halfling families pole their houseboats along the banks, and upriver boats creep against the current, hauled by tow-horses on long lines. Fisherfolk dot the shallows at dawn and dusk, and farther inland, log rafts and mills feed the valley’s shipwrights and builders. Travel is generally safe—bandits prefer to melt away at a show of steel—but along the Elderwood verge travelers sometimes whisper of wolves, hungry strays, or the rare monster from the trees.
+Travel here is safe, and the roads are well-patrolled. In the upper Chasa, near the Elderwood, legion patrols are not uncommon, and the rare strange monsters from the wilds are usually intercepted before they reach the settled valley. A well established imperial courier service runs the full length of the river from Chardon to Arendum. 
 
-The Chasa Valley runs from the coastward confluence at **Metium**—closest to Chardon and famed for wine—upriver a few days’ march to **Erlona**, the provincial capital, and then many days farther through deepening woods to **Arendum**, a border town and timber hub raised on the ruins of **Kin-Aska**. Along the road between Metium and Erlona stands the **Harmony Stone**, a sixty-foot gray-white monolith carved in eroded Elvish and Northros runes that once marked treaty and trade, and still stirs old memories for elves. Several days beyond Erlona lies the long, barren scar of the **Battle of Shadowfire**, where dragonfire in the Blood Years leveled fortifications and left ash where the fallen stood. A little farther upriver, before the final march to Arendum, stands the ruins of **Solas Abbey**, first home of the Solatine Order, dedicated to the Wyrdling.
+%% @Codex is the chasa too wide for tow paths? needs a check about the history here %%
 
-## History and Settlement
+@CODEX - insert cities and landmarks table here:
 
-Though the Chasa valley suffered terribly during the [[Great War]] and the [[Conclave War]], the villages and towns of this region have thrived in the past few generations, becoming one of the empire’s great granaries. Heavily depopulated during the wars, most folk living here now are Chardonian, though some trace a mixed ancestry to the patchwork of city states and small kingdoms that occupied this region before the [[Great War]]. This is an agrarian land, where people work a varied countryside of grainfields, orchards, berry-rows, vineyards, and cattle pasture. Farther upstream, as the land gets more densely wooded, the economy shifts to timbering, and the trades of hides, furs, and leather. 
+Mileage from Chardon; these are measured along the road, not river; road cuts some bends so river is sometimes longer; add links to each location and add a comment indicating if any location is plausibly wrong based on map and on session notes. please measure along river as well and add river markers for confluences and major cities that are marked on the map (Metium, Erlona, Arendum)
 
-Small villages dot the valley every few miles, a handful of homes and farmsteads clustered near a small shrine or temple, where travelers can usually buy food or find a barn-loft for the night. Every day’s walk or so, a chartered market town gathers trade, with gridded streets, a proper square, baths, at least one temple, and an elected magistrate who keeps the peace and tallies the taxes. Larger towns may raise a palisade and host a garrison, projecting order across rings of outlying farms and riverside hamlets.
+- Mile 65: confluence with the Nahadi; 
+- Mile 72: major city (Metium); site of the victorious battle of the Chardonians against the hobgoblins and dragon conclave attacking from the east.
+- Mile 133: The Harmony Stone
+- Mile 208: Erlona
+- Mile 255: Site of the Battle of Shadowfire, a major Chardonian defeat.
+- Mile 363: Solus Abbey
+- Mile 392: Arkad
+- Mile 510: Arendum
+- Mile 513: Kayan confluence
 
+## History 
 
+### The Ancient Forests
+
+Much of what is now farmland along the Chasa river was once part of vast, unbroken forests, places of magic and mystery where the first human migrants from Hkar met elves, fey, and other inhabitants of the world both wonderous and dangerous. Though the landscape has long since changed, reminders of this ancient history still exist. The name, Chasa, is derived from the Old Northros *Qadis*, meaning holy, associated with the spirits of the forest once believed to protect humans. The ancient treaties between the Northerners and the elves, though now long forgotten by the peoples of the Chardonian Empire, are still marked by ancient [[Elven Treaty Stones]]; the [[Harmony Stone (Chasa)|Harmony Stone]], far to the west of the edge of the forest in the modern day, remains a reminder of the ancient landscape of the Chasa valley.
+
+### The Drankorian Era and Beyond
+
+The Drankorian Empire expanded northwest of the [[Myraeni Gap]] in (@Codex check date); by (@Codex check date) [[Chardon]] was a substantial city, and the lower Chasa increasingly settled by Drankorian farmers and foresters. After the collapse of the Drankorian Empire in (@Codex check date), a patchwork of city-states and minor kingdoms developed in this region, anchored by [[Chardon]] and its dependencies on the coast and [[Kin-Aska]] upriver. These polities mixed Drankorian and Northerner cultures, but typically worshipped [[Mos Numena]] and spoken the emerging Chardonian tongue. Trade with the elven kingdom of [[Ainumarya]], the [[Deno'qai]] tribes, dwarvesn of the [[Sentinel Range|Sentinels]], and others, along with the agricultural wealth of the valley, drove widespread prosperity. 
+
+### The Great War and the Blood Years
+
+The Great War and the Conclave War that followed brought an abrupt end to the prosperity of the Chasa river valley. Widespread destruction and death during the Conclave War, in particular, saw the elven kingdoms decimated, the Deno'qai tribes forced to retreat, and the rich city-states of the Chasa burned to the ground. The final advance of the dragon conclave during the Conclave War, marked by a series of terrible losses in the [[Battle of Kin-Aska]] and the [[Battle of Shadowfire]], saw much of the upper and middle Chasa valley devastated by dragonfire. The near-miraculous victory of Chardon and its allies int he [[Battle of Metium]] ended the Conclave War and halted the destruction, but much was lost, and many cities and towns were entirely depopulated, their people killed or fled, and their history erased and culture erased. 
+
+### Resettlement and Imperial Expansion
+
+During the [[Great War]] and the [[Blood Years]], Chardon swelled with refugees. After the Chardonian victory in the [[Conclave War]], many of these people moved east, and resettled the Chasa valley. This was among the earliest stages of the territorial expansion of Chardon and was one of the seeds for the emergence of the nascent empire that became the [[Chardonian Empire]]. These settlers rebuilt destroyed towns, often towns they had fled only a few years prior, expanded agricultural production, and as the governance of the [[Chardonian Empire]] was formalized, founded new chartered market towns that grew rich on the agricultural productivity of the land. 
+
+%% the vibe is supposed to be that the lower and middle Chasa have a much stronger imperial culture and identification with the empire, roughly like the Italian provineces in Rome; the upper chasa / elderwood frontier is, well, more of a frontier. %%
 
 
 %%^Campaign:none%%
 
-### **Vibe & Use Notes**
+@Codex copy these notes to the correct section as `%%` comments where they add something to the existing text, then delete from here
 
 - Old imperial heartland, orderly and prosperous; roads and rivers hum with trade more than danger.
 - Social feel is “modernized agrarian”: landowners act like merchants, defense is professionalized by the state, and cash changes hands for work and justice.
@@ -95,16 +140,6 @@ Small villages dot the valley every few miles, a handful of homes and farmsteads
     - The landed aristocracy does not own all the land, though.     
     - Land owners are just capitalists and have no obligation to support defense or anything.
 
-Mileage from Chardon:
-
-- Mile 55: confluence with the Nahadi; major city (Metium); site of the victorious battle of the Chardonians against the hobgoblins and dragon conclave attacking from the east.
-- Mile 133: The Harmony Stone
-- Mile 208: Erlona
-- Mile 255: Site of the Battle of Shadowfire, a major Chardonian defeat.
-- Mile 363: Solus Abbey
-- Mile 510: Arendum
-
-
 %%^End%%
 
 %%^Metadata:names:v1%%
@@ -112,5 +147,5 @@ Mileage from Chardon:
 %%^End%%
 
 %%^povNotes:v1%%
-Temporal coverage: a DR 1748 view of the valley's settlements, road and river traffic, agriculture, and frontier travel; older wars and settlement history are described separately rather than as continuous coverage.
+Temporal coverage: a DR 1750 view of the valley's settlements, road and river traffic, agriculture, and frontier travel, after the defeat of Grimbaskal, though any possible changes arises from upheavals to the larger political climate are not covered
 %%^End%%
