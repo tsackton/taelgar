@@ -35,7 +35,6 @@ Temporal coverage: broadly modern geography and Tollish naval fortifications, wi
 
 ### Open findings
 
-- [ ] **Warning — pronunciation.missing_or_exception:** The descriptive words are ordinary English, but the complete title contains the proper name Tollen. Neither this note nor [[Tollen]] records an accepted pronunciation of that component. Supply an accepted complete pronunciation for Gulf of Tollen in frontmatter and the existing documented primary entry. The existing entry’s documented status and populated values must be preserved; no unsupported pronunciation has been installed as documented.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The prepared dossier contains no local source supporting the positive `dm_notes: color` attestation. Retain it if it represents useful off-vault or remembered material; only a human may change the attestation.
 %%^End%%

@@ -23,7 +23,7 @@ The Valley of the Hidden Forest, called *Naun Tarvanos* in Elvish, was a pre-Gre
 
 %%^Metadata:names:v1%%
 - {name: Valley of the Hidden Forest, language: Common, status: documented, role: translated, derivedFrom: Naun Tarvanos}
-- {name: Naun Tarvanos, role: elven name, language: Elvish, meaning: Valley of the Hidden Forest, pronunciation: nown TAR-vah-noss, status: proposed, notes: "The article and Session 113 (DuFr) establish the Elvish form and translation. Pronunciation is proposed from the Tolkien Elvish analogue in Languages: au as ow in cow, pure a vowels, retained r and v, and antepenultimate stress in Tarvanos because the penultimate va is short and open. Exact in-world phonology is not established."}
+- {name: Naun Tarvanos, role: elven name, language: Elvish, meaning: Valley of the Hidden Forest, pronunciation: nown TAR-vah-noss, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -45,5 +45,4 @@ Temporal coverage: broadly modern rumors about a hidden valley, with a separate 
 ### Open findings
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: important`. The prepared dossier found no matching local source. The attestation may represent remembered information or another off-vault source; retain it until the owner confirms whether it remains accurate.
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent Elvish entry proposes `nown TAR-vah-noss`. The Tolkien Elvish analogue in [[Languages]] informs au as ow in cow, pure a vowels, retained r and v, and antepenultimate stress in Tarvanos because the penultimate va is short and open. Exact in-world pronunciation is not established. Accept or revise this stored pronunciation and mark the alias entry documented when resolved; the plain-English primary label needs no pronunciation.
 %%^End%%

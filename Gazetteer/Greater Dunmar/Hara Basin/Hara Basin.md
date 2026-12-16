@@ -4,12 +4,14 @@ lintVersion: "3.5"
 tags: [place, status/cleanup/map, status/check/lint]
 typeOf: region
 name: Hara Basin
+pronunciation: "HAH-rah"
 whereabouts: Greater Dunmar
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Hara Basin
+*(HAH-rah)*
 > [!taelgar-header]
 > (region, in Greater Dunmar)
 
@@ -50,8 +52,8 @@ The most notable permanent settlement is the ancient city of [[Tokra]], on a nat
 Throughout the basin, encampments and caravanserai mark a day’s travel along the main routes. Temples host seasonal gatherings when the [[Dunmar|Dunmari]] gather to trade, seek judgments, and celebrate festivals.
 
 %%^Metadata:names:v1%%
-- {name: Hara Basin, language: unknown, pronunciation: "HAH-rah BAY-sin", status: proposed, notes: "Hara follows the documented HAH-rah in [[Hara Watershed]]; Basin uses its ordinary English reading. The complete compound is proposed, and its name language is not established."}
-- {name: Hara, role: name component, language: Dunmari, pronunciation: "HAH-rah", status: documented, notes: "Recorded in [[Hara Watershed]]."}
+- {name: Hara Basin, language: Dunmari, pronunciation: "HAH-rah", status: documented}
+- {name: Hara, role: name component, language: Dunmari, pronunciation: "HAH-rah", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -74,7 +76,6 @@ Temporal coverage: broadly modern physical geography, climate, and settlement pa
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new complete-name pronunciation `HAH-rah BAY-sin` is proposed. [[Hara Watershed]] explicitly records `HAH-rah` for the Dunmari component Hara; `BAY-sin` is the ordinary English reading of the descriptive suffix. Confirm the complete compound and its language before copying an accepted pronunciation to frontmatter and marking the primary entry documented. No etymology is inferred.
 - [ ] **Warning — correctness.cross_note_conflict:** The Hydrology paragraph calls the Sone a snowmelt river from both the Sentinels and Chataans, and Subregions says it flows northeast. [[Sone]] instead locates its source in the [[Chataan Mountains]] and describes an approximately 380-mile eastward course; [[Hara Watershed]] also says it flows east. Reconcile these descriptions rather than silently selecting a route. If the specific river account controls, use “the [[Sone]], which flows east from the [[Chataan Mountains]] across the [[Songara Plains]]” in Hydrology, and replace the final Sone sentence in the northwest subregion paragraph with “The [[Sone]] flows east from the [[Chataan Mountains]] across the [[Songara Plains]] to its confluence with the [[Hara]] north of [[Tokra]].” Retain a Sentinel snowmelt contribution only if its source is established.
 - [ ] **Warning — coverage.established_fact_missing:** The boundary sentence names the Yuvanti alone on the west and southwest. [[Darba Highlands]] explicitly places the geographic transition to the Hara Basin at the [[Rudhan Heights]], and [[Greater Dunmar]] identifies both the Darba Highlands and Yuvanti as its western separation from the Nevos. Include the highlands so the regional boundary account does not imply a continuous Yuvanti mountain front. Candidate opening: “The basin is bounded to the west by the [[Darba Highlands]] and to the southwest by the rain-shadowed front of the [[Yuvanti Mountains]]”; retain the existing northern, eastern, and northwestern clauses.
 

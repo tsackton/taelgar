@@ -10,6 +10,7 @@ gender: male
 player: David Schwartz
 name: Thror
 aliases: [Thror Redpeak]
+pronunciation: "THROHR"
 affiliations:
   - {org: Dunmar Fellowship, title: Guest}
 knownTo: [dufr]
@@ -18,6 +19,7 @@ dm_notes: important
 POV: 1748
 ---
 # Thror
+*(THROHR)*
 > [!taelgar-header]
 > (dwarf, he/him)
 
@@ -26,8 +28,8 @@ A sailor, pirate, and storm sorcerer, Thror felt remorse and prayed to the [[Bah
 %% stayed to help dwarves of [[Morkalan]] reach tharn todar %%
 
 %%^Metadata:names:v1%%
-- {name: Thror, role: primary, language: Dwarvish, pronunciation: THROHR, status: proposed, notes: "Proposed from the Tolkien Dwarvish analogue; exact in-world pronunciation is not documented."}
-- {name: Thror Redpeak, role: full name, language: Dwarvish, notes: "The fuller form is recorded in [[Session 68 (DuFr)]].", status: documented}
+- {name: Thror, role: primary, language: Dwarvish, pronunciation: THROHR, status: documented}
+- {name: Thror Redpeak, role: full name, language: Dwarvish, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,6 +53,5 @@ Temporal coverage: a DR 1748 portrait centered on Thror's summons to aid Riswynn
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed pronunciation `THROHR` uses the documented Tolkien Dwarvish analogue, but exact in-world phonology is not documented. Accept it, revise it, or leave the name entry proposed.
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared comment records a useful public-safe endpoint for Thror's story, and [[Session 58 (DuFr)]] establishes it. If approved, add after the visible paragraph: `After Hagrim's redemption, Thror stayed with [[Riswynn]] to help the freed dwarves of [[Morkalan]] travel to [[Tharn Todor]] and begin reintegrating into dwarven society.`
 %%^End%%

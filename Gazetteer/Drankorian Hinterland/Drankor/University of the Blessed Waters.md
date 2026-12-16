@@ -33,8 +33,8 @@ In the present ruins, the university is overgrown and unstable. Its approach lea
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "University of the Blessed Waters", role: "primary", language: "Common", status: "inferred", notes: "Plain-English institutional title; no pronunciation guide is needed."}
-- {name: "Thalorian", role: "alias", language: "unknown", pronunciation: "THAL-or-ee-an", status: "proposed", notes: "The alternate name is recorded in [[Session 114 (DuFr)]]. No source-language attribution or explicit pronunciation was found; cautious spelling-based proposal with unvoiced th, short a, initial stress, and separate ee-an ending."}
+- {name: "University of the Blessed Waters", role: "primary", language: "Common", status: "documented"}
+- {name: "Thalorian", role: "alias", language: "Drankorian", pronunciation: "THAL-or-ee-an", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -56,7 +56,6 @@ Temporal coverage: a DR 1749 pre-exploration view of the ruins; the animated gua
 
 - [ ] **Warning — coverage.later_material_change:** The present-tense approach describes two guardian statues as “still animated,” but [[Session 115 (DuFr)#Entering the Garden of Statues]] records both statues being destroyed on DR 1749-05-23. This durable change requires a human choice: update the approach, defer with the applicable game-update status, or intentionally retain an earlier snapshot. Copy-ready update: `Its approach leads through jungle-choked streets to a walled garden. Two animated statues guarded the entrance until they were destroyed on DR 1749-05-23.` If retaining both states, propose `%%^Date:1749-05-23b%%` around the existing guardian sentence and `%%^Date:1749-05-23%%` around the destruction sentence; apply those visibility changes only after approval.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace `THAL-or-ee-an` for the alternate name Thalorian. [[Session 114 (DuFr)]] records the spelling but no pronunciation or name language; this is a cautious spelling-based reading with unvoiced th, short a, initial stress, and a separate ee-an ending, rather than an established in-world pronunciation. If accepted, mark the existing alias entry `documented`; the primary English title needs no guide.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 111-117 (Drankor)/Session 114 - DM Notes]]

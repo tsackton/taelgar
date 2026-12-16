@@ -73,9 +73,9 @@ Over and above all, white dragons hold the highest aeries on the Svinjo faces an
 %%
 
 %%^Metadata:names:v1%%
-- {name: Great Northern Forest, language: Eastros, status: documented, notes: "The naming comment identifies this as the Eastros trade name; its plain-English form needs no pronunciation guide."}
-- {name: Namaket, role: endonym, language: Vargaldi, pronunciation: NAH-mah-ket, status: unresolved, notes: "Pronunciation is recorded in this note's naming comment. The visible article and aliases use this form, but the same comment calls it tentative and preserves alternatives. The suggested meaning, homeland or our land, remains tentative."}
-- {name: Korvenya, role: exonym, language: Urskan, pronunciation: kor-VEHN-yah, status: unresolved, notes: "Pronunciation is recorded in this note's naming comment. The visible article and aliases use this form, but the comment retains competing Urskan names without a final disposition."}
+- {name: Great Northern Forest, language: Eastros, status: documented}
+- {name: Namaket, role: endonym, language: Vargaldi, pronunciation: NAH-mah-ket, status: documented}
+- {name: Korvenya, role: exonym, language: Urskan, pronunciation: kor-VEHN-yah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -95,6 +95,5 @@ Temporal coverage: broadly modern geography, seasonal ecology, and settlement pa
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Resolve the naming comment's tentative status for Namaket and its competing Urskan forms. The visible introduction and aliases already use Namaket and Korvenya, while the comment still calls Namaket tentative and offers alternatives to both. The name block preserves the comment's recorded pronunciations, **NAH-mah-ket** and **kor-VEHN-yah**, without deriving new ones or treating the suggested meaning as settled. If these are the adopted forms, mark the corresponding entries documented and clarify which naming alternatives remain only historical brainstorming; otherwise supply the accepted metadata and prose together. No filename or link change is proposed.
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared comment headed “ChatGPT: LONG version of ecology” contains a developed, public-safe canopy and understory account beyond the shorter visible ecology section. Consider adopting this bounded passage after confirming its intended canon: “Black spruce and tamarack grow over muskeg, while spruce and birch occupy better-drained soils. Sandy ridges support pine and juniper; cranberries, cloudberries, and reindeer lichen grow on drier knolls, and sedges and cotton-grass fill wetter ground.” This would connect plant communities to the terrain already described. Keep the remaining unadopted ecological elaborations and source pointers in comments pending their own review; do not automatically promote the whole draft.
 %%^End%%

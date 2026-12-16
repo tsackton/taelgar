@@ -48,5 +48,4 @@ Temporal coverage: An early DR 1720s reference context for the lord of Dallet, c
 
 - [ ] **Warning — coverage.established_fact_missing:** The visible note gives only a human header and image, while [[Dallet]] identifies Lady Elodie Blanchard as its current lord. Add the minimal public definition `Lady Elodie Blanchard is the lord of [[Dallet]].` This supplies the central role without inventing biography or promoting the other note’s hidden encounter details.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `ay-loh-DEE blahn-SHAR` in `Metadata:names:v1`. Proposed using the French component of the regional Sembaran naming guidance in [[Languages]]: initial E as ay, final stress in Elodie, nasal an, ch as sh, and silent final d in Blanchard. The name’s actual source language and exact in-world pronunciation remain unestablished. If accepted, copy it to frontmatter and mark the entry documented; otherwise supply the preferred reading.
 %%^End%%

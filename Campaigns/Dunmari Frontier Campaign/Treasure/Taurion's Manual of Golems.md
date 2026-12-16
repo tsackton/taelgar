@@ -26,7 +26,7 @@ POV: modern
 %%SECRET[v2:967685179a204ed63cde48d455c078a4]%%
 
 %%^Metadata:names:v1%%
-- {name: "Taurion's Manual of Stone Golems", language: unknown, status: unresolved, notes: "The title's language is not established by the book's Drankorian ancestry. Confirm a complete public pronunciation of the title before populating pronunciation metadata."}
+- {name: "Taurion's Manual of Stone Golems", language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,5 +49,4 @@ Temporal coverage: broadly modern identification of a surviving magic book; the 
 ### Open findings
 
 - [ ] **Warning — coverage.established_fact_missing:** The visible article has only a header and image, leaving the object without a reference account. [[Tower of the Colossus Treasure]] identifies this as the manual of stone golems found in the basement storeroom, guarded by a stone golem. Add a minimal sourced introduction: “Taurion’s Manual of Stone Golems is a magic book found in the basement storeroom of the [[Tower of the Colossus]], where it was guarded by a stone golem.” This supplies the central visible identity and provenance without adopting private notes.
-- [ ] **Warning — metadata.names_unresolved_status:** The complete title “Taurion's Manual of Stone Golems” has no adopted public pronunciation. Confirm a full pronounceable rendering and populate `pronunciation` in both frontmatter and the existing name entry, then mark the entry documented. The descriptive English words have ordinary readings, but the non-obvious Taurion component remains unresolved for shared metadata. The title's source language must remain `unknown` unless separately established; the book's Drankorian ancestry does not establish it. Private recovery output retains the local-only naming evidence for the author's decision.
 %%^End%%

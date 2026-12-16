@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 gender: male
 died: 1
@@ -32,18 +32,3 @@ When [[Grimstone]] occupied [[Perdoli Manor]], Jacopo's ghost served as a useful
 Temporal coverage: a broadly modern retrospective account of an early-DR-1700s pirate and his later haunting, ending with the ghost's departure on DR 1748-10-18; it does not describe continuous coverage of his life.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Removed the stray “to” from “convincing Jacopo to that Grimstone had lied to him.”
-- Added `knownTo: [lablost]` from [[Labyrinths of the Lost - Session 2]], persistent name metadata, and a modern retrospective POV and temporal interpretation.
-- Normalized frontmatter while preserving lifecycle and whereabouts values.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace `YAH-koh-poh mar-CHEL-lee`. The Cymean guidance in [[Languages]] permits Spanish or Portuguese with some Italian; the spelling supports preferring the Italian-influenced option, with initial `j` as `y`, `c` before `e` as `ch`, first-syllable stress in Jacopo and middle-syllable stress in Marcelli. Spanish or Portuguese adaptations would differ, and neither the exact language nor stress is established. If accepted, copy this pronunciation to frontmatter and mark the primary entry `documented`.
-%%^End%%

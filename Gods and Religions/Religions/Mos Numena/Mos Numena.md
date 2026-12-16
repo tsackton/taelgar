@@ -3,6 +3,7 @@ lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
 tags: [religion/mosnumena, background, status/check/mike, status/check/lint]
 name: Mos Numena
+pronunciation: "MOHS NOO-meh-nah"
 dm_owner: joint
 dm_notes: none
 POV: modern
@@ -309,8 +310,8 @@ Drankorian Mos Numena vibe is:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Mos Numena, language: Drankorian, pronunciation: "MOHS NOO-meh-nah", meaning: Way of the Divine, notes: "The opening identifies the name and meaning as Drankorian, but repeatedly spells it Mos Numera. Pronunciation is a proposal based on the Classical Latin analogue in [[Languages#Drankorian]]: pure o/u/e/a vowels, pronounced final a, and antepenultimate stress assuming a short unmarked penultimate vowel; no name-specific pronunciation or vowel quantities are recorded.", status: proposed}
-- {name: The Way, role: alias, language: Common, notes: "Established short name in the opening paragraph.", status: inferred}
+- {name: Mos Numena, language: Drankorian, pronunciation: "MOHS NOO-meh-nah", meaning: Way of the Divine, status: documented}
+- {name: The Way, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -336,7 +337,6 @@ Temporal coverage: broadly modern religious practices with selected Hkaran and D
 ### Open findings
 - [ ] **Warning — lore.cross_note_conflict:** In Greater Sembaran Tradition / Overview, the ancient kestavo intercede with `Ahra` and `Malik`. [[Divine Presence#Northern Folk Religions]] and the main account in [[Kestavo]] identify the Kestavan creator as Ako; [[Divine Presence#Human Pantheonic Traditions]] instead associates Arha/Arhat and Malik with Mos Numena. The Kestavo note itself retains older conflicting wording, so an ancient/modern distinction cannot be assumed. Resolve this theological attribution. If the current Kestavan account governs, candidate: “First, in the ancient tradition, the kestavo carried the prayers of their communities to [[Divine Presence|Ako]], the creator deity.” Otherwise document the intended historical distinction with evidence.
 - [ ] **Warning — lore.internal_name_conflict:** The title, frontmatter, and linked pantheon use `Mos Numena`, but the introduction and many later passages use `Mos Numera`; no distinct referent is established. Confirm whether `Mos Numera` is an intentional older form or a spelling error. Candidate for current reference prose: use `Mos Numena` consistently; retain historical correspondence unchanged unless separately reviewed. The visible `Wilding` in the innkeepers-guild example also differs from `The Wildling` in this note’s pantheon list; candidate there: `the Wildling`.
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes `MOHS NOO-meh-nah` using the Classical Latin analogue documented for Drankorian in [[Languages#Drankorian]]: o as oh, u as oo, e as eh, a as ah, and stress on the first syllable of Numena assuming a short unmarked penultimate vowel. No name-specific pronunciation or vowel quantities were found, and the spelling issue above remains open. Confirm the intended name and pronunciation, then mark the entry documented and copy an accepted primary pronunciation to frontmatter.
 - [ ] **Warning — coverage.established_fact_missing:** The overview calls Sembaran practice one of at least three major strands, but the visible account never explains the established Mawaran regional form. [[Mawaran Religion]] and [[Mawar Confederacy#Culture and Religion]] establish a distinct practice of saintly intercession. Candidate for a brief Mawaran section: “In [[Mawaran Religion|Mawaran practice]], prayers commonly pass through saintly ancestors and heroes, such as [[Guzo the Mariner]], who bring the needs of the living before the Eight Divines. The Divines remain the ultimate source of miracles; this regional form of Mos Numena reflects older northern intercessory traditions and the influence of salt lizardfolk ritual practice.” This supplies an important regional contrast without inventing its still-unsettled institutional hierarchy.
 - [ ] **Suggestion — editorial.note_underdeveloped:** The substantial `Chardonian Tradition` and `Further North` sections exist only inside a comment marked `needs thought and perhaps elaboration`, while [[Chardonian Empire#Faith and Language]] establishes that the Way is widespread there and recognized as a distinct Chardonian tradition. The visible overview therefore leaves a major regional form unexplained. Complete a short public Chardonian section covering how worship is organized and how priests relate to temple stewards; resolve the draft’s alternatives about the dual hierarchy and household prayer rather than publishing them as facts. The architecture proposal below is a bounded starting point, not a substitute for that unresolved institutional account.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The entire sacrifice paragraph inside the comment beginning `need to consider if this is a common tradition still` repeats the visible sacrifice paragraph in Greater Sembaran Tradition / Traditions. Retain only the distinct uncertainty. Copy-ready replacement comment: `%% Review whether the Sembaran sacrifice practices described below also apply to ancient Drankor or other Mos Numena traditions. %%`

@@ -6,11 +6,13 @@ typeOf: family
 typeOfAlias: dynasty
 ancestry: Dunmari
 name: Dharajun dynasty
+pronunciation: "dhuh-RAH-jun"
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Dharajun Dynasty
+*(dhuh-RAH-jun)*
 > [!taelgar-header]
 > (Dunmari dynasty)
 
@@ -29,7 +31,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Dharajun dynasty, role: primary, language: unknown, pronunciation: dhuh-RAH-jun DY-nuh-stee, status: proposed, notes: "The Dunmari context supports the Hindi/Indo-Iranian analogue in [[Languages]]. This proposal reads dh as a breathy voiced d, j as in judge, the medial a as ah, and unstressed vowels as uh; a Persian adaptation would lose the dh aspiration. Stress and vowel length remain tentative, and the English descriptor dynasty retains its ordinary reading."}
+- {name: Dharajun dynasty, role: primary, language: "Dunmari", pronunciation: "dhuh-RAH-jun", status: "documented", notes: "dh as a breathy voiced d, j as in judge, the medial a as ah, and unstressed vowels as uh"}
 - {name: Dynasty of the Horse, role: alias, language: Common, status: inferred, notes: "This descriptive title is recorded in [[Dunmari Government]]; its displayed form is ordinary English."}
 %%^End%%
 
@@ -55,7 +57,6 @@ Temporal coverage: broadly modern identification of a historical Dunmari dynasty
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Dunmar#Dharajun Dynasty]], [[Jita]], and [[Dunmari Government#Temple Conclave]] establish the dynasty's defining history and succession principle, none of which appears outside the classification callout. Copy-ready core: “The Dharajun dynasty, also called the Dynasty of the Horse, was founded by [[Jita]] after the fall of the [[Aatmaji Dynasty]]. A horse blessed with the spirit of [[Chidya]] guided the temple conclave's choice of Samraat. Jita established her court in [[Tokra]], and the dynasty presided over a period of Dunmari prosperity before falling in the [[Great War]].” Before adding precise accession dates, reconcile [[Jita]]'s leadership metadata beginning in DR 1402 with [[Dunmar]]'s DR 1403 dynastic foundation; the proposed core preserves that uncertainty by remaining date-free.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed complete reading is `dhuh-RAH-jun DY-nuh-stee`. It follows the Dunmari Hindi/Indo-Iranian analogue in [[Languages]]: breathy voiced `dh`, `j` as in “judge,” medial `a` as `ah`, and unstressed vowels as `uh`; stress and vowel lengths are tentative. A Persian adaptation would lose the `dh` aspiration. Accept or revise the pronunciation; if accepted, set frontmatter `pronunciation: dhuh-RAH-jun DY-nuh-stee` and mark the primary name entry `status: documented`.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]
