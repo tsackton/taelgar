@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/errors, status/check/mike]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: village
 destroyed: 1720-01-07
@@ -15,22 +15,15 @@ POV: 1720s
 > [!taelgar-header]
 > (village, in Barony of Aveil)
 
-%% @Mike -> distances are wrong per the registered maps, up to you to decide what to do about it.
-Errors in this note:
-- [[Essenmer]] — 9 miles listed, about 13 miles by road.
-- [[Rinburg]] — 21 miles in the list and about 20 miles in the opening. The mapped road is about 32 miles.
-- [[Cleenseau]] — 39 miles listed, about 43 miles by road.
-%%
-
-A small sheepherding village along the Great South Road between [[Rinburg]] and [[Dallet]], about 20 miles from [[Rinburg]]. It was depopulated during the [[Undead Attacks in Sembara]].
+A small sheepherding village along the Great South Road between [[Rinburg]] and [[Dallet]], about 30 miles from [[Rinburg]]. It was depopulated during the [[Undead Attacks in Sembara]].
 
 Before it was ruined, it used to be a common stopping spot on the road between [[Rinburg]] and [[Cleenseau]], and the villagers here would rent out sheep barns and haylofts to passing travelers. There was a temple to [[The Wildling]] here, but it collapsed in the aftermath of the [[Undead Attacks in Sembara]]. 
 
 _Distances:_
 * to [[Champimont]], 6 miles
-* to [[Essenmer]], 9 miles
-* to [[Rinburg]], 21 miles
-* to [[Cleenseau]], 39 miles
+* to [[Essenmer]], 13 miles
+* to [[Rinburg]], 32 miles
+* to [[Cleenseau]], 43 miles
 
 %% There is some color  in [[Destruction of Eftly (Email)]] %%
 
