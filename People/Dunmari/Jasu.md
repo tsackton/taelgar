@@ -30,20 +30,20 @@ An older man, in his mid-50s, bulky and solidly built, with gray eyes, short bla
 
 %%
 ### DM evidence
-- [[_DM_/Staging/NPC Ideas - Unused]]
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Uncategorized Events]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Karawa (Sessions 4-6)/Festival of Rebirth (OneNote)]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Karawa (Sessions 4-6)/Session 4 Flowchart]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Karawa (Sessions 4-6)/Session 5 scenes]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Rampaging Beasts (Session 1-3)/Session 1/Character Intros]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Rampaging Beasts (Session 1-3)/Session 1/Clues in Karawa]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 30/Session 30]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 31]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 32/Downtime Timeline]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 32/Downtime]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Campaign Notes/OLD NOTES/Secrets of Karawa]]
+- [[NPC Ideas - Unused]]
+- [[Old Timeline (Table)]]
+- [[Uncategorized Events]]
+- [[Unified Timeline From OneNote]]
+- [[Festival of Rebirth (OneNote)]]
+- [[Session 4 Flowchart]]
+- [[Session 5 scenes]]
+- [[Character Intros]]
+- [[Clues in Karawa]]
+- [[Session 30]]
+- [[Session 31]]
+- [[Downtime Timeline]]
+- [[Downtime]]
+- [[Secrets of Karawa]]
 %%
 
 %%^Metadata:names:v1%%

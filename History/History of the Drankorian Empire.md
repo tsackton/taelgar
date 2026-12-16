@@ -81,7 +81,7 @@ After the victory of [[Omnis Pura]] in the Drankorian Civil War, imperial rule g
 - [[Scepter of Command Vision]]
 %%
 
-%%SECRET[v2:7f6b3b12ea3bb3064eb21cfcadc6d9d2]%%
+%%SECRET[v2:30cc070c2dad3f8bd25d2d7de3722958]%%
 
 # Rulers
 

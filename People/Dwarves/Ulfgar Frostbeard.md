@@ -28,10 +28,10 @@ A dwarven scholar and theoretical metaphysicist, on the Faculty of Metaphysics a
 
 %%
 ### DM evidence
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Chardon (Session 48-49)/Finding Artifacts in Chardon/Chardon NPC Flowchart]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Chardon (Session 48-49)/Session 48]]
+- [[Old Timeline (Table)]]
+- [[Unified Timeline From OneNote]]
+- [[Chardon NPC Flowchart]]
+- [[Session 48]]
 %%
 
 %%^Metadata:names:v1%%

@@ -61,9 +61,9 @@ This excerpt from [[Great Library Index#Roster|Great Library’s roster]] change
 overrides:
   - player: Abigail Raiche
     role: other
-  - character: "[[People/PCs/Other PCs/Oskar's Companions/Oskar.md]]"
+  - character: "[[Oskar.md]]"
     kind: guest
-  - character: "[[People/PCs/Other PCs/Oskar's Companions/Stoneclaw.md]]"
+  - character: "[[Stoneclaw.md]]"
     kind: companion
 ```
 ````

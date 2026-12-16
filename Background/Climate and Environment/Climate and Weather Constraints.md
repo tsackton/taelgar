@@ -334,7 +334,7 @@ Humid, still heat followed by heavy rainfall. A local weather example, without a
 The original requirements were adopted on 26 September 2026, with later revisions to K16 and K31 and subsequent regional decisions recorded above. The 3 October 2026 review judged the earlier model compatible with all 32 requirements and all 22 weather groups at their stated scope. The western entries were reviewed again on 4 October. This was a qualitative assessment of the model then in use. The sources below preserve the evidence behind each entry, including additional accounts of the same events.
 
 %% Evidence by consolidated requirement and weather group. These links are supplementary; the accepted interpretation is stated above.
-- K01: [[Dunmar]]; [[Western Dunmar]]; [[Dunmari Festivals]]; [[Day of Renewal]]; [[Jaankar]]; [[Feast of Bhishma]]; [[Shrev]]; [[Rudhan]]; [[Gazetteer/Greater Dunmar/Realms/Dunmar/Coastal Dunmar/Darba/Darba|Darba]]; [[Tokra-Darba Road]]; [[Ragath Dor]]; [[Amar's Story]]
+- K01: [[Dunmar]]; [[Western Dunmar]]; [[Dunmari Festivals]]; [[Day of Renewal]]; [[Jaankar]]; [[Feast of Bhishma]]; [[Shrev]]; [[Rudhan]]; [[Darba|Darba]]; [[Tokra-Darba Road]]; [[Ragath Dor]]; [[Amar's Story]]
 - K02: [[The Dunmari Monsoon]]; [[Hara Basin]]; [[Session 17 (DuFr)]]; [[Hara Watershed]]; [[Hara]]; [[Copper Hills]]; [[Sukal Plains]]; [[Session 21 (DuFr)]]; [[Session 58 (DuFr)]]; [[Nashtkar]]; [[Garamjala Desert]]; [[Xurkhaz]]; [[Session 76 (DuFr)]]
 - K03: [[Dunmar]]; [[Darba Highlands]]; [[Coastal Dunmar]]; [[Session 45 (DuFr)]]
 - K04: [[Dunmar]]

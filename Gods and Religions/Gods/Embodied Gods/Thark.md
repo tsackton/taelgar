@@ -34,11 +34,11 @@ Nonetheless, rumors persist of orcs who live free of Thark's chains, beyond his 
 - [[Cosmology - Open Questions]] — unresolved limits on conflict between divine powers.
 
 ### DM Notes
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Session 103 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 69-73 (Grash Arc)/Session 70 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 69-73 (Grash Arc)/Session 71 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 69-73 (Grash Arc)/Session 72 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 83 - DM Notes]]
+- [[Session 103 - DM Notes]]
+- [[Session 70 - DM Notes]]
+- [[Session 71 - DM Notes]]
+- [[Session 72 - DM Notes]]
+- [[Session 83 - DM Notes]]
 
 %%^End%%
 

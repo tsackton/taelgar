@@ -34,10 +34,10 @@ A captain in the Dunmari army, in service of [[Illyan]] and ultimately the Samra
 %%SECRET[v2:fec1d7f066508f696dd103e553b12647]%%
 
 %% DM evidence:
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Uncategorized Events]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 36]]
+- [[Old Timeline (Table)]]
+- [[Uncategorized Events]]
+- [[Unified Timeline From OneNote]]
+- [[Session 36]]
 %%
 
 %%^Metadata:names:v1%%

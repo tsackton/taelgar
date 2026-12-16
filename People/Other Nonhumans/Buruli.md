@@ -37,20 +37,20 @@ After [[Session 100 (DuFr)|exploring Omi]], the Dunmar Fellowship [[Session 101 
 
 Confirmed DM sources - leaving DM notes until these are sorted:
 
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Planning Update - Last Jade]]
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Session 103 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Buruli Kingdom - ChatGPT outline]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Buruli Kingdom - Overview]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Buruli Kingdom - Portal Area]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Buruli Kingdom - Temple of Gazankoa]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Buruli Kingdom - Work Complex]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Kelp City Ruins]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Plane of Water Notes]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Session 100 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Session 101 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Session 102 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 98-102 (Merfolk)/Session 99 - DM Notes]]
-- [[_DM_/_Mawar Confederacy/Ep 5 - Lost Legacy/The Lost Legacy]]
+- [[Planning Update - Last Jade]]
+- [[Session 103 - DM Notes]]
+- [[Buruli Kingdom - ChatGPT outline]]
+- [[Buruli Kingdom - Overview]]
+- [[Buruli Kingdom - Portal Area]]
+- [[Buruli Kingdom - Temple of Gazankoa]]
+- [[Buruli Kingdom - Work Complex]]
+- [[Kelp City Ruins]]
+- [[Plane of Water Notes]]
+- [[Session 100 - DM Notes]]
+- [[Session 101 - DM Notes]]
+- [[Session 102 - DM Notes]]
+- [[Session 99 - DM Notes]]
+- [[The Lost Legacy]]
 
 %%
 

@@ -24,7 +24,7 @@ Iagharaz was a white dragon who made a lair near the headwaters of the [[Sulqat]
 
 %%^Campaign:none%%
 
-Sources reviewed: [[Wazir]], [[Worldbuilding/Chats and Emails/Emails/Email - Timeline]], and [[Worldbuilding/Chats and Emails/Emails/Email - Wazir Backstory II]].
+Sources reviewed: [[Wazir]], [[Email - Timeline]], and [[Email - Wazir Backstory II]].
 
 Significantly more detail in Wazir backstory notes, but with a lot of uncertainty, so not propagated here until cleaned up.
 

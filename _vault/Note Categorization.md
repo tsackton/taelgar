@@ -83,13 +83,13 @@ Taelgarverse provides a place-specific website layout for the native header call
 
 ### Classification Requirements
 
-Places use a controlled vocabulary for typeOf, which is defined in [[_vault/Data Categorization/Place Categories]]. 
+Places use a controlled vocabulary for typeOf, which is defined in [[Place Categories]]. 
 
 Place typeOf categories are organized into several broad groups. These are not tagged anywhere, but are meant to be small enough that it is feasible to write simple dataview queries or base filters to pull up all of a category. In the future this may be revised (e.g., an additional layer such as typeCategory might be added to frontmatter, potentially auto-populated). 
 
 **Note: water features, landforms, structures, and infrastructure may be revised***
 
-See [[_vault/Data Categorization/Place Categories]] for more details about how these are used in practice. 
+See [[Place Categories]] for more details about how these are used in practice. 
 #### Communities
 *Generally related to places where communities exist on a landscape*
 

@@ -33,8 +33,8 @@ Temporal coverage: a retrospective DR 1748 portrait of Jorma as a priest in his 
 %%^End%%
 
 %%
-- [[_DM_/_Dunmari Frontier/NPCs/Ankka]]
-- [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Vetta/Encounters]]
-- [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Vetta/Temple Key]]
-- [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Vetta/Vetta DM Notes]]
+- [[Ankka]]
+- [[Encounters]]
+- [[Temple Key]]
+- [[Vetta DM Notes]]
 %%

@@ -43,6 +43,6 @@ Temporal coverage: a late-DR 1748 portrait of Escobar as a young university stud
 %%^End%%
 
 %%
-- [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Tollen DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 76 - DM Notes]]
+- [[Tollen DM Notes]]
+- [[Session 76 - DM Notes]]
 %%

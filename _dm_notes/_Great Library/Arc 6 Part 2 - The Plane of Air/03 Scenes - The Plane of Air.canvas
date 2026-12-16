@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"patrol","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/S05 - Azravan's Patrols.md","x":0,"y":1260,"width":540,"height":400,"color":"#808080"},
+		{"id":"conclave","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/S01 - The Conclave.md","x":-1040,"y":-400,"width":540,"height":490,"color":"4"},
+		{"id":"journey","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/S02 - Journey to the Palace.md","x":40,"y":-155,"width":540,"height":425,"color":"5"},
+		{"id":"palace","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/S03 - The Shattered Palace.md","x":40,"y":540,"width":540,"height":490,"color":"6"},
+		{"id":"refuge","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/S06 - The Hidden Refuge.md","x":0,"y":2120,"width":540,"height":420,"color":"1"},
+		{"id":"shepherd","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/S04A - The Cloud Shepherdess.md","x":-880,"y":1230,"width":540,"height":460,"color":"3"},
+		{"id":"inn","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/S04B - The Inn at the Crossing of the Winds.md","x":900,"y":1200,"width":540,"height":460,"color":"3"}
+	],
+	"edges":[
+		{"id":"conclave_journey","fromNode":"conclave","fromSide":"right","toNode":"journey","toSide":"left","color":"5","label":"Zaranesa names the palace"},
+		{"id":"journey_palace","fromNode":"journey","fromSide":"bottom","toNode":"palace","toSide":"top","color":"5","label":"Reach the still air"},
+		{"id":"palace_shepherd","fromNode":"palace","fromSide":"left","toNode":"shepherd","toSide":"top","color":"5","label":"Nazeleen’s childhood"},
+		{"id":"palace_inn","fromNode":"palace","fromSide":"right","toNode":"inn","toSide":"top","color":"5","label":"Shourana’s visits"},
+		{"id":"shepherd_refuge","fromNode":"shepherd","fromSide":"bottom","toNode":"refuge","toSide":"left","color":"5","label":"Shelter for a sick swan"},
+		{"id":"inn_refuge","fromNode":"inn","fromSide":"bottom","toNode":"refuge","toSide":"right","color":"5","label":"The lovers’ favorite outing"},
+		{"id":"inn_patrol","fromNode":"inn","fromSide":"left","toNode":"patrol","toSide":"right","color":"#808080","label":"Possible scouts"},
+		{"id":"patrol_refuge","fromNode":"patrol","fromSide":"bottom","toNode":"refuge","toSide":"top","color":"#808080","label":"Continue to the swans"},
+		{"id":"shepherd_patrol","fromNode":"shepherd","fromSide":"right","toNode":"patrol","toSide":"left","color":"#808080","label":"Possible scouts"}
+	]
+}

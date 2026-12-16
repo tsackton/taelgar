@@ -23,7 +23,7 @@ Built with infernal magic, the keep sheltered the vampires under Rhodar's comman
 
 On May 3, DR 1749, the [[Dunmar Fellowship]] [[Session 96 (DuFr)|interrupted an infernal rite]] that would have sealed a pact between Rhodar and [[Rodnya Kinzal]]. When the Fellowship [[Session 97 (DuFr)|destroyed Rhodar]], the magic that sustained the keep failed and it collapsed. As the Fellowship escaped, wraiths remained in the mausoleum and a venom troll was last seen among the ruins.
 
-%%SECRET[v2:4bf9b6499e1dcaff545ea94e3cd17036]%%
+%%SECRET[v2:b43127d877b4852aa5925817d3240dab]%%
 
 %%^Metadata:names:v1%%
 - {name: Shadowkeep, language: Common}

@@ -18,10 +18,10 @@ name: The Murder at Ausson's Crossing
 ```taelgar-roster
 campaign: aucross
 overrides:
-  - character: '[[People/PCs/Other PCs/Ausson''s Crossing/Izar.md]]'
-  - character: '[[People/PCs/Other PCs/Ausson''s Crossing/Soarine.md]]'
-  - character: '[[People/PCs/Other PCs/Ausson''s Crossing/Roe DoTorka.md]]'
-  - character: '[[People/PCs/Cleenseau/Robin of Abenfyrd.md]]'
+  - character: '[[Izar.md]]'
+  - character: '[[Soarine.md]]'
+  - character: '[[Roe DoTorka.md]]'
+  - character: '[[Robin of Abenfyrd.md]]'
     description: Dan played Robin in this adventure. His appearance here is noncanonical.
 ```
 

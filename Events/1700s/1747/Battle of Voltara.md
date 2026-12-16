@@ -21,9 +21,9 @@ The Battle of Voltara (also called the Battle of Lightning’s Wrath) was the cl
 The battle is remembered in local chronicles for the storm and lightning that accompanied the fighting, and for the sudden collapse of the horde’s cohesion after Grumella’s death.
 
 %% DM evidence:
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Mawar Confederacy/Ep 5 - Lost Legacy/Time Skip - Bullet Points]]
+- [[Old Timeline (Table)]]
+- [[Unified Timeline From OneNote]]
+- [[Time Skip - Bullet Points]]
 %%
 
 %%^Metadata:names:v1%%

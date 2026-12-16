@@ -20,12 +20,12 @@ POV: modern
 An ancient lizardfolk kingdom in the far east. 
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Kenzo Solo Arc/Kenzo Solo Arc]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Kenzo Solo Arc/Kingdom of Orekatu]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Kenzo Solo Arc/Prequel - Kenzo]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Kenzo Solo Arc/Session 1 - Kenzo]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Kenzo Solo Arc/Session 2 - Kenzo]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Timelines - Solo Arcs]]
+- [[Kenzo Solo Arc]]
+- [[Kingdom of Orekatu]]
+- [[Prequel - Kenzo]]
+- [[Session 1 - Kenzo]]
+- [[Session 2 - Kenzo]]
+- [[Timelines - Solo Arcs]]
 %%
 
 %%^Metadata:names:v1%%

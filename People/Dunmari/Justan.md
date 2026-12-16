@@ -38,10 +38,10 @@ His story was heard by [[Kenzo]] and collected for the [[Order of the Awakened S
 %%^End%%
 
 %% DM evidence:
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Road to Chardon (Session 42-47)/Session 43]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Player Characters/Kenzo (OneNote)]]
+- [[Old Timeline (Table)]]
+- [[Unified Timeline From OneNote]]
+- [[Session 43]]
+- [[Kenzo (OneNote)]]
 %%
 
 %%^Metadata:names:v1%%

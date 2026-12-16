@@ -22,8 +22,8 @@ A waystation, inn, and caravanserai on the [[Tokra-Darba Road]], on the northeas
 
 %%
 ### DM evidence
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Road to Chardon (Session 42-47)/Road to Darba/Copper Hills (OneNote)]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Road to Chardon (Session 42-47)/Session 43]]
+- [[Copper Hills (OneNote)]]
+- [[Session 43]]
 %%
 
 %%^Metadata:names:v1%%

@@ -38,7 +38,7 @@ Temporal coverage: broadly modern; the account describes the recurring role of g
 %%^End%%
 
 %%
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Kenzo Solo Arc/Session 1 - Kenzo]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Kenzo Solo Arc/Session 2 - Kenzo]]
-- [[_DM_/_Dunmari Frontier/Session 111-117 (Drankor)/Destroying the Phylactery]]
+- [[Session 1 - Kenzo]]
+- [[Session 2 - Kenzo]]
+- [[Destroying the Phylactery]]
 %%

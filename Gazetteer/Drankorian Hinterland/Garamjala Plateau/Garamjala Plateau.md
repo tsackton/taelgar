@@ -20,8 +20,8 @@ The high interior plateau in the rain shadow of the [[Yuvanti Mountains]], uplif
 Almost entirely a high, extremely arid desert, known as the [[Garamjala Desert]].
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/Desolation of Cha'mutte Brainstorming]]
-- [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/The Story of Apollyon and Cha'mutte]]
+- [[Desolation of Cha'mutte Brainstorming]]
+- [[The Story of Apollyon and Cha'mutte]]
 %%
 
 %%^Metadata:names:v1%%

@@ -53,7 +53,7 @@ Temporal coverage: a broadly modern retrospective identification of the last Aat
 
 ### Open findings
 
-- [ ] **Warning — coverage.established_fact_missing:** The defining end of Dasa’s reign is absent from the visible article. [[Aatmaji Dynasty]], [[Dunmar]], and [[Report of the Aagiri to Samraat Dasa]] establish that he led an expedition against Drankor, died in the attempt, and ended the dynasty. Copy-ready addition: “Dasa led a disastrous expedition into [[Gazetteer/Drankorian Hinterland/Drankor/Drankor|Drankor]] and died in the attempt, bringing the [[Aatmaji Dynasty]] to an end and leaving [[Dunmar]] in turmoil.” This adds his defining fate without inventing motives or a new date.
+- [ ] **Warning — coverage.established_fact_missing:** The defining end of Dasa’s reign is absent from the visible article. [[Aatmaji Dynasty]], [[Dunmar]], and [[Report of the Aagiri to Samraat Dasa]] establish that he led an expedition against Drankor, died in the attempt, and ended the dynasty. Copy-ready addition: “Dasa led a disastrous expedition into [[Drankor|Drankor]] and died in the attempt, bringing the [[Aatmaji Dynasty]] to an end and leaving [[Dunmar]] in turmoil.” This adds his defining fate without inventing motives or a new date.
 
 - [ ] **Warning — correctness.cross_note_conflict:** The Dunmar affiliation starts Dasa’s rule in DR 1385, while [[Report of the Aagiri to Samraat Dasa]] addresses him as Samraat in a document Nuzkar tentatively dates to DR 1378. The report’s calculation is explicitly uncertain. Decide whether to retain `start: 1385` and clarify the report’s retrospective dating, or revise the accession date from an adopted chronology. Do not treat the primary source itself as factually wrong or silently choose a date.
 

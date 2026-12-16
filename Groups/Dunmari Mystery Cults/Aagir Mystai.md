@@ -40,8 +40,8 @@ Temporal coverage: broadly modern description of the itinerant order's road-prot
 
 %%
 ### DM evidence
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Road to Chardon (Session 42-47)/Road to Darba/Copper Hills (OneNote)]]
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Session 103 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/Desolation of Cha'mutte Brainstorming]]
+- [[Copper Hills (OneNote)]]
+- [[Session 103 - DM Notes]]
+- [[Desolation of Cha'mutte Brainstorming]]
 
 %%

@@ -34,8 +34,8 @@ In May 1748, she died in battle fighting [[Orcs]] affiliated with [[Grash]] in t
 %%^End%%
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Into the Desert (Session 19-25)/Session 21]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Into the Desert (Session 19-25)/Session 25]]
+- [[Session 21]]
+- [[Session 25]]
 %%
 
 %%^Metadata:names:v1%%

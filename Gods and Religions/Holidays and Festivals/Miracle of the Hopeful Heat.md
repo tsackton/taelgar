@@ -45,7 +45,7 @@ Temporal coverage: broadly modern remembrance of the miracle and the surviving w
 
 ### Open findings
 
-- [ ] **Warning — temporal.unanchored_relative_time:** The final sentence begins “Recently, on this very feast day” and makes “who were sheltering in the temple” appear to modify the zombies. The preserved play-by-email account [[_sessions/cleenseau/cleenseau-016.2/sources/Celyn Learns the Miracles of Asineau - Authored Turns]] places the attack on the January 7 anniversary; [[Cleenseau - Session 11.1]] records El recalling their protection of the temple on January 11, 1720. Keep the broad festival viewpoint and consider replacing only the final sentence with the dated passage below. The new date block is proposal-only because it changes filtered visibility.
+- [ ] **Warning — temporal.unanchored_relative_time:** The final sentence begins “Recently, on this very feast day” and makes “who were sheltering in the temple” appear to modify the zombies. The preserved play-by-email account [[Celyn Learns the Miracles of Asineau - Authored Turns]] places the attack on the January 7 anniversary; [[Cleenseau - Session 11.1]] records El recalling their protection of the temple on January 11, 1720. Keep the broad festival viewpoint and consider replacing only the final sentence with the dated passage below. The new date block is proposal-only because it changes filtered visibility.
 
   ```markdown
   %%^Date:1720-01-07%%

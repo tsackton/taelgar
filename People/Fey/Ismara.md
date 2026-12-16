@@ -28,7 +28,7 @@ Ismara is a wanderer and a scholar of humanity, an archivist of the [[Material P
 %%SECRET[v2:ec8c3e120ea2f6d15e10f8cdda8988d3]%%
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Session 118-123 (Cloudspinner)/Session 121 - DM Notes]]
+- [[Session 121 - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%

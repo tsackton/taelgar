@@ -30,7 +30,7 @@ In August 1748, Travok [[Session 46 (DuFr)|brought news]] to [[Riswynn]] in [[Da
 
 %%
 ### DM evidence
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Road to Chardon (Session 42-47)/Darba/Darba (OneNote)]]
+- [[Darba (OneNote)]]
 %%
 
 %%^Metadata:names:v1%%

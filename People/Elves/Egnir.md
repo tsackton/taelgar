@@ -40,13 +40,13 @@ Temporal coverage: a DR 1749 portrait of a young elf newly traveling aboard Vind
 
 %%
 ### DM evidence
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Session 103 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Session 104 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Session 105 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 111-117 (Drankor)/Session 111 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 118-123 (Cloudspinner)/Session 118 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 84 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 94 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 97 - DM Notes]]
+- [[Session 103 - DM Notes]]
+- [[Session 104 - DM Notes]]
+- [[Session 105 - DM Notes]]
+- [[Session 111 - DM Notes]]
+- [[Session 118 - DM Notes]]
+- [[Session 84 - DM Notes]]
+- [[Session 94 - DM Notes]]
+- [[Session 97 - DM Notes]]
 
 %%

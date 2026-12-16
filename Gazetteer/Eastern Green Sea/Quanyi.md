@@ -22,11 +22,11 @@ The anchored island, where sea elves live and harvest magical salt from the warm
 [[Shoal]]'s homeland.
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Wellby Solo Arc/Prequel - Wellby]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Wellby Solo Arc/Session 1 - Wellby]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Wellby Solo Arc/Wave Dancer's Information]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 76 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 77 - DM Notes]]
+- [[Prequel - Wellby]]
+- [[Session 1 - Wellby]]
+- [[Wave Dancer's Information]]
+- [[Session 76 - DM Notes]]
+- [[Session 77 - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%

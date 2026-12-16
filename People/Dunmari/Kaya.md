@@ -27,9 +27,9 @@ A young Dunmari woman, trapped for many, many years as [[Agata]]'s chair.
 %%SECRET[v2:0c2fd28e5d08d2ef5948ea47a8237c92]%%
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 29]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 30/Agata's Lair, Revised]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 84 - Dunmar Notes]]
+- [[Session 29]]
+- [[Agata's Lair, Revised]]
+- [[Session 84 - Dunmar Notes]]
 %%
 
 %%^Metadata:names:v1%%

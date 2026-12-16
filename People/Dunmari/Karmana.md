@@ -26,7 +26,7 @@ POV: 1748
 
 The last master of the [[Order of the Awakened Soul]] at the [[Monastery of Bhishma]], now a ghost.
 
-%%SECRET[v2:002b144fe04df3576c97d4fb851dfa88]%%
+%%SECRET[v2:26e9d65edb2cbfb45837a789545122c5]%%
 
 %%^Metadata:names:v1%%
 - {name: Karmana, role: primary, language: Dunmari, pronunciation: kar-MAH-nah, status: documented}

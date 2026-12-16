@@ -30,11 +30,11 @@ In 1748, Hada was captured by werewolves of the [[Fraternity of the Empty Moon]]
 
 %%
 ### DM evidence
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 36]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 38]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 39]]
+- [[Old Timeline (Table)]]
+- [[Unified Timeline From OneNote]]
+- [[Session 36]]
+- [[Session 38]]
+- [[Session 39]]
 %%
 
 %%^Metadata:names:v1%%

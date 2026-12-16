@@ -21,7 +21,7 @@ POV: 1748
 > [!taelgar-header]
 > (human, Chardonian, she/her, b. 1718)
 
-%% #end is approx %%
+%% `#end` is approx %%
 %% need to fix whereabouts, campaign info, away dates %%
 %% fix text to change session links %%
 %% might resurface if dunmar group ever goes to Aurbez area %%

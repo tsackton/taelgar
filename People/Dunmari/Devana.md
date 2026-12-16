@@ -34,8 +34,8 @@ A Dunmari pastoralist.
 %%SECRET[v2:036492c638abaccea3874a73df632ac6]%%
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Rampaging Beasts (Session 1-3)/Session 1/Clues in Karawa]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Rampaging Beasts (Session 1-3)/Session 2-3/Into the Wild Part 2]]
+- [[Clues in Karawa]]
+- [[Into the Wild Part 2]]
 %%
 
 %%^Metadata:names:v1%%

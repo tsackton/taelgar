@@ -37,7 +37,7 @@ Temporal coverage: broadly modern river geography and navigation; no narrower sp
 %%^End%%
 
 %%
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Edge of Echoes - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Edge of Echoes - Map Key]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 79 - DM Notes]]
+- [[Edge of Echoes - DM Notes]]
+- [[Edge of Echoes - Map Key]]
+- [[Session 79 - DM Notes]]
 %%

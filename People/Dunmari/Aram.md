@@ -27,10 +27,10 @@ POV: 1740s
 A holy warrior of [[Aagir]] in [[Havdar]]'s service, and unofficial spiritual leader of [[Havdar's Warband]].
 
 %% DM evidence:
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Complicated OneNote NPCs/Grash (OneNote)]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Into the Desert (Session 19-25)/Session 21]]
+- [[Old Timeline (Table)]]
+- [[Unified Timeline From OneNote]]
+- [[Grash (OneNote)]]
+- [[Session 21]]
 %%
 
 %%^Metadata:names:v1%%

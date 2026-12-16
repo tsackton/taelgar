@@ -31,9 +31,9 @@ In 1748, met [[Dunmar Fellowship]], and his family was gifted a mechanical goat 
 
 %%
 ### DM evidence
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 40]]
+- [[Old Timeline (Table)]]
+- [[Unified Timeline From OneNote]]
+- [[Session 40]]
 %%
 
 %%^Metadata:names:v1%%

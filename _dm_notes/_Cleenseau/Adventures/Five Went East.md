@@ -1,5 +1,5 @@
 ---
-tags: [adventure]
+tags: [status/check/ai]
 name: Five Went East
 ---
 # Five Went East

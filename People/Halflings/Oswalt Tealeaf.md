@@ -53,7 +53,7 @@ Oswalt Tealeaf grew up on the road, traveling with the Tealeaf clan around Dunma
 %%^End%%
 
 %%^povNotes:v1%%
-Temporal coverage: a DR 1748 portrait of Oswalt as a newly married adventurer, with selected childhood and DR 1737 backstory; later adventures are not described. For the whereabouts entry at The Green Leaf beginning in 1748, the original qualification is preserved: #start is approx.
+Temporal coverage: a DR 1748 portrait of Oswalt as a newly married adventurer, with selected childhood and DR 1737 backstory; later adventures are not described. For the whereabouts entry at The Green Leaf beginning in 1748, the original qualification is preserved: `#start` is approx.
 %%^End%%
 
 %%^Lint%%

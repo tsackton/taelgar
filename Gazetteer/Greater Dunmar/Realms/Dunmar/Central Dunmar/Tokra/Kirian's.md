@@ -25,15 +25,15 @@ Run by [[Kirian]], a retired Dunmari soldier from the west.
 
 %%
 ### DM evidence
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Uncategorized Events]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 35]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 36]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 38]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 41]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Tokra/Tokra (OneNote)]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Player Characters/Kenzo (OneNote)]]
+- [[Old Timeline (Table)]]
+- [[Uncategorized Events]]
+- [[Unified Timeline From OneNote]]
+- [[Session 35]]
+- [[Session 36]]
+- [[Session 38]]
+- [[Session 41]]
+- [[Tokra (OneNote)]]
+- [[Kenzo (OneNote)]]
 %%
 
 %%^Metadata:names:v1%%

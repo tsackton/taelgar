@@ -62,12 +62,12 @@ Temporal coverage: broadly modern city description with ancient origins; [[Sessi
 %%^End%%
 
 %%
-- [[_DM_/_Dunmari Frontier/Campaign Outline - Arcs and Levels]]
-- [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/Limbo/Nantucket Planning]]
+- [[Campaign Outline - Arcs and Levels]]
+- [[Nantucket Planning]]
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Orenlas - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 76 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 77 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 78 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 81 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 84 - DM Notes]]
+- [[Session 76 - DM Notes]]
+- [[Session 77 - DM Notes]]
+- [[Session 78 - DM Notes]]
+- [[Session 81 - DM Notes]]
+- [[Session 84 - DM Notes]]
 %%

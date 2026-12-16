@@ -32,10 +32,10 @@ His story was heard by [[Kenzo]] of the [[Order of the Awakened Soul]] on 19 Jul
 %%^End%%
 
 %% DM evidence:
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Road to Chardon (Session 42-47)/Session 43]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Player Characters/Kenzo (OneNote)]]
+- [[Old Timeline (Table)]]
+- [[Unified Timeline From OneNote]]
+- [[Session 43]]
+- [[Kenzo (OneNote)]]
 %%
 
 %%^Metadata:names:v1%%

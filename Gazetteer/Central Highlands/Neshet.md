@@ -55,13 +55,13 @@ Fear of Grimbaskal faded over the last fifteen years of isolation. Even if he we
 
 Trade with the other tribes had dwindled by the 1740s, though some people outside the Te'kula still knew the hidden routes. The Te'kula had grown more self-sufficient. When people who left their territory failed to return, the Te'kula suspected they were being hunted by Kifan. Grimbaskal had used that name when he posed as a forest spirit and came for the jade.
 
-See [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Grimbaskal - DM Notes|Grimbaskal - DM Notes]] for the pre-return account.
+See [[Grimbaskal - DM Notes|Grimbaskal - DM Notes]] for the pre-return account.
 
 ## Lykos
 
 Unused Elderwood hook. Lykos is a Chardonian sorcerer who fled the Cleansed after a ritual; a unicorn helped him escape to the Elderwood, where a Te'kula scout found him and brought him to Neshet. He feared that returning to the Material Plane would let the Cleansed find him. 
 
-See [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Elderwood Arc NPCs|Elderwood Arc NPCs]] for his backstory.
+See [[Elderwood Arc NPCs|Elderwood Arc NPCs]] for his backstory.
 
 %%
 

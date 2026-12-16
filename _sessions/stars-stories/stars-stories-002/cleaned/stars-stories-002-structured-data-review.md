@@ -34,50 +34,50 @@ The session manifest leaves the in-world dates blank. Runa establishes local nig
 
 ## Weather in Play
 
-- **From the landing to stargazing with Runa that night — Landing hill at the Hip of the World, Planet of the Mookers.** Clouds begin to part above the landing hill. Gaps in the nearby cloud later reveal a more distant bank of clouds. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|stars-stories-002-transcript]]
+- **From the landing to stargazing with Runa that night — Landing hill at the Hip of the World, Planet of the Mookers.** Clouds begin to part above the landing hill. Gaps in the nearby cloud later reveal a more distant bank of clouds. [[stars-stories-002-transcript|stars-stories-002-transcript]]
   - w01 · proposed · u0029–u0036, u0341–u0344, u0352–u0357, u0358–u0361
-- **At the start of that night’s Mookball game — Mookball field, Planet of the Mookers.** Mist veils the upper reaches of the giant fossil ribs above the playing field. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|stars-stories-002-transcript]]
+- **At the start of that night’s Mookball game — Mookball field, Planet of the Mookers.** Mist veils the upper reaches of the giant fossil ribs above the playing field. [[stars-stories-002-transcript|stars-stories-002-transcript]]
   - w02 · proposed · u1619–u1624, u2351–u2356
 
 ## Climate, biome and human use
 
-- **Landing hill at the Hip of the World, Planet of the Mookers.** Seen in play. Soft red moss covers the ground at the foot of the landing hill. Lyndria sees no trees in the immediate area. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|Transcript u0029–u0036, u0112–u0119]]
+- **Landing hill at the Hip of the World, Planet of the Mookers.** Seen in play. Soft red moss covers the ground at the foot of the landing hill. Lyndria sees no trees in the immediate area. [[stars-stories-002-transcript|Transcript u0029–u0036, u0112–u0119]]
   - e01 · proposed · biome → [[Climate by Place]]
   - u0029–u0036 · “the ground is covered by a soft red moss.”
   - u0112–u0119 · “spin around to notice there are no trees.”
-- **Landing hill at the Hip of the World, Planet of the Mookers.** Seen in play. The red moss Wasbeer samples near the landing is a cultivar selected for its sweet taste and tender crunch. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|Transcript u0167–u0173]]
+- **Landing hill at the Hip of the World, Planet of the Mookers.** Seen in play. The red moss Wasbeer samples near the landing is a cultivar selected for its sweet taste and tender crunch. [[stars-stories-002-transcript|Transcript u0167–u0173]]
   - e02 · proposed · human-use → [[Agriculture and Seasonal Landscapes]]
   - u0167–u0173 · “it is surprisingly delicious.”
   - u0167–u0173 · “And this is clearly a cultivar selected for its tender, sweet crunch.”
-- **Forest coast and nearby islands seen from the Hip of the World.** Seen in play. From the hilltop, the party sees a broad forested continental coast and what look like trees on islands in the water. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|Transcript u0358–u0361, u0362–u0364, u0365–u0369]]
+- **Forest coast and nearby islands seen from the Hip of the World.** Seen in play. From the hilltop, the party sees a broad forested continental coast and what look like trees on islands in the water. [[stars-stories-002-transcript|Transcript u0358–u0361, u0362–u0364, u0365–u0369]]
   - e03 · proposed · biome → [[Climate by Place]]
   - u0358–u0361 · “The hip of the world is the best place to see the forest rise.”
   - u0362–u0364 · “what appear to be islands, with tiny trees on them.”
   - u0365–u0369 · “a coastline of a large forested continent appears.”
-- **Square island off the Forest coast, seen from the Hip of the World.** Seen in play. From the hilltop, the square island appears to be laid out in straight-edged farms. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|Transcript u0365–u0369]]
+- **Square island off the Forest coast, seen from the Hip of the World.** Seen in play. From the hilltop, the square island appears to be laid out in straight-edged farms. [[stars-stories-002-transcript|Transcript u0365–u0369]]
   - e04 · proposed · human-use → [[Agriculture and Seasonal Landscapes]]
   - u0365–u0369 · “a square one which, if you're familiar with agriculture, you could see has very rectilinear farms spread out across it.”
   - u0365–u0369 · “a coastline of a large forested continent appears.”
-- **Mookball field, Planet of the Mookers.** Reported by Skittle. The Mechanicals prepare the ancient grounds. At the start of the game the muddy ground looks as if a large tracked vehicle flattened it to give both sides similar traction. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|Transcript u1737–u1742, u2119, u2357–u2359]]
+- **Mookball field, Planet of the Mookers.** Reported by Skittle. The Mechanicals prepare the ancient grounds. At the start of the game the muddy ground looks as if a large tracked vehicle flattened it to give both sides similar traction. [[stars-stories-002-transcript|Transcript u1737–u1742, u2119, u2357–u2359]]
   - e05 · proposed · human-use → [[Agriculture and Seasonal Landscapes]]
   - u1737–u1742 · “the mechanicals are in charge of the grooming of the, ancient mookball grounds”
   - u2119 · “the mechanicals have the sacred responsibility of grooming the field”
   - u2357–u2359 · “looks like maybe driven over by a gigantic tracked vehicle to make it relatively flat”
   - u2357–u2359 · “the two sides are more or less similar in their level of, muddiness and traction.”
-- **Approach to the Paleolibrary, Planet of the Mookers.** Seen in play. The route crosses deep red moss fields and a low hill, beyond which clumps of shrubs and trees appear. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|Transcript u1784–u1795]]
+- **Approach to the Paleolibrary, Planet of the Mookers.** Seen in play. The route crosses deep red moss fields and a low hill, beyond which clumps of shrubs and trees appear. [[stars-stories-002-transcript|Transcript u1784–u1795]]
   - e06 · proposed · biome → [[Climate by Place]]
   - u1784–u1795 · “great, deep red fields of moss”
   - u1784–u1795 · “the crest of a low rolling hill reveals an area with… Just more clumps of shrubs and trees”
-- **Paleolibrary, Planet of the Mookers.** Seen in play. The Paleos use a giant fossil skull as a library. Readers enter through its nasal chambers, and shelving follows the curved inner walls. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|Transcript u1814–u1817, u1818–u1825, u1928–u1932]]
+- **Paleolibrary, Planet of the Mookers.** Seen in play. The Paleos use a giant fossil skull as a library. Readers enter through its nasal chambers, and shelving follows the curved inner walls. [[stars-stories-002-transcript|Transcript u1814–u1817, u1818–u1825, u1928–u1932]]
   - e07 · proposed · human-use → [[Agriculture and Seasonal Landscapes]]
   - u1814–u1817 · “it suddenly comes into a focus as a gigantic skull. And you enter through the nasal chambers.”
   - u1818–u1825 · “Walls, curving as they are, lined with carefully constructed shelving and covered with book after book.”
   - u1928–u1932 · “our Paleolibrary lending area”
-- **Mookball field, Planet of the Mookers.** Seen in play. The field map shows ponds, mud puddles, shrubs and trees around exposed fossils. The playing surface is muddy at the start of the game. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|Transcript u1941–u1947, u2357–u2359]]
+- **Mookball field, Planet of the Mookers.** Seen in play. The field map shows ponds, mud puddles, shrubs and trees around exposed fossils. The playing surface is muddy at the start of the game. [[stars-stories-002-transcript|Transcript u1941–u1947, u2357–u2359]]
   - e08 · proposed · biome → [[Climate by Place]]
   - u1941–u1947 · “as you can see on the map here, there's… mud puddles and ponds, shrubs, trees, rocks obviously the fossil material”
   - u2357–u2359 · “the two sides are more or less similar in their level of, muddiness and traction.”
-- **Mookball field, Planet of the Mookers.** Seen in play. Partly buried giant fossil ribs run down the middle of the field. Exposed antlers at either end serve as goals. [[_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-transcript|Transcript u2351–u2356, u2357–u2359]]
+- **Mookball field, Planet of the Mookers.** Seen in play. Partly buried giant fossil ribs run down the middle of the field. Exposed antlers at either end serve as goals. [[stars-stories-002-transcript|Transcript u2351–u2356, u2357–u2359]]
   - e09 · proposed · human-use → [[Agriculture and Seasonal Landscapes]]
   - u2351–u2356 · “the great ancient fossil ribs of the ancient Mooker down the center of the field half buried in the dirt.”
   - u2357–u2359 · “Either end, enormous antlers, partway sticking up out of the ground, form two goals”

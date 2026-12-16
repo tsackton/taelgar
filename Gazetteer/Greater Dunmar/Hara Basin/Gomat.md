@@ -24,7 +24,7 @@ The oasis is frequently used as a temporary waystation by the Dunmari. Although 
 A day's ride east from here is the [[Daraar Canyon]], a massive, unnatural gash in the land, and the eastern edge of [[Dunmar]]. Beyond the canyon rim, [[Shakun's Protection]] ceases and [[Nashtkar|the desert]] becomes increasingly dangerous.
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Rampaging Beasts (Session 1-3)/Session 1/Clues in Karawa]]
+- [[Clues in Karawa]]
 %%
 
 %%^Metadata:names:v1%%

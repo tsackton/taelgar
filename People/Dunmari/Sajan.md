@@ -28,13 +28,13 @@ Sajan was the last Keeper of the [[Hall of Stories]], before the [[Monastery of 
 She died in the chaos that followed, but her soul could not escape the material plane, and fell into madness. Her spirit now is trapped in the endless memories and nightmares of [[Hall of Stories]], trapped, always turning tales to the worst possible outcome.
 
 %% DM evidence:
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Into the Desert (Session 19-25)/Monastery of Bhishma/Text]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Into the Desert (Session 19-25)/Session 22]]
+- [[Old Timeline (Table)]]
+- [[Unified Timeline From OneNote]]
+- [[Text]]
+- [[Session 22]]
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Into the Desert (Session 19-25)/Session 23 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Campaign Notes/Campaign Outline]]
-- [[_DM_/_Dunmari Frontier/Pre-Session-63/DM Version - Bhishma Monastery]]
+- [[Campaign Outline]]
+- [[DM Version - Bhishma Monastery]]
 %%
 
 %%^Metadata:names:v1%%

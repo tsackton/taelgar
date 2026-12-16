@@ -2,9 +2,9 @@
 
 ## Review flags
 
-- Confirm whether **e058, Gauro**, is **Hada** before resolving the entity-map candidate. The transcript explicitly names Govir’s missing head scribe Gauro at **u2441–u2447**; [[People/Dunmari/Hada|Hada]] describes the same role and disappearance with a different name. Keep the spoken label until the identity decision is applied.
-- Check the divine enumeration at **u0867–u0870** and decide whether **e031, “the traveler,”** duplicates **e030, the Wanderer**, or represents another intended deity. The entity map leaves e031 unresolved; the [[Gods and Religions/Gods/Incorporeal Gods/Mos Numena Pantheon/Mos Numena Pantheon|Eight Divines]] note lists no separate Traveler.
-- Confirm the document identity for **e076** before choosing its candidate note. Ardan describes Servius finding an artifact-transfer **inventory/record** at **u2165–u2200**; [[Campaigns/Dunmari Frontier Campaign/Letters and Notes/Archives Letter|Archives Letter]] shares the discoverer and transport route but is a letter. The map retains that note only as a candidate.
+- Confirm whether **e058, Gauro**, is **Hada** before resolving the entity-map candidate. The transcript explicitly names Govir’s missing head scribe Gauro at **u2441–u2447**; [[Hada|Hada]] describes the same role and disappearance with a different name. Keep the spoken label until the identity decision is applied.
+- Check the divine enumeration at **u0867–u0870** and decide whether **e031, “the traveler,”** duplicates **e030, the Wanderer**, or represents another intended deity. The entity map leaves e031 unresolved; the [[Mos Numena Pantheon|Eight Divines]] note lists no separate Traveler.
+- Confirm the document identity for **e076** before choosing its candidate note. Ardan describes Servius finding an artifact-transfer **inventory/record** at **u2165–u2200**; [[Archives Letter|Archives Letter]] shares the discoverer and transport route but is a letter. The map retains that note only as a candidate.
 
 ## In-world time
 

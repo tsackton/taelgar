@@ -127,8 +127,8 @@ The bandits + dao scouts both had extensive lairs with traps. The beholder slave
 - [[Creatures of Taelgar]]
 - [[Playable Species of Taelgar]]
 - [[2025-11-10 - Species and Cultures]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 41]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/North Coast Brainstorming]]
+- [[Session 41]]
+- [[North Coast Brainstorming]]
 
 %%^End%%
 

@@ -26,11 +26,11 @@ Killed [[Inakara]] and the other denizens of the [[Dwarven Outpost (Raven's Hold
 
 %%
 ### DM evidence
-- [[_DM_/Timelines/NPC Travels]]
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Uncategorized Events]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Chardon (Session 48-49)/Session 49]]
+- [[NPC Travels]]
+- [[Old Timeline (Table)]]
+- [[Uncategorized Events]]
+- [[Unified Timeline From OneNote]]
+- [[Session 49]]
 %%
 
 %%^Metadata:names:v1%%

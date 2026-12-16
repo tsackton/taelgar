@@ -16,7 +16,7 @@ name: Mike's Family Game
 ```taelgar-roster
 campaign: mikefam
 overrides:
-  - character: '[[Worldbuilding/Tentative/Caerwyn of Abenfyrd.md]]'
+  - character: '[[Caerwyn of Abenfyrd.md]]'
     player: Tim Sackton
   - player: Isaac Sackton
     role: core
@@ -53,7 +53,7 @@ The party was level 3. Kate and Dana played in the September 5, 2021 session. Da
 campaign: mikefam
 estimate:
   note: Tim recalls two sessions. The older Campaign Inventory lists three.
-  evidence: '[[Campaigns/Campaign Inventory.md]]'
+  evidence: '[[Campaign Inventory.md]]'
 columns: [session, account, played, dr, people, note, evidence]
 overrides:
   - number: '1'

@@ -24,12 +24,12 @@ Darshana's is popular with merchants and out-of-towners who don't want to pay th
 
 %%
 ### DM evidence
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 35]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 36]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 38]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Tokra/Tokra (OneNote)]]
+- [[Old Timeline (Table)]]
+- [[Unified Timeline From OneNote]]
+- [[Session 35]]
+- [[Session 36]]
+- [[Session 38]]
+- [[Tokra (OneNote)]]
 %%
 
 %%^Metadata:names:v1%%

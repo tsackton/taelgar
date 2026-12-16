@@ -2,7 +2,7 @@
 
 ## Review flags
 
-- Reconcile the DR date on [[Campaigns/Dunmari Frontier Campaign/Mirror Visions/Ivory Scroll Cap Vision|Ivory Scroll Cap Vision]]: it records April 22, while t08–t11 and u1214–u1220 place this session’s examination on April 23. The canonical note has not been edited.
+- Reconcile the DR date on [[Ivory Scroll Cap Vision|Ivory Scroll Cap Vision]]: it records April 22, while t08–t11 and u1214–u1220 place this session’s examination on April 23. The canonical note has not been edited.
 - Check the Mirror of the Past’s physical description before updating its canonical note: u0718–u0727 / i011 describe a silver frame with worn wood, while the existing item page describes gold filigree. The extraction preserves the spoken description.
 - Review e039’s grouping: u2295–u2335 report two unidentified orc scouts without distinguishing them. They are retained together as a mystery sighting; decide whether later evidence warrants separate individual records.
 - Before assigning a canonical identity to e038, check the stone-house account at u2238–u2291 against the later Pava material. Alesh infers a lone resident but sees nobody; this does not establish that the resident is Agata or Pava.

@@ -13,7 +13,7 @@ POV: modern
 > [!taelgar-header]
 > (Northerners)
 
-The Deno'qai are a branch of the [[Northerners|Northerner]] peoples, defined primarily by a shared religious and cultural tradition, especially the worship of the [[Gods and Religions/Gods/Tanshi/Tanshi|tanshi]], the small gods who carry prayers to [[Divine Presence|Anida]]. They speak Deno'qai, a group of related [[Languages#Northros Language Family|Northros]] dialects and languages, and are organized into many tribes and villages. Known Deno'qai groups include the [[Baz'aku]], [[Bek'eni]], [[Te'kula]], [[Ko'zula]], and [[Shu'anra]].
+The Deno'qai are a branch of the [[Northerners|Northerner]] peoples, defined primarily by a shared religious and cultural tradition, especially the worship of the [[Tanshi|tanshi]], the small gods who carry prayers to [[Divine Presence|Anida]]. They speak Deno'qai, a group of related [[Languages#Northros Language Family|Northros]] dialects and languages, and are organized into many tribes and villages. Known Deno'qai groups include the [[Baz'aku]], [[Bek'eni]], [[Te'kula]], [[Ko'zula]], and [[Shu'anra]].
 
 Deno'qai tradition traces their ancestry to the earliest human migrations from [[Hkar]], long before [[The Downfall]] and the founding of [[Drankor]]. Older Deno'qai stories describe a much wider range across the western forests, from the mountains to the sea and from the [[Yeraad]] northward. Indeed, before the [[Great War]], Deno'qai communities occupied much of the western slope of the Sentinels not claimed by elves, sometimes living in and among elven forests. However, the war and its aftermath devastated many Deno'qai communities, especially in the north, where those who survived the fighting retreated into high mountain redoubts. More recently, the slow recovery and reemergence of the Deno'qai in many of the surviving western forests has brought many tribes back into contact and sometimes conflict with the [[Chardonian Empire]], especially along the [[Chasa River Valley]]. 
 
@@ -73,7 +73,7 @@ Within each cultural strand, there is plenty of space to invent new tribes.
 - [[Languages]]
 - [[Northern Folk Religions]]
 - [[Tanshi Worship]]
-- [[Gods and Religions/Gods/Tanshi/Tanshi]]
+- [[Tanshi]]
 - [[Divine Presence]]
 - [[Elderwood]]
 - [[Highveil Forest]]
@@ -92,7 +92,7 @@ Within each cultural strand, there is plenty of space to invent new tribes.
 - The relationship between [[Rai]], [[Aasimti]], and the tanshi tradition should remain mysterious for now, specifically whether the [[Te'kula]] in fact worshipped only Rai/Aasimti or if that was a gloss/misunderstanding from Gnaesus. 
 - [[Deno'qai Lynx Shield]] and [[Deno'qai Scale Mail]] should remain isolated legendary examples, not the basis for a general material-culture section.
 - [[GL - Session 62 - DM Notes]] includes background on the Yo’nari, a proto‑Deno’qai tribe tied to [[Yeshara]] and [[Cairn Dor]]. See also: [[Session 63 Background]]
-- [[Grimbaskal's Hoard]] includes `%%SECRET[v2:1408cee9363fcdbfb4b3dbdb9da9dd36]%%^End%%
+- [[Grimbaskal's Hoard]] includes `%%SECRET[v2:d4a03aa96e569df42d268dfbb9a63055]%%^End%%
 
 %%^Metadata:names:v1%%
 - {name: "Deno'qai", language: "Deno'qai", pronunciation: "deh-noh-KAI", notes: "[[Research from Kassi]] explicitly says the name rhymes with sky. The full reading is proposed: the Hebrew side of the Hebrew/Arabic analogue in [[Languages]] supports eh and oh vowels and q as k; final stress and the first two syllables remain inferred. [[On the Lost People of the Forests]] attributes the meaning People of the Gods to a Baz'aku account recorded by Gnaeus; that etymology remains uncertain.", status: proposed}

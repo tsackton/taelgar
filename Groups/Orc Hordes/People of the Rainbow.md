@@ -21,8 +21,8 @@ POV: modern
 > (orc clan)
 
 %% Whereabouts date qualifications preserved from frontmatter:
-- Entry {type: home, end: 940, location: Amberglow}: #end is +/- 10 years
-- Entry {type: home, start: 940, end: 1050, location: unknown}: #start +/- 10 years
+- Entry {type: home, end: 940, location: Amberglow}: `#end` is +/- 10 years
+- Entry {type: home, start: 940, end: 1050, location: unknown}: `#start` +/- 10 years
 %%
 
 The name for the [[Orcs]] of [[Xurkhaz]] who have lived free from [[Thark]]'s curse for many generations.

@@ -70,7 +70,7 @@ With Ra'ghemdros' death, [[Session 110 (DuFr)|Dimitaur proclaimed himself Protec
 
 %%^End%%
 
-%%SECRET[v2:7feea1a5f856f6413dd64a5ab1b417eb]%%
+%%SECRET[v2:089a8b049a62109b9f6160ab99f3d980]%%
 
 %%^Metadata:names:v1%%
 - {name: Circular Island, language: Common, meaning: Named for its perfectly circular shape, status: documented, notes: "The existing naming note identifies this as the established Common name arising from the Dunmar Fellowship's travels, Milo Thistlefoot, Tilly Brineheart, and later rumors. Any older Drankorian or Hkaran forms remain assumed and uninvented."}

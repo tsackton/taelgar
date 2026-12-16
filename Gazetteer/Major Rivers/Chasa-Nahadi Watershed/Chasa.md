@@ -28,11 +28,11 @@ Numerous tributaries join the Chasa along its course.
 The name, Chasa, derives from Qadis, the old Northros name for the river, meaning holy, given because the great forest through which the Chasa flowed was full of spirits to protect the first humans to come to this area.
 
 %% Unshared DM notes have color information:
-[[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Chardon (Session 48-49)/Session 48|Session 48]] - vibe near Chardon
-[[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Chardon (Session 48-49)/Session 49|Session 49]] - vibe near Chardon
+[[Session 48|Session 48]] - vibe near Chardon
+[[Session 49|Session 49]] - vibe near Chardon
 [[Chasa River Valley (OneNote)]] - mostly about the river valley area
-[[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Part II Finding the Te'kula/Arendum (OneNote)|Arendum (OneNote)]], - mostly about Arendum
-[[_DM_/_Dunmari Frontier/Session 124 - 128 (Chardon)/Session 125 - DM Notes|Session 125 - DM Notes]], [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/Session 129 - DM Notes|Session 129 - DM Notes]], - in Chardon
+[[Arendum (OneNote)|Arendum (OneNote)]], - mostly about Arendum
+[[Session 125 - DM Notes|Session 125 - DM Notes]], [[Session 129 - DM Notes|Session 129 - DM Notes]], - in Chardon
 %%
 
 %%^povNotes:v1%%

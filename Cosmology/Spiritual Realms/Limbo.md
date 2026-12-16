@@ -51,8 +51,8 @@ Further, the connection between the Plaguelands and Limbo links Cha'mutte to thi
 %% 
 Un-secreting unshared DM note links. Can clean up and share if ever needed
 
-- [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/Limbo/Impossible Tower - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/Limbo/Limbo Rules]]
+- [[Impossible Tower - DM Notes]]
+- [[Limbo Rules]]
 
 %%
 

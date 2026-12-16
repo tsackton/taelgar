@@ -52,10 +52,10 @@ Many rumors circulate about Caelynn
 %%SECRET[v2:3bac978add8c48b751ca5e8732eba928]%%
 
 %% DM evidence:
-- [[_DM_/Brainstorming/Family Campaign Ideas]]
-- [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/In Game Notes]]
-- [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Tollen DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 76 - DM Notes]]
+- [[Family Campaign Ideas]]
+- [[In Game Notes]]
+- [[Tollen DM Notes]]
+- [[Session 76 - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%

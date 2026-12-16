@@ -44,7 +44,7 @@ estimate:
     qualifier: approximate start year
   note: The total is based on roughly 140 possible weeks, with missed weeks and stretches of every-other-week
     play.
-  evidence: '[[Campaigns/Campaign Inventory.md]]'
+  evidence: '[[Campaign Inventory.md]]'
 ```
 
 %%^Campaign:none%%

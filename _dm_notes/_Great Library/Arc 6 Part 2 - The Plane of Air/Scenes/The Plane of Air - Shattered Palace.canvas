@@ -1,0 +1,34 @@
+{
+	"nodes":[
+		{"id":"key","type":"text","text":"# The Shattered Palace\n\n[[S03 - The Shattered Palace|Palace plan and overview]] · [[03 Scenes - The Plane of Air.canvas|Adventure map]]\n\n**Fight** to see who escaped. **Explore** to decide where to look. Either can come first.\n\nEnter through the ice at ground level or fly through the gallery windows above it. The northeast tower has its own balcony.\n\n[[P03 - The Great Hall#Hall plan|Map and sticker placement]] · [VTT](https://www.dndbeyond.com/games/1119927)","x":-840,"y":0,"width":550,"height":380,"color":"6"},
+		{"id":"approach","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/Shattered Palace/P01 - The Approach.md","x":0,"y":0,"width":550,"height":410,"color":"4"},
+		{"id":"fox","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/Shattered Palace/P02 - The Outer Galleries.md","x":840,"y":0,"width":550,"height":410,"color":"5"},
+		{"id":"court","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/Shattered Palace/P03 - The Great Hall.md","x":840,"y":645,"width":550,"height":415,"color":"1"},
+		{"id":"hallmap","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Maps/Shattered Palace 36x32.jpg","x":1680,"y":0,"width":550,"height":489},
+		{"id":"winds","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/Shattered Palace/P04 - The Captive Winds.md","x":1680,"y":645,"width":550,"height":415,"color":"6"},
+		{"id":"tower","type":"text","text":"## One tower, one shared home\n\n[[S03 - The Shattered Palace#The little door|The little door]] · Land on the balcony above the northeast corner. Follow the fox prints to the wall. The inside lever opens the blue door.\n\nThree open rooms on a spiral stair, in any order. Three clues to each destination. Each takes a successful check. One is enough for the eagles. Only the storm’s death reveals the escape as swans.\n\n[[S03 - The Shattered Palace#Send the eagles|Where do you tell the eagles to go?]]","x":0,"y":645,"width":550,"height":415,"color":"6"},
+		{"id":"shou","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/Shattered Palace/P05 - The Sitting Room.md","x":-840,"y":1320,"width":550,"height":425,"color":"5"},
+		{"id":"bedchamber","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/Shattered Palace/P07 - The Bedchamber.md","x":0,"y":1320,"width":550,"height":425,"color":"5"},
+		{"id":"naz","type":"file","file":"_dm_notes/_Great Library/Arc 6 Part 2 - The Plane of Air/Scenes/Shattered Palace/P06 - The Conservatory.md","x":840,"y":1320,"width":550,"height":425,"color":"5"},
+		{"id":"crossing","type":"text","text":"## Hunted · A place to disappear\n\n[[S04B - The Inn at the Crossing of the Winds|Inn at the Crossing of the Winds]]\n\nEven the innkeeper knows only their assumed names. The women thought it safe. The kitchen lift avoids the watcher.","x":-840,"y":1960,"width":550,"height":245,"color":"3"},
+		{"id":"flock","type":"text","text":"## Wounded · A bed for two\n\n[[S04A - The Cloud Shepherdess|The Cloud Shepherdess]]\n\nThe invitation, portrait or letter offers shelter. Shourana was welcome here too.","x":840,"y":1960,"width":550,"height":245,"color":"3"},
+		{"id":"recognition","type":"text","text":"## [[S06 - The Hidden Refuge|The hidden refuge]]\n\nEither lead gets them there. Only [[P04 - The Captive Winds#The last breath|the storm’s last breath]] reveals the swans. Gold by Nazeleen’s left eye. Silver along Shourana’s wings.","x":0,"y":2350,"width":550,"height":245,"color":"6"}
+	],
+	"edges":[
+		{"id":"approach_hall_ice","fromNode":"approach","fromSide":"bottom","toNode":"court","toSide":"top","label":"Through the ice","color":"1"},
+		{"id":"approach_fox","fromNode":"approach","fromSide":"right","toNode":"fox","toSide":"left","color":"5","label":"Fly through a window"},
+		{"id":"approach_tower","fromNode":"approach","fromSide":"bottom","toNode":"tower","toSide":"top","color":"6","label":"Fly up the outside"},
+		{"id":"fox_court","fromNode":"fox","fromSide":"bottom","toNode":"court","toSide":"top","color":"1","label":"Three double doors"},
+		{"id":"court_winds","fromNode":"court","fromSide":"right","toNode":"winds","toSide":"left","color":"6","label":"Resistances and death"},
+		{"id":"court_tower","fromNode":"court","fromSide":"left","toNode":"tower","toSide":"right","color":"6","label":"Fly up outside"},
+		{"id":"tower_shou","fromNode":"tower","fromSide":"left","toNode":"shou","toSide":"top","color":"5","label":"Lower floor"},
+		{"id":"tower_bedchamber","fromNode":"tower","fromSide":"bottom","toNode":"bedchamber","toSide":"top","color":"5","label":"Upper floor"},
+		{"id":"tower_naz","fromNode":"tower","fromSide":"bottom","toNode":"naz","toSide":"top","color":"5","label":"Middle floor"},
+		{"id":"naz_flock","fromNode":"naz","fromSide":"bottom","toNode":"flock","toSide":"top","color":"3","label":"Invitation or restored portrait"},
+		{"id":"shou_crossing","fromNode":"shou","fromSide":"bottom","toNode":"crossing","toSide":"top","color":"3","label":"Notebooks or repaired window"},
+		{"id":"bed_inn","fromNode":"bedchamber","fromSide":"bottom","toNode":"crossing","toSide":"right","color":"3","label":"Caricatures"},
+		{"id":"bed_pasture","fromNode":"bedchamber","fromSide":"bottom","toNode":"flock","toSide":"left","color":"3","label":"Letters"},
+		{"id":"inn_refuge","fromNode":"crossing","fromSide":"bottom","toNode":"recognition","toSide":"left","color":"6"},
+		{"id":"pasture_refuge","fromNode":"flock","fromSide":"bottom","toNode":"recognition","toSide":"right","color":"6"}
+	]
+}

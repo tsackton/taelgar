@@ -37,5 +37,5 @@ Temporal coverage: the Daverre household maid and personal character described a
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_documented_conflict:** The frontmatter and documented name entry give `BEE-ah-trees RWAH-zyeh`, while the Lady’s Maid entry in [[_dm_notes/_Cleenseau/Adventures/Peydon/Aftermaths|the shared Peydon aftermath notes]] gives `BAY-ah-trees RWAH-zyeh` for the same person. The documented value has been preserved. Confirm the accepted reading; retain `BEE-ah-trees RWAH-zyeh` if intentional, or explicitly authorize replacing both the frontmatter and name-block pronunciation with `BAY-ah-trees RWAH-zyeh`. This is a source discrepancy, not a new analogue-based proposal.
+- [ ] **Warning — metadata.names_documented_conflict:** The frontmatter and documented name entry give `BEE-ah-trees RWAH-zyeh`, while the Lady’s Maid entry in [[Aftermaths|the shared Peydon aftermath notes]] gives `BAY-ah-trees RWAH-zyeh` for the same person. The documented value has been preserved. Confirm the accepted reading; retain `BEE-ah-trees RWAH-zyeh` if intentional, or explicitly authorize replacing both the frontmatter and name-block pronunciation with `BAY-ah-trees RWAH-zyeh`. This is a source discrepancy, not a new analogue-based proposal.
 %%^End%%

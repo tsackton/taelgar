@@ -37,6 +37,6 @@ Temporal coverage: broadly modern reference geography and marbleworking traditio
 %%^End%%
 
 %%
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Player Characters/Dates - Dunmar Campaign Player Background]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Player Characters/Seeker (OneNote)]]
+- [[Dates - Dunmar Campaign Player Background]]
+- [[Seeker (OneNote)]]
 %%

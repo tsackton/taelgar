@@ -22,12 +22,12 @@ name: Oskar's Adventures
 ```taelgar-roster
 campaign: oskar
 overrides:
-  - character: '[[People/PCs/Other PCs/Oskar''s Companions/Oskar.md]]'
+  - character: '[[Oskar.md]]'
     kind: member
     draft: true
-  - character: '[[People/PCs/Other PCs/Oskar''s Companions/Stoneclaw.md]]'
+  - character: '[[Stoneclaw.md]]'
     kind: companion
-  - character: '[[People/PCs/Dunmar Fellowship/Riswynn.md]]'
+  - character: '[[Riswynn.md]]'
     kind: associated
     role: core
     draft: true
@@ -69,7 +69,7 @@ overrides:
       qualifier: inferred
     dr: '1748-05-09'
     drEnd: '1748-05-11'
-    account: '[[Campaigns/One Shots/Oskar''s Adventures/Oskar in Tharn Todor.md#Episode 1: The Sleeping Aboleth]]'
+    account: '[[Oskar in Tharn Todor.md#Episode 1: The Sleeping Aboleth]]'
     characters:
       - Oskar
       - Riswynn
@@ -82,7 +82,7 @@ overrides:
       qualifier: tentative
     dr: '1748-05-18'
     drEnd: '1748-05-19'
-    account: '[[Campaigns/One Shots/Oskar''s Adventures/Oskar in Tharn Todor.md#Episode 2: The Celestial Meteor]]'
+    account: '[[Oskar in Tharn Todor.md#Episode 2: The Celestial Meteor]]'
     characters:
       - Oskar
       - Riswynn
@@ -95,7 +95,7 @@ overrides:
       qualifier: confirmed
     dr: '1748-05-29'
     drEnd: '1748-06-03'
-    account: '[[Campaigns/One Shots/Oskar''s Adventures/Oskar in Tharn Todor.md#Episode 3: The Cultist''s Cave]]'
+    account: '[[Oskar in Tharn Todor.md#Episode 3: The Cultist''s Cave]]'
     characters:
       - Oskar
       - Riswynn

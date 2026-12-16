@@ -16,10 +16,10 @@ POV: modern
 Efreeti are among the most powerful denizens of the [[Elemental Plane of Fire]], ruling the great cities of fire with an iron fist. While sometimes noted for their cruelty, they do greatly value those who possess rare talents, and often will seek out renowned talents for their courts.
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Brainstorming - DM]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Part III Saving the Te'kula/The Final Confrontation]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Campaign Notes/Major Players]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 81 - DM Notes]]
+- [[Brainstorming - DM]]
+- [[The Final Confrontation]]
+- [[Major Players]]
+- [[Session 81 - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%

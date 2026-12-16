@@ -31,8 +31,8 @@ Temporal coverage: broadly modern; the note preserves undated guidance on curing
 %%^End%%
 
 %%
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 35]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Session 36]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Tokra (Session 33-41)/Tokra Arc Notes]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Campaign Notes/Major Players]]
+- [[Session 35]]
+- [[Session 36]]
+- [[Tokra Arc Notes]]
+- [[Major Players]]
 %%

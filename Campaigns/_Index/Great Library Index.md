@@ -22,20 +22,20 @@ name: Great Library Campaign
 ```taelgar-roster
 campaign: grli
 overrides:
-  - character: '[[People/PCs/Silver Tempests/Aelar.md]]'
+  - character: '[[Aelar.md]]'
     kind: associated
     role: other
-  - character: '[[People/PCs/Silver Tempests/Aglath.md]]'
+  - character: '[[Aglath.md]]'
     kind: associated
     role: other
-  - character: '[[People/PCs/Silver Tempests/Alton.md]]'
+  - character: '[[Alton.md]]'
     kind: associated
     role: other
   - player: Abigail Raiche
     role: other
-  - character: '[[People/PCs/Other PCs/Oskar''s Companions/Oskar.md]]'
+  - character: '[[Oskar.md]]'
     kind: guest
-  - character: '[[People/PCs/Other PCs/Oskar''s Companions/Stoneclaw.md]]'
+  - character: '[[Stoneclaw.md]]'
     kind: companion
 ```
 

@@ -30,8 +30,8 @@ In a brief moment of lucidity, Count Vashan spoke of how he was once a trusted a
 %%SECRET[v2:53cc35601e1b9f73af147795528ee796]%%
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Session 118-123 (Cloudspinner)/Session 119 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 118-123 (Cloudspinner)/Session 120 - DM Notes]]
+- [[Session 119 - DM Notes]]
+- [[Session 120 - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%

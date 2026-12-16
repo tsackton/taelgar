@@ -76,8 +76,8 @@ overrides:
 | Latest session | 2 | — | [session-02](file:///Users/tim/Documents/RPGs/sessions/recordings/_nc-stone-titan/session-02) | — |
 | First play date | 2020-05-01 | 1 | [session-01](file:///Users/tim/Documents/RPGs/sessions/recordings/_nc-stone-titan/session-01) | Dated recording directory. |
 | Latest play date | 2020-05-15 | 2 | [session-02](file:///Users/tim/Documents/RPGs/sessions/recordings/_nc-stone-titan/session-02) | Dated recording directory. |
-| First in-world date | 1580 | 1 | [[_DM_/Brainstorming/Campaigns Overview\|Campaigns Overview]] | Year of the adventure as run. The canonical placement of the Stone Titan incident remains open. |
-| Latest in-world date | 1580 | 2 | [[_DM_/Brainstorming/Campaigns Overview\|Campaigns Overview]] | Year of the adventure as run. The canonical placement of the Stone Titan incident remains open. |
+| First in-world date | 1580 | 1 | [[Campaigns Overview\|Campaigns Overview]] | Year of the adventure as run. The canonical placement of the Stone Titan incident remains open. |
+| Latest in-world date | 1580 | 2 | [[Campaigns Overview\|Campaigns Overview]] | Year of the adventure as run. The canonical placement of the Stone Titan incident remains open. |
 
 %%^End%%
 

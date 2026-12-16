@@ -22,8 +22,8 @@ In DR 1748, the [[Dunmar Fellowship]] [[Session 73 (DuFr)|ventured to the palace
 %%^End%%
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Session 66-68 (Phasing Stone)/Session 66 - DM notes]]
-- [[_DM_/_Dunmari Frontier/Session 66-68 (Phasing Stone)/Session 67 - DM notes]]
+- [[Session 66 - DM notes]]
+- [[Session 67 - DM notes]]
 %%
 
 %%^Metadata:names:v1%%

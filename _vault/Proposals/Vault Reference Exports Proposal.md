@@ -14,7 +14,7 @@ The same data should be available as a complete reference for a program to searc
 | Reference | Source | What to return |
 | --- | --- | --- |
 | Names and tags | Reference note frontmatter, using [[Note Categorization]] and [[Metadata Specification]] | One record per note with its vault-relative path, name (defaulting to the filename stem), aliases and descriptive tags. Keep all matches when two notes share a name or alias. |
-| Languages | [[Background/Languages]] and the existing [pronunciation guide generator](../../_tools/Scripts/generate_language_pronunciation_analogues.py) | Language, alternate lookup terms, family and analogue guidance. Distinguish guidance for the language itself from a fallback based on its parent or family. Include the source heading. |
+| Languages | [[Languages]] and the existing [pronunciation guide generator](../../_tools/Scripts/generate_language_pronunciation_analogues.py) | Language, alternate lookup terms, family and analogue guidance. Distinguish guidance for the language itself from a fallback based on its parent or family. Include the source heading. |
 | Controlled vocabulary | Declarations in the vault documentation, already collected by the [lint values generator](../../_tools/Scripts/generate_taelgar_lint_values.py) | A requested set of values and any recognized aliases. For example, a tool preparing a place note might need only the allowed place types. |
 
 The March 2026 campaign glossary is a useful example of the first case. Its exporter kept only one tag per name and dropped duplicate names. Preserve the alternatives so the reader can use the surrounding passage to decide which note applies. A name or alias match suggests a candidate. Use the filename and path to resolve an actual wikilink.

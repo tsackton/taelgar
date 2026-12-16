@@ -28,7 +28,7 @@ A Dunmari man trapped for many years in the [[Mirror of Soul Trapping]] by [[Aga
 %%SECRET[v2:4364e7feceda6544a2a74f787ca9100d]%%
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 30/Agata's Lair, Revised]]
+- [[Agata's Lair, Revised]]
 %%
 
 %%^Metadata:names:v1%%

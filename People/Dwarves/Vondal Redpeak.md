@@ -24,7 +24,7 @@ POV: 1740s
 A member of the Redpeaks of Darba, a mason fascinated with the history of Darba's stonework.
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Road to Chardon (Session 42-47)/Darba/Darba (OneNote)]]
+- [[Darba (OneNote)]]
 %%
 
 %%^Metadata:names:v1%%

@@ -18,7 +18,7 @@ This group tends to take hooks pretty easily and will be interested in the eleme
 
 I think the vibe has to be something like:
 an elemental faction on the plane of air is using the chaos to recover something that Airion took, or maybe something Airion made? 
-have to consider the backstory here of [[People/Other Nonhumans/Mehrangeesa|Mehrangeesa]] and [[Zadkai]]
+have to consider the backstory here of [[Mehrangeesa|Mehrangeesa]] and [[Zadkai]]
 
 ---
 

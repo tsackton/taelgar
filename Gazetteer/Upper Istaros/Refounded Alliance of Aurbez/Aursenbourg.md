@@ -34,7 +34,7 @@ Temporal coverage: the modern market town after the DR 1732 bridge replaced the 
 %%^End%%
 
 %%
-- [[_DM_/Staging/Beatriz]]
-- [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/Aurbez NPC Charts]]
-- [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/Session 129 - DM Notes]]
+- [[Beatriz]]
+- [[Aurbez NPC Charts]]
+- [[Session 129 - DM Notes]]
 %%

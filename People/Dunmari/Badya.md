@@ -31,10 +31,10 @@ In March 1748, helped tend to the wounded after a giant hyena attack on Karawa.
 %%^End%%
 
 %% DM evidence:
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Karawa Redux (Sessions 17-18)/Session 18]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Rampaging Beasts (Session 1-3)/Session 1/Character Intros]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Rampaging Beasts (Session 1-3)/Session 1/Clues in Karawa]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 32/Downtime]]
+- [[Session 18]]
+- [[Character Intros]]
+- [[Clues in Karawa]]
+- [[Downtime]]
 %%
 
 %%^Metadata:names:v1%%
