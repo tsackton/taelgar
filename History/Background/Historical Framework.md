@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-18T23:48:18-04:00"
 lintVersion: "3.5"
-tags: [background, status/check/lint, status/check/ai]
+tags: [background, status/check/lint]
 name: Historical Framework
 noPublish: true
 dm_owner: joint

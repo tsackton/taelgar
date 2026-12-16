@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-18T23:48:18-04:00"
 lintVersion: "3.5"
-tags: [background, status/check/ai, status/check/lint]
+tags: [background, status/check/lint]
 name: History of the Drankorian Empire
 aliases: [Drankorian Era]
 dm_owner: tim
@@ -65,7 +65,7 @@ Corruption and darkness grew in the shadows during the Golden Age. The age of pe
 ## Dominion and Downfall
 _DR 997 - DR 1059_
 
-After the victory of [[Omnis Pura]] in the Drankorian Civil War, imperial rule grew increasingly oppressive. [[Apollyon]], who took the throne in DR 1011, intensified the persecution of non-human peoples and religious dissidents, including the systematic slaughter of the peronar. He gathered powerful relics, using the [[Cloak of Rainbows]] to overcome the divine protections of [[Rostaure|Rostaurë]] and the [[Scepter of Command]] to compel obedience from his armies. In the end, the full might of imperial power was turned to raising Apollyon to godhood, only for his attempt to end in catastrophe as the [[First Plague]] spread through the heartlands of the empire, destroying nearly everyone it touched.
+After the victory of [[Omnis Pura]] in the Drankorian Civil War, the Empire gradually grew darker and darker, until in the end the full might of imperial power was turned to raising Apollyon to godhood, only for his attempt to end in defeat at the last second, as the [[First Plague]] spread through the heartlands of the empire, destroying nearly everyone it touched.
 
 - (DR:: 1001) - (DR_end:: 1013): The Dominion Wars, a series of attempted conquests to the east
 - (DR:: 1011): [[Apollyon]] becomes emperor of Drankor.
