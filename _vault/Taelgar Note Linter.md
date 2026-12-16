@@ -1,5 +1,4 @@
 ---
-tags: [status/check/ai]
 linterVersion: "3.5"
 dmNotesReviewVersion: "3.4"
 nameReviewVersion: "3.4"

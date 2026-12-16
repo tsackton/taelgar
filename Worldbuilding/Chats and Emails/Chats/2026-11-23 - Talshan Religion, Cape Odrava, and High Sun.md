@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # 2026-11-23 - Talshan Religion, Cape Odrava, and High Sun
 
 %% Source: Discord channel 1059870250440593520. Tim–Mike Discord DM. %%

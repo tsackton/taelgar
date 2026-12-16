@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # 2026-11-24 - Mariner Languages and Talshan Trade Routes
 
 %% Source: Discord channel 1059870250440593520. Tim–Mike Discord DM. %%

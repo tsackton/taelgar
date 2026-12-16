@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # 2026-11-25 - Talshan Spring Fairs, the Cape Interior, and Mariner Faiths
 
 %% Source: Discord channel 1059870250440593520. Tim–Mike Discord DM. %%

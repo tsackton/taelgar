@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # 2026-12-01 - The Sembaran Succession and Elaine II's Accession
 
 %% Source: Discord channel 1059870250440593520. Tim–Mike Discord DM. %%
