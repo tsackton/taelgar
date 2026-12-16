@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, testcase, status/check/lint, status/check/metadata, status/check/ai]
+tags: [place, testcase, status/check/lint, status/check/mike]
 typeOf: settlement
 typeOfAlias: village
 population: 30
@@ -16,6 +16,8 @@ POV: 1720
 *(Ta-vi-ose)*
 > [!taelgar-header]
 > (village, in Manor of Cleenseau)
+
+%% @Mike: confirm map location %%
 
 A small hamlet in the [[Cleenseau Region]] on the edge of the [[Cleenseau Wood]], a mile and a half north of [[Cleenseau]] along a dirt track. The small hamlet is mostly woodcutters, charcoal makers, and pig farmers and is part of the manor of the Lord of Cleenseau. It consists of about ten buildings, only one of which is notable: a large, two-story stone building with three large oak trees carved on the lintel, the home of [[Perrin Voclain]].  It is said this was once holy to a *[[Kestavo]]* of the wood, who has long since departed.
 
@@ -54,7 +56,6 @@ heading: false
 locations:
   - {map: world, locator: "141.153"}
 %%^End%%
-%% Map review. 141.153. I used the village labeled “Taviose” on the Cleenseau region map, aligned to Cleenseau and Beury. %%
 
 %%^povNotes:v1%%
 Temporal coverage: an early DR 1720 village portrait with the late-1719 attacks and their aftermath in a dated block; the resident list precedes the established spring-1720 moves to Asineau.
@@ -75,7 +76,6 @@ Temporal coverage: an early DR 1720 village portrait with the late-1719 attacks 
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required settlement map block has a blank `locator` because no supported world-map hex is established in the reviewed evidence. Supply the village's verified position in `- {map: world, locator: <verified hex>}`; the placeholder is a human task, not a coordinate proposal.
 
 - [ ] **Warning — coverage.later_material_change:** The undated Notable Residents list still places [[Brot Starsearcher]], [[Diesla Starsearcher]], [[Odo Cordwaner]], and [[Abigail Moss]] in Taviose. [[Cleenseau - Session 29]] and [[Asineau Hirelings (Email)]] establish that all four moved to [[Asineau]] in spring DR 1720, with Odo and Abigail arriving in late April. Candidate consequence: `In spring DR 1720, Brot and Diesla Starsearcher moved their workshop to [[Asineau]], and Odo Cordwaner and Abigail Moss also settled there.` Recast those roster entries as former residents if updating the article, defer with the appropriate game-update disposition, or intentionally preserve the earlier roster and POV. For filtered historical views, propose paired before/after Date blocks only after choosing a supported cutoff; the sources do not date all four moves to one exact day.
 

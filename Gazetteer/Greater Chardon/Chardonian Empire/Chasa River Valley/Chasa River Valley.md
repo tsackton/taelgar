@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T16:50:31-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/ai]
+tags: [place, status/check/ai, status/cleanup/map]
 typeOf: region
 name: Chasa River Valley
 pronunciation: CHA-sa
@@ -15,9 +15,19 @@ POV: 1748
 > [!taelgar-header]
 > (region, in Chardonian Empire)
 
-The Chasa river valley is a broad, fertile basin, a major agricultural heartland of the [[Chardonian Empire]], where terraced vineyards and fields of grain spread from the lowlands near [[Chardon]] and the confluence of the [[Chasa]] and the [[Nahadi]], to the gentle foothills of the interior. Winters are soft and rain-laden; summers arrive warm and bright, yielding long growing seasons that make the region famed for its wines. Inland, the seasons sharpen, with hot summer afternoons and occasional frosts in winter, yet rainfall remains ample, feeding vast evergreen forests. The valley’s mosaic of rich soils, reliable rains, and varied elevations underpins a thriving agrarian culture and busy river trade.
+The Chasa river valley is a broad, fertile basin extending some 500 miles east from [[Chardon]] along the [[Chasa|Chasa River]], to the borders of the [[Elderwood]]. It is one of the oldest and most prosperous parts of the [[Chardonian Empire]], and one of its primary agricultural heartlands, where terraced vineyards, fruit trees, fields of grain, and cattle pastures spread from banks of the river. The valley is densely settled and largely peaceful; the Chasa sees a busy river trade connecting the productive interior to the [[Gulf of Chardon]]. Towards the eastern edge of the empire, the land is increasingly wooded, sparsely populated, and occasionally militarized. 
 
 %% think Willamette Valley, Burgundy, Central Valley, etc. Climate is mild, a mix of Mediterranean and oceanic (Koppen Cfb/Csb), with wet winters and warm, sunny summers. %%
+
+## Geography and Climate
+
+The [[Chasa]] flows west from the foothills of the [[Sentinel Range|Sentinels]], passing through the outskirts of the [[Elderwood]] before reaching the agricultural heartlands, then gathering the [[Nahadi]] at [[Metium]], where the river turns broad and slow as it passes [[Chardon]] and empties into the [[Gulf of Chardon]]. Numerous smaller tributaries join the Chasa along its route, carving the broad, gently sloping countryside and watering the fields, pastures, and woodlots that dot the valley. Winters are mild and rainy; summers are dry and sunny. By late summer, the river is low, but the orchards and vineywards drip with fruit. In the upper Chasa, the Elderwood forms an extensive evergreen forest, strangely misty even in the height of summer, where towering trees are prized for their great beauty and their economic potential to feed the needs of the great Chardon navy and the merchant fleet it protects. 
+
+## Agriculture and Settlement
+
+
+---
+
 
 ## Travel and Landmarks
 
@@ -32,6 +42,8 @@ The Chasa Valley runs from the coastward confluence at **Metium**—closest to C
 Though the Chasa valley suffered terribly during the [[Great War]] and the [[Conclave War]], the villages and towns of this region have thrived in the past few generations, becoming one of the empire’s great granaries. Heavily depopulated during the wars, most folk living here now are Chardonian, though some trace a mixed ancestry to the patchwork of city states and small kingdoms that occupied this region before the [[Great War]]. This is an agrarian land, where people work a varied countryside of grainfields, orchards, berry-rows, vineyards, and cattle pasture. Farther upstream, as the land gets more densely wooded, the economy shifts to timbering, and the trades of hides, furs, and leather. 
 
 Small villages dot the valley every few miles, a handful of homes and farmsteads clustered near a small shrine or temple, where travelers can usually buy food or find a barn-loft for the night. Every day’s walk or so, a chartered market town gathers trade, with gridded streets, a proper square, baths, at least one temple, and an elected magistrate who keeps the peace and tallies the taxes. Larger towns may raise a palisade and host a garrison, projecting order across rings of outlying farms and riverside hamlets.
+
+
 
 
 %%^Campaign:none%%
@@ -66,7 +78,6 @@ Mileage from Chardon:
 - Mile 363: Solus Abbey
 - Mile 510: Arendum
 
- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Part I To Arendum/Chasa River Valley (OneNote)]]
 
 %%^End%%
 

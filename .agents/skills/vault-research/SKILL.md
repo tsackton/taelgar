@@ -1,6 +1,6 @@
 ---
 name: vault-research
-description: Answer a Taelgar lore question or find lore missing from a subject’s note, including during DM note cleanup. Compare play (recaps and transcripts), connected vault notes, DM material, and discussions or brainstorming. Read-only.
+description: Answer Taelgar lore questions, find missing lore, or review a single note for DM notes cleanup and visibility, a play/canon check, or a brainstorming and source-link check. Compare recaps, transcripts, connected vault notes, DM material and discussions. Recommend changes in chat, read-only.
 ---
 
 # Vault research
@@ -17,12 +17,28 @@ Player mode is conservative. It excludes private folders, conversations, raw tra
 
 Start with the specific question asked. For a focused question, follow the relevant evidence without expanding into a review of the entire subject.
 
-For **“What lore is known about this subject that is missing from their note?”**, use the same research process with a comparison against the named note.
+For **“What lore is known about this subject that is missing from their note?”**, compare all four sources against the note. Draw on the reviews below where relevant. Lead with the gaps. Reserve detailed editorial proposals for cleanup or review requests.
+
+### Single-note reviews
+
+For private DM work, infer the review from the request and read the linked instructions before searching. Combine reviews when asked, sharing one investigation and one set of proposals. These choices guide judgment and reporting. They require no extra command-line flags.
+
+| When the user wants to… | Read |
+| --- | --- |
+| Recover DM material, assess secrets and comments, or decide what can be brought forward | [DM notes cleanup](references/dm-notes-cleanup.md) |
+| Check a note against play, find missed developments or investigate a deferred campaign update | [Play / canon check](references/play-canon-check.md) |
+| Recover ideas and their sources, propose a noncanonical section or improve worldbuilding links | [Brainstorming check](references/brainstorming-check.md) |
+
+Consider all four sources, spending time where the answer depends on them. A focused review can follow a lead in another source without expanding into a second full review. Keep player-facing requests within the permitted view, even when the question involves a note comparison.
+
+Check visibility for each proposed destination, including links and source labels. Keep local material and private citations in the DM conversation. Base shared or public drafts on evidence cleared for that audience. Flag any decision needed to release additional material. Verify publication safety independently of the helper's retrieval labels.
+
+### Compare against the note
 
 - Resolve the exact target and use `--note` to anchor the search. If there is no identifiable note, explain that limitation before reporting what is known. Do not treat everything found as missing.
 - For DM research, read the full target first, including frontmatter, campaign and date blocks, private material and comments. For player research compare only against the permitted view. Record what the note already covers, its point in time and any qualifications. Treat lint reports as leads to verify.
 - Look beyond topics already mentioned on the page. Search the subject across all four sources, then follow names, events and relationships found elsewhere. For DM cleanup, track which original prep passages contain unique material and which repeat the same idea.
-- Compare claims by meaning. Omit restatements. For partial coverage, identify the extra detail and cite both the existing passage and the new evidence. Distinguish a genuine omission from something already present only in metadata, a restricted block or a comment. Flag later developments separately from contradictions. Keep unused prep and proposals in their own sections even if they appear nowhere else.
+- Compare claims by meaning. Skip restatements unless duplication or visibility is under review. For partial coverage, identify the extra detail and cite both the existing passage and the new evidence. Distinguish a genuine omission from something already present only in metadata, a restricted block or a comment. Flag later developments separately from contradictions. Keep unused prep and proposals in their own sections even if they appear nowhere else.
 - Prioritize consequential details about the subject. Report when no substantive gap surfaced within the search scope. Discovery leaves decisions about inclusion, publication and retiring prep to the DM.
 
 ## Search, then follow the evidence
@@ -43,7 +59,7 @@ python3 -B .agents/skills/vault-research/scripts/research.py Amberglow --audienc
 
 | Source | How to read it |
 | --- | --- |
-| DM notes | Keep local `_DM_` and `SECRET` distinct from shared nonpublic `_dm_notes` and `Campaign:none`. Identify private constraints, unused options and plans. Check any apparent record of play against the session evidence. |
+| DM notes | Distinguish local `_DM_` and `SECRET`, Git-shared nonpublic `_dm_notes`, and reader-revealable `Campaign:none` on published pages. Identify private constraints, unused options and plans. Check any apparent record of play against the session evidence. |
 | Discussions and worldbuilding | Look for who suggested, qualified, rejected or adopted an idea. Include chats, emails, brainstorming, tentative pages and ordinary comments. Follow up on any apparent played exchange in correspondence. Repetition does not establish adoption. |
 | Play | Session recaps, including email play recorded in session notes, and registered polished transcripts both count. Use recaps even without recordings. Cite them as recaps. Use transcripts for precise wording and speaker attribution. Group by campaign and session, preserve discrepancies, and separate table discussion, character reports and observed events. A recap and transcript of one session describe one event. |
 | Vault connections | Trace links through reference notes, primary sources and authored stories. Identify what each note actually says and any open checks. Attribute in-world accounts. An authored story has the vault's assigned canonical weight even when it describes a scene outside play. |
@@ -67,6 +83,7 @@ Use this order, skipping empty or irrelevant sections. Title the report with the
 4. **Vault context** — Show what connected notes and in-world accounts add.
 5. **DM notes** — Identify private guidance, plans and unused alternatives.
 6. **Worldbuilding, brainstorming and chats** — Attribute ideas and track revisions, rejections and adoption.
-7. **Open questions** — End with material questions the evidence leaves unresolved, if any.
+7. **Proposed changes** — For reviews, group recommendations by destination. Give the current passage or insertion point, proposed wording or link, supporting evidence and reason. Separate any decision about adoption or disclosure from the prose it would allow. If nothing warrants a change, explain why. Leave files, metadata and source retirement untouched pending approval.
+8. **Open questions** — End with material questions the evidence leaves unresolved, if any.
 
 For each material conclusion, make clear whether it is established, probable, speculative or unresolved and explain why. A compact table can help when several sites or competing interpretations have different support. For a missing-lore report, show what the new evidence adds to the current wording and which prep still contains unique information. Avoid repeating the same finding in every section. Place any remaining search limits and omitted match counts near the relevant finding or before open questions, subject to audience restrictions.

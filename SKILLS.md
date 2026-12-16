@@ -1,6 +1,6 @@
 # Taelgar Skills
 
-Last reviewed: **2026-12-14**
+Last reviewed: **2026-12-15**
 
 This guide covers the 35 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
 
@@ -67,7 +67,7 @@ extracted exchange; it does not yet have an Obsidian review interface or history
 
 | Skill | What it does | Example use case |
 | --- | --- | --- |
-| [vault-research](.agents/skills/vault-research/SKILL.md) | Answers a lore question or finds details missing from a note. Quotes and interprets original passages, traces how ideas developed across play (recaps and transcripts), vault connections, DM material and discussions, and explains conflicts and uncertainties. Read-only, with restricted player-facing searches. | “What did we discuss about Amberglow’s defenses, and which details appeared in play?” or “What do we know about Orekatu that’s missing from its note?” |
+| [vault-research](.agents/skills/vault-research/SKILL.md) | Answers lore questions and finds missing lore using original passages from play, connected notes, DM material and discussions. Reviews a single note for [DM notes cleanup and visibility](.agents/skills/vault-research/references/dm-notes-cleanup.md), [play and canon updates](.agents/skills/vault-research/references/play-canon-check.md) or [brainstorming and source links](.agents/skills/vault-research/references/brainstorming-check.md). Proposes changes in chat. Read-only, with restricted player-facing searches. | “What did we discuss about Amberglow’s defenses?” · “Review Quanyi’s DM notes and secrets.” · “What changed at Vetta in play?” · “Find brainstorming worth linking from Orekatu.” |
 | [review-stub-staging](.agents/skills/review-stub-staging/SKILL.md) | Works with you to complete a person or place page from evidence and your corrections, including identity information, pronunciation, supported v2 map records, and a native Taelgarverse header preview. After you approve the full page, it applies your reviewer choice, retires stub status, and files Staging pages where appropriate. Full linting is a separate choice. | “Help me complete this person stub,” or “Review this place in Staging and prepare it for filing.” |
 | [lint-taelgar-note](.agents/skills/lint-taelgar-note/SKILL.md) | Uses Python to check metadata, structure, and links, then reviews source support and editorial completeness or currency. Records open findings or a completed clean review. The selector chooses collections and samples. Batches review the selected paths in private staged copies. Worldbuilding and dot/underscore directories serve as evidence only. | “Lint five random unlinted People notes,” or “Re-lint this previously reviewed page.” |
 | [lint-cleanup](.agents/skills/lint-cleanup/SKILL.md) | Resolves existing findings that concern only names, language, or pronunciation in small reviewed batches, including native header refresh. It does not perform a new full lint. | “Find a batch of name-only lint findings and work through them with me.” |

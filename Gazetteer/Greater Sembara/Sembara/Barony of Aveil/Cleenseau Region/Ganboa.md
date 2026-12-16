@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/ai, status/check/mike]
+tags: [place, status/check/mike]
 typeOf: settlement
 typeOfAlias: village
 ancestry: lizardfolk
@@ -28,7 +28,7 @@ A small community of fisherfolk in [[Asineau]] has been known to grumble about l
 * [[Erdu]], the spokesperson
 * [[Unai]], a noted herbalist and healer, chiefly responsible for Ganboa's reputation
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### People in, or based in Ganboa
 ```taelgar-index
 type: whereabouts
@@ -50,19 +50,4 @@ locations:
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; describes the village and its usual regional relations, without dating individual residents or claiming continuous coverage of their lives.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter formatting; recorded the existing pronunciation in primary name metadata, and added a typed settlement map entry and modern temporal metadata.
-- Corrected “about a two dozen,” “relationships … as usually,” and the missing “for” after “responsible.”
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated People section opens with the legacy `%%^Campaign:None%%`. [[_vault/Campaign Registry]] specifies `%%^Campaign:none%%`. Review the existing block’s intended filtering and replace only the opener with that canonical sentinel; preserve its query and closing marker. The block has been left unchanged for this visibility-sensitive decision.
 %%^End%%
