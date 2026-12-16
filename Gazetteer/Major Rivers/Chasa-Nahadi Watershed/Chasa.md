@@ -21,7 +21,7 @@ POV: modern
 
 %% the [[Chasa River Valley]] note has most useful details about the region %%
 
-The Chasa is the principal river of the [[Chasa River Valley]]. Rising in the foothills of the [[Sentinel Range|Sentinels]], it flows west through vast forests and rich agricultural lands before it is joined by the [[Nahadi]] just east of [[Chardon]], following a course of roughly 500 miles from Arendum to Chardon. At Chardon, the river spreads into a wide estuary and fertile floodplain beneath [[Mount Nera]]. The Chasa is navigable along nearly its entire length, and the river carries grain, timber, and other goods downriver toward Chardon’s busy port.
+The Chasa is the principal river of the [[Chasa River Valley]]. Rising in the foothills of the [[Sentinel Range|Sentinels]], it flows west through vast forests and rich agricultural lands before it is joined by the [[Nahadi]] at [[Metium]], following a course of roughly 500 miles from Arendum to Chardon. At Chardon, the river spreads into a wide estuary and fertile floodplain beneath [[Mount Nera]]. The Chasa is navigable along nearly its entire length, and the river carries grain, timber, and other goods downriver toward Chardon’s busy port.
 
 Numerous tributaries join the Chasa along its course.
 
