@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-28T16:53:46-04:00"
 lintVersion: "3.5"
-tags: [person, status/gameupdate/clee, status/check/lint, status/check/ai]
+tags: [person, status/gameupdate/clee, status/check/lint, status/check/mike]
 species: human
 ancestry: Tyrwinghan
 born: 1696
@@ -28,6 +28,8 @@ POV: 1720
 # Celyn
 > [!taelgar-header]
 > (human, Tyrwinghan, he/him, b. 1696)
+
+%% @Mike -> removed status/check/ai which was added by your Other observed habits list, please confirm this is in indeed fine and just ai copying from email %%
 
 > [!image|right]
 > ![[celyn-portrait.webp|400]]
