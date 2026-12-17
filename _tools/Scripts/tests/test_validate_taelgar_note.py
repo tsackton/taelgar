@@ -293,6 +293,31 @@ def test_image_wikilinks_report_missing_and_ambiguous_targets(tmp_path):
     assert "link.ambiguous" not in rule_ids(report)
 
 
+def test_pdf_wikilinks_resolve_attachments_without_becoming_note_identities(tmp_path):
+    root = make_vault(tmp_path)
+    write_note(root, "_dm_notes/Old Hall/notes.pdf", "notes fixture")
+    write_note(root, ".backups/notes.pdf", "hidden duplicate")
+    write_note(root, "_dm_notes/Old Hall/map.pdf", "old map")
+    write_note(root, "_dm_notes/New Hall/map.pdf", "new map")
+    path = "Gazetteer/Hall.md"
+    text = "---\ntags: [place]\ntypeOf: building\n---\n# Hall\n\nA ruined hall.\n\n%%^Campaign:none%%\n[[notes.pdf]]\n%%^End%%\n"
+    index = lint.NoteIndex(root)
+    validator = lint.Validator(root=root, index=index)
+
+    for target in ["notes.pdf", "notes.pdf#page=2|Notes", "_dm_notes/Old Hall/map.pdf", "../_dm_notes/New Hall/map.pdf"]:
+        report = validator.validate_text(path, text.replace("notes.pdf", target))
+        assert "link.unresolved" not in rule_ids(report), target
+        assert "link.ambiguous" not in rule_ids(report), target
+
+    assert not index.resolve_identity("notes.pdf", path)
+    missing = validator.validate_text(path, text.replace("notes.pdf", "missing.pdf"))
+    assert "link.unresolved" in rule_ids(missing)
+    ambiguous = validator.validate_text(path, text.replace("notes.pdf", "map.pdf"))
+    assert finding_for(ambiguous, "link.ambiguous")["details"]["candidates"] == [
+        "_dm_notes/New Hall/map.pdf", "_dm_notes/Old Hall/map.pdf"
+    ]
+
+
 def test_wikilinks_resolve_filenames_not_frontmatter_aliases(tmp_path):
     root = make_vault(tmp_path)
     write_note(root, "Gazetteer/Drankor.md", "---\ntags: [place]\nname: City of Drankor\ntypeOf: settlement\n---\n# Drankor\n")

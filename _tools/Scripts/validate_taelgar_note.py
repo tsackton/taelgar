@@ -109,7 +109,7 @@ class LintValueCatalog:
 
 class NoteIndex:
     """Index all vault link targets and keep filename resolution separate from identity."""
-    IMAGE_EXTENSIONS = set(".png .jpg .jpeg .gif .webp .svg .avif .bmp .tif .tiff .heic".split())
+    ATTACHMENT_EXTENSIONS = set(".png .jpg .jpeg .gif .webp .svg .avif .bmp .tif .tiff .heic .pdf".split())
 
     def __init__(self, root, *, notes=None):
         self._root = Path(root).absolute()
@@ -161,11 +161,11 @@ class NoteIndex:
         return self.resolve(clean, source_path) if "/" in clean else unique(self._by_identity.get(normalize(clean), []))
 
     @cached_property
-    def _image_index(self):
+    def _attachment_index(self):
         by_path = defaultdict(list)
         by_filename = defaultdict(list)
         for path in sorted(self._root.rglob("*")):
-            if path.suffix.lower() not in self.IMAGE_EXTENSIONS or not path.is_file() or path.is_symlink():
+            if path.suffix.lower() not in self.ATTACHMENT_EXTENSIONS or not path.is_file() or path.is_symlink():
                 continue
             rel = path.relative_to(self._root)
             if any(part.startswith(".") for part in rel.parts[:-1]):
@@ -180,9 +180,9 @@ class NoteIndex:
             hit = self._by_path.get(normalize(re.sub(r"\.md$", "", str(source_path), flags=re.I).replace("\\", "/")))
             return [hit] if hit else []
         clean = raw.split("#", 1)[0].strip().replace("\\", "/")
-        if Path(clean).suffix.lower() not in self.IMAGE_EXTENSIONS:
+        if Path(clean).suffix.lower() not in self.ATTACHMENT_EXTENSIONS:
             return self.resolve(target, source_path)
-        by_path, by_filename = self._image_index
+        by_path, by_filename = self._attachment_index
         key = normalize(clean)
         if "/" not in clean:
             return unique(by_filename.get(key, []))
