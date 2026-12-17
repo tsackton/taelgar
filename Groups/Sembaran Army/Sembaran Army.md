@@ -38,8 +38,7 @@ Within free cities the city government has similar responsibilities as the lord 
 In order to support border defenses, the military commanders pay an annual sum to certain border lords -- barons, lords of the manor, or earls, as the commander sees fit -- to help them maintain and organize defenses. These payments can be a key source of patronage, and the twelve company commanders, three watch commanders, and four army commanders are significant and powerful civil servants.
 
 %%^Metadata:names:v1%%
-- {name: "Sembaran Army", language: "unknown", pronunciation: "sem-BAH-run AR-mee", status: "proposed", notes: "Proposal using the English branch of the French-and-English Sembaran analogue in [[Languages]]: short e, middle stress in Sembaran, ah for the stressed a, an unstressed final syllable, and ordinary English Army. The complete name’s language and intended stress are not documented; a French-influenced reading remains possible."}
-- {name: "Military of Sembara", role: "alias", language: "unknown", pronunciation: "MIL-ih-tair-ee uv sem-BAH-ruh", status: "proposed", notes: "Uses the same provisional English-branch reading of Sembara as the primary entry, with ordinary English Military of; the place name’s intended stress remains unconfirmed."}
+- {name: "Sembaran Army", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -61,5 +60,4 @@ Temporal coverage: the organizational overview reflects the military arrangement
 
 - [ ] **Warning — coverage.later_material_change:** The overview still presents four functioning armies and a reliable southern response from Fellburn, while [[Army of the South]] records dispersal during the DR 1720 undead crisis and [[Cleenseau - Session 15]] records survivors joining local defenses. [[Letter from Rosalind (January 14th)]] reports troops diverted under the Duke of Wisford, with the report’s uncertainty retained. Choose whether to update the overview and POV, defer under the existing game-update tag, or deliberately preserve a pre-crisis article. A bounded update candidate is: “The [[Undead Attacks in Sembara|undead crisis of DR 1720]] disrupted the Army of the South. Surviving soldiers served under [[Jacques Bellemont]], Duke of Wisford, while others joined local defenses, including those of [[Cleenseau]].” The eventual restoration is not established by the target’s reminder; do not present it as settled.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the full-name proposals `sem-BAH-run AR-mee` and `MIL-ih-tair-ee uv sem-BAH-ruh`. They use the English branch of the French-and-English Sembaran analogue in [[Languages]]: short initial e, middle stress and ah in the place-name component, reduced unstressed endings, and ordinary English title words. The name language and intended stress are unestablished, and a French-influenced reading remains possible. Accept the intended primary reading in frontmatter and resolve both entries, or supply replacements with their derivation.
 %%^End%%
