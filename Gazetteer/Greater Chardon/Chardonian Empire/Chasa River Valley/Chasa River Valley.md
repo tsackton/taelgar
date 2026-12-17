@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T16:50:31-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/ai, status/cleanup/map]
+tags: [place, status/cleanup/map]
 typeOf: region
 name: Chasa River Valley
 pronunciation: CHA-sa
