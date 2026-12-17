@@ -1,7 +1,7 @@
 ---
-lintedAt: "2026-08-23T23:55:52-04:00"
+lintedAt: "2026-12-17T00:00:25-05:00"
 lintVersion: "3.5"
-tags: [place, status/check/ai]
+tags: [place]
 typeOf: building
 subTypeOf: null
 typeOfAlias: ruined tower
@@ -15,36 +15,39 @@ POV: modern
 > [!taelgar-header]
 > (ruined tower, in Erbalta Plains)
 
-An ancient, half‑submerged ruin on the [[Erbalta Plains]], noted for a persistent confluence with the [[Elemental Plane of Water]]. The tower’s lower chambers are waterlogged throughout the year, with a central reservoir and flooded halls that have given the site its name. Scholars of the [[Great Library]] identify the Drowned Tower as a planar locus documented in the correspondence of [[Airion|Airion Mistspeaker]], who sought out places where the boundary between the Material and the Elemental planes is thin. The exact nature of the [[Planar Connections|planar connection]] here is unclear.
+The Drowned Tower is a ruined wizard's tower on the [[Erbalta Plains]], constructed originally by [[Airion|Airion the Mistspeaker]], located about two days' easy travel north of [[Voltara]]. The tower is visible for miles across the open grasslands: its dark stone bulk rises from a pool in the midst of a small, incongruous swamp. Mists hang low over the surrounding land, often obscuring all but the uppermost floors of the tower.
 
-In DR 1747, an expedition from the [[Great Library]] cleansed the tower's corrupted fountain and recovered the [[Deepwater Scroll]] from a hiding place anchored in the [[Elemental Plane of Water]].
+The tower was built before the [[Great War]] by [[Airion|Airion Mistspeaker]] to support his research into the [[Elemental Plane of Water]]. Airion was particularly interested in [[Extraplanar Weak Point|places where the boundaries between the planes are thin]], and the site of the Drowned Tower is one such place.
 
-## Description
+The tower is five stories tall, with a circular staircase along the outer wall connecting the floors. On the uppermost floor, amid the ruins of Airion's magical laboratory, is what appears to be a hole in the world, opening onto the murky depths of the Elemental Plane of Water. Water pours through this opening into a great fountain on the floor below, then cascades in a waterfall through the center of the tower, past the remains of a library and living quarters, into the flooded entrance hall. The only door into the tower lies beneath the surface of the pool.
 
-The surviving structure rises from low ground between waterways on the northern plains. The base and first levels are partially collapsed and inundated; higher rooms show traces of old wards and decayed fittings. A central fountain or well‑chamber forms the focus of the ruin and is believed to mark the core of the planar seepage.
+%%^Date:1747%%
+In May DR 1747, following clues found in Airion's correspondence recovered from [[Pietravola Abbey]], [[Adrik]], [[Samso]], [[Brelith]], and [[Aelar]] of the [[Silver Tempests]] [[Great Library Session Notes - Arc 1#Session 4|explored the Drowned Tower]]. By this time, a mass of rotting vegetation feeding on the elemental energies in Airion's laboratory had corrupted the water flowing through the tower. The Silver Tempests cured an awakened oak they found sickening in the ruins of the library, defeated a corrupted water weird inhabiting the fountain, and cleansed the waters of the tower.
 
-## Location and Access
+Beyond the opening in Airion's laboratory, in the Elemental Plane of Water itself, they recovered the [[Deepwater Scroll]] and other treasures suspended from an immovable rod.
 
-The Drowned Tower stands in the northern [[Erbalta Plains]], reachable from [[Voltara]] by several days’ travel across open grasslands. Approaches typically require fording or following river bends and must account for seasonal storms and flooding.
+%%^End%%
 
-%%
-Campaign Notes (GL Arc 1)
+%%^Campaign:none%%
 
-- Archivist [[Lyra]] directed the expedition after letters from [[Pietravola Abbey]] indicated a water‑aligned planar locus. Travel from Voltara took roughly two days through orc‑patrolled grasslands, run as a skill‑challenge with hazards such as thunderstorms and flash flood.
-- The tower was encountered as a “flooded, diseased” ruin with blights outside. Within, an awakened tree was aided, and a cursed water weird bound to a corrupted fountain was defeated. The party cleansed the water thereafter.
-- The [[Deepwater Scroll]] was recovered from a hiding place anchored via an immovable rod to the [[Elemental Plane of Water]] (DR 1747‑05‑05).
-- Travel/framework details: journey skill challenge (navigation, scouting, lookout, trail‑finding, river crossing); consequences ranged from delays and exhaustion to orc encounters if failures mounted.
+The exact nature of the portal in the Drowned Tower is left a bit unclear. Extraplanar weak points do not ordinarily make it easier to establish portals, although given Airion's extensive research into planar portals (see [[Airion's Astrolabe]]), it is possible he discovered some way to take advantage of the weak point here. Or maybe the weak point was primarily of research interest and unrelated to the portal. 
 
-Exact nature of planar connection is not canonically determined, although the Silver Tempests did enter the Plane of Water from the tower. 
+The original conception was that Airion had found an everlasting spring here and built his tower to study it, though this is fairly loose, canon-wise, and predated a lot of development about Airion and extraplanar portals/weak points. He may have created the Deepwater Scroll here, and died before he could devise protections for it comparable to those he placed on the Stonemaster Scroll.
 
-More DM notes in the `_dm_notes` folder
+The portal, waterfall, and swamp remain after the cleansing of the tower. The subsequent fate of the awakened oak is unknown.
 
-%%
+Original prep:
+- [[drowned-tower-notes.pdf]] — handwritten brainstorming and background notes, including drafts of Airion's correspondence.
+- [[drowned-tower-map.pdf]] — original maps.
+- [[Drowned Tower Map]] — links to individual encounter notes.
+- [[Great Library Session Tracking]] — XP and treasure records.
+
+%%^End%%
 
 %%^Metadata:names:v1%%
 - {name: Drowned Tower, language: Common}
 %%^End%%
 
 %%^povNotes:v1%%
-Temporal coverage: broadly modern; the tower's ancient origins are undated, and the visible article does not incorporate its DR 1747 expedition.
+Temporal coverage: broadly modern. The tower's description applies before and after the Silver Tempests' expedition in May DR 1747, which is covered separately in the dated passage.
 %%^End%%
