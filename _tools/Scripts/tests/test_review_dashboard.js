@@ -30,7 +30,7 @@ class Element {
     contains(node) { return this === node || this.children.some(el => el.contains(node)); }
 }
 
-function fixture(rows, saved = new Map()) {
+function fixture(rows, saved = new Map(), maps = []) {
     const doc = {
         createElement: tag => new Element(doc, tag),
         createTextNode: text => Object.assign(new Element(doc, "text"), {text}),
@@ -39,12 +39,19 @@ function fixture(rows, saved = new Map()) {
     const root = doc.createElement("div");
     const files = rows.map(({name, folder = "People"}) => ({path: folder + "/" + name + ".md", basename: name, parent: {path: folder}}));
     const row = file => rows[files.indexOf(file)];
+    const canvases = maps.map(({folder, name, nodes}) => ({path: folder + "/" + name + ".canvas", extension: "canvas",
+        basename: name, parent: {path: folder}, source: nodes ? JSON.stringify({nodes}) : "bad JSON"}));
     let dashboard, pending;
     const dv = {
         container: root, current: () => ({file: {path: "_review/Queue.md"}}),
         app: {vault: {
             getName: () => "fixture", getMarkdownFiles: () => files, getAbstractFileByPath: path => files.find(f => f.path === path),
-            cachedRead: async file => { if (row(file).unreadable) throw new Error(); return row(file).source; }, adapter: {},
+            getFiles: () => [...files, ...canvases],
+            cachedRead: async file => {
+                if (file.extension === "canvas") return file.source;
+                if (row(file).unreadable) throw new Error();
+                return row(file).source;
+            }, adapter: {},
         }, metadataCache: {
             getFileCache: file => ({frontmatter: row(file).fm}), resolvedLinks: {},
             getFirstLinkpathDest: target => files.find(f => f.basename === target),
@@ -53,9 +60,11 @@ function fixture(rows, saved = new Map()) {
         pages: () => ({array: () => files.map(file => ({name: row(file).fm.name, aliases: row(file).fm.aliases,
             file: {path: file.path, name: file.basename, folder: file.parent.path, inlinks: [], etags: row(file).etags ?? []}}))}),
         view: async (name, input) => {
-            if (name.endsWith("/review-dm-filter")) {
-                input.forRows = (rows, getPath) => ({select: () => doc.createElement("select"),
-                    includes: (r, value) => !value || !getPath(r).startsWith("_DM_/")});
+            if (name.endsWith("/campaign-registry")) {
+                input.registry = {
+                    entries: [{dm: "Tim Sackton", dmNotesPaths: ["_DM_/Private.md", "_dm_notes/First"]}],
+                    forSource: () => undefined,
+                };
                 return;
             }
             // Mirror the installed Dataview loader, including its async custom-view wrapper.
@@ -100,12 +109,89 @@ test("AI uses exact YAML membership, hides private preview text and keeps its ow
     f.button("Open lint too").dispatch("click");
     assert.deepEqual(f.notes(), ["Author"]);
     f.button("Reset filters").dispatch("click");
-    f.change("excludeGames", "hide");
+    f.change("excludeGames", "tim-dm");
     assert.deepEqual(f.notes(), ["Author"]);
     assert.ok(f.root.textContent.includes("Open note for review"));
     f.button("Refresh changes").dispatch("click");
     await f.finishHistory();
     assert.match(f.root.textContent, /Baseline unavailable/);
+});
+
+test("AI filters Staging and adventure prep independently, including card counts, restore and reset", async () => {
+    const maps = [{folder: "_dm_notes/First/Arc 2", name: "03 Scenes - Fort",
+        nodes: [{type: "file", file: "_dm_notes/First/Arc 2/Scenes/Scene.md"}]}];
+    const rows = [
+        ["Draft", "Worldbuilding/Staging"],
+        ["Nested", "Worldbuilding/Staging/People"],
+        ["Local", "_DM_/Staging"],
+        ["Scene", "_dm_notes/First/Arc 2/Scenes"],
+        ["02 Backstory - Fort", "_dm_notes/First/Arc 2"],
+        ["Other", "_dm_notes/First/Arc 2"],
+        ["Idea", "Worldbuilding/Staging Ideas"],
+    ].map(([name, folder]) => ({name, folder, fm: {tags: [ai]}, source: "Text"}));
+    const f = fixture(rows, new Map(), maps);
+    await f.open("AI");
+    assert.equal(f.notes().length, rows.length);
+    f.change("staging", "only");
+    assert.deepEqual(f.notes(), ["Draft", "Local", "Nested"]);
+    f.change("area", "worldbuilding");
+    assert.deepEqual(f.notes(), ["Draft", "Nested"]);
+    f.change("area", "all");
+    f.change("staging", "exclude");
+    assert.deepEqual(f.notes(), ["02 Backstory - Fort", "Idea", "Other", "Scene"]);
+    f.change("prep", "only");
+    assert.deepEqual(f.notes(), ["02 Backstory - Fort", "Scene"]);
+    f.change("prep", "exclude");
+    assert.deepEqual(f.notes(), ["Idea", "Other"]);
+    assert.equal(f.button("Awaiting AI review").all("STRONG")[0].textContent, "2");
+    const reopened = fixture(rows, f.saved, maps);
+    await reopened.open("AI");
+    assert.deepEqual(reopened.notes(), ["Idea", "Other"]);
+    reopened.button("Reset filters").dispatch("click");
+    assert.equal(reopened.notes().length, rows.length);
+    reopened.change("prep", "exclude");
+    assert.deepEqual(reopened.notes(), ["Draft", "Idea", "Local", "Nested", "Other"]);
+});
+
+test("adventure prep recognizes template structure and playable cards, not campaign or folder membership", async () => {
+    const folder = "_DM_/Unregistered/Adventure";
+    const note = (name, source, dir = folder) => ({name, source, folder: dir, fm: {tags: [ai]}});
+    const core = "## Scene core\n- **Purpose:** Find it\n- Entry: Gate\n- Situation: Locked\n- Pressure: Time\n- Ends when: Open";
+    const f = fixture([
+        note("01 Overview - Draft", "## Inertia\nDelay\n## Momentum\nClues"),
+        note("02 Backstory - Draft", "## Sources and anchors\nCastle"),
+        note("04 Appendix - Draft", "## Index\nNPCs\n## Entries\nGuide"),
+        note("Draft scene", core),
+        note("Gate", "The gate opens.", folder + "/Scene Templates"),
+        note("Cellar", "A room.", folder + "/Scenes/Keep"),
+        note("Guard", "An encounter.", folder + "/Encounter Drafts"),
+        note("04 Encounter Packet - Keep", "Rooms"),
+        note("Reference", "Details", folder + "/Scenes"),
+        note("NPC list", "Details"),
+        note("01 Overview - Other", "Unrelated notes"),
+        note("Scene - Template", core, "_dm_notes/Adventure Design Templates/Scene Templates"),
+        note("Private", "Ordinary DM note", "_DM_"),
+        note("Unused", "## Scene core\n- Purpose:\n- Pressure:", folder + "/Scenes"),
+    ], new Map(), [
+        {folder, name: "03 Scenes - Keep", nodes: [
+            {type: "file", file: folder + "/Scene Templates/Gate.md"},
+            {type: "text", text: "## [[Guard|East wing]]\nSee [[Reference]]"},
+            {type: "text", text: "## [[04 Encounter Packet - Keep#Rooms|Rooms]]"},
+            {type: "file", file: folder + "/NPC list.md"},
+        ]},
+        {folder: folder + "/Scenes", name: "Keep - Dungeon", nodes: [
+            {type: "file", file: folder + "/Scenes/Keep/Cellar.md"},
+        ]},
+        {folder, name: "Research", nodes: [{type: "file", file: folder + "/Scenes/Reference.md"}]},
+        {folder, name: "03 Scenes - Broken"},
+    ]);
+    await f.open("AI");
+    f.change("prep", "only");
+    assert.deepEqual(f.notes().sort(), ["01 Overview - Draft", "02 Backstory - Draft", "04 Appendix - Draft",
+        "04 Encounter Packet - Keep", "Cellar", "Draft scene", "Gate", "Guard"]);
+    assert.match(f.ui.summary.textContent, /Could not read 1 scene map/);
+    f.change("prep", "exclude");
+    assert.deepEqual(f.notes().sort(), ["01 Overview - Other", "NPC list", "Private", "Reference", "Scene - Template", "Unused"]);
 });
 
 const report = (...rules) => ["%%^Lint%%", "### Open findings", ...rules.map(r => "- [ ] **Warning — " + r + ":** Prompt"), "%%^End%%"].join("\n");

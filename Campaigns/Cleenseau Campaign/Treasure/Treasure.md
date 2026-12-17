@@ -1,12 +1,14 @@
 ---
 lintedAt: "2026-10-19T23:47:22-04:00"
 lintVersion: "3.5"
-tags: [meta, status/check/ai, status/check/lint]
+tags: [meta, status/check/mike]
 campaign: clee
 name: Treasure
 POV: 1720s
 ---
 # Party Treasure
+
+%% @Mike - fixed lint finding (needed to change `#item` -> `#object` in the dataview table. did not attempt to clean up AI-ness, as it is not clear whether this is supposed to be an ai maintained document or what. the git history flags typo cleanup and the addition of the Misc Items and Inventory after the fort beneath Essford Manor + related comments as the only AI changes %%
 
 ## Treasure Hoards
 This section lists the contents of major treasure hoards.
@@ -97,20 +99,5 @@ A player inventory sent on November 12, 2023 records Celyn holding a cloak descr
 ## Magical and Unusual Items
 
 ```dataview
-table without id embed(link(image, "240")) as "Image", link(file.name, name) as "Name", link(pcOwner, pcOwner) as Owner from #item where pcOwner = "Heroes of Cleenseau" or pcOwner = "Izgil Moonseeker" or pcOwner = "Robin of Abenfyrd" or pcOwner = "Viepuck" or pcOwner = "Celyn" SORT pcOwner + file.name 
+table without id embed(link(image, "240")) as "Image", link(file.name, name) as "Name", link(pcOwner, pcOwner) as Owner from #object where pcOwner = "Heroes of Cleenseau" or pcOwner = "Izgil Moonseeker" or pcOwner = "Robin of Abenfyrd" or pcOwner = "Viepuck" or pcOwner = "Celyn" SORT pcOwner + file.name 
 ```
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added `campaign: Cleenseau`, explicit `name: Treasure`, and the campaign-era `POV: 1720s`.
-- Corrected three uses of “hordes” to “hoards,” three article-agreement errors, “work 75 gp” to “worth 75 gp,” and the missing comma before “however.”
-
-### Validated judgments
-- This campaign meta inventory does not require a name block or a `povNotes` block. Its three shared nonpublic comments were reviewed and retained.
-
-### Open findings
-
-- [ ] **Warning — coverage.established_fact_missing:** The `Magical and Unusual Items` Dataview table uses `from #item`, but party-owned notes such as [[Ring of Wounding]] and [[Gem of Spell Storing]] are tagged `object`. Those established items therefore fall outside the table's source. Replace only `from #item` with `from #object`, preserving the display expression, owner filters, and sort order. This restores the table's coverage of the canonical object-tagged treasure notes.
-%%^End%%

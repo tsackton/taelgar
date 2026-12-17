@@ -1,7 +1,7 @@
 ---
-lintedAt: "2026-10-18T23:48:18-04:00"
+lintedAt: "2026-12-17T11:52:24-05:00"
 lintVersion: "3.5"
-tags: [background, status/check/lint, status/check/ai]
+tags: [background, ai/maintained]
 name: Intellectual History of Cosmology in Taelgar
 dm_owner: none
 dm_notes: none
@@ -9,47 +9,45 @@ POV: modern
 ---
 # Intellectual History of Cosmology in Taelgar
 
-This is a DM-facing reference to the development of cosmological thought in Taelgar. It describes the history of ideas, arguments, source traditions, and academic schools; it does **not** establish which account of the [[Multiverse]] is metaphysically correct.
+How many planes are there? Is the [[Feywild]] a reflection of the [[Material Plane]], or does it have an independent existence? What draws the souls of the dead toward the divine? Can the changing relationships between planes be predicted?
 
-The surviving chronology is uneven. Some works and thinkers have firm dates, some can only be placed relative to other works, and several major nonhuman traditions remain entirely undated. This note therefore distinguishes explicit influence from later comparison and avoids assigning dates solely to produce a tidy sequence.
+These questions have occupied philosophers, theologians, wizards, and planar travelers since before [[The Downfall]]. Their answers survive in a remarkable variety of forms, from ancient elven poetry and dwarven religious traditions to Drankorian natural histories, the mathematical treatises of planar geographers, and accounts of magical experiments.
+
+The best documented history is that of the Drankorian scholarly tradition and its successors, particularly the [[Faculty of Metaphysics]] at the [[University of Chardon]]. Its greatest intellectual achievement, the [[Standard Multiversal Model]], provides much of the vocabulary of modern cosmology. Many of its fundamental assumptions remain controversial, even among scholars who use that vocabulary.
+
+This DM-facing reference is an LLM-maintained summary of information in the Taelgar vault. It traces the history of these ideas and the people, institutions, and traditions that shaped them. It leaves the underlying metaphysics of the [[Multiverse]] open. Where dates are known, it distinguishes the origin of an idea from its rediscovery and subsequent influence.
 
 ## Chronology at a Glance
 
-- **Ancient world and before [[The Downfall]].** Hkaran, elven, dwarven, lizardfolk, and other nonhuman traditions describe planar travel, the journey of souls, elemental realms, and the structure of magic. Important surviving or fragmentary works include [[The Unstable Sphere]], [[Journeys of Souls|Journey of the Souls]], [[Terrageum Virion]], [[The Lay of Estar]], [[The Song of the Eternal Earth]], and [[The Endless Currents]]. The precise relationship among most of these traditions is unknown.
+- **Before [[The Downfall]].** [[The Unstable Sphere]], [[Journeys of Souls|Journey of the Souls]], and [[Terrageum Virion]] describe Limbo, the passage of the dead, and the geography of the Feywild, respectively.
 
-- **[[History of the Drankorian Empire|Drankorian Era]], DR 1–1059.** Drankorian scholars increasingly define, classify, and compare planar phenomena. [[On Metaphysics]], [[Aetherium]], and [[On the Classification of Divinity]] become foundational texts. Specialist societies and natural historians assemble empirical corpora on the elemental planes. Within the [[Arithrimos Lamperum]], mathematical and cartographic work exists alongside initiatory allegory and speculation about exploiting the movement of souls as a magical force. [[Theophesus]] develops the idea of [[Echo Realms]]; [[Marcion of Iridel]] preserves older Limbo material and develops [[Chironides the Wanderer]]'s account of the [[Abyss]]; [[Lyrannis of Aquilona]] supplies the central argument for the traditional elemental model.
+- **Ancient traditions of uncertain date.** The elven [[The Lay of Estar|Lay of Estar]] and the dwarven [[The Song of the Eternal Earth|Song of the Eternal Earth]] describe elemental realms. The lizardfolk mystic [[Aznoke|Aznoké]] describes the Eightfold Essences in [[The Endless Currents]].
 
-- **Late Drankorian synthesis, DR 900s.** [[Gaius Devarro]] (DR 916–997), a founding figure in the [[Faculty of Metaphysics]] at the [[University of Chardon]], synthesizes older Drankorian categories with Theophesus's echo theory. His work becomes the principal foundation of the later [[Standard Multiversal Model]].
+- **[[History of the Drankorian Empire|Drankorian Era]], DR 1–1059.** Scholars classify planar phenomena, collect accounts of travel and observations of elemental creatures, and compare maps of the Material Plane and the Feywild. The [[Arithrimos Lamperum]] maps planar connections and develops magical techniques for harnessing the movement of captive souls.
 
-- **After the [[Fall of Drankor]], DR 1059–1542.** Drankorian texts are copied, lost, excerpted, and reinterpreted across successor cultures. The period is intellectually important but poorly documented in the current vault. [[Airion|Airion the Mistspeaker]] develops an experimental account of compound elemental realms in the early DR 1500s. Ancient work by [[Thardrum Deepseeker]] is rediscovered shortly before the [[Great War]].
+- **Late Drankorian synthesis, DR 900s.** [[Gaius Devarro]] (DR 916–997), a founding member of the [[Faculty of Metaphysics]], combines [[Theophesus]]'s theory of [[Echo Realms]] with the older Drankorian concept of demiplanes. His work forms the basis of the [[Standard Multiversal Model]].
 
-- **[[Great War]] and [[Blood Years]], DR 1542–1600.** The war destroys scholars, archives, and institutions but also produces new evidence about planar incursions. Airion dies in DR 1545 and much of his work is scattered. [[Paulina Nusinius]] interprets the war's aftermath through the temporary convergence of Limbo and the Material Plane. [[Ishara Venn]] begins the postwar study of elemental vortexes and planar connections.
+- **After the [[Fall of Drankor]], DR 1059–1542.** Few developments in cosmological thought can yet be dated to the centuries immediately following the Fall. In the early DR 1500s, [[Airion|Airion the Mistspeaker]] develops his theory of compound elemental realms. Scholars rediscover the work of [[Thardrum Deepseeker]] shortly before the [[Great War]].
 
-- **Revision and competing schools, DR 1600s.** [[Emyr of Tafolwern]] generalizes Ishara's work into a theory of planar upwellings and attacks the hierarchy implicit in the Standard Model's Echo Realms. [[Nicole Ardouin]] develops revisionist accounts of the [[Far Realms]] and [[Pandemonium]]. The [[University of Tollen]] emerges as an important center for work on marginal planes, planar contact, and theological cosmology.
+- **[[Great War]] and [[Blood Years]], DR 1542–1600.** Airion dies in DR 1545 and much of his work is scattered. [[Paulina Nusinius]] attributes the war's aftermath to a temporary convergence of Limbo and the Material Plane. [[Ishara Venn]] begins her study of elemental vortexes.
 
-- **Mathematical, experimental, and archival cosmology, DR 1700s.** [[Harbek Ferrystone]] attempts to mathematize Emyr's planar drift in DR 1703; his model gains predictive successes before being discredited in DR 1720. [[Arryn|Arryn of Tollen]] publishes [[Experiments upon the Planar Substance]] in DR 1727. [[Ulfgar Frostbeard]] publishes [[The Lore of the Feywild]] in DR 1733, combining a revision of echo theory with an enormous antiquarian source collection. Current recovery of Airion's work has reopened debate over the Energy Realms.
+- **Competing schools, DR 1600s.** [[Emyr of Tafolwern]] extends Ishara's theory and challenges the classification of the Feywild as an Echo Realm. At the [[University of Tollen]], [[Nicole Ardouin]] questions prevailing accounts of the [[Far Realms]] and [[Pandemonium]].
 
-## Principal Lines of Influence
+- **DR 1700s.** [[Harbek Ferrystone]] develops a mathematical theory of planar drift in DR 1703. [[Arryn|Arryn of Tollen]] publishes [[Experiments upon the Planar Substance]] in DR 1727 and [[Ulfgar Frostbeard]] publishes [[The Lore of the Feywild]] in DR 1733. The recovery of Airion's work reopens debate over the [[Energy Realms]].
 
-An arrow indicates an influence or development stated in the source notes. “Parallel” indicates comparable ideas without an established historical connection.
+## Principal Debates and Lines of Influence
 
-- **Echo Realms and unified cosmology:** [[Theophesus]] → [[Gaius Devarro]] → [[Standard Multiversal Model]] → criticism by [[Emyr of Tafolwern]] → related revisions by [[Ulfgar Frostbeard]]. Theophesus's influence on Gaius is explicit. Emyr is an explicit critic of the resulting model. Ulfgar advances a later variant of the criticism, although direct dependence on Emyr has not been established.
-
-- **Temporary planar connections:** [[Ishara Venn]] and [[The Seams Between Worlds]] → [[Emyr of Tafolwern]] and [[On Hidden Doors]] → [[Harbek Ferrystone]] and [[Planar Tides in Relation to the Dangers of the Plaguelands]]. Emyr explicitly generalizes Ishara's elemental vortexes; Harbek explicitly builds on Emyr's planar drift.
-
-- **Moral origin of the Abyss:** [[Chironides the Wanderer]] → [[Marcion of Iridel]] and [[The Riven Veil]]. Chironides left no writing, making Marcion the principal scholarly source for their teaching. The Standard Model rejects this account in favor of an entropic counterpoint to Creation.
-
-- **Far Realm revisionism:** [[Thardrum Deepseeker]] → rediscovery before the [[Great War]] → [[Nicole Ardouin]] and [[The Exposition of the Alien Mind]]. Nicole develops the same rejection of “good” and “evil” as useful categories for alien minds, although her exact textual dependence on Thardrum is not stated.
-
-- **Ley Lines and the Plane of Magic:** [[Avariel]] → the terminology of [[Ley Lines]] → [[Gaius Devarro]]'s [[An Exploration of Magical Connections Between the Planes]] → later reinterpretation by the Standard Model and [[Planar Dualism|planar dualists]]. Avariel coined the term and Gaius later studied the phenomenon, but a direct personal or textual relationship is not established.
-
-- **Traditional elemental classification:** [[Lyrannis of Aquilona]] and [[On Elemental Forms]] + [[Julius Ceptuso]] → the traditional four- or five-energy model → challenge from [[Airion|Airion the Mistspeaker]]. Lyrannis provides the principal empirical argument for four pure elements; Julius popularizes the five-energy scheme that adds Magic. Their exact relationship remains unsettled.
-
-- **Limbo studies:** [[The Unstable Sphere]] → preservation by [[Marcion of Iridel]]; traveler traditions → [[Gaius Devarro]] and [[On Minds and Chaos]]; Great War evidence → [[Paulina Nusinius]], [[Harbek Ferrystone]], and [[Arryn|Arryn of Tollen]]. This is a sequence of partially independent attempts using fragments, testimony, historical catastrophe, mathematics, and experiment rather than one continuous school.
-
-- **Drankorian approaches to possibility:** [[The Shape of Possibility]] and [[The Shape of Discovery]] offer contrasting accounts without an established relationship. The former treats possibilities as finite shapes susceptible to mathematical representation; the latter, perhaps parodically, treats curiosity as an irrational and unpredictable force that shapes possibility. Both are Drankorian, but shared authorship, influence, and direct debate are not established.
-
-- **The Divine Veil:** received theology of the journey of souls — challenged and reinterpreted by [[Yendalo]] and [[On the Power of Creation]] → [[Yendalism]]. The mature school logically belongs after the Standard Model became recognizable, but Yendalo's own date remains unsettled. A possible indirect reference in [[On the Science and Possibilities of Soul Bindery]] might place him within or before the Drankorian Era, but both the accuracy of that reference and the identity of the metaphysicist it names are uncertain.
+| Subject | Development |
+|---|---|
+| Echo Realms | [[Theophesus]]'s comparative geography influenced [[Gaius Devarro]]'s unified cosmology. [[Emyr of Tafolwern]] and [[Ulfgar Frostbeard]] subsequently challenged the resulting hierarchy of planes. |
+| Planar connections | [[Ishara Venn]]'s elemental vortexes formed the basis of Emyr's theory of planar upwellings. [[Harbek Ferrystone]] developed a mathematical model of Emyr's planar drift. |
+| Origin of the [[Abyss]] | [[Marcion of Iridel]] preserved and developed the teachings of [[Chironides the Wanderer]] in [[The Riven Veil]]. The Standard Model offers a competing account. |
+| Far Realms | The rediscovery of [[Thardrum Deepseeker]]'s work preceded [[Nicole Ardouin]]'s investigations. Whether she read him is unknown. |
+| Ley Lines | [[Avariel]] coined the term. Gaius collected accounts of disrupted magic. The Standard Model and [[Planar Dualism]] offer different explanations of the phenomenon. |
+| Elemental energies | [[Lyrannis of Aquilona]] supplied the principal argument for four pure elements. [[Julius Ceptuso]] popularized five fundamental energies. [[Airion]] proposed additional compound energies. |
+| Limbo | Surviving Hkaran fragments, travelers' accounts, the events of the Great War, and subsequent mathematical and experimental investigations have each shaped its study. |
+| Possibility | [[The Shape of Possibility]] and [[The Shape of Discovery]] offer contrasting Drankorian accounts of the nature of possibility. Their relationship is unknown. |
+| The Divine Veil | [[Yendalo]]'s account of the passage of souls and the nature of Creation developed into [[Yendalism]]. |
 
 ## The Drankorian–Chardonian Academic Tradition
 
@@ -57,7 +55,7 @@ An arrow indicates an influence or development stated in the source notes. “Pa
 
 The most influential human academic tradition begins in the [[History of the Drankorian Empire|Drankorian Era]]. Its characteristic method is to gather accounts of planar phenomena, define stable categories, and arrange those categories into a single geometrical or historical model.
 
-Several texts form its inherited substrate:
+Several works were particularly influential.
 
 - [[On Metaphysics]] is one of the earliest foundational works of extraplanar cosmology. It defines demiplanes broadly, calls the [[Dreamworld]] an echo of the [[Plane of Souls]], and popularizes the term [[Shadowfolds]].
 - [[Aetherium]] is the basis of the dominant view that the [[Ethereal Plane]] is an echo or extension of the [[Plane of Magic]], increasingly dilute near other planes.
@@ -67,11 +65,11 @@ Several texts form its inherited substrate:
 
 Drankorian scholarship was not purely theoretical. The [[Occulta Ludum]] produced [[Studies of the Aerial Sphere]] from first-hand reports of travel in the [[Elemental Plane of Air]]. The [[Concordia Pyrae]] compiled the [[Compendium of Fire]]. [[Leandros of Drankor]] assembled a natural history of the [[Elemental Plane of Water]] in [[On the Mysteries of the Infinite Depths]], while [[Lyrannis of Aquilona]] compared elemental creatures across several planes in [[On Elemental Forms]]. The [[Arithrimos Lamperum]] combined metaphysics, mathematics, and the cataloging of planar connections in works such as [[The Shape of Possibility]] and [[Brilliant Numbers]].
 
-The Arithrimos corpus was methodologically broader than these mathematical works alone suggest. [[Allegories for the Initiated]] communicated the order's secrets through short fairy tales and riddles intended for readers who already knew how to interpret them. [[On the Science and Possibilities of Soul Bindery]], attributed to an early member, treated the movement of souls as a force that could be bound and exploited for magical engineering.
+The order also used short fairy tales and riddles to communicate its secrets in [[Allegories for the Initiated]]. An early member wrote [[On the Science and Possibilities of Soul Bindery]], which explored how a wizard might harness the movement of souls after death.
 
-The wider Drankorian corpus also includes [[The Shape of Discovery]], a brief and possibly parodic argument that curiosity shapes possibility precisely because curiosity is irrational and unpredictable. This forms a conceptual contrast with the mathematical possibility described in [[The Shape of Possibility]], but no connection between the two works is established.
+Where [[The Shape of Possibility]] describes a finite set of possibilities that can be represented mathematically, [[The Shape of Discovery]] argues, perhaps in parody, that curiosity shapes possibility precisely because it is irrational and unpredictable.
 
-The dates and order of most of these works within the Drankorian Era are not yet established. They should normally be treated as a broad classical corpus rather than as a precise sequence.
+Few of these works can be dated more precisely than the Drankorian Era.
 
 ### Theophesus and Gaius Devarro
 
@@ -79,33 +77,29 @@ The dates and order of most of these works within the Drankorian Era are not yet
 
 [[Gaius Devarro]], writing in the DR 900s, combined this theory with the older Drankorian category of [[Demiplanes]]. He proposed that the [[Riving]] left persistent resonances among the planes: some became permanent and co-extensive Echo Realms, some became limited domains such as the Shadowfolds, and some could be shaped temporarily by magic. This synthesis became the foundation for the [[Standard Multiversal Model]].
 
-Gaius also represents the breadth of the early [[Faculty of Metaphysics]]. [[On Minds and Chaos]] assembled testimony about Limbo, while [[An Exploration of Magical Connections Between the Planes]] cataloged accounts of Ley Lines and magically disrupted regions. His work therefore joined classification, textual collection, and empirical anomaly rather than relying on a single method.
+Gaius also collected testimony about Limbo in [[On Minds and Chaos]] and cataloged reports of places where arcane magic behaved strangely or failed altogether in [[An Exploration of Magical Connections Between the Planes]].
 
 ### The Standard Multiversal Model
 
-The Standard Model is best understood as a mature Chardonian synthesis, not a single book written at one moment. In its usual form it recognizes Fundamental Planes, [[Energy Realms]], [[Spiritual Realms]], and [[Echo Realms]]. Gaius is its principal intellectual ancestor, but later scholars supplied important pieces of its received form:
+The [[Standard Multiversal Model]] grew out of Gaius's attempt to bring the various branches of Drankorian cosmology into a single coherent account. In its familiar Chardonian form, it divides the multiverse into four broad classes of planes, the Fundamental Planes, [[Energy Realms]], [[Spiritual Realms]], and [[Echo Realms]].
 
-- [[Aetherium]] underpins its relation between the Ethereal Plane and Plane of Magic.
-- Theophesus and Gaius underpin its Echo Realms.
-- [[On the Classification of Divinity]] underpins much of its theological vocabulary.
-- [[Lyrannis of Aquilona]] and [[Julius Ceptuso]] underpin the traditional account of elemental energies.
-- Later teaching by the [[Faculty of Metaphysics]] regularized these materials into the standard fourfold classification.
+Much of its vocabulary comes from Drankorian scholarship. Its account of the Ethereal Plane draws on [[Aetherium]], its treatment of the Divine Realms incorporates distinctions found in [[On the Classification of Divinity]], and its elemental cosmology owes much to the natural histories of Drankorian scholars.
 
-The model's dominance is institutional rather than universal. It is the working language of the University of Chardon and an effective common vocabulary for planar scholarship, but nearly every major category within it is contested.
+The model's influence is particularly apparent in the arguments of its critics. Even scholars who reject entire categories of planes commonly frame their objections in the language of the Standard Model.
 
 ## Rival Models of the Whole Multiverse
 
 ### Emyr's four complete realms
 
-[[Emyr of Tafolwern]] argued that the Standard Model's language of “echo” assumes without proof that one plane is primary and another derivative. He treated the [[Material Plane]], [[Feywild]], [[Plane of Souls]], and [[Dreamworld]] as four complete central realms: physical, magical, spiritual, and imaginary. Limited domains such as Shadowfolds and temporary demiplanes could still be derivative without reducing the Feywild or Dreamworld to reflections.
+If a mountain in the [[Material Plane]] has a counterpart in the [[Feywild]], what reason is there to suppose that the mountain in the Material Plane is the original?
 
-Emyr is also important because his criticism joins cosmological structure to planar geography. His work on temporary connections gave him reason to think in terms of moving relationships rather than a fixed diagram.
+This was the central objection of [[Emyr of Tafolwern]] to the theory of Echo Realms. He treated the [[Material Plane]], [[Feywild]], [[Plane of Souls]], and [[Dreamworld]] as four complete central realms representing the physical, magical, spiritual, and imaginary worlds. Limited domains such as Shadowfolds and temporary demiplanes could still be derivative without reducing the Feywild or Dreamworld to reflections.
 
 ### Ulfgar's material–soul–magic triad
 
-[[Ulfgar Frostbeard]] advances a related but distinct criticism in [[The Lore of the Feywild]]. He treats the Feywild, Material Plane, and Plane of Souls as a linked triad of magical, material, and mental or spiritual reality. His argument is notable less for new travel than for its enormous antiquarian base: the book gathers elven poetry, Drankorian fragments, Deno'qai tradition, giant mysticism, travelers' tales, and folklore.
+[[Ulfgar Frostbeard]] advances a related but distinct criticism in [[The Lore of the Feywild]]. He treats the Feywild, Material Plane, and Plane of Souls as a linked triad of magical, material, and mental or spiritual reality.
 
-Ulfgar is therefore both a theorist and a historian of sources. His work demonstrates how lost or non-academic traditions can be absorbed into Chardonian scholarship, but its collection has a strong Chardonian bias.
+Ironically, the most influential part of [[The Lore of the Feywild]] may be its second half, the *Fey Discourses*. Here Ulfgar preserves the largest surviving fragment of [[Terrageum Virion]], a nearly complete translation of the works of the elven poet [[Calenya]], and one of the few recorded versions of the Deno'qai epic [[The Tales of Ma'qaar]]. Scholars who have little use for his cosmology have ample reason to consult his book, despite the collection's strong Chardonian bias.
 
 ### Planar Dualism
 
@@ -115,13 +109,15 @@ The school's founder, date, and principal texts have not been established. Its g
 
 ### Yendalism
 
-[[Yendalism]] divides reality according to its relationship to the [[Land of the Dead|Divine Veil]], producing the [[Inner Realms]] and [[Outer Realms]]. [[Yendalo]] rejects elaborate taxonomies that treat named subdivisions as proof of metaphysical difference. His alternative asks what realms sustain, separate, connect, and draw toward themselves.
+The Stoneborn philosopher [[Yendalo]] divided the multiverse into [[Inner Realms]] and [[Outer Realms]] according to their relationship to the [[Land of the Dead]], which his followers call the Divine Veil.
 
-This disagreement is also epistemological. Yendalo treats contemplation, meditation, and mystical vision as disciplined methods of inquiry alongside careful reasoning. His conflict is therefore primarily with the dominant methods of human academic wizardry.
+In [[On the Power of Creation]], Yendalo argued that the Veil shields the Inner Realms from the full force of Creation while allowing [[Soulstuff]] to diffuse through it, drawn back toward its source. The same boundary that makes mortal existence possible provides the passage through which souls leave it.
 
-Yendalo's historical date is unknown. [[On the Science and Possibilities of Soul Bindery]], attributed to an early member of the [[Arithrimos Lamperum]] and dated broadly to the Drankorian Era, cites Eucaustis's story that Yendalo once met someone who escaped from a soul hoard. If this reference is accurate and names the same Yendalo, it requires him to predate the treatise.
+Yendalo distrusted the elaborate classifications of academic cosmology. He maintained that sustained contemplation, meditation, and mystical vision could reveal relationships between planes that even the most meticulous catalog of observations might obscure. His teachings became the foundation of [[Yendalism]].
 
-This evidence is explicitly provisional. The Yendalo reference may be an error in the current book note, and the treatise may actually refer to a different, earlier metaphysicist. Until the underlying reference is resolved, it should not be used to fix Yendalo's date or to establish a direct relationship between Yendalism and the Arithrimos Lamperum.
+The dates of Yendalo's life and the origins of his school remain uncertain.
+
+%% In [[Lost in the Feywild - Episode 06]], the Drankorian treatise [[On the Science and Possibilities of Soul Bindery]] quotes a story attributed to Eucaustis in which Yendalo met a traveler who had escaped from a hoard of captive souls. The name was a minor Easter egg in that game and can be retconned. It leaves Yendalo's chronology open. %%
 
 ### Avariel's multidimensional web
 
@@ -133,9 +129,11 @@ Avariel coined the term [[Ley Lines]], but her date and relationship to Drankori
 
 ### Traditional four- and five-energy models
 
-The dominant human academic account recognizes Earth, Air, Fire, and Water as the pure elemental energies. [[Lyrannis of Aquilona]] supplied its strongest empirical argument: in [[On Elemental Forms]], she found that beings of pure elemental essence overwhelmingly belong to those four categories. [[Julius Ceptuso]] later popularized a five-energy scheme that included Magic.
+The traditional human classification of elemental energies owes much to [[Lyrannis of Aquilona]]. In [[On Elemental Forms]], she collected observations, folklore, and myths about elemental beings, particularly genies, and showed that creatures of pure elemental essence overwhelmingly belong to one of four categories, Earth, Air, Fire, and Water.
 
-The exact order of Lyrannis and Julius is not firmly established. A comment on Julius's note tentatively places him after Gaius and before the Great War, but this should not yet be treated as fixed chronology.
+[[Julius Ceptuso]], a member of the [[Faculty of Metaphysics]], popularized a model that counted Magic as a fifth fundamental energy. Most modern cosmologists classify Magic separately as a fundamental force of the multiverse, although the five-energy model retains a considerable hold on the popular imagination.
+
+The relative dates of Lyrannis and Julius, and the extent to which either drew on the other's work, remain uncertain.
 
 ### Specialist and experiential traditions
 
@@ -157,7 +155,7 @@ This tradition is not merely a variant of the Chardonian model. It joins social,
 
 The lizardfolk mystic [[Aznoke|Aznoké]], in [[The Endless Currents]], describes physical energies (Fire, Air, Earth, Water), fundamental energies (Magic and Spirit), and cyclical energies (Life and Death). The [[Positive Energy Plane|Plane of Blossoming Currents]] and [[Negative Energy Plane|Plane of Still Waters]] are stages in a cycle of vitality, cleansing, death, and renewal, not simply two additional entries in a planar catalog.
 
-Later Faculty scholars have translated these images into hypotheses about positive and negative Energy Realms. That interpretation may not preserve Aznoké's original way of thinking. Her date is deliberately unsettled.
+Some scholars in the [[Faculty of Metaphysics]] have identified these two stages of the cycle with the hypothesized Positive and Negative Energy Planes. That interpretation may not preserve Aznoké's original way of thinking. The date of Aznoké's life is unknown.
 
 ### Airion's compound realms
 
@@ -179,21 +177,24 @@ In the DR 900s, [[Gaius Devarro]] collected evidence for places where Ley Lines 
 
 [[Ishara Venn]] treated elemental vortexes as temporary loci where a nearly pure elemental expression draws a corresponding plane close to the Material Plane. In [[The Seams Between Worlds]], she attempted to systematize these events.
 
-[[Emyr of Tafolwern]] broadened Ishara's theory in [[On Hidden Doors]]. His “planar upwellings” included elemental vortexes, unpredictable fey crossings, and the appearance or disappearance of portals. He added planar drift: the relative relationship among planes changes over time.
+[[Emyr of Tafolwern]] broadened Ishara's theory in [[On Hidden Doors]]. His “planar upwellings” included elemental vortexes and unpredictable fey crossings. He also proposed that the planes move relative to one another over time. This planar drift, he argued, could explain why even permanent portals sometimes appear or disappear.
 
 ### Harbek's mathematical turn
 
-[[Harbek Ferrystone]] transformed Emyr's planar drift into a quantitative theory of drift, tides, and flows. [[Planar Tides in Relation to the Dangers of the Plaguelands]] successfully predicted some dangerous periods, including a vulnerability in DR 1709, but failed dramatically when the [[War of the Ashen Horde]] began in DR 1720 during a predicted period of weak Limbo influence.
+In DR 1703, [[Harbek Ferrystone]] published [[Planar Tides in Relation to the Dangers of the Plaguelands]]. He proposed that the waxing and waning dangers of the Plaguelands could be predicted from the movements of Limbo relative to the Material Plane. His calculations combined the slow drift of planes over decades with monthly tides and more irregular flows of planar influence.
 
-The failure discredited Harbek's model, not necessarily the more general idea of planar drift. His work remains the most developed attempt to make planar relations predictively mathematical.
+For a time, his predictions were remarkably successful. Harbek warned of a period of unusual danger in DR 1709. During that time, thunderstorms swept in from the south, raining acidic oozes from the sky. The advance warning considerably reduced the damage.
 
-### Current View
+His reputation collapsed in DR 1720, when the [[War of the Ashen Horde]] began at a time when, according to his calculations, a major planar outburst should have been impossible. The failure discredited his predictions, although the broader theory of planar drift survived.
 
-The current distinction among extraplanar weak points, temporary vortexes or upwellings, and actual portals is primarily an organizational framework recorded in [[Planar Connections]]. It should not automatically be attributed to one in-world scholar:
+### Modern classifications
+
+Most planar geographers distinguish two kinds of [[Planar Connections]].
 
 - Weak points transmit planar influence but do not permit or ease travel.
-- Vortexes or upwellings are temporary, often unpredictable connections that can transport creatures.
 - Portals are stable or magically created passages through which one can intentionally cross.
+
+A third category remains controversial. Proponents of [[Elemental Vortex|elemental vortexes]] and other planar upwellings argue that temporary, unpredictable connections can carry travelers across a planar boundary without warning.
 
 ## Souls, Death, and Theological Cosmology
 
@@ -201,7 +202,7 @@ The current distinction among extraplanar weak points, temporary vortexes or upw
 
 The journey of the dead predates formal Chardonian cosmology. The pre-Downfall Hkaran text [[Journeys of Souls|Journey of the Souls]] describes passage from the Material Plane through the Plane of Souls to the Land of the Dead, where gods or demons claim souls. [[The Song of the Shattered, Reborn]] supplies the most famous literary image of the Land of the Dead as a gray shore whose ground flows toward a distant destination.
 
-The existence of the five-volume [[Journey of the Souls - A Refutation|Journey of the Souls: A Refutation]] establishes at least one extended critical response to the Hkaran text, but little else. Its author, date, arguments, circulation, and influence are unknown. It remains an open question whether the refutation was a minor and forgotten work, one contribution to a limited debate, or evidence for a major scholarly tradition of criticism.
+The library of the [[27th House]] contained both a five-volume commentary on the Hkaran text and a five-volume [[Journey of the Souls - A Refutation|refutation]]. The existence of these two substantial works suggests considerable scholarly interest in the account. Their authors, arguments, and wider circulation remain unknown.
 
 Mos Numenan theology treats the Plane of Souls as the connection between material life and divine Creation. [[Blossom of the Eightfold Light]] is an important ancient poetic source for the Divine Presence, Plane of Creation, and Eight Divines. Dwarven works such as the [[Iron Verses]] and [[Tome of Hammer and Stone]] describe the [[Heart of the Mountain]] and the divine locus of the Bahrazel.
 
@@ -211,9 +212,11 @@ Mos Numenan theology treats the Plane of Souls as the connection between materia
 
 ### Applied soul metaphysics and bindery
 
-[[On the Science and Possibilities of Soul Bindery]] represents an applied Drankorian approach to the passage of souls. Its author argues that a soul's movement after death creates a magical force or pressure that can be captured by preventing the soul from reaching its destination. The treatise presents lich-forms as only the most basic application and proposes golems, automata, ships, and weapons powered by bound souls.
+An early member of the [[Arithrimos Lamperum]], writing in [[On the Science and Possibilities of Soul Bindery]], compared the passage of souls after death to the movement of water in a stream. Just as a miller might harness the force of running water, a wizard might harness the pressure of a soul striving to reach its destination.
 
-This is neither simply a description of the afterlife nor a classification of planes. It treats a disputed account of soul movement as a basis for magical engineering. The work's indirect reference to Yendalo concerns an escape from a soul hoard rather than Yendalo's cosmological doctrines, so it does not by itself establish intellectual influence in either direction.
+To the author, the binding of souls to a lich's phylactery was only the crudest application of this principle. He imagined golems, automata, ships, and weapons driven by the same force. Other members of the order speculated about the possibility of extending life indefinitely or destroying an enemy so completely that resurrection would be impossible.
+
+At the [[27th House]], the Arithrimos Lamperum put soul bindery into practice. The [[Prisoner in the 27th Room|being they imprisoned]] collected the souls of mortals, and the order harnessed the pressure of those souls struggling to reach the [[Land of the Dead]] to power the very prison that held their captor. The same force sustained [[Aurae]], the clockwork research assistant in the house's library. When the prisoner [[Lost in the Feywild - Episode 07|released the souls]], Aurae fell silent and the house collapsed.
 
 ### Competing accounts of souls and Creation
 
@@ -252,31 +255,35 @@ The principal dispute concerns origin rather than geography.
 
 ### Far Realms
 
-The infamous [[Zharuk Akhal|Zhâruk Akhâl]] dominates the reputation of Far Realm study as inherently maddening. [[Thardrum Deepseeker]] nevertheless argued that not every Far Realm need be evil. His work was rediscovered in Isingue before the Great War.
+The reputation of [[Zharuk Akhal|Zhâruk Akhâl]], a work said to drive its readers mad, has discouraged generations of scholars from investigating the [[Far Realms]]. One exception was the ancient dwarven scholar [[Thardrum Deepseeker]], whose writings were rediscovered in [[Isingue]] shortly before the [[Great War]]. His work is credited with questioning whether every Far Realm must be home to dangerous and evil creatures.
 
-[[Nicole Ardouin]] revived or independently developed this position in [[The Exposition of the Alien Mind]], arguing that good and evil are inadequate categories for truly alien minds and that communication might produce new knowledge. Her disappearance on an expedition helped keep the school marginal.
+%% [[Far Realms]] attributes this position to Thardrum. [[Thardrum Deepseeker]] currently states the opposite because of an omitted “not.” %%
+
+In the DR 1600s, [[Nicole Ardouin]] of the [[University of Tollen]] went further. In [[The Exposition of the Alien Mind]], she argued that good and evil were poor measures of minds so fundamentally alien to our own. Communication with such beings, she suggested, might bring extraordinary new knowledge. Her failure to return from an expedition to the [[Marches of Enford]] did little to persuade her colleagues.
 
 ### Pandemonium and the Nightmare Realm
 
 [[Codex Maledictum]] gathers contradictory traveler accounts of Pandemonium. Nicole Ardouin's [[On the Foundations of Madness]] instead uses fragments, theology, and the plane's apparent association with lycanthropy to argue that Pandemonium may be a Divine Realm of the embodied god called [[Jinnik]]. This challenges the Standard Model's decision to leave Pandemonium among undifferentiated Spiritual Realms.
 
-Nicole also studied the [[Nightmare Realm]], although a full account of that work has not yet been developed. Camilla of Drankor preserves an older fey tradition concerning the same realm.
+[[On Metaphysics]] describes the [[Nightmare Realm]] as a possible corrupted counterpart to the [[Dreamworld]]. [[Camilla of Drankor]] suspected that the horrors even the fey refused to name came from such a place. [[Nicole Ardouin]] argued that these tales were probably variants of legends about the [[Far Realms]].
 
 ### Mirror Realm
 
-[[On the Nature of Reflections and Transitive Magic]] is the largest body of speculation about the [[Mirror Realm]], but its author and date are unknown. [[Arryn|Arryn of Tollen]] later experimented with the realm and became trapped there, demonstrating that speculative cosmology can become practical planar research without establishing that Arryn authored the older treatise.
+The anonymous [[On the Nature of Reflections and Transitive Magic]] offers a particularly unsettling explanation for the scarcity of reliable accounts of the [[Mirror Realm]]. A traveler who enters the realm allows their reflection to escape and take their place. A successful expedition might therefore return with no one aware that its members had been replaced.
+
+In DR 1748, [[Arryn|Arryn of Tollen]] became trapped in the Mirror Realm during an experiment. His [[Session 66 (DuFr)|rescue]] required the identification and destruction of his double. The date of the treatise and its relationship to Arryn's research remain unknown.
 
 ## Feywild and Dreamworld Source Traditions
 
 The intellectual history of the Feywild is unusually dependent on literature, oral tradition, and travelers' accounts.
 
-- [[Terrageum Virion]], already ancient before the Downfall, is among the earliest known geographical treatments.
+- [[Terrageum Virion]], written before the Downfall and considered ancient by the Drankorians, is among the earliest known geographical treatments.
 - [[Theophesus]] turned comparative maps into a theory of physical correspondence.
 - [[Camilla of Drankor]] preserved fey accounts of the Dreamworld, Plane of Souls, Shadowfolds, and Nightmare Realm.
 - [[On the Creation and Destruction of Extra-Material Realms]] treated the formation and collapse of mutable domains but now survives only in fragments.
 - The letters of [[Saria]] provide a major experiential source for temporal distortion in the Feywild. Her date is not established.
 - [[Emyr of Tafolwern]] rejected the claim that the Feywild is secondary to the Material Plane.
-- [[The Lore of the Feywild]] assembled the largest modern corpus, including material from [[Calenya]], [[Eukos the Wanderer]], [[Breda Mistweaver]], [[The Tales of Ma'qaar]], Terrageum Virion, and Drankorian literature.
+- [[The Lore of the Feywild]] brought together one of the most extensive modern collections of Feywild lore, including material from [[Calenya]], [[Eukos the Wanderer]], [[Breda Mistweaver]], [[The Tales of Ma'qaar]], Terrageum Virion, and Drankorian literature.
 
 Literary works such as [[A Fool's Fortune]], [[A Court of Whispers]], [[Curse of the Thorned Feast]], and [[Light of the Everglade]] are important evidence within this tradition even though they are not formal cosmological arguments.
 
@@ -305,7 +312,7 @@ Gaius, Marcion, Nicole, and Ulfgar all depend heavily on collecting damaged text
 
 ### Mathematics
 
-The [[Arithrimos Lamperum]], Harbek Ferrystone, and Heloise of Tollen all combine mathematics with metaphysics. No direct intellectual lineage among them has been established. The resemblance should remain a recurring method rather than a single mathematical school unless future notes connect them.
+The [[Arithrimos Lamperum]], Harbek Ferrystone, and Heloise of Tollen all combine mathematics with metaphysics. No direct intellectual lineage among them has been established.
 
 ### Initiatory and allegorical instruction
 
@@ -321,7 +328,7 @@ This is a major intellectual fault line. Academic scholars often treat poems and
 
 The Fall of Drankor and the Great War repeatedly broke intellectual continuity. Consequently, the date of an idea's composition and the date of its scholarly influence may be very different. Airion is the clearest example: his theory belongs to the early DR 1500s, but its influence on current elemental debate follows recent recovery by the Great Library. Ulfgar's work similarly gives ancient sources a new modern audience.
 
-## Source Corpus by Topic
+## Principal Sources by Subject
 
 This list distinguishes formal arguments from the narrative, religious, and visual sources that later cosmologists use as evidence.
 
@@ -359,43 +366,24 @@ This list distinguishes formal arguments from the narrative, religious, and visu
 - Pandemonium: [[Codex Maledictum]] and [[On the Foundations of Madness]].
 - Mirror Realm: [[On the Nature of Reflections and Transitive Magic]].
 
-## Chronological and Intellectual Questions Still Open
+## Open Questions
 
 - When did [[Avariel]], [[Aznoke|Aznoké]], [[Yendalo]], [[Saria]], [[Khevaris Stoneweaver]], and [[Thardrum Deepseeker]] live?
-- Does [[On the Science and Possibilities of Soul Bindery]] correctly refer to the same [[Yendalo]] whose teachings became [[Yendalism]], or is the reference an error in the current book note or a reference to a different, earlier metaphysicist?
-- Who wrote [[Journey of the Souls - A Refutation|Journey of the Souls: A Refutation]], when and where did it circulate, what did it argue, and was it a minor forgotten work, part of a limited debate, or evidence for a major scholarly tradition?
+- Should the passing reference to Yendalo in [[On the Science and Possibilities of Soul Bindery]] stand, or should the story name someone else?
+- Who wrote the commentary on [[Journeys of Souls|Journey of the Souls]] and the [[Journey of the Souls - A Refutation|refutation]]? What did they argue, and how widely did they circulate?
 - Which foundational Drankorian works belong to the early empire, the Golden Age, or the final centuries before the Fall?
 - What relationship, if any, exists between [[The Shape of Possibility]] and [[The Shape of Discovery]]?
 - What doctrines were encoded in [[Allegories for the Initiated]], and how did this allegorical instruction relate to the mathematical and empirical work of the [[Arithrimos Lamperum]]?
-- How representative was [[On the Science and Possibilities of Soul Bindery]] of the [[Arithrimos Lamperum]], and were any of its proposed applications ever realized?
+- How widespread was soul bindery within the [[Arithrimos Lamperum]]? What other applications, if any, did the order develop beyond those known from the [[27th House]]?
 - What is the precise relationship between [[On Metaphysics]], Theophesus's work, and Gaius's synthesis?
-- Did [[Julius Ceptuso]] directly build on Lyrannis, and when did the five-energy model become standard teaching?
+- When did [[Julius Ceptuso]] live, and how did the five-energy model acquire its enduring popularity? When did academic opinion begin to turn against it?
 - Who founded [[Planar Dualism]], and did it arise before or after the mature Standard Model?
 - Is Ulfgar directly indebted to Emyr, or are their criticisms independent responses to the same weakness in echo theory?
-- Did Nicole Ardouin explicitly read Thardrum, or did the rediscovered work merely create the context in which her similar argument became possible?
+- Did Nicole Ardouin read Thardrum's work, and if so, how did it influence her views on the Far Realms?
 - Are the mathematical approaches of the Arithrimos Lamperum, Harbek Ferrystone, and Heloise of Tollen historically connected?
 - How did the University of Chardon preserve and regularize Drankorian scholarship between the Fall of Drankor and the Great War?
 - What bodies of Stoneborn, dwarven, elven, lizardfolk, fey, and other nonhuman scholarship exist outside the fragments translated or cataloged by human institutions?
 
-These gaps are useful places for later worldbuilding. Until they are resolved, parallel traditions should remain parallel rather than being forced into a single lineage.
-
 %%^povNotes:v1%%
 Temporal coverage: a broadly modern retrospective of cosmological scholarship, with dated developments through the DR 1700s and undated older traditions; dates of ideas, surviving texts, and later reception are distinct.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Made the filename-supplied name explicit, normalized frontmatter, and added retrospective temporal metadata.
-
-### Validated judgments
-- The article provides substantial intellectual history and consistently distinguishes competing beliefs from metaphysical truth.
-- Current notes on Gaius, Airion, Harbek, Julius, Lyrannis, Yendalo, and the Standard Model support the principal historical framing; unresolved dates remain unresolved.
-
-### Open findings
-
-- [ ] **Warning — correctness.unsupported_chronology:** “Traditional four- and five-energy models” says Julius Ceptuso “later” popularized the five-energy scheme, then says the order of Lyrannis and Julius is not established. [[Julius Ceptuso]] supplies only tentative placement after Gaius and before the Great War; [[Lyrannis of Aquilona]] does not establish their relative chronology. Candidate: “[[Julius Ceptuso]] popularized a five-energy scheme that included Magic.” Remove only the unsupported sequence claim, retaining the following uncertainty.
-
-- [ ] **Warning — coverage.established_fact_missing:** The final questions ask whether any Arithrimos soul-bindery applications were ever realized. [[Arithrimos Lamperum]] now records a concrete application at the [[27th House]]: souls powered its prison. This matters to the article’s distinction between speculative proposals and applied soul metaphysics. Candidate for “Applied soul metaphysics and bindery”: “The [[Arithrimos Lamperum]] put soul-powered engineering into practice at the [[27th House]], where souls powered a prison built around a captured entity. This establishes a realized application, without showing that every proposal in the treatise was attempted.” Narrow the final open question to which other applications were realized and how representative the practice was.
 %%^End%%

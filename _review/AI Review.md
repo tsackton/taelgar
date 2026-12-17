@@ -35,7 +35,6 @@ const article = text => text
     .replace(/`[^`\n]*`/g, "")
     .replace(/!\[\[[^\]]*\]\]/g, "")
     .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
-    .replace(/^#+\s*/gm, "")
     .replace(/\n{3,}/g, "\n\n").trim();
 const plain = text => text.replace(/\[\[([^\]]+)\]\]/g, (_, s) => s.split("|").pop())
     .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_~]/g, "");
@@ -46,6 +45,9 @@ const rows = (await load(pages, text => {
     lint: has(r.p, "status/check/lint"), flags: noteTags(r.p).filter(t => t.startsWith("status/") && t !== "status/check/ai")}));
 field("queue", "Review queue", [["all", "All AI review"], ["no-lint", "No open lint tag"], ["lint", "Also has open lint"], ["short", "Short articles (≤ 250 words)"], ["unreadable", "Could not read note"]], "all");
 field("area", "Vault area", [["all", "All"], ["dm", "DM"], ["worldbuilding", "Worldbuilding"], ["regular", "Regular vault"]], "all");
+const modes = [["all", "Show all"], ["exclude", "Exclude"], ["only", "Show only"]];
+field("staging", "Staging", modes, "all");
+field("prep", "Adventure prep", modes, "all");
 const folders = [...new Set(rows.map(r => r.folder).filter(Boolean))].sort();
 field("folder", "Top-level folder", [["", "All folders"], ...folders.map(folder => [folder, folder])]);
 field("name", "Name or alias");
@@ -54,6 +56,55 @@ field("flag", "Other status", [["", "Any other status"], ["none", "No other stat
 field("sort", "Sort", [["shortest", "Shortest article"], ["backlinks", "Most backlinks"], ["name", "Name"], ["modified", "Recently modified"]], "shortest");
 field("size", "Rows", [["10", "10"], ["25", "25"], ["50", "50"]], "10");
 const includesGame = await ui.gameFilter(rows);
+// Adventure Design permits freeform scenes. Look for playable cards on the
+// adventure's own scene map and nested maps, ignoring incidental references.
+const templates = "_dm_notes/Adventure Design Templates/";
+const canvases = dv.app.vault.getFiles().filter(f => f.extension === "canvas" && !f.path.startsWith(templates));
+const maps = canvases.filter(f => /^03 Scenes - .+/.test(f.basename)
+    && rows.some(r => r.p.file.path.startsWith(f.parent.path + "/")));
+const mapPaths = new Set(maps.map(f => f.path));
+const sceneCards = new Set();
+let unreadableMaps = 0;
+for (const canvas of canvases) {
+    const map = maps.find(f => f === canvas || canvas.path.startsWith(f.parent.path + "/Scenes/")
+        || canvas.path.startsWith(f.parent.path + "/Scene Templates/"));
+    if (!map) continue;
+    const prefix = map.parent.path + "/";
+    let nodes;
+    try { nodes = JSON.parse(await dv.app.vault.cachedRead(canvas)).nodes; }
+    catch { /* Keep the rest of the queue usable if a map is being saved. */ }
+    if (!Array.isArray(nodes)) { unreadableMaps++; continue; }
+    for (const node of nodes) {
+        let path = node?.type === "file" ? node.file : null;
+        if (node?.type === "text") {
+            const title = /^\s*#{1,6}\s+\[\[([^#|\]]+)/.exec(node.text);
+            if (title) path = dv.app.metadataCache.getFirstLinkpathDest(title[1], canvas.path)?.path;
+        }
+        if (typeof path !== "string" || !path.startsWith(prefix)) continue;
+        const local = path.slice(prefix.length);
+        if (/^(?:Scenes|Scene Templates|Encounter Drafts)\//.test(local)
+            || /^(?:04 Encounter Packet|S\d+[A-Z]?) - .+\.md$/.test(local)) sceneCards.add(path);
+    }
+}
+const isPrep = ({p: {file}, article: body = ""}) => {
+    if (file.path.startsWith(templates)) return false;
+    if (sceneCards.has(file.path)) return true;
+    const core = body.split(/^## Scene core[ \t]*\r?$/im, 2)[1]?.split(/^## /m, 1)[0].replaceAll("**", "");
+    if (core && ["Purpose", "Entry", "Situation", "Pressure", "Ends when"]
+        .every(label => new RegExp("^[-*] +" + label + ": +\\S", "im").test(core))) return true;
+    const design = /^(01 Overview|02 Backstory|04 Appendix) - (.+)$/.exec(file.name);
+    if (!design || design[2] === "Template") return false;
+    if (mapPaths.has(file.folder + "/03 Scenes - " + design[2] + ".canvas")) return true;
+    if (design[1] === "01 Overview") return /^## Inertia\s*$/im.test(body) && /^## Momentum\s*$/im.test(body);
+    if (design[1] === "02 Backstory") return /^## Sources and anchors\s*$/im.test(body);
+    return /^## Index\s*$/im.test(body) && /^## Entries\s*$/im.test(body);
+};
+for (const r of rows) {
+    r.staging = r.p.file.folder.split("/").includes("Staging");
+    r.prep = isPrep(r);
+    if (r.article) r.article = r.article.replace(/^#+\s*/gm, "").trim();
+}
+const modeMatches = (mode, member) => mode === "all" || (mode === "only" ? member : !member);
 const areaMatches = folder => fields.area.value === "all" || fields.area.value === vaultArea(folder);
 const queueMatch = (r, key) => key === "all" || (key === "lint" ? r.lint : key === "no-lint" ? !r.lint : key === "unreadable" ? r.unreadable : !r.unreadable && r.words <= 250);
 for (const [key, label] of [["all", "Awaiting AI review"], ["no-lint", "No open lint tag"], ["lint", "Open lint too"], ["short", "Short articles"], ["unreadable", "Unreadable notes"]]) {
@@ -176,7 +227,8 @@ function render() {
     clearTimeout(pendingLoad);
     if (fields.folder.value && !areaMatches(fields.folder.value)) fields.folder.value = "";
     for (const opt of fields.folder.options) opt.hidden = opt.disabled = !!opt.value && !areaMatches(opt.value);
-    const scoped = rows.filter(r => areaMatches(r.folder) && includesGame(r));
+    const scoped = rows.filter(r => areaMatches(r.folder) && includesGame(r)
+        && modeMatches(fields.staging.value, r.staging) && modeMatches(fields.prep.value, r.prep));
     countCards(key => scoped.filter(r => queueMatch(r, key)).length);
     const filtered = scoped.filter(r => queueMatch(r, fields.queue.value) && (!fields.folder.value || r.folder === fields.folder.value) && nameMatches(r.p, fields.name.value)
         && (!fields.flag.value || (fields.flag.value === "none" ? !r.flags.length : r.flags.includes(fields.flag.value))));
@@ -184,7 +236,8 @@ function render() {
     filtered.sort((a, b) => (fields.sort.value === "shortest" ? (a.words ?? Infinity) - (b.words ?? Infinity) :
         fields.sort.value === "backlinks" ? backlinks(b.p) - backlinks(a.p) :
         fields.sort.value === "modified" ? millis(b.p.file.mtime) - millis(a.p.file.mtime) : 0) || byName(a, b));
-    summary.textContent = `${fmt(rows.length)} tagged notes · ${fmt(scoped.length)} after area and game filters. Cards count notes before other filters. Word counts are approximate visible article text; modified dates describe file edits, not when AI review began.`;
+    summary.textContent = `${fmt(rows.length)} tagged notes · ${fmt(scoped.length)} after area, Staging, adventure prep and game filters. Adventure prep matches numbered design notes, scene cores and mapped scenes. Cards count notes before other filters. Word counts estimate visible article text. Modified dates reflect file edits.`;
+    if (unreadableMaps) summary.textContent += ` Could not read ${unreadableMaps} scene map(s). Some prep may be missing.`;
     const body = table(["Note", "Folder", "Changes since review opened", "Other review flags", "Backlinks"]);
     for (const r of paginate(filtered)) {
         const tr = make("tr", body);
@@ -210,6 +263,6 @@ function render() {
     if (!filtered.length) make("p", output, "No notes match these filters. Try another queue or reset the filters.");
     if (jobs.length) pendingLoad = setTimeout(() => loadChanges(jobs, version), 120);
 }
-wire({queue: "all", area: "all", sort: "shortest", size: "10"});
+wire({queue: "all", area: "all", staging: "all", prep: "all", sort: "shortest", size: "10"});
 render();
 ```
