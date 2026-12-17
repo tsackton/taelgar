@@ -28,7 +28,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Dunfry Regiment", language: "unknown", pronunciation: "DUN-fry REJ-ih-ment", status: "proposed", notes: "Proposal favoring the English strand of the Sembaran analogue in [[Languages]]: Dun rhymes with done, fry with sky, initial stress, and ordinary English Regiment. The final y and stress are not documented; the French strand could instead favor a final ee and later prominence. The component [[Dunfry]] records no accepted pronunciation."}
+- {name: "Dunfry Regiment", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -53,5 +53,4 @@ Temporal coverage: broadly modern identification of the regiment within the Army
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Army of the West]] establishes the regiment as part of the South Watch, responsible for the southern wall and commanded by [[Symone Barbet]]. That note lists four garrisons and four companies, while [[Symone Barbet]] corroborates her command affiliation. Add a bounded early-1720s account such as: “The Dunfry Regiment is part of the South Watch of the [[Army of the West]], responsible for the southern [[Western Wall of Sembara|wall]]. In the early 1720s it is commanded by [[Symone Barbet|Major Symone Barbet]] and comprises four garrisons and four companies.” Do not silently assign the Cleenseau Garrison: [[Army Garrison of Cleenseau]] assigns it to Dunfry, whereas [[Army of the West]] assigns it to the Enst Regiment. Resolve that separate source discrepancy before adding a subordinate roster.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `DUN-fry REJ-ih-ment` in the name block. The preferred proposal uses the English strand of the Sembaran analogue in [[Languages]]: Dun rhymes with done, fry with sky, initial stress, and ordinary English Regiment. The final y and stress are not documented in [[Dunfry]]; the French strand could favor final ee and later prominence. Confirm or replace the complete pronunciation before adding it to frontmatter and marking the entry documented.
 %%^End%%

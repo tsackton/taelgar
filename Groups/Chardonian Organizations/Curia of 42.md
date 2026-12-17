@@ -18,7 +18,7 @@ The Curia of 42 is the elected assembly of Chardon. Although the Curia has limit
 %%SECRET[v2:c0c88b0daf219626224dab4aaaa5f1fa]%%
 
 %%^Metadata:names:v1%%
-- {name: Curia of 42, language: unknown, pronunciation: "KOOR-ee-ah ov FOR-tee TOO", status: proposed, notes: "The Chardonian civic context supports the Latin analogue in [[Languages]]: hard c, clear oo-ee-ah vowels, and initial stress in Curia; the displayed English connective and number are read normally. The precise in-world form and source language are not documented."}
+- {name: Curia of 42, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -37,7 +37,6 @@ Temporal coverage: a pre-reform DR 1740s institutional account; the undated char
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes `KOOR-ee-ah ov FOR-tee TOO` for `Curia of 42`. The Chardonian civic context supplies the Latin analogue documented in [[Languages]]: hard c, clear oo-ee-ah vowels, and initial stress in Curia; the displayed connective and number retain their ordinary reading. This is analogue-informed, not an attested pronunciation or a claim that the exact displayed form has an established source language. Accept or revise the persistent entry; if accepted, copy the pronunciation to frontmatter and mark the entry documented.
 - [ ] **Warning — coverage.later_material_change:** The undated claim that the Curia retains regulation of the charter monopolies omits the loss of the chalyte monopoly in DR 1749. [[Chardonian Chalyte Trade Reforms]] and [[Session 129 (DuFr)]] establish that the Magistros took direct control and granted the refined-chalyte monopoly to the [[Chalyte Refining Corporation]]. Decide whether to update the article and its POV, defer with the appropriate game-update status, or deliberately retain the earlier account. Copy-ready addition if updating: “During the [[Chardonian Chalyte Trade Reforms|reforms of DR 1749]], the Magistros removed the chalyte monopoly from the Curia’s control and granted the sale of refined chalyte to the [[Chalyte Refining Corporation]].” The claim about the remaining charter monopolies can be retained. No date block or status change has been applied.
 
 ### DM evidence

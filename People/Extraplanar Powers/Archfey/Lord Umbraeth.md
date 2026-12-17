@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-13T12:24:51-04:00"
 lintVersion: "3.5"
-tags: [power, status/review, status/check/lint]
+tags: [power, status/review, status/check/lint, status/check/mike]
 typeOf: archfey
 gender: male
 name: Lord Umbraeth
@@ -20,6 +20,8 @@ POV: modern
 > [!taelgar-header]
 > (archfey, he/him)
 
+%% @Mike: check pronunciation and/or language %%
+
 %% status/review ->  significant in multiple games (Addermarch, and especially Cleenseau) and page is currently very under-detailed for importance %%
 
 > [!image|right standard]
@@ -29,8 +31,8 @@ POV: modern
 Lord Umbraeth, the Gloomshaper, is the ruler of [[Duskmire]].
 
 %%^Metadata:names:v1%%
-- {name: "Lord Umbraeth", language: "unknown", pronunciation: "lord um-BRAYTH", notes: "Cautious spelling-based proposal: Lord has its ordinary English reading; Umbraeth uses an unstressed um, ae as ay, final th as in thin, and stress on BRAYTH. Sylvan has no fixed real-world analogue, and no accepted pronunciation or source language for this name was located.", status: "proposed"}
-- {name: "Gloomshaper", role: "alias", language: "Common", notes: "Plain-English descriptive epithet; its Common form is inferred.", status: "inferred"}
+- {name: "Umbraeth", language: "Sylvan", pronunciation: "um-BRAYTH", status: "documented"}
+- {name: "Gloomshaper", role: "alias", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,5 +56,4 @@ Temporal coverage: a broadly modern identification of the enduring ruler of Dusk
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The article identifies only the ruler of [[Duskmire]]. [[Duskmire]] describes his cruel, misleading bargains and former place in Ethlenn’s court; [[An Excerpt from On Creation and Destruction of Extra-Material Realms]] attributes his exile to the elves of [[Orenlas]]; [[Greymalkin's Story]] recounts his conquest of the [[Refuge of the Gossamer Veil]]; and [[Duskhounds]] identifies his hunters and enforcers. These describe the subject’s defining behavior, history, and reach rather than incidental party encounters. Bounded candidate: “Umbraeth delights in cruel sport and misleading bargains, honoring his agreements while concealing how unfair they are. The [[Duskhounds]] serve him as hunters and enforcers. He was once a powerful courtier of [[Archfey Ethlenn]]. An old account attributed to the elves of [[Orenlas]] says he was banished from [[Twilight's Grace]] for misdeeds among humans, and that [[Duskmire]] formed around his bitterness and envy. [[Greymalkin]] recounts that Umbraeth conquered the [[Refuge of the Gossamer Veil]], where [[Aelirios Sunblade]] fell.” Preserve the source attribution and existing publication exclusions; do not assign an exact exile date or turn provisional realm-expansion plans into history.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry remains proposed. Review `lord um-BRAYTH`, preserving the current entry until acceptance. Its recorded derivation is a cautious spelling-based reading: ordinary English “Lord,” unstressed “um,” “ae” as “ay,” final “th” as in “thin,” and stress on “BRAYTH”; it is not an established Sylvan pronunciation. Accept by adding `pronunciation: lord um-BRAYTH` to frontmatter and setting the entry to `status: documented`, or supply the intended reading and update the entry accordingly.
 %%^End%%

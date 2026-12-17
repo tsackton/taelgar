@@ -58,7 +58,7 @@ Isaac: 1 (Seeker)
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Dunmar Fellowship", language: "unknown", pronunciation: "DUN-mar FEL-oh-ship", status: "proposed", notes: "The Dunmar component uses the accepted DUN-mar pronunciation in [[Dunmar]]; the ordinary English word Fellowship supplies FEL-oh-ship. The complete group-name reading is a proposal."}
+- {name: "Dunmar Fellowship", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -86,7 +86,6 @@ Temporal coverage: a late DR 1748 roster and reunion snapshot, with selected ear
 
 - [ ] **Warning — coverage.later_material_change:** “Through the present” and the ongoing shared-travel frame omit the campaign’s farewell. The Session 139 beat facts (`_sessions/dunmar-frontier/dunmari-frontier-139/cleaned/dunmar-frontier-139-beat-facts.json`, beats 004–005 and 009) record plans to pursue separate paths and rings for keeping in contact and returning to Vindristjarna; the corresponding recap explicitly marks the November dates provisional. Candidate without a disputed day: “At their farewell in [[Karawa]], the companions prepared to pursue separate paths while promising mutual help. Rings made by [[Seeker]] and [[Faldrak Bronzehammer]] allowed them to send messages to one another and return to [[Vindristjarna]].” Update the article and POV, defer while retaining the game-update tag, or intentionally preserve the earlier snapshot and have a human remove the tag. Do not present future ship refits or promised journeys as completed.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review proposed `DUN-mar FEL-oh-ship`. The Dunmar component is documented as `DUN-mar` in [[Dunmar]]; ordinary English “Fellowship” supplies `FEL-oh-ship`. The full compound is derived, so its name entry remains proposed. Accept it into frontmatter and mark the entry documented, or supply the preferred complete reading.
 
 ### DM evidence
 - [[_DM_/Taelgar Interlude Planning]]

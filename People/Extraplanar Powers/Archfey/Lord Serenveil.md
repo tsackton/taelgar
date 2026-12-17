@@ -35,7 +35,7 @@ See [[Istarias]] page for more about what happened.
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Lord Serenveil", language: "unknown", pronunciation: "lord SEH-ren-vayl", notes: "Cautious spelling-based proposal: stress SEH, use a reduced middle syllable, and read veil as vayl; no name-specific pronunciation or source language is established in the reviewed sources.", status: "proposed"}
+- {name: "Serenveil", language: "Sylvan", pronunciation: "SEH-ren-vayl", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,6 +55,5 @@ Temporal coverage: broadly modern reference portrait of the archfey and his appe
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `lord SEH-ren-vayl` in `Metadata:names:v1`. This is a cautious spelling-based reading: initial stress on SEH, a reduced middle syllable, and veil pronounced vayl. No name-specific pronunciation or established source language was found in the reviewed sources. Accept it by setting `pronunciation: lord SEH-ren-vayl` in frontmatter and changing the entry to `status: documented`, or supply the intended reading.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: important`. Shared comments and shared DM planning do not establish an off-vault attestation; retain it if useful information remains in memory or other private sources, or set `dm_notes: none` if it does not.
 %%^End%%

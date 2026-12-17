@@ -5,11 +5,13 @@ tags: [group, status/check/lint]
 typeOf: secret society
 ancestry: Drankorian
 name: Arithrimos Lamperum
+pronunciation: "ah-RITH-ree-mohs LAHM-peh-room"
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Arithrimos Lamperum
+*(ah-RITH-ree-mohs LAHM-peh-room)*
 > [!taelgar-header]
 > (Drankorian secret society)
 
@@ -36,7 +38,7 @@ After the destruction of the 27th House, Kallipseis escaped into the [[Multivers
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Arithrimos Lamperum", language: "unknown", pronunciation: "ah-RIT-ree-mohs LAHM-peh-room", status: "proposed", notes: "Proposed using the Drankorian Classical Latin analogue with occasional Classical Greek loans in [[Languages]]: th as a lightly aspirated t, pure ah/ee/oh/eh/oo vowels, and antepenultimate stress assuming short penultimate vowels. The spelling has no marked vowel lengths or recorded name-specific pronunciation; exact language and stress remain unconfirmed."}
+- {name: "Arithrimos Lamperum", language: "Drankorian", pronunciation: "ah-RITH-ree-mohs LAHM-peh-room", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,7 +57,6 @@ Temporal coverage: a modern retrospective of the order’s Drankorian history an
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `ah-RIT-ree-mohs LAHM-peh-room`. [[Languages]] gives Drankorian a Classical Latin analogue with occasional Classical Greek loans. This proposal uses a lightly aspirated t for `th`, pure ah/ee/oh/eh/oo vowels, and antepenultimate stress in each word assuming short penultimate vowels. The exact name language and vowel lengths are unrecorded, so stress and the complete pronunciation remain proposed. If accepted, copy the pronunciation to frontmatter and mark the name entry `documented`.
 
 - [ ] **Warning — correctness.cross_note_conflict:** The final passage uses `%%^Date:1740-10-07%%`, matching the destruction metadata in [[27th House]], but [[Lost in the Feywild - Episode 07]] dates the collapse and Kallipseis’s flight to DR 1740-10-06; [[Kallipseis]] also ends her house whereabouts on October 6. Reconcile the one-day chronology difference before changing either reference. If the played date is adopted as the visibility boundary, replace only the opening marker with `%%^Date:1740-10-06%%` and separately reconcile the house note’s destruction date. The marker is preserved because changing it changes filtered visibility.
 %%^End%%

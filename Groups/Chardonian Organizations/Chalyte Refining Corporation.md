@@ -45,7 +45,7 @@ This timeline combines player-facing session notes with DM-facing and source not
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Chalyte Refining Corporation, language: unknown, pronunciation: CHAY-lite ree-FY-ning kor-puh-RAY-shun, status: proposed, notes: "The chalyte component follows the documented CHAY-lite in [[Chalyte Hills]]; the remaining words use ordinary English pronunciation. The complete corporate name is proposed rather than independently attested."}
+- {name: Chalyte Refining Corporation, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -67,5 +67,4 @@ Temporal coverage: a modern account of the corporation after its formation in DR
 ### Open findings
 
 - [ ] **Warning — coverage.established_fact_missing:** The first paragraph gives the Magistros an unqualified tie-breaking vote. [[Session 129 (DuFr)]] establishes a material exception: he agreed to abstain on profit-sharing decisions. The same limitation is already recorded in the shared Origin Timeline. Qualify the public governance sentence with: `The Magistros holds the tie-breaking vote but abstains from decisions concerning profit-sharing, leaving those decisions to agreement between the workers and the Windcallers.` This preserves the negotiated limit on imperial control rather than implying an unrestricted casting vote.
-- [ ] **Warning — metadata.names_unresolved_status:** Review the persistent proposal `CHAY-lite ree-FY-ning kor-puh-RAY-shun`. The distinctive component follows the documented `CHAY-lite` in [[Chalyte Hills]], a stronger basis than deriving a new reading from Chardonian analogues; the remaining words use ordinary English pronunciation. The full corporate name is not independently recorded. If accepted, set the name entry to `status: documented` and add `pronunciation: CHAY-lite ree-FY-ning kor-puh-RAY-shun` to frontmatter; otherwise revise the persistent proposal. Its name language remains unknown.
 %%^End%%
