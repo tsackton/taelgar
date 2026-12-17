@@ -2,16 +2,18 @@
 lintedAt: "2026-10-19T00:14:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the, boxInfo: "One of the <partOf:1UA>", wHome: ""}
-tags: [ancestry, status/check/lint]
+tags: [ancestry]
 typeOf: tribe
 partOf: Elderwood Tribes
 name: "Te'kula"
+pronunciation: "teh-KOO-lah"
 whereabouts: Elderwood
 dm_owner: tim
 dm_notes: none
 POV: 1749
 ---
 # The Te'kula
+*(teh-KOO-lah)*
 > [!taelgar-header]
 > (tribe, Elderwood Tribes)
 
@@ -81,33 +83,10 @@ Session notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Te'kula", language: "unknown", pronunciation: "teh-koo-LAH", status: "proposed", notes: "Analogue-informed proposal from the Deno'qai cultural context and the Hebrew option in [[Languages]]: plain t and hard k, eh/oo/ah vowels, a syllable boundary at the apostrophe, and tentative final stress. The Arabic option leaves the written e and stress less certain. The name's source language and exact in-world phonology are not established."}
+- {name: "Te'kula", language: "Deno'qai", pronunciation: "teh-KOO-lah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1749 account of recovery and resettlement after Grimbaskal's defeat and the return from magical isolation in DR 1748, with selected earlier history; the later course of recovery is not established.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Repaired the YAML by quoting the existing `displayDefaults.boxInfo` scalar; normalized frontmatter order and formatting without changing the header version.
-- Removed the duplicated “the” in the header while preserving its Markdown line break; corrected “role is restoring,” “along among,” the missing article before “magical demi-plane,” and the transposed spelling “Aasimit.”
-- Migrated the legacy inline DR 1749 viewpoint to `POV` and added temporal coverage notes. Added a primary name entry with a proposed pronunciation.
-
-### Validated judgments
-- The visible note adequately explains the tribe's distinctive refuge, relationship with Aasimti, and return to the Material Plane. [[Session 52 (DuFr)]] supports the 1748 return and the beginning of recovery; the article's explicit DR 1749 framing is preserved.
-- The `Campaign:none` Sources block is an annotated evidence map, including source-specific details and provenance, rather than a discarded duplicate article. It remains nonpublic.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or correct the proposed pronunciation `teh-koo-LAH` for Te'kula. It uses the Hebrew option in the Deno'qai cultural guidance in [[Languages]]: plain t, hard k, eh/oo/ah vowels, the apostrophe treated as a syllable boundary, and tentative final stress. The Arabic option does not resolve the written e or stress; neither analogue establishes exact in-world phonology. The source language remains `unknown` because cultural affiliation alone does not establish this name's language. If accepted, add `pronunciation: teh-koo-LAH` to frontmatter and set this entry to `status: documented`, retaining its derivation until name-specific evidence is recorded.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Elderwood Arc NPCs]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Grimbaskal - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Part III Saving the Te'kula/Arrival]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Part III Saving the Te'kula/Journey to the Lair]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/The Elderwood (Session 50)/Part III Saving the Te'kula/Te'kula - DM Notes]]
-%%^End%%

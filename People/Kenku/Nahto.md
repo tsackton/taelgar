@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: kenku
 ancestry: Islander
 campaignInfo:
@@ -10,6 +10,7 @@ born: 1700
 activeYear: 1745
 gender: male
 name: Nahto
+pronunciation: "NAH-toh"
 whereabouts:
   - {type: home, location: Wahacha}
   - {type: away, start: 1748-10-08, end: 1748-10-14, location: the aboleth lair east of Vermillion Isles}
@@ -20,6 +21,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Nahto
+*(NAH-toh)*
 > [!taelgar-header]
 > (kenku, Islander, he/him, b. 1700, lives in Wahacha)
 
@@ -34,29 +36,10 @@ In early October 1748, he was captured by a recently awakened aboleth and dragge
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Nahto, language: Kenku, pronunciation: "NAH-toh", notes: "Proposed from the Sioux analogue for Kenku in [[Languages]], using open ah and pure oh vowels, n and t as written, and h as a light breath before t. First-syllable emphasis follows the nearby accepted form MAH-kah in [[Makha]]; the broad analogue supplies no exact dialect or stress rule for this name.", status: proposed}
+- {name: Nahto, language: Kenku, pronunciation: "NAH-toh", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1740s portrait of Nahto in late middle age; the existing date block records his October 1748 rescue, curse, and refuge with the sea elves, without establishing a later cure.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added `knownTo: [dufr]` from the recorded rescue and normalized frontmatter.
-- Added proposed name metadata and `POV: 1740s` with temporal guidance, preserving the existing dated account of the curse and refuge.
-
-### Validated judgments
-- [[Session 66 (DuFr)]] supports the rescue aftermath, lingering curse, sea-elf refuge, and armor repair already recorded here.
-- Confirmed local source matches support the positive `dm_notes` attestation; no private contents were incorporated.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed pronunciation `NAH-toh` in `Metadata:names:v1` needs human acceptance. The Sioux analogue for Kenku in [[Languages]] supports open ah and pure oh vowels; this proposal retains `n` and `t` and reads `h` as a light breath before `t`. First-syllable emphasis follows the local accepted form `MAH-kah` in [[Makha]], but the broad analogue establishes no exact dialect or stress rule for Nahto. If accepted, set `pronunciation: NAH-toh` in frontmatter and change the entry to `status: documented`; otherwise revise the proposal.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Wellby Solo Arc/Session 1 - Wellby]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Wellby Solo Arc/Session 2 - Wellby]]
-%%^End%%

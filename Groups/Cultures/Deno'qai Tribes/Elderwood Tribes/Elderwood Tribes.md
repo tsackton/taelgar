@@ -2,15 +2,17 @@
 lintedAt: "2026-10-19T00:14:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the, boxInfo: "<partOf:1UA> <typeof:UA>", wHome: ""}
-tags: [ancestry, status/check/lint]
+tags: [ancestry]
 typeOf: cultural group
 partOf: "Deno'qai"
 name: "Elderwood Tribes of the Deno'qai"
+pronunciation: "deh-noh-KAI"
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Elderwood Tribes of the Deno'qai
+*(deh-noh-KAI)*
 > [!taelgar-header]
 > (cultural group, Deno'qai)
 
@@ -31,24 +33,10 @@ Villages are led by a local chief, usually elected by all adults of the village;
 Separate from the chiefs, each village has a Godcaller who speaks for and interprets the will of the tanshi, and organizes sacrifices as needed.
 
 %%^Metadata:names:v1%%
-- {name: "Elderwood Tribes of the Deno'qai", language: "unknown", pronunciation: "ELL-der-wood tribes of the deh-noh-KAI", status: "proposed", notes: "Mixed descriptive title and ethnonym. The English words retain their ordinary reading; the Deno'qai component is proposed from the Hebrew-or-Arabic analogue in [[Languages]], with e as eh, o as oh, q approximated by k, ai as eye, and tentative final stress. The exact in-world vowels, stress, and source language of the complete title are not established."}
+- {name: "Elderwood Tribes of the Deno'qai", language: "Common", pronunciation: "deh-noh-KAI", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern Elderwood settlement patterns and political customs; the reference describes regional practices rather than a dated account of individual tribes' recent histories.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Quoted the displayDefaults boxInfo scalar to repair YAML and added name and temporal metadata.
-- Corrected “for agricultural” to “for agriculture.”
-
-### Validated judgments
-- The regional settlement and political account is sufficient; a list of constituent tribes is a bounded optional addition.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** The complete proposed reading is `ELL-der-wood tribes of the deh-noh-KAI`. The descriptive English words retain their ordinary reading; for Deno'qai, the Hebrew-or-Arabic analogue in [[Languages]] supports clear eh/oh vowels, q approximated by k, ai as eye, and tentative final stress. Exact in-world phonology and the language of the mixed title remain unrecorded. Accept by adding `pronunciation: ELL-der-wood tribes of the deh-noh-KAI` and changing the entry to `status: documented`, or provide a correction.
-%%^End%%

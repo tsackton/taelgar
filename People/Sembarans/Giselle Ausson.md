@@ -7,6 +7,7 @@ ancestry: Isinguer
 born: 1661
 gender: female
 name: Giselle Ausson
+pronunciation: "zhee-ZEL oh-SOH(n)"
 affiliations:
   - {org: "Ausson's Crossing", type: leader, title: Proprietor, start: 1700}
 whereabouts: Laicon
@@ -16,6 +17,7 @@ dm_notes: color
 POV: 1720s
 ---
 # Giselle Ausson
+*(zhee-ZEL oh-SOH(n))*
 > [!taelgar-header]
 > (human, Isinguer, she/her, b. 1661, lives in Laicon)
 
@@ -28,7 +30,7 @@ The youngest of [[Lizette Ausson|Lizette's]] children, a seamstress, weaver, and
 Her son Pierre is her constant companion, and she is the teacher and surrogate mother for many of her nieces and nephew and now grandchildren. She keeps in touch with a wide range of Isinguens across [[Duchy of Maseau|Maseau]], [[Sembara]], and even as far north as [[Tollen]].
 
 %%^Metadata:names:v1%%
-- {name: "Giselle Ausson", language: "Isinguese", status: "proposed", pronunciation: "zhee-ZEL oh-SOH(n)", notes: "Proposed using the French side of the northern Isinguese analogue in [[Languages]]: initial g before i is zh, intervocalic s is z, Au is oh, ss stays s, and final on is nasal, indicated by (n). The Spanish-side alternative would sound the consonants and vowels differently; her northern Isinguer context favors the French reading, pending acceptance."}
+- {name: "Giselle Ausson", language: "Isinguese", status: "documented", pronunciation: "zhee-ZEL oh-SOH(n)", notes: "initial g before i is zh, intervocalic s is z, Au is oh, ss stays s, and final on is nasal, indicated by (n)"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +50,6 @@ Temporal coverage: an early-1720s portrait of Giselle as the innkeeper in Laicon
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry proposes `zhee-ZEL oh-SOH(n)`. Proposed using the French side of the northern Isinguese analogue in [[Languages]]: initial g before i is zh, intervocalic s is z, Au is oh, ss stays s, and final on is nasal, indicated by (n). The Spanish-side alternative would sound the consonants and vowels differently; her northern Isinguer context favors the French reading, pending acceptance. If accepted, add `pronunciation: zhee-ZEL oh-SOH(n)` to frontmatter and set the entry to `status: documented`; otherwise revise the proposal with its basis.
 
 - [ ] **Suggestion — editorial.prose_clarity:** The sentence `She is the youngest daughter of Lisette and Roland was widowed and never remarried in 1687 when the shaking fever gripped [[Ausson's Crossing]] and killed her husband Matthieu.` runs the parentage and widowhood together and makes the date modifier unclear. A meaning-preserving candidate is: `She is the youngest daughter of Lisette and Roland. She was widowed in 1687, when the shaking fever gripped [[Ausson's Crossing]] and killed her husband Matthieu, and never remarried.` Confirm this reading before replacing the sentence; no name or date correction is implied.
 %%^End%%

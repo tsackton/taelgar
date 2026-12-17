@@ -20,6 +20,8 @@ POV: 1730
 > [!taelgar-header]
 > (fey, he/him, lives in Zeyfa's Realm)
 
+%% @Mike: Malquin needs pronunciation %%
+
 Forquarion the Frostbinder is a fey lord who rules [[Melusa]] from a floating palace of ice. The villagers of Melusa call him Malquin the Vaqar, and regard him as [[Zeyfa]]'s lieutenant; some worship him.
 
 Forquarion controls the sky above Melusa. The villagers believe that sacrifices into [[Zeyfa's Labyrinth|the labyrinth]] restore daylight when darkness falls. He is the master of the labyrinth's beast, which cannot truly die while the labyrinth stands. He calls it "my other" and "my curse," insisting that it must always return to its domain. The nature of their connection remains unknown.
@@ -59,9 +61,7 @@ Sources:
 
 %%^Metadata:names:v1%%
 - {name: Forquarion, language: Sylvan, pronunciation: for-KWAH-ree-on, status: documented}
-- {name: Forquarion the Frostbinder, role: alias, language: unknown, status: documented}
-- {name: Malquin, role: alias, language: unknown, notes: Name used by the villagers of Melusa., status: documented}
-- {name: Malquin the Vaqar, role: alias, language: unknown, notes: Name used by the villagers of Melusa., status: documented}
+- {name: Malquin, role: alias, language: "Old Zimkovan", notes: Name used by the villagers of Melusa., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

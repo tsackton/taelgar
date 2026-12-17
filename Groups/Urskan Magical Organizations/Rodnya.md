@@ -2,17 +2,21 @@
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the, indefArt: ""}
-tags: [group, status/check/lint]
+tags: [group, status/check/lint, status/check/mike]
 typeOf: magical bloodlines
 ancestry: Urskan
 name: Rodnye
+pronunciation: "rod-NIH-yeh"
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Rodnye
+*(rod-NIH-yeh)*
 > [!taelgar-header]
 > (Urskan magical bloodlines)
+
+%% @Mike: check pronunciation %%
 
 The eight rodnye of [[Ursk]] (singular: Rodnya) are the secretive magical bloodlines that both control the magical power of the population of [[Ursk]], and rule the country. The rodnye are each a loose confederacy, headed by a powerful mage, each with their own idiosyncratic and individualistic attitudes and rules. Only those invited to join a rodnya may undergo the secret rituals that bind them to the bloodline and enhance their arcane strength. Nonetheless, at the highest levels the rodnye coordinate to rule and defend the country. 
 
@@ -25,8 +29,8 @@ The eight rodnye are:
 %%SECRET[v2:21a9e2f62f03506b3ce1aba52a25a138]%%
 
 %%^Metadata:names:v1%%
-- {name: "Rodnye", language: "Urskan", pronunciation: "rahd-NIH-yeh", status: "proposed", notes: "Plural form recorded in this note. Russian-informed proposal from [[Languages]]: reduced unstressed o, d followed by n, stressed central y approximated by ih (not English eye), and final ye approximated by yeh. Stress and vowel adaptation are proposals, not adopted Urskan phonology."}
-- {name: "Rodnya", role: "singular", language: "Urskan", pronunciation: "rahd-NYAH", status: "proposed", notes: "Singular form recorded in this note. Russian-informed proposal from [[Languages]]: reduced initial o, d retained, ny as a softened n with a y glide, open final ah, and final stress; exact in-world phonology is unconfirmed."}
+- {name: "Rodnye", language: "Urskan", pronunciation: "rod-NIH-yeh", status: "documented"}
+- {name: "Rodnya", role: "singular", language: "Urskan", pronunciation: "rod-NYAH", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -45,7 +49,6 @@ Temporal coverage: broadly modern overview of the eight rodnye and their magical
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the Russian-informed proposals `rahd-NIH-yeh` for Rodnye and `rahd-NYAH` for Rodnya. [[Languages]] supplies a Russian analogue for Urskan. The plural proposal reduces unstressed o, retains d+n, approximates stressed central y with ih rather than English eye, and renders final ye as yeh; the singular uses softened ny, open final ah and final stress. These are adaptations, not established Urskan phonology. Confirm or replace both; copy an accepted primary plural pronunciation to frontmatter and mark accepted entries documented.
 
 - [ ] **Suggestion — editorial.prose_clarity:** The introduction “The eight rodnye are:” promises a complete list, but the visible list identifies only five. Preserve the current public information and replace that introduction with “Among the eight rodnye are:”. This makes the intentionally partial roster clear without disclosing or inventing additional names.
 

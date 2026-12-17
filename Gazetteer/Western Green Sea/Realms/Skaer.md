@@ -3,12 +3,14 @@ lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
 tags: [ancestry, status/cleanup/text, status/check/lint]
 name: Skaer
+pronunciation: "SKAIR"
 whereabouts: Skaerhem
 dm_owner: tim
 dm_notes: color
 POV: modern
 ---
 # Skaer
+*(SKAIR)*
 > [!taelgar-header]
 
 %% needs just a little bit of rewriting to incorporate history and some other random bits of discussion scattered across various places %%
@@ -39,7 +41,7 @@ The Skaer have a long history, tracing their ancestry to the original mariners t
 - After the [[Great War]], the Skaer do not turn to expansion again, and it is the Tollender navy that claims the power vacuum as [[Cymea]] declines.
 
 %%^Metadata:names:v1%%
-- {name: "Skaer", language: "unknown", pronunciation: "SKAIR", status: "proposed", notes: "Proposal uses the Norwegian option in the Skaegish guidance in [[Languages]]: retain the written sk cluster and r, and adapt ae as an ae/æ-like vowel, approximately AIR. A Finnish-oriented reading could separate a and e, approximately SKAH-ehr. The alternate ethnonym Skaegish is recorded in the article; the exact source language of Skaer and its in-world phonology are not established."}
+- {name: "Skaer", language: "Skaegish", pronunciation: "SKAIR", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -62,7 +64,6 @@ Temporal coverage: broadly modern community organization, settlement patterns, a
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `SKAIR` in Metadata:names:v1. The Skaegish entry in [[Languages]] supplies Finnish or Norwegian, with Swedish influences; it does not establish exact in-world phonology or the source language of the ethnonym. The preferred Norwegian-informed adaptation retains the written `sk` cluster and `r` and interprets `ae` as an æ-like vowel, approximately “AIR.” A Finnish-oriented reading could separate `a` and `e`, approximately `SKAH-ehr`. Confirm or replace the proposal; if accepted, set `pronunciation: SKAIR` in frontmatter and mark the primary entry `documented`.
 
 - [ ] **Warning — correctness.cross_note_conflict:** The History bullets state a religious-schism origin, expansionist religious dominance, the detailed post-Drankorian raiding/Sembaran-legend account, and post-Great-War non-expansion as settled history. The Origins, Skaer Empire, and Competition DM blocks in [[History of the Skaer]] explicitly treat those explanations and detailed later claims as unadopted ideas. [[History of Tollen]] establishes narrower migration, empire, treaty, and Tollish naval facts. Decide which claims have been adopted and align the accounts; the development email does not settle adoption. A conservative replacement for the affected first, second, fourth, and fifth bullets, preserving the third pending the same review, is: “The Skaer descend from mariners who left [[Hkar]] and settled the [[Green Sea]] before [[The Downfall]].” “After [[The Downfall]], the Skaer established a maritime empire stretching from the Skaer islands to the [[Western Gulf]] and much of [[Cymea]].” “After the [[Fall of Drankor]], Skaer maritime influence grew again amid competition from [[Cymea]].” “After the [[Great War]], Tollen’s navy grew as Cymea declined.” Keep the unadopted causal, raiding, and policy explanations as editorial possibilities unless the human confirms them.
 

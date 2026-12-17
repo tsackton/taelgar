@@ -38,9 +38,9 @@ The tower was destroyed in 1748 by [[Hralgar]] after he was freed, in retributio
 %%SECRET[v2:f07aae343a705a4e14f59749a2320b35]%%
 
 %%^Metadata:names:v1%%
-- {name: "Stormcaller Tower", language: "unknown"}
-- {name: "Pavantova", role: "alias", language: "Dunmari", pronunciation: "puh-vun-TOH-vah", status: "proposed", notes: "Dunmari name recorded in the article. Pronunciation proposal uses the Hindi side of the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]: short unstressed a as uh, o as oh, final a as ah, ordinary p/n/t, and v as a soft v; the long-sounding o syllable is given reading stress. Exact vowels, stress and in-world phonology are unestablished; no etymology is asserted."}
-- {name: "Tower of Wild Wind", role: "translated", language: "unknown", notes: "English rendering of the Dunmari name Pavantova, recorded in the article."}
+- {name: "Stormcaller Tower", language: "Common", status: documented}
+- {name: "Pavantova", role: "alias", language: "Dunmari", pronunciation: "puh-vun-TOH-vah", status: "documented", notes: "short unstressed a as uh, o as oh, final a as ah, ordinary p/n/t, and v as a soft v; the long-sounding o syllable is given reading stress"}
+- {name: "Tower of Wild Wind", role: "translated", language: "Common", notes: "English rendering of the Dunmari name Pavantova, recorded in the article.", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -63,7 +63,6 @@ Temporal coverage: broadly modern retrospective history through the tower's dest
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace the proposed pronunciation **puh-vun-TOH-vah** for Pavantova. The article establishes this as the Dunmari name but records no pronunciation. The proposal uses the Hindi side of the “Hindi or other Indo-Iranian (Persian)” analogue in [[Languages]]: unstressed short `a` as uh, `o` as oh, final `a` as ah, ordinary `p/n/t`, and `v` as a soft v; reading stress is placed on the long-sounding `o` syllable. Exact vowel lengths, stress, and in-world phonology remain unestablished, and this proposes no etymology. If accepted, retain the pronunciation on this alternate-name entry and set its `status: documented`; otherwise replace it with the accepted reading.
 - [ ] **Warning — correctness.cross_note_conflict:** “A few years before the fall of [[Drankor]]” does not agree with [[Hralgar]]'s whereabouts entry starting his tower imprisonment in DR 1020 and [[First Plague]]'s DR 1059 catastrophe. These imply roughly four decades, so preserve the uncertainty and reconcile the chronology. A bounded alternative that avoids an unsupported interval is: “During [[Apollyon|Apollyon's]] reign, his nets caught [[Hralgar]] Skaldjotendur, an elder storm giant, who was passing in the form of a wild thunderstorm.” [[Session 71 (DuFr)]] supports imprisonment during Apollyon's reign. Accept that broader wording or establish the intended capture date and reconcile the affected reference metadata.
 
 ### DM evidence

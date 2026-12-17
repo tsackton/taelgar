@@ -1,12 +1,13 @@
 ---
 lintedAt: "2026-08-28T16:53:46-04:00"
 lintVersion: "3.5"
-tags: [person, status/cleanup/text, status/check/lint]
+tags: [person, status/cleanup/text, status/check/lint, status/check/mike]
 species: halfling
 ancestry: null
 born: null
 gender: female
 name: Adra Brightwood
+pronunciation: "AH-drah BRIGHT-wood"
 affiliations:
   - {org: Brightwoods, type: primary}
   - {org: The Rangers}
@@ -20,8 +21,11 @@ dm_notes: none
 POV: 1720
 ---
 # Adra Brightwood
+*(AH-drah BRIGHT-wood)*
 > [!taelgar-header]
 > (halfling, she/her)
+
+%% @Mike: check pronunciation and/or language %%
 
 > [!image|right standard]
 > ![[adra-brightwood.webp]]
@@ -57,7 +61,7 @@ These birds vanish quickly after each introduction, although Celyn can just gl
 %%
 
 %%^Metadata:names:v1%%
-- {name: Adra Brightwood, language: Halfling, pronunciation: AH-drah BRIGHT-wood, notes: "Proposed from the provisional Igbo analogue for Halfling: open vowels and an unreduced final a in Adra; Brightwood follows its ordinary English reading.", status: proposed}
+- {name: Adra Brightwood, language: Common, pronunciation: AH-drah BRIGHT-wood, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -77,6 +81,5 @@ Temporal coverage: a DR 1720 portrait during Adra's travels through the Cleensea
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new `Metadata:names:v1` entry proposes **AH-drah BRIGHT-wood** from the provisional Igbo analogue for Halfling: open vowels and an unreduced final *a* in *Adra*, with the ordinary English reading of *Brightwood*. Accept the proposal by copying it to frontmatter and changing the entry to `status: documented`, or revise it with human pronunciation evidence.
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared comment beginning `Meta: 3rdish level ranger swarmkeeper birds` contains a coherent public-safe account of Adra's ghostly birds, while [[Cleenseau Campaign - Index of NPCs]] identifies the birds as a defining trait and [[Damien Montrichard]] confirms they can become tangible enough to attack. Promoting a bounded version would make Adra more recognizable without importing the private scene recap. Copy-ready candidate: **Adra travels with six ghostly birds—Featherfoot, Whistle, Snapper, Glide, Buzzglow, and Goldsong—which shift in and out of sight around her. They can become tangible enough to harry her enemies, although she treats them primarily as companions.**
 %%^End%%

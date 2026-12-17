@@ -9,19 +9,21 @@ campaignInfo: []
 gender: male
 died: 1545
 name: Zegron
+pronunciation: "TSEH-grohn"
 knownTo: [dufr]
 dm_owner: none
 dm_notes: color
 POV: modern
 ---
 # Zegron
+*(TSEH-grohn)*
 > [!taelgar-header]
 > (giant, he/him, d. 1545)
 
 A fire giant lieutenant in [[Cha'mutte]]'s army during the [[Great War]], killed by Deno'qai warriors in the Battle of Endless Dark, and bound as a ghost to bring revenge on the [[Hobgoblins]] who would not fight.
 
 %%^Metadata:names:v1%%
-- {name: "Zegron", language: "Giant", pronunciation: "TSEH-grohn", notes: "Proposed from the Old Norse analogue for Giant in [[Languages]]: first-syllable stress, z interpreted as ts, hard g, and pure e/o vowels. The initial z is unusual for a borrowed name and may instead be an adapted z sound; no exact in-world rule settles that choice.", status: "proposed"}
+- {name: "Zegron", language: "Giant", pronunciation: "TSEH-grohn", notes: "first-syllable stress, z interpreted as ts, hard g, and pure e/o vowels", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -46,7 +48,6 @@ Temporal coverage: A modern retrospective of Zegron's wartime death and binding 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `TSEH-grohn`. Proposed from the Old Norse analogue for Giant in [[Languages]]: first-syllable stress, z interpreted as ts, hard g, and pure e/o vowels. The initial z is unusual for a borrowed name and may instead be an adapted z sound; no exact in-world rule settles that choice. If accepted, copy it to frontmatter `pronunciation` and mark the primary name entry `documented`; otherwise revise the proposal.
 - [ ] **Warning — coverage.later_material_change:** [[Session 55 (DuFr)]] records Zegron thanking Delwath’s companions after they defeated the hobgoblin traitors, identifying the buried arm, and vanishing. This is the durable resolution of his grievance, not an incidental encounter. Add: “In DR 1748, after [[Delwath]] and his companions defeated the hobgoblin traitors, Zegron thanked them, pointed out the buried wizard’s arm, and vanished.” Decide whether to update this account, defer the update while retaining `status/gameupdate/dufr`, or intentionally preserve the earlier ghost account and have a human disposition the tag. Do not equate vanishing with a specifically established afterlife fate.
 
 ### DM evidence

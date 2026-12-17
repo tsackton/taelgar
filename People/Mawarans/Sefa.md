@@ -1,12 +1,13 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person, status/check/lint, status/check/mike]
 species: human
 ancestry: Mawaran
 gender: female
 died: 1747-08-05
 name: Sefa
+pronunciation: "SEH-fah"
 whereabouts: Hamri
 knownTo: [mawar]
 dm_owner: none
@@ -14,8 +15,11 @@ dm_notes: none
 POV: 1747
 ---
 # Sefa
+*(SEH-fah)*
 > [!taelgar-header]
 > (human, Mawaran, she/her, d. 1747, lives in Hamri)
+
+%% @Mike: check pronunciation %%
 
 Sefa is an older woman, poor and addicted to [[Gatza]], who lives alone in the Drowned Flats, in Hamri. 
 
@@ -24,7 +28,7 @@ She was killed by [[Azar the Lost]], in a misguided quest to restore his dead wi
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Sefa, language: Mawaran, pronunciation: SEH-fah, status: proposed, notes: "Proposal from the Mawaran Arabic analogue in Languages: two syllables with plain s and f and unstressed final ah. Initial eh preserves the written e as an adapted vowel; the spelling does not establish an exact Arabic vowel or an in-world stress rule, so first-syllable stress remains provisional."}
+- {name: Sefa, language: Mawaran, pronunciation: SEH-fah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -44,7 +48,6 @@ Temporal coverage: a DR 1747 portrait of Sefa living alone in Hamri before her r
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed `SEH-fah` in `Metadata:names:v1`. [[Languages]] gives Mawaran an Arabic analogue: plain s and f and an unstressed final ah support this two-syllable adaptation. Initial eh follows the written e, which does not establish an exact Arabic vowel, and first-syllable stress is provisional. If accepted, set `pronunciation: SEH-fah` in frontmatter and change the entry to `status: documented`; otherwise record the accepted reading.
 - [ ] **Warning — temporal.date_scope:** The opening says Sefa “lives alone” without a cutoff, so that living state remains visible beside the paragraph recording her death. The note's `died: 1747-08-05` and existing death block provide a matching boundary. A minimal proposal is to wrap only the opening sentence in `%%^Date:1747-08-05b%%` and `%%^End%%`, leaving the existing death block unchanged. This visibility change requires human approval.
 
 ### DM evidence

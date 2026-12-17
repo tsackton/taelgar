@@ -2,15 +2,17 @@
 lintedAt: "2026-10-19T00:14:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the, boxInfo: "<partOf:1UA> <typeof:UA>", wHome: ""}
-tags: [ancestry, status/check/lint]
+tags: [ancestry]
 typeOf: cultural group
 partOf: "Deno'qai"
 name: "Northern Tribes of the Deno'qai"
+pronunciation: "deh-noh-KAI"
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Northern Tribes of the Deno'qai
+*(deh-noh-KAI)*
 > [!taelgar-header]
 > (cultural group, Deno'qai)
 
@@ -26,25 +28,10 @@ The northern tribes trade frequently with the Stoneborn. Village customs and rul
 Many villages are isolated and small, but maintain contacts across the tribe through yearly gatherings; each village sends representatives. There is also a tradition of marriage outside the village, though no formalized rules for which partner moves. These customs keep connections intact across otherwise isolated small villages.
 
 %%^Metadata:names:v1%%
-- {name: "Northern Tribes of the Deno'qai", language: "unknown", pronunciation: "NOR-thurn TRIBES uv thuh deh-noh-KAI", status: "proposed", notes: "[[Research from Kassi]] explicitly says Deno'qai rhymes with sky, establishing its final vowel. The descriptive title uses ordinary English; deh-noh-KAI proposes the remaining vowels, hard k, and final stress using the Hebrew side of the Hebrew-or-Arabic guidance in [[Languages]]. The complete pronunciation and title language remain unrecorded."}
+- {name: "Northern Tribes of the Deno'qai", language: "Common", pronunciation: "deh-noh-KAI", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern northern Deno'qai customs and settlement patterns after their gradual return from mountain refuges; Great War displacement is historical background, and the linked chronology treats the start of recontact as approximate.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Quoted the display template to repair invalid YAML and normalized frontmatter order without changing its template text.
-- Corrected the duplicated “suffered”, “musth”, subject-verb agreement in “diet and survival depend”, and the missing article in “a burden”.
-- Added primary name metadata with a proposed pronunciation, plus the modern POV and temporal coverage.
-
-### Validated judgments
-- The visible account supplies distinctive customs, subsistence, and postwar context in proportion to a regional cultural overview. The linked chronology's approximate recontact date remains qualified.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Review `NOR-thurn TRIBES uv thuh deh-noh-KAI` for the full title in `Metadata:names:v1`. [[Research from Kassi]] explicitly says Deno'qai rhymes with sky, establishing the final vowel. The English title is straightforward; the remaining deh-noh vowels, hard k, and final stress are proposed using the Hebrew side of the Hebrew-or-Arabic guidance in [[Languages]], not an accepted complete pronunciation. Accept or revise the proposal; on acceptance, mark the entry `documented` and copy the accepted full pronunciation to frontmatter.
-%%^End%%

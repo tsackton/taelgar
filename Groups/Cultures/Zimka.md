@@ -2,16 +2,20 @@
 lintedAt: "2026-10-19T00:14:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the, boxInfo: "<partOf:1UA> culture", wHome: ""}
-tags: [ancestry, status/check/mike, status/check/lint]
+tags: [ancestry, status/check/mike]
 partOf: Northerners
 name: Zimka
+pronunciation: "ZIM-kah"
 dm_owner: mike
 dm_notes: important
 POV: modern
 ---
 # The Zimka
+*(ZIM-kah)*
 > [!taelgar-header]
 > (Northerners)
+
+%% @Mike: check -> Zimkovan or Old Zimkovan? %%
 
 %% @mike - for review %%
 
@@ -91,24 +95,10 @@ Some context in [[Into the Chasm Intros]]
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Zimka", language: "unknown", pronunciation: "ZIM-kah", status: "proposed", notes: "Proposed using the accepted ZIM-koh-vah pronunciation in [[Zimkova]] and the Latvian option of the Zimkovan Baltic analogue in [[Languages]]: initial stress, short i, voiced z, hard k, and a as ah. Lithuanian stress can differ, and an older Northros origin for the ethnonym is not resolved; the exact name language remains unknown."}
+- {name: "Zimka", language: "Zimkovan", pronunciation: "ZIM-kah", status: "documented", notes: "Proposed using the accepted ZIM-koh-vah pronunciation in [[Zimkova]] and the Latvian option of the Zimkovan Baltic analogue in [[Languages]]: initial stress, short i, voiced z, hard k, and a as ah. Lithuanian stress can differ, and an older Northros origin for the ethnonym is not resolved; the exact name language remains unknown."}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern Zimka identity, languages, settlement, and religious traditions, with ancient migration background and explicitly unresolved cultural-development questions retained in comments.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Quoted the displayDefaults boxInfo scalar to repair YAML and added name and temporal metadata.
-- Corrected missing or mismatched articles, the stray comma before a period, and a doubled internal space in visible prose.
-
-### Validated judgments
-- The visible account provides substantial identity, language, settlement, and religious context. Explicitly provisional hidden material remains unadopted; the existing human check tag is preserved.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed reading `ZIM-kah` follows the accepted initial stress and Zim- reading in [[Zimkova]] and the Latvian option of the Baltic Zimkovan analogue in [[Languages]]: short i, voiced z, hard k, and ah. Lithuanian stress may differ; the ethnonym's original language is not established and may be older than modern Zimkovan. Accept with `pronunciation: ZIM-kah` and `status: documented`, or provide a correction.
-%%^End%%

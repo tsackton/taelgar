@@ -5,12 +5,14 @@ tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: river
 name: Kulthul
+pronunciation: "kool-THUL"
 whereabouts: Istaros Watershed
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Kulthul
+*(kool-THUL)*
 > [!taelgar-header]
 > (river, in Istaros Watershed)
 
@@ -19,7 +21,7 @@ A meandering river that flows from the southeastern [[Sentinel Range|Sentinels]]
 %% note: the Kulthul is the orcish name for this river; it likely also has a Dunmari name, and possibly more %%
 
 %%^Metadata:names:v1%%
-- {name: "Kulthul", language: "Orcish", pronunciation: "kool-TOOL", status: "proposed", notes: "The existing naming comment identifies this form as Orcish. Proposal uses the Turkic analogue for Orcish in [[Languages]]: u approximated as oo, a sounded l, final stress, and th provisionally adapted as t rather than the English dental sound. Exact treatment of th and the in-world phonology require confirmation."}
+- {name: "Kulthul", language: "Orcish", pronunciation: "kool-THUL", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -49,7 +51,6 @@ Temporal coverage: broadly modern reference geography; no narrower temporal read
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `kool-TOOL` in `Metadata:names:v1`. The existing naming comment identifies this form as Orcish. Proposal uses the Turkic analogue for Orcish in [[Languages]]: u approximated as oo, a sounded l, final stress, and th provisionally adapted as t rather than the English dental sound. Exact treatment of th and the in-world phonology require confirmation. If accepted, copy the accepted primary pronunciation to frontmatter and mark the entry `documented`; preserve uncertainty until that decision.
 
 - [x] **Warning — metadata.map_location_missing:** Supply verified world-map locators in the existing typed `locations` entries; the reviewed evidence does not establish their positions. Preserve the endpoint roles and do not infer hexes from prose distances.
 

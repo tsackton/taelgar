@@ -7,12 +7,14 @@ subspecies: fire giant
 died: 1
 gender: male
 name: Mavdyr
+pronunciation: "MAHV-deer (round the lips for ee)"
 knownTo: [dufr]
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Mavdyr
+*(MAHV-deer (round the lips for ee))*
 > [!taelgar-header]
 > (giant, he/him)
 
@@ -23,7 +25,7 @@ POV: modern
 A fire giant, who came out of the east in the early days of the [[Blood Years]], with a large army devoted to him. Defeated outside [[Tokra]] in the [[Fire War]].
 
 %%^Metadata:names:v1%%
-- {name: "Mavdyr", language: "Giant", pronunciation: "MAHV-deer (round the lips for ee)", notes: "Proposed from the Old Norse analogue for Giant in [[Languages]]: first-syllable stress, a as ah, v as a voiced fricative, and y as a front rounded vowel approximated by saying ee with rounded lips; both d and final r are sounded. Vowel length and exact in-world adaptation are not established.", status: "proposed"}
+- {name: "Mavdyr", language: "Giant", pronunciation: "MAHV-deer (round the lips for ee)", notes: "first-syllable stress, a as ah, v as a voiced fricative, and y as a front rounded vowel approximated by saying ee with rounded lips; both d and final r are sounded.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +50,6 @@ Temporal coverage: A modern retrospective of Mavdyr's invasion during the early 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `MAHV-deer (round the lips for ee)`. Proposed from the Old Norse analogue for Giant in [[Languages]]: first-syllable stress, a as ah, v as a voiced fricative, and y as a front rounded vowel approximated by saying ee with rounded lips; both d and final r are sounded. Vowel length and exact in-world adaptation are not established. If accepted, copy it to frontmatter `pronunciation` and mark the primary name entry `documented`; otherwise revise the proposal.
 - [ ] **Warning — coverage.established_fact_missing:** [[Fire War]] establishes that Mavdyr led orcs, trolls, and ogres, leveled [[Tokra]], and besieged the [[Lakan Monastery]] until dwarves and stoneborn broke the siege in DR 1553. The current entry omits the defining action and defeat of his invasion. Add: “In DR 1552, Mavdyr led a horde of orcs, trolls, and ogres into Dunmar, leveling [[Tokra]] and overrunning the [[Hara]] defenses. He besieged the [[Lakan Monastery]] for over a year before dwarves and stoneborn broke the siege in DR 1553.” Keep the precise date of his death unresolved unless separately established.
 
 ### DM evidence

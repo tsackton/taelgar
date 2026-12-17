@@ -2,15 +2,17 @@
 lintedAt: "2026-10-19T00:14:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the, boxInfo: "One of the <partOf:1UA>", wHome: ""}
-tags: [ancestry, status/check/lint]
+tags: [ancestry]
 typeOf: tribe
 partOf: Northern Tribes
 name: "Ko'zula"
+pronunciation: "koh-zoo-LAH"
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Ko'zula
+*(koh-zoo-LAH)*
 > [!taelgar-header]
 > (tribe, Northern Tribes)
 
@@ -52,27 +54,10 @@ Open questions/comments:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Ko'zula", language: "unknown", pronunciation: "koh-zoo-LAH", status: "proposed", notes: "Proposed from the tribe's Deno'qai context and the Hebrew branch of the Hebrew-or-Arabic analogue in [[Languages]]: hard k, o as oh, voiced z, u as oo, a as ah, and tentative final stress. The apostrophe marks a syllable boundary without an assumed extra consonant. An Arabic-informed penultimate-stress koh-ZOO-lah is also possible; the name's language, vowel lengths, and in-world stress are not explicitly recorded."}
+- {name: "Ko'zula", language: "Deno'qai", pronunciation: "koh-zoo-LAH", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern Ko'zula settlement, trade, and inherited traditions after the Great War; the hidden source notes include specific DR 1748 encounters without establishing a dated article-wide snapshot.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Quoted the displayDefaults boxInfo scalar to repair YAML and added name and temporal metadata.
-- Removed the duplicated “the” from the information callout.
-
-### Validated judgments
-- The visible account sufficiently establishes the tribe's identity, alpine setting, trade, and traditions. The shared Notes block is a research index; incidental campaign events are not required cultural coverage.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed reading `koh-zoo-LAH` uses the Hebrew branch of the Deno'qai Hebrew-or-Arabic analogue in [[Languages]]: hard k, full oh/oo/ah vowels, voiced z, and tentative final stress. The apostrophe is treated as a syllable boundary; it does not establish an extra consonant. An Arabic-informed `koh-ZOO-lah` is also possible. The name's language and exact in-world stress are unrecorded. Accept with `pronunciation: koh-zoo-LAH` and `status: documented`, or provide a correction.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Delwath Solo Arc/Prequel - Delwath]]
-%%^End%%
