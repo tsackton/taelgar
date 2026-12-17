@@ -28,7 +28,7 @@ DUBIOUS CANON FOLLOWS
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Treaty of Tyrwingha", language: "unknown", pronunciation: "TREE-tee of tuhr-WING-hah", status: "proposed", notes: "The title words are ordinary English; the Tyrwingha component is proposed from the Welsh analogue for Tyrwinghan in [[Languages]]: nonfinal y approximated by uh, consonantal w, ng as in sing followed by h, final a as ah, and penultimate stress. The segmentation and vowels are uncertain, and the complete title language is unestablished; this is an analogue-informed proposal, not accepted in-world phonology."}
+- {name: "Treaty of Tyrwingha", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,5 +52,4 @@ Temporal coverage: a broadly modern retrospective identification of the DR 423 t
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Historical Framework#Expansion East]] states that Tyrwingha came under Drankorian protectorship through the treaty; [[Goristo]] describes it as establishing Drankor’s formal relationship with Tyrwingha. This central political effect is absent. Add the bounded established sentence: “The treaty brought [[Tyrwingha]] under the protectorship of the [[Drankorian Empire]].” Do not use this to imply that the detailed tribute, religious, or emigration terms in the dubious draft are adopted.
 - [ ] **Suggestion — editorial.note_underdeveloped:** The core bargain remains undeveloped: what Goristo and Ethlenn each promised and what constraints that placed on Drankorian rule. The note itself marks the full proposed account “DUBIOUS CANON” and reserves the relationship for Mike’s campaign. The smallest useful next step is to agree a short statement of reciprocal obligations with Mike, leaving detailed origin stories and later rights unresolved unless separately adopted.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `TREE-tee of tuhr-WING-hah` in the name block. The Tyrwinghan Welsh analogue in [[Languages]] motivates nonfinal y as uh, consonantal w, ng as in sing followed by h, final a as ah, and penultimate stress; the segmentation and exact vowels are unconfirmed. Accept or replace the full proposed title reading, then copy an accepted pronunciation to frontmatter and mark the entry documented.
 %%^End%%

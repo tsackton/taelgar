@@ -22,7 +22,7 @@ have notes and also information elsewhere in Obsidian
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Drankorian Civil War", language: "unknown", pronunciation: "dran-KOR-ee-an SIH-vuhl WAR", notes: "The base name follows documented DRAN-kor in [[Drankor]]. The proposed adjectival form retains those consonants and vowels, shifts emphasis to KOR, and reads the suffix as ee-an; the remaining title words are ordinary English. The adjective's stress and the complete title pronunciation remain unconfirmed.", status: "proposed"}
+- {name: "Drankorian Civil War", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -44,7 +44,6 @@ Temporal coverage: a modern retrospective account of the civil war, preserving t
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `dran-KOR-ee-an SIH-vuhl WAR` in the persistent name entry. The base name follows documented DRAN-kor in [[Drankor]]. The proposed adjectival form retains those consonants and vowels, shifts emphasis to KOR, and reads the suffix as ee-an; the remaining title words are ordinary English. The adjective's stress and the complete title pronunciation remain unconfirmed. If accepted, copy the complete pronunciation into frontmatter and mark the entry documented; otherwise supply the intended reading.
 - [ ] **Warning — coverage.established_fact_missing:** “Between Emperor Helea and her allies, and Omnis Pura” does not explain that Helea's assassination began the war, which was then contested by her ally Ysabel and the Omnis Pura-backed Vestian. [[Ysabel of Drankor]] supplies her succession and defeat; the visible Civil War section and ruler table in [[History of the Drankorian Empire]] identify the assassination, rival emperors, and Vestian's victory. [[Drankorian Empire#Drankorian Secret Societies]] describes the Omnis Pura as the power behind the throne in the empire's last century. Candidate replacement: “The Drankorian Civil War began after the assassination of [[Helea]] in DR 965. Her ally [[Ysabel of Drankor]] led the losing side against [[Vestian]] and the faction associated with [[Omnis Pura]], and died in DR 971. The victory made the Omnis Pura the power behind the throne during the empire's final century.” Preserve uncertainty about individual assassins rather than assigning unrecorded responsibility.
 - [ ] **Warning — correctness.cross_note_conflict:** This note dates the war to DR 965–971, with Ysabel's death marking its end, while [[History of the Drankorian Empire#Civil War]] labels the Civil War period DR 965–997. Its ruler table also ends Ysabel's reign in 971. Confirm whether 971 is the war's end and 971–997 an aftermath period, or whether the event chronology requires revision. Keep the present dates until the distinction is resolved; no date replacement has been applied.
 

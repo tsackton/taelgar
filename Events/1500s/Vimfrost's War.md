@@ -30,7 +30,7 @@ Derik III, 19 years old in 1508 DR, is sent to the north. Vostok at this point i
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Vimfrost's War", language: "unknown", pronunciation: "VIM-frosts WAR", notes: "The Vimfrost component follows the accepted VIM-frost in [[Vimfrost]]; the possessive and War use ordinary English. The complete compound remains proposed.", status: "proposed"}
+- {name: "Vimfrost's War", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +48,6 @@ Temporal coverage: a broadly modern retrospective account of the DR 1505–1511 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `VIM-frosts WAR` in the name block. [[Vimfrost]] records the accepted `VIM-frost` component; the possessive and War use ordinary English, but the complete title remains proposed. If accepted, copy it to frontmatter and set the entry to `status: documented`.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. Preserve `dm_notes: important` unless the human attestation changes; it may refer to remembered information or other off-vault sources.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The first paragraph of the comment headed “copied from other notes” repeats the visible coalition, victory, and frost-giant losses, while using the unresolved name “Jokulvarr” for the fallen giant. After resolving that name against [[Bjarnfrost]], remove the duplicated synopsis or retain only its distinct historical qualification. Keep the two remaining copied paragraphs separately marked as provisional development; the political account in [[Timeline of Sembaran History]] is explicitly qualified and must not be promoted automatically.
 %%^End%%

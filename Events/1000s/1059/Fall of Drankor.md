@@ -26,7 +26,7 @@ When Apollyon is imprisoned and his attunement to the crown and the scepter shat
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Fall of Drankor, role: primary, language: unknown, pronunciation: fall of DRAN-kor, status: proposed, notes: "Proposal combines the ordinary-English title words with the documented DRAN-kor in [[Drankor]], preserving its first-syllable stress, vowels, and hard k. The complete name's language and pronunciation are not independently documented."}
+- {name: Fall of Drankor, role: primary, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,7 +50,6 @@ Temporal coverage: a broadly modern retrospective account of the empire's collap
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The visible article names only the First Plague and omits the central actors and the end of imperial rule. [[History of the Drankorian Empire#Dominion and Downfall]] establishes Apollyon's attempted ascent to godhood; [[First Plague]] identifies Cha'mutte as the cause of the catastrophe; [[Apollyon]] records the last emperor's survival as a lich and imprisonment. [[Crown of Purity Vision]] independently depicts the attack and the loss of Apollyon's control. Add one bounded paragraph, for example: “The collapse ended the reign of [[Apollyon]], who had turned imperial power toward his attempted ascent to godhood. [[Cha'mutte]] unleashed the [[First Plague]] against Drankor; Apollyon survived the destruction as a lich but was imprisoned in [[Apollyon's Temple]].” This supplies the event's defining political context without adopting the hidden working theory about the exact mechanism of administrative collapse.
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete-name pronunciation `fall of DRAN-kor`. [[Drankor]] documents `DRAN-kor`; the proposal preserves that component's first-syllable stress, vowels, and hard k, and reads “Fall of” as ordinary English. The complete phrase is derived from that documented component, not independently recorded, so it remains proposed. Accept or revise it before copying an accepted primary pronunciation to frontmatter.
 
 ### DM evidence
 - [[_DM_/Staging/Darba (OneNote - v2)]]

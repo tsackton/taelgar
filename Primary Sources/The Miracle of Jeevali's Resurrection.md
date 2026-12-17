@@ -19,7 +19,7 @@ For a year, the people, led by Bhishma, prayed, singing her name every day, call
 Then, in a miracle, the rains came again and as new life began to grow from the fertile soil, Jeevali also grew from the ground, the power of the belief of her people restoring her.
 
 %%^Metadata:names:v1%%
-- {name: "The Miracle of Jeevali's Resurrection", language: unknown, pronunciation: "the MIR-uh-kul uhv JEE-vuh-leez rez-uh-REK-shun", notes: "Proposed complete-title reading: ordinary English title words, with a Hindi-informed reading of Jeevali using the Dunmari cultural analogue in [[Languages]] (j as in jam, ee as long ee, v approximating v/w, short medial a, final i as ee, initial emphasis). The title's in-world language and exact pronunciation are not established; a Persian-informed reading could favor later stress.", status: proposed}
+- {name: "The Miracle of Jeevali's Resurrection", language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -38,7 +38,6 @@ Temporal coverage: a modern Dunmari retelling of Jeevali's death and resurrectio
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete-title pronunciation `the MIR-uh-kul uhv JEE-vuh-leez rez-uh-REK-shun`. The title words use ordinary English; Jeevali uses the Dunmari Hindi/Indo-Iranian cultural guidance in [[Languages]], favoring j as in jam, long ee, v approximating v/w, short medial a, final i as ee, and initial emphasis. A Persian-informed stress pattern could differ; this is not accepted in-world phonology. Accept or revise the full pronunciation, then mark the entry documented and copy the accepted primary reading to frontmatter. Preserve `language: unknown` until the title-form language is established.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** The mechanical dossier found no matching local `_DM_` sources for this work, while `dm_notes: color` is a positive human attestation. Verify whether useful information remains in memory, paper, or another private source; retain `color` if so, or explicitly authorize `dm_notes: none` if no useful private remainder exists. The linter preserves the attestation.
 %%^End%%

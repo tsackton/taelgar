@@ -3,6 +3,7 @@ lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
 tags: [background, status/check/lint]
 name: "Shakun's Protection"
+pronunciation: "SHAH-koon"
 dm_owner: tim
 dm_notes: important
 POV: modern
@@ -16,7 +17,7 @@ The name for the magical protection that deters enemies of Dunmar from entering 
 %%SECRET[v2:b164dd6a3e70bf6b40f7a9d3153ab693]%%
 
 %%^Metadata:names:v1%%
-- {name: "Shakun's Protection", language: "unknown", pronunciation: "SHAH-koonz pruh-TEK-shun", status: "proposed", notes: "The Shakun component follows the accepted SHAH-koon in [[Shakun]] and [[Temple of Shakun]]; the possessive and Protection use ordinary English pronunciation. The complete name remains a proposal."}
+- {name: "Shakun's Protection", language: "Dunmari", pronunciation: "SHAH-koon", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -38,7 +39,6 @@ Temporal coverage: broadly modern definition of the customary border protection;
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `SHAH-koonz pruh-TEK-shun` in the name block. The Shakun component follows the accepted `SHAH-koon` in [[Shakun]] and [[Temple of Shakun]]; the possessive and “Protection” use ordinary English. The complete name remains proposed. Accept or revise it, then copy the accepted reading to frontmatter and mark the entry documented.
 - [ ] **Warning — coverage.established_fact_missing:** The definition omits how the protection deters intruders and who maintains it. [[Shakun]] and the visible introduction to [[Shakun Mystai]] establish the goddess's web and the mystai's maintenance; [[Dunmar Frontier - Session 04]] records illusions and misdirection. Candidate addition: “[[Shakun]] weaves a web of illusions along the eastern border of [[Dunmar]], misleading those who enter with hostile intent. The [[Shakun Mystai]] help maintain this protection.” Deeper material in the campaign-scoped sections of the linked sources requires a separate visibility decision if added.
 - [ ] **Warning — coverage.established_fact_missing:** The temporary failure and return are central to this defense's established history. [[Dunmar Frontier - Session 04]] records Candrosa's report on March 29, 1748; [[Summer Gnoll Raids of 1748]] identifies the disruption as enabling the raids; [[Session 31 (DuFr)]] establishes an active barrier on June 6. Candidate: “In March 1748, [[Candrosa]] reported that the protection had failed. Its disruption allowed the [[Summer Gnoll Raids of 1748]]; by June 6 the barrier was operating again.” For filtered views, the smallest retrospective scope is a proposed `Date:1748-06-06` block around this paragraph, with the ordinary closing `End` marker. Decide whether to adopt that dated account, defer it with the appropriate game-update status, or retain the definition-only scope intentionally; no visibility or status change has been applied.
 

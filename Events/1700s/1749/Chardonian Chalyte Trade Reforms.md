@@ -59,7 +59,7 @@ In the end, the new order shifted power from the university-affiliated [[Hetaeri
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Chardonian Chalyte Trade Reforms", language: "unknown", pronunciation: "CHAR-din-ee-un KAL-ih-teh TRAYD ree-FORMZ", status: "proposed", notes: "Chardonian preserves the accepted CHAR-din of [[Chardon]] with an English adjectival ending. For chalyte, the Latin and occasional Greek analogue for Chardonian in [[Languages]] suggests hard ch as k, short a, y approximated by ih, pronounced final e as eh, and first-syllable stress if the penultimate vowel is short. Trade Reforms is ordinary English. The mineral name has no established language or phonology; its vowel lengths and adaptation, including a possible English mineral ending, require human confirmation."}
+- {name: "Chardonian Chalyte Trade Reforms", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -85,5 +85,4 @@ Temporal coverage: the immediate aftermath of the DR 1749 reforms, through early
 
 - [ ] **Warning — correctness.unsupported_claim:** “exile all members” of the Patelios and Veldari families is broader than the visible account in [[Session 129 (DuFr)]], which records bribery convictions, seizure of all family properties, and the scions’ flight to Voltara. Its hidden summary mentions exile for unlicensed holders, without establishing a blanket decree against every family member. Confirm a source for the blanket exile or use the bounded record: “The [[Patelios Family]] and [[Veldari Family]] were convicted of bribery and lost all their properties; their scions fled north to [[Voltara]].”
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed full reading `CHAR-din-ee-un KAL-ih-teh TRAYD ree-FORMZ`. [[Chardon]] supplies the accepted `CHAR-din`; its adjectival ending and “Trade Reforms” use ordinary English. The chalyte proposal uses the Latin/Greek side of the Chardonian analogue in [[Languages]]: hard `ch` as k, short a, y approximated as ih, pronounced final e as eh, and initial stress if the penultimate vowel is short. The mineral’s language, vowel lengths, and adaptation are not established; an English mineral-style ending is also possible. Accept or replace the full pronunciation, then copy it to frontmatter and mark the entry documented.
 %%^End%%

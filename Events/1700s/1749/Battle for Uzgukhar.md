@@ -21,7 +21,7 @@ The orcs sing this song about the Heroes of Uzgukhar:
 ![[heroes-of-uzgukhar.mp3]]
 
 %%^Metadata:names:v1%%
-- {name: "Battle for Uzgukhar", language: "unknown", pronunciation: "BAT-ul for ooz-goo-KHAR", status: "proposed", notes: "Ordinary English title with an Orcish place-name proposal informed by [[Languages]]: Free Orcish inherits the Turkic analogue; u is read oo, g is hard, kh is a rough back-of-mouth fricative, and stress is tentatively final. [[Uzgukhar]] supplies no accepted pronunciation; Turkic guidance is not exact in-world phonology."}
+- {name: "Battle for Uzgukhar", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -46,7 +46,6 @@ Temporal coverage: A retrospective account of the final battle of the War of the
 
 - [ ] **Warning — correctness.cross_note_conflict:** This event and [[Session 88 (DuFr)]]’s metadata and timeline date the battle to January 20, DR 1749, but that session’s opening battle narrative says January 20, 1748. Preserve the current event date pending human reconciliation of the session’s two date statements; the linter does not declare the source record factually wrong.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent proposal is `BAT-ul for ooz-goo-KHAR`: the title is ordinary English, and [[Uzgukhar]] is read using the Free Orcish/Orcish Turkic guidance in [[Languages]], with oo for u, hard g, a rough back-of-mouth kh, and tentative final stress. No accepted pronunciation was found in the city note or relevant language guidance. Confirm or replace this uncertain adaptation; on acceptance, mark it documented and copy the full form to frontmatter.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Campaign Outline - Arcs and Levels]]

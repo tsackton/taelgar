@@ -22,7 +22,7 @@ The actual ultimate motive here was Malach the lich, trying to disrupt the borde
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Attempted Poisoning of Cleenseau", language: "unknown", pronunciation: "uh-TEMP-tid POY-zuh-ning uv KLEN-sew", status: "proposed", notes: "The Cleenseau component uses the accepted `Klen-sew` in [[Cleenseau]]; the remaining words use ordinary English. The full event-title rendering is newly composed and remains proposed."}
+- {name: "Attempted Poisoning of Cleenseau", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -47,7 +47,6 @@ Temporal coverage: a modern retrospective of the November 1719 poisoning attempt
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `uh-TEMP-tid POY-zuh-ning uv KLEN-sew` in `Metadata:names:v1`. The Cleenseau component uses the accepted `Klen-sew` in [[Cleenseau]]; the remaining words use ordinary English. The full event-title rendering is newly composed and remains proposed. If accepted, copy the complete pronunciation to frontmatter and mark the entry documented; otherwise revise it with its source or derivation.
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Cleenseau - Session 03]] records a warning to Celyn and Viepuck’s deductions exposing the poisoned bread, followed by the pursuit and defeat of the bandits; [[Cleenseau - Session 04]] records the interrogation. The present article never states why this was only an attempt. Add after the first paragraph: “A warning to [[Celyn]] and deductions by [[Viepuck]] exposed the poisoned bread during the festival. The [[Heroes of Cleenseau]] pursued and defeated the bandits near an ankheg tunnel, taking [[Francois the Bandit|François]] and [[Jerome]] into custody. The prisoners were questioned the following day.” Preserve the uncertainty about the ultimate sponsor.
 %%^End%%

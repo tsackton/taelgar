@@ -28,7 +28,7 @@ The war escalated when the [[Silver Tempests]] killed one of [[Grumella]]'s lieu
 [[Grumella]] was finally defeated at the [[Battle of Voltara]], which also cemented the fame of the [[Silver Tempests]] in the area. The final disorganized remnants of [[Grumella's Horde]] were defeated over the course of November 1747, in a series of raids led by the [[Chardonian Legion]] from forts along the northern border.
 
 %%^Metadata:names:v1%%
-- {name: "Grumella's War", language: "unknown", pronunciation: "groo-mel-LAHZ WOR", status: "proposed", notes: "The Grumella component follows the existing proposed form in [[Grumella]] and the Turkic analogue for Orcish in [[Languages]]: hard g, u as oo, e as eh, open final a, sounded/tapped r, sustained l across ll, and tentative final stress. The possessive and War use ordinary English. The name’s source language and exact in-world phonology remain unestablished."}
+- {name: "Grumella's War", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,7 +49,6 @@ Temporal coverage: a modern retrospective of the DR 1747 campaign from the horde
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `groo-mel-LAHZ WOR` in `Metadata:names:v1`. The Grumella component follows the existing proposed form in [[Grumella]] and the Turkic analogue for Orcish in [[Languages]]: hard g, u as oo, e as eh, open final a, sounded/tapped r, sustained l across ll, and tentative final stress. The possessive and War use ordinary English. The name’s source language and exact in-world phonology remain unestablished. If accepted, copy the complete pronunciation to frontmatter and mark the entry documented; otherwise revise it with its source or derivation.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The retained comment specifically points to OneNote and a Mawar character’s backstory, so the positive attestation may remain correct. Confirm whether those sources still hold useful unshared material; preserve the attestation pending that human review.
 %%^End%%

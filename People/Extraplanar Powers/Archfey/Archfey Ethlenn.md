@@ -36,8 +36,8 @@ Some notes from emails:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Archfey Ethlenn, language: unknown, pronunciation: ARCH-fay ETH-len, notes: "Proposed cautious spelling-based reading: ordinary archfey title; short e in both syllables of Ethlenn, voiceless th, and first-syllable stress. No name-specific language or pronunciation is established.", status: proposed}
-- {name: Queen of the Evening Mist, role: alias, language: Common, status: inferred}
+- {name: Ethlenn, language: Sylvan, pronunciation: ETH-len, status: documented}
+- {name: Queen of the Evening Mist, role: alias, language: Common, status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -58,5 +58,4 @@ Temporal coverage: broadly modern description of Ethlenn’s enduring rule of Tw
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Oracle of the Riven]], [[Political Organization of Tyrwingha]], and [[Twilight's Grace]] establish central roles absent from the single sentence. Candidate: “Ethlenn, the Queen of the Evening Mist, rules [[Twilight's Grace]], a realm of perpetual twilight, music, and feasting. Tyrwinghan tradition counts her as the seventh royal elector and treats her silence as assent when the [[Oracle of the Riven|oracles]] choose a new member. The earls watch over Tyrwingha’s land on her behalf.” Keep the founding bargain’s unknown motives and the explicitly provisional background account separate; neither is settled by these public sources.
-- [ ] **Warning — metadata.names_unresolved_status:** The new `Archfey Ethlenn` entry proposes `ARCH-fay ETH-len`. This uses the ordinary English title and a cautious spelling-based reading of Ethlenn: short e, voiceless th, and initial stress. No name-specific pronunciation or source language is established; the Sylvan guidance supplies no fixed analogue. Confirm or replace the proposal and, on acceptance, mark it documented and copy the accepted primary pronunciation to frontmatter.
 %%^End%%

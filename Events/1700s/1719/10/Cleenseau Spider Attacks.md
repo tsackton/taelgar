@@ -48,7 +48,7 @@ A trail of blood was seen leaving the village, as was a set of webs, both headin
 Taking a headcount, the party is able to determine that of the 48 people living in [[Taviose]], 14 have died, 12 made it safely to [[Cleenseau]], and 19, including [[Perrin Voclain|Perrin]], [[Brot Starsearcher]], and [[Diesla Starsearcher]] made it to [[Valit]]. The remaining three are missing and presumed dragged into the forest. At least one of the three was believed to be alive, but paralyzed.
 
 %%^Metadata:names:v1%%
-- {name: "Cleenseau Spider Attacks", language: "unknown", pronunciation: "KLEN-sew SPY-der uh-TAKS", status: "proposed", notes: "The Cleenseau component uses the accepted `Klen-sew` in [[Cleenseau]]; the remaining words use ordinary English. The full event-title rendering is newly composed and remains proposed."}
+- {name: "Cleenseau Spider Attacks", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -73,7 +73,6 @@ Temporal coverage: a modern retrospective of the October 1719 attacks; the autho
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `KLEN-sew SPY-der uh-TAKS` in `Metadata:names:v1`. The Cleenseau component uses the accepted `Klen-sew` in [[Cleenseau]]; the remaining words use ordinary English. The full event-title rendering is newly composed and remains proposed. If accepted, copy the complete pronunciation to frontmatter and mark the entry documented; otherwise revise it with its source or derivation.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The positive attestation may represent memories or off-vault notes about the attacks’ background. Confirm whether useful private material remains; do not remove the existing attestation automatically.
 

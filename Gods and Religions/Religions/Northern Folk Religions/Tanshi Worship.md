@@ -4,6 +4,7 @@ lintVersion: "3.5"
 displayDefaults: {defArt: ""}
 tags: [religion/tanshi, background, status/check/lint]
 name: Tanshi Worship
+pronunciation: "tahn-SHEE "
 dm_owner: joint
 dm_notes: important
 POV: modern
@@ -62,7 +63,7 @@ There is also the question of where these spirits actually reside. The Kestavo, 
 %%
 
 %%^Metadata:names:v1%%
-- {name: Tanshi Worship, language: unknown, pronunciation: tahn-SHEE WUR-ship, notes: "Proposed full-form reading: the tanshi element uses the Hebrew side of the Deno'qai Hebrew/Arabic analogue in [[Languages#Deno'qai]], with a as ah, sh as in ship, and final i as ee; final prominence on tanshi is tentative. Worship has its ordinary English reading. The complete mixed descriptive title has no established source language or accepted pronunciation.", status: proposed}
+- {name: Tanshi Worship, language: Deno'qai, pronunciation: "tahn-SHEE ", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -83,7 +84,6 @@ Temporal coverage: broadly modern account of Deno'qai religious practice; no nar
 
 - [ ] **Warning — links.incorrect_target:** Three links in the introduction and Tanshi section display `Tanshi Worship` where the sentence refers to the deities themselves: “worship of the”, “called the”, and “most of the”. They point back to this article, whereas [[Tanshi]] defines the small gods. Replace those three occurrences of `[[Tanshi Worship]]` with `[[Tanshi|tanshi]]`; retain the current article title and all genuine references to the religion.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `tahn-SHEE WUR-ship`. The tanshi element follows the Hebrew side of the Deno'qai Hebrew/Arabic analogue in [[Languages#Deno'qai]]: a as ah, sh as in ship, and i as ee; final prominence is tentative. Worship keeps its ordinary English reading. The complete title's source language and exact pronunciation are unrecorded. Accept by adding `pronunciation: tahn-SHEE WUR-ship` to frontmatter and changing the entry to `status: documented`, or supply another full pronunciation and update both places.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The existing `dm_notes: important` may represent information in someone's head or another off-vault source. Confirm it or make the desired human attestation change; no automatic change was made.
 

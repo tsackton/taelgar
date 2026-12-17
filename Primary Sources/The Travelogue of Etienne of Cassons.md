@@ -51,7 +51,7 @@ October 3rd, 1743
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: The Travelogue of Etienne of Cassons, language: unknown, pronunciation: "the TRAV-uh-log uhv eh-TYEN uhv KASS-unz", notes: "Cautious complete-title spelling proposal: ordinary English title words, Etienne read eh-TYEN with consonantal y before en, and Cassons with hard c, short a, and first-syllable stress. No name-specific in-world language, accepted pronunciation, or applicable language analogue is established.", status: proposed}
+- {name: The Travelogue of Etienne of Cassons, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -73,5 +73,4 @@ Temporal coverage: the travelogue is presented as an August–October DR 1743 re
 
 - [ ] **Warning — temporal.source_date_unresolved:** The source is labeled DR 1743 throughout, but its existing author comment says that date is not correct and suggests approximately DR 1690 ± 10 years. Confirm whether the intended source date remains 1743 or should change. If revised, update the italic date, `Date:1743` wrapper, every journal-entry year, the reference to the previous journey in 1735 as appropriate, and the POV metadata together; no exact replacement year is yet supported. This is an unresolved authorial chronology decision, not a declaration that the narrator’s account is false.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed full-title pronunciation `the TRAV-uh-log uhv eh-TYEN uhv KASS-unz`. The English title words are ordinary; the named component uses a cautious reading of Etienne with consonantal y before en and Cassons with hard c, short a, and first-syllable stress. No source establishes the intended in-world language or pronunciation, so this is a spelling proposal rather than an adopted language rule. Accept or revise it, mark the entry documented on acceptance, and copy the accepted primary pronunciation to frontmatter. Keep the title-form language unknown until supported.
 %%^End%%

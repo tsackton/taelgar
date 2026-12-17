@@ -30,7 +30,7 @@ After many weeks of prayer and debate, [[Marathu]], an elder from one of the wes
 %%SECRET[v2:dfc08177ceb4c05f71afb1314ddc0ebc]%%
 
 %%^Metadata:names:v1%%
-- {name: "Nayan Succession Crisis", language: "unknown", pronunciation: "NYE-ann suk-SESH-un KRY-sis", status: "proposed", notes: "Nayan uses the accepted NYE-ann component in [[Marathu]] (frontmatter NYE-ann muh-RAH-too); Succession Crisis uses ordinary English. The complete event-title reading is proposed pending human acceptance."}
+- {name: "Nayan Succession Crisis", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,5 +54,4 @@ Temporal coverage: broadly modern retrospective account of the DR 1728–1729 su
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The `important` attestation may refer to remembered information or an off-vault source; it remains unchanged.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `NYE-ann suk-SESH-un KRY-sis` in `Metadata:names:v1`. The Nayan component follows the accepted `NYE-ann muh-RAH-too` in [[Marathu]]; the remaining words use ordinary English. The complete title reading remains proposed. If accepted, copy it to frontmatter and mark the entry documented, or provide the intended pronunciation.
 %%^End%%

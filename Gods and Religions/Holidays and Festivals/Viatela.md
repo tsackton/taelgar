@@ -1,15 +1,18 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [status/review, background, status/check/lint]
+tags: [status/review, background, status/check/lint, status/check/mike]
 typeOf: holiday
 calendarEvents:
   - { annual: { calendar: DR, start: YR-12-11 } }
 name: Viatela
+pronunciation: "vee-AH-teh-lah"
 dm_owner: none
 dm_notes: color
 POV: modern
 ---
+
+%% @Mike: check pronunciation %%
 
 %% status/review ->  significant holiday but not enough information to actually really run  %%
 
@@ -24,7 +27,7 @@ Notes in both my email and session notes about how this played out in game; plus
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Viatela", language: "unknown", pronunciation: "wee-AH-teh-lah", status: "proposed", notes: "Analogue-informed proposal from the Drankorian calendar context in [[Mos Numena Feast Days]] and the Classical Latin analogue in [[Languages]]: consonantal v as w, distinct ee/ah/eh/ah vowels, plain t and l, and tentative antepenultimate stress assuming a short penultimate e. The holiday's origin does not establish the name's language or vowel lengths; exact in-world pronunciation remains unknown."}
+- {name: "Viatela", language: "Drankorian", pronunciation: "vee-AH-teh-lah", status: "documented", notes: "Originally Drankorian but softened with time"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +51,6 @@ Temporal coverage: broadly modern description of the recurring homecoming festiv
 ### Open findings
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. The note explicitly mentions email and remembered material, so the positive attestation may remain correct. Preserve it unless a human confirms a change.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace `wee-AH-teh-lah`. The proposal uses the Drankorian calendar context in [[Mos Numena Feast Days]] and the Classical Latin analogue in [[Languages]]: consonantal `v` read as `w`, distinct ee/ah/eh/ah vowels, plain `t` and `l`, and tentative antepenultimate stress assuming short penultimate `e`. Neither name-language provenance nor vowel length is established; it remains proposed. If accepted, add `pronunciation: wee-AH-teh-lah` to frontmatter and set the name entry to `status: documented`.
 
 - [ ] **Warning — coverage.established_fact_missing:** The article says only ‘celebrated in December’ and omits its place in the winter cycle. Existing `fc-date`, [[Mos Numena Feast Days]], and [[Quintarum]] establish December 11 and the homecoming/leave-taking pair. Candidate: ‘Viatela is celebrated on December 11. It begins a quiet winter period when households settle in and traveling companies winter in place, ending with [[Quintarum]] on January 22, the corresponding festival of leave-taking.’ This gives the homecoming festival its defining seasonal context.
 

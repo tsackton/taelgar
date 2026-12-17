@@ -24,7 +24,7 @@ She helped the children stumble out into daylight. As Viepuck passed by where th
 With the few surviving children he returned to the Lord Mayor’s Workhouse, shocked, unable to speak. The woman in white metal muttered some prayers over the children, which washed over him like noise. He can recall little of the next few days, stumbling through the day, dreaming at night his entire life, pre-birth to that moment dreaming, all shuffling together and interwoven with image-concepts of some large creature bent in ways he didn’t understand, and a sense of being pet on the head or some other awkward attempt at comfort?  At the end of this he understood that he had made a deal with this entity and now represented its interests (largely not defined yet) in this world, which it had just been introduced to.
 
 %%^Metadata:names:v1%%
-- {name: "Viepuck's Ritual Experience", language: "unknown", pronunciation: "vyeh-PÜKS RIT-yoo-ul ik-SPEER-ee-uns", status: "proposed", notes: "The Viepuck component preserves the unaccepted French-informed proposal in [[Viepuck]]: ie as a glide plus eh, u as rounded ee, ck as k, and final-syllable stress. The possessive and remaining English title are read ordinarily. The personal-name language and pronunciation remain unconfirmed."}
+- {name: "Viepuck's Ritual Experience", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,5 +48,4 @@ Temporal coverage: A narrative of Viepuck’s ritual ordeal and immediate afterm
 
 - [ ] **Warning — privacy.unprotected_player_notes:** The callout is labeled “Viepuck’s Background with his Patron (Chris’ Eyes Only)” but ordinary Markdown and a collapsed callout do not enforce that audience, and this note has no publication exclusion. Confirm the intended audience. If the complete note should be withheld from public export, the bounded proposal is `excludePublish: [all]`; that does not create a Chris-only access boundary, which requires a separately approved private destination. No visibility change has been applied.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The full-name proposal `vyeh-PÜKS RIT-yoo-ul ik-SPEER-ee-uns` carries forward the unaccepted pronunciation in [[Viepuck]], whose Sembaran French/English context supports French-influenced ie as a glide plus eh, rounded u, hard final ck, and final-syllable stress. The remaining descriptive title is ordinary English. This is a proposal, not an accepted pronunciation; confirm or revise the personal-name component and then the full form before marking it documented and copying it to frontmatter.
 %%^End%%

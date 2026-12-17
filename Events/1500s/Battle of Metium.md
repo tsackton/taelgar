@@ -17,7 +17,7 @@ POV: modern
 The Battle of Metium was a significant battle, generally understood as the key Chardonian victory during the [[Conclave War]], fought on the banks of the [[Chasa]] river near the city of [[Metium]]. It was a major, if costly, victory for [[Chardon]] and its allies, and marked the deepest point of advance of the dragon conclave and allies during the [[Conclave War]]. While several minor battles against hobgoblins were fought after the Battle of Metium, this battle broke the power of the dragon conclave and functionally marked Chardon's victory in the Conclave War.
 
 %%^Metadata:names:v1%%
-- {name: "Battle of Metium", language: "unknown", pronunciation: "BAT-ul uv MEH-tee-oom", status: "proposed", notes: "Proposed complete reading using the accepted MEH-tee-oom pronunciation in [[Metium]] and ordinary English Battle of; the complete event title is not separately documented."}
+- {name: "Battle of Metium", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -37,6 +37,5 @@ Temporal coverage: a modern retrospective account of the decisive Conclave War b
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `BAT-ul uv MEH-tee-oom`, proposed from the accepted `MEH-tee-oom` in [[Metium]] plus ordinary English “Battle of”. If accepted, copy it to frontmatter and mark the name entry `documented`.
 - [ ] **Warning — correctness.cross_note_conflict:** The event records `DR: 1555`, as does [[Conclave War]], whose shared note calls its dates not necessarily fully canonical. [[West Coast History Framework#The Conclave War Period]] instead tentatively puts this victory around DR 1556. Reconcile these dates without treating the tentative framework as overriding the event. Candidate annotation pending that decision: “The battle is currently dated to DR 1555; the broader Conclave War chronology remains provisional.”
 %%^End%%
