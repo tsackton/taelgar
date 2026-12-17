@@ -7,12 +7,14 @@ campaignInfo: []
 gender: male
 title: Emperor
 name: Vestian
+pronunciation: "WES-tee-ahn"
 knownTo: [dufr]
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Emperor Vestian
+*(WES-tee-ahn)*
 > [!taelgar-header]
 > (human, he/him)
 
@@ -21,7 +23,7 @@ POV: modern
 A Drankorian emperor, supposedly [[Helea]]'s successor.
 
 %%^Metadata:names:v1%%
-- {name: "Vestian", role: "primary", language: "Drankorian", pronunciation: "WES-tee-ahn", notes: "Drankorian origin inferred from the imperial setting. Proposed from the Classical Latin analogue in [[Languages]]: v is w, e is eh, i and a retain separate ee and ah sounds, and initial stress is tentative for this constructed form.", status: "proposed"}
+- {name: "Vestian", role: "primary", language: "Drankorian", pronunciation: "WES-tee-ahn", notes: "v is w, e is eh, i and a retain separate ee and ah sounds, and initial stress is tentative for this constructed form.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -43,7 +45,6 @@ Temporal coverage: a modern retrospective identification of a Drankorian emperor
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `WES-tee-ahn`. The Classical Latin Drankorian analogue in [[Languages]] gives initial v as w and separate ee/ah vowels; first-syllable stress is provisional for the constructed form. Accept into frontmatter or revise.
 - [ ] **Warning — coverage.established_fact_missing:** [[History of the Drankorian Empire]] identifies Vestian as the emperor associated with [[Omnis Pura]] who prevailed in the civil war; [[Jorundr's Story]] independently recalls [[Ysabel of Drankor|Ysabel]] fighting and losing to him after Helea’s assassination. “Supposedly Helea’s successor” omits his defining route to power. Copy-ready candidate: “Vestian was a Drankorian emperor associated with [[Omnis Pura]]. After [[Helea]] was assassinated, he defeated [[Ysabel of Drankor|Ysabel]] in the ensuing civil war; the imperial chronology lists his reign as DR 965–980.”
 
 ### DM evidence

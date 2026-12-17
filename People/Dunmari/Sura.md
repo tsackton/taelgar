@@ -10,6 +10,7 @@ born: 1720
 gender: female
 name: Nayan Sura
 aliases: [Nayan Sura]
+pronunciation: "NYE-ann SOO-raa"
 affiliations:
   - {org: Nayan Dynasty, type: primary}
   - {org: Eastern Dunmar, type: leader, start: 1748-07-22, title: Samraat}
@@ -27,6 +28,7 @@ dm_notes: important
 POV: 1748
 ---
 # Nayan Sura
+*(NYE-ann SOO-raa)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1720)
 
@@ -54,7 +56,7 @@ Sura is a tall, striking Dunmari woman, with high cheekbones, light brown skin, 
 %%  FIX -- deleted broken DataView query %%
 
 %%^Metadata:names:v1%%
-- {name: Nayan Sura, language: Dunmari, pronunciation: "NUH-yun SOO-raa", notes: "Proposed reading of this Dunmari dynastic and personal name using the Hindi analogue in [[Languages]]; consonantal y, a tapped r, reduced vowels in Nayan, and open vowels in Sura. Vowel lengths and stress remain unconfirmed.", status: proposed}
+- {name: Nayan Sura, language: Dunmari, pronunciation: "NYE-ann SOO-raa", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -80,7 +82,6 @@ Temporal coverage: a late-DR 1748 portrait after the Battle of Tokra, with earli
 ### Open findings
 
 - [ ] **Warning — coverage.later_material_change:** The Overview and Events stop with the December 1748 victory, leaving Sura’s resulting rulership and relationship with Karnas unresolved. [[Session 90 (DuFr)]] records the exposure of forged evidence and the opening of negotiations in February 1749; [[Session 117 (DuFr)]] records her refusal to cede central or eastern territory during the Chardonian peace talks; [[Session 129 (DuFr)]] records the treaty on DR 1749-07-25 dividing Dunmar between the siblings. These are lasting political consequences. Choose whether to update the account and POV, defer the update and retain `status/gameupdate/dufr`, or intentionally retain the DR 1748 portrait and remove that tag by human decision. Copy-ready update candidate: “In February DR 1749, negotiations between Sura and [[Nayan Karnas]] began after evidence portraying her as [[Agata]]’s pawn was exposed as a forgery. During the later peace talks with [[Chardon]], Sura refused to cede territory in [[Central Dunmar]] or [[Eastern Dunmar]]. The treaty concluded on July 25th, DR 1749 divided [[Dunmar]] between Sura and Karnas, while [[Darba]] became a free port.” Cite [[Session 90 (DuFr)]], [[Session 117 (DuFr)]], and [[Session 129 (DuFr)]] with the adopted account; do not infer further treaty boundaries from this summary.
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes “NUH-yun SOO-raa” for Nayan Sura. This is a Hindi-leaning reading using [[Languages]]’ Dunmari guidance (“Hindi or other Indo-Iranian (Persian)”): consonantal y, tapped r, reduced vowels in Nayan, u as oo, an open final a, and light initial stress in each name. The spelling does not establish vowel length or exact stress, and the Persian alternative does not supply an adopted in-world rule. Confirm or replace the proposal; if accepted, copy `pronunciation: NUH-yun SOO-raa` into frontmatter and set the entry’s status to `documented`.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

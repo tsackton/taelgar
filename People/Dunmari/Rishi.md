@@ -8,6 +8,7 @@ campaignInfo: []
 born: 1670
 gender: male
 name: Rishi
+pronunciation: "RIH-shee"
 affiliations: [Lakan Mystai]
 whereabouts: Lakan Monastery
 knownTo: [dufr]
@@ -16,6 +17,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Rishi
+*(RIH-shee)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1670, lives in Lakan Monastery)
 
@@ -36,7 +38,7 @@ Met and spoke with Rishi upon arrival at the monastery.
 %%
 
 %%^Metadata:names:v1%%
-- {name: Rishi, language: Dunmari, pronunciation: RIH-shee, notes: "Proposed from the Hindi analogue for Dunmari in Languages: short initial i, sh as in ship, long final ee, and approximate initial stress; not established in-world phonology.", status: proposed}
+- {name: Rishi, language: Dunmari, pronunciation: RIH-shee, notes: "short initial i, sh as in ship, long final ee, and approximate initial stress", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -57,7 +59,6 @@ Temporal coverage: a late-1740s portrait of Rishi as a mostly retired trainer at
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `RIH-shee` for Rishi using the Hindi branch of the Dunmari analogue in [[Languages]]: short initial i, sh as in “ship”, long final ee, and approximate initial stress. The broader Hindi or Indo-Iranian/Persian guidance does not establish exact in-world phonology. Accept it by setting frontmatter `pronunciation: RIH-shee` and the entry to `status: documented`, or supply the intended pronunciation.
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** The ordinary `%% notes` comment beginning “Kenzo's mentor from Lakan Monastery” repeats the visible mentor, fitness, martial-training, and partial-retirement account. Its final “PC Interactions” line is already represented by [[Session 33 (DuFr)]] and [[Session 34 (DuFr)]]. Remove the duplicated comment; if its rough age wording is still useful for review, retain only `%% Editorial note: the original character sketch said “in 80s”; born: 1670 places Rishi in his late seventies during the DR 1748 sessions. %%` until that intended age is settled.
 

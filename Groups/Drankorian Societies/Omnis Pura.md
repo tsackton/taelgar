@@ -6,11 +6,13 @@ typeOf: secret society
 ancestry: Drankorian
 campaignInfo: null
 name: Omnis Pura
+pronunciation: "OM-nis POO-rah"
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Omnis Pura
+*(OM-nis POO-rah)*
 > [!taelgar-header]
 > (Drankorian secret society)
 
@@ -21,7 +23,7 @@ Associated with the winning side of the [[Drankorian Civil War]], and played a p
 Re-emerged in [[Chardon]] some time after the [[Great War]].
 
 %%^Metadata:names:v1%%
-- {name: Omnis Pura, language: Drankorian, pronunciation: "OM-nis POO-rah", status: proposed, notes: "The name is inferred to be Drankorian from the society's Drankorian context. Proposed from the Classical Latin analogue in [[Languages]]: short o in Omnis, both m and n sounded, pure oo for u in Pura, and first-syllable stress in each two-syllable word. Exact in-world phonology and vowel length are unrecorded."}
+- {name: Omnis Pura, language: Drankorian, pronunciation: "OM-nis POO-rah", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -46,7 +48,6 @@ Temporal coverage: a modern reference account of the society's ideology and post
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The second paragraph names the winning side of the civil war without explaining the society's defining actions and consequences. [[Session 71 (DuFr)]] records Hralgar's account that the Omnis Pura assassinated [[Helea]]; [[Drankorian Civil War]] records its faction's victory; the visible Secret Societies section of [[Drankorian Empire]] describes it as the power behind the throne during the empire's last century. [[Minarith]] and [[Marius of Drankor]] establish its agents' arrests of non-human scholars and religious dissidents under Apollyon. Copy-ready candidate: “The assassination of [[Helea]] by the Omnis Pura triggered the [[Drankorian Civil War]]. Its faction won the war, and it became the power behind the throne during the empire's final century. Under [[Apollyon]], its enforcers persecuted non-human scholars and worshippers of the Eight Divines.” This describes the society's lasting historical role without importing local DM plans or incidental campaign encounters.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed Drankorian name reading “OM-nis POO-rah” in `Metadata:names:v1`. The society's historical context supports the Drankorian language inference, and [[Languages]] gives Classical Latin as that language's principal analogue: the proposal uses short o in Omnis, sounds both m and n, reads u as pure oo in Pura, and stresses the first syllable of each two-syllable word. The exact in-world phonology and vowel length remain unrecorded; accept or correct the proposal before adding it to frontmatter.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Complicated OneNote NPCs/Apollyon (OneNote)]]

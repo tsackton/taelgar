@@ -26,8 +26,8 @@ The name derives from the Drankorian for "spring-hill", and the lake is sometime
 The tomb of [[Xameia]] the Forsworn is located on this lake, and it is a place with some historical significance to the [[Order of Twilight]].
 
 %%^Metadata:names:v1%%
-- {name: "Pykolon Lake", language: "unknown", pronunciation: "PIE-koh-lon", status: "documented", notes: "The article derives Pykolon from Drankorian for spring-hill and records Lake Pegokolonos as a historical form; Lake is an English descriptor.", meaning: "spring-hill"}
-- {name: "Lake Pegokolonos", language: "Drankorian", pronunciation: "LAYK peh-goh-KOH-loh-nohs", status: "proposed", notes: "The article records Lake Pegokolonos as a historical form of the Drankorian-derived name. Proposal uses ordinary English Lake and the Classical Latin option of the Drankorian analogue in [[Languages]]: hard g, e as eh, o as oh, and provisional antepenultimate stress in pe-go-KO-lo-nos. Unrecorded vowel quantities or a Greek loan origin could change the stress.", role: "historical"}
+- {name: "Pykolon Lake", language: "Chardonian", pronunciation: "PIE-koh-lon", status: "documented", notes: "from Drankorian for spring-hill; Lake Pegokolonos as a historical form; Lake is an English descriptor.", meaning: "spring-hill"}
+- {name: "Lake Pegokolonos", language: "Drankorian", pronunciation: "peh-goh-KOH-loh-nohs", status: "documented", notes: "Lake Pegokolonos is a historical form of the Drankorian-derived name. ", role: "historical"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,7 +52,6 @@ Temporal coverage: broadly modern lake geography and historical associations; th
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the persistent proposed pronunciation `LAYK peh-goh-KOH-loh-nohs` in Metadata:names:v1. The target records Lake Pegokolonos as a historical form of the Drankorian-derived name. The proposal uses ordinary English Lake and the Classical Latin option of [[Languages]]: hard g, e as eh, o as oh, and provisional antepenultimate stress in pe-go-KO-lo-nos. Unrecorded vowel quantities or a Greek loan origin could change stress. The accepted primary PIE-koh-lon remains unchanged. Accept or revise the proposal, then mark the historical entry documented after acceptance; keep the accepted primary pronunciation in frontmatter.
 
 - [ ] **Warning — coverage.later_material_change:** The tomb and historical significance are named, but the lake’s poisoning by Xameia’s curse and the curse’s resolution are absent. [[Great Library Session Notes - Arc 1]] records the poisoned lake and temporary respite in June DR 1747, then Xameia’s rest after the temple was restored in July; [[Xameia]] corroborates the cause and resolution. A bounded retrospective addition is: “[[Xameia|Xameia the Forsworn’s]] curse poisoned the lake’s waters. She found peace in DR 1747 after the [[Order of Twilight Temple (Voltara)]] was restored with the aid of the [[Silver Tempests]].” Decide whether to adopt this update, defer it with the existing game-update tag, or preserve an explicitly earlier account. If date-filtering is desired, confirm the boundary before adding any Date block; no visibility change has been applied.
 %%^End%%

@@ -10,6 +10,7 @@ born: 1676
 gender: male
 name: Avaras
 image: avaras-portrait.webp
+pronunciation: "AH-vah-rahs"
 affiliations: [Order of the Awakened Soul]
 whereabouts:
   - {type: home, start: "", end: "", location: Karawa}
@@ -21,6 +22,7 @@ dm_notes: important
 POV: 1748
 ---
 # Avaras
+*(AH-vah-rahs)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1676)
 
@@ -53,7 +55,7 @@ It is a quiet life, with time for contemplation. With [[Pava]] and the occasiona
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Avaras, role: primary, language: Dunmari, pronunciation: AH-vah-rahs, status: proposed, notes: The Dunmari Hindi and Indo-Iranian analogue supports this cautious reading; exact in-world phonology is not recorded.}
+- {name: Avaras, role: primary, language: Dunmari, pronunciation: AH-vah-rahs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -74,6 +76,5 @@ Temporal coverage: a DR 1748 portrait with selected childhood and early-adult ba
 - [ ] **Error — correctness.cross_note_conflict:** The DR 1717 life-event entry says Avaras settled in the desert after the [[Awakened Soul Disaster]], but [[Awakened Soul Disaster]] and [[Order of the Awakened Soul]] date that event to DR 1718. If the move immediately followed the disaster, use `* (DR:: 1718) After the [[Awakened Soul Disaster]], Avaras took up residence in the desert with [[Pava]], to watch the comings and goings on the plains and rescue the lost and the desperate who come seeking treasure, glory, or death in the desert.` and change the house `whereabouts.start` to `1718`; otherwise retain the established move date and revise the sentence to separate it from the disaster.
 - [ ] **Warning — metadata.whereabouts_conflict:** The DR 1749 `away` entry points to the same `Pava and Avaras' House` as the ongoing home entry, while [[Session 124 (DuFr)]] places Avaras at that house in June 1749. Remove `- {type: away, start: 1749-01-01, end: "", location: "Pava and Avaras' House"}` if it is redundant, or replace its date and location with the intended journey.
 - [ ] **Warning — coverage.later_material_change:** The visible account still says Avaras lives with his apprentice Amil. [[Session 89 (DuFr)]] establishes that Amil left with the Dunmar Fellowship on DR 1749-01-30 to travel as Kenzo's apprentice, and [[Session 124 (DuFr)]] shows Avaras still at the desert house in June 1749, approving of Kenzo's new spiritual mastery. Choose whether to update the article and `POV`, defer the update with the appropriate game-update status, or preserve the DR 1748 snapshot. Copy-ready update: `By DR 1749, Amil had left the house to travel as Kenzo's apprentice, while Avaras remained at his desert home with Pava. In June, Avaras observed Kenzo's new spiritual mastery with approval.`
-- [ ] **Warning — metadata.names_unresolved_status:** Persistent name review remains open for `Avaras — AH-vah-rahs` (`status: proposed`). The stored entry derives this cautious three-syllable reading from Dunmari's Hindi or other Indo-Iranian analogue and notes that exact in-world phonology is not recorded. Accept it by adding `pronunciation: AH-vah-rahs` to frontmatter and changing the name entry to `status: documented`, or correct the proposal.
 - [ ] **Warning — privacy.malformed_secret_marker:** The roleplaying-guidance comment begins with `%%SECERT`, which is not the recognized local-only `SECRET` marker and is therefore Git-shared. Change the opening marker to `%%SECRET[v2:1e5f13af3dfef8a8b312e0f42f9ca3f8]%%` if Git-shared DM guidance was intended.
 %%^End%%

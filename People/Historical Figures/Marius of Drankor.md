@@ -37,7 +37,7 @@ On (DR:: 1749-05-24), [[Kenzo]] freed his soul in the [[Land of the Dead]] by sp
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Marius of Drankor, language: Drankorian, pronunciation: MAH-ree-us uv DRAN-kor, status: documented}
+- {name: Marius of Drankor, language: Drankorian, pronunciation: "MAH-ree-us", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -7,6 +7,7 @@ ancestry: Drankorian
 gender: female
 died: 1
 name: Drusilia
+pronunciation: "droo-SIH-lee-ah"
 affiliations:
   - {org: Occulta Ludum}
 knownTo: [dufr]
@@ -15,6 +16,7 @@ dm_notes: important
 POV: modern
 ---
 # Drusilia
+*(droo-SIH-lee-ah)*
 > [!taelgar-header]
 > (human, Drankorian, she/her)
 
@@ -23,7 +25,7 @@ POV: modern
 A Drankorian woman, presumably long dead, who at one point lived at the [[Edge of Echoes]].
 
 %%^Metadata:names:v1%%
-- {name: "Drusilia", language: "Drankorian", pronunciation: "droo-SIH-lee-ah", status: "proposed", notes: "Classical-Latin-informed proposal from the Drankorian analogue in [[Languages]]: u is oo, s remains s, and i-a are separate vowels; the proposed short penultimate i gives antepenultimate stress. No source records the vowel lengths or exact in-world stress."}
+- {name: "Drusilia", language: "Drankorian", pronunciation: "droo-SIH-lee-ah", status: "documented", notes: "u is oo, s remains s, and i-a are separate vowels; the proposed short penultimate i gives antepenultimate stress."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -45,7 +47,6 @@ Temporal coverage: a broadly modern retrospective identification of a Drankorian
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `droo-SIH-lee-ah` in `Metadata:names:v1`. Classical-Latin-informed proposal from the Drankorian analogue in [[Languages]]: u is oo, s remains s, and i-a are separate vowels; the proposed short penultimate i gives antepenultimate stress. No source records the vowel lengths or exact in-world stress. If accepted, copy it to frontmatter and mark the entry `documented`.
 - [ ] **Warning — coverage.established_fact_missing:** [[Session 86 (DuFr)]] records a dead Fides Lucaris agent’s testimony that Drusilia bound and killed her when she tried to free the captive elemental, and identifies Drusilia as the presumed caretaker for the Occulta Ludum. Candidate: `According to a [[Fides Lucaris spy|Fides Lucaris agent]] questioned after death, Drusilia bound and killed her when she tried to free the elemental at the [[Edge of Echoes]]. Drusilia was presumably the [[Occulta Ludum]]’s caretaker there.` Preserve both the testimonial attribution and the uncertainty about her office; no invented wider biography is needed.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: important`. The field may refer to remembered backstory or another off-vault source. Retain it unless the human confirms a different attestation.
 %%^End%%

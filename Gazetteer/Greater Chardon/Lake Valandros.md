@@ -27,7 +27,7 @@ Lake Valandros serves as a major trade connection between the [[Northern Provinc
 %% nothing else really invented. probably a major population center for the Chardonian Empire but not clear %%
 
 %%^Metadata:names:v1%%
-- {name: "Lake Valandros", role: "primary", language: "Drankorian", pronunciation: "lake vah-LAHN-drohs", notes: "named for the Drankorian Emperor Valandros, who made peace in the west", status: "documented"}
+- {name: "Lake Valandros", role: "primary", language: "Drankorian", pronunciation: "vah-LAHN-drohs", notes: "named for the Drankorian Emperor Valandros, who made peace in the west", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

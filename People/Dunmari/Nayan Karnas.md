@@ -9,6 +9,7 @@ gender: male
 title: Samraat
 name: Nayan Karnas
 aliases: [Karnas]
+pronunciation: "NYE-ann KAR-nus"
 affiliations:
   - {org: Nayan Dynasty, type: primary}
   - {org: Dunmar, type: leader, start: 1740}
@@ -21,6 +22,7 @@ dm_notes: important
 POV: 1748
 ---
 # Samraat Nayan Karnas
+*(NYE-ann KAR-nus)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1716)
 
@@ -32,7 +34,7 @@ The current Samraat of [[Dunmar]], of the Nayan dynasty. Brother to [[Sura]], wh
 %%SECRET[v2:2b5d84acb84ef7c670ad2657bc5755f6]%%
 
 %%^Metadata:names:v1%%
-- {name: Nayan Karnas, language: Dunmari, pronunciation: "NUH-yun KUR-nus", notes: "Proposed from the Hindi option in the Dunmari guidance in Languages: short central a vowels, consonantal y, hard k, and a tapped r; first-syllable stress is a practical reading aid. The Persian alternative may favor fuller a vowels and different stress; no exact in-world pronunciation is established.", status: proposed}
+- {name: Nayan Karnas, language: Dunmari, pronunciation: "NYE-ann KAR-nus", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,7 +56,6 @@ Temporal coverage: a DR 1748 portrait of Karnas as Samraat of Dunmar, before the
 **Underdeveloped**. The visible identification does not explain this major ruler's established accession and governing choices, or his defining conflict with Sura and the later division of the realm. The smallest useful scope is a short political biography and an explicit choice of historical or updated viewpoint. These gaps concern established information, so no separate invention-based finding is needed.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `NUH-yun KUR-nus` pronunciation in the name block. [[Languages]] gives Dunmari a Hindi or other Indo-Iranian (Persian) analogue. This proposal uses the Hindi option: short central a vowels, consonantal y, hard k, and a tapped r, with first-syllable stress as a reading aid. A Persian-based reading could use fuller a vowels and different stress; neither establishes exact in-world phonology. If accepted, set `pronunciation: NUH-yun KUR-nus` in frontmatter and change the entry to `status: documented`.
 
 - [ ] **Warning — coverage.established_fact_missing:** The public paragraph gives only an office and sibling relationship. [[Dunmar#Nayan Dynasty]] establishes Karnas's contested accession in DR 1740, while [[Session 41 (DuFr)]] identifies him as a servant of Sonkar and [[Session 26 (DuFr)]] records his defining defensive policy. A bounded addition would explain his rule: “The western temples proclaimed Karnas Samraat in DR 1740 after Marathu's death and Sura's disappearance, a succession questioned by many in eastern Dunmar. A servant of [[Sonkar]], he refused to commit imperial troops to defend [[Karawa]] during the attacks of DR 1748, limiting his defense to the [[Hara]] near [[Tokra]].” This wording uses public sources independently of the private notes.
 
