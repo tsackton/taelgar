@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "image": "lavnoch-plateau.png",
+  "registrationPoints": [
+    {
+      "name": "Northwest grid intersection",
+      "image": [
+        200,
+        200
+      ],
+      "world": [
+        5440,
+        4440
+      ]
+    },
+    {
+      "name": "Northeast grid intersection",
+      "image": [
+        4600,
+        200
+      ],
+      "world": [
+        6320,
+        4440
+      ]
+    },
+    {
+      "name": "Southeast grid intersection",
+      "image": [
+        4600,
+        2600
+      ],
+      "world": [
+        6320,
+        4920
+      ]
+    },
+    {
+      "name": "Southwest grid intersection",
+      "image": [
+        200,
+        2600
+      ],
+      "world": [
+        5440,
+        4920
+      ]
+    }
+  ]
+}

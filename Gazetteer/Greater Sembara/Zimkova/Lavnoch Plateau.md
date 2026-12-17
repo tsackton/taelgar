@@ -1,12 +1,12 @@
 ---
-lintedAt: "2026-10-20T06:59:58-04:00"
+lintedAt: "2026-12-17T11:51:25-05:00"
 lintVersion: "3.5"
-tags: [place, status/check/mike, status/check/ai]
+tags: [place, status/check/mike]
 typeOf: topographical feature
 typeOfAlias: plateau
 name: Lavnoch Plateau
-pronunciation: LAHV-nokh pla-TOH
 aliases: [Lavnoch]
+pronunciation: LAHV-nokh pla-TOH
 whereabouts: Zimkova
 dm_owner: none
 dm_notes: none
@@ -17,7 +17,7 @@ POV: modern
 > [!taelgar-header]
 > (plateau, in Zimkova)
 
-%% @Mike - complete rewrite, building on new climate model skill to get elevations and vibes correct, and removing the AI-ness of the previous version. See @Mike questions below . Also check language and pronunciation - I decided on Zimkovan, not Old Zimkovan, figuring the area sounded more Zimkovan and it could have a local name as well if desired. %%
+%% @Mike - complete rewrite, building on new climate model skill to get elevations and vibes correct, and removing the AI-ness of the previous version. See @Mike questions below. Also check language and pronunciation - I decided on Zimkovan, not Old Zimkovan, figuring the area sounded more Zimkovan and it could have a local name as well if desired. %%
 
 The Lavnoch Plateau is a vast, cold expanse of rolling highlands in western [[Zimkova]], west of the [[Braebein]] foothills and east of the high peaks of the [[Sentinel Range]]. It is a place of long, cold winters and short green summers, home to scattered pastoral clans of the [[Zimka]], where the ancient traditions still survive. 
 
@@ -33,7 +33,7 @@ numberedMarkers:
     at:
       x: 5997.88
       y: 4788.87
-    text: Low plateau
+    text: Lower Plateau
   - number: 2
     at:
       x: 5969.56
@@ -180,22 +180,21 @@ Approx regional treeline around 8,500 - 9,500 feet.
 (3), (4) Generally above treeline, 9,000–10,000 feet, woods only in sheltered pockets
 (5)  "Hidden Valley" probably ~5000 feet, forested but left TBD - not really part of Lavnoch culturally
 
-Earth analogs:
-- Yellowstone for seasonal temperatures and snow.
-- The Engadine for alpine settlement and pasture.
-- The Khangai Mountains for the visual character of the open grasslands and scattered larch forests.
-- 
 %%
 
-**The Lower Plateau:** The southern and southeastern parts of the plateau are distinctly lower elevation than the main uplands, lying below the steep cliffs and escarpments that form the highland ridge. Generally around 4,000 to 6,000 feet above sea level, the lower plateau is a land of rolling grasslands interspersed with pine, spruce, and larch, watered by the rivers that cascade off the highlands and feed [[Lake Derwent]] and the [[Semb]]. Most of the people of the Lavnoch Plateau live here. 
+**The Lower Plateau:** The southern and southeastern parts of the plateau are distinctly lower elevation than the main uplands, lying below the steep cliffs and escarpments that form the highland ridge. Generally around 5,500 to 7,000 feet above sea level, the lower plateau is a land of rolling grasslands interspersed with pine, spruce, and larch, watered by the rivers that cascade off the highlands and feed [[Lake Derwent]] and the [[Semb]]. Most of the people of the Lavnoch Plateau live here.
 
-%% @Mike - decision which can be left unresolved for now: our original brainstorming had the southern escarpment of the plateau as a major historical and cultural barrier, the edge of the Drankorian expansion and the division between the much more Sembaran Ardlas and Lavnoch. this leaves the "lower plateau" a little unclear. the most straightforward option is to imagine the lower plateau is still quite elevated above the Semb river valley, and there is another descend/barrier along the southern edge of the lower plateau and the northern bank of the Semb. this probably makes the most sense, leaves the upper Semb and Lake Derwent as a distinct cultural entity, and keeps the original vibe of people moving from the lower to upper plateau for summer grazing. but other options are possible. the map does not reflect this right now but could be edited. %%
+%% @Mike - decision which can be left unresolved for now: our original brainstorming had the southern escarpment of the plateau as a major historical and cultural barrier, the edge of the Drankorian expansion and the division between the much more Sembaran Ardlas and Lavnoch. this leaves the "lower plateau" a little unclear. the most straightforward option is to imagine the lower plateau is still quite elevated above the Semb river valley, and there is another descent along the southern edge of the lower plateau and the northern bank of the Semb. this probably makes the most sense, leaves the upper Semb and Lake Derwent as a distinct cultural entity, and keeps the original vibe of people moving from the lower to upper plateau for summer grazing. but other options are possible. the map does not reflect this right now but could be edited. %%
 
-**The High Plateau:** The broad central expanse of the Lavnoch Plateau is high uplands terrain, rising 7,000 to 8,000 feet or more above sea level. This is open, wind-swept country. Long grassy ridges green in the summer, providing extensive pasture during the short growing season. They are  mixed with rocky hills and the occasional small open woodland in sheltered valleys and protected slopes, peat bogs and shallow lakes where drainage is poor, and wet meadows along the river edges. Few people live here permanently, though many people graze their herds on the summer grass in the uplands. 
+**The High Plateau:** The broad central expanse of the Lavnoch Plateau is high uplands terrain, rising 7,500 to 8,500 feet above sea level. This is open, wind-swept country. Long grassy ridges green in the summer, providing extensive pasture during the short growing season. They are mixed with rocky hills and the occasional small open woodland in sheltered valleys and protected slopes, peat bogs and shallow lakes where drainage is poor, and wet meadows along the river edges. Few people live here permanently, though many people graze their herds on the summer grass in the uplands.
 
-**The Northern and Western Uplands:** On the northern and western edges of the plateau, the land rises to meet the [[Sentinel Range|Sentinels]]. Here, rocky slopes climb above 9,000 feet; there are few or no trees, except in protected hollows or dwarf pines in the sheltered lea of ridge lines. Snow lingers long into the summer, and in places the terrain is steep, rocky, and impassable, though a pass connects the plateau to the [[Great Chasm]] to the north. 
+**The Northern and Western Uplands:** On the northern and western edges of the plateau, the land rises to meet the [[Sentinel Range|Sentinels]]. Here, rocky slopes climb above 9,000 feet; there are few or no trees, except in protected hollows or dwarf pines in the lee of the ridges. Snow lingers long into the summer, and in places the terrain is steep, rocky, and impassable, though a pass connects the plateau to the [[Great Chasm]] to the north.
 
-**Borders**: The Lavnoch Plateau is bordered to the east by the [[Braebein]] and the supposed-haunted woods of the [[Lauswald]]; to the north by the descent to the [[Great Chasm]] and the interior [[Zimkova Highlands]]; to the west by the foothills and high peaks of the [[Sentinel Range|Sentinels]]; and to the south by the steep, rocky hills of the [[Semb]] valley. 
+Enclosed by the western uplands and the high peaks of the Sentinels lies a mysterious, deep, forested basin, often called the Hidden Valley by the people of the plateau.
+
+%% The name “Hidden Valley” is tentative. It could change, or we could keep it as the Common translation of a local name. %%
+
+**Borders**: The Lavnoch Plateau is bordered to the east by the [[Braebein]] and the supposedly haunted woods of the [[Lauswald]]; to the north by the descent to the [[Great Chasm]] and the interior [[Zimkova Highlands]]; to the west by the foothills and high peaks of the [[Sentinel Range|Sentinels]]; and to the south by the steep, rocky hills of the [[Semb]] valley.
 
 ## Climate
 
@@ -203,9 +202,13 @@ The climate of the Lavnoch Plateau is strongly shaped by the elevation gradient 
 
 ## People and Settlements
 
-The Lavnoch Plateau is sparsely populated, even in the lowlands, and largely settled by Zimka people who keep to the old ways. [[Kestavo]] worship is dominant here, and many people still speak [[Languages#Old Zimkovan|Old Zimkovan]], especially in more isolated settlements. The few clans that live on the high plateau tend to be concentrated in small, fortified stone villages near dependable water and winter shelter. Lowland clans -- who share a language and religion with the highlanders -- seasonally graze herds in the high summer pastures, supplemented with small-scale cultivation in sheltered valleys. The plateau is known primarily for long-haired upland cattle, but sheep and goats are also raised. Despite the productive summer grasslands, population density is kept low by the limited capacity of each community to grow and store hay for winter fodder. 
+The Lavnoch Plateau is sparsely populated, even in the lowlands, and largely settled by Zimka people who keep to the old ways. The worship of the [[Kestavo|kestavo]] remains widespread throughout Lavnoch. Most people speak [[Languages#Zimkovan|Zimkovan]] in everyday life, though many still speak and understand [[Languages#Old Zimkovan|Old Zimkovan]]. In some of the more isolated villages, Old Zimkovan is still the language most often heard.
 
-%% the kinda of basic vibe here for herding is Iceland %%
+The few clans that live on the high plateau tend to be concentrated in small, fortified stone villages near dependable water and winter shelter.
+
+Lowland clans -- who share a language and religion with the highlanders -- cultivate small fields in sheltered valleys and drive their herds into the highlands each summer. Lavnoch is particularly known for its shaggy, long-haired cattle, though sheep and goats are also common. There is summer grazing enough for far larger herds than the clans keep. The difficulty is growing and storing enough hay to feed them through the winter.
+
+%% the basic vibe here for herding is Iceland %%
 
 %%^Campaign:none%%
 
@@ -218,10 +221,10 @@ The Lavnoch Plateau is sparsely populated, even in the lowlands, and largely set
     - The Khangai Mountains for the visual character of the open grasslands and scattered larch forests.
 - Some earlier brainstorming and development imagined Lavnoch as a centralized kingdom, part of the Highland Kingdoms. This was never introduced in play and has been explicitly abandoned. Old references to this idea may linger in other notes, and should be considered errors. 
 - The original political brainstorming had an idea of (probably) elected village Speakers. This may be worth keeping, and is culturally connected to the Deno'qai chiefs and godspeakers, which is plausible. 
-- The relationship with Sembara during the reigns of Charlotte I and Derik III unresolved; existing notes that claim a definite history here should likely be considered wrong. 
+- The relationship with Sembara during the reigns of Charlotte I and Derik III is unresolved. Existing notes that claim a definite history here should likely be considered wrong.
 - The relationship with Ardlas requires consideration. Older ideas with a kind of feuding-brothers vibe should be considered non-canonical brainstorming; nothing is adopted. 
 - The importance of connection to dwarves and stoneborn needs consideration, though plausibly the earlier development about "Lake Derwent City" and dwarven trade could represent connections with the people of the upper Semb, not necessarily Lavnoch. The upper Semb culture and the plateau culture are plausibly extremely different. 
-- The three principal rivers need names. Old LLM suggests were kinda meh, except Dornach which might be worth using. But none of the rivers even have notes yet. 
+- The three principal rivers need names. Old LLM suggestions were kinda meh, except Dornach which might be worth using. But none of the rivers even have notes yet.
 
 ### Sources
 
@@ -240,5 +243,5 @@ The Lavnoch Plateau is sparsely populated, even in the lowlands, and largely set
 %%^End%%
 
 %%^povNotes:v1%%
-Temporal coverage: broadly modern plateau geography and pastoral settlement; elevations, vegetation, and historical political relationships remain subjects of unresolved editorial discussion.
+Temporal coverage: broadly modern plateau geography, climate, and pastoral settlement.
 %%^End%%
