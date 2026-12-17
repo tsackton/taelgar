@@ -9,6 +9,7 @@ campaignInfo:
 born: 1717
 gender: female
 name: Theba
+pronunciation: "teh-BAH"
 affiliations:
   - {org: "Bek'eni", type: primary}
 whereabouts:
@@ -22,6 +23,7 @@ dm_notes: important
 POV: 1748
 ---
 # Theba
+*(teh-BAH)*
 > [!taelgar-header]
 > (human, Deno'qai, she/her, b. 1717)
 
@@ -30,7 +32,7 @@ POV: 1748
 The formerly disgraced Godcaller of the [[Bek'eni]], out of favor due to [[Mezzar]]'s influence. Aided the party in their travels and fights in the [[Elderwood]], and agreed to take charge of rebuilding the relations among the Deno'qai after [[Mezzar]]'s meddling. This seems to be going well, in Oct 1748 at least.
 
 %%^Metadata:names:v1%%
-- {name: Theba, language: "Deno'qai", pronunciation: teh-BAH, status: proposed, notes: "Inferred Deno'qai name context; Hebrew-informed proposal using the analogue in [[Languages]]: th as t, e as eh, b as b, final a as ah with final stress. The Arabic analogue could instead retain th as in thin (theh-BAH); no accepted name-specific pronunciation is recorded."}
+- {name: Theba, language: "Deno'qai", pronunciation: teh-BAH, status: "documented", notes: "th as t, e as eh, b as b, final a as ah with final stress"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,7 +53,6 @@ Temporal coverage: a post-Mezzar portrait in autumn DR 1748, with her rebuilding
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes `teh-BAH`. [[Languages]] gives Deno'qai Hebrew or Arabic analogues; the preferred Hebrew-informed reading uses t for the written th, eh for e, b for b, and final stressed ah. An Arabic-informed reading could retain th as in thin (`theh-BAH`). These are analogue-based proposals, not documented in-world phonology. Accept or correct the pronunciation; if accepted, set `pronunciation: teh-BAH` in frontmatter and change the matching name entry to `status: documented`.
 - [ ] **Warning — metadata.whereabouts_conflict:** The `Te'kula village` whereabouts entry spans September 10–30, 1748, but [[Session 52 (DuFr)]] records Theba leaving on September 12, fighting at Grimbaskal's lair on September 15, and returning with the group on September 20. Split that one entry so dated headers do not place her in the village throughout the expedition. Candidate replacement, preserving the other whereabouts entries:
 
   ```yaml

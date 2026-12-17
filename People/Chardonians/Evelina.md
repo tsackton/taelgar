@@ -10,6 +10,7 @@ born: 1691
 gender: female
 died: 1748-12-08
 name: Evelina
+pronunciation: "eh-veh-LEE-nah"
 affiliations:
   - {org: The Cleansed, end: "9999"}
 whereabouts:
@@ -21,6 +22,7 @@ dm_notes: important
 POV: 1748
 ---
 # Evelina
+*(eh-veh-LEE-nah)*
 > [!taelgar-header]
 > (human, Chardonian, she/her, b. 1691, d. 1748, lives in Chardon)
 
@@ -29,7 +31,7 @@ POV: 1748
 A sorcerer and a member of [[The Cleansed]].
 
 %%^Metadata:names:v1%%
-- {name: Evelina, language: Chardonian, pronunciation: eh-veh-LEE-nah, notes: "Proposed from the Italian and Latin analogue for Chardonian: the vowels are articulated and stress falls on the penultimate syllable; exact in-world phonology is not established.", status: proposed}
+- {name: Evelina, language: Chardonian, pronunciation: eh-veh-LEE-nah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,7 +57,6 @@ Temporal coverage: a DR 1748 snapshot of Evelina's final mission and death; her 
 ### Open findings
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Session 77 (DuFr)]] and [[Session 79 (DuFr)]] establish Evelina's defining role in the Xurkhaz infiltration and her death during Kadmos's attack, while the visible article supplies neither part of that account. Copy-ready candidate: "Evelina took part in a Chardonian expedition that infiltrated [[Xurkhaz]] under the guise of scholars seeking trade and knowledge exchange, spying on the orcs and the [[Cloak of Rainbows]]. She later joined [[Kadmos]]'s attack on the palace and was killed in battle on December 8th, 1748."
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry remains `status: proposed` because no accepted pronunciation is recorded. Review the Italian- and Latin-analogue proposal `eh-veh-LEE-nah`; if accepted, mark the entry `documented` and copy the pronunciation to frontmatter, or revise it and record the chosen basis.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 69-73 (Grash Arc)/Session 71 - DM Notes]]

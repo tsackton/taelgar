@@ -6,12 +6,14 @@ tags: [place, status/gameupdate/dufr, status/check/lint]
 typeOf: building
 typeOfAlias: tower
 name: "Fausto's Tower"
+pronunciation: "FOW-stoh"
 whereabouts: Chardon
 dm_owner: tim
 dm_notes: important
 POV: "1748"
 ---
 # Fausto's Tower
+*(FOW-stoh)*
 > [!taelgar-header]
 > (tower, in Chardon)
 
@@ -20,7 +22,7 @@ Fausto's Tower is the residence and workshop of [[Fausto]], a wealthy Chardonian
 %% Extensive DM notes elsewhere %%
 
 %%^Metadata:names:v1%%
-- {name: "Fausto's Tower", role: primary, language: Chardonian, pronunciation: FOW-stohz TOW-er, notes: Derived from Fausto's accepted FOW-stoh pronunciation plus the ordinary English possessive and title., status: proposed}
+- {name: "Fausto's Tower", role: name component, language: Chardonian, pronunciation: FOW-stoh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,5 +50,4 @@ Temporal coverage: a pre-defeat snapshot through early DR 1749, before Fausto's 
 
 - [ ] **Warning — coverage.later_material_change:** [[Session 125 (DuFr)]] establishes that by DR 1749-06-27 the tower had been entered, explored, and placed under close guard after Fausto's defeat. Choose one bounded outcome: update the article and `POV` with that state; defer it and retain `status/gameupdate/dufr`; or intentionally preserve the DR 1748 historical snapshot and have a human clear the game-update tag. Copy-ready update candidate: “By DR 1749-06-27, after Fausto's defeat, the tower had been entered and explored and was under close guard.”
 
-- [ ] **Warning — metadata.names_unresolved_status:** Persistent name review remains open for `Fausto's Tower — FOW-stohz TOW-er` (`status: proposed`). Review the recorded Chardonian derivation and complete pronunciation; then accept it in frontmatter where appropriate or correct the persistent entry.
 %%^End%%

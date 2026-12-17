@@ -7,6 +7,7 @@ ancestry: Chardonian
 born: 1689
 gender: male
 name: Servius
+pronunciation: "SEHR-vee-oos"
 affiliations: [Society of the Open Scroll]
 whereabouts:
   - {type: home, start: 1689-01-02, location: Chardon}
@@ -17,6 +18,7 @@ dm_notes: important
 POV: 1748
 ---
 # Servius
+*(SEHR-vee-oos)*
 > [!taelgar-header]
 > (human, Chardonian, he/him, b. 1689)
 
@@ -34,7 +36,7 @@ Learned of him from a Dunmari in session 32.
 %%
 
 %%^Metadata:names:v1%%
-- {name: Servius, language: Chardonian, pronunciation: SEHR-vee-oos, notes: "Proposed from Chardon's more Latinate Chardonian analogue: first-syllable stress, consonantal v, and separately pronounced final ius; exact in-world phonology is not established.", status: proposed}
+- {name: Servius, language: Chardonian, pronunciation: SEHR-vee-oos, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,7 +56,6 @@ Temporal coverage: a DR 1748 portrait of Servius during his Fausto-funded expedi
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes `SEHR-vee-oos` from Chardon's more Latinate Chardonian analogue, with first-syllable stress, consonantal *v*, and separately pronounced final *ius*; a classical-Latin-influenced `SEHR-wee-oos` remains plausible. Review the proposal; if accepted, add `pronunciation: SEHR-vee-oos` to frontmatter and change the entry to `status: documented`, or revise it and preserve the chosen derivation.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden `One Note` comment mixes a useful session pointer with age and location reminders already represented by `born` and `whereabouts`; `Current location: left Darba` is also less precise than the recorded Illoria whereabouts. Candidate: replace the entire comment with `%% Source: The Dunmar Fellowship first learned of Servius in [[Session 32 (DuFr)]]. %%`.
 
 ### DM evidence

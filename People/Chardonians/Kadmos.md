@@ -11,6 +11,7 @@ born: 1711
 gender: male
 died: 1748-12-08
 name: Kadmos
+pronunciation: "KAD-mohs"
 affiliations:
   - Society of the Open Scroll
   - {org: The Cleansed, title: Cultist}
@@ -25,6 +26,7 @@ dm_notes: important
 POV: 1748
 ---
 # Kadmos
+*(KAD-mohs)*
 > [!taelgar-header]
 > (human, Chardonian, he/him, b. 1711, d. 1748, lives in Chardon)
 
@@ -44,7 +46,7 @@ A character of dubious morality, clearly willing and able to use enchantment mag
 %%SECRET[v2:127b5aa7c1542b5b132493a3563d442c]%%
 
 %%^Metadata:names:v1%%
-- {name: Kadmos, role: primary, language: Chardonian, pronunciation: KAD-mohs, notes: "Chardonian is established by his ancestry and origin in Chardon; pronunciation is proposed from the documented Chardonian Italian/Latin analogue with occasional Classical Greek forms, using the first-syllable stress and clear final -os of the Greek-form name", status: proposed}
+- {name: Kadmos, role: primary, language: Chardonian, pronunciation: KAD-mohs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -71,7 +73,6 @@ Temporal coverage: a DR 1748 portrait of Kadmos during his encounters with the D
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new `Metadata:names:v1` entry records Chardonian from Kadmos's ancestry and origin in Chardon and proposes `KAD-mohs` from the documented Chardonian Italian/Latin analogue with occasional Classical Greek forms, using first-syllable stress and a clear final `-os`. Review the proposal; if accepted, change the entry to `status: documented` and add `pronunciation: KAD-mohs` to frontmatter, or revise the pronunciation and derivation note.
 - [ ] **Warning — coverage.later_material_change:** [[Session 69 (DuFr)]], [[Session 78 (DuFr)]], [[Session 79 (DuFr)]], and [[War of the Cloak]] establish a defining later arc absent from the article. Either add the following paragraph and retain `POV: 1748`, defer the update and retain `status/gameupdate/dufr`, or intentionally preserve the earlier portrait and remove that game-update tag: `By late DR 1748, Kadmos had joined [[Grash]]'s campaign against [[Xurkhaz]] and led an assault on [[Lubash]] in [[Uzgukhar]] to seize the [[Cloak of Rainbows]]. The [[Dunmar Fellowship]] defeated the attackers on December 8; after Kadmos and [[Casian]] nearly escaped with the cloak, [[Delwath]] counterspelled their final attempt, and Kadmos was captured and executed.`
 
 ### DM evidence

@@ -9,7 +9,7 @@ title: Commander
 campaignInfo:
   - {campaign: grli, type: met, date: 1747-11-18}
 name: Lucilla Varentia
-pronunciation: loo-KIL-lah vah-REN-tee-ah,
+pronunciation: "loo-KIL-lah vah-REN-tee-ah"
 aliases: [Lucilla]
 affiliations:
   - {type: leader, title: Commander, org: Varentia's Camp}
@@ -20,7 +20,7 @@ dm_notes: none
 POV: 1747
 ---
 # Commander Lucilla Varentia
-*(loo-KIL-lah vah-REN-tee-ah,)*
+*(loo-KIL-lah vah-REN-tee-ah)*
 > [!taelgar-header]
 > (human, Chardonian, she/her, lives in Varentia's Camp)
 

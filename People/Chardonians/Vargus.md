@@ -9,6 +9,7 @@ campaignInfo:
 born: 1722
 gender: male
 name: Vargus
+pronunciation: "VAR-goos"
 affiliations: [Chardonian Legion, Society of the Open Scroll]
 whereabouts:
   - {type: home, location: Chardon}
@@ -20,6 +21,7 @@ dm_notes: important
 POV: 1748
 ---
 # Vargus
+*(VAR-goos)*
 > [!taelgar-header]
 > (human, Chardonian, he/him, b. 1722, lives in Chardon)
 
@@ -32,7 +34,7 @@ POV: 1748
 Twin to Valius, Vargus was a formidable warrior in the Chardonian legion, turned mercenary and adventurer. He is now under the curse of the Cleansed and largely unaware of himself.
 
 %%^Metadata:names:v1%%
-- {name: Vargus, language: Chardonian, pronunciation: VAR-goos, notes: "Proposed from the Chardonian Latin analogue, with a hard g, broad initial a, and final u read as oo; exact in-world phonology is not established.", status: proposed}
+- {name: Vargus, language: Chardonian, pronunciation: VAR-goos, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -59,7 +61,6 @@ Temporal coverage: a DR 1748 snapshot after Vargus's capture in the Mirror of So
 ### Open findings
 
 - [ ] **Warning — coverage.later_material_change:** [[Session 79 (DuFr)]] establishes that Fausto used the [[Crown of Purity]] on Vargus after he tried to leave Fausto's service, while [[Session 124 (DuFr)]] establishes that Vargus was freed from the Cleansed and the mirror in DR 1749 and left with Valius in Tokra. The visible article still says he is under the curse and unaware of himself. Human choice: update the article and move its POV to 1749; defer the update and add the appropriate `status/gameupdate/dufr` tag; or intentionally preserve the DR 1748 snapshot. Copy-ready update: `Vargus is the identical twin of [[Valius]] and a former warrior of the [[Chardonian Legion]]. After leaving the legion, the brothers worked as mercenaries and adventurers and later joined the [[Society of the Open Scroll]]. [[Fausto]] used the [[Crown of Purity]] to place Vargus under the control of [[The Cleansed]] after he tried to leave Fausto's service. The [[Dunmar Fellowship]] captured him in the [[Mirror of Soul Trapping]] in DR 1748. Freed from both the mirror and the Cleansed in DR 1749, Vargus and Valius departed together in [[Tokra]] to begin a quieter life in Dunmar.`
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry remains `status: proposed` because no accepted pronunciation is recorded. Review the Chardonian Latin-analogue proposal `VAR-goos`; if accepted, mark the entry `documented` and copy the pronunciation to frontmatter, or revise it and record the chosen basis.
 - [ ] **Warning — status.questioned:** The automatic lint changes resolved the concrete frontmatter-formatting and whereabouts defects associated with `status/cleanup/metadata`, but the linter cannot remove a non-check status. Remove `status/cleanup/metadata` if no additional human metadata cleanup is intended, or retain it and record the remaining scope.
 
 ### DM evidence

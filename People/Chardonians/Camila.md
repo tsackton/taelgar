@@ -24,7 +24,7 @@ POV: 1749
 %%SECRET[v2:d2ad1359341474c0fffa52852ec6d297]%%
 
 %%^Metadata:names:v1%%
-- {name: Camila, language: Chardonian, pronunciation: kah-MEE-lah, notes: documented}
+- {name: Camila, language: Chardonian, pronunciation: kah-MEE-la, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

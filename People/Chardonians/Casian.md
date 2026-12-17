@@ -9,6 +9,7 @@ born: 1722
 died: 1748
 gender: male
 name: Casian
+pronunciation: "KAH-see-in"
 affiliations: [Society of the Open Scroll]
 whereabouts:
   - {type: home, start: 1722, location: Chardon}
@@ -19,6 +20,7 @@ dm_notes: important
 POV: 1748
 ---
 # Casian
+*(KAH-see-in)*
 > [!taelgar-header]
 > (human, Chardonian, he/him, b. 1722, d. 1748)
 
@@ -37,7 +39,7 @@ Favors fireballs in combat.
 %%SECRET[v2:182b5ae4b8abacb14c21831151b2f89c]%%
 
 %%^Metadata:names:v1%%
-- {name: Casian, role: primary, language: Chardonian, pronunciation: KAH-see-ahn, notes: "Chardonian is inferred from his ancestry and life in Chardon; pronunciation is proposed from Chardon's more Latinate form of the documented Chardonian Italian/Latin analogue, using a hard initial c before a, three syllables, and first-syllable stress; an Italian-like alternative could voice the s and shift stress to kah-ZEE-ahn", status: proposed}
+- {name: Casian, role: primary, language: Chardonian, pronunciation: KAH-see-in, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -64,7 +66,6 @@ Temporal coverage: a DR 1748 portrait of Casian during his travels in Dunmar; ea
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new `Metadata:names:v1` entry infers Chardonian from Casian's ancestry and life in Chardon and proposes `KAH-see-ahn` from Chardon's more Latinate form of the documented Chardonian Italian/Latin analogue: hard initial *c* before *a*, three syllables, and first-syllable stress. An Italian-like alternative could voice the *s* and shift stress to `kah-ZEE-ahn`. Review the proposal; if accepted, change the entry to `status: documented` and add `pronunciation: KAH-see-ahn` to frontmatter, or revise the pronunciation and derivation note.
 - [ ] **Warning — coverage.later_material_change:** [[Session 78 (DuFr)]] and [[Session 79 (DuFr)]] establish a defining later arc absent from the article. Either add the following paragraph and retain `POV: 1748`, defer the update and retain `status/gameupdate/dufr`, or intentionally preserve the earlier portrait and remove that game-update tag: `In December DR 1748, Casian joined [[Kadmos]] in an assault on [[Lubash]] at [[Uzgukhar]] to seize the [[Cloak of Rainbows]]. Casian and Kadmos nearly escaped with the cloak, but [[Delwath]] counterspelled Casian's final dimension door; Casian was captured in the [[Mirror of Soul Trapping]] and slain the following day after refusing to cooperate.`
 - [ ] **Suggestion — editorial.prose_clarity:** The sentence `Not well regarded by the party's contacts in Chardon, considered a snob and something of an asshole` has unclear attribution and campaign-relative phrasing. [[Session 48 (DuFr)]] identifies the source of this judgment. Replace it with: `[[Vola]] considered Casian an arrogant snob who looked down on people of lower social standing.`
 

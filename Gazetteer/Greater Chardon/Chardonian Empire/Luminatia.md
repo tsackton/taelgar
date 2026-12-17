@@ -24,7 +24,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Luminatia", role: "primary", language: "Chardonian", pronunciation: "loo-mee-NAH-tee-ah", notes: "Latin/Italian analogue: pure vowels and stress on na.", status: "proposed"}
+- {name: "Luminatia", role: "primary", language: "Chardonian", pronunciation: "loo-mee-NAH-tee-ah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

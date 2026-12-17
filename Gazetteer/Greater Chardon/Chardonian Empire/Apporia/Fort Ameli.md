@@ -24,7 +24,7 @@ Fort Ameli is a [[Chardonian Empire|Chardonian]] fort that guards the entrance t
 Ships making passage through the canal are required to dock here, pay tolls, and take on a windcaller pilot.
 
 %%^Metadata:names:v1%%
-- {name: "Fort Ameli", role: "primary", language: "Chardonian", pronunciation: "fort ah-MEH-lee", notes: "Full-form pronunciation combines the ordinary title 'Fort' with the accepted frontmatter pronunciation 'ah-MEH-lee'.", status: "documented"}
+- {name: "Fort Ameli", role: "primary", language: "Chardonian", pronunciation: "ah-MEH-lee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

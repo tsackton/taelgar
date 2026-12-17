@@ -9,6 +9,7 @@ campaignInfo:
 born: 1701
 gender: male
 name: Gnaeus
+pronunciation: "GNYE-ess"
 affiliations: [University of Chardon, "Sibyl's Hall"]
 whereabouts:
   - {type: home, location: Arendum}
@@ -19,6 +20,7 @@ dm_notes: important
 POV: 1748
 ---
 # Gnaeus
+*(GNYE-ess)*
 > [!taelgar-header]
 > (human, Chardonian, he/him, b. 1701)
 
@@ -31,7 +33,7 @@ Wrote [[On the Lost People of the Forests]], describing travels in his youth amo
 %%SECRET[v2:cd80af0aa93653bae7a13d94ffbd012b]%%
 
 %%^Metadata:names:v1%%
-- {name: Gnaeus, language: Chardonian, pronunciation: GNYE-oos, notes: "Proposed from the Latin analogue for Chardonian: initial g and n are both sounded, ae as eye, and final us as oos; exact in-world phonology is not established.", status: proposed}
+- {name: Gnaeus, language: Chardonian, pronunciation: GNYE-ess, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -56,7 +58,6 @@ Temporal coverage: a DR 1748 portrait of Gnaeus as a disgraced tutor, with selec
 
 - [ ] **Warning — correctness.unsupported_certainty:** The visible article says Gnaeus was `expelled from the Faculty`, but [[On the Lost People of the Forests]], [[Session 49 (DuFr)]], and [[Sibyl's Hall]] establish only that he was disgraced for using enchantment magic and later worked as a tutor or lecturer. Verify whether a separate source establishes expulsion. If not, use: `A disgraced historian and scholar, condemned for using enchantment magic in his research, now making a poor living as a tutor.`
 - [ ] **Warning — metadata.whereabouts_temporal_ambiguity:** Both `whereabouts` entries are undated `type: home`. [[On the Lost People of the Forests]] establishes Arendum as Gnaeus's childhood home, while [[Session 49 (DuFr)]] and [[Sibyl's Hall]] place him tutoring in Chardon in DR 1748. Add supported bounds or choose an explicit relationship shape that distinguishes origin from later residence; do not infer a transition date solely from the book's DR 1725 creation date.
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry proposes `GNYE-oos` from Chardonian's Latin analogue: initial g and n are both sounded, `ae` is read as `eye`, and final `us` as `oos`. Exact in-world phonology is not established. If accepted, mark the entry `status: documented` and copy `pronunciation: GNYE-oos` to frontmatter; otherwise revise the proposal and record the chosen basis.
 
 ### DM evidence
 - [[_DM_/Timelines/Old Timeline (Table)]]

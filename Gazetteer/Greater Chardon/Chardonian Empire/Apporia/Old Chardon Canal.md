@@ -5,12 +5,14 @@ tags: [place]
 typeOf: waterway
 typeOfAlias: canal
 name: Old Chardon Canal
+pronunciation: "CHAR-din"
 whereabouts: Portalia
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Old Chardon Canal
+*(CHAR-din)*
 > [!taelgar-header]
 > (canal, in Portalia)
 
@@ -63,7 +65,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Old Chardon Canal", role: "primary", language: "Chardonian", pronunciation: CHAR-din, status: "documented"}
+- {name: "Old Chardon Canal", role: "name component", language: "Chardonian", pronunciation: CHAR-din, status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

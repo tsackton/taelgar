@@ -12,6 +12,7 @@ gender: male
 died: 1748-09-06
 activeYear: 1745
 name: Zevi
+pronunciation: "zeh-VEE"
 affiliations:
   - {org: "Bek'eni", type: primary}
 whereabouts: Elderwood
@@ -21,6 +22,7 @@ dm_notes: color
 POV: modern
 ---
 # Zevi
+*(zeh-VEE)*
 > [!taelgar-header]
 > (human, Deno'qai, he/him, d. 1748, lives in Elderwood)
 
@@ -33,7 +35,7 @@ Part of the patrol that originally found the [[Dunmar Fellowship]] in the [[Elde
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Zevi", language: "Deno'qai", pronunciation: "zeh-VEE", notes: "Proposed from the Hebrew-leaning Deno'qai analogue in [[Languages]]: voiced z, short eh, final i as ee, and final-syllable stress; exact in-world pronunciation and the competing Arabic adaptation are not established.", status: "proposed"}
+- {name: "Zevi", language: "Deno'qai", pronunciation: "zeh-VEE", notes: "voiced z, short eh, final i as ee, and final-syllable stress", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -56,7 +58,6 @@ Temporal coverage: a retrospective account of Zevi as a Bek’eni scout and warr
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry for Zevi proposes `zeh-VEE`. Proposed from the Hebrew-leaning Deno'qai analogue in [[Languages]]: voiced z, short eh, final i as ee, and final-syllable stress; exact in-world pronunciation and the competing Arabic adaptation are not established. Confirm or revise it; if accepted, use `pronunciation: zeh-VEE` in frontmatter and change the name entry to `status: documented`.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. The attestation may represent remembered or off-vault information; retain or change it only after human review.
 

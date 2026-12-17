@@ -8,6 +8,7 @@ born: 1520
 gender: male
 died: 1543
 name: Balati
+pronunciation: "bah-LAH-tee"
 affiliations:
   - {org: "Ko'zula", type: primary}
 whereabouts:
@@ -19,6 +20,7 @@ dm_notes: color
 POV: modern
 ---
 # Balati
+*(bah-LAH-tee)*
 > [!taelgar-header]
 > (human, Deno'qai, he/him, b. 1520, d. 1543, lives in Forest of Dreams)
 
@@ -27,7 +29,7 @@ A hero of the [[Deno'qai ]] during the [[Great War]], and the man who once bore 
 He was a young warrior, blessed by [[Nisir]], the tanshi of eagles and far sight, and by [[Yezali]], the tanshi of the hunt, in his prime. He is said to have been able to sense enemies a mile away, and hunt them with implacable skill. When [[Cha'mutte]]'s forces first probed the defenses of the Red River (the [[K'eye]], the northern of the two rivers that cross what was once the northern edge of the [[Forest of Dreams]]), Balati led the ambush that drove back the [[Hobgoblins|hobgoblin]] vanguard, and his legend grew as it was said he called upon the tanshi to guide his spear and pierced the [[Hobgoblins|hobgoblin]] wizard's heart, killing him dead, from 1000 feet. But no mere mortal could stand against the forces of the [[Abyss]] summoned by [[Cha'mutte]], and Balati fell with many others. It was only by a miracle that Balati's armor and shield were preserved undamaged, blessed by the tanshi.
 
 %%^Metadata:names:v1%%
-- {name: "Balati", language: "Deno'qai", pronunciation: "bah-lah-TEE", notes: "Proposed from the Hebrew branch of the Hebrew-or-Arabic analogue in [[Languages]]: pure ah vowels, final ee, and preferred final stress. Arabic adaptation could place stress differently; no exact in-world stress or vowel-length rule is established.", status: "proposed"}
+- {name: "Balati", language: "Deno'qai", pronunciation: "bah-LAH-tee", notes: "pure ah vowels, final ee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -47,6 +49,5 @@ Temporal coverage: A modern retrospective of Balati's Great War exploits and dea
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `bah-lah-TEE`. Proposed from the Hebrew branch of the Hebrew-or-Arabic analogue in [[Languages]]: pure ah vowels, final ee, and preferred final stress. Arabic adaptation could place stress differently; no exact in-world stress or vowel-length rule is established. If accepted, copy it to frontmatter `pronunciation` and mark the primary name entry `documented`; otherwise revise the proposal.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. Preserve the current attestation unless the human confirms that no useful information remains in memory or another off-vault source.
 %%^End%%

@@ -5,11 +5,13 @@ displayDefaults: {defArt: the, boxInfo: "<partOf:1UA> culture", wHome: ""}
 tags: [ancestry, status/check/lint]
 partOf: Northerners
 name: "Deno'qai"
+pronunciation: "deh-noh-KAI"
 dm_owner: joint
 dm_notes: important
 POV: modern
 ---
 # The Deno'qai
+*(deh-noh-KAI)*
 > [!taelgar-header]
 > (Northerners)
 
@@ -95,7 +97,7 @@ Within each cultural strand, there is plenty of space to invent new tribes.
 - [[Grimbaskal's Hoard]] includes `%%SECRET[v2:d4a03aa96e569df42d268dfbb9a63055]%%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Deno'qai", language: "Deno'qai", pronunciation: "deh-noh-KAI", notes: "[[Research from Kassi]] explicitly says the name rhymes with sky. The full reading is proposed: the Hebrew side of the Hebrew/Arabic analogue in [[Languages]] supports eh and oh vowels and q as k; final stress and the first two syllables remain inferred. [[On the Lost People of the Forests]] attributes the meaning People of the Gods to a Baz'aku account recorded by Gnaeus; that etymology remains uncertain.", status: proposed}
+- {name: "Deno'qai", language: "Deno'qai", pronunciation: "deh-noh-KAI", notes: "[[Research from Kassi]] explicitly says the name rhymes with sky. [[On the Lost People of the Forests]] attributes the meaning People of the Gods to a Baz'aku account recorded by Gnaeus; that etymology remains uncertain.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -119,7 +121,6 @@ Temporal coverage: broadly modern cultural and religious reference, with separat
 ### Open findings
 
 - [ ] **Warning — correctness.cross_note_conflict:** The Tribes paragraph places the Sentinels to the west and the Chardonian Empire to the east of the Deno'qai forests, reversing the relationship described by [[Highveil Forest]] and [[Tanshi Worship]] (western foothills/west of the Sentinels), and [[On the Lost People of the Forests]] (Chardon lies downriver to the west of the Elderwood frontier). Candidate: “In the current day, most Deno'qai tribes occupy the forests and foothills west of the [[Sentinel Range|Sentinels]], including the [[Elderwood]], [[Highveil Forest]], and the [[Northern Sentinels]], beyond the eastern edges of the [[Chardonian Empire]].” Review this geographic correction before replacing the existing sentence.
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed full pronunciation “deh-noh-KAI” in Metadata:names:v1. [[Research from Kassi]] explicitly gives a rhyme with “sky”; the proposal uses that final eye vowel, ordinary d/n consonants, and a Hebrew-informed reading of q as k and e/o as eh/oh from the Hebrew-or-Arabic analogue in [[Languages]]. The first two syllables and final stress are inferred, and an Arabic-informed uvular q would be another plausible consonant choice. Candidate if accepted: add `pronunciation: deh-noh-KAI` to frontmatter and set the entry's status to documented, retaining the uncertain, attributed etymology.
 - [ ] **Suggestion — editorial.shared_material_redundant:** Within Campaign:none, the “AI Research Note” established-fact inventory substantially repeats the visible introduction, Nomenclature, Religion and Rituals, and Tribes sections. Candidate: remove only inventory bullets whose entire substance is already stated visibly; retain the consolidated source list, source-reliability cautions, unsettled questions, and any distinct editorial or DM guidance. Keep the Vibes and Inspiration discussion and unresolved choices private; this is a bounded deduplication proposal, not approval to adopt or reorganize them.
 
 ### DM evidence

@@ -6,7 +6,7 @@ tags: [place, status/gameupdate/grli]
 typeOf: building
 typeOfAlias: fort
 name: Fort Zarnato
-pronunciation: FORT zahr-NAH-toh
+pronunciation: "zahr-NAH-toh"
 whereabouts:
   - {type: primary, location: Northern Provinces}
 dm_owner: none
@@ -14,7 +14,7 @@ dm_notes: none
 POV: 1748
 ---
 # Fort Zarnato
-*(FORT zahr-NAH-toh)*
+*(zahr-NAH-toh)*
 > [!taelgar-header]
 > (fort, in Northern Provinces)
 

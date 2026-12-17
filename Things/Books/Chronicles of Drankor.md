@@ -75,7 +75,7 @@ There is also a long discussion of the arc of Drankorian history, which Cavarrio
 <!-- TBLFM: $8=($5+4133) -->
 
 %%^Metadata:names:v1%%
-- {name: "Cavarrio's Chronicles of Drankor", language: Chardonian, pronunciation: kah-VAHR-ree-ohz KRON-ih-kulz of DRAN-kor,  status: documented}
+- {name: "Cavarrio's Chronicles of Drankor", language: Chardonian, pronunciation: kah-VAHR-ree-oh, status: documented, role: name component}
 %%^End%%
 
 %%^povNotes:v1%%
