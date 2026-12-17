@@ -30,7 +30,7 @@ Significant background in DM Notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Serpentine Dagger, language: unknown}
+- {name: Serpentine Dagger, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

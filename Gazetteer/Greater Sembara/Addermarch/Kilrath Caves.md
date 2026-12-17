@@ -5,12 +5,14 @@ tags: [place, status/cleanup/text, status/check/lint]
 typeOf: subterranean feature
 typeOfAlias: cave system
 name: Kilrath Caves
+pronunciation: kil-RATH
 whereabouts: Stonewolds
 dm_owner: none
 dm_notes: none
 POV: 1715
 ---
 # The Kilrath Caves
+*(kil-RATH)*
 > [!taelgar-header]
 > (cave system, in Stonewolds)
 
@@ -33,7 +35,7 @@ Northwest of [[Roscombe]], the Kilrath Caves wind beneath an [[Kilrath Standing 
 See more: [[Adventure 2 - Caves of the Cockatrice|Adventure 2 - Caves of the Cockatrice]]. %%
 
 %%^Metadata:names:v1%%
-- {name: "Kilrath Caves", language: "unknown", pronunciation: "kil-RATH KAYVZ", status: "proposed", notes: "Complete-form proposal retains kil-RATH from the USED Kilrath entry in [[Addermarch Village Names]] and adds the ordinary English pronunciation of Caves. That Worldbuilding naming list is provisional rather than adopted phonology; neither its suggested etymology nor a source language is adopted here."}
+- {name: Kilrath Caves, language: Addermarian, pronunciation: kil-RATH, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -53,7 +55,6 @@ Temporal coverage: a DR 1715 account anchored by the May cave exploration; the v
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed complete pronunciation `kil-RATH KAYVZ` in `Metadata:names:v1`. Complete-form proposal retains kil-RATH from the USED Kilrath entry in [[Addermarch Village Names]] and adds the ordinary English pronunciation of Caves. That Worldbuilding naming list is provisional rather than adopted phonology; neither its suggested etymology nor a source language is adopted here. If accepted, mark the entry `documented` and copy the accepted complete pronunciation to frontmatter; otherwise revise the persistent proposal. The name's language remains `unknown`.
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Addermarch - Session 03]] establishes lasting changes that the visible account leaves unclear after calling the gate defunct and describing the tainted pool and brood: the cockatrice and hatchlings were killed, the pool cleansed, and the gate crystal destroyed. Add a brief dated consequence rather than a campaign recap. Candidate: `In May DR 1715, the cockatrice and its hatchlings were killed, the naiad's pool was cleansed of red algae, and the crystal sustaining the dormant fey gate was destroyed.` Retain the distinction between the formerly dormant gate and its destruction.
 %%^End%%

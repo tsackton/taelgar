@@ -31,7 +31,7 @@ Plus a cook, assorted acrobats, actors, musicians, and others unnamed to make up
 Their regular route runs through [[Telham]], [[Embry]], [[Wisford]], [[Eskbridge]], and [[Tafolwern]]. They sometimes travel upriver along the Semb of Wistel and once reached [[Western Cymea]]. Mahaut was not a member of the Theatrical Guild, so visits to [[Tollen]] were for rest and supplies, including cloth and costumes, rather than performances in the city. A bandit attack near Wisford shortly before Celyn left the troupe was unusual for the heartland and alarmed locals.
 
 %%^Metadata:names:v1%%
-- {name: "Mahaut's Miracle Players", language: "unknown", pronunciation: "mah-OHZ MIR-uh-kuhl PLAY-erz", status: "proposed", notes: "Proposed complete-name reading: the southern Sembaran French analogue in [[Languages]] gives Mahaut silent h and final t, au as oh, and final syllable emphasis; the English possessive adds z and Miracle Players has its ordinary English reading. The name language and full pronunciation are not explicitly recorded."}
+- {name: Mahaut's Miracle Players, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,6 +50,5 @@ Temporal coverage: a late-1710s portrait of the troupe during Celyn’s service,
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `mah-OHZ MIR-uh-kuhl PLAY-erz` in `Metadata:names:v1`. Proposed complete-name reading: the southern Sembaran French analogue in [[Languages]] gives Mahaut silent h and final t, au as oh, and final syllable emphasis; the English possessive adds z and Miracle Players has its ordinary English reading. The name language and full pronunciation are not explicitly recorded. If accepted, copy the complete pronunciation to frontmatter and set the entry to `status: documented`.
 - [ ] **Suggestion — editorial.prose_clarity:** The route phrase “along the Semb of Wistel” does not identify whether the intended river is the Semb, the Wistel, or alternatives. Confirm the route; if alternatives are intended, the copy-ready replacement is “They sometimes travel upriver along the [[Semb]] or [[Wistel]] and once reached [[Western Cymea]].” Retain the remainder of the paragraph. The conjunction affects geography, so it was not silently corrected.
 %%^End%%

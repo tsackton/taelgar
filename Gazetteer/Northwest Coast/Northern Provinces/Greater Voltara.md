@@ -37,7 +37,7 @@ Greater Voltara extends in the east to the [[Snake River]], in the west to the [
 %%
 
 %%^Metadata:names:v1%%
-- {name: Greater Voltara, language: unknown, pronunciation: GRAY-ter vol-TAH-rah, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}
+- {name: Greater Voltara, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -57,6 +57,5 @@ Temporal coverage: a DR 1747 portrait of the province under Proconsul Anton Lave
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `GRAY-ter vol-TAH-rah` only as a cautious spelling-based reading because no language or name-specific pronunciation source was found. Review the proposal; if accepted, add `pronunciation: GRAY-ter vol-TAH-rah` to frontmatter and change the entry to `status: documented`, or replace it with the accepted form and derivation.
 - [ ] **Suggestion — editorial.public_material_candidate:** The second bullet under the hidden `Campaign Notes (GL)` section contains a coherent, public-safe account of the province's central DR 1747 upheaval and recovery, while the first bullet is incidental campaign logistics. Consider adopting only the public subset: `In DR 1747, orc attacks culminated in the [[Battle of Voltara]]. The defeat of [[Grumella's Horde]] was followed by reconstruction around the provincial capital and renewed civic growth.` Retain the first bullet privately if it remains useful as a source pointer.
 %%^End%%

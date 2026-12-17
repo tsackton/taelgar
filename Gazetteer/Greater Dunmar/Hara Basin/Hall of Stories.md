@@ -22,7 +22,7 @@ The main chamber of the building contains the Hall of Stories itself, the place 
 Entering the room, the sense of vastness is notable -- the high ceilings and carefully designed windows let light stream into the room, and yet keep the ceiling in shadow, giving a feeling of an endless expanse above. Throughout the room tall pillars stand, spaced about 10' apart, arching to the ceiling, and absolutely covered in names, many written so small that they are impossible to read.
 
 %%^Metadata:names:v1%%
-- {name: Hall of Stories, language: unknown}
+- {name: Hall of Stories, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

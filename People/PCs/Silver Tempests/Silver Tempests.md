@@ -36,7 +36,7 @@ The Silver Tempests traveled with three other adventurers in the past:
 - [[Alton]], a halfling rogue and proprietor of a dive bar outside [[Voltara]] known for offering recreational axe throwing to its patrons. Alton was originally hired by [[Lyra]] and traveled briefly with the Silver Tempests in their early days, but left her service and traveled alone for some time before rejoining the group in the [[Goldpeak Mines]].
 
 %%^Metadata:names:v1%%
-- {name: Silver Tempests, language: unknown}
+- {name: Silver Tempests, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

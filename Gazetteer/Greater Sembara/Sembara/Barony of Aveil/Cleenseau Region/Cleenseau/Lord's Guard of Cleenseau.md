@@ -44,7 +44,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Lord's Guard of Cleenseau", role: primary, language: Common, pronunciation: LORDZ gard of KLEN-sew, notes: "The title words follow their ordinary Common reading; the Cleenseau component uses the pronunciation documented in [[Cleenseau]].", status: inferred}
+- {name: Lord's Guard of Cleenseau, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

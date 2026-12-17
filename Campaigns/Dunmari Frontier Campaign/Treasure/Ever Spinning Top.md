@@ -22,7 +22,7 @@ Originally found in [[Agata]]’s hut by the [[Dunmar Fellowship]]. Carried by [
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Ever Spinning Top", language: "unknown"}
+- {name: Ever Spinning Top, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

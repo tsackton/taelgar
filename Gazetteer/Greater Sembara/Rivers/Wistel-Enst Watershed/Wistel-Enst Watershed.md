@@ -1,9 +1,10 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place]
 typeOf: watershed
 name: Wistel–Enst Watershed
+pronunciation: WISS-tuhl ENST
 whereabouts:
   - {type: home, location: Greater Sembara, linkText: in}
 dm_owner: none
@@ -11,6 +12,7 @@ dm_notes: none
 POV: modern
 ---
 # The Wistel–Enst Watershed
+*(WISS-tuhl ENST)*
 > [!taelgar-header]
 > (watershed, in Greater Sembara)
 
@@ -170,26 +172,9 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Wistel–Enst Watershed",language: "unknown",pronunciation: "WISS-tel ENST WAW-ter-shed",status: "proposed",notes: "Proposed using the English side of the Sembaran analogues in [[Languages]]: Wistel has initial w, short i, and unstressed el; Enst retains its one-syllable nst cluster; watershed has its ordinary English reading. The name language and accepted river pronunciations remain unconfirmed."}
+- {name: Wistel–Enst Watershed, language: Sembaran, pronunciation: WISS-tuhl ENST, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern watershed geography, navigation, and crossings; bridge-construction dates are not established.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter order and collection formatting while preserving parsed values.
-- Converted legacy Campaign:None to canonical Campaign:none without moving its contents.
-- Added a persistent name entry, preserving recorded pronunciation and meaning and leaving unsupported language unknown.
-- Recorded POV: modern and concise persistent temporal interpretation.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `WISS-tel ENST WAW-ter-shed`. Proposed using the English side of the Sembaran analogues in [[Languages]]: Wistel has initial w, short i, and unstressed el; Enst retains its one-syllable nst cluster; watershed has its ordinary English reading. The name language and accepted river pronunciations remain unconfirmed. Confirm or replace this full-name proposal; if accepted, copy it to frontmatter and mark the existing entry `documented`.
 %%^End%%

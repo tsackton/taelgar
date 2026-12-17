@@ -45,7 +45,7 @@ As the story reaches Jeevali's death, the tree-shrine is set alight, marking the
 The next morning, people gather their contributions to the new shrine, and by some trick of the light or by the magic of the gods all these individual offerings begin to fuse together. But the procession that marks the festival is a solemn affair, with none of the usual costumes and flair and joyous dancing, and [[Session 6 (DuFr)|ends in tragedy]].
 
 %%^Metadata:names:v1%%
-- {name: Festival of Rebirth, language: unknown}
+- {name: Festival of Rebirth, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ Protected by a spirit creature, [[Lengau]].
 
 %%^Metadata:names:v1%%
 - {name: Azta Lekua, language: unknown, pronunciation: "AHS-tah leh-KOO-ah", status: proposed, notes: "Basque-informed proposal from the Lizardfolk naming context and the Lizardling analogue in [[Languages]]: z as an unvoiced s, a as ah, e as eh, u as oo, and separate u/a vowels. Initial stress in Azta and penultimate stress in Lekua are tentative; the source language and exact in-world phonology are unrecorded."}
-- {name: Footprint of the Gods, role: alias, language: unknown}
+- {name: Footprint of the Gods, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

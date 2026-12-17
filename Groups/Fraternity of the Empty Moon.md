@@ -32,7 +32,7 @@ As of DR 1748, the cult is thought to be destroyed.
 - (DR:: 1748-07-03) : The [[Destruction of the Werewolf Cult]] by [[Dunmar Fellowship]]
 
 %%^Metadata:names:v1%%
-- {name: Fraternity of the Empty Moon, language: unknown}
+- {name: Fraternity of the Empty Moon, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

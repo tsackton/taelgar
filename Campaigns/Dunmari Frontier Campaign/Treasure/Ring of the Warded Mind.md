@@ -34,7 +34,7 @@ For many months, the supposed soul of [[Typhina]] rested patiently in the ring, 
 %%SECRET[v2:c69a29d3e7610018ba6bb69cedaefbe3]%%
 
 %%^Metadata:names:v1%%
-- {name: Ring of the Warded mind, language: unknown}
+- {name: Ring of the Warded mind, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

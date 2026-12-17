@@ -33,7 +33,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Honeyhills", language: "unknown"}
+- {name: Honeyhills, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

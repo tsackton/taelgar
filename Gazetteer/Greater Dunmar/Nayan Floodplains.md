@@ -5,12 +5,14 @@ tags: [place, status/check/lint]
 typeOf: region
 typeOfAlias: null
 name: Nayan Floodplains
+pronunciation: NYE-ann
 whereabouts: Greater Dunmar
 dm_owner: tim
 dm_notes: color
 POV: modern
 ---
 # The Nayan Floodplains
+*(NYE-ann)*
 > [!taelgar-header]
 > (region, in Greater Dunmar)
 
@@ -19,7 +21,7 @@ The broad, flat terrain stretching from the [[Yuvanti Mountains]] west to the [[
 The city of [[Nayahar]] is the largest settlement in this region.
 
 %%^Metadata:names:v1%%
-- {name: "Nayan Floodplains", language: "unknown", pronunciation: "NYE-ann FLUD-playnz", notes: "Proposed complete form using the accepted Nayan component in [[Marathu]] (NYE-ann muh-RAH-too), followed by ordinary English floodplains; the full geographic name is not explicitly pronounced or assigned a language.", status: "proposed"}
+- {name: Nayan Floodplains, language: Dunmari, pronunciation: NYE-ann, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -40,7 +42,6 @@ Temporal coverage: broadly modern physical geography and monsoon flooding; the n
 ### Open findings
 
 - [ ] **Warning — correctness.cross_note_conflict:** The unqualified description “A humid, tropical region” differs from [[Dunmar#Geography]], which describes subtropical and tropical savannah and a subtropical humid monsoon climate, and [[Western Dunmar]], which emphasizes strongly seasonal rainfall and a dry winter. Reconcile the broad climate label while retaining the monsoon flooding. Candidate replacement: “A warm region of subtropical and tropical savannas, with a climate dominated by annual monsoons that cause the rivers to flood.” This is a proposed lore clarification; the original wording has been preserved.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `NYE-ann FLUD-playnz`. The accepted pronunciation `NYE-ann muh-RAH-too` in [[Marathu]] establishes the shared Nayan component more directly than an analogue-derived reading; “floodplains” uses ordinary English. The complete geographic form remains proposed, with its full name language unestablished. If accepted, set frontmatter `pronunciation: NYE-ann FLUD-playnz` and mark the name entry documented.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

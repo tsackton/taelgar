@@ -20,7 +20,7 @@ An elaborate shield from the [[Great War]] era, Dunmari design, found in [[Agata
 %%SECRET[v2:f45275c315116ba22755a85dcb17a397]%%
 
 %%^Metadata:names:v1%%
-- {name: "Dunmari Heirloom Shield", language: "unknown", pronunciation: "DUN-mar-ee HAIR-loom sheeld", notes: "The Dunmar base is recorded as DUN-mar in [[Dunmar]]. The proposed demonym adds ee without changing that stress; Heirloom Shield uses ordinary English pronunciation. The complete descriptive name has no established source language.", status: "proposed"}
+- {name: Dunmari Heirloom Shield, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -41,6 +41,5 @@ Temporal coverage: a modern retrospective of the shield's Great War origin, late
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `DUN-mar-ee HAIR-loom sheeld` in `Metadata:names:v1`. The Dunmar base is recorded as DUN-mar in [[Dunmar]]. The proposed demonym adds ee without changing that stress; Heirloom Shield uses ordinary English pronunciation. The complete descriptive name has no established source language. If accepted, set frontmatter `pronunciation: DUN-mar-ee HAIR-loom sheeld` and mark the entry `documented`; otherwise supply the preferred complete reading.
 - [ ] **Warning — correctness.cross_note_conflict:** The article says the shield was destroyed for Vindristjarna's phasing-stone harness. [[Session 74 (DuFr)]] dates conversion of Delwath's shield to DR 1748-11-25, but [[Session 81 (DuFr)]] later describes him showing Umli an adamantine shield on DR 1748-12-17. The later passage does not identify that shield by name. Confirm whether it is another shield or a continuity error before changing the reference account; preserve both session records. If the existing destruction account is retained, a bounded clarification is: `The shield was converted into the [[adamantine]] harness for [[Vindristjarna]]'s phasing stone on [[Session 74 (DuFr)|November 25th, DR 1748]].` Apply that clarification only after resolving the later shield's identity.
 %%^End%%

@@ -36,7 +36,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Lord's Council of Cleenseau", language: "unknown", pronunciation: "LORDZ KOWN-sil uv Klen-sew", status: "proposed", notes: "Complete-form proposal uses the accepted Klen-sew in [[Cleenseau]], with the ordinary English possessive Lords, Council, and of. The complete assembled form and its source language are not independently attested."}
+- {name: Lord's Council of Cleenseau, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -56,7 +56,6 @@ Temporal coverage: an early DR 1720 council portrait centered on Rosalind Essfor
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed complete pronunciation `LORDZ KOWN-sil uv Klen-sew` in `Metadata:names:v1`. Complete-form proposal uses the accepted Klen-sew in [[Cleenseau]], with the ordinary English possessive Lords, Council, and of. The complete assembled form and its source language are not independently attested. If accepted, mark the entry `documented` and copy the accepted complete pronunciation to frontmatter; otherwise revise the persistent proposal. The name's language remains `unknown`.
 
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing block before “Members” opens with `%%^Campaign:None%%`; the current validator and [[Campaign Registry]] specify lowercase `Campaign:none`. Proposed replacement opener: `%%^Campaign:none%%`, retaining the existing payload and matching closing marker. Equivalent filtered visibility has not been verified, so this normalization remains proposal-only; confirm visibility and approve the change before applying it.
 %%^End%%

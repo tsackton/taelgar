@@ -17,7 +17,7 @@ The Eightfold Flame is a group of anti-chalyte activists that emerged in the aft
 %%SECRET[v2:c0dfd3fe94ed3d66d01cf437d52be569]%%
 
 %%^Metadata:names:v1%%
-- {name: Eightfold Flame, language: unknown}
+- {name: Eightfold Flame, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -33,7 +33,7 @@ The Imperial University was one of the three great universities of [[Drankor]] i
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Imperial University, role: primary, language: unknown, status: inferred, notes: Ordinary English-form institutional title; its in-world source language is not established.}
+- {name: Imperial University, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -82,7 +82,7 @@ Sources used: [[Great Library Session Notes - Arc 4]]; [[Great Library - Party T
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Nymthrax's Hoard", language: "unknown", pronunciation: "NIM-thraks-iz HORD", status: "proposed", notes: "Cautious spelling-based complete-form proposal: y as in him, th as in thin, x as ks, first-syllable stress in Nymthrax, an extra iz for the possessive, and ordinary English Hoard. No accepted pronunciation or source-language rule is recorded; the separate [[Nymthrax]] entry is also only proposed."}
+- {name: Nymthrax's Hoard, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -102,7 +102,6 @@ Temporal coverage: broadly modern retrospective prose about the hoard recovered 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `NIM-thraks-iz HORD` in `Metadata:names:v1`. Cautious spelling-based complete-form proposal: y as in him, th as in thin, x as ks, first-syllable stress in Nymthrax, an extra iz for the possessive, and ordinary English Hoard. No accepted pronunciation or source-language rule is recorded; the separate [[Nymthrax]] entry is also only proposed. Accept or revise the proposal; if accepted, set `status: documented` and copy the accepted primary pronunciation to frontmatter.
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** The opening ordinary comment beginning “DM context” repeats the visible introduction, Tower Hoard and Keep Hoard account of a historical collection split between recent plunder and carefully arranged older relics. Remove those repeated descriptions, retaining the source pointer and only the distinct nonpublic access/encounter guidance as a concise private comment. The separate display-label caveat and final source/ownership-limit comment serve distinct editorial purposes and should remain.
 %%^End%%

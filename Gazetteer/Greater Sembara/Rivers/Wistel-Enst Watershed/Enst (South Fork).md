@@ -6,6 +6,7 @@ typeOf: waterway
 typeOfAlias: river
 name: Enst (South Fork)
 aliases: [South Fork, South Fork of the Enst]
+pronunciation: ENST
 whereabouts:
   - {type: primary, location: Western Marches}
   - {type: secondary, location: Wistel-Enst Watershed}
@@ -14,13 +15,14 @@ dm_notes: none
 POV: modern
 ---
 # The Enst (South Fork)
+*(ENST)*
 > [!taelgar-header]
 > (river, in Western Marches / Wistel-Enst Watershed)
 
 One of the three rivers (the others being the [[Enst (North Fork)|North Fork]] and [[Enst (Middle Fork)|Middle Fork]]) that join to form the [[Enst]].
 
 %%^Metadata:names:v1%%
-- {name: "Enst (South Fork)", language: "unknown", pronunciation: "ENST south fork", status: "proposed", notes: "ENST is inferred from the documented ENST-bayn pronunciation in [[Enstbain]]; South Fork uses ordinary English. This component evidence does not establish an accepted pronunciation for the complete river name."}
+- {name: Enst (South Fork), language: Sembaran, pronunciation: ENST, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -51,5 +53,4 @@ Temporal coverage: broadly modern; the article describes the drainage system in 
 
 - [ ] **Warning — metadata.map_location_missing:** The required map block now has typed entries, but its source and outlet locator values remain blank. Supply the two verified map coordinates in those entries; do not infer positions from the prose or assign arbitrary coordinates.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The documented ENST-bayn in [[Enstbain]] supports the Enst component as ENST; South Fork uses ordinary English. Acceptance of the complete river-name pronunciation remains a human decision. Candidate if accepted: set frontmatter `pronunciation: ENST south fork` and the matching persistent entry pronunciation to `ENST south fork` with `status: documented`; otherwise correct the durable proposal and its derivation together.
 %%^End%%

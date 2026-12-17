@@ -24,7 +24,7 @@ dragonhide cloaks function as cloaks of protection
 %%
 
 %%^Metadata:names:v1%%
-- {name: Dragonhide Armor, language: unknown}
+- {name: Dragonhide Armor, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -6,12 +6,14 @@ typeOf: realm
 typeOfAlias: manor
 created: 1651
 name: Manor of Asineau
+pronunciation: Ah-zee-noh
 whereabouts: Barony of Aveil
 dm_owner: mike
 dm_notes: important
 POV: 1710s
 ---
 # The Manor of Asineau
+*(Ah-zee-noh)*
 > [!taelgar-header]
 > (manor, in Barony of Aveil)
 
@@ -30,7 +32,7 @@ The manor is just under 2,000 acres, with roughly 1,000 acres of farmland, 600 o
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Manor of Asineau", language: "unknown", pronunciation: "MAN-er uv ah-zee-noh", status: "proposed", notes: "Complete-form proposal combines ordinary English Manor of with the accepted Ah-zee-noh pronunciation in [[Asineau]]; the language of the complete form is not established."}
+- {name: Manor of Asineau, language: Sembaran, pronunciation: Ah-zee-noh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,7 +52,6 @@ Temporal coverage: the undated article describes Lorin Valbert's late-1710s lord
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `MAN-er uv ah-zee-noh` in `Metadata:names:v1`. This complete form combines ordinary English `Manor of` with [[Asineau]]'s accepted `Ah-zee-noh`; it is an assembled proposal rather than a separately documented reading. If accepted, copy it to frontmatter and mark the entry documented; otherwise supply the preferred form. Its complete-form language remains unknown.
 
 - [ ] **Warning — correctness.internal_conflict:** The undated paragraphs say `Since 1715, the manor has been ruled by [[Lorin Valbert]]` and `Lorin maintains only a small guard`, while the later campaign block describes Lorin's fall and Robin taking control. [[Cleenseau - Session 11]] dates Lorin's renunciation to January 12, DR 1720; [[Cleenseau - Session 28]] and [[Cleenseau - Session 29]] establish Robin's subsequent stewardship. Preserve the earlier account or update the article, with explicit temporal separation. A bounded proposal is to wrap only the two Lorin-rule paragraphs in `Date:1720-01-12b` and add `From April DR 1720, [[Robin of Abenfyrd|Robin]] held stewardship of the manor.` in a separately approved `Date:1720-04-01` layer. Retain the existing campaign scope; do not introduce the proposed visibility changes automatically.
 %%^End%%

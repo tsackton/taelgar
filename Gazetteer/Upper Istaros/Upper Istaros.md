@@ -4,6 +4,7 @@ lintVersion: "3.5"
 tags: [place, status/wip, status/check/lint]
 typeOf: region
 name: Upper Istaros
+pronunciation: ISS-tah-rohs
 whereabouts:
   - {type: home, location: Taelgar, linkText: in}
 dm_owner: joint
@@ -11,6 +12,7 @@ dm_notes: none
 POV: modern
 ---
 # The Upper Istaros
+*(ISS-tah-rohs)*
 > [!taelgar-header]
 > (region, in Taelgar)
 
@@ -119,7 +121,7 @@ _See also: {links to lists, e.g. Places in Region}_
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Upper Istaros, role: primary, language: unknown, pronunciation: UP-er ISS-tah-rohs, status: proposed, notes: "Uses the documented ISS-tah-rohs pronunciation in [[Istaros]] with the ordinary English word Upper; the complete compound remains a proposal."}
+- {name: Upper Istaros, language: Isinguese, pronunciation: ISS-tah-rohs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -150,7 +152,6 @@ Temporal coverage: broadly modern regional overview before the late-DR 1749 rest
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared `Campaign:none` history following `DRAFT - Set as Campaign:None` contains a coherent early-history account absent from the visible overview. If adopted, add: “Long ago, the [[Istaros]], known to the elves as the Aistanë, flowed through the forests of [[Alcarinque|Alcarinquë]]. After the [[The Downfall|Downfall]], the elves retreated to [[Orenlas]], and the fertile valleys became a major agricultural heartland of the [[Drankorian Empire]].” This is a proposal from the shared draft, not an assertion that its early history has been adopted. Keep the unadopted post-Drankor settlement motives and the separate DM development guidance private until reviewed; no automatic promotion or reorganization is proposed.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the complete-name proposal `UP-er ISS-tah-rohs`. The component pronunciation `ISS-tah-rohs` is documented in [[Istaros]] and Upper uses ordinary English pronunciation; no new phonological or language analogue is inferred. Accept or revise the full form, mark it documented on acceptance, and copy the accepted primary pronunciation to frontmatter.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/The Story of Apollyon and Cha'mutte]]

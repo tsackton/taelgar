@@ -47,7 +47,7 @@ General conceptual requirements:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Great War, language: unknown}
+- {name: Great War, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

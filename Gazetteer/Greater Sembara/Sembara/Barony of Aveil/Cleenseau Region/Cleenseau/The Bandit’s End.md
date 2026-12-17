@@ -23,7 +23,7 @@ Was briefly inhabited by a brownie in the winter of 1719-1720 who loved to drink
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Bandit’s End, language: unknown}
+- {name: The Bandit’s End, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

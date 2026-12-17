@@ -27,7 +27,7 @@ Recovered by [[Riswynn]] and the [[Dunmar Fellowship]] from the [[Dwarven Outpos
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Shatterstorm, language: unknown}
+- {name: Shatterstorm, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -6,12 +6,14 @@ typeOf: realm
 typeOfAlias: manor
 created: 1490
 name: Manor of Valit
+pronunciation: Val-le
 whereabouts: Barony of Aveil
 dm_owner: mike
 dm_notes: none
 POV: modern
 ---
 # The Manor of Valit
+*(Val-le)*
 > [!taelgar-header]
 > (manor, in Barony of Aveil)
 
@@ -25,7 +27,7 @@ Valit does not have a proper market, although buyers often come to the paper mil
 
 
 %%^Metadata:names:v1%%
-- {name: "Manor of Valit", language: "unknown", pronunciation: "MAN-er uhv VAL-lee", status: "proposed", notes: "[[Valit]] explicitly records Val-le for the place-name component. MAN-er uhv VAL-lee is an assembled full-form proposal: ordinary English Manor of plus that recorded component, rendered VAL-lee. No reviewed source explicitly records or accepts the complete form. The name’s source language is not established; human acceptance is required before marking the complete entry documented or adding its pronunciation to frontmatter."}
+- {name: Manor of Valit, language: Sembaran, pronunciation: Val-le, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -47,7 +49,6 @@ Temporal coverage: broadly modern landholding, settlement, and economy; the rela
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry proposes `MAN-er uhv VAL-lee`. [[Valit]] records only the component `Val-le`; `Manor of` uses ordinary English pronunciation, and the assembled complete form is not explicitly recorded in the reviewed evidence. Confirm or revise this full-form proposal. If accepted, copy it to frontmatter `pronunciation` and set the entry to `status: documented`; retain `language: unknown` until the name’s source language is established.
 - [ ] **Warning — content.internal_conflict:** The overview twice gives three mills, but Economy describes a paper mill and then “three other mills,” implying four. [[Valit]] also describes three mills. Confirm whether the paper mill is included in the three. If it is, use: `One of the manor’s three mills makes paper; the others grind grain for Cleenseau and Taviose.` If there are four, revise both overview counts instead; do not silently change the economy.
 - [ ] **Suggestion — identity.name_mismatch:** Economy names `Tavoise`, while the nearby settlement’s canonical filename, name, and article are [[Taviose]]. Confirm the intended client settlement, then replace `Tavoise` with `[[Taviose]]` if that is the intended referent. Name corrections are preserved as human choices rather than applied as light prose edits.
 %%^End%%

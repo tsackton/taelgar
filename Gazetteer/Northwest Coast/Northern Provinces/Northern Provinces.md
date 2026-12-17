@@ -108,7 +108,7 @@ Relatively little is canonically developed about the politics and imperial organ
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Northern Provinces, language: unknown}
+- {name: Northern Provinces, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-18T23:48:18-04:00"
 lintVersion: "3.5"
-tags: [status/check/mike, place, status/check/lint]
+tags: [status/check/mike, place]
 typeOf: realm
 typeOfAlias: destroyed empire
 created: 1199
@@ -111,24 +111,9 @@ Avatus strikes first and conquers Brovna, executing the nobility; shortly after 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Dominion of Avatus, language: unknown, pronunciation: "duh-MIN-yun uhv AH-VAH-tus", status: proposed, notes: "The Avatus component follows the accepted pronunciation in [[Avatus]]; the descriptive English words use their ordinary reading. The complete compound is proposed."}
+- {name: Dominion of Avatus, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a modern retrospective account of the Dominion through its defeat in DR 1429; the separate DM history is explicitly provisional and may use superseded dates.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter and added the filename-derived name, name metadata, and modern temporal metadata.
-- Corrected “bears” to “bearers” in the serpentine-weapons sentence and “werewolfs” to “werewolves”.
-
-### Validated judgments
-- The public account is sufficient for this historical realm. [[Serpentine Wars]] corroborates its northern wars; the separately marked provisional history is not promoted to canon.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the complete-name pronunciation `duh-MIN-yun uhv AH-VAH-tus`, stored as proposed in the name block. The proper-name component follows the accepted `AH-VAH-tus` in [[Avatus]]; the other words use ordinary English pronunciation. The full compound has not itself been recorded as an accepted pronunciation. On acceptance, copy the complete value to frontmatter and set the entry to documented.
 %%^End%%

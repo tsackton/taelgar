@@ -45,7 +45,7 @@ See more:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Windcallers, language: unknown}
+- {name: Windcallers, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -43,7 +43,7 @@ Some druids also get their magic from the Wildling, canonically [[Perrin Voclain
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Wildling, language: unknown}
+- {name: The Wildling, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

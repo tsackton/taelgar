@@ -37,7 +37,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Society of the Open Scroll, language: unknown}
+- {name: Society of the Open Scroll, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

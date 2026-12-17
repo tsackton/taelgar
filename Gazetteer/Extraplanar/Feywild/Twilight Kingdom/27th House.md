@@ -29,8 +29,8 @@ In DR 1740, the 27th House was destroyed when the prisoner [[Lost in the Feywild
 
 %%^Metadata:names:v1%%
 - {name: "27th House",language: "Common"}
-- {name: "Twenty-Seventh House",role: "alias",language: "unknown"}
-- {name: "27th Room",role: "alias",language: "unknown"}
+- {name: Twenty-Seventh House, role: alias, language: Common, status: documented}
+- {name: 27th Room, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

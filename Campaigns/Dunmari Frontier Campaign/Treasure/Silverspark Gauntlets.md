@@ -20,7 +20,7 @@ POV: modern
 The gauntlets carried by [[Nora Silverspark]], gifted to [[Riswynn]] in thanks for putting Nora’s soul to rest and helping the [[Dwarves]] trapped in [[Morkalan]].
 
 %%^Metadata:names:v1%%
-- {name: "Silverspark Gauntlets", language: unknown}
+- {name: Silverspark Gauntlets, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

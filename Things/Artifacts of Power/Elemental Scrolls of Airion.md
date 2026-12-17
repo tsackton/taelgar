@@ -22,7 +22,7 @@ In DR 1747, they became the subject of a long search by the [[Great Library]]. A
 %% Exactly what they do or why they are important was never decided. %%
 
 %%^Metadata:names:v1%%
-- {name: "Elemental Scrolls of Airion", language: "unknown", pronunciation: "el-uh-MEN-tul SKROHLZ uhv AIR-ee-on", status: "proposed", notes: "The Airion component follows the documented AIR-ee-on in [[Airion]]; the remaining words use ordinary English readings. The complete compound pronunciation remains proposed."}
+- {name: Elemental Scrolls of Airion, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -43,7 +43,6 @@ Temporal coverage: broadly modern retrospective reference prose; the existing DR
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `el-uh-MEN-tul SKROHLZ uhv AIR-ee-on` in the name block. The component `AIR-ee-on` is documented in [[Airion]]; the remaining words use ordinary English readings. This is a proposed complete compound, not a newly established language rule. If accepted, set the entry to `status: documented` and copy the complete pronunciation to frontmatter.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The current `important` attestation may refer to remembered or off-vault material and remains unchanged.
 

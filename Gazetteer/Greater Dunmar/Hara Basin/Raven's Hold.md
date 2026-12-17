@@ -29,7 +29,7 @@ Wellby's map of Raven's Hold:
 %%SECRET[v2:69d61d3ced832ccc37630c51b437982c]%%
 
 %%^Metadata:names:v1%%
-- {name: "Raven's Hold", language: unknown}
+- {name: Raven's Hold, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

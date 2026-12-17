@@ -24,7 +24,7 @@ This horde began constructing a fortified warren a few miles south of [[Kharsan]
 %%SECRET[v2:fd9ae69571ca4bf7ef41d91127e700bd]%%
 
 %%^Metadata:names:v1%%
-- {name: "Grash's Horde", language: "unknown", pronunciation: "GRASH-iz HORD", status: "proposed", notes: "No accepted pronunciation or source language is established for [[Grash]]; its existing name entry is also proposed. Cautious spelling-based reading: Grash rhymes with ash, the possessive adds iz, and Horde uses ordinary English hord. The orc membership does not establish the commander’s name language."}
+- {name: Grash's Horde, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,7 +51,6 @@ Temporal coverage: a late-DR-1748 portrait of the living orc horde, its Kharsan 
 
 - [ ] **Warning — correctness.cross_note_conflict:** The final visible paragraph dates the march to war to December DR 1748, but [[War of the Cloak]] dates departure from Kharsan to November 27 and [[Grash]] has the corresponding whereabouts transition on November 28. Both sources place departure in November despite their unresolved one-day difference. Confirm whether this paragraph intends departure or entry into Xurkhaz. If departure, use `marched east from Kharsan in late November DR 1748`; if entry into Xurkhaz, say that explicitly and retain December. Do not choose an exact departure day here.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed full pronunciation is `GRASH-iz HORD`. [[Grash]] supplies only an unresolved spelling-based proposal, and no accepted source language is established. This reading uses `Grash` rhyming with “ash,” a spoken `iz` possessive, and ordinary English `Horde`. Accept or correct the persistent proposal; if accepted, copy the pronunciation to frontmatter and mark the entry documented.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Into the Desert (Session 19-25)/Kharsan/Kharsan City Proper]]

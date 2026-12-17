@@ -29,7 +29,7 @@ DM notes and campaign references
 %%
 
 %%^Metadata:names:v1%%
-- {name: "The Traveler's Rest", language: "unknown"}
+- {name: The Traveler's Rest, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

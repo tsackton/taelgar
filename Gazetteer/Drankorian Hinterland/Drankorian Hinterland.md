@@ -1157,7 +1157,7 @@ _See also: [[Places in the Drankorian Hinterland]]
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Drankorian Hinterland", language: "unknown", pronunciation: "dran-KOR-ee-un HIN-ter-land", status: "proposed", notes: "The accepted stem DRAN-kor is recorded in [[Drankor]]. This proposal retains its consonants and broad vowels while cautiously adapting the adjective with stress before the ee-un ending; Hinterland uses ordinary English HIN-ter-land. The compound is a descriptive regional label with no established original language. The Drankorian analogue in [[Languages]] is Classical Latin with occasional Classical Greek loan words, within a broadly Hellenic and Romance language family. That supplies root context, not an exact rule for this mixed descriptive label; the adjective stress remains uncertain."}
+- {name: Drankorian Hinterland, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -1184,5 +1184,4 @@ Temporal coverage: broadly modern regional geography with imperial history as ba
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The introduction is `{intro text}`, and the central geographical, climate and historical sections contain placeholders. [[Garamjala Plateau]], [[Awakened Jungle]] and [[Drankor]] already supply a bounded account of major features and their context. Copy-ready starting overview: “The Drankorian Hinterland includes the high, arid [[Garamjala Plateau]], the coastal [[Awakened Jungle]], and the ruins of [[Drankor]] near the mouth of the [[Istaros]]. Drankor was a center of the [[Drankorian Empire]] before the [[First Plague]] devastated the city in DR 1059.” Use those sources to replace the corresponding topography, climate and historical placeholders with brief summaries. Preserve uncertainty about the region’s precise borders, eastern terrain and unestablished transitions rather than filling them by inference.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise the complete pronunciation `dran-KOR-ee-un HIN-ter-land` in the persistent name entry. The accepted stem DRAN-kor is recorded in [[Drankor]]. This proposal retains its consonants and broad vowels while cautiously adapting the adjective with stress before the ee-un ending; Hinterland uses ordinary English HIN-ter-land. The compound is a descriptive regional label with no established original language. The Drankorian analogue in [[Languages]] is Classical Latin with occasional Classical Greek loan words, within a broadly Hellenic and Romance language family. That supplies root context, not an exact rule for this mixed descriptive label; the adjective stress remains uncertain. If accepted, copy the complete value into frontmatter and mark the existing entry `documented`.
 %%^End%%

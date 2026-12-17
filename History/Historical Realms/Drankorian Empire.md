@@ -44,7 +44,7 @@ Little has come to modern times about the exact nature of Drankorian secret soci
 %%SECRET[v2:5ef6effb0a8f99edf198989670d26ec1]%%
 
 %%^Metadata:names:v1%%
-- {name: Drankorian Empire, role: primary, language: unknown, pronunciation: dran-KOR-ee-an EM-pyre, status: proposed, notes: "Pronunciation proposal uses the documented DRAN-kor in [[Drankor]], retaining its consonants and vowels while shifting stress to KOR in the adjectival form; the suffix and Empire follow the displayed English-style spelling. The language and pronunciation of the complete form are not established."}
+- {name: Drankorian Empire, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -67,7 +67,6 @@ Temporal coverage: a broadly modern retrospective overview of the fallen empire;
 ### Open findings
 
 - [ ] **Warning — correctness.duration_conflict:** The opening says the empire ruled humanity during the “millenia following” the Downfall, but its own History section describes about 1,000 years of growth before collapse. [[History of the Drankorian Empire]] dates the city's foundation to DR 1 and its destruction to DR 1059; [[Fall of Drankor]] independently dates the imperial collapse to DR 1059. Confirm the singular duration and replace “during the millenia following” with “during the millennium following”. This corrects both the misspelling and the implied multiple millennia without changing the stated historical arc.
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed full-name pronunciation `dran-KOR-ee-an EM-pyre` in `Metadata:names:v1`. [[Drankor]] explicitly documents `DRAN-kor`; the proposal preserves that component's consonants and vowels, shifts stress to KOR for the adjectival form, and reads the displayed suffix and “Empire” in English. This is an extension of a documented component, not an established pronunciation of the complete name. The language of the full form is unestablished, so it remains `unknown`; accept or revise the proposed pronunciation before copying it to frontmatter.
 
 ### DM evidence
 - [[_DM_/Brainstorming/Misc Random Ideas]]

@@ -24,7 +24,7 @@ The Dunmar Fellowship possess a phasing stone that powers Vindristjarna: [[Hralg
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Phasing Stones, language: unknown}
+- {name: Phasing Stones, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

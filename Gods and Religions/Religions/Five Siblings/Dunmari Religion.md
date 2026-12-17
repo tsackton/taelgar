@@ -17,7 +17,7 @@ The religion of the Dunmari is an old religion, adapted and evolved from the old
 The Dunmari religion is synonymous with the Dunmari people, and the [[Dunmari Beliefs|beliefs]] and [[Dunmari Religious Practice|worship traditions]] of this religion are central to Dunmari culture. Pentagonal Dunmari temples, representing the five divine siblings, are among the most prominent physical structures in the Dunmari landscape, and the diverse [[Dunmari Festivals|festivals]] celebrating the divine are the foundation of the Dunmari calendar.
 
 %%^Metadata:names:v1%%
-- {name: Dunmari Religion, language: unknown}
+- {name: Dunmari Religion, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

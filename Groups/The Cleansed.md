@@ -32,7 +32,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: The Cleansed, language: unknown}
+- {name: The Cleansed, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -60,7 +60,7 @@ Basic history:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Havdar's Warband", language: "unknown", pronunciation: "hav-DAARZ WOR-band", status: "proposed", notes: "Uses the existing proposed hav-DAAR in [[Havdar]], not an accepted pronunciation: short first a, broad final aa, v, tapped r and final stress, following the Persian option in the Dunmari analogue in [[Languages]]. Adds the ordinary English possessive z and Warband. Exact name language and Havdar pronunciation remain unconfirmed."}
+- {name: Havdar's Warband, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -81,7 +81,6 @@ Temporal coverage: an approximately DR 1750 retrospective account of the warband
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `hav-DAARZ WOR-band` in the persistent name entry. It extends the existing unaccepted `hav-DAAR` proposal in [[Havdar]], using the Persian option of the Dunmari analogue in [[Languages]]: short first a, broad final aa, v, tapped r and final stress, followed by English possessive z and Warband. This is a proposal, not an accepted component pronunciation. Confirm or replace it before copying the complete value to frontmatter and marking the entry documented.
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** The `Campaign:none` block under “DM Notes” repeats the public troop-count/command description and the last two bullets about early support for Sura and development into her elite guard. Remove those duplicated bullets, retaining the distinct intervening campaign chronology and screen-inspiration note as private reference material. This bounded split preserves useful private guidance without keeping a second version of the visible organizational history.
 %%^End%%

@@ -30,7 +30,7 @@ The Dunmari also acknowledge the power of the creator gods, [[Divine Presence|Sh
 ![[five-siblings-family-tree.png]]
 
 %%^Metadata:names:v1%%
-- {name: Five Siblings, language: unknown}
+- {name: Five Siblings, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

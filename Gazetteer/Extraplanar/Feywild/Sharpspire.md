@@ -18,7 +18,7 @@ Once the realm of a powerful fey, since the end of the [[Great War]] it has been
 What these incursions are even the fey lords will not explain.
 
 %%^Metadata:names:v1%%
-- {name: "Sharpspire", language: unknown}
+- {name: Sharpspire, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -33,7 +33,7 @@ Thus, at the end of the Third Age all was changed, the elder races diminished, a
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Downfall, language: unknown}
+- {name: The Downfall, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

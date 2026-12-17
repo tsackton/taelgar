@@ -35,7 +35,7 @@ However, they were NOT a major participant in the First Hobgoblin War.
 %%
 
 %%^Metadata:names:v1%%
-- {name: Shattered Ice Clan, language: unknown}
+- {name: Shattered Ice Clan, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

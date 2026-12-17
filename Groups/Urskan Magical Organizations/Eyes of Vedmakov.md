@@ -7,11 +7,13 @@ ancestry: Urskan
 partOf: Rodnya
 name: Eyes of Vedmakov
 aliases: [Watchers, Okolov]
+pronunciation: vyid-MAH-kuhf
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Eyes of Vedmakov
+*(vyid-MAH-kuhf)*
 > [!taelgar-header]
 > (Urskan magical bloodline)
 
@@ -22,7 +24,7 @@ They were once the ninth [[Rodnya]], known as the Rodnya Okolov. However, after 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Eyes of Vedmakov", language: "unknown", pronunciation: "EYEZ uv vid-MAH-kuf", status: "proposed", notes: "The Vedmakov component uses the Russian analogue for Urskan in [[Languages]]: an unstressed initial e approximated by ih, hard k, a short unstressed final o, and final v devoiced toward f. Stress on MAH is provisional; Eyes of uses ordinary English. The precise name language and stress are unconfirmed."}
+- {name: Eyes of Vedmakov, language: Urskan, pronunciation: vyid-MAH-kuhf, status: documented}
 - {name: "Watchers", role: "alias", language: "Common", status: "inferred", notes: "The displayed alias is an ordinary English word."}
 - {name: "Okolov", role: "alias", language: "unknown", status: "unresolved", notes: "Pronunciation requires human adoption into shared name metadata."}
 - {name: "Rodnya Okolov", role: "historical", language: "unknown", status: "unresolved", notes: "The historical form is recorded in the article; its complete pronunciation requires human adoption."}
@@ -45,7 +47,7 @@ Temporal coverage: a broadly modern account of the Watchers’ role, with campai
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `EYEZ uv vid-MAH-kuf`, the complete primary-name proposal. The Russian analogue for Urskan in [[Languages]] motivates unstressed e approximated by ih, hard k, reduced final o, and final v devoiced toward f; stress on MAH is provisional. Eyes of retains ordinary English. The Okolov and Rodnya Okolov entries also await human adoption of their pronunciations. Accept the primary reading in frontmatter and resolve the named entries, or supply the intended forms. No private source content has been copied into the shared entries.
+- [ ] **Warning — metadata.names_unresolved_status:** The Okolov and Rodnya Okolov entries await human adoption of their pronunciations.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 94 - DM Notes]]

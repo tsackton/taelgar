@@ -21,7 +21,7 @@ The Scouring Wind is a group of air elementals, djinn, and others, associated wi
 %%
 
 %%^Metadata:names:v1%%
-- {name: Scouring Wind, language: unknown}
+- {name: Scouring Wind, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

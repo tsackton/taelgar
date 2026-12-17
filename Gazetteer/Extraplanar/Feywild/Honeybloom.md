@@ -22,7 +22,7 @@ Honeybloom is located northwest of [[Fortune's Rest]], and northeast of [[Gleamw
 %%SECRET[v2:a3d589278f966e83491926bc03cb7999]%%
 
 %%^Metadata:names:v1%%
-- {name: "Honeybloom", language: unknown}
+- {name: Honeybloom, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

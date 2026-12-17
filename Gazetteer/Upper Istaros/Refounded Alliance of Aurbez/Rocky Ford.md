@@ -24,7 +24,7 @@ The vibe was frontier town/rough justice/slightly crooked place with a "river bo
 %%
 
 %%^Metadata:names:v1%%
-- {name: Rocky Ford, language: unknown}
+- {name: Rocky Ford, language: Common, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place]
 typeOf: region
 name: Cleenseau Region
 whereabouts: Barony of Aveil
@@ -55,25 +55,9 @@ The central channels of the Enst, although swift flowing, have good, fine, sandy
 Good stone is not widely available although there is a small industry in Beury collecting hearthstones and bricks from the haunted villages in the bog, and also a good stone quarry on the south side of the Enst that is controlled by Rosalind and her family, although it is not active constantly.
 
 %%^Metadata:names:v1%%
-- {name: "Cleenseau Region", language: "unknown", pronunciation: "Klen-sew REE-jun", status: "proposed", notes: "Complete-form proposal combines the accepted Klen-sew pronunciation in [[Cleenseau]] with ordinary English region; the language of the complete form is not established."}
+- {name: Cleenseau Region, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern regional geography, agriculture, and trade, with older wars and abandoned routes treated as background rather than a continuous regional history.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Recorded supported primary-name metadata without changing accepted frontmatter pronunciation; normalized frontmatter formatting.
-- Recorded the article viewpoint and concise temporal coverage in persistent metadata.
-- Corrected 5 objective spelling, grammar, or punctuation defects.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `Klen-sew REE-jun` in `Metadata:names:v1`. The place-name component is the accepted frontmatter reading in [[Cleenseau]], and `region` uses its ordinary English reading. This assembled complete-form pronunciation remains proposed, and the complete form's language remains unknown. If accepted, copy it to frontmatter and mark the entry documented; otherwise supply the preferred complete reading.
 %%^End%%

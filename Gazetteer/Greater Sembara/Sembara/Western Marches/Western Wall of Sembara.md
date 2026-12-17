@@ -25,7 +25,7 @@ It likely was created in at least two or three phases, and at least one of the p
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Western Wall of Sembara", language: "unknown", pronunciation: "WES-tern wall uv sem-BAH-rah", status: "proposed", notes: "Proposed complete form combines ordinary English Western Wall of with the accepted Sembara component sem-BAH-rah recorded explicitly in [[Greater Sembara]] and documented in [[Sembara]]. The complete title pronunciation remains proposed; the name’s source language is not established."}
+- {name: Western Wall of Sembara, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -44,7 +44,6 @@ Temporal coverage: broadly modern; the article describes the place in its curren
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the complete-name proposal `WES-tern wall uv sem-BAH-rah`. The Sembara component uses the explicit `sem-BAH-rah` in [[Greater Sembara]], also documented in [[Sembara]], combined with ordinary English Western Wall of. The complete title remains proposed. Accept the complete form in frontmatter and mark the entry `documented`, or supply the intended complete pronunciation.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary comment’s opening paragraph contains a developed construction chronology, while the visible article only describes the fortifications. Offer that public-safe history for adoption without treating it as established canon. Candidate: “The Western Wall was constructed no earlier than the establishment of [[Dunmore]] as a frontier town in the 1560s or 1570s and was complete by the middle of [[Cece I|Cece I’s]] reign.” Confirm the chronology before publication. Keep the remaining provisional planning in its existing hidden comment.
 %%^End%%

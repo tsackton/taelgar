@@ -1,15 +1,17 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place]
 typeOf: watershed
 name: Chasa-Nahadi Watershed
+pronunciation: CHA-sa nah-HAH-dee
 whereabouts: Taelgar
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Chasa-Nahadi Watershed
+*(CHA-sa nah-HAH-dee)*
 > [!taelgar-header]
 > (watershed, in Taelgar)
 
@@ -37,28 +39,9 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Chasa-Nahadi Watershed", language: "unknown", pronunciation: "CHA-sa nah-HAH-dee WAW-ter-shed", status: "proposed", notes: "The Chasa and Nahadi components follow the accepted pronunciations in [[Chasa]] and [[Nahadi]]; Watershed uses ordinary English. The complete compound pronunciation is proposed; its single source language is not established."}
+- {name: Chasa-Nahadi Watershed, language: Old Northros, pronunciation: CHA-sa nah-HAH-dee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern; the article describes the drainage system in its current-era geographic reference role, with no narrower speaking position required.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter field order and collection formatting while preserving parsed values and headerVersion.
-- Added the explicit subject name already supplied by the filename and article.
-- Recorded a broadly modern geographic POV and a persistent temporal-coverage note.
-- Corrected "retains is name" to "retains its name" without changing meaning.
-- Converted the legacy Campaign:None sentinel to the equivalent canonical Campaign:none form.
-- Added persistent name metadata, preserving accepted pronunciations and documenting proposal provenance where needed.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** [[Chasa]] documents CHA-sa and [[Nahadi]] documents nah-HAH-dee; the proposal combines those recorded components with ordinary English Watershed. Confirm the complete compound before adding it to frontmatter. Candidate if accepted: set frontmatter `pronunciation: CHA-sa nah-HAH-dee WAW-ter-shed` and the matching persistent entry pronunciation to `CHA-sa nah-HAH-dee WAW-ter-shed` with `status: documented`; otherwise correct the durable proposal and its derivation together.
 %%^End%%

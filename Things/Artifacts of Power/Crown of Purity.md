@@ -33,7 +33,7 @@ In DR 1749, upon [[Fausto]]'s death, [[Session 116 (DuFr)|it was claimed]] by th
 %%SECRET[v2:ad2ef35f9e82bf29c3a17b4c0d5d2a8e]%%
 
 %%^Metadata:names:v1%%
-- {name: Crown of Purity, language: unknown}
+- {name: Crown of Purity, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

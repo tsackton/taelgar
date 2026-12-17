@@ -51,7 +51,7 @@ Where the Istaros drops away from the Garamjala Plateau, it descends through mas
 The Istaros has many names. To the original Drankorians, the refugees from [[Hkar]] after [[the Downfall]], it was known by its elvish name, Aistanë (EYE-stah-neh), meaning 'blessed water'. To the [[Orcs]] of [[Xurkhaz]], it is known as the Drogar. To the Dunmari, it is known as the Mahar. The name Istaros is likely a corruption of the Elvish, in the years after the [[First Plague]] and the fall of Drankor.
 
 %%^Metadata:names:v1%%
-- {name: Istaros, role: primary, language: Common, pronunciation: ISS-tah-rohs, derivedFrom: Aistanë, status: documented, notes: Likely corruption of the Elvish form.}
+- {name: Istaros, role: primary, language: Isinguese, pronunciation: ISS-tah-rohs, derivedFrom: Aistanë, status: documented, notes: Likely corruption of the Elvish form.}
 - {name: Aistanë, language: Elvish, pronunciation: EYE-stah-neh, meaning: blessed water, status: documented}
 - {name: Drogar, language: Orcish, pronunciation: droh-GAHR, status: documented}
 - {name: Mahar, language: Dunmari, pronunciation: mah-HAHR, status: documented}

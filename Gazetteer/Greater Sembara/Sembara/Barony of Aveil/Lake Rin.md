@@ -5,12 +5,14 @@ displayDefaults: {defArt: ""}
 tags: [place, status/check/lint]
 typeOf: lake
 name: Lake Rin
+pronunciation: RIN
 whereabouts: Barony of Aveil
 dm_owner: mike
 dm_notes: color
 POV: 1720
 ---
 # Lake Rin
+*(RIN)*
 > [!taelgar-header]
 > (lake, in Barony of Aveil)
 
@@ -29,7 +31,7 @@ The lake itself is about 3 miles across, roughly circular. There is a navigation
 There are some shipwrecks around the base of the Rinburg Rocks that date from troop transports that sank during the [[Third Hobgoblin War (Sembara)|hobgoblin wars]].
 
 %%^Metadata:names:v1%%
-- {name: "Lake Rin", language: "unknown", pronunciation: "layk RIN", status: "proposed", notes: "[[Languages]] gives Sembaran French and English analogues. The preferred English adaptation uses ordinary layk and short-i Rin, with the n sounded; a French-influenced reading of Rin could instead nasalize the vowel, approximately layk RAN. The source language and accepted pronunciation of Rin are not established, so the complete form remains proposed."}
+- {name: Lake Rin, language: Sembaran, pronunciation: RIN, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +50,6 @@ Temporal coverage: a DR 1720-era shoreline and ordinary ferry-service descriptio
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry records proposed pronunciation `layk RIN`. [[Languages]] gives Sembaran French and English analogues. The preferred English adaptation uses ordinary layk and short-i Rin, with the n sounded; a French-influenced reading of Rin could instead nasalize the vowel, approximately layk RAN. The source language and accepted pronunciation of Rin are not established, so the complete form remains proposed. Accept or revise it; if accepted, copy the pronunciation to frontmatter and mark the existing entry documented.
 
 - [ ] **Warning — coverage.later_material_change:** The ordinary twice-daily ferry account omits a consequential change: [[Letter from Alaric Lord Mayor of Rinburg]] reports lake traffic stopped by January 10, DR 1720, and [[Cleenseau - Session 14]] records destruction of the undead eel and its necromantic focus on January 17. Choose whether to update this article and its POV, defer with the appropriate game-update disposition, or intentionally preserve the earlier snapshot. Copy-ready historical addition: “In January DR 1720, an enormous undead eel halted traffic on Lake Rin. The creature and the necromantic focus sustaining it were destroyed on January 17.” The consulted sources do not establish when ferry service resumed.
 %%^End%%

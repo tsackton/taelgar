@@ -24,7 +24,7 @@ Drankorian message stones are typically polished stone, about the size of a half
 Each stone is paired at creation with one or more partner stones: when a stone is activated, words spoken into the activated stone can be heard from all partner stones. Drankorian message stones typically have one of three ranges: short range stones work over a range of about 50 miles; standard stones over a range of about 1000 miles; and long range stones can reach anywhere on the same plane of existence as their partner.
 
 %%^Metadata:names:v1%%
-- {name: Message Stone, language: unknown}
+- {name: Message Stone, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -26,7 +26,7 @@ Meta/DM notes and sources:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Lair of the Fraternity of the Empty Moon, language: unknown, notes: "Plain-English descriptive title; no pronunciation aid is needed. No in-world naming language is established."}
+- {name: Lair of the Fraternity of the Empty Moon, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

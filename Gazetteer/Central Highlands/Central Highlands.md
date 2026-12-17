@@ -292,7 +292,7 @@ The region is climatically dominated by the Sentinel Range, which forms a barrie
 - Canadian Rockies, which mirror the northernmost section of the Sentinel Range
 
 %%^Metadata:names:v1%%
-- {name: Central Highlands, language: unknown}
+- {name: Central Highlands, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

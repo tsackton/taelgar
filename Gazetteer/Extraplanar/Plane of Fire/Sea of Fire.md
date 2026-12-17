@@ -17,7 +17,7 @@ POV: modern
 The Sea of Fire is a rumored landmark of the [[Elemental Plane of Fire]], described as a sea of lava, fire, and ash that supposedly spreads from the center of the plane.
 
 %%^Metadata:names:v1%%
-- {name: "Sea of Fire", language: unknown}
+- {name: Sea of Fire, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

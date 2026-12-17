@@ -27,7 +27,7 @@ Sources:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Derik I's Arrival in Tyrwingha", language: unknown}
+- {name: Derik I's Arrival in Tyrwingha, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

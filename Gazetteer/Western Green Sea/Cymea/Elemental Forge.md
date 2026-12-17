@@ -27,7 +27,7 @@ Meta/DM notes and campaign interactions:
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Elemental Forge", language: "unknown"}
+- {name: Elemental Forge, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -4,12 +4,14 @@ lintVersion: "3.5"
 tags: [place, status/check/lint]
 typeOf: watershed
 name: Yeraad Watershed
+pronunciation: yeh-RAHD
 whereabouts: Greater Chardon
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Yeraad Watershed
+*(yeh-RAHD)*
 > [!taelgar-header]
 > (watershed, in Greater Chardon)
 
@@ -27,7 +29,7 @@ The river valley of the Yeraad and its tributaries from the [[Elderwood]] and th
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Yeraad Watershed", language: "unknown", pronunciation: "yeh-RAHD WAW-ter-shed", status: "proposed", notes: "The proper-name component follows the accepted yeh-RAHD in [[Yeraad]], whose river name is Old Northros for Green River; Watershed has its ordinary English reading. This complete compound is proposed, and its mixed descriptive form does not establish one source language."}
+- {name: Yeraad Watershed, language: Old Northros, pronunciation: yeh-RAHD, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +50,6 @@ Temporal coverage: broadly modern basin geography; the political and historical 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `yeh-RAHD WAW-ter-shed` in the persistent name block. The proper-name component follows the accepted yeh-RAHD in [[Yeraad]], whose river name is Old Northros for Green River; Watershed has its ordinary English reading. This complete compound is proposed, and its mixed descriptive form does not establish one source language. Accept or revise the proposal; if accepted, copy the complete value into frontmatter and mark the existing entry `documented`.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No matching local `_DM_` evidence was found in the prepared dossier. Verify the unchanged `dm_notes: important` attestation: it may refer to remembered information or another off-vault source. Retain it unless the responsible human confirms a different value.
 

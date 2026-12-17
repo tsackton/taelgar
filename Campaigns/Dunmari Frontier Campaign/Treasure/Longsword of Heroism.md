@@ -22,7 +22,7 @@ Seen in the [[Mirror of the Past]]:
 ![[Broken Dunmari Sword Vision]].
 
 %%^Metadata:names:v1%%
-- {name: "Longsword of Heroism", language: unknown}
+- {name: Longsword of Heroism, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

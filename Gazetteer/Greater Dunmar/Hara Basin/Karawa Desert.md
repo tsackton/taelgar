@@ -16,7 +16,7 @@ POV: modern
 The land around the [[Red Mesa]] and the villages of [[Karawa]] and [[Bas Udda]] is a dry, rocky desert and scrubland. 
 
 %%^Metadata:names:v1%%
-- {name: "Karawa Desert", language: "unknown", pronunciation: "kuh-RAH-wah DEH-zert", notes: "Proposed for Karawa from its Dunmari regional naming context and the Hindi or Persian analogue in [[Languages]]. The preferred Hindi-informed reading uses an unaspirated k, a tapped r, w as a v/w-like approximant, an unstressed initial uh and fuller ah vowels; penultimate stress is tentative. Desert uses its ordinary English noun reading. The full name language and exact in-world phonology are not established.", status: "proposed"}
+- {name: Karawa Desert, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -34,6 +34,5 @@ Temporal coverage: broadly modern physical geography of the dry desert around th
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `kuh-RAH-wah DEH-zert` in `Metadata:names:v1`. The Dunmari regional context uses the Hindi or Persian analogue in [[Languages]]; this Hindi-informed proposal uses an unaspirated k, tapped r, a v/w-like w, initial unstressed uh, fuller ah vowels, and tentative penultimate stress. Desert has its ordinary English noun pronunciation. The full name language and exact in-world sounds remain unestablished; a Persian adaptation could favor different vowels or stress. If accepted, mark the entry `documented` and copy the complete pronunciation to frontmatter.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The positive attestation may refer to useful off-vault information or remembered plans. Confirm whether `dm_notes: important` still applies; no attestation was changed automatically.
 %%^End%%

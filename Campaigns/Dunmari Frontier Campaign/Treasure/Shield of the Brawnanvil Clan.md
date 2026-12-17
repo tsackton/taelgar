@@ -39,7 +39,7 @@ The shield was lost in the [[Dwarven Outpost (Raven's Hold)|dwarven outpost near
 - (DR:: 1748-05-05): [[Riswynn]] arrives in [[Tharn Todor]] with the shield, and returns it to the clan elders.
 
 %%^Metadata:names:v1%%
-- {name: "Shield of the Brawnanvil Clan", language: unknown}
+- {name: Shield of the Brawnanvil Clan, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

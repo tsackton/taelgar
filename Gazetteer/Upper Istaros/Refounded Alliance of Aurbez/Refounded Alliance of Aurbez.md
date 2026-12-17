@@ -94,7 +94,7 @@ This changes after [[Cece I]] and the [[Radiant Alliance]] defeat the [[Shattere
 For nearly two generations, what will become the Refounded Alliance of Aurbez grows and prospers in relative peace, and struggles to define itself. This all changes in DR 1720, when the [[War of the Ashen Horde]] breaks out. The plagueland horrors and ash demons that will later be called the Ashen Horde move far too quickly for help to reach Aurbez from the outside, even if help would come, and it falls to the local communities to band together in mutual defense to survive. With the aid of the [[Rangers]], they do, and this is the formative event that forged the modern Refounded Alliance of Aurbez.
 
 %%^Metadata:names:v1%%
-- {name: "Refounded Alliance of Aurbez", language: "unknown", pronunciation: "ree-FOWN-did uh-LY-uns uv or-BEZ", notes: "Proposed reading uses the ordinary English title and an Isinguese cultural reading of Aurbez informed by the northern French analogue in [[Languages]]: au is rounded o, r and final z are retained, and the final syllable is stressed. Neither the precise language of the displayed title nor exact in-world phonology is established.", status: "proposed"}
+- {name: Refounded Alliance of Aurbez, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -116,7 +116,6 @@ Temporal coverage: a DR 1749 account before the final Dunmar Frontier campaign d
 **Underdeveloped** — The reference account lacks the established DR 1749 defense against the Iron Fang and the changed relationship with Isingue after the Heartroot’s return. The smallest useful scope is one short battle paragraph and one short restoration paragraph, after a human chooses whether to update or preserve the earlier snapshot; neither gap requires invented political consequences.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm proposed `ree-FOWN-did uh-LY-uns uv or-BEZ`. The ordinary English title is followed by a culturally Isinguese, northern-French-informed reading of Aurbez from [[Languages]]: au is rounded o, r and final z are retained, and final syllable stress is preferred. The source language of the full displayed name and exact phonology are unestablished. Accept or revise the stored proposal, mark an accepted entry documented, and copy its primary pronunciation to frontmatter.
 
 - [ ] **Warning — coverage.later_material_change:** The History section ends with the DR 1720 founding war, while [[Battle of Heartroot Vale]] and [[Session 134 (DuFr)]] establish an invasion and victory central to the Alliance’s subsequent survival. Choose whether to update the DR 1749 article, defer with `status/gameupdate/dufr`, or preserve the earlier snapshot and decide whether to remove that tag. Copy-ready update: “On DR 1749-08-12, the Alliance’s militias and [[Rangers]], aided by [[Stoneborn]] forces and the [[Dunmar Fellowship]], defeated the [[Iron Fang]] invasion in the [[Battle of Heartroot Vale]], preserving the Alliance and the [[Heartroot]] from the [[Empress of Chaos]].” If retaining a layered earlier article, propose this passage within `%%^Date:1749-08-12%%` and `%%^End%%`; do not apply the visibility change automatically.
 

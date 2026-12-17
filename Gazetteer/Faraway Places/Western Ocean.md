@@ -51,7 +51,7 @@ Little is known of the history of the oceans, although halfling songs speak of t
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Western Ocean, language: unknown}
+- {name: Western Ocean, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

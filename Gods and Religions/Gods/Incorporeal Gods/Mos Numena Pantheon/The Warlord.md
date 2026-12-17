@@ -33,7 +33,7 @@ In mechanical terms, his clerics would usually be associated with the War or For
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Warlord, role: primary, language: unknown}
+- {name: The Warlord, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -20,7 +20,7 @@ These eyes were taken from the statue of Hralgar in [[Stormcaller Tower]], by [[
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Hralgar's Eyes", language: "unknown", pronunciation: "HRAL-garz eyez", notes: "The Hralgar component is recorded as HRAL-gar in [[Hralgar]] and [[Hralgar's Eyes Vision]], with language Giant. The complete possessive reading adds z and ordinary English eyes; the complete descriptive name has no established source language.", status: "proposed"}
+- {name: Hralgar's Eyes, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -41,6 +41,5 @@ Temporal coverage: a modern retrospective of the stone eyes, with campaign-scope
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `HRAL-garz eyez` in `Metadata:names:v1`. The Hralgar component is recorded as HRAL-gar in [[Hralgar]] and [[Hralgar's Eyes Vision]], with language Giant. The complete possessive reading adds z and ordinary English eyes; the complete descriptive name has no established source language. If accepted, set frontmatter `pronunciation: HRAL-garz eyez` and mark the entry `documented`; otherwise supply the preferred complete reading.
 - [ ] **Warning — correctness.source_attribution:** The link `[[Session 48 (DuFr)|recovered]]` points to the session in which the fellowship learned who held the eyes. [[Session 49 (DuFr)]] records their actual recovery on DR 1748-08-24. Replace only that citation with `[[Session 49 (DuFr)|recovered]]`; the existing event and prose can otherwise remain unchanged.
 %%^End%%

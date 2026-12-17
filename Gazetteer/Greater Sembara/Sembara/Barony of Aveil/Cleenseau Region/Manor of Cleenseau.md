@@ -1,17 +1,19 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place]
 typeOf: realm
 typeOfAlias: manor
 created: 1651
 name: Manor of Cleenseau
+pronunciation: Klen-sew
 whereabouts: Barony of Aveil
 dm_owner: mike
 dm_notes: none
 POV: modern
 ---
 # The Manor of Cleenseau
+*(Klen-sew)*
 > [!taelgar-header]
 > (manor, in Barony of Aveil)
 
@@ -22,25 +24,9 @@ The manor consists of the town of [[Cleenseau]] itself, two hamlets: [[Taviose]]
 A small market fee is also collected from several of the town markets, from anyone selling in the markets, including the food vendors along [[Char Street]] and the main town market east of the [[Market Gate (Cleenseau)]].
 
 %%^Metadata:names:v1%%
-- {name: "Manor of Cleenseau", language: "unknown", pronunciation: "MAN-er uv Klen-sew", status: "proposed", notes: "Complete-form proposal combines ordinary English Manor of with the accepted Klen-sew pronunciation in [[Cleenseau]]; the language of the complete form is not established."}
+- {name: Manor of Cleenseau, language: Sembaran, pronunciation: Klen-sew, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern manorial geography and revenue arrangements, with the grant after the Third Hobgoblin War treated as historical background.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Recorded supported primary-name metadata without changing accepted frontmatter pronunciation; normalized frontmatter formatting.
-- Recorded the article viewpoint and concise temporal coverage in persistent metadata.
-- Corrected 2 objective spelling, grammar, or punctuation defects.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `MAN-er uv Klen-sew` in `Metadata:names:v1`. The proposed complete form combines ordinary English `Manor of` with [[Cleenseau]]'s accepted `Klen-sew` component. It has not been independently documented as a complete reading, and its full source language remains unknown. If accepted, copy it to frontmatter and mark the entry documented; otherwise supply the preferred form.
 %%^End%%

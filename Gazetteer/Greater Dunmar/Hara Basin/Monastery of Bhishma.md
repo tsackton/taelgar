@@ -35,7 +35,7 @@ In 1748, [[Dunmar Fellowship]] came to the monastery, seeking to learn more abou
 %%SECRET[v2:aa7c3753b406fa4c6350c34386700ff0]%%
 
 %%^Metadata:names:v1%%
-- {name: "Monastery of Bhishma", language: "unknown", pronunciation: "MON-uh-steh-ree uv BHEESH-ma", notes: "Proposed complete form combines an ordinary English reading of Monastery of with the accepted BHEESH-ma pronunciation in [[Bhishma]]; the full title language is not established.", status: "proposed"}
+- {name: Monastery of Bhishma, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -61,7 +61,6 @@ Temporal coverage: a broadly modern description of the surviving monastery compl
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `MON-uh-steh-ree uv BHEESH-ma` in the primary name entry. This complete-form proposal combines ordinary English Monastery of with the accepted `BHEESH-ma` pronunciation recorded in [[Bhishma]], rather than deriving a new pronunciation of the deity's name. Accept by setting `status: documented` and copying the accepted complete pronunciation to frontmatter, or revise the English prefix; retain `language: unknown` unless the full title's language is established.
 - [ ] **Warning — coverage.established_fact_missing:** The visible account describes the complex and former headquarters without stating its abandonment or surviving spiritual guardians. [[Session 20 (DuFr)]] describes the monastery as lost after the order's failed ritual, [[Session 22 (DuFr)]] explicitly describes it as abandoned, and [[Session 23 (DuFr)]] establishes the ghosts guarding the tower and the last master, Karmana. These define the site's current reference role. Copy-ready paragraph: `By DR 1748, the monastery had been abandoned by the [[Order of the Awakened Soul]] after the [[Awakened Soul Disaster]]. Ghostly defenders continued to guard the tower and the [[Hall of Stories]], including [[Karmana]], the monastery's last master.` Keep the DR 1748 observation explicit and do not infer a precise abandonment year or a later restoration from these sources.
 
 ### DM evidence

@@ -46,7 +46,7 @@ In art, the Night Queen is often depicted as the protector of the dead and of sp
 %% In mechanical terms, her clerics would usually be associated with the Grave or Twilight domains. %%
 
 %%^Metadata:names:v1%%
-- {name: The Night Queen, language: unknown}
+- {name: The Night Queen, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -20,7 +20,7 @@ A mace, once owned by Fausto, stolen from him after he betrayed the Dunmar Fello
 %%SECRET[v2:e711e89a35c6cb0fdd7312ea5049e8de]%%
 
 %%^Metadata:names:v1%%
-- {name: Mace of Terror, language: unknown}
+- {name: Mace of Terror, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

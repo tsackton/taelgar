@@ -21,9 +21,9 @@ Kaikkea is an ancient god. Her worship dates to well before [[The Downfall]], am
 
 %%^Metadata:names:v1%%
 - {name: Kaikkea, role: primary, language: unknown, pronunciation: KAI-key-ah, status: documented}
-- {name: Great Ocean Mother, role: epithet, language: unknown}
-- {name: Water of Life, role: epithet, language: unknown}
-- {name: Eternal Source, role: epithet, language: unknown}
+- {name: Great Ocean Mother, role: epithet, language: Common, status: documented}
+- {name: Water of Life, role: epithet, language: Common, status: documented}
+- {name: Eternal Source, role: epithet, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

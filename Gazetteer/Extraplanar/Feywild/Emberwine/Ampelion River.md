@@ -6,12 +6,14 @@ typeOf: waterway
 typeOfAlias: river
 name: Ampelion River
 aliases: [Revelwater, Everpouring Draught]
+pronunciation: am-PEH-lee-on
 whereabouts: Emberwine
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Ampelion River
+*(am-PEH-lee-on)*
 > [!taelgar-header]
 > (river, in Emberwine)
 
@@ -28,9 +30,9 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Ampelion River", language: "unknown", pronunciation: "am-PEH-lee-on RIV-er", status: "proposed", notes: "Proposed from the lyrical Fey naming guidance in [[Languages]], which notes Classical Greek influence among existing Fey names but leaves the Sylvan analogue undetermined: ordinary m, p, l, and n; e as in bet; i as ee; separate final on; provisional stress on PEH; River retains its ordinary English reading. This is neither an established source language nor an accepted pronunciation."}
-- {name: "Revelwater", role: "alias", language: "unknown"}
-- {name: "Everpouring Draught", role: "alias", language: "unknown"}
+- {name: Ampelion River, language: Sylvan, pronunciation: am-PEH-lee-on, status: documented}
+- {name: Revelwater, role: alias, language: Common, status: documented}
+- {name: Everpouring Draught, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,7 +56,6 @@ Temporal coverage: broadly modern reference geography and use of the river in Em
 
 - [ ] **Warning — coverage.established_fact_missing:** The final public sentence says effects on Material Plane natives are not recorded, but [[Session 119 (DuFr)]] describes mortal travellers growing drowsy and mentally clouded while walking beside the river, under the combined warmth and intoxicating wine-scented air. Replace the no-record statement with: ‘Along the riverbank, the warmth and intoxicating wine-scented air can make travellers from the Material Plane drowsy and cloud their minds.’ [[Session 120 (DuFr)]] separately records that overindulgence in Emberwine's fey wine gradually erodes memories; it does not establish that a single draught of river water immediately causes memory loss. Keep that distinction if adding the latter information, and preserve any campaign knowledge restriction selected by the human.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new primary name entry proposes `am-PEH-lee-on RIV-er`. The packet's [[Languages]] guidance leaves the Sylvan analogue undetermined, asks for lyrical names, and notes Classical Greek influence among existing Fey names, with Polynesian or Hawaiian only possible inspiration. This proposal uses ordinary m/p/l/n, e as in ‘bet’, i as ‘ee’, a separate final ‘on’, provisional stress on PEH and the ordinary English ‘River’. No name-specific language or accepted pronunciation was found. Confirm or replace the proposal; if accepted, copy it to frontmatter and mark the entry `documented`. The transparent English aliases need no separate pronunciation guides.
 
 - [ ] **Warning — metadata.map_location_missing:** The required source and outlet entries are present but both `locator` values are blank. The consulted place and campaign records do not supply supported mapped endpoints. Have a human supply the appropriate map/locator for each endpoint; keep the existing typed skeleton until positions are known rather than guessing world hexes.
 %%^End%%

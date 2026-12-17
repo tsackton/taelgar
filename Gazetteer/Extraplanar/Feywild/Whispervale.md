@@ -18,7 +18,7 @@ Whispervale is a land of mists and clouds hiding rocky mountain valleys, craggy 
 %% A misty land of hidden valleys and illusion, where voices echo strangely and no two paths lead to the same place twice. The realm's rulers never speak, yet their whispers are heard in every traveler’s mind. %%
 
 %%^Metadata:names:v1%%
-- {name: "Whispervale", language: unknown}
+- {name: Whispervale, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

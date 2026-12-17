@@ -33,7 +33,7 @@ See more:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Thornweald, language: unknown}
+- {name: Thornweald, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

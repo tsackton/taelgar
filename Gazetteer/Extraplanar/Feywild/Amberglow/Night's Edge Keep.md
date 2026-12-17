@@ -20,7 +20,7 @@ POV: modern
 %%SECRET[v2:da8076560e476f4d8d875a79f58004d4]%%
 
 %%^Metadata:names:v1%%
-- {name: "Night's Edge Keep", language: unknown}
+- {name: Night's Edge Keep, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

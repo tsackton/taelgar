@@ -28,7 +28,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Quicksteps", language: "unknown"}
+- {name: Quicksteps, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

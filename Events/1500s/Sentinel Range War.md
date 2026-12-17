@@ -23,7 +23,7 @@ The “Stone Titan” starter adventure may have taken place during this war; wh
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Sentinel Range War", language: "unknown"}
+- {name: Sentinel Range War, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

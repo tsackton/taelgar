@@ -48,7 +48,7 @@ In mechanical terms, her clerics would usually be associated with the Life or Pe
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Mother, language: unknown}
+- {name: The Mother, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

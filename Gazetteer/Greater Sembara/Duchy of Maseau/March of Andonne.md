@@ -5,12 +5,14 @@ tags: [place, status/check/errors, status/check/lint]
 typeOf: realm
 typeOfAlias: march
 name: March of Andonne
+pronunciation: ahn-DON
 whereabouts: Duchy of Maseau
 dm_owner: none
 dm_notes: none
 POV: 1750
 ---
 # The March of Andonne
+*(ahn-DON)*
 > [!taelgar-header]
 > (march, in Duchy of Maseau)
 
@@ -34,7 +36,7 @@ This area, south of the Duchy of Maseau, has no formal rulers or organized polit
 %%
 
 %%^Metadata:names:v1%%
-- {name: March of Andonne, role: primary, language: unknown, pronunciation: MARCH of ahn-DON, status: proposed, notes: The title words use their ordinary Common reading; Andonne is read by the documented southern Sembaran French analogue, with a silent final e and stress on the final syllable. Exact in-world phonology is not established.}
+- {name: March of Andonne, language: Isinguese, pronunciation: ahn-DON, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,6 +54,5 @@ Temporal coverage: a DR 1750 frontier description; the physical geography extend
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or correct the proposed pronunciation `MARCH of ahn-DON`. The title words use their ordinary Common reading; `Andonne` follows the documented southern Sembaran French analogue, but exact in-world phonology is not established. Candidate: if accepted, add `pronunciation: MARCH of ahn-DON` to frontmatter and mark the persistent entry `status: documented`; otherwise correct the persistent pronunciation, derivation note, and status together.
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared DR 1750 Notes comment contains a coherent public-safe boundary and settlement synthesis. [[Andonne]], [[Andonne Plain]], and [[Maseau - Dunmar Road]] corroborate the western settlement pattern and the river's eastern condition. Candidate: `By DR 1750, the March is a lightly settled frontier extending from Maseau south to the [[Andonne]], with most castles and towns concentrated along the [[Maseau - Dunmar Road]] and the western stretches of the river. Farther east, the Andonne becomes ash-choked and unsafe before reaching [[Lake Aeulian]].`
 %%^End%%

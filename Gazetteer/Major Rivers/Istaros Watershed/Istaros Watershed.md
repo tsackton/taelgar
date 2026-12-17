@@ -1,9 +1,10 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place]
 typeOf: watershed
 name: Istaros Watershed
+pronunciation: ISS-tah-rohs
 whereabouts:
   - {type: home, location: Taelgar, linkText: in}
 dm_owner: none
@@ -11,6 +12,7 @@ dm_notes: none
 POV: modern
 ---
 # The Istaros Watershed
+*(ISS-tah-rohs)*
 > [!taelgar-header]
 > (watershed, in Taelgar)
 
@@ -35,28 +37,9 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Istaros Watershed",language: "unknown",status: "proposed",pronunciation: "ISS-tah-rohs WAW-ter-shed",notes: "Complete-form proposal combining the accepted Istaros pronunciation in [[Istaros]] with the ordinary English word watershed. Exact pronunciation of the complete name is not independently recorded."}
+- {name: Istaros Watershed, language: Isinguese, pronunciation: ISS-tah-rohs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern, after the Great War; selected older realms provide historical context without narrowing the present geographic frame.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Removed trailing horizontal whitespace on changed prose or the former end-of-file boundary.
-- Normalized frontmatter and recorded explicit identity where previously supplied by the filename.
-- Corrected the objective grammar error in “central first to vast elven realm”.
-- Normalized the legacy capitalization of the reserved Campaign:none sentinel.
-- Added persistent name metadata, preserving accepted pronunciations and keeping unaccepted readings proposed.
-- Recorded POV: modern and concise temporal coverage in persistent metadata.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or correct `ISS-tah-rohs WAW-ter-shed` for Istaros Watershed. Complete-form proposal combining the accepted Istaros pronunciation in [[Istaros]] with the ordinary English word watershed. Exact pronunciation of the complete name is not independently recorded. If accepted, mark this name entry `documented` and copy the accepted primary pronunciation into frontmatter; otherwise replace it with the intended pronunciation while preserving established name context.
 %%^End%%

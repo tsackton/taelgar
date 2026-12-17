@@ -21,7 +21,7 @@ When [[Delwath]] was found, wandering in the desert by [[Pava]] and [[Avaras]], 
 [[Delwath]] wore his old armor for some time; later, Delwath [[Session 82 (DuFr)|leaves the armor]] with [[Umli]], who removes the [[Inkaye]] fragment and purifies it, so it can take a new enchantment, returning the now non-magical armor to [[Delwath]]. The [[Inkaye]] is later used by [[Faldrak Bronzehammer|Faldrak]] to [[Session 87 (DuFr)|construct the planar prism]] at the [[Elemental Forge]].
 
 %%^Metadata:names:v1%%
-- {name: "Delwath's Elven Breastplate", language: "unknown", pronunciation: "DEL-wahths EL-ven BREST-playt", notes: "The Tolkien-Elvish analogue in [[Languages]] guides Delwath: e as in bed, a as in father, w as in English, unvoiced th as in thin, and first-syllable stress; the remaining words and possessive use ordinary English. The spelling does not establish exact in-world phonology, so the complete reading is proposed.", status: "proposed"}
+- {name: Delwath's Elven Breastplate, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -42,7 +42,6 @@ Temporal coverage: a modern retrospective account through the removal of the ink
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry has a proposed complete pronunciation, "DEL-wahths EL-ven BREST-playt". The Tolkien-Elvish analogue in [[Languages]] guides Delwath: e as in bed, a as in father, w as in English, unvoiced th as in thin, and first-syllable stress; the remaining words and possessive use ordinary English. The spelling does not establish exact in-world phonology, so the complete reading is proposed. Accept it by copying this pronunciation to frontmatter and changing the entry status to documented, or replace it with the preferred complete reading.
 
 - [ ] **Warning — metadata.classification_inconsistent:** The existing subTypeOf: magic conflicts with the final paragraph, which describes Umli returning nonmagical armor after removing the inkaye. [[Gifts and Purchases]] corroborates that result. Choose whether this page represents the armor across its history or its later mundane state. For a current-state profile, remove subTypeOf: magic while retaining the historical magic in prose; for an intentionally magical-era profile, retain the field and explicitly anchor that profile before the removal. No classification or visibility change has been applied.
 %%^End%%

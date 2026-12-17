@@ -22,8 +22,8 @@ Halfling sailors in [[Tollen]] and elsewhere sometimes speak of the faraway isla
 %% more to say from DM notes, and legends could be expanded %%
 
 %%^Metadata:names:v1%%
-- {name: Eastern Isles, language: unknown}
-- {name: Wandering Isles, role: alias, language: unknown}
+- {name: Eastern Isles, language: Common, status: documented}
+- {name: Wandering Isles, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

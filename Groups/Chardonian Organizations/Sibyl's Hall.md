@@ -26,7 +26,7 @@ potential reason for current day lack of funds: decline in power of religious or
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Sibyl's Hall", language: unknown}
+- {name: Sibyl's Hall, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

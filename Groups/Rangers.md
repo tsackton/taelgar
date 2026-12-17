@@ -76,7 +76,7 @@ However other stories are possible, and it is also possible that current-day Ran
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Rangers, language: unknown}
+- {name: Rangers, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -13,7 +13,7 @@ POV: modern
 A small silver jewelry box, decorated with a poem about far-seeing written in Drankorian in an elegant, flowing script. Inside are five large pearls, each painted to resemble an eye.
 
 %%^Metadata:names:v1%%
-- {name: Pearls of Far Sight, language: unknown}
+- {name: Pearls of Far Sight, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -49,7 +49,7 @@ The Scepter of Command was destroyed in 1748, by [[Dunmar Fellowship]]. It was i
 %%SECRET[v2:3ceb21c04f713d70adaafa646693ad0b]%%
 
 %%^Metadata:names:v1%%
-- {name: Scepter of Command, language: unknown}
+- {name: Scepter of Command, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

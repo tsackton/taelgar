@@ -21,7 +21,7 @@ invented as a hook for a Great Library adventure, but may make a comeback, not s
 %%
 
 %%^Metadata:names:v1%%
-- {name: Havoc Host, language: unknown}
+- {name: Havoc Host, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

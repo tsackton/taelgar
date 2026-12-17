@@ -26,7 +26,7 @@ The mesa itself is alive, as long as the [[Heart of Shakun]] remains within it, 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Red Mesa, language: unknown}
+- {name: Red Mesa, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

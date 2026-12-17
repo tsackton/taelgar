@@ -23,8 +23,8 @@ The entrance to [[Airion's Secret Lair]] stands at the summit, within the quiet 
 %%
 
 %%^Metadata:names:v1%%
-- {name: Mount Graybane, language: unknown}
-- {name: Mt. Graybane, language: unknown, role: abbreviation}
+- {name: Mount Graybane, language: Common, status: documented}
+- {name: Mt. Graybane, role: abbreviation, language: Common, status: documented}
 - {name: Bald Mountain, language: unknown, role: historical, notes: "Former name before the summit cloud gave the mountain its current name, according to Dinia and Legend Lore in [[Great Library Session Notes - Arc 6]].", status: documented}
 %%^End%%
 

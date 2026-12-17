@@ -20,7 +20,7 @@ The Faculty of Metaphysics is one of the five graduate faculties of the [[Univer
 Its models and classifications, such as the [[Standard Multiversal Model]], are widely taught across Chardon’s scholarly world.
 
 %%^Metadata:names:v1%%
-- {name: Faculty of Metaphysics, language: unknown}
+- {name: Faculty of Metaphysics, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

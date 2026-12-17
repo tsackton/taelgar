@@ -30,7 +30,7 @@ See: [[Session 8 - GL - Adventure]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Lonely Watchtower, language: unknown}
+- {name: Lonely Watchtower, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

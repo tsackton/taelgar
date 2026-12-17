@@ -19,7 +19,7 @@ Western Dunmar is a productive agricultural region, occupying the flat lands of 
 This is a land of savannas and rice paddies, small villages and semi-nomadic pastoralists, with strongly seasonal rainfall peaking during the summer monsoon. Winters are mostly dry, with warm afternoons, cool nights, and occasional morning fog, giving way to a brutally hot, dry season before the monsoon returns.
 
 %%^Metadata:names:v1%%
-- {name: "Western Dunmar", language: "unknown", pronunciation: "WES-tern DUN-mar", status: "proposed", notes: "Dunmar is documented as DUN-mar in [[Dunmar]]; Western follows ordinary Common. The complete compound guide awaits acceptance."}
+- {name: Western Dunmar, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -38,7 +38,6 @@ Temporal coverage: a pre-settlement 1740s regional portrait, with Nayahar descri
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The complete guide `WES-tern DUN-mar` is proposed from the documented `DUN-mar` in [[Dunmar]] and the ordinary Common reading of Western. If accepted, copy `pronunciation: WES-tern DUN-mar` to frontmatter and change the persistent entry to `status: documented`; otherwise supply the intended complete guide.
 
 - [ ] **Warning — coverage.later_material_change:** Nayahar is presented without qualification as “the administrative center and Samraat court of Dunmar”. [[Chardon-Dunmar War#Settlement and Ramifications]] establishes that the July 25th, DR 1749 settlement divided Dunmar, with Karnas retaining a southern realm around the Nayan Floodplains; [[Session 129 (DuFr)]] independently records the division. This changes the political context of the region and its court. Choose to update that description and temporal coverage, defer with an appropriate human-applied game-update tag, or intentionally retain the pre-settlement article. Copy-ready addition for an updated account: “Under the settlement of July 25th, DR 1749, [[Nayan Karnas]] retained a southern realm centered on the [[Nayan Floodplains]], while [[Sura]] held northern and central Dunmar.” A corresponding bounded replacement for the earlier court clause is “[[Nayahar]], the seat of the [[Nayan Dynasty]] and its Samraat court”. Confirm the intended post-settlement speaking frame before applying it.
 

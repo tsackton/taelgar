@@ -55,8 +55,8 @@ The Charmheart family of halflings traditionally has made the trip to Dunmar eve
 %%
 
 %%^Metadata:names:v1%%
-- {name: Charmhearts, language: unknown}
-- {name: Charmheart, role: alias, language: unknown}
+- {name: Charmhearts, language: Common, status: documented}
+- {name: Charmheart, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

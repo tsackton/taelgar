@@ -33,7 +33,7 @@ The exact mechanics would require further study to understand, but there are a f
 %%
 
 %%^Metadata:names:v1%%
-- {name: Liquid Wood, language: unknown}
+- {name: Liquid Wood, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

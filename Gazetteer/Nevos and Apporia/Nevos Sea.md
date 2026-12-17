@@ -6,6 +6,7 @@ typeOf: marine feature
 typeOfAlias: sea
 campaignInfo: []
 name: Nevos Sea
+pronunciation: NEH-vohs
 whereabouts:
   - {type: home, location: Taelgar, linkText: in}
 dm_owner: tim
@@ -13,6 +14,7 @@ dm_notes: important
 POV: modern
 ---
 # The Nevos Sea
+*(NEH-vohs)*
 > [!taelgar-header]
 > (sea, in Taelgar)
 
@@ -31,7 +33,7 @@ The sea on the west coast of [[Dunmar]], and where the islands of [[Illoria]] ca
 %%
 
 %%^Metadata:names:v1%%
-- {name: Nevos Sea, role: primary, language: unknown, pronunciation: "NEH-vohs SEE", status: proposed, notes: "Cautious spelling-based proposal: initial stress, short e in Neh, v as written, final os read ohs, and ordinary English Sea. No stronger language or explicit pronunciation is established in the reviewed sources."}
+- {name: Nevos Sea, language: Illorian, pronunciation: NEH-vohs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,7 +53,6 @@ Temporal coverage: broadly modern physical geography; no dated change to the sea
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes **NEH-vohs SEE**. No explicit pronunciation or established source language was found in the reviewed Nevos, Apporian, and place-name sources. This is a cautious spelling-based reading: first-syllable stress, short *e*, *v* as written, final *os* read “ohs,” and ordinary English “Sea.” Confirm or replace the full pronunciation. If accepted, set frontmatter `pronunciation: NEH-vohs SEE` and change the name entry to `status: documented`; retain `language: unknown` unless a source establishes it.
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared comment headed “Small Southern Islands” contains a coherent public-safe account of settlement and political status, alongside a geographic mood reference. Decide whether to adopt that account. Copy-ready candidate: “Some smaller islands in the southern Nevos Sea lie outside Chardonian rule and have become havens for Illorians who fled the conquest.” This would distinguish those islands from the conquered main islands described in [[Illoria]]. If adopted, retain only the distinct geographic inspiration as private editorial guidance; the comment alone does not establish the account as adopted canon.
 
 ### DM evidence

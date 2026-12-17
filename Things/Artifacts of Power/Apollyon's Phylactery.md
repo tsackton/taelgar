@@ -2,7 +2,7 @@
 lintedAt: "2026-10-19T00:07:38-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: "", endStatus: "unmade by the [[Dunmar Fellowship]] on"}
-tags: [object, status/check/lint]
+tags: [object]
 typeOf: dagger
 destroyed: 1749-05-24
 name: "Apollyon's Phylactery"
@@ -26,35 +26,9 @@ The seven souls bound within, named in Apollyon’s notes: [[Antonius Patrius]],
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Apollyon's Phylactery", language: "unknown", pronunciation: "ah-pol-LEE-onz fuh-LAK-tuh-ree", status: "proposed", notes: "The possessive component follows the accepted ah-pol-LEE-on in [[Apollyon]]; phylactery uses its ordinary English reading, with stress on LAK. The complete compound is a proposal, not a separately recorded pronunciation."}
+- {name: Apollyon's Phylactery, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a modern retrospective account of the phylactery's creation and destruction, including the Dunmar Fellowship's recovery and unmaking of it in DR 1749; the creation and recovery are not continuous coverage of the intervening centuries.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added an explicit name and `knownTo: [dufr]`; the article and [[Session 113 (DuFr)]] and [[Session 115 (DuFr)]] establish the party's direct possession and destruction of the phylactery.
-- Added persistent name metadata with a proposed complete pronunciation, retaining unknown name language.
-- Added `POV: modern` and temporal coverage for the retrospective artifact account; normalized frontmatter order.
-
-### Validated judgments
-- The creation, seven victims, recovery, and destruction are supported by the shared victim biographies, [[Apollyon's Soulbinding Manacles Vision]], [[Session 113 (DuFr)]], and [[Session 115 (DuFr)]].
-- Confirmed local sources support the existing positive `dm_notes` attestation; no private contents are copied into this report.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** The complete name has no recorded accepted pronunciation. The persistent entry proposes `ah-pol-LEE-onz fuh-LAK-tuh-ree`, using the accepted `ah-pol-LEE-on` in [[Apollyon]] for the possessive and the ordinary English reading of “phylactery,” stressed on `LAK`. This is a composite proposal, not an independently recorded title pronunciation. Accept or correct it; if accepted, add `pronunciation: ah-pol-LEE-onz fuh-LAK-tuh-ree` to frontmatter and set the entry to `status: documented`.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Leveling]]
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Apollyon Dopplegangers]]
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Circular Island/OLD/Apollyon Tower Notes]]
-- [[_DM_/_Dunmari Frontier/Session 111-117 (Drankor)/Session 113 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/The Story of Apollyon and Cha'mutte]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 81 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 95 - DM Notes]]
 %%^End%%

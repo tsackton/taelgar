@@ -12,7 +12,7 @@ POV: undated
 %%SECRET[v2:64350a130e3a1f01c37c7a92927052e5]%%
 
 %%^Metadata:names:v1%%
-- {name: "Apollyon's Crystal Ball", language: unknown, pronunciation: "ah-pol-LEE-onz KRIS-tuhl bawl", notes: "Possessive of the pronunciation documented in [[Apollyon]], followed by the ordinary English words.", status: proposed}
+- {name: Apollyon's Crystal Ball, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -35,5 +35,4 @@ Temporal coverage: the object has no visible article from which to establish a m
 ### Open findings
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Drankorian Treasure]] identifies the place of recovery, and [[Apollyon's Crystal Ball Vision]] depicts the ball taking shape. Add a short account keeping the creation attributed to the vision. Suggested text: “The [[Dunmar Fellowship]] recovered [[Apollyon]]’s crystal ball from [[Apollyon's Temple]]. In a [[Apollyon's Crystal Ball Vision|vision in the Mirror of the Past]], they saw the emperor in his tower on the [[Circular Island]], chanting as energy from his crown gathered into the sphere.”
-- [ ] **Warning — metadata.names_unresolved_status:** Review `ah-pol-LEE-onz KRIS-tuhl bawl`. The possessive adds a voiced z to the accepted `ah-pol-LEE-on` in [[Apollyon]]. The remainder uses ordinary English pronunciation. If accepted, copy the full form to frontmatter and mark the name entry documented.
 %%^End%%

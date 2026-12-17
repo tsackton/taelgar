@@ -6,6 +6,7 @@ typeOf: holy site
 typeOfAlias: monastery
 ancestry: Dunmari
 name: Lakan Monastery
+pronunciation: LAH-kahn
 affiliations:
   - {org: Laka, type: primary}
 whereabouts: Tokra
@@ -14,6 +15,7 @@ dm_notes: important
 POV: modern
 ---
 # The Lakan Monastery
+*(LAH-kahn)*
 > [!taelgar-header]
 > (monastery, in Tokra)
 
@@ -34,7 +36,7 @@ There is a small lay archive, run by [[Kassi]], which mostly contains copies of 
 %%SECRET[v2:171f8821f3ba8ea3b9521c59b962b93c]%%
 
 %%^Metadata:names:v1%%
-- {name: "Lakan Monastery", language: "unknown", pronunciation: "lah-KAHN MON-uh-stehr-ee", notes: "Proposed using the Persian option in the Dunmari cultural guidance in [[Languages]]: Lakan has open ah vowels, sounded l/k/n consonants and final-syllable stress; Monastery uses its ordinary English reading. A Hindi-leaning LAH-kahn is an alternative. The complete name's language, vowel lengths and intended stress are not established.", status: "proposed"}
+- {name: Lakan Monastery, language: Dunmari, pronunciation: LAH-kahn, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -58,7 +60,6 @@ Temporal coverage: broadly modern description of the monastery's layout, religio
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `lah-KAHN MON-uh-stehr-ee` in the new persistent name entry. It uses the Persian option in [[Languages]]' Dunmari cultural guidance: open ah vowels and sounded l/k/n consonants in Lakan, with final-syllable stress, followed by the ordinary English reading of Monastery. A Hindi-leaning `LAH-kahn` is an alternative for the first word. Neither the name's language nor its exact vowel lengths and stress is established. If accepted, copy `pronunciation: lah-KAHN MON-uh-stehr-ee` to frontmatter and set the entry to `status: documented`; otherwise supply the intended complete pronunciation.
 - [ ] **Warning — correctness.cross_note_conflict:** The opening paragraph places the monastery about 3 1/2 miles south of [[Tokra]], while Tokra's visible description says “perhaps five miles south of Tokra”. These are different approximate distances, and the sources do not establish different measuring routes or endpoints. Confirm the intended distance and align the reference descriptions in a separately scoped edit if needed. A copy-ready distance-neutral opening, if preferred pending that decision, is: “The Lakan monastery stands on a hill south of [[Tokra]], overlooking the River [[Hara]]. The ancient road from Tokra winds up the cliffs approaching the monastery.”
 - [ ] **Suggestion — editorial.prose_clarity:** The workshop paragraph begins “In between the shrines and the main building to the north, on the other side of Tokra, are three workshops.” It places the same workshops within the monastery grounds and apparently across the city, without making the intended relationship clear. [[Session 34 (DuFr)]] and [[Session 35 (DuFr)]] locate Basu's workshop at the monastery and connect it to the ruins beneath it, but do not settle this sentence's north/south wording. Confirm the layout. If the intended location is the north side of the monastery, use: “Three workshops stand between the shrines and the northern side of the main building.” Otherwise state the intended separate location explicitly; preserve the following account of their planar-energy craft.
 

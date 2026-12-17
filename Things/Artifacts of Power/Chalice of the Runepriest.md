@@ -53,7 +53,7 @@ It was found when the [[Dwarves]] fleeing the destruction of the kingdom of [[Ar
 - (DR:: 1748-10-05): The Chalice of the Runepriest is returned to its rightful place in [[Tharn Todor]]
 
 %%^Metadata:names:v1%%
-- {name: Chalice of the Runepriest, language: unknown}
+- {name: Chalice of the Runepriest, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

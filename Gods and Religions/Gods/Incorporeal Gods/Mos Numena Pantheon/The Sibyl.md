@@ -39,8 +39,8 @@ The Sibyl's wand is typically depicted as a simple wand, with a sleek shaft that
 
 
 %%^Metadata:names:v1%%
-- {name: The Sibyl, language: unknown}
-- {name: Sibyl, role: alias, language: unknown}
+- {name: The Sibyl, language: Common, status: documented}
+- {name: Sibyl, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

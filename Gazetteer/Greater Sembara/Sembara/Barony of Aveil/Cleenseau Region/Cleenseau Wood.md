@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place]
 typeOf: forest
 name: Cleenseau Wood
 whereabouts: Barony of Aveil
@@ -20,25 +20,9 @@ Historically, there was a fey portal to the realm of [[Duskmire]] about eight mi
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Cleenseau Wood", language: "unknown", pronunciation: "Klen-sew WOOD", status: "proposed", notes: "Complete-form proposal combines the accepted Klen-sew pronunciation in [[Cleenseau]] with ordinary English wood; the language of the complete form is not established."}
+- {name: Cleenseau Wood, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern forest geography and use, with a Date:1720 layer recounting the portal's intermittent openings and closure in October DR 1720.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Recorded supported primary-name metadata without changing accepted frontmatter pronunciation; normalized frontmatter formatting.
-- Recorded the article viewpoint and concise temporal coverage in persistent metadata.
-- Corrected 2 objective spelling, grammar, or punctuation defects.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `Klen-sew WOOD` in `Metadata:names:v1`. [[Cleenseau]] records the accepted `Klen-sew` component; `wood` uses ordinary English. The assembled complete form remains proposed, and its source language remains unknown. If accepted, copy it to frontmatter and mark it documented; otherwise supply the preferred complete reading.
 %%^End%%

@@ -28,7 +28,7 @@ The Archives primarily hold historical records from the [[Dharajun dynasty]], wi
 Access to the archives is restricted. Formally, permission is required from the Head Priest of [[Tokra]], the highest civil authority in the city, but in practice the Chief Archivist manages access to the records stored within.
 
 %%^Metadata:names:v1%%
-- {name: Archives of Tokra, language: unknown, pronunciation: AR-kivez uhv TOHK-raa, status: proposed, notes: "Proposed complete pronunciation: ordinary English 'Archives of' (Archives rhymes with hives) plus TOHK-raa for Tokra, using the Hindi option in Languages' Dunmari cultural guidance (monophthong oh, plain t/k/r, long final aa, initial stress). The Persian option could instead favor final-stressed tohk-RAH. The name's specific language and accepted pronunciation are not documented."}
+- {name: Archives of Tokra, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,7 +49,6 @@ Temporal coverage: broadly modern reference description of the Archives’ build
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise the complete proposed pronunciation `AR-kivez uhv TOHK-raa` in `Metadata:names:v1`. No accepted pronunciation for the Tokra component was found in the place note or the relevant source records. The ordinary English words “Archives of” use `AR-kivez uhv` (Archives rhymes with hives); for Tokra, [[Languages]] supplies Hindi or other Indo-Iranian (Persian) cultural guidance for Dunmari names. The preferred Hindi-informed proposal uses a monophthong oh, plain t/k/r, long final aa, and initial stress; a Persian-informed alternative could favor final-stressed `tohk-RAH`. These are proposals, and the name’s specific language remains unknown. If accepted, add `pronunciation: AR-kivez uhv TOHK-raa` to frontmatter and mark the entry documented; otherwise record the accepted form.
 - [ ] **Suggestion — consistency.place_name:** The opening paragraph locates the Archives across “the Dharajun Plaza” from the temple, whereas [[Tokra#Jita's Square]] calls the central plaza containing the temple, Archives, and palace “Jita's Square”; [[Session 36 (DuFr)]] also uses Jita's Square for the approach to the Archives. Confirm whether these are alternate names for the same plaza or an inconsistent designation. If Jita's Square is the intended form, replace only “across the Dharajun Plaza from the Temple of Tokra” with “across Jita's Square from the Temple of Tokra”. If both names are valid, document their equivalence rather than silently choosing one.
 
 ### DM evidence

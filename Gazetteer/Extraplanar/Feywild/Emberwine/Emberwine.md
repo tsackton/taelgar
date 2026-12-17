@@ -23,7 +23,7 @@ Emberwine is a fey realm, south of [[Amberglow]], west of the [[Sunset Gate]], a
 %%SECRET[v2:450028a5c7bc6a146ee41b582a8a581a]%%
 
 %%^Metadata:names:v1%%
-- {name: Emberwine, language: unknown}
+- {name: Emberwine, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

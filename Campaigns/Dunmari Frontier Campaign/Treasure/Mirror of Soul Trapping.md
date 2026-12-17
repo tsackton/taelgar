@@ -85,7 +85,7 @@ Reading the book that Ulfgar got for you from the [[Great Library]] on magical m
 %%SECRET[v2:cdb45d349a56af3d4ffb10fd4b5465aa]%%
 
 %%^Metadata:names:v1%%
-- {name: Mirror of Soul Trapping, language: unknown}
+- {name: Mirror of Soul Trapping, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

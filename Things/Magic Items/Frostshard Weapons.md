@@ -22,7 +22,7 @@ Frostshard Weapons are constructed from the teeth and sinews of ice worms, and a
 %% mechanically these should typically be just a +1 weapon %%
 
 %%^Metadata:names:v1%%
-- {name: Frostshard Weapons, language: unknown}
+- {name: Frostshard Weapons, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -18,7 +18,7 @@ POV: modern
 The Faculty of Theology is one of the five graduate faculties of the [[University of Chardon]].
 
 %%^Metadata:names:v1%%
-- {name: Faculty of Theology, language: unknown}
+- {name: Faculty of Theology, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

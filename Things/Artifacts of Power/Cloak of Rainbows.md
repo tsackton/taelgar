@@ -49,8 +49,8 @@ The cloak also has the power to silence divine magic in a wide radius, should th
 %%
 
 %%^Metadata:names:v1%%
-- {name: Cloak of Rainbows, language: unknown}
-- {name: Mantle of Protection, role: alias, language: unknown}
+- {name: Cloak of Rainbows, language: Common, status: documented}
+- {name: Mantle of Protection, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

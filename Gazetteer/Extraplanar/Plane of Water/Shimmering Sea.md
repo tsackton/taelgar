@@ -16,7 +16,7 @@ POV: modern
 The Shimmering Sea is a region of the [[Elemental Plane of Water]], described by planar geographers as a light-filled expanse of warm waters, with extensive floating coral reefs and vast mats of tangled seagrass.
 
 %%^Metadata:names:v1%%
-- {name: Shimmering Sea, language: unknown}
+- {name: Shimmering Sea, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

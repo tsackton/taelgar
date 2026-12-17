@@ -42,7 +42,7 @@ The journeys of the Flaming Tempest were reconstructed from the log records by [
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Flaming Tempest, language: unknown}
+- {name: Flaming Tempest, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

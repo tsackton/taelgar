@@ -18,7 +18,7 @@ POV: modern
 The Faculty of History is one of the five graduate faculties of the [[University of Chardon]]. It is among the principal authorities in Chardon on the chronology and legacy of the [[Drankorian Empire]]. 
 
 %%^Metadata:names:v1%%
-- {name: Faculty of History, language: unknown}
+- {name: Faculty of History, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

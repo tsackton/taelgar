@@ -25,7 +25,7 @@ The Eight Divines are:
 * [[The Wildling]] (nonbinary deity of nature and elements)
 
 %%^Metadata:names:v1%%
-- {name: Eight Divines, language: unknown}
+- {name: Eight Divines, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

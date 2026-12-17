@@ -2,16 +2,18 @@
 lintedAt: "2026-10-19T00:07:38-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: ""}
-tags: [object, status/check/lint]
+tags: [object]
 typeOf: material
 ancestry: Skaer
 name: Skaer Steel
+pronunciation: SKAIR
 knownTo: [dufr]
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Skaer Steel
+*(SKAIR)*
 > [!taelgar-header]
 > (Skaer material)
 
@@ -59,28 +61,9 @@ Example properties that can be added to armor:
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Skaer Steel", language: "unknown", pronunciation: "SKAIR STEEL", status: "proposed", notes: "Proposal uses the Norwegian branch of the Skaegish guidance in [[Languages]], treating ae as an ae/æ-like vowel, retaining sk and r, with ordinary English steel. A Finnish reading could separate a and e (SKAH-ehr); no exact Skaegish phonology or accepted pronunciation is recorded."}
+- {name: Skaer Steel, language: Skaegish, pronunciation: SKAIR, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference prose about Skaer production and the material's properties; the shared mechanics are preserved as Dunmar campaign guidance.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added the explicit name and `knownTo: [dufr]` from the existing campaign evidence.
-- Added persistent name metadata and `POV` with temporal coverage; normalized frontmatter order while preserving existing values.
-- Corrected “A exceptionally” to “An exceptionally” in the existing mechanical comment.
-
-### Validated judgments
-- The visible account establishes the steel's producers, unusual manufacture, lightness, edge, and weapon use. The shared weapon and armor rules remain DM mechanics.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Review `SKAIR STEEL` in the persistent name block. No accepted pronunciation is recorded in [[Skaer]]. The proposal follows the Norwegian branch of the Skaegish analogue in [[Languages]] (“Finnish or Norwegian, with some Swedish influences”): it treats `ae` as an æ-like vowel rendered “AIR,” retains the written `sk` cluster and `r`, and uses ordinary English “steel.” A Finnish-oriented reading could instead separate `a` and `e`, approximately `SKAH-ehr`; the analogue does not settle exact Skaegish phonology. If accepted, set `pronunciation: SKAIR STEEL` and change the name entry to `status: documented`; otherwise supply the intended full reading.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 76 - DM Notes]]
 %%^End%%

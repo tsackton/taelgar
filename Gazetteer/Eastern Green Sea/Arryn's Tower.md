@@ -32,7 +32,7 @@ Meta/DM notes and campaign interactions:
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Arryn's Tower", language: "unknown", pronunciation: "AIR-inz TOW-er", status: "proposed", notes: "The tower is named for Arryn of Tollen ([[Arryn]]). Proposed from the Tollish English analogue, with possible Germanic or Slavic loans, in [[Languages]]: Arryn like Aaron with first-syllable stress, possessive s voiced z, and ordinary English Tower. The exact name language and pronunciation are unrecorded."}
+- {name: Arryn's Tower, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,7 +51,6 @@ Temporal coverage: broadly modern geographic and architectural reference prose; 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `AIR-inz TOW-er` in the persistent name entry. [[Arryn]] establishes the owner's Tollender context; [[Languages]] gives Tollish an English analogue with possible Germanic or Slavic loans. The proposal reads Arryn like Aaron with initial stress, voices the possessive as z, and uses ordinary English Tower. This is an analogue-informed proposal, not a recorded pronunciation or proof of the name's language. If accepted, set `pronunciation: AIR-inz TOW-er` and mark the entry `documented`.
 - [ ] **Warning — correctness.unsupported_claim:** The three visible paragraphs assert a lantern-top, weathered galleries, pine/coral surroundings, welcome sigils, a specified library and observatory, regular scholarly access, and local pilot/supply customs. [[Session 66 (DuFr)]] and [[Arryn]] support the island tower, dock/path, residence, upper-room experiments, and planar research, but do not establish those additional particulars; the pine island and coral atoll in the session are separate stops on the approach. The shared comment also asserts normal and post-rescue operating arrangements not established by the recorded closing of the portal. Verify the added details from an authoritative source or replace only the unsupported account with this supported core: “[[Arryn|Arryn of Tollen]] lives in a tower on a small island in the northern [[Eastern Isles]]. A long dock and a path lead to the tower. Inside are an audience chamber, kitchens and servants' quarters, and upper rooms used for research into the [[Mirror Realm]].” Preserve any distinct DM guidance separately, with its uncertainty and source attribution.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The ordinary comment's bullet beginning `- Practical:` repeats the approach, entry-custom, and research claims already in the visible article. Remove that one repeated bullet after resolving the evidence question above; retain the dated [[Session 66 (DuFr)]] pointer and distinct DM guidance. Do not treat the duplicated assertions as independent corroboration.
 

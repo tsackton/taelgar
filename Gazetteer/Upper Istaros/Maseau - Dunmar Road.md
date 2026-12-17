@@ -4,11 +4,13 @@ lintVersion: "3.5"
 tags: [place, status/check/mike, status/check/lint, status/check/metadata]
 typeOf: road
 name: Maseau - Dunmar Road
+pronunciation: mah-ZOH
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Maseau - Dunmar Road
+*(mah-ZOH)*
 > [!taelgar-header]
 > (road)
 
@@ -37,7 +39,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Maseau - Dunmar Road", role: "primary", language: "unknown", pronunciation: "mah-ZOH DUN-mar ROHD", status: "proposed", notes: "Complete-name proposal combines the accepted Maseau pronunciation in [[Duchy of Maseau]] and accepted Dunmar pronunciation in [[Dunmar]] with ordinary English Road. The complete compound itself is not recorded as an accepted pronunciation, and its name language is not established."}
+- {name: Maseau - Dunmar Road, language: Sembaran, pronunciation: mah-ZOH, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -61,5 +63,4 @@ Temporal coverage: broadly modern route and travel conditions, including the sto
 
 - [ ] **Warning — metadata.map_location_missing:** The required road map block has its two unordered endpoints, but both `locator` values are blank. Supply verified world-map coordinates for Cassons and the high pass described in the article in the existing entries; no coordinate has been inferred.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the complete proposal `mah-ZOH DUN-mar ROHD`, assembled from the accepted component pronunciations in [[Duchy of Maseau]] (`mah-ZOH`) and [[Dunmar]] (`DUN-mar`), plus ordinary English Road. This uses direct recorded component pronunciations, not a new analogue derivation, but the complete compound is not yet adopted. If accepted, copy it to frontmatter and mark the existing entry `documented`; otherwise correct both together.
 %%^End%%

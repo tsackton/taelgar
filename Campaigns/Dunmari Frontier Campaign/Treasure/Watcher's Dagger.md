@@ -17,7 +17,7 @@ POV: modern
 This magical dagger is decorated with an elaborate eye motif on the hilt, and is associated with the [[Eyes of Vedmakov|Okolov]].
 
 %%^Metadata:names:v1%%
-- {name: "Watcher's Dagger", language: unknown}
+- {name: Watcher's Dagger, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

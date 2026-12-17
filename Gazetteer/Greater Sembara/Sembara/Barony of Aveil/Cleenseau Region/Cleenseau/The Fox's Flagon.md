@@ -25,7 +25,7 @@ The inn was founded during [[Cleenseau|Cleenseau's]] boom after the [[Third Hobg
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: The Fox’s Flagon, language: unknown}
+- {name: The Fox’s Flagon, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

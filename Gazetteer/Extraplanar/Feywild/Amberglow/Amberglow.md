@@ -27,7 +27,7 @@ There are, however, some pockets of the [[Cloudspinner]]'s court that remain. [[
 %%SECRET[v2:f9d0ceab5e525f0fd7e5dbdf9d2a79dd]%%
 
 %%^Metadata:names:v1%%
-- {name: Amberglow, language: unknown}
+- {name: Amberglow, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

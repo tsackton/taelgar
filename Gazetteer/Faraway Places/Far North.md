@@ -53,7 +53,7 @@ Little is known of the history of this region, although [[Vimfrost's War]] was p
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Far North, language: unknown}
+- {name: Far North, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -18,7 +18,7 @@ POV: modern
 The Barony of Dunfry is the southern of the two frontier baronies along the [[Western Wall of Sembara]].
 
 %%^Metadata:names:v1%%
-- {name: "Barony of Dunfry", language: "unknown", pronunciation: "BAIR-uh-nee of DUN-fry", status: "proposed", notes: "Preferred English-analogue proposal for this western Sembaran name under [[Languages]]: ordinary Barony of, short u in Dun, final fry as in English fry, and stress on Dun. The documented French analogue for southern Sembaran could change the u and final y; exact language and in-world phonology are not established."}
+- {name: Barony of Dunfry, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -40,5 +40,4 @@ Temporal coverage: broadly modern identification of the frontier barony along th
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Western Marches]] identifies Dunfry as a major military district responsible for the South Watch and the southern wall and North Fork forts. That defining function is absent from the one-sentence barony article. Candidate: “The barony is a major military district responsible for the South Watch, which guards the southern half of the [[Western Wall of Sembara]] and maintains forts along the north branch of the [[Enst]].” Retain the existing geographical identification; no foundation date is established by this addition.
-- [ ] **Warning — metadata.names_unresolved_status:** Review the persistent proposed complete pronunciation `BAIR-uh-nee of DUN-fry`. The English analogue available for Sembaran in [[Languages]] supports ordinary Barony of, short u in Dun, final fry as in English fry, and stress on Dun. French influence could give different u and final-y sounds; the name’s language and exact phonology remain unestablished. Accept it by copying the complete reading to frontmatter and marking the entry documented, or revise the persistent proposal.
 %%^End%%

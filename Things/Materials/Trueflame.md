@@ -28,7 +28,7 @@ Established that it:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Trueflame, language: unknown}
+- {name: Trueflame, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -21,7 +21,7 @@ It was taken from [[Agata's Lair]] by the [[Dunmar Fellowship]] and gifted to [[
  %%SECRET[v2:b0dd651ac8b1d7fafb0da0e04182465a]%%
 
 %%^Metadata:names:v1%%
-- {name: Medusa Blade, language: unknown}
+- {name: Medusa Blade, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

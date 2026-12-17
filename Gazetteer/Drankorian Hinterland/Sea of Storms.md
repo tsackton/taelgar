@@ -18,7 +18,7 @@ POV: modern
 The nearly-unnavigable sea south of [[Greater Dunmar]] and the [[Drankorian Hinterland]], wracked by storms and dangers. The few ships that manage to cross it often return with strange riches and delicacies from the south.
 
 %%^Metadata:names:v1%%
-- {name: Sea of Storms, role: primary, language: unknown, status: inferred, notes: Ordinary English-form descriptive name; no pronunciation guide is needed and its in-world source language is not established.}
+- {name: Sea of Storms, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

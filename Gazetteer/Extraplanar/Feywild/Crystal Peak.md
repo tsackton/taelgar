@@ -23,7 +23,7 @@ POV: modern
 A strange mountain made of solid crystal and gemstones, between the [[Feywild]] domains of [[Fortune's Rest]] and [[Shimmersong]]. The mountain is a source of magical power, and is guarded by a strange fey named [[Illaran]].
 
 %%^Metadata:names:v1%%
-- {name: "Crystal Peak", language: unknown}
+- {name: Crystal Peak, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

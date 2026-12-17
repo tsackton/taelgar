@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T06:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place]
 typeOf: holy site
 typeOfAlias: temple
 name: Temple of the Wanderer (Tollen)
@@ -23,27 +23,9 @@ The Temple of the Wanderer in [[Tollen]] is one of the largest and most ambitiou
 > *Temple of the Wanderer above the street*
 
 %%^Metadata:names:v1%%
-- {name: "Temple of the Wanderer (Tollen)",language: "unknown",pronunciation: "TEM-puhl uhv thuh WAHN-der-er (TOL-en)",status: "proposed",notes: "The descriptive words use ordinary English. Tollen follows a proposed reading from the regional Tollish English analogue in Languages: initial stress, o as in doll, and a reduced second syllable. The specific name language and exact in-world pronunciation are not established."}
+- {name: Temple of the Wanderer (Tollen), language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography and physical character; no narrower speaking position is required by the visible account.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Canonicalized frontmatter and added a proposed primary name entry.
-- Added broadly modern POV and persistent temporal guidance.
-
-### Validated judgments
-- The visible architecture and location are proportionate to this landmark note.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Review the complete proposed pronunciation `TEM-puhl uhv thuh WAHN-der-er (TOL-en)` in `Metadata:names:v1`. The descriptive title uses ordinary English words; the Tollen component follows the regional Tollish English analogue in [[Languages]], with initial stress, o as in doll, and a reduced second syllable. This is an analogue-informed proposal, not established in-world phonology; the specific name language remains `unknown`. If accepted, copy the pronunciation to frontmatter and change the entry to `status: documented`; otherwise supply the intended pronunciation.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Tollen DM Notes]]
 %%^End%%

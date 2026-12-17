@@ -33,7 +33,7 @@ The goblin bandit lair in [[Addermarch - Session 04]] (see: [[Session 4 - DM Not
 %%
 
 %%^Metadata:names:v1%%
-- {name: Highmoor, language: unknown}
+- {name: Highmoor, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

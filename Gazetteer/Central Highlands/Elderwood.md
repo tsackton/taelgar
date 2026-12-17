@@ -24,7 +24,7 @@ The forest's broad, low foothills have mild, rainy winters. Summer brings region
 %%tons of notes from OneNote to copy%%
 
 %%^Metadata:names:v1%%
-- {name: Elderwood, language: unknown}
+- {name: Elderwood, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

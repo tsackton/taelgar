@@ -29,7 +29,7 @@ Canon details are simply that it exists.
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Darkwood Keep", language: "unknown"}
+- {name: Darkwood Keep, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

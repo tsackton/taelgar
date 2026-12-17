@@ -23,7 +23,7 @@ The knife is somehow associated with Gazankoa, and possession of it brings dange
 
 
 %%^Metadata:names:v1%%
-- {name: Blood Knife, language: unknown}
+- {name: Blood Knife, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
