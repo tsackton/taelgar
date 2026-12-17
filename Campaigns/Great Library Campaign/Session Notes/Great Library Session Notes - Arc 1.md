@@ -37,7 +37,7 @@ Our heroes decide to head to the [[Goldpeak Mines|Forge of Fire]], a part of an 
 ## Adventure 2: The Stonemaster Scroll
 ### Session 2
 
-[[Samso]] and [[Adrik]] meet another member of the [[Great Library]] adventurers’ team, [[Aglath]] the Goliath Fighter, at [[The Purple Pig]] in [[Voltara]]. With the map from Archivist [[Lyra]], they set forth to find the [[Stonemaster Scroll]]. Traveling north across the [[Erbalta Plains]], they encounter a few [[Orcs]] before arriving at the [[Crystal Cavern|cave]] where the scroll is hidden. After defeating some puzzled orc guards, a cursed swarm of tiny orcs, and a magically shrunken hill giant, they find the scroll is a large stone chest. [[Samso]] recovers a shrunken black bear which he names [[Friend]].
+[[Samso]] and [[Adrik]] meet another member of the [[Great Library]] adventurers’ team, [[Aglath]] the Goliath Fighter, at [[The Purple Pig]] in [[Voltara]]. With the map from Archivist [[Lyra]], they set forth to find the [[Stonemaster Scroll]]. Traveling north across the [[Erbalta Plains]], they encounter a few [[Orcs]] before arriving at the [[Crystal Cavern|cave]] where the scroll is hidden. After defeating some puzzled orc guards, a cursed swarm of tiny orcs, and a magically shrunken hill giant, they find the scroll. [[Samso]] recovers a shrunken black bear which he names [[Friend]].
 ### Events
 
 - (DR:: 1747-04-08): [[Samso]], [[Brelith]], and [[Adrik]] arrive in [[Voltara]]. 
