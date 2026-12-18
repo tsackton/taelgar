@@ -21,7 +21,7 @@ The Little Valmont is a small tributary of the [[Valmont]], joining it north of 
 %% Naming discussion: [[2026-08-04 - Northern Forest Hills and River Names]] proposed Brenne (BREN), Orvane (or-VAHN), and Little Valmont. A preference was expressed for Little Valmont or Orvane. %%
 
 %%^Metadata:names:v1%%
-- {name: "Little Valmont", role: "primary", language: "Common", status: "documented", notes: "Pronunciation proposal pending human acceptance: LIT-ul VAL-mont. Common uses Modern English; Little is ordinary English and Valmont is adapted with initial stress, short a/o, and pronounced final t. The existing documented name, language, role, and status are preserved."}
+- {name: "Little Valmont", role: "primary", language: "Common", pronunciation: "VAL-mont", status: "proposed", notes: "Pronunciation proposal pending human acceptance: LIT-ul VAL-mont. Common uses Modern English; Little is ordinary English and Valmont is adapted with initial stress, short a/o, and pronounced final t. The existing documented name, language, role, and status are preserved."}
 %%^End%%
 
 %%^Metadata:map:v2%%

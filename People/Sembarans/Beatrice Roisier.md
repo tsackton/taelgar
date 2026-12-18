@@ -19,7 +19,7 @@ POV: 1720s
 Beatrice Roisier is a maid in the household of [[Emeric Daverre]] in [[Peydon]]. She is elegant, loyal, and non-confrontational.
 
 %%^Metadata:names:v1%%
-- {name: Beatrice Roisier, language: Sembaran, pronunciation: BEE-ah-trees RWAH-zyeh, status: documented}
+- {name: Beatrice Roisier, language: Sembaran, pronunciation: BEE-ah-trees RWAH-zyeh, status: disputed}
 %%^End%%
 
 %%^povNotes:v1%%
