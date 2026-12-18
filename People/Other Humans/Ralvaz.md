@@ -7,6 +7,7 @@ gender: male
 campaignInfo:
   - {campaign: grli, type: rescued, date: 1747-06-11}
 name: Ralvaz
+pronunciation: "RAL-vaz"
 whereabouts:
   - {type: home, location: Voltara}
   - {type: away, end: 1747-06-11, location: Lonely Watchtower}
@@ -16,13 +17,14 @@ dm_notes: none
 POV: 1740s
 ---
 # Ralvaz
+*(RAL-vaz)*
 > [!taelgar-header]
 > (human, he/him, lives in Voltara)
 
 Ralvaz is a mine captain from the chalyte mines near [[Voltara]]. He was caught up in the early raids by [[Grumella's Horde]] on [[Voltara]] trade, and was kept as a prisoner at the [[Lonely Watchtower]] by [[Raluhk]] until he was rescued by the [[Silver Tempests]].
 
 %%^Metadata:names:v1%%
-- {name: "Ralvaz", language: "Chardonian", pronunciation: "RAL-vaz", notes: "Cautious spelling-based proposal: short a in both syllables, pronounced v and final z, with initial stress; no name-specific language or accepted pronunciation is recorded.", status: "proposed"}
+- {name: "Ralvaz", language: "Chardonian", pronunciation: "RAL-vaz", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -43,6 +45,5 @@ Temporal coverage: a DR 1740s portrait of a Voltara mine captain after his rescu
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `RAL-vaz` in the name block. No established language or accepted pronunciation was found; this cautious spelling reading uses short a in both syllables, pronounced v and final z, and initial stress. Accept or replace it before copying it to frontmatter.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing header uses `%%^Campaign:grli%%`; [[Campaign Registry]] identifies `grli` as the canonical Great Library code. Replace only that opening marker with `%%^Campaign:grli%%`, retaining its text, position, and closing marker. This visibility-sensitive marker has been left for human approval.
 %%^End%%

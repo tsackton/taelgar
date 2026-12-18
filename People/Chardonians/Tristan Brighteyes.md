@@ -7,12 +7,14 @@ species: human
 ancestry: Chardonian
 gender: male
 name: Tristan Brighteyes
+pronunciation: "TREES-tahn"
 knownTo: [dufr]
 dm_owner: none
 dm_notes: none
 POV: 1749
 ---
 # Tristan Brighteyes
+*(TREES-tahn)*
 > [!taelgar-header]
 > (human, Chardonian, he/him)
 
@@ -21,7 +23,7 @@ A young Windcaller and advisor to [[Mitus Verina Auratan]].
 %%SECRET[v2:6452e9701ea7ea40ebcbab043813c763]%%
 
 %%^Metadata:names:v1%%
-- {name: Tristan Brighteyes, language: Chardonian, pronunciation: TREES-tahn, status: proposed, notes: "Chardonian given name with a clear i as in [[Amelia]]. Brighteyes is a descriptive Common surname."}
+- {name: Tristan Brighteyes, language: Chardonian, pronunciation: TREES-tahn, status: "documented", notes: "Chardonian given name with a clear i as in [[Amelia]]. Brighteyes is a descriptive Common surname."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -6,6 +6,7 @@ species: human
 born: 1730
 gender: female
 name: Scordith
+pronunciation: "SKOR-dith"
 affiliations:
   - {org: Silver Tempests, end: 1747-06-09}
 whereabouts:
@@ -18,6 +19,7 @@ dm_notes: none
 POV: 1747
 ---
 # Scordith
+*(SKOR-dith)*
 > [!taelgar-header]
 > (human, she/her, b. 1730)
 
@@ -30,7 +32,7 @@ After traveling to help some centaurs deal with a curse with [[Adrik]], [[Samso]
 %%SECRET[v2:4a7de520e8a49b5aaf42ce08c8b4027f]%%
 
 %%^Metadata:names:v1%%
-- {name: "Scordith",language: "Chardonian",pronunciation: "SKOR-dith",notes: "Cautious spelling-based proposal because no name-specific pronunciation or source language is established: initial sc as sk, or as in horn, short i, final unvoiced th as in thin, and first-syllable stress.",status: "proposed"}
+- {name: "Scordith", language: "Chardonian", pronunciation: "SKOR-dith", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,5 +54,4 @@ Temporal coverage: a retrospective account through Scordith's disappearance in D
 ### Open findings
 
 - [ ] **Warning — correctness.internal_conflict:** The first paragraph places Scordith in the monastery at age six “for the next twelve years,” implying departure at eighteen, but the next paragraph says she fled at sixteen. With born: 1730, eighteen would also fall after the DR 1747 adventures recorded in [[Great Library Session Notes - Arc 1]]. Resolve the intended chronology. If the stated escape age and birth year are retained, the copy-ready correction is: “Scordith was raised in the monastery for the next ten years.” Otherwise reconcile the age, duration, and birth year together; no chronology has been silently changed.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the spelling-based pronunciation proposal `SKOR-dith` in the persistent name block. No explicit pronunciation or established name-language was found: the proposal reads initial sc as sk, or as in “horn,” short i, and unvoiced th as in “thin,” with first-syllable stress. If accepted, add `pronunciation: SKOR-dith` to frontmatter and mark the entry documented; otherwise provide the intended pronunciation.
 %%^End%%

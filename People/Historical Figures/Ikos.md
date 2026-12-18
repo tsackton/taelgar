@@ -9,12 +9,14 @@ died: 1
 campaignInfo:
   - {campaign: grli, type: learned of, date: 1747-07-24}
 name: Ikos
+pronunciation: "EE-koss"
 knownTo: [grli]
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Ikos
+*(EE-koss)*
 > [!taelgar-header]
 > (human, Chardonian, he/him)
 
@@ -23,7 +25,7 @@ Ikos was a Chardonian warrior who fought during the [[Great War]]. He is remembe
 History does not record precisely Ikos' fate, though many believe he died fighting to protect [[Amani]] with [[Azzan]].
 
 %%^Metadata:names:v1%%
-- {name: "Ikos", language: "Chardonian", pronunciation: "EE-koss", notes: "The Chardonian analogue in [[Languages]] is Italian or Latin with occasional Classical Greek loans. This proposal keeps the written k hard, reads i as ee and o as a pure short o, and stresses the first syllable of the two-syllable name. Exact in-world vowel length is unrecorded.", status: "proposed"}
+- {name: "Ikos", language: "Chardonian", pronunciation: "EE-koss", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -45,5 +47,4 @@ Temporal coverage: modern retrospective account of Great War tradition and its a
 
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The header uses `%%^Campaign:grli%%`, and `campaignInfo` uses `GL`; [[Campaign Registry]] resolves both to `grli`. Replace those two values with `grli` together, preserving the date and enclosed header text. This proposal leaves the existing campaign block unchanged until the representation is approved.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `EE-koss`. The Chardonian analogue in [[Languages]] is Italian or Latin with occasional Classical Greek loans. This proposal keeps the written k hard, reads i as ee and o as a pure short o, and stresses the first syllable of the two-syllable name. Exact in-world vowel length is unrecorded. Confirm or revise the pronunciation, then mark the entry documented and copy the accepted primary pronunciation to frontmatter.
 %%^End%%

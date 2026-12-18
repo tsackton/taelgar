@@ -6,6 +6,7 @@ typeOf: settlement
 typeOfAlias: city
 campaignInfo: []
 name: Voltara
+pronunciation: "vol-TAH-rah"
 whereabouts:
   - {type: primary, location: Greater Voltara}
   - {type: secondary, location: Northwest Coast}
@@ -14,6 +15,7 @@ dm_notes: important
 POV: 1747
 ---
 # Voltara
+*(vol-TAH-rah)*
 > [!taelgar-header]
 > (city, in Greater Voltara / Northwest Coast)
 
@@ -73,7 +75,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Voltara, language: Chardonian, pronunciation: vol-TAH-rah, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}
+- {name: Voltara, language: Chardonian, pronunciation: vol-TAH-rah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -98,7 +100,6 @@ Temporal coverage: a late DR 1747 portrait of the walled chalyte city after Grum
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `vol-TAH-rah` only as a cautious spelling-based reading because the sources do not establish the name's language or pronunciation. Review the proposal; if accepted, add `pronunciation: vol-TAH-rah` to frontmatter and change the entry to `status: documented`, or replace it with the accepted form and derivation.
 - [ ] **Warning — coverage.established_fact_missing:** [[Battle of Voltara]] and [[Grumella's War]] establish a defining DR 1747 siege and victory that the city article reduces to the unexplained destruction of one inn. Add after the overview: `In DR 1747, [[Grumella's Horde]] besieged Voltara. The city's defenders, aided by the [[Silver Tempests]] and their allies, broke the siege at the [[Battle of Voltara]], where [[Grumella]] was killed.`
 - [ ] **Warning — coverage.later_material_change:** [[Great Library Session Notes - Arc 5]] records that by DR 1752 the [[Northern Provinces]] had split from the [[Chardonian Empire]] and Voltara was in political chaos, while the opening still presents Voltara as an imperial city. Choose one: update the article and `POV`; defer the change and retain `status/gameupdate/gl`; or intentionally preserve the DR 1747 snapshot and then review that status tag. If updating, revise the opening into a historical frame and add: `By DR 1752, the [[Northern Provinces]] had split from the [[Chardonian Empire]], and Voltara was in political chaos. The city's resulting government and physical condition are not yet established.`
 
