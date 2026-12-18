@@ -34,7 +34,7 @@ In January 1720, Corrine survived a failed expedition against the undead eel in 
 > *Corrine Morphokamia*
 
 %%^Metadata:names:v1%%
-- {name: Corrine Morphokamia, language: Drankorian, pronunciation: kor-REE-neh mor-foh-KAH-mee-ah, status: documented, notes: "Corrine means maiden or girl. Morphokamia likely derives from morph (transformation) and kamia (work or toil), roughly Transformation Worker. Possibly a chosen name. See [[An Evening in Corrine's House - Authored Turns]]."}
+- {name: Corrine Morphokamia, language: Drankorian, pronunciation: kor-REE-neh mor-foh-KAH-mee-ah, status: documented, notes: "Corrine means maiden or girl. Corrine has used her first name for as long as she can remember. Morphokamia likely derives from morph (transformation) and kamia (work or toil), roughly Shape Toiler or Transformation Worker. Possibly a chosen name. See [[An Evening in Corrine's House - Authored Turns]]."}
 %%^End%%
 
 %%^povNotes:v1%%
