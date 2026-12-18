@@ -8,7 +8,7 @@ typeOfAlias: labyrinth
 campaignInfo:
   - {campaign: chasm, type: visited, date: 1730-01-25}
 name: "Zeyfa's Labyrinth"
-pronunciation: ZAY-fahz LAB-uh-rinth
+pronunciation: ZAY-fah
 whereabouts:
   - {type: primary, location: Zeyfa's Realm}
 knownTo: [chasm]
@@ -17,7 +17,7 @@ dm_notes: none
 POV: 1730
 ---
 # Zeyfa's Labyrinth
-*(ZAY-fahz LAB-uh-rinth)*
+*(ZAY-fah)*
 > [!taelgar-header]
 > (labyrinth, in Zeyfa's Realm)
 
@@ -26,7 +26,7 @@ Zeyfa's Labyrinth is an icebound maze inside [[Zeyfa's Realm]], associated with 
 %% probably more could be said %%
 
 %%^Metadata:names:v1%%
-- {name: Zeyfa's Labyrinth, language: Common, pronunciation: ZAY-fah, status: documented, notes: "Pronunciation recorded in [[Zeyfa]]."}
+- {name: Zeyfa's Labyrinth, language: Old Zimkovan, pronunciation: ZAY-fah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

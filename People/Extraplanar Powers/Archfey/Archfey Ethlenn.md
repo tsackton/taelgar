@@ -6,6 +6,7 @@ typeOf: archfey
 gender: female
 name: Archfey Ethlenn
 aliases: [Queen of the Evening Mist]
+pronunciation: ETH-len
 affiliations:
   - {org: "Twilight's Grace", type: leader, title: Queen}
 whereabouts: "Twilight's Grace"
@@ -14,6 +15,7 @@ dm_notes: important
 POV: modern
 ---
 # Archfey Ethlenn
+*(ETH-len)*
 > [!taelgar-header]
 > (archfey, she/her)
 

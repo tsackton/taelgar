@@ -16,3 +16,7 @@ pronunciation: AHZ-kahr
 > (village, in Forest of Dreams)
 
 %% need to check names and decide where the [[Forest of Dreams]] actually is %%
+
+%%^Metadata:names:v1%%
+- {name: Azkar, language: Deno'qai, pronunciation: AHZ-kahr, status: documented}
+%%^End%%

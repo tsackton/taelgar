@@ -200,7 +200,7 @@ Major features include a major river, large forests to the east against the Sent
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Greater Chardon", role: "primary", language: "Drankorian", pronunciation: "CHAR-din", notes: the name Chardon dates to the Drankorian Empire, though it is possible the pronunciation has drifted over time, this is not decided, status: "documented"}
+- {name: "Greater Chardon", role: "primary", language: "Drankorian", pronunciation: "CHAR-din", notes: "the name Chardon dates to the Drankorian Empire, though it is possible the pronunciation has drifted over time, this is not decided", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

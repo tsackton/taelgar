@@ -6,6 +6,7 @@ typeOf: archfey
 gender: male
 name: Lord Umbraeth
 aliases: [Gloomshaper]
+pronunciation: um-BRAYTH
 affiliations:
   - {org: Duskmire, type: leader, title: Master}
 whereabouts:
@@ -17,6 +18,7 @@ dm_notes: important
 POV: modern
 ---
 # Lord Umbraeth
+*(um-BRAYTH)*
 > [!taelgar-header]
 > (archfey, he/him)
 
@@ -31,7 +33,7 @@ POV: modern
 Lord Umbraeth, the Gloomshaper, is the ruler of [[Duskmire]].
 
 %%^Metadata:names:v1%%
-- {name: "Umbraeth", language: "Sylvan", pronunciation: "um-BRAYTH", status: "documented"}
+- {name: Umbraeth, language: Sylvan, pronunciation: um-BRAYTH, status: documented}
 - {name: "Gloomshaper", role: "alias", language: "Common", status: "documented"}
 %%^End%%
 

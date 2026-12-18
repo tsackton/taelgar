@@ -28,8 +28,7 @@ Wellby attempts to read lips and gives a halting phonetic translation, not well 
 %%SECRET[v2:71a787b8630153b035249c971489d2d8]%%
 
 %%^Metadata:names:v1%%
-- {name: Hralgar's Eyes Vision, role: primary, language: Common, status: documented, notes: Descriptive title inherited from the subject Hralgar.}
-- {name: Hralgar, role: component, language: Giant, pronunciation: HRAL-gar, status: documented}
+- {name: Hralgar's Eyes Vision, language: Giant, pronunciation: HRAL-gar, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

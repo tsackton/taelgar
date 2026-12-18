@@ -28,7 +28,7 @@ vibe is kind of lore bard
 %%
 
 %%^Metadata:names:v1%%
-- {name: Eukos the Wanderer, language: Chardonian, pronunciation: "YOO-kohs ", status: documented, role: name component}
+- {name: Eukos the Wanderer, language: Chardonian, pronunciation: YOO-kohs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

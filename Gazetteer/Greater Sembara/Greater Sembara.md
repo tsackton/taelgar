@@ -123,7 +123,7 @@ _See also: [[List of Places in Greater Sembara]]_
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Greater Sembara, language: Sembaran, pronunciation: "GRAY-ter sem-BAH-rah", documented: proposed}
+- {name: Greater Sembara, language: Sembaran, pronunciation: sem-BAH-rah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

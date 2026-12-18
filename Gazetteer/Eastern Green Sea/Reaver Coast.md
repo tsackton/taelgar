@@ -20,7 +20,7 @@ The Reaver Coast occupies the eastern point of [[Irrla]], where competing hobgob
 
 %%^Metadata:names:v1%%
 - {name: Reaver Coast, role: primary, language: Common, status: documented}
-- {name: Tengravar, role: primary, pronunciation: TENG-rah-vahr, language: Katonylev, status: documented, notes: meaning “Sea-Hold” or “Dominion of the Open Water.”}
+- {name: Tengravar, role: endonym, language: Katonylev, pronunciation: TENG-rah-vahr, meaning: Sea-Hold or Dominion of the Open Water, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

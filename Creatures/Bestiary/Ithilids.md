@@ -4,6 +4,7 @@ lintVersion: "3.5"
 tags: [creature]
 name: Ithilids
 aliases: [Mindflayer, Mind Flayer, Illithid]
+pronunciation: IH-thih-lidz
 dm_owner: joint
 dm_notes: none
 POV: modern
@@ -57,7 +58,7 @@ Mike's speculative notes on types of mind flayers suggests that it would be sens
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Ithilids", language: "unknown", pronunciation: "IH-thih-lidz", status: "documented"}
+- {name: Ithilids, language: unknown, pronunciation: IH-thih-lidz, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

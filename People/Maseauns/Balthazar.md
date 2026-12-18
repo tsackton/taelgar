@@ -42,7 +42,7 @@ He was rescued by the [[Heroes of Cleenseau]] so invention of his post-rescue fa
 
 
 %%^Metadata:names:v1%%
-- {name: Balthazar, role: primary, language: unknown, pronunciation: BAL-thuh-zahr, notes: "Cautious spelling-based reading; no stronger language or pronunciation evidence was found.", status: proposed}
+- {name: Balthazar, language: Isinguese, pronunciation: BAL-thuh-zahr, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

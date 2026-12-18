@@ -6,11 +6,13 @@ tags: [group, status/check/mike, status/check/lint]
 typeOf: family
 ancestry: halfling
 name: Merriweathers
+pronunciation: MERR-ee-weh-therz
 dm_owner: mike
 dm_notes: none
 POV: modern
 ---
 # The Merriweathers
+*(MERR-ee-weh-therz)*
 > [!taelgar-header]
 > (halfling family)
 
@@ -41,7 +43,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Merriweathers", language: "unknown", pronunciation: "MERR-ee-weh-therz", status: "documented", notes: "The surname pronunciation MERR-ee-weh-ther is recorded in the frontmatter of [[Primrose Merriweather]] and [[Corrin Merriweather]]; this family plural adds the ordinary voiced z ending."}
+- {name: Merriweathers, language: Common, pronunciation: MERR-ee-weh-therz, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

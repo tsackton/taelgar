@@ -56,7 +56,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Roscombe", role: "primary", language: "Addermarian", pronunciation: "ROHS-kom", status: "documented", notes:  derived from ros (heath or moor) and combe (valley), indicating a valley on a heath}
+- {name: "Roscombe", role: "primary", language: "Addermarian", pronunciation: "ROHS-kom", status: "documented", notes: "derived from ros (heath or moor) and combe (valley), indicating a valley on a heath"}
 %%^End%%
 
 %%^povNotes:v1%%

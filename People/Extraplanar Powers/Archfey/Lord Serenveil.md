@@ -5,6 +5,7 @@ tags: [power, status/check/lint]
 typeOf: archfey
 gender: male
 name: Lord Serenveil
+pronunciation: SEH-ren-vayl
 affiliations:
   - {org: "Twilight's Edge", type: leader, title: Lord}
 knownTo: [adma, clee]
@@ -13,6 +14,7 @@ dm_notes: important
 POV: modern
 ---
 # Lord Serenveil
+*(SEH-ren-vayl)*
 > [!taelgar-header]
 > (archfey, he/him)
 
@@ -35,7 +37,7 @@ See [[Istarias]] page for more about what happened.
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Serenveil", language: "Sylvan", pronunciation: "SEH-ren-vayl", status: "documented"}
+- {name: Serenveil, language: Sylvan, pronunciation: SEH-ren-vayl, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

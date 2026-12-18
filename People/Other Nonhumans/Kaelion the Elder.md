@@ -21,7 +21,7 @@ Kaelion the Elder is a centaur artist, known for a painting imagining [[Pandemon
 %% no timing invented, could be still alive, long dead, from almost anywhere %%
 
 %%^Metadata:names:v1%%
-- {name: "Kaelion the Elder", language: "Centuar", pronunciation: "KYE-lee-on", status: "documented"}
+- {name: Kaelion the Elder, language: Centaur, pronunciation: KYE-lee-on, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

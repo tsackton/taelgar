@@ -6,14 +6,14 @@ typeOf: building
 subTypeOf: null
 typeOfAlias: manor
 name: Essford Manor
-pronunciation: ESS-ferd MAN-er
+pronunciation: ESS-ford
 whereabouts: Cleenseau
 dm_owner: mike
 dm_notes: color
 POV: modern
 ---
 # The Essford Manor
-*(ESS-ferd MAN-er)*
+*(ESS-ford)*
 > [!taelgar-header]
 > (manor, in Cleenseau)
 
@@ -44,7 +44,7 @@ The Cleenseau Dungeon consists of three levels:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Essford Manor, language: Sembaran, pronunciation: ESS-ferd MAN-er, status: proposed, notes: "The English-style -ford surname in [[Essfords]] supports the English analogue of Sembaran in [[Languages]]: ESS rhymes with mess, unstressed -ford is ferd, and Manor uses ordinary English stress. This proposed reading is not an established in-world pronunciation."}
+- {name: Essford Manor, language: Sembaran, pronunciation: ESS-ford, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

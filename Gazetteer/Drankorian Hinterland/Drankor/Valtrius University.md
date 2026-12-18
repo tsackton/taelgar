@@ -34,8 +34,7 @@ Valtrius University was one of the three major universities of [[Drankor]] in th
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Valtrius University, role: primary, language: Common, status: inferred, notes: Descriptive institutional title built from the Valtrius name.}
-- {name: Valtrius, role: name component, language: Drankorian, pronunciation: VAHL-tree-oos, status: documented}
+- {name: Valtrius University, language: Drankorian, pronunciation: VAHL-tree-oos, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

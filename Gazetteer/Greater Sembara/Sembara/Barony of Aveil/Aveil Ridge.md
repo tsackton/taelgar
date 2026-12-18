@@ -5,14 +5,14 @@ tags: [place]
 typeOf: topographical feature
 typeOfAlias: ridge
 name: Aveil Ridge
-pronunciation: Ah-vayl Ridge
+pronunciation: Ah-vayl
 whereabouts: Barony of Aveil
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Aveil Ridge
-*(Ah-vayl Ridge)*
+*(Ah-vayl)*
 > [!taelgar-header]
 > (ridge, in Barony of Aveil)
 
@@ -23,7 +23,7 @@ It is known for two things: as a guerilla redoubt used by Sembarans during the [
 During the [[Undead Attacks in Sembara]] the caves in the Aveil Ridge were haunted by hundreds of zombies that took several months to clear out.
 
 %%^Metadata:names:v1%%
-- {name: Aveil Ridge, language: Sembaran, pronunciation: Ah-vayl, status: documented, notes: The ridge’s header gives Ah-vayl.}
+- {name: Aveil Ridge, language: Sembaran, pronunciation: Ah-vayl, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

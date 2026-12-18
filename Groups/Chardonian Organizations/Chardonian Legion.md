@@ -5,12 +5,14 @@ tags: [group, status/gameupdate/grli, status/check/lint]
 typeOf: army
 ancestry: Chardonian
 name: Chardonian Legion
+pronunciation: char-DOH-nee-an
 whereabouts: Chardonian Empire
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Chardonian Legion
+*(char-DOH-nee-an)*
 > [!taelgar-header]
 > (Chardonian army)
 
@@ -62,7 +64,7 @@ After Grumella's defeat, the Legion's raids from northern forts can be read as t
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Chardonian Legion", language: "unknown", pronunciation: "char-DOH-nee-an LEE-jun", status: "documented", notes: "Full form combines the accepted pronunciation of Chardonian in [[Chardonian Empire]] with the ordinary English word Legion; the language of this full form is not explicitly established."}
+- {name: Chardonian Legion, language: Chardonian, pronunciation: char-DOH-nee-an, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
