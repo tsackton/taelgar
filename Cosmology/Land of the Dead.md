@@ -95,9 +95,9 @@ More brainstorming and discussion in backlinks and unlinked mentions.
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Land of the Dead, language: unknown, status: documented}
-- {name: River of Souls, role: alias, language: unknown, status: documented}
-- {name: Divine Veil, role: alias, language: unknown, status: documented}
+- {name: Land of the Dead, language: Common, status: documented}
+- {name: River of Souls, role: alias, language: Common, status: documented}
+- {name: Divine Veil, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

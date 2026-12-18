@@ -9,6 +9,7 @@ campaignInfo:
 born: null
 gender: male
 name: Gyles
+pronunciation: JILES
 whereabouts: Eastern Isles
 knownTo: [dufr]
 dm_owner: tim
@@ -16,13 +17,14 @@ dm_notes: color
 POV: 1748
 ---
 # Gyles
+*(JILES)*
 > [!taelgar-header]
 > (human, he/him, lives in Eastern Isles)
 
 An older man, who serves as [[Arryn]]’s steward. 
 
 %%^Metadata:names:v1%%
-- {name: "Gyles", language: "unknown", status: "documented"}
+- {name: "Gyles", language: "Tollish", pronunciation: "JILES", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

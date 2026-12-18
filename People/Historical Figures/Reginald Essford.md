@@ -10,6 +10,7 @@ gender: male
 title: Lord
 died: 1689
 name: Reginald Essford
+pronunciation: ESS-ford
 affiliations:
   - {org: Manor of Cleenseau, start: 1651, type: leader}
   - {org: Essfords, type: primary}
@@ -21,6 +22,7 @@ dm_notes: color
 POV: modern
 ---
 # Lord Reginald Essford
+*(ESS-ford)*
 > [!taelgar-header]
 > (human, Sembaran, he/him, b. 1619, d. 1689)
 
@@ -31,7 +33,7 @@ He was known as a careful steward of the town, and Cleenseau thrived and grew un
 %% Some hints that he knew [[Essford Manor]] was built on the ruins of a hobgoblin site of mass human slaughter and that he was afraid of the dead and perhaps was responsible for some of the wards beneath Essford Manor %%
 
 %%^Metadata:names:v1%%
-- {name: "Reginald Essford", language: "unknown", status: "documented"}
+- {name: "Reginald Essford", language: "Sembaran", pronunciation: "ESS-ford", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

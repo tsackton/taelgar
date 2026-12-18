@@ -34,7 +34,7 @@ A skirmisher and scout. Young, to be on the road. Cousin of [[Adra Brightwood]].
 %% need to fix whereabouts; he is with Adra and Damien %%
 
 %%^Metadata:names:v1%%
-- {name: "Enzo Brightwood", language: "unknown", status: "documented"}
+- {name: "Enzo Brightwood", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

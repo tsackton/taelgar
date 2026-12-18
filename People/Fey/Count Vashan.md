@@ -36,7 +36,7 @@ In a brief moment of lucidity, Count Vashan spoke of how he was once a trusted a
 
 %%^Metadata:names:v1%%
 - {name: Count Vashan, language: Sylvan, pronunciation: "kownt VAH-shahn", notes: "Cautious spelling-based proposal: ordinary English Count; Vashan with v as in vine, sh as in ship, broad ah vowels, and first-syllable stress. No established name language or explicit pronunciation was found.", status: documented}
-- {name: The Broken Mask, role: epithet, language: unknown, status: documented}
+- {name: The Broken Mask, role: epithet, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

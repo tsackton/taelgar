@@ -29,8 +29,8 @@ This river is well-known in Tyrwingha, where it is called the Arianrith and ofte
 
 %%^Metadata:names:v1%%
 - {name: Naithalë, language: Elvish, pronunciation: NY-thah-lay, status: documented}
-- {name: Arianrith, role: alias, language: unknown, status: documented, notes: "The name used in Tyrwingha, where the river is spoken of with fear."}
-- {name: Nimrata, role: alias, language: unknown, status: documented, notes: The name used in Isinguese sources.}
+- {name: Arianrith, role: alias, language: Tyrwinghan, pronunciation: ah-ree-AHN-rith, status: proposed, notes: "The name used in Tyrwingha, where the river is spoken of with fear. The opening follows [[Arianwen]], with th as in thin."}
+- {name: Nimrata, role: alias, language: Isinguese, pronunciation: nim-RAH-tah, status: proposed, notes: The name used in Isinguese sources. Read Nim with a short i and stress the first of the two open a vowels.}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -25,7 +25,7 @@ POV: 1740s
 Wes Strongbones runs The Red Lily Inn, a halfling inn in Tokra, with his two sons [[Cade Strongbones]] and [[Tye Strongbones]]. He is a widower, having lost his wife Lily to illness in the late 1730s, but has a cheerful, friendly vibe and enjoys the work of running his inn.
 
 %%^Metadata:names:v1%%
-- {name: "Wes Strongbones", language: "unknown", status: "documented"}
+- {name: "Wes Strongbones", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

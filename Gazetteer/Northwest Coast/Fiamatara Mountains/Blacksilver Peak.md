@@ -31,7 +31,7 @@ Summit: [[Ice Landscape]]
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Blacksilver Peak, language: unknown, status: documented}
+- {name: Blacksilver Peak, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

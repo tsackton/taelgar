@@ -20,7 +20,7 @@ Ironroot is a poorly described [[Energy Realms|Energy Realm]], associated in [[A
 It is variously considered a compound elemental realm, mixing the [[Elemental Plane of Earth]] and the [[Plane of Magic]]; a border region of the [[Elemental Plane of Earth]]; or its own unique realm of metal. Some consider this to be what the dwarves describe as the [[Elemental Plane of Metal]]. 
 
 %%^Metadata:names:v1%%
-- {name: Ironroot, language: unknown, status: documented}
+- {name: Ironroot, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

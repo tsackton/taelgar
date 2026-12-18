@@ -42,7 +42,7 @@ Note that canonically, at least some centaurs (e.g. [[Tharandros]]) believe in t
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Echo Realms, role: primary, language: unknown, status: documented}
+- {name: Echo Realms, role: primary, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

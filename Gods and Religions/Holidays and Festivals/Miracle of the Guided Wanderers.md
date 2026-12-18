@@ -23,7 +23,7 @@ The story as told by [[Eleanor]] is:
 > At the end of the third week, the villagers came upon a pleasant brook, running out of the Mostreve Hills, with many trout, and a wide flat plain good for crops, and rising land to the south, dotted with trees, and everyone awoke the next morning having had the same dream: of settling here, a village rising along the brook. And so they did, giving thanks to the Wyrdling for leading them to this place.
 
 %%^Metadata:names:v1%%
-- {name: Miracle of the Guided Wanderers, language: unknown, status: documented}
+- {name: Miracle of the Guided Wanderers, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

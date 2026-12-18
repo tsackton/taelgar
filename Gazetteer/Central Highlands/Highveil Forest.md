@@ -42,7 +42,7 @@ See:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Highveil Forest, language: unknown, status: documented}
+- {name: Highveil Forest, language: Common, status: documented}
 - {name: Saharlûn, role: "Deno'qai name", language: "Deno'qai", pronunciation: sa-har-LOON, status: documented, notes: "The visible article records this name and pronunciation."}
 - {name: Taurelóme, role: elven name, language: Elvish, pronunciation: TAU-re-LO-meh, status: documented, notes: "The visible article records this name and pronunciation."}
 %%^End%%

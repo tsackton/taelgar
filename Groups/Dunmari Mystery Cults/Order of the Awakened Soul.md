@@ -54,7 +54,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Order of the Awakened Soul, language: unknown, status: documented, notes: "In the Session 20 conversation, Pava describes this as the pre-Great-War name of Bhishma's mystai and says it fell out of use after the Great War."}
+- {name: Order of the Awakened Soul, language: Common, status: documented, notes: "In the Session 20 conversation, Pava describes this as the pre-Great-War name of Bhishma's mystai and says it fell out of use after the Great War."}
 %%^End%%
 
 %%^povNotes:v1%%

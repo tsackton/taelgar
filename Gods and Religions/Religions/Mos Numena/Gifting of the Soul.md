@@ -20,7 +20,7 @@ It is unclear the extent to which in-world knowledge links the idea of the Gifti
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Gifting of the Soul, language: unknown, status: documented}
+- {name: Gifting of the Soul, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

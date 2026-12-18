@@ -5,6 +5,7 @@ tags: [person]
 species: human
 gender: female
 name: Eliana
+pronunciation: eh-lee-AH-nah
 whereabouts: Cleenseau
 knownTo: [clee]
 dm_owner: none
@@ -12,13 +13,14 @@ dm_notes: none
 POV: 1720s
 ---
 # Eliana
+*(eh-lee-AH-nah)*
 > [!taelgar-header]
 > (human, she/her, lives in Cleenseau)
 
 A midwife who tends to [[Underhill]].  She is also somewhat of an herbalist with a particular focus on gender care.
 
 %%^Metadata:names:v1%%
-- {name: "Eliana", language: "unknown", status: "documented"}
+- {name: "Eliana", language: "Sembaran", pronunciation: "eh-lee-AH-nah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

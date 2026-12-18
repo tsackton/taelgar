@@ -32,7 +32,7 @@ He was last seen in a quiet thatched cottage beside a road running parallel to t
 
 %%^Metadata:names:v1%%
 - {name: "Rakshasa", language: "unknown", pronunciation: "RAHK-shah-sah", status: "documented"}
-- {name: "Tiger Man", role: "alias", language: "unknown", status: "documented"}
+- {name: "Tiger Man", role: "alias", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

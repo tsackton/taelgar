@@ -35,7 +35,7 @@ Some details and vibes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Mirror Realm, role: primary, language: unknown, status: documented}
+- {name: Mirror Realm, role: primary, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

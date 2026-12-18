@@ -38,8 +38,8 @@ Morgana, now calling herself Morgana Frostclaw, channeled this power to change t
 %%
 
 %%^Metadata:names:v1%%
-- {name: Morgana Stoneclaw, language: unknown, notes: "The name used during her life in the Yuvanti Mountains, before her transformation into a hag of ice and frost.", status: documented}
-- {name: Morgana Frostclaw, role: later name, language: unknown, notes: "She adopted this name after transforming herself into a hag of ice and frost in the Sentinels.", status: documented}
+- {name: Morgana Stoneclaw, language: Common, notes: "The name used during her life in the Yuvanti Mountains, before her transformation into a hag of ice and frost.", status: documented}
+- {name: Morgana Frostclaw, role: later name, language: Common, notes: "She adopted this name after transforming herself into a hag of ice and frost in the Sentinels.", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

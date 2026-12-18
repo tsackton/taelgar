@@ -25,8 +25,8 @@ By the autumn of DR 1748, Grimstone controlled goblin raiders, hobgoblin guards,
 He was killed on October 18th, 1748 by the [[Labyrinth Prisoners]].
 
 %%^Metadata:names:v1%%
-- {name: "Grimstone", language: "unknown", notes: "The existing article records that the nickname came from his white marble death mask.", status: "documented"}
-- {name: "Lord Rockbinder", role: "alias", language: "unknown", notes: "Recorded in the article as a name used by at least one hobgoblin.", status: "documented"}
+- {name: "Grimstone", language: "Common", notes: "The existing article records that the nickname came from his white marble death mask.", status: "documented"}
+- {name: "Lord Rockbinder", role: "alias", language: "Common", notes: "Recorded in the article as a name used by at least one hobgoblin.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

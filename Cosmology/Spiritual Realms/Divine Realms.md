@@ -49,7 +49,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Divine Realms, role: primary, language: unknown, status: documented}
+- {name: Divine Realms, role: primary, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

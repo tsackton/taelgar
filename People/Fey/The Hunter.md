@@ -43,7 +43,7 @@ In early DR 1720, the Hunter preyed on travelers near [[Ashcombe]], particularly
 
 %%^Metadata:names:v1%%
 - {name: Kiastíōn Hēmiárktos, role: primary, language: Sylvan, pronunciation: kee-ahs-TEE-ohn heh-mee-ARK-toss, status: documented}
-- {name: The Hunter, role: alias, language: unknown, status: documented}
+- {name: The Hunter, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

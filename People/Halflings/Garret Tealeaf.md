@@ -57,7 +57,7 @@ Garret spent the next 11 years in servitude, as a wooden scarecrow, until he was
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Garret Tealeaf, language: unknown, status: documented}
+- {name: Garret Tealeaf, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

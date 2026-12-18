@@ -104,7 +104,7 @@ heading: false
 
 %%^Metadata:names:v1%%
 - {name: Vindristjarna, language: Giant, pronunciation: vin-dree-SHAR-na, status: documented}
-- {name: Star on the Wind, role: alias, language: unknown, status: documented}
+- {name: Star on the Wind, role: translated, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

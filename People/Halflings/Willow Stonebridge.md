@@ -23,8 +23,8 @@ POV: 1720s
 An elderly halfling and one of the owners of [[The Crossroads Inn]] in [[Cleenseau]] along with [[Marigold Stonebridge]] and [[Venra Stonebridge]]. Often called Grandfather Willow.
 
 %%^Metadata:names:v1%%
-- {name: Willow Stonebridge, language: unknown, status: documented}
-- {name: Grandfather Willow, role: alias, language: unknown, status: documented}
+- {name: Willow Stonebridge, language: Common, status: documented}
+- {name: Grandfather Willow, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

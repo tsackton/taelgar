@@ -66,7 +66,7 @@ Almost any artisan or crafter can be found here, including magic shops specializ
 
 %%^Metadata:names:v1%%
 - {name: Zarkandur, language: unknown, pronunciation: zar-KAHN-door, status: proposed, notes: "Proposal informed by the Tolkien Dwarvish analogue in [[Languages]] for this dwarven setting: pronounce both r sounds, keep a open and u as oo, and sound every syllable. Middle stress is tentative; the name's language and exact in-world pronunciation are not documented."}
-- {name: City of Gems, role: epithet, language: unknown, status: documented}
+- {name: City of Gems, role: epithet, language: Common, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

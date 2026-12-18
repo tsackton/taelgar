@@ -40,7 +40,7 @@ In DR 1724, when Finnan was 46, he found himself spending more and more time amo
 In DR 1730, Finnan joined [[Justas Rhostrin]] and the other [[Chasm Explorers]] in investigating the [[Great Chasm]]. Drawn into [[Zeyfa's Labyrinth]] and [[Melusa]], he used his music, magic, and knowledge of old stories to calm and interpret for [[Kalima]], and later helped rally and evacuate roughly thirty Melusans into the true Great Chasm.
 
 %%^Metadata:names:v1%%
-- {name: Finnan Oakstride, language: unknown, status: documented}
+- {name: Finnan Oakstride, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

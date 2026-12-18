@@ -18,7 +18,7 @@ The Leviathan Inn is a large inn in [[Hamri]], set over the harbor waters of Low
 The inn is owned by [[Wazir]], a local artificer and scholar.
 
 %%^Metadata:names:v1%%
-- {name: Leviathan Inn, language: unknown, notes: named for the reconstructed leviathan skeleton suspended in its great hall, status: documented}
+- {name: Leviathan Inn, language: Common, notes: named for the reconstructed leviathan skeleton suspended in its great hall, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

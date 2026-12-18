@@ -47,7 +47,7 @@ Full details of who he is and working for have not been established.
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Geoffrey, language: unknown, notes: Possibly an alias or false name., status: documented}
+- {name: Geoffrey, language: Addermarian, notes: Possibly an alias or false name., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

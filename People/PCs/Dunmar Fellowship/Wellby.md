@@ -177,7 +177,7 @@ POV: 1748
 
 %%^Metadata:names:v1%%
 - {name: Wellby, language: Common, status: documented}
-- {name: Wellby Goodbarrel, role: full name, language: unknown, notes: "Full form recorded in [[Goodbarrels]].", status: documented}
+- {name: Wellby Goodbarrel, role: full name, language: Common, notes: "Full form recorded in [[Goodbarrels]].", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

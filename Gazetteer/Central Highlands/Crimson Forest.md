@@ -22,7 +22,7 @@ Named after the rumors that the trees ran red with the blood of the [[Elves]] an
 %% summer moisture retained via magic and lingering elven influence via God trees but haven't decided if this is widely known so keeping out of public notes %%
 
 %%^Metadata:names:v1%%
-- {name: Crimson Forest, language: unknown, status: documented, notes: "Named for rumors that the trees ran red with the blood of the elves and their allies during the fighting here; the original language of the name is not established."}
+- {name: Crimson Forest, language: Common, status: documented, notes: "Named for rumors that the trees ran red with the blood of the elves and their allies during the fighting here; the original language of the name is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -134,7 +134,7 @@ POV: 1748
 > [[Candrosa]] looks at you as you open your eyes, with concern. "I know not what you saw, but I could feel you approaching a portal to elsewhere. Had you stepped through, you would have broken your tether and I could not have retrieved you. I am sorry I had to pull you back."
 
 %%^Metadata:names:v1%%
-- {name: Seeker, language: unknown, status: documented, notes: "He chose this name after his vision during his coming-of-age visit to the Heart of the Mountain, expressing his resolve to recover its moment of understanding. The name’s language is not established."}
+- {name: Seeker, language: Common, status: documented, notes: "He chose this name after his vision during his coming-of-age visit to the Heart of the Mountain, expressing his resolve to recover its moment of understanding. The name’s language is not established."}
 %%^End%%
 
 %%^povNotes:v1%%
