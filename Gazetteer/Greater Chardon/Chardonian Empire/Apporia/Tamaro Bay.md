@@ -6,7 +6,7 @@ tags: [place]
 typeOf: marine feature
 typeOfAlias: bay
 name: Tamaro Bay
-pronunciation: "tah-MAH-roh bay"
+pronunciation: "tah-MAH-roh"
 whereabouts:
   - {type: primary, location: Endless Ocean}
   - {type: secondary, location: Apporia}
@@ -15,7 +15,7 @@ dm_notes: important
 POV: modern
 ---
 # Tamaro Bay
-*(tah-MAH-roh bay)*
+*(tah-MAH-roh)*
 > [!taelgar-header]
 > (bay, in Endless Ocean / Apporia)
 
@@ -24,7 +24,7 @@ Tamaro Bay is a bay on the western coast of [[Apporia|the Apporian Peninsula]]. 
 %% See more: [[Dorian Almare]], [[Ballad of the Jade Garden]] %%
 
 %%^Metadata:names:v1%%
-- {name: "Tamaro Bay", role: "primary", language: "Chardonian", pronunciation: "tah-MAH-roh bay", status: "documented"}
+- {name: "Tamaro Bay", role: "primary", language: "Chardonian", pronunciation: "tah-MAH-roh", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

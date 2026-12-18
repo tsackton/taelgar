@@ -6,14 +6,14 @@ typeOf: topographical feature
 typeOfAlias: plateau
 name: Lavnoch Plateau
 aliases: [Lavnoch]
-pronunciation: LAHV-nokh pla-TOH
+pronunciation: LAHV-nokh
 whereabouts: Zimkova
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Lavnoch Plateau
-*(LAHV-nokh pla-TOH)*
+*(LAHV-nokh)*
 > [!taelgar-header]
 > (plateau, in Zimkova)
 
@@ -239,7 +239,7 @@ Lowland clans -- who share a language and religion with the highlanders -- culti
 
 
 %%^Metadata:names:v1%%
-- {name: "Lavnoch Plateau", language: "Zimkovan", pronunciation: "LAHV-nokh pla-TOH", status: "documented"}
+- {name: "Lavnoch Plateau", language: "Zimkovan", pronunciation: "LAHV-nokh", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

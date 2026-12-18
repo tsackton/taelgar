@@ -6,7 +6,7 @@ species: dwarf
 gender: male
 name: Bolgrim Ferrystone
 image: bolgrim-ferrystone.webp
-pronunciation: BOL-grim FAIR-ee-stohn
+pronunciation: BOL-grim
 affiliations:
   - {org: Ferrystones, type: primary}
 whereabouts:
@@ -19,7 +19,7 @@ dm_notes: color
 POV: 1720s
 ---
 # Bolgrim Ferrystone
-*(BOL-grim FAIR-ee-stohn)*
+*(BOL-grim)*
 > [!taelgar-header]
 > (dwarf, he/him, lives in Rinburg)
 
@@ -38,7 +38,7 @@ In April DR 1720, Bolgrim brought Ferrystone masons and cartloads of stone to [[
 %% Source discrepancy: [[Into Aslain (Email)]] identifies Kazak as the injured dwarf and Bolgrim as uninjured, while [[April Around Asineau]] attributes the injury and healing to Bolgrim. The DM confirmed that Kazak was the dwarf healed; this account follows that correction. %%
 
 %%^Metadata:names:v1%%
-- {name: Bolgrim Ferrystone, language: Dwarvish, pronunciation: BOL-grim FAIR-ee-stohn, status: documented, notes: "short o, hard g, and initial stress; Ferrystone follows its transparent English spelling."}
+- {name: Bolgrim Ferrystone, language: Dwarvish, pronunciation: BOL-grim, status: documented, notes: "short o, hard g, and initial stress; Ferrystone follows its transparent English spelling."}
 %%^End%%
 
 %%^povNotes:v1%%

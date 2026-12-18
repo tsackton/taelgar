@@ -6,7 +6,7 @@ species: dwarf
 gender: male
 image: kazak-ferrystone.webp
 name: Kazak Ferrystone
-pronunciation: KAH-zahk FAIR-ee-stohn
+pronunciation: KAH-zahk
 affiliations:
   - {org: Ferrystones, type: primary}
 whereabouts:
@@ -19,7 +19,7 @@ dm_notes: color
 POV: 1720
 ---
 # Kazak Ferrystone
-*(KAH-zahk FAIR-ee-stohn)*
+*(KAH-zahk)*
 > [!taelgar-header]
 > (dwarf, he/him, lives in Rinburg)
 
@@ -37,7 +37,7 @@ In Aslain, Kazak and [[Vondal Ferrystone]] helped investigate the ruined Night Q
 %% Source discrepancy: [[Into Aslain (Email)]] identifies Kazak as the injured dwarf and Bolgrim as uninjured, while [[April Around Asineau]] attributes the injury and healing to Bolgrim. The DM confirmed that Kazak was the dwarf healed; this account follows that correction. Temple investigation: [[Cleenseau - Session 17]], with details preserved in its session recap. %%
 
 %%^Metadata:names:v1%%
-- {name: Kazak Ferrystone, language: Dwarvish, pronunciation: KAH-zahk FAIR-ee-stohn, status: documented, notes: "both a vowels are ah, k remains hard, z remains voiced, and stress is on the first syllable; Ferrystone follows its ordinary English spelling."}
+- {name: Kazak Ferrystone, language: Dwarvish, pronunciation: KAH-zahk, status: documented, notes: "both a vowels are ah, k remains hard, z remains voiced, and stress is on the first syllable; Ferrystone follows its ordinary English spelling."}
 %%^End%%
 
 %%^povNotes:v1%%

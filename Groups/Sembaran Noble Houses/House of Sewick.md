@@ -99,7 +99,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "House of Sewick", language: "Sembaran", pronunciation: "HOUSE of SEH-wik", status: "proposed", notes: "The Sewick component follows the existing proposed reading in [[Anne]], using the English strand of the Sembaran analogue in [[Languages]]: short e and i, sounded w, hard final k, and first-syllable stress. It is not an accepted pronunciation; inherited place-name readings could differ."}
+- {name: "House of Sewick", language: "Sembaran", pronunciation: "SEH-wik", status: "proposed", notes: "The Sewick component follows the existing proposed reading in [[Anne]], using the English strand of the Sembaran analogue in [[Languages]]: short e and i, sounded w, hard final k, and first-syllable stress. It is not an accepted pronunciation; inherited place-name readings could differ."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -119,6 +119,6 @@ Temporal coverage: a modern retrospective genealogy after the House of Lils succ
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed full pronunciation `HOUSE of SEH-wik` in `Metadata:names:v1`. The Sewick component follows the still-proposed reading in [[Anne]] and the English strand of the Sembaran analogue in [[Languages]]: short e/i, sounded w, hard final k, and first-syllable stress. It is not accepted merely because another note proposes it; inherited place-name readings remain possible. Accept it by copying it to frontmatter and marking the entry documented, or supply the intended pronunciation.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `SEH-wik` in `Metadata:names:v1`. The Sewick component follows the still-proposed reading in [[Anne]] and the English strand of the Sembaran analogue in [[Languages]]: short e/i, sounded w, hard final k, and first-syllable stress. It is not accepted merely because another note proposes it; inherited place-name readings remain possible. Accept it by copying it to frontmatter and marking the entry documented, or supply the intended pronunciation.
 
 %%^End%%

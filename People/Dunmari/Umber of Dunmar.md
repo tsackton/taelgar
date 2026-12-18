@@ -21,7 +21,7 @@ POV: 1748
 A Dunmari suffering under the curse of lycanthropy caused by the [[Fraternity of the Empty Moon]], killed by the party in [[Tokra]].
 
 %%^Metadata:names:v1%%
-- {name: "Umber of Dunmar",language: "Dunmari",pronunciation: "UHM-ber of DUN-mar",notes: "DUN-mar is documented in [[Dunmar]]. For Umber, the Hindi option for Dunmari in [[Languages]] guides a tentative short central first vowel, plain m and b, and a lightly tapped r, with initial stress. A Persian-oriented oom-BEHR is another possible adaptation; neither the given name's language nor its pronunciation is recorded.",status: "proposed"}
+- {name: "Umber of Dunmar",language: "Dunmari",pronunciation: "UHM-ber DUN-mar",notes: "DUN-mar is documented in [[Dunmar]]. For Umber, the Hindi option for Dunmari in [[Languages]] guides a tentative short central first vowel, plain m and b, and a lightly tapped r, with initial stress. A Persian-oriented oom-BEHR is another possible adaptation; neither the given name's language nor its pronunciation is recorded.",status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -42,6 +42,6 @@ Temporal coverage: a retrospective DR 1748 account of Umber's lycanthropy and de
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `UHM-ber of DUN-mar` in the persistent name entry. DUN-mar is documented in [[Dunmar]]. For Umber, the Hindi option for Dunmari in [[Languages]] guides a tentative short central first vowel, plain m and b, and a lightly tapped r, with initial stress. A Persian-oriented oom-BEHR is another possible adaptation; neither the given name's language nor its pronunciation is recorded, so the full reading remains proposed. If accepted, copy `pronunciation: UHM-ber of DUN-mar` to frontmatter and mark the name entry `status: documented`.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `UHM-ber DUN-mar` in the persistent name entry. DUN-mar is documented in [[Dunmar]]. For Umber, the Hindi option for Dunmari in [[Languages]] guides a tentative short central first vowel, plain m and b, and a lightly tapped r, with initial stress. A Persian-oriented oom-BEHR is another possible adaptation; neither the given name's language nor its pronunciation is recorded, so the reading remains proposed. If accepted, copy `pronunciation: UHM-ber DUN-mar` to frontmatter and mark the name entry `status: documented`.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The current `dm_notes: color` may refer to remembered information or another off-vault source. Confirm that attestation or choose the appropriate value; it has been preserved.
 %%^End%%

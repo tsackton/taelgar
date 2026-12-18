@@ -5,7 +5,7 @@ tags: [person, status/check/lint]
 species: halfling
 gender: male
 name: Corrin Merriweather
-pronunciation: KOR-in MERR-ee-weh-ther
+pronunciation: KOR-in
 affiliations:
   - {org: Merriweathers, type: primary}
 whereabouts: Veltor
@@ -15,7 +15,7 @@ dm_notes: color
 POV: 1720
 ---
 # Corrin Merriweather
-*(KOR-in MERR-ee-weh-ther)*
+*(KOR-in)*
 > [!taelgar-header]
 > (halfling, he/him, lives in Veltor)
 
@@ -31,7 +31,7 @@ Shortly before the [[Cleenseau - Session 28|trial of the Heroes of Cleenseau]], 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Corrin Merriweather, language: Common, pronunciation: KOR-in MERR-ee-weh-ther, status: documented}
+- {name: Corrin Merriweather, language: Common, pronunciation: KOR-in, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

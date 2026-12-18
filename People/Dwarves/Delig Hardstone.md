@@ -6,7 +6,7 @@ species: dwarf
 born: null
 gender: male
 name: Delig Hardstone
-pronunciation: DEH-lig HARD-stohn
+pronunciation: DEH-lig
 affiliations:
   - {type: primary, org: Hardstones}
 whereabouts: Tokra
@@ -16,6 +16,7 @@ dm_notes: color
 POV: 1748
 ---
 # Delig Hardstone
+*(DEH-lig)*
 > [!taelgar-header]
 > (dwarf, he/him, lives in Tokra)
 
@@ -26,7 +27,7 @@ Father/patriach of clan
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Delig Hardstone", language: "Dwarvish", pronunciation: "DEH-lig HARD-stohn",  status: "documented"}
+- {name: "Delig Hardstone", language: "Dwarvish", pronunciation: "DEH-lig",  status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

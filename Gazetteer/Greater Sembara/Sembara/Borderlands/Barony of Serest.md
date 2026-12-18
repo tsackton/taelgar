@@ -17,7 +17,7 @@ POV: modern
 A small barony between the [[Barony of Montse|Barony of Montsé]] and the [[Barony of Chantelierre]]. It was founded along with numerous other baronies in the borderlands in the aftermath of the [[Third Hobgoblin War (Sembara)|hobgoblin wars]] by [[Cece I]].
 
 %%^Metadata:names:v1%%
-- {name: "Barony of Serest",language: "Sembaran",pronunciation: "barony of suh-REST",status: "proposed",notes: "French-informed southern Sembaran proposal under [[Languages]]: reduced initial e, open eh in the second syllable, retained final st as in French place-name clusters, and final-group prominence. An English-like SEH-rest is an alternative; the name language and final-consonant rule are unestablished."}
+- {name: "Barony of Serest",language: "Sembaran",pronunciation: "suh-REST",status: "proposed",notes: "French-informed southern Sembaran proposal under [[Languages]]: reduced initial e, open eh in the second syllable, retained final st as in French place-name clusters, and final-group prominence. An English-like SEH-rest is an alternative; the name language and final-consonant rule are unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -38,5 +38,5 @@ Temporal coverage: broadly modern reference description; earlier events, where m
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent entry proposes `barony of suh-REST`, using the southern French Sembaran analogue in [[Languages]]: reduced initial e, open eh, retained final st, and final-group prominence. `SEH-rest` is a possible English alternative. Exact name language and final-consonant rules remain unestablished; accept the complete reading in frontmatter and mark it documented, or correct the proposal.
+- [ ] **Warning — metadata.names_unresolved_status:** The persistent entry proposes `suh-REST`, using the southern French Sembaran analogue in [[Languages]]: reduced initial e, open eh, retained final st, and final-group prominence. `SEH-rest` is a possible English alternative. Exact name language and final-consonant rules remain unestablished; accept the reading in frontmatter and mark it documented, or correct the proposal.
 %%^End%%

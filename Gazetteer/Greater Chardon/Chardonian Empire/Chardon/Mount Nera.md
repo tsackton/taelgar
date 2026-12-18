@@ -6,14 +6,14 @@ tags: [place]
 typeOf: topographical feature
 typeOfAlias: mountain
 name: Mount Nera
-pronunciation: mount NEH-rah
+pronunciation: NEH-rah
 whereabouts: Chardon
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # Mount Nera
-*(mount NEH-rah)*
+*(NEH-rah)*
 > [!taelgar-header]
 > (mountain, in Chardon)
 
@@ -22,7 +22,7 @@ Mount Nera is a large, presumably extinct volcano, with a conic summit of basalt
 A prominent spur of the mountain runs south from the summit to nearly the course of the [[Chasa]], and is a major feature of the [[North Bank]]. This spur was extensively fortified during the [[Blood Years]], to defend Chardon from hobgoblin attacks, though most of these fortifications are no longer regularly manned. 
 
 %%^Metadata:names:v1%%
-- {name: "Mount Nera", role: "primary", language: "Chardonian", pronunciation: "mount NEH-rah", status: "documented"}
+- {name: "Mount Nera", role: "primary", language: "Chardonian", pronunciation: "NEH-rah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

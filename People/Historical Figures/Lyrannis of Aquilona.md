@@ -20,7 +20,7 @@ Lyrannis of [[Aquilona]] was an influential cosmological philosopher and natural
 Her work is frequently cited in debates over the number and nature of the [[Energy Realms]], and remains one of the premier sources of information on elementals.
 
 %%^Metadata:names:v1%%
-- {name: "Lyrannis of Aquilona", language: "Drankorian", pronunciation: "lü-RAHN-nis ov ah-KWEE-loh-nah", notes: "Proposed using the Classical Latin and occasional Greek-loan analogue for Drankorian in [[Languages]]: y is rounded ee (ü), the doubled n closes the stressed ran syllable, and qu is kw. Aquilona uses antepenultimate stress assuming a short penultimate o; a long o would instead give ah-kwee-LOH-nah. No name-specific language or vowel quantities are recorded.", status: "proposed"}
+- {name: "Lyrannis of Aquilona", language: "Drankorian", pronunciation: "lü-RAHN-nis ah-KWEE-loh-nah", notes: "Proposed using the Classical Latin and occasional Greek-loan analogue for Drankorian in [[Languages]]: y is rounded ee (ü), the doubled n closes the stressed ran syllable, and qu is kw. Aquilona uses antepenultimate stress assuming a short penultimate o; a long o would instead give ah-kwee-LOH-nah. No name-specific language or vowel quantities are recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -38,7 +38,7 @@ Temporal coverage: a broadly modern retrospective account of a Drankorian-era sc
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation of Lyrannis of Aquilona: `lü-RAHN-nis ov ah-KWEE-loh-nah`. The Classical Latin/Greek-loan Drankorian analogue in [[Languages]] suggests rounded ee for y, stress on ran before doubled n, and kw for qu. Aquilona uses antepenultimate stress assuming a short penultimate o; a long o would give ah-kwee-LOH-nah. Name-specific language and vowel quantities remain unrecorded. The proposal is preserved in `Metadata:names:v1`; if accepted, copy it to frontmatter and mark the entry `documented`, or revise it with its derivation.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation of Lyrannis of Aquilona: `lü-RAHN-nis ah-KWEE-loh-nah`. The Classical Latin/Greek-loan Drankorian analogue in [[Languages]] suggests rounded ee for y, stress on ran before doubled n, and kw for qu. Aquilona uses antepenultimate stress assuming a short penultimate o; a long o would give ah-kwee-LOH-nah. Name-specific language and vowel quantities remain unrecorded. The proposal is preserved in `Metadata:names:v1`; if accepted, copy it to frontmatter and mark the entry `documented`, or revise it with its derivation.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The current `dm_notes: color` may represent remembered information or another off-vault source. Confirm it with the responsible human; no attestation change was applied.
 %%^End%%

@@ -8,7 +8,7 @@ campaignInfo:
   - {campaign: dufr, type: met, date: 1749-06-27}
 gender: female
 name: Iveila the Red
-pronunciation: ee-VAY-lah the RED
+pronunciation: ee-VAY-lah
 aliases: [Iveila, Red]
 whereabouts: Chardon
 knownTo: [dufr]
@@ -17,7 +17,7 @@ dm_notes: none
 POV: 1749
 ---
 # Iveila the Red
-*(ee-VAY-lah the RED)*
+*(ee-VAY-lah)*
 > [!taelgar-header]
 > (human, Chardonian, she/her, lives in Chardon)
 
@@ -32,7 +32,7 @@ Vibe is a fierce, angry-all-the-time organizer. Definitely a hard-liner, less in
 %%
 
 %%^Metadata:names:v1%%
-- {name: Iveila the Red, language: Chardonian, pronunciation: ee-VAY-lah the RED, status: documented}
+- {name: Iveila the Red, language: Chardonian, pronunciation: ee-VAY-lah, status: documented}
 - {name: Red, role: alias, language: Common, status: documented, notes: Nickname recorded in the visible article.}
 %%^End%%
 

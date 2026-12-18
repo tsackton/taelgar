@@ -6,7 +6,7 @@ species: dwarf
 gender: male
 name: Vondal Ferrystone
 image: vondal-ferrystone.webp
-pronunciation: VON-dahl FAIR-ee-stohn
+pronunciation: VON-dahl
 affiliations:
   - {org: Ferrystones, type: primary}
 whereabouts: Aslain
@@ -16,7 +16,7 @@ dm_notes: color
 POV: 1720s
 ---
 # Vondal Ferrystone
-*(VON-dahl FAIR-ee-stohn)*
+*(VON-dahl)*
 > [!taelgar-header]
 > (dwarf, he/him, lives in Aslain)
 
@@ -30,7 +30,7 @@ He and [[Kazak Ferrystone]] helped the [[Heroes of Cleenseau]] investigate the r
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Vondal Ferrystone, language: Dwarvish, pronunciation: VON-dahl FAIR-ee-stohn, status: documented, notes: "Ferrystone is a Common rendering. Vondal follows the existing proposal informed by the Tolkien Dwarvish analogue in [[Languages]], with full o/ah vowels and initial stress; the accepted Ferrystone pronunciation matches Bolgrim and Kazak."}
+- {name: Vondal Ferrystone, language: Dwarvish, pronunciation: VON-dahl, status: documented, notes: "Ferrystone is a Common rendering. Vondal follows the existing proposal informed by the Tolkien Dwarvish analogue in [[Languages]], with full o/ah vowels and initial stress; the accepted Ferrystone pronunciation matches Bolgrim and Kazak."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -7,7 +7,7 @@ ancestry: null
 born: null
 gender: male
 name: Morkral Hardstone
-pronunciation: MORK-rahl HARD-stohn
+pronunciation: MORK-rahl
 affiliations:
   - {org: Hardstones, type: primary}
 whereabouts: Tokra
@@ -17,7 +17,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Morkral Hardstone
-*(MORK-rahl HARD-stohn)*
+*(MORK-rahl)*
 > [!taelgar-header]
 > (dwarf, he/him, lives in Tokra)
 
@@ -37,7 +37,7 @@ Battle of Mimyazad: at one point, a vague idea for war where people of the rainb
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Morkral Hardstone", language: "Dwarvish", pronunciation: "MORK-rahl HARD-stohn", status: "documented", notes: "Proposed using the Tolkien Dwarvish analogue in [[Languages]]: retain the rk and kr consonants, use a clear a in the second syllable, and provisionally stress the first syllable. The transparent surname follows its English spelling; the complete name language is unrecorded."}
+- {name: "Morkral Hardstone", language: "Dwarvish", pronunciation: "MORK-rahl", status: "documented", notes: "Proposed using the Tolkien Dwarvish analogue in [[Languages]]: retain the rk and kr consonants, use a clear a in the second syllable, and provisionally stress the first syllable. The transparent surname follows its English spelling; the complete name language is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

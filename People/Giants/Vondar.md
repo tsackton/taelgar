@@ -26,7 +26,7 @@ A cursed giant who guards the passes from [[Shimmersong]] into [[Amberglow]], as
 
 %%^Metadata:names:v1%%
 - {name: "Vondar", language: "Giant", pronunciation: "VON-dahr", notes: "Proposed using the Old Norse analogue in Languages for Giant: initial stress, short rounded o, open a, and a tapped or rolled final r.", status: "proposed"}
-- {name: "Vondar One-Eye", role: "epithet", language: "Giant", pronunciation: "VON-dahr WUN-eye", notes: "The complete form is recorded in Session 65 (DuFr); the Vondar component uses the proposed Old Norse-informed reading above, followed by the ordinary English epithet.", status: "proposed"}
+- {name: "Vondar One-Eye", role: "epithet", language: "Giant", pronunciation: "VON-dahr", notes: "The complete form is recorded in Session 65 (DuFr); the Vondar component uses the proposed Old Norse-informed reading above, followed by the ordinary English epithet.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -46,6 +46,6 @@ Temporal coverage: the DR 1748 encounter with Vondar in Amberglow and its immedi
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `VON-dahr` and the full epithet form `VON-dahr WUN-eye`. [[Languages]] gives Giant an Old Norse analogue; this proposal uses initial stress, short rounded o, open a, and a tapped or rolled final r. The epithet is recorded in [[Session 65 (DuFr)]] and is read as ordinary English. Exact name language and in-world phonology are not recorded. If accepted, set `pronunciation: VON-dahr` in frontmatter and mark the corresponding name entries documented.
+- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `VON-dahr` for both Vondar and Vondar One-Eye. [[Languages]] gives Giant an Old Norse analogue; this proposal uses initial stress, short rounded o, open a, and a tapped or rolled final r. The epithet is recorded in [[Session 65 (DuFr)]] and is read as ordinary English. Exact name language and in-world phonology are not recorded. If accepted, set `pronunciation: VON-dahr` in frontmatter and mark the corresponding name entries documented.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: important`. Preserve it if useful information remains in memory or another off-vault source; change it only by human decision.
 %%^End%%

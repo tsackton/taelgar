@@ -29,7 +29,7 @@ Lerry Wildheart is the quartermaster of the halfling trading ship the [[Wave Dan
 - [[Corrin Wildheart]], older brother
 
 %%^Metadata:names:v1%%
-- {name: "Lerry Wildheart", language: "Common", pronunciation: "LEH-ree WYLD-hart", status: "proposed", notes: "The Halfling analogue in [[Languages]] is explicitly provisional: Igbo, but may change or be diverse. As a tentative adaptation, Lerry uses separate e and i-like vowels and an intervocalic r rather than an English air diphthong; the transparent surname keeps its English reading. Stress is a reading aid, no lexical tone is asserted, and the name’s language remains unknown."}
+- {name: "Lerry Wildheart", language: "Common", pronunciation: "LEH-ree", status: "proposed", notes: "The Halfling analogue in [[Languages]] is explicitly provisional: Igbo, but may change or be diverse. As a tentative adaptation, Lerry uses separate e and i-like vowels and an intervocalic r rather than an English air diphthong; the transparent surname keeps its English reading. Stress is a reading aid, no lexical tone is asserted, and the name’s language remains unknown."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,7 +49,7 @@ Temporal coverage: the September–October DR 1748 Wave Dancer snapshot; “a fe
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `LEH-ree WYLD-hart` for Lerry Wildheart. The Halfling analogue in [[Languages]] is explicitly provisional: Igbo, but may change or be diverse. As a tentative adaptation, Lerry uses separate e and i-like vowels and an intervocalic r rather than an English air diphthong; the transparent surname keeps its English reading. Stress is a reading aid, no lexical tone is asserted, and the name’s language remains unknown. Accept or revise this proposal in `Metadata:names:v1`; on acceptance, change its status to `documented` and copy the accepted primary pronunciation to frontmatter.
+- [ ] **Warning — metadata.names_unresolved_status:** Review `LEH-ree` for Lerry Wildheart. The Halfling analogue in [[Languages]] is explicitly provisional: Igbo, but may change or be diverse. As a tentative adaptation, Lerry uses separate e and i-like vowels and an intervocalic r rather than an English air diphthong; the transparent surname keeps its English reading. Stress is a reading aid, no lexical tone is asserted, and the name’s language remains unknown. Accept or revise this proposal in `Metadata:names:v1`; on acceptance, change its status to `documented` and copy the accepted primary pronunciation to frontmatter.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Wellby Solo Arc/Prequel - Wellby]]

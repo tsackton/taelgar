@@ -22,7 +22,7 @@ A mysterious ancient being, apparently buried in, or at least associated with, a
 %%SECRET[v2:3479da0b89440ed128845b345670e862]%%
 
 %%^Metadata:names:v1%%
-- {name: "Khathayi the Flametongue", language: "Ignan", pronunciation: "kah-THAH-yee the FLAYM-tung", notes: "Cautious spelling-based proposal: kh as k, th as in thin, broad ah vowels, final yi as yee, and stress on THAH; the descriptive English epithet is read normally. No established source language or pronunciation rule was found.", status: "proposed"}
+- {name: "Khathayi the Flametongue", language: "Ignan", pronunciation: "kah-THAH-yee", notes: "Cautious spelling-based proposal: kh as k, th as in thin, broad ah vowels, final yi as yee, and stress on THAH; the descriptive English epithet is read normally. No established source language or pronunciation rule was found.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -42,7 +42,7 @@ Temporal coverage: a modern retrospective description of an ancient, long-dead f
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `kah-THAH-yee the FLAYM-tung` in the primary name entry. This is a cautious spelling reading, not established phonology: kh is k, th is unvoiced as in thin, a is ah, final yi is yee, and THAH carries proposed stress; the epithet uses ordinary English pronunciation. If accepted, copy it to frontmatter `pronunciation` and mark the entry `documented`; otherwise revise the proposal.
+- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `kah-THAH-yee` in the primary name entry. This is a cautious spelling reading, not established phonology: kh is k, th is unvoiced as in thin, a is ah, final yi is yee, and THAH carries proposed stress; the epithet uses ordinary English pronunciation. If accepted, copy it to frontmatter `pronunciation` and mark the entry `documented`; otherwise revise the proposal.
 
 - [ ] **Warning — correctness.cross_note_conflict:** The visible phrase “a monument in the north of the [[Mawakel Peninsula]]” differs from [[Mawar Adventures Episode 04]] and [[Amulet of Khathayi]], which place the associated tomb or symbol on an island north of the peninsula. Preserve the uncertainty about burial, but review this replacement: “A mysterious ancient being, apparently buried in, or at least associated with, a lost tomb on an island north of the [[Mawakel Peninsula]]; associated with elemental fire.”
 

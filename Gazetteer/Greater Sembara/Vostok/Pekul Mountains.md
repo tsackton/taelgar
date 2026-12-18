@@ -5,14 +5,14 @@ tags: [place]
 typeOf: topographical feature
 typeOfAlias: mountain range
 name: Pekul Mountains
-pronunciation: PEH-kool MOUN-tinz
+pronunciation: PEH-kool
 whereabouts: Vostok
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Pekul Mountains
-*(PEH-kool MOUN-tinz)*
+*(PEH-kool)*
 > [!taelgar-header]
 > (mountain range, in Vostok)
 
@@ -21,7 +21,7 @@ The Pekul Mountains are a mountain range between the [[Zimkova Highlands]] and t
 %% Local names remain undeveloped. Further development of this range is intentionally reserved for future adventures; see [[Greater Sembara]]. %%
 
 %%^Metadata:names:v1%%
-- {name: Pekul Mountains, language: Vosic, pronunciation: PEH-kool MOUN-tinz, status: documented, notes: "Pekul is Vosic; Mountains is the Common descriptor. The name is used as a Drankorian cartographic name; see [[2026-07-30 - Mountain Names and Geographic Boundaries]]."}
+- {name: Pekul Mountains, language: Vosic, pronunciation: PEH-kool, status: documented, notes: "Pekul is Vosic; Mountains is the Common descriptor. The name is used as a Drankorian cartographic name; see [[2026-07-30 - Mountain Names and Geographic Boundaries]]."}
 %%^End%%
 
 %%^povNotes:v1%%

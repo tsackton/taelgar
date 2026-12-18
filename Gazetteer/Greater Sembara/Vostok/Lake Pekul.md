@@ -7,14 +7,14 @@ typeOf: lake
 campaignInfo: null
 name: Lake Pekul
 aliases: [Pekul]
-pronunciation: LAYK PEH-kool
+pronunciation: PEH-kool
 whereabouts: Vostok Plateau
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Lake Pekul
-*(LAYK PEH-kool)*
+*(PEH-kool)*
 > [!taelgar-header]
 > (lake, in Vostok Plateau)
 
@@ -30,7 +30,7 @@ Geographic clarification:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Lake Pekul, language: Vosic, pronunciation: LAYK PEH-kool, status: documented, notes: "Pekul is Vosic; Lake is the Common descriptor."}
+- {name: Lake Pekul, language: Vosic, pronunciation: PEH-kool, status: documented, notes: "Pekul is Vosic; Lake is the Common descriptor."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -5,13 +5,13 @@ tags: [group]
 typeOf: thuhr
 ancestry: dwarven
 name: Stoneworker Thuhr
-pronunciation: STOHN-wer-ker THUR
+pronunciation: THUR
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Stoneworker Thuhr
-*(STOHN-wer-ker THUR)*
+*(THUR)*
 > [!taelgar-header]
 > (dwarven thuhr)
 
@@ -19,7 +19,7 @@ The Stoneworker Thuhr is one of the seven traditional [[Dwarves|dwarven]] *thuhr
 
 
 %%^Metadata:names:v1%%
-- {name: "Stoneworker Thuhr", language: "Dwarvish", pronunciation: "STOHN-wer-ker THUR", status: "documented", notes: "The English role word is paired with thuhr; the language of the complete displayed title is not established. Thuhr is pronounced THUR, one syllable, like “third” without the final d; see [[Dwarves#Thuhr]]."}
+- {name: "Stoneworker Thuhr", language: "Dwarvish", pronunciation: "THUR", status: "documented", notes: "The English role word is paired with thuhr; the language of the complete displayed title is not established. Thuhr is pronounced THUR, one syllable, like “third” without the final d; see [[Dwarves#Thuhr]]."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -30,7 +30,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Thornes of Cleenseau", language: "Sembaran", pronunciation: "thornz of Klen-sew", status: "proposed", notes: "Complete-form proposal from the recorded thorn surname pronunciation in [[Beatrix Thorne]] and Klen-sew in [[Cleenseau]], with ordinary voiced plural z and the word of. The component readings are source-given; the combined family form awaits confirmation."}
+- {name: "Thornes of Cleenseau", language: "Sembaran", pronunciation: "Klen-sew", status: "proposed", notes: "[[Cleenseau]] gives Klen-sew. [[Beatrix Thorne]] records the surname pronunciation thorn, with a voiced z added for the family plural. The component readings are source-given; the combined family form awaits confirmation."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -56,5 +56,5 @@ Temporal coverage: broadly modern identification of the family with Cleenseau; t
 
 - [ ] **Warning — coverage.established_fact_missing:** The visible page identifies only a yeoman family, while [[Gideon Thorne]] and [[Gabriel Thorne]] establish the family’s local households and social role. Add a short public account rather than leaving all context in the planning comment. Candidate: “The Thornes are a yeoman family of the [[Cleenseau]] region, with households in the town’s North Close and nearby [[Auloutte]]. [[Gideon Thorne]] is a prominent fisherman in Auloutte, while his son [[Gabriel Thorne]] is a yeoman in Cleenseau.” Avoid asserting the unsettled Jon–Gideon kinship or the comment’s merely likely freehold tenure.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed complete reading `thornz of Klen-sew`. The surname component `thorn` is recorded in [[Beatrix Thorne]], and [[Cleenseau]] explicitly records `Klen-sew`; the family plural adds ordinary voiced z. No analogue replaces these accepted components. If accepted, copy the complete pronunciation to frontmatter and mark its name entry documented; otherwise revise the combined form.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed reading `Klen-sew`. The surname component `thorn` is recorded in [[Beatrix Thorne]], and [[Cleenseau]] explicitly records `Klen-sew`; the family plural adds ordinary voiced z. No analogue replaces these accepted components. If accepted, copy the pronunciation to frontmatter and mark its name entry documented; otherwise revise the combined form.
 %%^End%%

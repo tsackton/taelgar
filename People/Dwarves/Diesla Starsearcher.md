@@ -27,7 +27,7 @@ POV: 1720
 In spring 1720, she and Brot moved their workshop to [[Asineau]] and became its workshop masters.
 
 %%^Metadata:names:v1%%
-- {name: Diesla Starsearcher, language: Dwarvish, pronunciation: DEE-ehs-lah STAR-ser-cher, notes: "Proposed adaptation using the Tolkien Dwarvish analogue in [[Languages]]; separate ee/eh vowels in Diesla and a plain-English reading of Starsearcher. The name's in-world language and accepted pronunciation are unrecorded.", status: proposed}
+- {name: Diesla Starsearcher, language: Dwarvish, pronunciation: DEE-ehs-lah, notes: "Proposed adaptation using the Tolkien Dwarvish analogue in [[Languages]]; separate ee/eh vowels in Diesla and a plain-English reading of Starsearcher. The name's in-world language and accepted pronunciation are unrecorded.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -47,7 +47,7 @@ Temporal coverage: a DR 1719–1720 account with earlier home metadata; the open
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `DEE-ehs-lah STAR-ser-cher` in `Metadata:names:v1`. The Tolkien Dwarvish analogue in [[Languages]] motivates a cautious adaptation with separately sounded ee/eh vowels for `ie`, a full final ah, sounded s/l, and initial stress; the transparent English surname is read as written. These are proposed reading choices, not established in-world phonology. On acceptance, set `status: documented` and copy the accepted primary pronunciation to frontmatter.
+- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `DEE-ehs-lah` in `Metadata:names:v1`. The Tolkien Dwarvish analogue in [[Languages]] motivates a cautious adaptation with separately sounded ee/eh vowels for `ie`, a full final ah, sounded s/l, and initial stress; the transparent English surname is read as written. These are proposed reading choices, not established in-world phonology. On acceptance, set `status: documented` and copy the accepted primary pronunciation to frontmatter.
 - [ ] **Warning — temporal.mixed_viewpoint:** The opening calls Diesla “a respected metalsmith in [[Taviose]]” without a historical qualifier, while the final paragraph and current whereabouts record her spring 1720 move to [[Asineau]], corroborated by [[Asineau Hirelings (Email)]]. Clarify the opening without losing her former association: “[[Brot Starsearcher]]'s wife, a respected metalsmith formerly based in [[Taviose]]. A patient and loving companion to her somewhat scatterbrained spouse.” Retain the dated final paragraph. If date-filtered historical views are needed, the smallest later layer is a `%%^Date:1720-05-01%%` block around that final paragraph, using the move date already in this note's metadata; confirm the precise cutoff before adoption because the narrative source establishes spring rather than that exact day. No visibility block has been applied.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The existing `dm_notes: color` may reflect remembered or other off-vault information and has been preserved; retain it if useful private material remains, or explicitly authorize `dm_notes: none` if the shared record is complete.
 %%^End%%

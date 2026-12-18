@@ -22,7 +22,7 @@ Heloise also popularized a folk theory that [[Arborea]] arises from the fundamen
 %% contemporary, e.g. at least after 1700, but when in 1700s not established and is flexible. %%
 
 %%^Metadata:names:v1%%
-- {name: "Heloise of Tollen", language: "Tollish", pronunciation: "HEL-oh-eez uv TOL-en", status: "proposed", notes: "Proposal informed by the Tollish English analogue in [[Languages]]: aspirated h, initial stress, oh followed by eez, and Tollen with short o and an unstressed final syllable. The name’s own language and exact in-world pronunciation remain unestablished."}
+- {name: "Heloise of Tollen", language: "Tollish", pronunciation: "HEL-oh-eez TOL-en", status: "proposed", notes: "Proposal informed by the Tollish English analogue in [[Languages]]: aspirated h, initial stress, oh followed by eez, and Tollen with short o and an unstressed final syllable. The name’s own language and exact in-world pronunciation remain unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -44,5 +44,5 @@ Temporal coverage: broadly the DR 1700s; the author explicitly leaves Heloise’
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review proposed `HEL-oh-eez uv TOL-en`. [[Languages]] defines Tollish as English with some Germanic or Slavic loans: this proposal uses an aspirated h, initial stress, oh followed by eez, and Tollen with a short o and an unstressed final syllable. A French-style el-oh-EEZ remains a possible alternative for the personal name, but is not the documented Tollish default. The name’s own language and exact local reading are unestablished. Accept the chosen complete pronunciation into frontmatter and mark the entry documented, or provide the intended form.
+- [ ] **Warning — metadata.names_unresolved_status:** Review proposed `HEL-oh-eez TOL-en`. [[Languages]] defines Tollish as English with some Germanic or Slavic loans: this proposal uses an aspirated h, initial stress, oh followed by eez, and Tollen with a short o and an unstressed final syllable. A French-style el-oh-EEZ remains a possible alternative for the personal name, but is not the documented Tollish default. The name’s own language and exact local reading are unestablished. Accept the chosen pronunciation into frontmatter and mark the entry documented, or provide the intended form.
 %%^End%%

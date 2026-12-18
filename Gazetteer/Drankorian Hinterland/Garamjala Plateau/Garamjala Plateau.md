@@ -4,14 +4,14 @@ lintVersion: "3.5"
 tags: [place]
 typeOf: region
 name: Garamjala Plateau
-pronunciation: ga-RUM-ja-la pla-TOH
+pronunciation: ga-RUM-ja-la
 whereabouts: Drankorian Hinterland
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Garamjala Plateau
-*(ga-RUM-ja-la pla-TOH)*
+*(ga-RUM-ja-la)*
 > [!taelgar-header]
 > (region, in Drankorian Hinterland)
 
@@ -25,7 +25,7 @@ Almost entirely a high, extremely arid desert, known as the [[Garamjala Desert]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Garamjala Plateau, role: primary, language: Dunmari, pronunciation: ga-RUM-ja-la pla-TOH, status: documented, notes: "Uses the explicit Garamjala pronunciation in [[Garamjala Desert]] with the ordinary English pronunciation of Plateau; the full compound remains a proposal."}
+- {name: Garamjala Plateau, role: primary, language: Dunmari, pronunciation: ga-RUM-ja-la, status: documented, notes: "Uses the explicit Garamjala pronunciation in [[Garamjala Desert]] with the ordinary English pronunciation of Plateau; the full compound remains a proposal."}
 - {name: Garamjala, role: name component, language: Dunmari, pronunciation: ga-RUM-ja-la, status: documented, notes: "Explicit pronunciation in [[Garamjala Desert]]; no language of origin is established."}
 %%^End%%
 

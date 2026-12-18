@@ -24,7 +24,7 @@ Historically a much larger place that included much of the current [[Barony of D
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Marches of Brovna",language: "Sembaran",pronunciation: "marches of BROHV-nuh",status: "proposed",notes: "Northern Sembaran English-informed proposal using [[Languages]]: first-syllable stress, o as oh, sounded v, and a reduced final vowel. The Eastros family Balto-Slavic fallback could favor an unreduced final ah; no name-specific language or stress rule is documented."}
+- {name: "Marches of Brovna",language: "Sembaran",pronunciation: "BROHV-nuh",status: "proposed",notes: "Northern Sembaran English-informed proposal using [[Languages]]: first-syllable stress, o as oh, sounded v, and a reduced final vowel. The Eastros family Balto-Slavic fallback could favor an unreduced final ah; no name-specific language or stress rule is documented."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -45,7 +45,7 @@ Temporal coverage: broadly modern reference description; earlier events, where m
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent entry proposes `marches of BROHV-nuh`, following the northern English Sembaran analogue in [[Languages]]: initial stress, o as oh, sounded v, and a reduced final vowel. The broader Eastros Balto-Slavic guidance could favor final ah; the specific language and stress are unestablished. Accept the complete reading in frontmatter and mark it documented, or correct the proposal.
+- [ ] **Warning — metadata.names_unresolved_status:** The persistent entry proposes `BROHV-nuh`, following the northern English Sembaran analogue in [[Languages]]: initial stress, o as oh, sounded v, and a reduced final vowel. The broader Eastros Balto-Slavic guidance could favor final ah; the specific language and stress are unestablished. Accept the reading in frontmatter and mark it documented, or correct the proposal.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary shared comment beginning “Historically a much larger place” contains a coherent public-safe historical account rather than a list of alternative ideas. Offer it for human adoption without treating it as established canon. Candidate: “Historically, Brovna covered land now within the [[Barony of Dunfry]], [[Barony of Ainwick]], and [[Marches of Enford]]. [[Avatus]] overran it in the DR 1400s, and it was largely destroyed in the aftermath of the [[Great War]].” Confirm the old boundaries and the relationship to the former duchy before adding this after the visible paragraph; remove only the adopted portion of the comment afterward.
 %%^End%%

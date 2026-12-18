@@ -5,21 +5,21 @@ tags: [place]
 typeOf: holy site
 typeOfAlias: sacred planar landmark
 name: Breath of Aerys
-pronunciation: "BRETH uhv AIR-iss"
+pronunciation: "AIR-iss"
 whereabouts: Elemental Plane of Air
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Breath of Aerys
-*(BRETH uhv AIR-iss)*
+*(AIR-iss)*
 > [!taelgar-header]
 > (sacred planar landmark, in Elemental Plane of Air)
 
 The Breath of Aerys is a landmark at the center of the [[Elemental Plane of Air]], spoken of with equal parts awe and mystery by the [[djinn]]. It is said to be a place of pure stillness and the source of air itself, though the djinni guard it from travelers to the Plane of Air so no reliable reports of its true nature have reached the [[Material Plane]].
 
 %%^Metadata:names:v1%%
-- {name: "Breath of Aerys", language: "Auran", pronunciation: "BRETH uhv AIR-iss", status: "documented", notes: "Spelling-based reading: ordinary English Breath of; Ae read as AIR and final ys as iss, with stress on AIR. No general Auran sound rule is implied."}
+- {name: "Breath of Aerys", language: "Auran", pronunciation: "AIR-iss", status: "documented", notes: "Spelling-based reading: ordinary English Breath of; Ae read as AIR and final ys as iss, with stress on AIR. No general Auran sound rule is implied."}
 %%^End%%
 
 %%^povNotes:v1%%

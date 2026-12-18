@@ -5,7 +5,7 @@ displayDefaults: {defArt: ""}
 tags: [place]
 typeOf: lake
 name: Lake Derwent
-pronunciation: "layk DUR-went"
+pronunciation: "DUR-went"
 aliases: [Derwent]
 whereabouts:
   - {type: primary, location: Ardlas}
@@ -15,14 +15,14 @@ dm_notes: none
 POV: modern
 ---
 # Lake Derwent
-*(layk DUR-went)*
+*(DUR-went)*
 > [!taelgar-header]
 > (lake, in Ardlas / Semb)
 
 A large lake along the upper [[Semb]].
 
 %%^Metadata:names:v1%%
-- {name: "Lake Derwent", language: "Sembaran", status: "documented", pronunciation: "layk DUR-went", notes: "The northern English analogue for Sembaran in [[Languages]] gives initial stress, er as in fur, an unstressed second syllable, and a sounded final t in Derwent; Lake uses its ordinary English reading."}
+- {name: "Lake Derwent", language: "Sembaran", status: "documented", pronunciation: "DUR-went", notes: "The northern English analogue for Sembaran in [[Languages]] gives initial stress, er as in fur, an unstressed second syllable, and a sounded final t in Derwent; Lake uses its ordinary English reading."}
 %%^End%%
 
 %%^povNotes:v1%%

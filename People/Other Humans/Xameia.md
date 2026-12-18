@@ -40,7 +40,7 @@ See also:
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Xameia the Forsworn",language: "Chardonian",pronunciation: "zah-MAY-ah thuh FOR-sworn",status: "proposed",notes: "Cautious spelling-based proposal: initial x as z, mei as may, final a as ah, and the English epithet read normally; no established name-language or pronunciation source was found."}
+- {name: "Xameia the Forsworn",language: "Chardonian",pronunciation: "zah-MAY-ah",status: "proposed",notes: "Cautious spelling-based proposal: initial x as z, mei as may, final a as ah, and the English epithet read normally; no established name-language or pronunciation source was found."}
 - {name: "Xameia",role: "short form",language: "Chardonian",pronunciation: "zah-MAY-ah",status: "proposed",notes: "Cautious spelling-based reading matching the proposed full form; initial x as z, mei as may, and final a as ah."}
 %%^End%%
 
@@ -60,5 +60,5 @@ Temporal coverage: a retrospective modern account of Xameia’s undated life and
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `zah-MAY-ah thuh FOR-sworn` and short form `zah-MAY-ah` in the name block. No established name language or pronunciation was found; this cautious spelling-based proposal reads initial x as z, mei as may, final a as ah, and the epithet as ordinary English. Accept and copy the primary reading to frontmatter, or supply the intended reading.
+- [ ] **Warning — metadata.names_unresolved_status:** Review `zah-MAY-ah` and short form `zah-MAY-ah` in the name block. No established name language or pronunciation was found; this cautious spelling-based proposal reads initial x as z, mei as may, final a as ah, and the epithet as ordinary English. Accept and copy the primary reading to frontmatter, or supply the intended reading.
 %%^End%%

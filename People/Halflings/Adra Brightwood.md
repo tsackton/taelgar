@@ -7,7 +7,7 @@ ancestry: null
 born: null
 gender: female
 name: Adra Brightwood
-pronunciation: "AH-drah BRIGHT-wood"
+pronunciation: "AH-drah"
 affiliations:
   - {org: Brightwoods, type: primary}
   - {org: The Rangers}
@@ -21,7 +21,7 @@ dm_notes: none
 POV: 1720
 ---
 # Adra Brightwood
-*(AH-drah BRIGHT-wood)*
+*(AH-drah)*
 > [!taelgar-header]
 > (halfling, she/her)
 
@@ -61,7 +61,7 @@ These birds vanish quickly after each introduction, although Celyn can just gl
 %%
 
 %%^Metadata:names:v1%%
-- {name: Adra Brightwood, language: Common, pronunciation: AH-drah BRIGHT-wood, status: documented}
+- {name: Adra Brightwood, language: Common, pronunciation: AH-drah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

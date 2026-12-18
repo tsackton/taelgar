@@ -33,8 +33,8 @@ In the fall of 1748, vanished into the [[Mirror Realm]] after an experiment went
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Arryn of Tollen", language: "Tollish", pronunciation: "AIR-in uhv TOL-en", status: "proposed", notes: "Tollender context supplies the Tollish English analogue in [[Languages]]; proposed first-syllable stress, Arryn rhyming with Aaron, and Tollen with a short o and unstressed final syllable."}
-- {name: "Arryn the Wanderer", role: "alias", language: "Tollish", pronunciation: "AIR-in thuh WAHN-der-er", status: "proposed", notes: "Name attested in [[Session 66 (DuFr)]]. Uses the same proposed Tollish-English reading of Arryn as the primary form and the ordinary English epithet."}
+- {name: "Arryn of Tollen", language: "Tollish", pronunciation: "AIR-in TOL-en", status: "proposed", notes: "Tollender context supplies the Tollish English analogue in [[Languages]]; proposed first-syllable stress, Arryn rhyming with Aaron, and Tollen with a short o and unstressed final syllable."}
+- {name: "Arryn the Wanderer", role: "alias", language: "Tollish", pronunciation: "AIR-in", status: "proposed", notes: "Name attested in [[Session 66 (DuFr)]]. Uses the same proposed Tollish-English reading of Arryn as the primary form and the ordinary English epithet."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,7 +54,7 @@ Temporal coverage: a DR 1748 portrait of Arryn at his Eastern Isles tower, with 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace the proposed `AIR-in uhv TOL-en` and `AIR-in thuh WAHN-der-er`. [[Languages]] supplies an English analogue for the Tollish cultural context: the proposal uses initial stress, Arryn like Aaron, short `o` in Tollen, and the ordinary English epithet. The exact name language remains unknown. If accepted, copy the primary pronunciation to frontmatter and mark the entries `documented`.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace the proposed `AIR-in TOL-en` and `AIR-in`. [[Languages]] supplies an English analogue for the Tollish cultural context: the proposal uses initial stress, Arryn like Aaron, short `o` in Tollen, and the ordinary English epithet. The exact name language remains unknown. If accepted, copy the primary pronunciation to frontmatter and mark the entries `documented`.
 - [ ] **Warning — link.incorrect_target:** The rescue paragraph links “Wellby's adventures in the eastern Green Sea” to [[Session 60 (DuFr)]], which covers the earlier escape from pirates; [[Session 66 (DuFr)]] records Arryn's rescue on DR 1748-11-13. Replace just that link with `[[Session 66 (DuFr)|Wellby's adventures in the eastern Green Sea]]`, preserving the sentence and campaign block.
 
 ### DM evidence

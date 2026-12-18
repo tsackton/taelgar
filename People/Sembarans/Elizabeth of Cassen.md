@@ -29,7 +29,7 @@ A middle aged woman, who became a soldier in her later life. She worked for the 
 Her story is [[Elizabeth of Cassen's Story|here]].
 
 %%^Metadata:names:v1%%
-- {name: "Elizabeth of Cassen", language: "Sembaran", pronunciation: "ih-LIZ-uh-beth uv KASS-en", status: "proposed", notes: "The English strand of Sembaran in [[Languages]] supports the ordinary Elizabeth reading and short-a, first-stressed KASS-en. A French-influenced alternative is eh-lee-zah-BET uv kah-SAHN, with th simplified to t and the final en of Cassen nasalized; the English reading is preferred because Elizabeth is presented in its familiar English form. The village note supplies no accepted pronunciation."}
+- {name: "Elizabeth of Cassen", language: "Sembaran", pronunciation: "KASS-en", status: "proposed", notes: "The English strand of Sembaran in [[Languages]] supports the ordinary Elizabeth reading and short-a, first-stressed KASS-en. A French-influenced alternative is eh-lee-zah-BET uv kah-SAHN, with th simplified to t and the final en of Cassen nasalized; the English reading is preferred because Elizabeth is presented in its familiar English form. The village note supplies no accepted pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,7 +50,7 @@ Temporal coverage: a DR 1720 portrait of Elizabeth after the attack on Cassen, w
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name entry remains proposed. Candidate pronunciation: `ih-LIZ-uh-beth uv KASS-en`. The English strand of Sembaran in [[Languages]] supports the ordinary Elizabeth reading and short-a, first-stressed KASS-en. A French-influenced alternative is eh-lee-zah-BET uv kah-SAHN, with th simplified to t and the final en of Cassen nasalized; the English reading is preferred because Elizabeth is presented in its familiar English form. The village note supplies no accepted pronunciation, so the complete name remains proposed. Accept or revise this reading; if accepted, copy it to frontmatter and mark the existing primary name entry documented.
+- [ ] **Warning — metadata.names_unresolved_status:** The name entry remains proposed. Candidate pronunciation: `KASS-en`. The English strand of Sembaran in [[Languages]] supports the ordinary Elizabeth reading and short-a, first-stressed KASS-en. A French-influenced alternative is eh-lee-zah-BET uv kah-SAHN, with th simplified to t and the final en of Cassen nasalized; the English reading is preferred because Elizabeth is presented in its familiar English form. The village note supplies no accepted pronunciation, so the complete name remains proposed. Accept or revise this reading; if accepted, copy it to frontmatter and mark the existing primary name entry documented.
 
 - [ ] **Suggestion — identity.inconsistent_display_name:** The heading says “Elizabeth of Cassens,” while the filename, [[Cassen]], and [[Elizabeth of Cassen's Story]] use Cassen. Candidate heading: `# Elizabeth of Cassen`. Confirm this name correction; the linter has preserved the existing heading.
 %%^End%%

@@ -5,12 +5,10 @@ tags: [place, status/check/mike]
 typeOf: topographical feature
 typeOfAlias: crystal formation
 name: Oracle of Hope
-pronunciation: OR-uh-kul of HOHP
 whereabouts: Duchy of Wisford
 POV: modern
 ---
 # The Oracle of Hope
-*(OR-uh-kul of HOHP)*
 > [!taelgar-header]
 > (crystal formation, in Duchy of Wisford)
 
@@ -21,7 +19,7 @@ The Oracle of Hope is a twisting, tree-like crystal structure atop [[Fellbain]],
 > *The Oracle of Hope.*
 
 %%^Metadata:names:v1%%
-- {name: Oracle of Hope, language: Common, pronunciation: OR-uh-kul of HOHP, status: documented}
+- {name: Oracle of Hope, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

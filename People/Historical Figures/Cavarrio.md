@@ -6,7 +6,7 @@ species: human
 ancestry: Chardonian
 gender: male
 name: Cavarrio of Chardon
-pronunciation: kah-VAHR-ree-oh ov CHAR-din
+pronunciation: kah-VAHR-ree-oh CHAR-din
 affiliations:
   - {org: Faculty of History}
   - {org: University of Chardon, type: member, title: Faculty}
@@ -16,14 +16,14 @@ dm_notes: none
 POV: modern
 ---
 # Cavarrio of Chardon
-*(kah-VAHR-ree-oh ov CHAR-din)*
+*(kah-VAHR-ree-oh CHAR-din)*
 > [!taelgar-header]
 > (human, Chardonian, he/him)
 
 Cavarrio was a Chardonian scholar and member of the [[Faculty of History]] in the [[University of Chardon]]. He is most famous for his seminal work on the history of the [[Drankorian Empire]], the  [[Chronicles of Drankor]], which he finished in DR 1209. It has become the standard source on Drankorian chronology in the modern era.
 
 %%^Metadata:names:v1%%
-- {name: "Cavarrio of Chardon", language: "Chardonian", pronunciation: "kah-VAHR-ree-oh ov CHAR-din", notes: "The personal-name pronunciation is recorded in [[Chronicles of Drankor]]; the place-name pronunciation is recorded in [[Chardon]]. The full form combines those accepted readings with the ordinary connecting word of.", status: "documented"}
+- {name: "Cavarrio of Chardon", language: "Chardonian", pronunciation: "kah-VAHR-ree-oh CHAR-din", notes: "The personal-name pronunciation is recorded in [[Chronicles of Drankor]]; the place-name pronunciation is recorded in [[Chardon]]. The full form combines those accepted readings with the ordinary connecting word of.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

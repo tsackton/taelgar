@@ -62,7 +62,7 @@ table without id embed(link(image, "240")) as "Image", link(file.name, name) as 
 > *Robin of Abenfyrd*
 
 %%^Metadata:names:v1%%
-- {name: Robin of Abenfyrd, language: Tyrwinghan, pronunciation: "ROB-in uv AY-ben-veered", status: proposed, notes: "Complete-form proposal combines ordinary Robin and of with the accepted AY-ben-veered pronunciation in [[Abenfyrd]]; the name's source language is not independently recorded."}
+- {name: Robin of Abenfyrd, language: Tyrwinghan, pronunciation: "AY-ben-veered", status: proposed, notes: "Use the accepted AY-ben-veered pronunciation in [[Abenfyrd]]; the name's source language is not independently recorded."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -86,7 +86,7 @@ Temporal coverage: a roughly DR 1720 portrait of Robin at about twenty, with chi
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The complete name pronunciation `ROB-in uv AY-ben-veered` is proposed. [[Abenfyrd]] explicitly records `AY-ben-veered`; `Robin` and `of` use their ordinary English readings. Confirm the assembled form before marking the entry documented and copying it to frontmatter; its source language remains unknown.
+- [ ] **Warning — metadata.names_unresolved_status:** The pronunciation `AY-ben-veered` is proposed. [[Abenfyrd]] explicitly records `AY-ben-veered`; `Robin` and `of` use their ordinary English readings. Confirm the reading before marking the entry documented and copying it to frontmatter; its source language remains unknown.
 - [ ] **Warning — coverage.established_fact_missing:** The body ends with Robin’s arrival at Cleenseau, while [[Cleenseau - Session 28]] records his acceptance of Asineau’s stewardship and [[Cleenseau - Session 29]] records his work there. These responsibilities define his later public role and are only partly represented by affiliations. Proposed addition, subject to the intended temporal and campaign visibility: “After the defeat of [[Malach]], Robin accepted stewardship of [[Asineau]] and began restoring the village with his companions.” If adopting this later layer, place it in a `Date:1720-04-01` block and review the current-home metadata against the session record; otherwise explicitly retain the earlier portrait and decide whether to keep `status/gameupdate/clee`. Do not automatically change the tag or visibility.
 - [ ] **Error — privacy.player_only_callout_visible:** The callout titled “Robin’s Background (For Dan’s Eyes Only)” has no privacy wrapper. A collapsed INFO callout still exposes its contents to readers. Decide the intended audience: for local-only retention, surround the complete existing callout with a `SECRET` block; for shared DM-only retention, use a `Campaign:none` block with its closing `End` marker. If the text is now approved for players, remove the audience restriction from the title instead. Preserve the callout text until that decision.
 %%^End%%

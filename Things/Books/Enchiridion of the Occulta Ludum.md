@@ -9,7 +9,7 @@ typeOfAlias: magical handbook
 ancestry: Drankorian
 written: "during the [[History of the Drankorian Empire|Drankorian Era]]"
 name: Enchiridion of the Occulta Ludum
-pronunciation: en-khee-REE-dee-on of thuh ok-KOOL-tah LOO-doom
+pronunciation: en-khee-REE-dee-on ok-KOOL-tah LOO-doom
 affiliations:
   - {org: Occulta Ludum, title: Handbook}
 knownTo: [dufr]
@@ -18,7 +18,7 @@ dm_notes: none
 POV: modern
 ---
 # Enchiridion of the Occulta Ludum
-*(en-khee-REE-dee-on of thuh ok-KOOL-tah LOO-doom)*
+*(en-khee-REE-dee-on ok-KOOL-tah LOO-doom)*
 > [!taelgar-header]
 > (Drankorian magic magical handbook)
 
@@ -33,7 +33,7 @@ The second, they found at the [[Elemental Forge]], probably once owned by the un
 %%SECRET[v2:924aec19e293f0e1526a4b255eeec852]%%
 
 %%^Metadata:names:v1%%
-- {name: Enchiridion of the Occulta Ludum, language: Drankorian, pronunciation: en-khee-REE-dee-on of thuh ok-KOOL-tah LOO-doom, status: documented}
+- {name: Enchiridion of the Occulta Ludum, language: Drankorian, pronunciation: en-khee-REE-dee-on ok-KOOL-tah LOO-doom, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -4,7 +4,7 @@ lintVersion: "3.5"
 tags: [place]
 typeOf: grassland
 name: Andonne Plain
-pronunciation: "ahn-DON PLAYN"
+pronunciation: "ahn-DON"
 whereabouts:
   - {type: home, location: Aurbez and the Andonne}
 dm_owner: none
@@ -12,7 +12,7 @@ dm_notes: none
 POV: modern
 ---
 # The Andonne Plain
-*(ahn-DON PLAYN)*
+*(ahn-DON)*
 > [!taelgar-header]
 > (grassland, in Aurbez and the Andonne)
 
@@ -23,7 +23,7 @@ Most settlement lies along the upper Masance and the [[Maseau - Dunmar Road]], w
 %% Lightly settled frontier ranchland, increasingly choked by ash since the [[Great War]]: see [[Upper Istaros]] and [[Aurbez and the Andonne]]. %%
 
 %%^Metadata:names:v1%%
-- {name: "Andonne Plain", role: "primary", language: "Isinguese", pronunciation: "ahn-DON PLAYN", status: "documented"}
+- {name: "Andonne Plain", role: "primary", language: "Isinguese", pronunciation: "ahn-DON", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

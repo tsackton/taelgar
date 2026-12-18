@@ -26,7 +26,7 @@ An older man, who used to work at the [[Army Garrison of Cleenseau]] helping mai
 He is very fond of [[Emmeline Duval|Emmeline Duval's]] baking.
 
 %%^Metadata:names:v1%%
-- {name: "Walter of Cleenseau", language: "Sembaran", pronunciation: "WAWL-ter uhv Klen-sew", notes: "Combines the accepted Klen-sew in [[Cleenseau]] with the English-style Walter and of readings from [[Languages]].", status: "proposed"}
+- {name: "Walter of Cleenseau", language: "Sembaran", pronunciation: "Klen-sew", notes: "[[Cleenseau]] gives Klen-sew. The English option in [[Languages]] gives the usual reading of Walter.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -46,5 +46,5 @@ Temporal coverage: a DR 1720 portrait of Walter in retirement at the Cleenseau g
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed full-name pronunciation `WAWL-ter uhv Klen-sew` in `Metadata:names:v1`. [[Cleenseau]] records Klen-sew. The English analogue for Sembaran in [[Languages]] supplies the familiar Walter and of readings; this complete compound pronunciation remains a proposal. If accepted, copy it to frontmatter and mark the entry documented; otherwise revise the persistent proposal.
+- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `Klen-sew` in `Metadata:names:v1`. [[Cleenseau]] records Klen-sew. The English analogue for Sembaran in [[Languages]] supplies the familiar Walter and of readings; this pronunciation remains a proposal. If accepted, copy it to frontmatter and mark the entry documented; otherwise revise the persistent proposal.
 %%^End%%

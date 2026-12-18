@@ -5,19 +5,19 @@ tags: [place]
 typeOf: building
 typeOfAlias: garrison
 name: Maerwyn Garrison
-pronunciation: MAIR-win GAIR-ih-sun
+pronunciation: MAIR-win
 whereabouts: Maerwyn Mountains
 POV: modern
 ---
 # The Maerwyn Garrison
-*(MAIR-win GAIR-ih-sun)*
+*(MAIR-win)*
 > [!taelgar-header]
 > (garrison, in Maerwyn Mountains)
 
 Maerwyn Garrison is an [[Army of Mostreve]] post in the southern [[Maerwyn Mountains]], guarding the western side of the gap into the [[Tyrwinghan Hills]]. Its stone barracks overlook the approach, sheltered by wooded slopes. It houses roughly a hundred soldiers drawn from Tyrwingha’s three Guard Companies.
 
 %%^Metadata:names:v1%%
-- {name: Maerwyn Garrison, language: Tyrwinghan, pronunciation: MAIR-win GAIR-ih-sun, status: documented}
+- {name: Maerwyn Garrison, language: Tyrwinghan, pronunciation: MAIR-win, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

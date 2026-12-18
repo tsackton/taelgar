@@ -7,7 +7,7 @@ gender: male
 campaignInfo:
   - {campaign: grli, type: met, date: 1747-12-05}
 name: Osrik Shockstone
-pronunciation: OS-rik SHOK-stohn
+pronunciation: OS-rik
 affiliations:
   - {org: Shockstones, type: primary}
 whereabouts:
@@ -18,14 +18,14 @@ dm_notes: none
 POV: 1740s
 ---
 # Osrik Shockstone
-*(OS-rik SHOK-stohn)*
+*(OS-rik)*
 > [!taelgar-header]
 > (dwarf, he/him, lives in Zarkandur)
 
 Osrik is a prominent and wealthy dwarf, one of the elite of [[Zarkandur]]. He is also [[Brelith]]'s father and [[Diesa]]'s husband.
 
 %%^Metadata:names:v1%%
-- {name: "Osrik Shockstone", language: "Dwarvish", pronunciation: "OS-rik SHOK-stohn", status: "documented", notes: "The [[Languages]] guidance uses Tolkien Dwarvish for dwarven naming. Proposal uses short o and i vowels, an audible r and hard k, with tentative initial stress; the clan surname follows its transparent trade-tongue form. No name-specific pronunciation is recorded."}
+- {name: "Osrik Shockstone", language: "Dwarvish", pronunciation: "OS-rik", status: "documented", notes: "The [[Languages]] guidance uses Tolkien Dwarvish for dwarven naming. Proposal uses short o and i vowels, an audible r and hard k, with tentative initial stress; the clan surname follows its transparent trade-tongue form. No name-specific pronunciation is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

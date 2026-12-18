@@ -9,7 +9,7 @@ born: null
 died: 1748
 gender: male
 name: Hagrim of Morkalan
-pronunciation: "HAH-grim ov mor-KAH-lahn"
+pronunciation: "HAH-grim mor-KAH-lahn"
 whereabouts:
   - {type: home, end: 1545, location: Ardith}
   - {type: home, end: 1570, location: Nardith}
@@ -20,7 +20,7 @@ dm_notes: important
 POV: modern
 ---
 # Hagrim of Morkalan
-*(HAH-grim ov mor-KAH-lahn)*
+*(HAH-grim mor-KAH-lahn)*
 > [!taelgar-header]
 > (dwarf, he/him, d. 1748)
 
@@ -42,7 +42,7 @@ During the ensuing battle, [[Hagrim]] broke and turned on [[Nora Silverspark]], 
 %%SECRET[v2:d8d6df76a8bcffcecbeef5a3bc739b0f]%%
 
 %%^Metadata:names:v1%%
-- {name: Hagrim of Morkalan, language: Dwarvish, pronunciation: HAH-grim ov mor-KAH-lahn, status: documented}
+- {name: Hagrim of Morkalan, language: Dwarvish, pronunciation: HAH-grim mor-KAH-lahn, status: documented}
 - {name: Hagrim Firebrand, role: historical, language: Dwarvish, pronunciation: HAH-grim, notes: Hagrim of Morkalan, status: documented}
 %%^End%%
 

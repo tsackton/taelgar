@@ -5,19 +5,19 @@ tags: [place]
 typeOf: building
 typeOfAlias: garrison
 name: Deganwy Garrison
-pronunciation: deh-GAN-wee GAIR-uh-sun
+pronunciation: deh-GAN-wee
 whereabouts: Tyrwinghan Hills
 POV: modern
 ---
 # The Deganwy Garrison
-*(deh-GAN-wee GAIR-uh-sun)*
+*(deh-GAN-wee)*
 > [!taelgar-header]
 > (garrison, in Tyrwinghan Hills)
 
 Deganwy Garrison is a post of the [[Army of Mostreve]] in the southern [[Tyrwinghan Hills]], near the headwaters of the [[Llanfen]]. It houses around a hundred soldiers.
 
 %%^Metadata:names:v1%%
-- {name: Deganwy Garrison, language: Tyrwinghan, pronunciation: deh-GAN-wee GAIR-uh-sun, status: documented}
+- {name: Deganwy Garrison, language: Tyrwinghan, pronunciation: deh-GAN-wee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

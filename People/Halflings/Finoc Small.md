@@ -25,7 +25,7 @@ POV: 1748
 An unusually tall and cheerful halfling, and the owner of [[The Wandering Toad]], an inn in [[Voltara]] known for wild game, mushrooms, and ale. [[Brelith]] apprenticed with the chef there before opening [[The Hero's Feast]].
 
 %%^Metadata:names:v1%%
-- {name: "Finoc Small", language: "Common", pronunciation: "FEE-nohk SMAWL", notes: "Tentative adaptation using the qualified Halfling analogue in [[Languages]] (Igbo, but may change or be diverse): clear ee for i and oh for o inform the proposal. The final c as k and first-syllable English guide stress remain spelling-based choices, not established Igbo or Halfling rules; Small is the ordinary English surname. The name language is not established.", status: "proposed"}
+- {name: "Finoc Small", language: "Common", pronunciation: "FEE-nohk", notes: "Tentative adaptation using the qualified Halfling analogue in [[Languages]] (Igbo, but may change or be diverse): clear ee for i and oh for o inform the proposal. The final c as k and first-syllable English guide stress remain spelling-based choices, not established Igbo or Halfling rules; Small is the ordinary English surname. The name language is not established.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -47,5 +47,5 @@ Temporal coverage: a DR 1748 portrait of Finoc as proprietor of the Wandering To
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name entry proposes **FEE-nohk SMAWL**. [[Languages]] gives the qualified Halfling analogue “Igbo, but may change or be diverse”: clear ee for i and oh for o inform this tentative adaptation. Reading final c as k and supplying first-syllable English guide stress are unresolved spelling-based choices, not established Igbo or Halfling rules; Small is the ordinary English surname. The proposal therefore needs explicit name-specific confirmation. If accepted, copy the proposed pronunciation to frontmatter and change the name entry to `status: documented`; otherwise revise the proposal and its derivation. The name language remains `unknown` pending evidence.
+- [ ] **Warning — metadata.names_unresolved_status:** The name entry proposes **FEE-nohk**. [[Languages]] gives the qualified Halfling analogue “Igbo, but may change or be diverse”: clear ee for i and oh for o inform this tentative adaptation. Reading final c as k and supplying first-syllable English guide stress are unresolved spelling-based choices, not established Igbo or Halfling rules; Small is the ordinary English surname. The proposal therefore needs explicit name-specific confirmation. If accepted, copy the proposed pronunciation to frontmatter and change the name entry to `status: documented`; otherwise revise the proposal and its derivation. The name language remains `unknown` pending evidence.
 %%^End%%

@@ -5,14 +5,14 @@ tags: [place]
 typeOf: topographical feature
 typeOfAlias: line of hills
 name: Chardon Hills
-pronunciation: CHAR-din hills
+pronunciation: CHAR-din
 whereabouts: Chardonian Empire
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Chardon Hills
-*(CHAR-din hills)*
+*(CHAR-din)*
 > [!taelgar-header]
 > (line of hills, in Chardonian Empire)
 
@@ -25,7 +25,7 @@ may have had an older Northros name that has been lost - not invented
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Chardon Hills", role: "primary", language: "Chardonian", pronunciation: "CHAR-din hills", status: "documented"}
+- {name: "Chardon Hills", role: "primary", language: "Chardonian", pronunciation: "CHAR-din", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -6,7 +6,7 @@ typeOf: waterway
 typeOfAlias: river
 name: Enst (North Fork)
 aliases: [North Fork, North Fork of the Enst]
-pronunciation: ENST north fork
+pronunciation: ENST
 whereabouts:
   - {type: primary, location: Western Marches}
   - {type: secondary, location: Wistel-Enst Watershed}
@@ -15,14 +15,14 @@ dm_notes: none
 POV: modern
 ---
 # The Enst (North Fork)
-*(ENST north fork)*
+*(ENST)*
 > [!taelgar-header]
 > (river, in Western Marches / Wistel-Enst Watershed)
 
 One of the three rivers (the others being the [[Enst (South Fork)|South Fork]] and [[Enst (Middle Fork)|Middle Fork]]) that join to form the [[Enst]].
 
 %%^Metadata:names:v1%%
-- {name: Enst (North Fork), language: Sembaran, pronunciation: ENST north fork, status: documented, notes: North Fork is the Common descriptor.}
+- {name: Enst (North Fork), language: Sembaran, pronunciation: ENST, status: documented, notes: North Fork is the Common descriptor.}
 %%^End%%
 
 %%^Metadata:map:v2%%

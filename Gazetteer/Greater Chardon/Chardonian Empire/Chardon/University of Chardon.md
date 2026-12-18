@@ -7,7 +7,7 @@ typeOfAlias: university
 created: 939
 timelineDescriptor: University of Chardon
 name: University of Chardon
-pronunciation: "university of CHAR-din"
+pronunciation: "CHAR-din"
 whereabouts:
   - {type: home, start: 939, location: Chardon}
 dm_owner: tim
@@ -15,7 +15,7 @@ dm_notes: none
 POV: modern
 ---
 # The University of Chardon
-*(university of CHAR-din)*
+*(CHAR-din)*
 > [!taelgar-header]
 > (university)
 
@@ -60,7 +60,7 @@ The [[Hetaeri Magica]], which draws members from both the University of Chardon 
 %%SECRET[v2:d88971915521b7298bca51244e575018]%%
 
 %%^Metadata:names:v1%%
-- {name: "University of Chardon", role: "primary", language: "Chardonian", pronunciation: "university of CHAR-din", status: "documented"}
+- {name: "University of Chardon", role: "primary", language: "Chardonian", pronunciation: "CHAR-din", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

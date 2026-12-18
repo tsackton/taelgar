@@ -5,19 +5,19 @@ tags: [place]
 typeOf: building
 typeOfAlias: garrison
 name: Daran Garrison
-pronunciation: DAR-an GAIR-ih-sun
+pronunciation: DAR-an
 whereabouts: Tyrwinghan Hills
 POV: modern
 ---
 # The Daran Garrison
-*(DAR-an GAIR-ih-sun)*
+*(DAR-an)*
 > [!taelgar-header]
 > (garrison, in Tyrwinghan Hills)
 
 Daran Garrison is an [[Army of Mostreve]] post near the [[Daran]]’s headwaters in the [[Tyrwinghan Hills]]. Together with [[Maerwyn Garrison]], it guards the gap between the hills and the [[Maerwyn Mountains]]. It houses roughly a hundred soldiers drawn from Tyrwingha’s three Guard Companies.
 
 %%^Metadata:names:v1%%
-- {name: Daran Garrison, language: Tyrwinghan, pronunciation: DAR-an GAIR-ih-sun, status: documented}
+- {name: Daran Garrison, language: Tyrwinghan, pronunciation: DAR-an, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

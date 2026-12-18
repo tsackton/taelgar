@@ -5,14 +5,14 @@ tags: [person]
 species: halfling
 gender: female
 name: Tilly Brineheart
-pronunciation: TILL-ee BRYNE-hart
+pronunciation: TILL-ee
 knownTo: [dufr]
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # Tilly Brineheart
-*(TILL-ee BRYNE-hart)*
+*(TILL-ee)*
 > [!taelgar-header]
 > (halfling, she/her)
 
@@ -33,7 +33,7 @@ She then traveled with the [[Dunmar Fellowship]] for a time, as far as the [[Cir
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Tilly Brineheart, language: Common, pronunciation: TILL-ee BRYNE-hart, status: documented}
+- {name: Tilly Brineheart, language: Common, pronunciation: TILL-ee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

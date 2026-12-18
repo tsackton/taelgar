@@ -23,7 +23,7 @@ POV: 1720
 An elderly halfling and one of the owners of [[The Crossroads Inn]] in [[Cleenseau]] along with [[Willow Stonebridge]] and [[Marigold Stonebridge]]. Often called Grandmother Venra.
 
 %%^Metadata:names:v1%%
-- {name: "Venra Stonebridge", language: "Common", pronunciation: "VEN-rah STOHN-brij", notes: "Preferred adaptation using the English branch of the Sembaran analogue in Languages: short e, pronounced n, two syllables with initial stress; the surname is an English compound. Southern French could instead yield nasalized vahn-RAH. The provisional Igbo halfling analogue does not establish this individual name language.", status: "proposed"}
+- {name: "Venra Stonebridge", language: "Common", pronunciation: "VEN-rah", notes: "Preferred adaptation using the English branch of the Sembaran analogue in Languages: short e, pronounced n, two syllables with initial stress; the surname is an English compound. Southern French could instead yield nasalized vahn-RAH. The provisional Igbo halfling analogue does not establish this individual name language.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -42,6 +42,6 @@ Temporal coverage: a Cleenseau campaign-era portrait around DR 1720 of an elderl
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed pronunciation `VEN-rah STOHN-brij` in `Metadata:names:v1`. The preferred adaptation uses the English branch of the [[Languages]] Sembaran analogue: short e, pronounced n, initial stress and an English compound surname. A southern French reading could instead use nasalized vahn-RAH. The provisional halfling Igbo analogue does not establish this particular name’s language. These are analogue-informed proposals, not documented in-world phonology. On acceptance, set the entry to `status: documented` and copy the accepted primary pronunciation to frontmatter; no frontmatter pronunciation has been asserted.
+- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed pronunciation `VEN-rah` in `Metadata:names:v1`. The preferred adaptation uses the English branch of the [[Languages]] Sembaran analogue: short e, pronounced n, initial stress and an English compound surname. A southern French reading could instead use nasalized vahn-RAH. The provisional halfling Igbo analogue does not establish this particular name’s language. These are analogue-informed proposals, not documented in-world phonology. On acceptance, set the entry to `status: documented` and copy the accepted primary pronunciation to frontmatter; no frontmatter pronunciation has been asserted.
 - [ ] **Warning — correctness.internal_conflict:** Frontmatter says `gender: male` and the generated header uses he/him, but the visible article calls Venra “Grandmother Venra.” Neither [[Marigold Stonebridge]], [[Willow Stonebridge]], nor [[The Crossroads Inn]] settles the discrepancy. Confirm whether the title, gender, or pronouns are intentional. If the title is correct and female is intended, candidate `gender: female` plus the matching regenerated header; if male and he/him are intended with a conventional title, candidate “Often called Grandfather Venra.” An intentionally gender-independent title is also possible. No identity value has been inferred or changed.
 %%^End%%

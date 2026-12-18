@@ -4,7 +4,7 @@ lintVersion: "3.5"
 tags: [place]
 typeOf: grassland
 name: Songara Plains
-pronunciation: "sohn-GAH-rah playnz"
+pronunciation: "sohn-GAH-rah"
 aliases: [plains of Songara]
 whereabouts: Central Dunmar
 dm_owner: none
@@ -12,7 +12,7 @@ dm_notes: none
 POV: modern
 ---
 # The Songara Plains
-*(sohn-GAH-rah playnz)*
+*(sohn-GAH-rah)*
 > [!taelgar-header]
 > (grassland, in Central Dunmar)
 
@@ -29,7 +29,7 @@ Session 84 Intro - Color:
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Songara Plains", language: "Dunmari", pronunciation: "sohn-GAH-rah playnz", status: "documented"}
+- {name: "Songara Plains", language: "Dunmari", pronunciation: "sohn-GAH-rah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -39,7 +39,7 @@ That is, throughout the highland kingdoms in the 1560s-1580s the trend was towar
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Anne of Sewick", language: "Sembaran", pronunciation: "AN of SEH-wik", status: "proposed", notes: "Proposal from the English side of the Sembaran analogue in [[Languages]]: Anne retains the ordinary English name, Sewick uses short e and i, pronounced w and hard final k, with stress on its first syllable. The surname has no recorded pronunciation; SOO-ik or another inherited place-name reading would require human confirmation."}
+- {name: "Anne of Sewick", language: "Sembaran", pronunciation: "SEH-wik", status: "proposed", notes: "Proposal from the English side of the Sembaran analogue in [[Languages]]: Anne retains the ordinary English name, Sewick uses short e and i, pronounced w and hard final k, with stress on its first syllable. The surname has no recorded pronunciation; SOO-ik or another inherited place-name reading would require human confirmation."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -59,6 +59,6 @@ Temporal coverage: a broadly modern retrospective account of Anne’s failed dyn
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `AN of SEH-wik` in `Metadata:names:v1`. Proposal from the English side of the Sembaran analogue in [[Languages]]: Anne retains the ordinary English name, Sewick uses short e and i, pronounced w and hard final k, with stress on its first syllable. The surname has no recorded pronunciation; SOO-ik or another inherited place-name reading would require human confirmation. If accepted, copy it to frontmatter and mark the entry `documented`.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `SEH-wik` in `Metadata:names:v1`. Proposal from the English side of the Sembaran analogue in [[Languages]]: Anne retains the ordinary English name, Sewick uses short e and i, pronounced w and hard final k, with stress on its first syllable. The surname has no recorded pronunciation; SOO-ik or another inherited place-name reading would require human confirmation. If accepted, copy it to frontmatter and mark the entry `documented`.
 - [ ] **Warning — content.cross_note_conflict:** The visible phrase “force her sister to abdicate the throne” implies Elaine already reigned, while [[Attempted Geas of Elaine I]] places the failed coercion during the succession crisis after Wisym I’s death, before Elaine was ultimately crowned. Resolve that distinction. Copy-ready replacement for the opening sentence: `The twin sister of [[Elaine I]] and daughter of [[Reginald]], Anne was executed for treason after attempting magical coercion against her sister during the succession crisis following [[Wisym I]]’s death.` This retains the agreed event and fate without deciding the disputed precise aim of the spell.
 %%^End%%

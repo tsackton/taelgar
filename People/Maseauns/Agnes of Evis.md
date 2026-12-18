@@ -27,7 +27,7 @@ POV: 1719
 Agnés is a tough-as-nails but somewhat lazy caravan guard, who has struggled to find work recently. She distinguished herself in the recent [[Battle Against Wakog]].
 
 %%^Metadata:names:v1%%
-- {name: "Agnés of Evis", language: "Isinguese", pronunciation: "ah-NYEHS uhv ay-VEE", notes: "Proposal using the French analogues for northern Isinguese and southern Sembaran in [[Languages]], consistent with the Maseau context: gn as ny, accented e as a close e, the given-name final s retained by the Agnès naming pattern, and Evis with initial e as ay and silent final s. The exact local language and Evis reading are unconfirmed; English of is retained as displayed.", status: "proposed"}
+- {name: "Agnés of Evis", language: "Isinguese", pronunciation: "ah-NYEHS ay-VEE", notes: "Proposal using the French analogues for northern Isinguese and southern Sembaran in [[Languages]], consistent with the Maseau context: gn as ny, accented e as a close e, the given-name final s retained by the Agnès naming pattern, and Evis with initial e as ay and silent final s. The exact local language and Evis reading are unconfirmed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -47,6 +47,6 @@ Temporal coverage: a late-DR 1719 portrait of her work and recent battle service
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `ah-NYEHS uhv ay-VEE`, using the French analogues for northern Isinguese and southern Sembaran in [[Languages]] as the strongest regional guidance. This reads `gn` as /ny/, the accented vowel as close /e/, and retains the given-name final /s/ by the Agnès pattern; `Evis` is provisionally read with initial /e/ and silent final `s`. The exact local name language and place-name reading remain unconfirmed. Preserve the authored spelling `Agnés`; confirm or replace the pronunciation before copying it to frontmatter and marking the entry `documented`.
+- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `ah-NYEHS ay-VEE`, using the French analogues for northern Isinguese and southern Sembaran in [[Languages]] as the strongest regional guidance. This reads `gn` as /ny/, the accented vowel as close /e/, and retains the given-name final /s/ by the Agnès pattern; `Evis` is provisionally read with initial /e/ and silent final `s`. The exact local name language and place-name reading remain unconfirmed. Preserve the authored spelling `Agnés`; confirm or replace the pronunciation before copying it to frontmatter and marking the entry `documented`.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated meeting line uses `%%^Campaign:clee%%`; the registry’s canonical code is `clee`. Copy-ready replacement opener: `%%^Campaign:clee%%`. Preserve the existing meeting text and end marker when regenerating or correcting the header.
 %%^End%%

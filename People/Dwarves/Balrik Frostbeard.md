@@ -5,14 +5,14 @@ tags: [person]
 species: dwarf
 gender: male
 name: Balrik Frostbeard
-pronunciation: BAHL-rik FROST-beerd
+pronunciation: BAHL-rik
 knownTo: []
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Balrik Frostbeard
-*(BAHL-rik FROST-beerd)*
+*(BAHL-rik)*
 > [!taelgar-header]
 > (dwarf, he/him)
 
@@ -21,7 +21,7 @@ Balrik Frostbeard is a planar geographer with a particular interest in the [[Ele
 %% presumably a relative of some kind of [[Ulfgar Frostbeard]]. Possibly still alive? in 1740s - this is undecided but no canonical reason he has to be a historical figure %%
 
 %%^Metadata:names:v1%%
-- {name: "Balrik Frostbeard", language: "Dwarvish", pronunciation: "BAHL-rik FROST-beerd", notes: "Tolkien-inspired Dwarvish analogue from Languages; first-syllable stress, open ah, short i, and pronounced final k; English compound surname retained. The name language is not established.", status: "documented"}
+- {name: "Balrik Frostbeard", language: "Dwarvish", pronunciation: "BAHL-rik", notes: "Tolkien-inspired Dwarvish analogue from Languages; first-syllable stress, open ah, short i, and pronounced final k; the surname is an English compound. The name language is not established.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

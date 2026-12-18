@@ -10,7 +10,7 @@ gender: male
 campaignInfo:
   - {campaign: adma, type: found dead, date: 1715-05-27}
 name: Duncan of Haldrenn
-pronunciation: DUN-kan of HAL-dren
+pronunciation: HAL-dren
 whereabouts:
   - {type: home, location: Haldrenn}
   - {type: away, location: Highmoor, start: "1715-03-01", end: 1715-05-03}
@@ -23,7 +23,7 @@ dm_notes: none
 POV: 1715
 ---
 # Duncan of Haldrenn
-*(DUN-kan of HAL-dren)*
+*(HAL-dren)*
 > [!taelgar-header]
 > (human, Addermarian, he/him, b. 1692, d. 1715, lives in Haldrenn)
 
@@ -57,7 +57,7 @@ Timeline:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Duncan of Haldrenn, language: Addermarian, pronunciation: DUN-kan of HAL-dren, notes: English-prevalent Addermarch analogue with ordinary English Duncan and phonetic Haldrenn, status: documented}
+- {name: Duncan of Haldrenn, language: Addermarian, pronunciation: HAL-dren, notes: English-prevalent Addermarch analogue with ordinary English Duncan and phonetic Haldrenn, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

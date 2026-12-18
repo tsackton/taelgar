@@ -7,7 +7,7 @@ typeOf: plane
 typeOfAlias: demiplane
 ancestry: Dunmari
 name: "Shakun's Realm"
-pronunciation: "SHAH-koon's Realm"
+pronunciation: "SHAH-koon"
 whereabouts:
   - {type: home, location: Divine Realms, wHome: "A <ancestry> <subtypeof><typeOf> in the <home:1>"}
 dm_owner: tim
@@ -15,7 +15,7 @@ dm_notes: none
 POV: 1740s
 ---
 # Shakun's Realm
-*(SHAH-koon's Realm)*
+*(SHAH-koon)*
 > [!taelgar-header]
 > (demiplane, in Divine Realms)
 
@@ -30,7 +30,7 @@ Shakun's Realm is accessible from [[Shakun’s Wellspring]], on the southern edg
 %%SECRET[v2:ddd6d1324132ba17f164e902d4677523]%%
 
 %%^Metadata:names:v1%%
-- {name: "Shakun's Realm", language: Dunmari, pronunciation: "SHAH-koon's Realm", notes: "The pronunciation of Shakun is documented in [[Temple of Shakun]]; the possessive and Realm follow ordinary Common pronunciation.", status: documented}
+- {name: "Shakun's Realm", language: Dunmari, pronunciation: "SHAH-koon", notes: "The pronunciation of Shakun is documented in [[Temple of Shakun]]; the possessive and Realm follow ordinary Common pronunciation.", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

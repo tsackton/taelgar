@@ -30,7 +30,7 @@ A dwarven astronomer and tinkerer known for their clever telescope designs who l
 In spring 1720, Brot and [[Diesla Starsearcher|Diesla]] moved their workshop to [[Asineau]] and became its workshop masters.
 
 %%^Metadata:names:v1%%
-- {name: "Brot Starsearcher", language: "Dwarvish", pronunciation: "BROHT STAR-ser-cher", status: "proposed", notes: "The [[Dwarves]] name list supplies Brot as a dwarven form, and the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses a single pure o vowel, pronounced br and final t; the transparent surname keeps its ordinary trade-tongue reading. Exact in-world phonology and the language of the complete name are unrecorded."}
+- {name: "Brot Starsearcher", language: "Dwarvish", pronunciation: "BROHT", status: "proposed", notes: "The [[Dwarves]] name list supplies Brot as a dwarven form, and the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses a single pure o vowel, pronounced br and final t; the transparent surname keeps its ordinary trade-tongue reading. Exact in-world phonology and the language of the complete name are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,7 +50,7 @@ Temporal coverage: the DR 1719–1720 Cleenseau portrait, including the spring 1
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `BROHT STAR-ser-cher` for Brot Starsearcher. The [[Dwarves]] name list supplies Brot as a dwarven form, and the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses a single pure o vowel, pronounced br and final t; the transparent surname keeps its ordinary trade-tongue reading. Exact in-world phonology and the language of the complete name are unrecorded. Accept or revise this proposal in `Metadata:names:v1`; on acceptance, change its status to `documented` and copy the accepted primary pronunciation to frontmatter.
+- [ ] **Warning — metadata.names_unresolved_status:** Review `BROHT` for Brot Starsearcher. The [[Dwarves]] name list supplies Brot as a dwarven form, and the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses a single pure o vowel, pronounced br and final t; the transparent surname keeps its ordinary trade-tongue reading. Exact in-world phonology and the language of the complete name are unrecorded. Accept or revise this proposal in `Metadata:names:v1`; on acceptance, change its status to `documented` and copy the accepted primary pronunciation to frontmatter.
 
 - [ ] **Warning — temporal.internal_conflict:** The lead says Brot currently lives in [[Taviose]], but the next paragraph, `whereabouts`, and [[Cleenseau - Session 29]] record the spring 1720 move to [[Asineau]]. Resolve the residence framing without removing the older Taviose connection. Copy-ready replacement for the lead: “A dwarven astronomer and tinkerer known for their clever telescope designs, formerly based in [[Taviose]], a small village on the outskirts of [[Cleenseau]].” The following move paragraph can then supply the current Asineau role. If earlier-date publication is needed, retain the old residence only in a `Date:1720-05-01b` block and place the existing relocation paragraph in `Date:1720-05-01`; these visibility changes need human approval.
 %%^End%%

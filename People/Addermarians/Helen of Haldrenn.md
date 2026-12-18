@@ -9,7 +9,7 @@ campaignInfo:
 gender: female
 born: 1662
 name: Helen of Haldrenn
-pronunciation: HEL-en of HAL-dren
+pronunciation: HAL-dren
 affiliations:
   - {org: Haldrenn, title: temple administrator of the temple to the mother, type: member}
 whereabouts:
@@ -20,7 +20,7 @@ dm_notes: none
 POV: 1715
 ---
 # Helen of Haldrenn
-*(HEL-en of HAL-dren)*
+*(HAL-dren)*
 > [!taelgar-header]
 > (human, Addermarian, she/her, b. 1662, lives in Haldrenn)
 
@@ -33,7 +33,7 @@ Helen is the temple administrator for the small temple to [[The Mother]] in [[Ha
 %%
 
 %%^Metadata:names:v1%%
-- {name: Helen of Haldrenn, language: Addermarian, pronunciation: HEL-en of HAL-dren, status: documented}
+- {name: Helen of Haldrenn, language: Addermarian, pronunciation: HAL-dren, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -31,7 +31,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Garay Family", language: "Sembaran", pronunciation: "gah-REH FAM-uh-lee", status: "proposed", notes: "A French-informed proposal for Garay in its southern Sembaran setting, using the analogue in [[Languages]]: hard g, open ah, final ay as eh, and emphasis on the final surname syllable. The surname reading also matches the still-proposed component in [[Susanne Garay]]; that proposal is not an accepted source pronunciation. Family has its ordinary English reading. The exact name language and stress remain unestablished."}
+- {name: "Garay Family", language: "Sembaran", pronunciation: "gah-REH", status: "proposed", notes: "A French-informed proposal for Garay in its southern Sembaran setting, using the analogue in [[Languages]]: hard g, open ah, final ay as eh, and emphasis on the final surname syllable. The surname reading also matches the still-proposed component in [[Susanne Garay]]; that proposal is not an accepted source pronunciation. Family has its ordinary English reading. The exact name language and stress remain unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,5 +50,5 @@ Temporal coverage: broadly modern account of the family’s cloth trade in Embry
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise the complete proposed pronunciation `gah-REH FAM-uh-lee`. A French-informed proposal for Garay in its southern Sembaran setting, using the analogue in [[Languages]]: hard g, open ah, final ay as eh, and emphasis on the final surname syllable. The surname reading also matches the still-proposed component in [[Susanne Garay]]; that proposal is not an accepted source pronunciation. Family has its ordinary English reading. The exact name language and stress remain unestablished. If accepted, copy it to frontmatter `pronunciation` and mark the name entry documented.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise the proposed pronunciation `gah-REH`. A French-informed proposal for Garay in its southern Sembaran setting, using the analogue in [[Languages]]: hard g, open ah, final ay as eh, and emphasis on the final surname syllable. The surname reading also matches the still-proposed component in [[Susanne Garay]]; that proposal is not an accepted source pronunciation. Family has its ordinary English reading. The exact name language and stress remain unestablished. If accepted, copy it to frontmatter `pronunciation` and mark the name entry documented.
 %%^End%%

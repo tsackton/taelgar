@@ -4,7 +4,7 @@ lintVersion: "3.5"
 tags: [place]
 typeOf: watershed
 name: Teft Watershed
-pronunciation: TEFT WAW-ter-shed
+pronunciation: TEFT
 whereabouts:
   - {type: home, location: Greater Sembara, linkText: in}
 dm_owner: none
@@ -12,7 +12,7 @@ dm_notes: none
 POV: modern
 ---
 # The Teft Watershed
-*(TEFT WAW-ter-shed)*
+*(TEFT)*
 > [!taelgar-header]
 > (watershed, in Greater Sembara)
 
@@ -73,7 +73,7 @@ heading: false
  %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Teft Watershed, language: Sembaran, pronunciation: "TEFT WAW-ter-shed", status: documented, notes: "The river-name component follows the documented Sembaran name and TEFT pronunciation in [[Teft]]; Watershed is the ordinary Common descriptor."}
+- {name: Teft Watershed, language: Sembaran, pronunciation: "TEFT", status: documented, notes: "The river-name component follows the documented Sembaran name and TEFT pronunciation in [[Teft]]; Watershed is the ordinary Common descriptor."}
 %%^End%%
 
 %%^povNotes:v1%%

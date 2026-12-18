@@ -5,11 +5,11 @@ displayDefaults: {defArt: ""}
 tags: [place, status/check/lint]
 typeOf: extraplanar domain
 name: "Zeyfa's Realm"
-pronunciation: ZAY-fahz RELM
+pronunciation: ZAY-fah
 POV: 1730
 ---
 # Zeyfa's Realm
-*(ZAY-fahz RELM)*
+*(ZAY-fah)*
 > [!taelgar-header]
 > (extraplanar domain)
 
@@ -28,7 +28,7 @@ Other answers are also plausible here.
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Zeyfa's Realm", language: Zimkovan, pronunciation: "ZAY-fahz RELM", status: documented}
+- {name: "Zeyfa's Realm", language: Zimkovan, pronunciation: "ZAY-fah", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

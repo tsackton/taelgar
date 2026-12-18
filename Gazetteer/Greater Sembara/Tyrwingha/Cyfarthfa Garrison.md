@@ -5,19 +5,19 @@ tags: [place]
 typeOf: building
 typeOfAlias: garrison
 name: Cyfarthfa Garrison
-pronunciation: kuh-VARTH-vah GAIR-uh-sun
+pronunciation: kuh-VARTH-vah
 whereabouts: Tyrwingha
 POV: modern
 ---
 # The Cyfarthfa Garrison
-*(kuh-VARTH-vah GAIR-uh-sun)*
+*(kuh-VARTH-vah)*
 > [!taelgar-header]
 > (garrison, in Tyrwingha)
 
 Cyfarthfa Garrison is a post of the [[Army of Mostreve]] in [[Tyrwingha]], north of the [[Rhewin]] and near the [[Tyrwinghan Road]]. It houses around a hundred soldiers.
 
 %%^Metadata:names:v1%%
-- {name: Cyfarthfa Garrison, language: Tyrwinghan, pronunciation: kuh-VARTH-vah GAIR-uh-sun, status: documented}
+- {name: Cyfarthfa Garrison, language: Tyrwinghan, pronunciation: kuh-VARTH-vah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -9,7 +9,7 @@ campaignInfo:
 born: null
 gender: female
 name: Caelynn the Seer
-pronunciation: KAY-lin thuh SEER
+pronunciation: KAY-lin
 whereabouts:
   - {type: home, location: Dreamhaven}
   - {type: home, location: Tollen}
@@ -19,7 +19,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Caelynn the Seer
-*(KAY-lin thuh SEER)*
+*(KAY-lin)*
 > [!taelgar-header]
 > (fey, she/her)
 
@@ -59,7 +59,7 @@ Many rumors circulate about Caelynn
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Caelynn the Seer", language: "Sylvan", pronunciation: "KAY-lin thuh SEER", status: "documented", notes: "A tentative reading informed by the Classical Greek naming tendency in [[Languages]]: hard c as k, Latinized ae approximating ai as eye, y approximated as i, and initial stress; the Seer is the plain-English title. Sylvan has no fixed analogue, and neither this pronunciation nor the name language is established."}
+- {name: "Caelynn the Seer", language: "Sylvan", pronunciation: "KAY-lin", status: "documented", notes: "A tentative reading informed by the Classical Greek naming tendency in [[Languages]]: hard c as k, Latinized ae approximating ai as eye, y approximated as i, and initial stress; the Seer is the plain-English title. Sylvan has no fixed analogue, and neither this pronunciation nor the name language is established."}
 %%^End%%
 
 %%^povNotes:v1%%

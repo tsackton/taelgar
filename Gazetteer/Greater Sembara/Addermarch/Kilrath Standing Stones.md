@@ -5,14 +5,14 @@ tags: [place]
 typeOf: planar link
 typeOfAlias: standing stones
 name: Kilrath Standing Stones
-pronunciation: "kil-RATH STAN-ding stohnz"
+pronunciation: "kil-RATH"
 whereabouts: Stonewolds
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Kilrath Standing Stones
-*(kil-RATH STAN-ding stohnz)*
+*(kil-RATH)*
 > [!taelgar-header]
 > (standing stones, in Stonewolds)
 
@@ -28,7 +28,7 @@ in this case, the set up was that there were two crystals (presumably originally
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Kilrath Standing Stones", language: "Addermarian", status: "documented", pronunciation: "kil-RATH STAN-ding stohnz", notes: "[[Addermarch Village Names]] records kil-RATH for the used Kilrath name: second-syllable stress, short i, and unvoiced th, followed by ordinary English Standing Stones. The naming draft supplies the pronunciation basis."}
+- {name: "Kilrath Standing Stones", language: "Addermarian", status: "documented", pronunciation: "kil-RATH", notes: "[[Addermarch Village Names]] records kil-RATH for the used Kilrath name: second-syllable stress, short i, and unvoiced th, followed by ordinary English Standing Stones. The naming draft supplies the pronunciation basis."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -39,7 +39,7 @@ SORT choice(species, species, typeof)
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Harol Silversong", language: "Common", pronunciation: "HAH-rohl SIL-ver-song", notes: "Proposed using the provisional Halfling analogue in Languages as guidance: full a and o vowels and sounded h, r, and l, retaining the written final consonant as a name adaptation; initial stress is tentative, no tone is inferred, and Silversong keeps its ordinary English reading. The full name language is unconfirmed.", status: "proposed"}
+- {name: "Harol Silversong", language: "Common", pronunciation: "HAH-rohl", notes: "Proposed using the provisional Halfling analogue in Languages as guidance: full a and o vowels and sounded h, r, and l, retaining the written final consonant as a name adaptation; initial stress is tentative, no tone is inferred, and Silversong keeps its ordinary English reading. The full name language is unconfirmed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -60,6 +60,6 @@ Temporal coverage: a 1740s portrait of Harol as captain of the Emerald Song, cor
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `HAH-rohl SIL-ver-song` in `Metadata:names:v1`. [[Languages]] gives Halfling the provisional analogue “Igbo, but may change or be diverse.” The proposal keeps full a and o vowels with sounded h, r, and l, retaining the final written consonant as a name adaptation. First-syllable stress is tentative and no tone is inferred; the transparent surname uses ordinary English. This qualified analogue does not establish exact Halfling phonology or the complete name’s language. If accepted, change the entry to `status: documented` and copy the pronunciation to frontmatter; otherwise revise it.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm `HAH-rohl` in `Metadata:names:v1`. [[Languages]] gives Halfling the provisional analogue “Igbo, but may change or be diverse.” The proposal keeps full a and o vowels with sounded h, r, and l, retaining the final written consonant as a name adaptation. First-syllable stress is tentative and no tone is inferred; the transparent surname uses ordinary English. This qualified analogue does not establish exact Halfling phonology or the complete name’s language. If accepted, change the entry to `status: documented` and copy the pronunciation to frontmatter; otherwise revise it.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. Keep `dm_notes: color` if useful information remains in memory or another private source; change it to `none` only if a human confirms that all useful material is already shared.
 %%^End%%

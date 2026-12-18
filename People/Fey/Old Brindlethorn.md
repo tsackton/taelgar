@@ -7,7 +7,7 @@ gender: female
 campaignInfo:
   - {campaign: adma, type: met, date: 1715-05-31}
 name: Old Brindlethorn
-pronunciation: ohld BRIN-dul-thorn
+pronunciation: BRIN-dul-thorn
 whereabouts: Thornweald
 knownTo: [adma]
 dm_owner: none
@@ -15,7 +15,7 @@ dm_notes: none
 POV: modern
 ---
 # Old Brindlethorn
-*(ohld BRIN-dul-thorn)*
+*(BRIN-dul-thorn)*
 > [!taelgar-header]
 > (beastfolk, she/her, lives in Thornweald)
 
@@ -29,7 +29,7 @@ Slow to speak and proud of her tunnels, she values her quiet and her privacy. He
 %%
 
 %%^Metadata:names:v1%%
-- {name: Old Brindlethorn, language: Common, pronunciation: ohld BRIN-dul-thorn, status: documented}
+- {name: Old Brindlethorn, language: Common, pronunciation: BRIN-dul-thorn, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

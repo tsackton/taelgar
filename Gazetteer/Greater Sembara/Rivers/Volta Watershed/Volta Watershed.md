@@ -4,7 +4,7 @@ lintVersion: "3.5"
 tags: [place]
 typeOf: watershed
 name: Volta Watershed
-pronunciation: VOHL-tah WAW-ter-shed
+pronunciation: VOHL-tah
 whereabouts:
   - {type: home, location: Greater Sembara, linkText: in}
 dm_owner: none
@@ -12,7 +12,7 @@ dm_notes: none
 POV: modern
 ---
 # The Volta Watershed
-*(VOHL-tah WAW-ter-shed)*
+*(VOHL-tah)*
 > [!taelgar-header]
 > (watershed, in Greater Sembara)
 
@@ -36,7 +36,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Volta Watershed, language: Tollish, pronunciation: VOHL-tah WAW-ter-shed, status: documented, notes: Watershed is the Common descriptor.}
+- {name: Volta Watershed, language: Tollish, pronunciation: VOHL-tah, status: documented, notes: Watershed is the Common descriptor.}
 %%^End%%
 
 %%^povNotes:v1%%

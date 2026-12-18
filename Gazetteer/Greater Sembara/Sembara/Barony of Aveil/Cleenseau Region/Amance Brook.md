@@ -23,7 +23,7 @@ POV: modern
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Amance Brook", language: "Sembaran", pronunciation: "ah-MAHNSS BROOK", notes: "Proposed from the French strand of the regional Sembaran analogue in [[Languages]] for Amance, plus the ordinary English word Brook: initial a as ah, an as a nasal ah vowel (N marks nasalization, not a separate n), c before e as s, and silent final e. The name-specific source language and exact in-world phonology are unestablished.", status: "proposed"}
+- {name: "Amance Brook", language: "Sembaran", pronunciation: "ah-MAHNSS", notes: "Proposed from the French strand of the regional Sembaran analogue in [[Languages]] for Amance, plus the ordinary English word Brook: initial a as ah, an as a nasal ah vowel (N marks nasalization, not a separate n), c before e as s, and silent final e. The name-specific source language and exact in-world phonology are unestablished.", status: "proposed"}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -49,6 +49,6 @@ Temporal coverage: broadly modern description of the subject in the current camp
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace `ah-MAHNSS BROOK` in the name block. The French strand of the regional Sembaran analogue in [[Languages]] gives initial a as ah, nasal an (N here marks nasalization rather than a separate n), c before e as s, and silent final e; Brook retains its ordinary English reading. Name-specific language and in-world phonology remain unestablished, so the full reading stays proposed.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace `ah-MAHNSS` in the name block. The French strand of the regional Sembaran analogue in [[Languages]] gives initial a as ah, nasal an (N here marks nasalization rather than a separate n), c before e as s, and silent final e; Brook retains its ordinary English reading. Name-specific language and in-world phonology remain unestablished, so the reading stays proposed.
 - [x] **Warning — metadata.map_location_missing:** The source and outlet map entries identify [[Cleenseau Wood]] and [[Enst]], but both locators remain blank. Supply the two confirmed world-map locators; do not derive exact positions from the approximate headwaters or the crossing near Auloutte.
 %%^End%%

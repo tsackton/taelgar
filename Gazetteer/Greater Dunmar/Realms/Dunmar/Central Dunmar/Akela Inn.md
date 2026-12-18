@@ -6,7 +6,7 @@ typeOf: inn
 typeOfAlias: caravanserai
 ancestry: Dunmari
 name: Akela Inn
-pronunciation: uh-KAY-laa INN
+pronunciation: uh-KAY-laa
 whereabouts:
   - {type: home, location: Tokra-Darba Road}
 dm_owner: tim
@@ -14,7 +14,7 @@ dm_notes: color
 POV: modern
 ---
 # The Akela Inn
-*(uh-KAY-laa INN)*
+*(uh-KAY-laa)*
 > [!taelgar-header]
 > (caravanserai, in Tokra-Darba Road)
 
@@ -27,7 +27,7 @@ A waystation, inn, and caravanserai on the [[Tokra-Darba Road]], on the northeas
 %%
 
 %%^Metadata:names:v1%%
-- {name: Akela Inn, language: Dunmari, pronunciation: "uh-KAY-laa INN", status: documented, notes: "Preferred Hindi-informed reading using the Dunmari Hindi/Indo-Iranian guidance in [[Languages]]: initial a as a short schwa, e as a steady long vowel, k unaspirated, and final a long."}
+- {name: Akela Inn, language: Dunmari, pronunciation: "uh-KAY-laa", status: documented, notes: "Preferred Hindi-informed reading using the Dunmari Hindi/Indo-Iranian guidance in [[Languages]]: initial a as a short schwa, e as a steady long vowel, k unaspirated, and final a long."}
 %%^End%%
 
 %%^povNotes:v1%%

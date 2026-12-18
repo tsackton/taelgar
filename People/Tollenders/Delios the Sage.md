@@ -31,7 +31,7 @@ Carries what appears to be a magic scroll, allowing him to query some kind of li
 %%SECRET[v2:4d11c8b917f9662e4d60e1b02800752d]%%
 
 %%^Metadata:names:v1%%
-- {name: "Delios the Sage",language: "Tollish",pronunciation: "DEH-lee-oss thuh SAYJ",status: "proposed",notes: "Proposed from the Tollish English analogue in Languages: short e, i as ee, final os as oss, and initial stress in Delios; title uses ordinary English. Exact name-language and pronunciation remain unestablished."}
+- {name: "Delios the Sage",language: "Tollish",pronunciation: "DEH-lee-oss",status: "proposed",notes: "Proposed from the Tollish English analogue in Languages: short e, i as ee, final os as oss, and initial stress in Delios; title uses ordinary English. Exact name-language and pronunciation remain unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,7 +54,7 @@ Temporal coverage: Delios’s elderly portrait around late DR 1748, consistent w
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm proposed `DEH-lee-oss thuh SAYJ`. [[Languages]] gives Tollish an English analogue with some Germanic or Slavic loans. The proposal reads Delios with short e, i as ee, final os as oss, and initial stress; the title uses ordinary English. Actual name-language and exact in-world pronunciation remain unestablished. Accept or correct it before marking the entry documented and copying it to frontmatter.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm proposed `DEH-lee-oss`. [[Languages]] gives Tollish an English analogue with some Germanic or Slavic loans. The proposal reads Delios with short e, i as ee, final os as oss, and initial stress; the title uses ordinary English. Actual name-language and exact in-world pronunciation remain unestablished. Accept or correct it before marking the entry documented and copying it to frontmatter.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 77 - DM Notes]]

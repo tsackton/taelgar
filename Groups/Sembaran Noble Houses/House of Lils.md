@@ -52,7 +52,7 @@ heading: false
 %% Note: More could be invented about this house, but little needs to be. Mostly exists to group the recent Sembaran/Tyrwinghan rulers. %%
 
 %%^Metadata:names:v1%%
-- {name: "House of Lils", language: "Sembaran", pronunciation: "HOUSE uv LILZ", status: "proposed", notes: "Proposed using the English component of the Sembaran French/English analogue in [[Languages]]: ordinary House of, short i in Lils, and final s voiced as z. Exact name language is unrecorded; a French-influenced LEEL with silent final s is a possible alternative."}
+- {name: "House of Lils", language: "Sembaran", pronunciation: "LILZ", status: "proposed", notes: "Proposed using the English component of the Sembaran French/English analogue in [[Languages]]: ordinary House of, short i in Lils, and final s voiced as z. Exact name language is unrecorded; a French-influenced LEEL with silent final s is a possible alternative."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -71,5 +71,5 @@ Temporal coverage: a modern retrospective of the cadet branch and its rise to th
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the complete proposed pronunciation `HOUSE uv LILZ`. The Sembaran guidance in [[Languages]] supplies English and French analogues; the preferred English reading uses short i and a voiced final s, with ordinary House of. A French-influenced `HOUSE uv LEEL` with a silent final s is also plausible. Neither the source language of Lils nor a specific pronunciation is recorded in the consulted family notes. Accept or replace the proposal before marking it documented and copying it to frontmatter.
+- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `LILZ`. The Sembaran guidance in [[Languages]] supplies English and French analogues; the preferred English reading uses short i and a voiced final s, with ordinary House of. A French-influenced `HOUSE uv LEEL` with a silent final s is also plausible. Neither the source language of Lils nor a specific pronunciation is recorded in the consulted family notes. Accept or replace the proposal before marking it documented and copying it to frontmatter.
 %%^End%%

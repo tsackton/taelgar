@@ -4,14 +4,14 @@ lintVersion: "3.5"
 tags: [place, status/check/lint]
 typeOf: region
 name: Aurbez and the Andonne
-pronunciation: awr-BEZ and the ahn-DON
+pronunciation: awr-BEZ ahn-DON
 whereabouts: Upper Istaros
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Aurbez and the Andonne
-*(awr-BEZ and the ahn-DON)*
+*(awr-BEZ ahn-DON)*
 > [!taelgar-header]
 > (region, in Upper Istaros)
 
@@ -133,7 +133,7 @@ This time is when the Inn was founded, the mining and metal trade started, and t
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Aurbez and the Andonne", language: "Isinguese", pronunciation: "awr-BEZ and the ahn-DON", status: "documented", notes: "Aurbez follows the aur-bez base of the recorded demonym in [[Email - Player Background on Aurbez]], retaining pronounced z. The regional French influence documented in [[Languages]] favors final stress and Andonne with nasalized initial an approximated ahn, a sounded n in -onne, and silent final e."}
+- {name: "Aurbez and the Andonne", language: "Isinguese", pronunciation: "awr-BEZ ahn-DON", status: "documented", notes: "Aurbez follows the aur-bez base of the recorded demonym in [[Email - Player Background on Aurbez]], retaining pronounced z. The regional French influence documented in [[Languages]] favors final stress and Andonne with nasalized initial an approximated ahn, a sounded n in -onne, and silent final e."}
 %%^End%%
 
 %%^povNotes:v1%%

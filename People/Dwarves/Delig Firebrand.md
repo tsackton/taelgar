@@ -7,7 +7,7 @@ ancestry: null
 born: null
 gender: male
 name: Delig Firebrand
-pronunciation: DEH-lig FIRE-brand
+pronunciation: DEH-lig
 whereabouts:
   - {type: away, start: 1748-11-23, end: "", location: Tharn Todor}
 knownTo: [dufr]
@@ -16,7 +16,7 @@ dm_notes: none
 POV: 1748
 ---
 # Delig Firebrand
-*(DEH-lig FIRE-brand)*
+*(DEH-lig)*
 > [!taelgar-header]
 > (dwarf, he/him)
 
@@ -27,7 +27,7 @@ Delig escaped Morkalan, along with many other dwarves, when [[Riswynn]] and comp
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Delig Firebrand, role: primary, language: Dwarvish, pronunciation: DEH-lig FIRE-brand, status: documented, notes: "Proposed from the Tolkien Dwarvish analogue for Delig, with Firebrand read as the ordinary English word; exact in-world phonology is not documented."}
+- {name: Delig Firebrand, role: primary, language: Dwarvish, pronunciation: DEH-lig, status: documented, notes: "Proposed from the Tolkien Dwarvish analogue for Delig, with Firebrand read as the ordinary English word; exact in-world phonology is not documented."}
 %%^End%%
 
 %%^povNotes:v1%%

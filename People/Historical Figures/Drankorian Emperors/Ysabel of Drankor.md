@@ -7,7 +7,7 @@ ancestry: Drankorian
 gender: female
 died: 971
 name: Ysabel of Drankor
-pronunciation: "ee-SAH-bel of DRAN-kor"
+pronunciation: "ee-SAH-bel DRAN-kor"
 affiliations:
   - {place: Drankorian Empire, start: 965, title: Emperor}
 whereabouts: Drankor
@@ -17,14 +17,14 @@ dm_notes: none
 POV: modern
 ---
 # Ysabel of Drankor
-*(ee-SAH-bel of DRAN-kor)*
+*(ee-SAH-bel DRAN-kor)*
 > [!taelgar-header]
 > (human, Drankorian, she/her, d. 971, lives in Drankor)
 
 Ysabel of Drankor was an ally of [[Helea]], and became Emperor after Helea was assassinated by the [[Omnis Pura]]. She led the losing side of the [[Drankorian Civil War]], leading her to be remembered in later histories as “the Pretender.”
 
 %%^Metadata:names:v1%%
-- {name: "Ysabel of Drankor", language: "Drankorian", pronunciation: "ee-SAH-bel of DRAN-kor", status: "documented"}
+- {name: "Ysabel of Drankor", language: "Drankorian", pronunciation: "ee-SAH-bel DRAN-kor", status: "documented"}
 - {name: "the Pretender", role: "epithet", language: "Common", status: "documented"}
 %%^End%%
 

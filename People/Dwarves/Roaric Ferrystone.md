@@ -18,7 +18,7 @@ POV: 1720
 Roaric Ferrystone is an elderly, semi-retired blacksmith originally from the [[Ferrystones]] of [[Rinburg]] who lived in [[Beury]] for many years. In DR 1720, he helped establish a smithy in [[Asineau]] and remained there to train [[Samuel Cordwaner]].
 
 %%^Metadata:names:v1%%
-- {name: "Roaric Ferrystone", language: "Dwarvish", pronunciation: "ROH-ah-rik FAIR-ee-stohn", notes: "Proposed using the Tolkien Dwarvish analogue in [[Languages]] for the given name: distinct o and a vowels, rhotic r, hard c, and first-syllable stress. Ferrystone retains the displayed trade-tongue clan form described in [[Dwarves]]. The exact name language, oa sequence, and stress are not documented.", status: "proposed"}
+- {name: "Roaric Ferrystone", language: "Dwarvish", pronunciation: "ROH-ah-rik", notes: "Proposed using the Tolkien Dwarvish analogue in [[Languages]] for the given name: distinct o and a vowels, rhotic r, hard c, and first-syllable stress. Ferrystone retains the displayed trade-tongue clan form described in [[Dwarves]]. The exact name language, oa sequence, and stress are not documented.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -38,5 +38,5 @@ Temporal coverage: a DR 1720 portrait of an elderly, semi-retired smith after hi
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the persistent full-name pronunciation `ROH-ah-rik FAIR-ee-stohn`. The Tolkien Dwarvish analogue in [[Languages]] informs distinct o and a vowels, rhotic r, a hard c /k/, and proposed first-syllable stress; [[Dwarves]] explains the trade-tongue presentation of clan names, retained in FAIR-ee-stohn. The exact name language, oa reading, and stress are undocumented, so this remains a proposal. If accepted, copy the pronunciation to frontmatter and mark the name entry documented; otherwise revise the persistent proposal.
+- [ ] **Warning — metadata.names_unresolved_status:** Review the persistent pronunciation `ROH-ah-rik`. The Tolkien Dwarvish analogue in [[Languages]] informs distinct o and a vowels, rhotic r, a hard c /k/, and proposed first-syllable stress; [[Dwarves]] explains the trade-tongue presentation of clan names, as in FAIR-ee-stohn. The exact name language, oa reading, and stress are undocumented, so this remains a proposal. If accepted, copy the pronunciation to frontmatter and mark the name entry documented; otherwise revise the persistent proposal.
 %%^End%%

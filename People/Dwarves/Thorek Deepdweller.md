@@ -8,7 +8,7 @@ gender: male
 campaignInfo:
   - {campaign: grli, person: Mabist, type: met, date: 1748-10-02}
 name: Thorek Deepdweller
-pronunciation: THOR-ek DEEP-dwel-er
+pronunciation: THOR-ek
 affiliations:
   - {org: Deepdwellers, type: primary}
 whereabouts:
@@ -19,14 +19,14 @@ dm_notes: none
 POV: 1740s
 ---
 # Thorek Deepdweller
-*(THOR-ek DEEP-dwel-er)*
+*(THOR-ek)*
 > [!taelgar-header]
 > (dwarf, he/him, b. 1515, lives in Castrella)
 
 Thorek Deepdweller is an elderly dwarven hermit living outside [[Castrella]], devoted to the memory of lost [[Enderra]]. Gruff and sorrowful, he preserves old dwarven lore of the [[War of the Dark Rift]] and the old customs and tales of [[Enderra]].
 
 %%^Metadata:names:v1%%
-- {name: "Thorek Deepdweller", language: "Dwarvish", pronunciation: "THOR-ek DEEP-dwel-er", notes: "Using the Tolkien Dwarvish analogue in Languages as broad guidance: voiceless th, sounded r, an open o and short e, with initial stress; the translated clan name uses ordinary English. Exact in-world phonology is unconfirmed.", status: "documented"}
+- {name: "Thorek Deepdweller", language: "Dwarvish", pronunciation: "THOR-ek", notes: "Using the Tolkien Dwarvish analogue in Languages as broad guidance: voiceless th, sounded r, an open o and short e, with initial stress; the translated clan name uses ordinary English. Exact in-world phonology is unconfirmed.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

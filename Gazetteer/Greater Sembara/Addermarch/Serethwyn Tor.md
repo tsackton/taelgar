@@ -6,14 +6,14 @@ tags: [place]
 typeOf: building
 typeOfAlias: ruin
 name: Serethwyn Tor
-pronunciation: seh-RETH-win tor
+pronunciation: seh-RETH-win
 whereabouts: Carlinshire
 dm_owner: tim
 dm_notes: none
 POV: 1715
 ---
 # Serethwyn Tor
-*(seh-RETH-win tor)*
+*(seh-RETH-win)*
 > [!taelgar-header]
 > (ruin, in Carlinshire)
 
@@ -39,7 +39,7 @@ Beneath the fort is an old [[serpentine]] mine complex. The upper mine was block
 %%
 
 %%^Metadata:names:v1%%
-- {name: Serethwyn Tor, language: Addermarian, pronunciation: seh-RETH-win tor, status: documented}
+- {name: Serethwyn Tor, language: Addermarian, pronunciation: seh-RETH-win, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

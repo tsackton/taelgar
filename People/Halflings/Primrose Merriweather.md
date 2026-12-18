@@ -5,7 +5,7 @@ tags: [person, status/check/lint]
 species: halfling
 gender: female
 name: Primrose Merriweather
-pronunciation: PRIM-rohz MERR-ee-weh-ther
+pronunciation: PRIM-rohz
 affiliations:
   - {org: Merriweathers, type: primary}
 whereabouts: Veltor
@@ -15,7 +15,7 @@ dm_notes: color
 POV: 1720
 ---
 # Primrose Merriweather
-*(PRIM-rohz MERR-ee-weh-ther)*
+*(PRIM-rohz)*
 > [!taelgar-header]
 > (halfling, she/her, lives in Veltor)
 
@@ -32,7 +32,7 @@ Shortly before the [[Cleenseau - Session 28|trial of the Heroes of Cleenseau]], 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Primrose Merriweather, language: Common, pronunciation: PRIM-rohz MERR-ee-weh-ther, status: documented}
+- {name: Primrose Merriweather, language: Common, pronunciation: PRIM-rohz, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

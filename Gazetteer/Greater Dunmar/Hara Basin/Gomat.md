@@ -5,7 +5,7 @@ tags: [place]
 typeOf: lake
 typeOfAlias: oasis
 name: Gomat Oasis
-pronunciation: "GOH-maht oh-AY-sis"
+pronunciation: "GOH-maht"
 aliases: [Gomat, Gomat Oasis]
 whereabouts: Eastern Dunmar
 dm_owner: none
@@ -13,7 +13,7 @@ dm_notes: none
 POV: modern
 ---
 # The Gomat Oasis
-*(GOH-maht oh-AY-sis)*
+*(GOH-maht)*
 > [!taelgar-header]
 > (oasis, in Eastern Dunmar)
 
@@ -28,7 +28,7 @@ A day's ride east from here is the [[Daraar Canyon]], a massive, unnatural gash 
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Gomat Oasis", language: "Dunmari", pronunciation: "GOH-maht oh-AY-sis", notes: "The Dunmari guidance in [[Languages]] informs hard g, rounded o, a as ah, plain final t, and first-syllable emphasis. Oasis uses its ordinary Common reading.", status: "documented"}
+- {name: "Gomat Oasis", language: "Dunmari", pronunciation: "GOH-maht", notes: "The Dunmari guidance in [[Languages]] informs hard g, rounded o, a as ah, plain final t, and first-syllable emphasis. Oasis uses its ordinary Common reading.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

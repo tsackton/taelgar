@@ -6,7 +6,7 @@ species: fey
 gender: male
 name: Count Vashan
 aliases: [The Broken Mask]
-pronunciation: kownt VAH-shahn
+pronunciation: VAH-shahn
 whereabouts:
   - {type: home, end: 1, location: Amberglow}
   - {type: home, location: Sunwine Hall}
@@ -16,7 +16,7 @@ dm_notes: none
 POV: 1749
 ---
 # Count Vashan
-*(kownt VAH-shahn)*
+*(VAH-shahn)*
 > [!taelgar-header]
 > (fey, he/him)
 
@@ -35,7 +35,7 @@ In a brief moment of lucidity, Count Vashan spoke of how he was once a trusted a
 %%
 
 %%^Metadata:names:v1%%
-- {name: Count Vashan, language: Sylvan, pronunciation: "kownt VAH-shahn", notes: "Cautious spelling-based proposal: ordinary English Count; Vashan with v as in vine, sh as in ship, broad ah vowels, and first-syllable stress. No established name language or explicit pronunciation was found.", status: documented}
+- {name: Count Vashan, language: Sylvan, pronunciation: "VAH-shahn", notes: "Cautious spelling-based proposal: ordinary English Count; Vashan with v as in vine, sh as in ship, broad ah vowels, and first-syllable stress. No established name language or explicit pronunciation was found.", status: documented}
 - {name: The Broken Mask, role: epithet, language: Common, status: documented}
 %%^End%%
 

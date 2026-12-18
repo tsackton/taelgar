@@ -28,7 +28,7 @@ Eberk is [[Riswynn]]'s great uncle, who helped her develop her divine magic, and
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Eberk Brawnanvil", language: "Dwarvish", pronunciation: "EH-berk BRAWN-an-vil", status: "proposed", notes: "Eberk appears in the [[Dwarves]] naming list; the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses short e vowels, an audible r and hard final k, with tentative initial stress; the clan surname follows its trade-tongue rendering. Exact name-specific phonology is unrecorded."}
+- {name: "Eberk Brawnanvil", language: "Dwarvish", pronunciation: "EH-berk", status: "proposed", notes: "Eberk appears in the [[Dwarves]] naming list; the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses short e vowels, an audible r and hard final k, with tentative initial stress; the clan surname follows its trade-tongue rendering. Exact name-specific phonology is unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,7 +49,7 @@ Temporal coverage: a 1740s portrait of Eberk as an elder in Tharn Todor and Risw
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `EH-berk BRAWN-an-vil` for Eberk Brawnanvil. Eberk appears in the [[Dwarves]] naming list; the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses short e vowels, an audible r and hard final k, with tentative initial stress; the clan surname follows its trade-tongue rendering. Exact name-specific phonology is unrecorded. Accept or revise this proposal in `Metadata:names:v1`; on acceptance, change its status to `documented` and copy the accepted primary pronunciation to frontmatter.
+- [ ] **Warning — metadata.names_unresolved_status:** Review `EH-berk` for Eberk Brawnanvil. Eberk appears in the [[Dwarves]] naming list; the [[Languages]] guidance uses Tolkien Dwarvish. Proposal uses short e vowels, an audible r and hard final k, with tentative initial stress; the clan surname follows its trade-tongue rendering. Exact name-specific phonology is unrecorded. Accept or revise this proposal in `Metadata:names:v1`; on acceptance, change its status to `documented` and copy the accepted primary pronunciation to frontmatter.
 
 - [ ] **Warning — correctness.cross_note_conflict:** The target and [[Session 7 (DuFr)]] call Eberk Riswynn’s great uncle, while [[Dunmar Frontier - Session 06]] calls him her great-great-uncle. Both session records agree that he supplied her map; they do not establish one consistent kinship degree. Confirm the intended degree before changing it. If the exact degree is to remain open, a copy-ready neutral opening is: “Eberk is an elder relative of [[Riswynn]], who helped her develop her divine magic”. Preserve the existing map and quest information after that clause.
 

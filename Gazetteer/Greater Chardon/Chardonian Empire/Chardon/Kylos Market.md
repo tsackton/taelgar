@@ -5,12 +5,12 @@ tags: [place]
 typeOf: infrastructure
 typeOfAlias: market
 name: Kylos Market
-pronunciation: KEE-lohs MAR-kit
+pronunciation: KEE-lohs
 whereabouts: South Bank
 POV: modern
 ---
 # The Kylos Market
-*(KEE-lohs MAR-kit)*
+*(KEE-lohs)*
 > [!taelgar-header]
 > (market, in South Bank)
 
@@ -28,7 +28,7 @@ On May 1, DR 1749, a wall of gray fog appeared in the market during the [[Pandem
 %%
 
 %%^Metadata:names:v1%%
-- {name: Kylos Market, language: Chardonian, pronunciation: KEE-lohs MAR-kit, status: documented}
+- {name: Kylos Market, language: Chardonian, pronunciation: KEE-lohs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

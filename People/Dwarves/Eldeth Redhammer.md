@@ -6,7 +6,7 @@ species: dwarf
 born: 1711
 gender: female
 name: Eldeth Redhammer
-pronunciation: EL-deth RED-ham-er
+pronunciation: EL-deth
 affiliations:
   - {type: primary, org: Redhammers}
 whereabouts: Voltara
@@ -16,7 +16,7 @@ dm_notes: none
 POV: 1740s
 ---
 # Eldeth Redhammer
-*(EL-deth RED-ham-er)*
+*(EL-deth)*
 > [!taelgar-header]
 > (dwarf, she/her, b. 1711, lives in Voltara)
 
@@ -31,7 +31,7 @@ She is known for having idiosyncratic ideas, although in general specific idiosy
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Eldeth Redhammer", language: "Dwarvish", pronunciation: "EL-deth RED-ham-er", status: "documented", notes: "Eldeth appears in the [[Dwarves]] naming list. The accepted pronunciation uses short e vowels, initial stress, and final th as in thin; the transparent clan surname keeps its trade-tongue reading. Pronunciation confirmed by human review."}
+- {name: "Eldeth Redhammer", language: "Dwarvish", pronunciation: "EL-deth", status: "documented", notes: "Eldeth appears in the [[Dwarves]] naming list. The accepted pronunciation uses short e vowels, initial stress, and final th as in thin; the transparent clan surname keeps its trade-tongue reading. Pronunciation confirmed by human review."}
 %%^End%%
 
 %%^povNotes:v1%%

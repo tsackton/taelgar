@@ -5,14 +5,14 @@ tags: [place, status/check/name]
 typeOf: topographical feature
 typeOfAlias: plateau
 name: Vostok Plateau
-pronunciation: VOS-tok PLAT-oh
+pronunciation: VOS-tok
 whereabouts: Vostok
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Vostok Plateau
-*(VOS-tok PLAT-oh)*
+*(VOS-tok)*
 > [!taelgar-header]
 > (plateau, in Vostok)
 
@@ -29,7 +29,7 @@ The Vostok Plateau is a high, cold, dry plateau in [[Vostok]], east of the [[Pek
 %% Further development of the plateau is intentionally reserved for future adventures; see [[Greater Sembara]]. %%
 
 %%^Metadata:names:v1%%
-- {name: Vostok Plateau, role: primary, language: Common, pronunciation: VOS-tok PLAT-oh, status: documented, notes: "Vostok follows the accepted VOS-tok in [[Vostok]]; Plateau is the ordinary Common descriptor. The shared header comment identifies this as a Drankorian survey/cartographic name and points to [[Vostok]] for naming backstory; that note labels its detailed etymology as brainstorming."}
+- {name: Vostok Plateau, role: primary, language: Common, pronunciation: VOS-tok, status: documented, notes: "Vostok follows the accepted VOS-tok in [[Vostok]]; Plateau is the ordinary Common descriptor. The shared header comment identifies this as a Drankorian survey/cartographic name and points to [[Vostok]] for naming backstory; that note labels its detailed etymology as brainstorming."}
 %%^End%%
 
 %%^povNotes:v1%%

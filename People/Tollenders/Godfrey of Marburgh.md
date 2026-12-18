@@ -31,7 +31,7 @@ Godfrey grew up in a small village in [[Sembara]]. In his teenage years, it beca
 %%SECRET[v2:2883ce73b63bb83da467278222e63dc8]%%
 
 %%^Metadata:names:v1%%
-- {name: "Godfrey of Marburgh", language: "Sembaran", pronunciation: "GOD-free uv MAR-berg", status: "proposed", notes: "Proposal informed by the English branch of the Sembaran naming analogue in [[Languages]]: Godfrey retains its ordinary English reading, Mar has ar as in far, and burgh is rendered berg with hard g. The form’s language and exact local reading remain unestablished."}
+- {name: "Godfrey of Marburgh", language: "Sembaran", pronunciation: "MAR-berg", status: "proposed", notes: "Proposal informed by the English branch of the Sembaran naming analogue in [[Languages]]: Godfrey retains its ordinary English reading, Mar has ar as in far, and burgh is rendered berg with hard g. The form’s language and exact local reading remain unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,7 +52,7 @@ Temporal coverage: a DR 1740s portrait of Godfrey as an active Elder in Tollen, 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review proposed `GOD-free uv MAR-berg`. [[Languages]] gives Sembaran both French and English analogues; the visibly English Godfrey and Germanic-looking -burgh make the English branch the stronger spelling-based cultural fit here: ordinary Godfrey, ar as in far, and hard g in berg. The exact language and local place-name reading remain unestablished; -burgh could instead have a reduced English ending, so accept this proposal into frontmatter and mark the entry documented only after human confirmation, or supply the preferred reading.
+- [ ] **Warning — metadata.names_unresolved_status:** Review proposed `MAR-berg`. [[Languages]] gives Sembaran both French and English analogues; the visibly English Godfrey and Germanic-looking -burgh make the English branch the stronger spelling-based cultural fit here: ordinary Godfrey, ar as in far, and hard g in berg. The exact language and local place-name reading remain unestablished; -burgh could instead have a reduced English ending, so accept this proposal into frontmatter and mark the entry documented only after human confirmation, or supply the preferred reading.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Tollen DM Notes]]

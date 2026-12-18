@@ -50,7 +50,7 @@ He thought working for the Open Scroll explorer's guild would give him opportuni
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Dain Goldhammer", language: "Dwarvish", pronunciation: "DINE GOHLD-ham-er", notes: "Tolkien-inspired Dwarvish analogue from Languages; preferred ai diphthong as in eye, with pronounced d and n; English compound surname retained. DAYN is an alternative spelling-based reading, and no accepted in-world pronunciation is recorded.", status: "proposed"}
+- {name: "Dain Goldhammer", language: "Dwarvish", pronunciation: "DINE", notes: "Tolkien-inspired Dwarvish analogue from Languages; preferred ai diphthong as in eye, with pronounced d and n; the surname is an English compound. DAYN is an alternative spelling-based reading, and no accepted in-world pronunciation is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -73,7 +73,7 @@ Temporal coverage: a DR 1748 adventuring portrait, including the Stormcaller Tow
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed pronunciation `DINE GOHLD-ham-er` in `Metadata:names:v1`. The [[Languages]] Tolkien Dwarvish analogue motivates an ai diphthong as in eye and fully sounded d/n; the English compound surname is retained. DAYN is a plausible alternative from the unaccented spelling. These are analogue-informed proposals, not documented in-world phonology. On acceptance, set the entry to `status: documented` and copy the accepted primary pronunciation to frontmatter; no frontmatter pronunciation has been asserted.
+- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed pronunciation `DINE` in `Metadata:names:v1`. The [[Languages]] Tolkien Dwarvish analogue motivates an ai diphthong as in eye and fully sounded d/n; the surname is an English compound. DAYN is a plausible alternative from the unaccented spelling. These are analogue-informed proposals, not documented in-world phonology. On acceptance, set the entry to `status: documented` and copy the accepted primary pronunciation to frontmatter; no frontmatter pronunciation has been asserted.
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared “One Note” comment contains a developed appearance and aspiration that would make this adventuring contact easier to portray. Consider adopting only this public-safe subset: “Dain is a young, athletic dwarf with a braided blond beard and long blond hair worn in a ponytail. His boastful stories have an awkward charm. Raised in [[Chardon]], he hopes to become a celebrated dwarven hero whose deeds children will retell.” Retain the class/build and patron-related DM guidance separately; omit repeated appearance and aspiration text from the remaining comment only after adoption.
 - [ ] **Warning — temporal.campaign_interaction_conflict:** The header and campaignInfo say the Fellowship met Dain in Illoria on DR 1748-10-23. [[Session 48 (DuFr)]] explicitly records meeting him in Chardon on DR 1748-08-22, while [[Scrying Delwath Oct 21]] describes an October 21–25 scrying observation at sea, without an exact day or identified island. Decide whether the October entry was meant as a scry or an additional meeting. The established meeting candidate is `{campaign: dufr, date: 1748-08-22, type: met}` with Chardon whereabouts covering that date; retain an October record only with its supported type, location, and precision. Update the generated header together with any accepted metadata change; do not infer an exact October location from the vision.
 

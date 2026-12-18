@@ -29,7 +29,7 @@ He has helped the [[Heroes of Cleenseau]] several times, both as a tracker in th
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Warin the Woodsman", language: "Sembaran", pronunciation: "wah-RAN the WOODZ-man", status: "proposed", notes: "The French strand of the Sembaran analogue in [[Languages]] suggests ah in the first syllable, a nasal final in (approximated AN), and final-syllable stress; initial w is retained as a cautious adaptation. The descriptive English title is read normally. The English-strand WAH-rin is a plausible alternative."}
+- {name: "Warin the Woodsman", language: "Sembaran", pronunciation: "wah-RAN", status: "proposed", notes: "The French strand of the Sembaran analogue in [[Languages]] suggests ah in the first syllable, a nasal final in (approximated AN), and final-syllable stress; initial w is retained as a cautious adaptation. The descriptive English title is read normally. The English-strand WAH-rin is a plausible alternative."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,5 +48,5 @@ Temporal coverage: an early-1720s portrait of the Valit tracker and guard leader
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name-block pronunciation `wah-RAN the WOODZ-man` is proposed. The French strand of the Sembaran analogue in [[Languages]] suggests ah in the first syllable, a nasal final in (approximated AN), and final-syllable stress; initial w is retained as a cautious adaptation. The descriptive English title is read normally. The English-strand WAH-rin is a plausible alternative, so the complete pronunciation remains proposed. Confirm it or supply the accepted full pronunciation before copying it to frontmatter and marking the entry documented.
+- [ ] **Warning — metadata.names_unresolved_status:** The name-block pronunciation `wah-RAN` is proposed. The French strand of the Sembaran analogue in [[Languages]] suggests ah in the first syllable, a nasal final in (approximated AN), and final-syllable stress; initial w is retained as a cautious adaptation. The descriptive English title is read normally. The English-strand WAH-rin is a plausible alternative, so the pronunciation remains proposed. Confirm it or supply the accepted pronunciation before copying it to frontmatter and marking the entry documented.
 %%^End%%

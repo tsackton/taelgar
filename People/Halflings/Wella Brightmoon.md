@@ -34,7 +34,7 @@ Although now getting old and stiff and sometimes slow on her feet, she has been 
 - [[Corrin Wildheart]], cousin-in-law
 
 %%^Metadata:names:v1%%
-- {name: "Wella Brightmoon", language: "Common", pronunciation: "WEH-lah BRYTE-moon", notes: "Adapted using the provisional Igbo analogue for Halfling in Languages: pronounced w and l, unglided e and a, two syllables. Initial emphasis is a reading aid, not an invented tone pattern; the English compound surname is retained. Halfling naming may be diverse and the individual name language remains unknown.", status: "proposed"}
+- {name: "Wella Brightmoon", language: "Common", pronunciation: "WEH-lah", notes: "Adapted using the provisional Igbo analogue for Halfling in Languages: pronounced w and l, unglided e and a, two syllables. Initial emphasis is a reading aid, not an invented tone pattern; the surname is an English compound. Halfling naming may be diverse and the individual name language remains unknown.", status: "proposed"}
 - {name: Wella, role: alias, language: Common, pronunciation: WEH-lah, notes: Same provisional given-name reading as the primary entry., status: proposed}
 %%^End%%
 
@@ -54,5 +54,5 @@ Temporal coverage: a DR 1748 portrait of the elderly captain and clan matriarch,
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed pronunciation `WEH-lah BRYTE-moon` in `Metadata:names:v1`. Review the matching Wella alias entry together with the primary form. The provisional Igbo analogue in [[Languages]] motivates unglided e/a and sounded w/l in the two-syllable given name; initial emphasis is only a reading aid, not an invented tone pattern. The English compound surname is retained, consistent with the guidance that halfling naming may be diverse. These are analogue-informed proposals, not documented in-world phonology. On acceptance, set the entry to `status: documented` and copy the accepted primary pronunciation to frontmatter; no frontmatter pronunciation has been asserted.
+- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed pronunciation `WEH-lah` in `Metadata:names:v1`. Review the matching Wella alias entry together with the primary form. The provisional Igbo analogue in [[Languages]] motivates unglided e/a and sounded w/l in the two-syllable given name; initial emphasis is only a reading aid, not an invented tone pattern. The surname is an English compound, consistent with the guidance that halfling naming may be diverse. These are analogue-informed proposals, not documented in-world phonology. On acceptance, set the entry to `status: documented` and copy the accepted primary pronunciation to frontmatter; no frontmatter pronunciation has been asserted.
 %%^End%%

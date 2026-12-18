@@ -6,7 +6,7 @@ tags: [place]
 typeOf: marine feature
 typeOfAlias: gulf
 name: Gulf of Chardon
-pronunciation: "gulf of CHAR-din"
+pronunciation: "CHAR-din"
 whereabouts:
   - {type: primary, location: Endless Ocean}
   - {type: secondary, location: Chardonian Empire}
@@ -15,7 +15,7 @@ dm_notes: none
 POV: modern
 ---
 # The Gulf of Chardon
-*(gulf of CHAR-din)*
+*(CHAR-din)*
 > [!taelgar-header]
 > (gulf, in Endless Ocean / Chardonian Empire)
 
@@ -24,7 +24,7 @@ The Gulf of Chardon is the name for the sheltered body of water formed by the [[
 Relatively sheltered from major storms, it is a well-traveled maritime highway, with numerous sailing ships, fishing boats, and naval vessels passing to and from [[Chardon]].  It is also rich in marine life and is a highly productive fishing area.
 
 %%^Metadata:names:v1%%
-- {name: "Gulf of Chardon", role: "primary", language: "Chardonian", pronunciation: "gulf of CHAR-din", status: "documented"}
+- {name: "Gulf of Chardon", role: "primary", language: "Chardonian", pronunciation: "CHAR-din", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

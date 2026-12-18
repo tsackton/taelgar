@@ -5,21 +5,21 @@ tags: [place]
 typeOf: infrastructure
 typeOfAlias: bridge
 name: Chardon Bridge
-pronunciation: CHAR-din bridge
+pronunciation: CHAR-din
 whereabouts: Chardon
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Chardon Bridge
-*(CHAR-din bridge)*
+*(CHAR-din)*
 > [!taelgar-header]
 > (bridge, in Chardon)
 
 One of the two major permanent bridges that cross the [[Chasa|Chasa River]] in the city of [[Chardon]]. This bridge marks the height of navigation on the [[Chasa]], although riverboat traffic is frequent upriver from here.
 
 %%^Metadata:names:v1%%
-- {name: "Chardon Bridge", role: "primary", language: "Chardonian", pronunciation: "CHAR-din bridge", status: "documented"}
+- {name: "Chardon Bridge", role: "primary", language: "Chardonian", pronunciation: "CHAR-din", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

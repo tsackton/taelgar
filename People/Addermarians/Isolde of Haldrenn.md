@@ -9,7 +9,7 @@ born: 1684
 campaignInfo:
   - {campaign: adma, type: mentioned to, date: 1715-05-17}
 name: Isolde of Haldrenn
-pronunciation: ih-ZOLD of HAL-dren
+pronunciation: ih-ZOLD HAL-dren
 whereabouts:
   - {type: home, location: Haldrenn}
 knownTo: [adma]
@@ -18,7 +18,7 @@ dm_notes: none
 POV: 1715
 ---
 # Isolde of Haldrenn
-*(ih-ZOLD of HAL-dren)*
+*(ih-ZOLD HAL-dren)*
 > [!taelgar-header]
 > (human, Addermarian, she/her, b. 1684, lives in Haldrenn)
 
@@ -29,7 +29,7 @@ A villager of [[Haldrenn]]; wife of [[Karl]] and mother of [[Bran]].
 %%
 
 %%^Metadata:names:v1%%
-- {name: Isolde of Haldrenn, language: Addermarian, pronunciation: ih-ZOLD of HAL-dren, status: documented}
+- {name: Isolde of Haldrenn, language: Addermarian, pronunciation: ih-ZOLD HAL-dren, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

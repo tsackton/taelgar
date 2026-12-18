@@ -6,14 +6,14 @@ tags: [place]
 typeOf: lake
 name: Lake Sova
 aliases: [Sova]
-pronunciation: LAYK SOH-vah
+pronunciation: SOH-vah
 whereabouts: Vostok
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Lake Sova
-*(LAYK SOH-vah)*
+*(SOH-vah)*
 > [!taelgar-header]
 > (lake, in Vostok)
 
@@ -29,7 +29,7 @@ Geographic clarification:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Lake Sova, language: Vosic, pronunciation: LAYK SOH-vah, status: documented, notes: "Sova is Vosic; Lake is the Common descriptor."}
+- {name: Lake Sova, language: Vosic, pronunciation: SOH-vah, status: documented, notes: "Sova is Vosic; Lake is the Common descriptor."}
 %%^End%%
 
 %%^povNotes:v1%%

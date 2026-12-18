@@ -33,7 +33,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "House of Teckberg", language: "Sembaran", pronunciation: "HOWSS uv TEK-berg", status: "proposed", notes: "Proposal favoring the English strand of the Sembaran analogue in [[Languages]] for the title and Teckberg: short e, ck as k, hard g and initial stress, with the ordinary English House of. A French-influenced tek-BEHR is another possible adaptation. Neither name language nor exact pronunciation is documented in [[Gyles of Teckberg]]."}
+- {name: "House of Teckberg", language: "Sembaran", pronunciation: "TEK-berg", status: "proposed", notes: "Proposal favoring the English strand of the Sembaran analogue in [[Languages]] for the title and Teckberg: short e, ck as k, hard g and initial stress, with the ordinary English House of. A French-influenced tek-BEHR is another possible adaptation. Neither name language nor exact pronunciation is documented in [[Gyles of Teckberg]]."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,5 +52,5 @@ Temporal coverage: broadly modern identification of the house as a cadet branch 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `HOWSS uv TEK-berg` in the name block. This favors the English strand of the Sembaran analogue in [[Languages]]: ordinary House of, short e, ck as k, hard g and initial Teckberg stress. A French-influenced tek-BEHR is possible. [[Gyles of Teckberg]] supplies no accepted pronunciation; the name language and pronunciation remain unconfirmed. Accept or replace the proposal before copying the full value to frontmatter and marking the entry documented.
+- [ ] **Warning — metadata.names_unresolved_status:** Review `TEK-berg` in the name block. This favors the English strand of the Sembaran analogue in [[Languages]]: ordinary House of, short e, ck as k, hard g and initial Teckberg stress. A French-influenced tek-BEHR is possible. [[Gyles of Teckberg]] supplies no accepted pronunciation; the name language and pronunciation remain unconfirmed. Accept or replace the proposal before copying the value to frontmatter and marking the entry documented.
 %%^End%%

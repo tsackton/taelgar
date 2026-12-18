@@ -27,7 +27,7 @@ The toll keeper for the [[Barony of Aveil]] in Cranford and an important figure 
 %% No details; he came up as a "town grandee" in [[Cleenseau - Session 17]] but otherwise no significant details %%
 
 %%^Metadata:names:v1%%
-- {name: "Simon of Cranford", language: "Sembaran", pronunciation: "SY-mun uhv CRAN-ford", notes: "Combines the accepted Cran-ford in [[Cranford]] with the English-style Simon and of readings from [[Languages]].", status: "proposed"}
+- {name: "Simon of Cranford", language: "Sembaran", pronunciation: "CRAN-ford", notes: "[[Cranford]] gives Cran-ford. The English option in [[Languages]] gives the usual reading of Simon.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +48,7 @@ Temporal coverage: a DR 1720 portrait of the toll keeper in Cranford, as identif
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed full-name pronunciation `SY-mun uhv CRAN-ford` in `Metadata:names:v1`. [[Cranford]] supplies the accepted place pronunciation Cran-ford. The English analogue for Sembaran in [[Languages]] supplies the familiar Simon and of readings; the complete compound has not been accepted. If accepted, copy it to frontmatter and mark the entry documented; otherwise revise the persistent proposal.
+- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `CRAN-ford` in `Metadata:names:v1`. [[Cranford]] supplies the accepted place pronunciation Cran-ford. The English analogue for Sembaran in [[Languages]] supplies the familiar Simon and of readings; the complete compound has not been accepted. If accepted, copy it to frontmatter and mark the entry documented; otherwise revise the persistent proposal.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. It may represent remembered or other off-vault information, so preserve the attestation unless its owner confirms a change.
 %%^End%%

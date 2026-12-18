@@ -17,7 +17,7 @@ POV: modern
 The Barony of Usbourg is the northern of the two frontier baronies along the [[Western Wall of Sembara]].
 
 %%^Metadata:names:v1%%
-- {name: "Barony of Usbourg",language: "Sembaran",pronunciation: "barony of oos-BOOR",status: "proposed",notes: "French-spelling-informed proposal using the Sembaran guidance in [[Languages]]: oo approximates the rounded u, -bourg uses oo with sounded r and silent final g, and final-group prominence. The northern English analogue instead permits OOS-burg; the exact language and pronunciation require human choice."}
+- {name: "Barony of Usbourg",language: "Sembaran",pronunciation: "oos-BOOR",status: "proposed",notes: "French-spelling-informed proposal using the Sembaran guidance in [[Languages]]: oo approximates the rounded u, -bourg uses oo with sounded r and silent final g, and final-group prominence. The northern English analogue instead permits OOS-burg; the exact language and pronunciation require human choice."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -42,7 +42,7 @@ Temporal coverage: broadly modern reference description; earlier events, where m
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent entry proposes `barony of oos-BOOR`, a French-spelling-informed reading under the Sembaran guidance in [[Languages]]: oo approximates rounded u, -bourg uses oo with sounded r and silent g, and final-group prominence. The northern English analogue permits `OOS-burg`. Confirm the name language and preferred reading, then accept the complete pronunciation in frontmatter and mark it documented, or correct the entry.
+- [ ] **Warning — metadata.names_unresolved_status:** The persistent entry proposes `oos-BOOR`, a French-spelling-informed reading under the Sembaran guidance in [[Languages]]: oo approximates rounded u, -bourg uses oo with sounded r and silent g, and final-group prominence. The northern English analogue permits `OOS-burg`. Confirm the name language and preferred reading, then accept the pronunciation in frontmatter and mark it documented, or correct the entry.
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Western Marches]] describes Usbourg as a military district containing the North Watch and Central Watch, supported by the crown and a local economy devoted to their supply. That defining function is absent here. Candidate: “Usbourg contains the North Watch, which maintains castles from the [[Wistel]] to the river border with [[Ardlas]], and the Central Watch, responsible for the northern [[Western Wall of Sembara]]. The crown supports these garrisons, and much of the barony’s economy supplies them.”
 %%^End%%

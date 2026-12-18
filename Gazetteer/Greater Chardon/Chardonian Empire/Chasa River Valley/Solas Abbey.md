@@ -6,7 +6,7 @@ tags: [place]
 typeOf: holy site
 typeOfAlias: abandoned abbey
 name: Solas Abbey
-pronunciation: "SOH-lahs abbey"
+pronunciation: "SOH-lahs"
 whereabouts:
   - {type: home, location: Chasa River Valley, startFilter: r}
 dm_owner: none
@@ -14,7 +14,7 @@ dm_notes: none
 POV: modern
 ---
 # Solas Abbey
-*(SOH-lahs abbey)*
+*(SOH-lahs)*
 > [!taelgar-header]
 > (abandoned abbey, in Chasa River Valley)
 
@@ -41,7 +41,7 @@ The abbey is currently occupied by a lone hermit/priest, who goes by [[Elderwood
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Solas Abbey", role: "primary", language: "Chardonian", pronunciation: "SOH-lahs abbey",  status: "documented"}
+- {name: "Solas Abbey", role: "primary", language: "Chardonian", pronunciation: "SOH-lahs",  status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

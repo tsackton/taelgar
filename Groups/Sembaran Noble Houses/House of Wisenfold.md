@@ -30,7 +30,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "House of Wisenfold", language: "Sembaran", pronunciation: "HOUSE of WYE-zen-fohld", status: "proposed", notes: "No recorded pronunciation was found for Wisenfold. The English strand of the Sembaran analogue in [[Languages]] suggests sounded w, long i in wise, voiced s, an unstressed en, and long o in fold, with first-syllable stress. A short-i WIZ-en-fohld reading is also possible; the proposal remains uncertain."}
+- {name: "House of Wisenfold", language: "Sembaran", pronunciation: "WYE-zen-fohld", status: "proposed", notes: "No recorded pronunciation was found for Wisenfold. The English strand of the Sembaran analogue in [[Languages]] suggests sounded w, long i in wise, voiced s, an unstressed en, and long o in fold, with first-syllable stress. A short-i WIZ-en-fohld reading is also possible; the proposal remains uncertain."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,6 +50,6 @@ Temporal coverage: broadly modern family presence along the upper Wistel; the hi
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed full pronunciation `HOUSE of WYE-zen-fohld` in `Metadata:names:v1`. No source gives an accepted Wisenfold pronunciation. The English strand of the Sembaran analogue in [[Languages]] motivates sounded w, long i in wise, voiced s, unstressed en, long o in fold, and first-syllable stress. A short-i WIZ-en-fohld reading is also plausible. Accept it by copying it to frontmatter and marking the entry documented, or supply the intended pronunciation. The form’s language remains uncertain unless independently established.
+- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `WYE-zen-fohld` in `Metadata:names:v1`. No source gives an accepted Wisenfold pronunciation. The English strand of the Sembaran analogue in [[Languages]] motivates sounded w, long i in wise, voiced s, unstressed en, long o in fold, and first-syllable stress. A short-i WIZ-en-fohld reading is also plausible. Accept it by copying it to frontmatter and marking the entry documented, or supply the intended pronunciation. The form’s language remains uncertain unless independently established.
 
 %%^End%%

@@ -6,7 +6,7 @@ tags: [place]
 typeOf: lake
 name: Lake Kamchak
 aliases: [Kamchak]
-pronunciation: LAYK KAHM-khahk
+pronunciation: KAHM-khahk
 whereabouts:
   - {type: primary, location: Vostok}
   - {type: secondary, location: Volta Watershed}
@@ -15,14 +15,14 @@ dm_notes: none
 POV: modern
 ---
 # Lake Kamchak
-*(LAYK KAHM-khahk)*
+*(KAHM-khahk)*
 > [!taelgar-header]
 > (lake, in Vostok / Volta Watershed)
 
 A large lake on the upper Volta, said to be sacred to the [[Kestavo]], in particular [[Kamak]].
 
 %%^Metadata:names:v1%%
-- {name: Lake Kamchak, language: Zimkovan, pronunciation: LAYK KAHM-khahk, status: documented, notes: Lake is the Common descriptor.}
+- {name: Lake Kamchak, language: Zimkovan, pronunciation: KAHM-khahk, status: documented, notes: Lake is the Common descriptor.}
 - {name: Kamchak, role: short form, language: Zimkovan, pronunciation: KAHM-khahk, status: documented, notes: The Latvian analogue informs the reading. An Old Zimkovan origin is possible.}
 %%^End%%
 

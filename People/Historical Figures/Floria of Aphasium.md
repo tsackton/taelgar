@@ -8,7 +8,7 @@ gender: female
 born: 1011
 died: 1053
 name: Floria of Aphasium
-pronunciation: FLOH-ree-ah uv ah-FAH-see-um
+pronunciation: FLOH-ree-ah ah-FAH-see-um
 affiliations:
   - {org: Radiant Path, title: Supporter, start: 1036, end: 1053}
 whereabouts:
@@ -20,7 +20,7 @@ dm_notes: none
 POV: 1749
 ---
 # Floria of Aphasium
-*(FLOH-ree-ah uv ah-FAH-see-um)*
+*(FLOH-ree-ah ah-FAH-see-um)*
 > [!taelgar-header]
 > (human, Drankorian, she/her, b. 1011, d. 1053, lives in Aphasium)
 
@@ -39,7 +39,7 @@ On (DR:: 1749-05-24), [[Riswynn]] freed her soul in the [[Land of the Dead]] by 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Floria of Aphasium, language: Drankorian, pronunciation: FLOH-ree-ah uv ah-FAH-see-um, status: documented}
+- {name: Floria of Aphasium, language: Drankorian, pronunciation: FLOH-ree-ah ah-FAH-see-um, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

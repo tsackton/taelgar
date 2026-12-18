@@ -7,14 +7,14 @@ typeOf: inn
 typeOfAlias: caravanserai
 campaignInfo: []
 name: "Darshana's Caravanserai"
-pronunciation: DAR-shuh-nuhz kar-uh-VAN-suh-rye
+pronunciation: DAR-shuh-nuh
 whereabouts: Tokra
 dm_owner: none
 dm_notes: color
 POV: modern
 ---
 # Darshana's Caravanserai
-*(DAR-shuh-nuhz kar-uh-VAN-suh-rye)*
+*(DAR-shuh-nuh)*
 > [!taelgar-header]
 > (caravanserai, in Tokra)
 
@@ -33,7 +33,7 @@ Darshana's is popular with merchants and out-of-towners who don't want to pay th
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Darshana's Caravanserai", role: "primary", language: "Dunmari", pronunciation: "DAR-shuh-nuhz kar-uh-VAN-suh-rye", notes: "[[Darshana]] documents the Dunmari personal name and its DAR-shuh-nuh pronunciation. The complete form adds the voiced z possessive and an ordinary Common reading of caravanserai: short kar, unstressed uh, stressed VAN, unstressed suh, and final rye.", status: "documented"}
+- {name: "Darshana's Caravanserai", role: "primary", language: "Dunmari", pronunciation: "DAR-shuh-nuh", notes: "[[Darshana]] documents the Dunmari personal name and its DAR-shuh-nuh pronunciation. The complete form adds the voiced z possessive and an ordinary Common reading of caravanserai: short kar, unstressed uh, stressed VAN, unstressed suh, and final rye.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

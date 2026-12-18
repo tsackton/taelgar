@@ -8,7 +8,7 @@ campaignInfo:
   - {campaign: dufr, type: met, date: 1748-08-08}
 gender: male
 name: Travok Redpeak
-pronunciation: TRAH-vok RED-peek
+pronunciation: TRAH-vok
 whereabouts:
   - {type: home, location: Tharn Todor}
   - {type: away, start: 1748-08-03, end: 1748-08-10, location: Darba}
@@ -18,7 +18,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Travok Redpeak
-*(TRAH-vok RED-peek)*
+*(TRAH-vok)*
 > [!taelgar-header]
 > (dwarf, Nardith, he/him, lives in Tharn Todor)
 
@@ -34,7 +34,7 @@ In August 1748, Travok [[Session 46 (DuFr)|brought news]] to [[Riswynn]] in [[Da
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Travok Redpeak", language: "Dwarvish", pronunciation: "TRAH-vok RED-peek", notes: "Tolkien-inspired Dwarvish analogue from Languages; first-syllable stress, open ah, short o, pronounced v and final k; English compound surname retained. The name language is not established.", status: "documented"}
+- {name: "Travok Redpeak", language: "Dwarvish", pronunciation: "TRAH-vok", notes: "Tolkien-inspired Dwarvish analogue from Languages; first-syllable stress, open ah, short o, pronounced v and final k; the surname is an English compound. The name language is not established.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

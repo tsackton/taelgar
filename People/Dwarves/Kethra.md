@@ -9,7 +9,7 @@ gender: female
 born: 1701
 image: "[[kethra-small.webp]]"
 name: Kethra Silverspark
-pronunciation: KETH-rah SIL-ver-spark
+pronunciation: KETH-rah
 affiliations:
   - {org: Silversparks, type: primary}
 whereabouts:
@@ -23,7 +23,7 @@ dm_notes: color
 POV: 1749
 ---
 # Kethra Silverspark
-*(KETH-rah SIL-ver-spark)*
+*(KETH-rah)*
 > [!taelgar-header]
 > (dwarf, she/her, b. 1701, lives in Tharn Todor)
 
@@ -36,7 +36,7 @@ Kethra Silverspark, great-grandaughter of [[Nora Silverspark]], is a proud dwarv
 Inspired by the tales of [[Riswynn]]'s heroic adventures in returning the [[Chalice of the Runepriest]] and putting to rest the ghosts of [[Nora Silverspark]] and [[Hagrim]], among others, she decided to leave home and put herself in Riswynn's service.
 
 %%^Metadata:names:v1%%
-- {name: Kethra Silverspark, role: primary, language: Dwarvish, pronunciation: KETH-rah SIL-ver-spark, status: documented, notes: Dwarven family name translated into Common.}
+- {name: Kethra Silverspark, role: primary, language: Dwarvish, pronunciation: KETH-rah, status: documented, notes: Dwarven family name translated into Common.}
 %%^End%%
 
 %%^povNotes:v1%%

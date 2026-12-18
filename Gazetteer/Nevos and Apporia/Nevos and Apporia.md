@@ -5,7 +5,7 @@ displayDefaults: {defArt: ""}
 tags: [place, status/wip, status/check/lint]
 typeOf: region
 name: Nevos and Apporia
-pronunciation: NEH-vohs and a-POHR-ree-ah
+pronunciation: NEH-vohs a-POHR-ree-ah
 whereabouts:
   - {type: home, location: Taelgar, linkText: in}
 dm_owner: none
@@ -13,7 +13,7 @@ dm_notes: none
 POV: modern
 ---
 # Nevos and Apporia
-*(NEH-vohs and a-POHR-ree-ah)*
+*(NEH-vohs a-POHR-ree-ah)*
 > [!taelgar-header]
 > (region, in Taelgar)
 
@@ -84,7 +84,7 @@ _See also: {links to lists, e.g. Places in Region}_
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Nevos and Apporia, role: primary, language: unknown, pronunciation: "NEH-vohs and a-POHR-ree-ah", status: documented, notes: "Combines NEH-vohs from [[Nevos Sea]] (initial stress, short e, v as written, final os read ohs) with the documented a-POHR-ree-ah in [[Apporia]] and ordinary English and. The full regional name and its source language are not separately attested."}
+- {name: Nevos and Apporia, role: primary, language: unknown, pronunciation: "NEH-vohs a-POHR-ree-ah", status: documented, notes: "Combines NEH-vohs from [[Nevos Sea]] (initial stress, short e, v as written, final os read ohs) with the documented a-POHR-ree-ah in [[Apporia]] and ordinary English and. The full regional name and its source language are not separately attested."}
 %%^End%%
 
 %%^povNotes:v1%%

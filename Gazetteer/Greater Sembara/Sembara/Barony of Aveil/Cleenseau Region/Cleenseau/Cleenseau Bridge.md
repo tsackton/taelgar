@@ -5,12 +5,12 @@ tags: [place]
 typeOf: infrastructure
 typeOfAlias: bridge
 name: Cleenseau Bridge
-pronunciation: Klen-sew BRIJ
+pronunciation: Klen-sew
 whereabouts: Cleenseau
 POV: modern
 ---
 # The Cleenseau Bridge
-*(Klen-sew BRIJ)*
+*(Klen-sew)*
 > [!taelgar-header]
 > (bridge, in Cleenseau)
 
@@ -19,7 +19,7 @@ Cleenseau Bridge is a massive ancient stone bridge spanning the [[Enst]] at [[Cl
 The bridge provides the only safe river crossing for many miles and anchors Cleenseau’s importance as a market town and trade crossroads. The [[Manor of Cleenseau]] collects a toll for each axle of wagons crossing it.
 
 %%^Metadata:names:v1%%
-- {name: Cleenseau Bridge, language: Sembaran, pronunciation: Klen-sew BRIJ, status: documented}
+- {name: Cleenseau Bridge, language: Sembaran, pronunciation: Klen-sew, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

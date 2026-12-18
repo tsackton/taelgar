@@ -24,7 +24,7 @@ Elian of Suwi is a priest serving the coastal village of [[Suwi]].
 %% nothing decided about Elian's ancestry, age, background, or activities beyond the one encounter with the Silver Tempests. %%
 
 %%^Metadata:names:v1%%
-- {name: "Elian of Suwi", language: "unknown", pronunciation: "EH-lee-an of SOO-wee", status: "proposed", notes: "Suwi supplies the accepted SOO-wee; EH-lee-an is a cautious spelling-based proposal because Elian has no established naming language or pronunciation."}
+- {name: "Elian of Suwi", language: "unknown", pronunciation: "EH-lee-an SOO-wee", status: "proposed", notes: "Suwi supplies the accepted SOO-wee; EH-lee-an is a cautious spelling-based proposal because Elian has no established naming language or pronunciation."}
 - {name: "Elian", role: "alias", language: "unknown", pronunciation: "EH-lee-an", status: "proposed", notes: "Cautious spelling-based proposal; no established naming language or explicit pronunciation was found."}
 %%^End%%
 
@@ -45,5 +45,5 @@ Temporal coverage: a DR 1748 snapshot of Elian serving as Suwi's village priest;
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `EH-lee-an of SOO-wee` (and the short form `EH-lee-an`). [[Suwi]] documents `SOO-wee`; Elian's ancestry and naming language remain undecided in this note, so `EH-lee-an` is only a cautious spelling-based reading with initial stress, e as eh, and i as ee. The proposals remain in `Metadata:names:v1`; on acceptance, mark the entries documented and copy the accepted full form to frontmatter `pronunciation`.
+- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `EH-lee-an SOO-wee` (and the short form `EH-lee-an`). [[Suwi]] documents `SOO-wee`; Elian's ancestry and naming language remain undecided in this note, so `EH-lee-an` is only a cautious spelling-based reading with initial stress, e as eh, and i as ee. The proposals remain in `Metadata:names:v1`; on acceptance, mark the entries documented and copy the accepted pronunciation to frontmatter `pronunciation`.
 %%^End%%
