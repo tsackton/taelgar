@@ -27,7 +27,7 @@ A young halfling trader based out of Cleanseau, although he travels between [[Ri
 He was working with [[Gentza]] to potentially sell her remedy before she died and was shocked by her murder and the subsequent misuse of her medical investigations.
 
 %%^Metadata:names:v1%%
-- {name: "Mermin Stonebridge", language: "Common", pronunciation: "MER-min", status: "proposed", notes: "Proposed English-branch adaptation of the Sembaran analogue in Languages; a French reading would differ, and the name’s actual language is unestablished."}
+- {name: "Mermin Stonebridge", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -46,6 +46,5 @@ Temporal coverage: a DR 1719 portrait of Mermin as a young trader, after Gentza�
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `MER-min` in `Metadata:names:v1`. The preferred reading uses the English branch of the [[Languages]] Sembaran analogue: initial stress, short i in the second syllable, and the English compound surname with final /dʒ/. Southern French influence could instead favor a final-stressed, nasalized `mehr-MAN`. The provisional Halfling Igbo analogue does not establish this particular name’s language. The proposal is analogue-informed, not documented in-world phonology; on acceptance, mark it `documented` and copy the accepted primary pronunciation to frontmatter.
 - [ ] **Suggestion — correctness.name_spelling:** The visible prose says “based out of Cleanseau,” while the frontmatter, the linked town in the same sentence, and [[Gentza]] consistently identify [[Cleenseau]]. Candidate: “based out of Cleenseau.” The name spelling has been left for human confirmation.
 %%^End%%

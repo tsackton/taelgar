@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: halfling
 gender: female
 player: Sara Smith
@@ -32,26 +32,10 @@ After coming of age, Loria traveled east through [[Tyrwingha]] and the lizardfol
 After escaping the manor, Loria left the other prisoners on the mountain road and continued south toward Orenlas.
 
 %%^Metadata:names:v1%%
-- {name: "Loria Underbough", language: "Common", pronunciation: "LOH-ree-ah UN-der-bow", notes: "Proposed mixed reading: Loria uses separate o, i, and a vowels consistent with the provisional Igbo-based, possibly diverse Halfling analogue in Languages; initial stress is uncertain. Underbough is read as the transparent English compound, with bough rhyming with cow. No established name language or accepted pronunciation is recorded.", status: "proposed"}
+- {name: "Loria Underbough", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: Loria's life and travels through her October DR 1748 escape from Perdoli Manor and departure toward Orenlas; her later destination and life are not established here.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter order and collection formatting.
-- Added knownTo: [lablost] from documented campaign interactions.
-- Added persistent name metadata and temporal metadata (POV: 1748).
-
-### Validated judgments
-- The character account already captures the defining origin, capture, escape, and onward travel recorded in the Labyrinths campaign; individual combat turns are not missing reference coverage.
-- The provisional Halfling analogue does not establish the actual language of this personal name; language remains unknown.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `LOH-ree-ah UN-der-bow` in `Metadata:names:v1`. Proposed mixed reading: Loria uses separate o, i, and a vowels consistent with the provisional Igbo-based, possibly diverse Halfling analogue in Languages; initial stress is uncertain. Underbough is read as the transparent English compound, with bough rhyming with cow. No established name language or accepted pronunciation is recorded. Accept or revise it, then copy the accepted primary pronunciation to frontmatter and mark the entry documented.
-%%^End%%

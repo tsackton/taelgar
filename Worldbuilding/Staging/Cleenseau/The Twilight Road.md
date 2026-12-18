@@ -63,8 +63,7 @@ On reaching Tyrwingha, the change is subtle. The light becomes flatter, the air 
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Twilight Road, role: primary, language: Common, status: unresolved, notes: Descriptive plain-Common title.}
-- {name: Traveler's Road, role: alias, language: Common, status: unresolved, notes: Alternate name used in the visible article.}
+- {name: The Twilight Road, role: primary, language: Common, status: disupted, notes: Article also describes this as the Traveler's Road. Decide if that is wrong or an alternate name during cleanup.}
 %%^End%%
 
 %%^povNotes:v1%%

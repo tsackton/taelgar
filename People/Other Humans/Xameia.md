@@ -1,12 +1,13 @@
 ---
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 gender: female
 died: 1
 name: Xameia the Forsworn
 aliases: [Xameia]
+pronunciation: "zah-ME-ah"
 affiliations:
   - {org: Order of Twilight, title: Paladin}
 knownTo: [grli]
@@ -15,6 +16,7 @@ dm_notes: none
 POV: modern
 ---
 # Xameia the Forsworn
+*(zah-ME-ah)*
 > [!taelgar-header]
 > (human, she/her)
 
@@ -40,25 +42,10 @@ See also:
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Xameia the Forsworn",language: "Chardonian",pronunciation: "zah-MAY-ah",status: "proposed",notes: "Cautious spelling-based proposal: initial x as z, mei as may, final a as ah, and the English epithet read normally; no established name-language or pronunciation source was found."}
-- {name: "Xameia",role: "short form",language: "Chardonian",pronunciation: "zah-MAY-ah",status: "proposed",notes: "Cautious spelling-based reading matching the proposed full form; initial x as z, mei as may, and final a as ah."}
+- {name: "Xameia the Forsworn",language: "unknown",pronunciation: "zah-ME-ah",status: "documented",notes: "Possibly Amani or similar, pre-Great War north-of-Chardon lanuage"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a retrospective modern account of Xameia’s undated life and curse, including her release in DR 1747; the date of her death is not established.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Corrected the past-tense typo “eventually lead” to “eventually led.”
-- Normalized `knownTo` to `[grli]` and frontmatter formatting; added name metadata and a modern retrospective temporal frame.
-
-### Validated judgments
-- [[Great Library Session Notes - Arc 1]] confirms the curse and its resolution in DR 1747. The hidden comment is a source list, not additional narrative.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Review `zah-MAY-ah` and short form `zah-MAY-ah` in the name block. No established name language or pronunciation was found; this cautious spelling-based proposal reads initial x as z, mei as may, final a as ah, and the epithet as ordinary English. Accept and copy the primary reading to frontmatter, or supply the intended reading.
-%%^End%%

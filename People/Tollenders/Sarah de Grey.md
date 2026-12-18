@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/name]
+tags: [person]
 species: human
 ancestry: Isinguer
 campaignInfo:
@@ -21,7 +21,6 @@ POV: 1749
 > [!taelgar-header]
 > (human, Isinguer, she/her, b. 1733)
 
-%% Confirm the spelling. This note and [[Guy Marchand]] use Sarah de Grey. The filename and the [[dunmari-frontier-082-source-cleaned|Session 82 transcript]] use Sarah de Gray. %%
 
 > [!image|right standard]
 > ![[sarah-de-gray.webp]]
@@ -32,7 +31,7 @@ Sarah de Grey, a 16-year-old from the distinguished Isinguer family, is a studen
 %%SECRET[v2:dd1dc7b09f1e9e2e89255431f59dcde2]%%
 
 %%^Metadata:names:v1%%
-- {name: Sarah de Grey, language: Isinguese, status: unresolved, notes: "Family from Isingue. Confirm the surname spelling, de Grey or de Gray."}
+- {name: Sarah de Grey, language: Isinguese, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

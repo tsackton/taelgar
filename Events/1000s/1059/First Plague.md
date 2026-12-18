@@ -28,7 +28,7 @@ The basic vibe of the two "plagues":
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: First Plague, language: Common, status: unresolved, notes: Working title. The event was a wave of magical destruction and needs a new name.}
+- {name: First Plague, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

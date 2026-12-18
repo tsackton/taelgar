@@ -26,7 +26,7 @@ POV: 1748
 Young sea elf warrior, from the [[Quanyi]], to the south. Adventuring to win renown and the attention of a lady. After [[Session 60 (DuFr)|helping kill the aboleth and rescue Arryn]], returned south. 
 
 %%^Metadata:names:v1%%
-- {name: Shoal, language: unknown, status: unresolved, notes: Is Shoal a translation of an Elvish name or the form used among the Quanyi?}
+- {name: Shoal, language: "Eastros", status: "documented", notes: "Presumed translation or trade-tongue nickname"}
 %%^End%%
 
 %%^povNotes:v1%%

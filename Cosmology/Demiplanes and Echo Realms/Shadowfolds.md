@@ -40,7 +40,7 @@ Darkfolds, Darklands, Shadowdark
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Shadowfolds, language: unknown, notes: "The current name is marked tentative in shared planning, where several alternatives remain under consideration.", status: unresolved}
+- {name: Shadowfolds, language: "Common", notes: "A Common translation of the Drankorian name for these realms popularized by [[On Metaphysics]]. Other names might exist", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

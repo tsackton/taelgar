@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T12:58:09-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: halfling
 ancestry: null
 campaignInfo:
@@ -34,25 +34,10 @@ Although now getting old and stiff and sometimes slow on her feet, she has been 
 - [[Corrin Wildheart]], cousin-in-law
 
 %%^Metadata:names:v1%%
-- {name: "Wella Brightmoon", language: "Common", pronunciation: "WEH-lah", notes: "Adapted using the provisional Igbo analogue for Halfling in Languages: pronounced w and l, unglided e and a, two syllables. Initial emphasis is a reading aid, not an invented tone pattern; the surname is an English compound. Halfling naming may be diverse and the individual name language remains unknown.", status: "proposed"}
-- {name: Wella, role: alias, language: Common, pronunciation: WEH-lah, notes: Same provisional given-name reading as the primary entry., status: proposed}
+- {name: "Wella Brightmoon", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1748 portrait of the elderly captain and clan matriarch, with the dated sailing experience passage supplementing that same life stage.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter and added persistent name and temporal-viewpoint metadata; unestablished name languages remain `unknown`.
-- Added the campaign knowledge code supported by existing interactions or finalized session evidence.
-
-### Validated judgments
-- The captaincy, marriage and family links are corroborated by the Wave Dancer and family notes. The matched local DM cluster adds no useful material beyond the public/shared record, so `dm_notes: none` is retained without a recovery handoff.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed pronunciation `WEH-lah` in `Metadata:names:v1`. Review the matching Wella alias entry together with the primary form. The provisional Igbo analogue in [[Languages]] motivates unglided e/a and sounded w/l in the two-syllable given name; initial emphasis is only a reading aid, not an invented tone pattern. The surname is an English compound, consistent with the guidance that halfling naming may be diverse. These are analogue-informed proposals, not documented in-world phonology. On acceptance, set the entry to `status: documented` and copy the accepted primary pronunciation to frontmatter; no frontmatter pronunciation has been asserted.
-%%^End%%

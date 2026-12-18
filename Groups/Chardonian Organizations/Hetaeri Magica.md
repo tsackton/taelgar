@@ -6,12 +6,14 @@ typeOf: magical society
 ancestry: Chardonian
 created: 1125
 name: Hetaeri Magica
+pronunciation: "heh-TYE-ree MAH-gih-kah"
 whereabouts: Chardon
 dm_owner: tim
 dm_notes: none
 POV: 1740s
 ---
 # The Hetaeri Magica
+*(heh-TYE-ree MAH-gih-kah)*
 > [!taelgar-header]
 > (Chardonian magical society)
 
@@ -35,7 +37,7 @@ It is still unclear exactly how this will play out into DR 1750 and beyond. Form
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Hetaeri Magica, language: Chardonian, pronunciation: heh-TYE-ree MAH-gih-kah, status: proposed, notes: "Latin-leaning proposal using the Chardonian analogue in [[Languages]]: audible h, ae as eye, final i as ee, hard g and c, and stress on TYE and MAH. An Italian-leaning reading would soften g and reduce ae toward eh; exact language and pronunciation are not documented."}
+- {name: Hetaeri Magica, language: Chardonian, pronunciation: heh-TYE-ree MAH-gih-kah, status: "documented", notes: "audible h, ae as eye, final i as ee, hard g and c, and stress on TYE and MAH"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,7 +57,6 @@ Temporal coverage: the undated institutional and chalyte-purchasing description 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the persistent proposal `heh-TYE-ree MAH-gih-kah`. [[Languages]] describes Chardonian as Italian or Latin, with Chardon especially Latinate. The preferred Latin-leaning rendering uses audible h, ae as “eye,” final i as “ee,” hard g and c, and stress on TYE and MAH; an Italian-leaning alternative would move ae toward “eh” and soften g. The name's exact language, vowel quantities, and stress are not established, so this is an analogue-informed proposal. On acceptance, copy the primary pronunciation to frontmatter and mark the entry documented.
 - [ ] **Warning — temporal.mixed_viewpoints:** The undated paragraph beginning “Beyond the university district” describes the Hetaeri as a current purchaser and reseller, while the August DR 1749 paragraph records its collapse. [[Chalyte Rumors from the Smiling Crab]] reports that trade had already stopped, and [[Chardonian Chalyte Trade Reforms]] and [[Session 129 (DuFr)]] establish the replacement regime. Give the old arrangement explicit historical framing while preserving the existing later date block. Copy-ready replacement for that paragraph: “Before the crisis of DR 1749, the Hetaeri Magica had become almost the sole purchaser of refined [[chalyte]], reselling it to artisans and other crafters in [[Chardon]]. This arrangement was a regular subject of rumor and speculation.” This avoids inventing an exact cessation date. After adopting that framing, reassess `POV` for the remaining institutional overview.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The first two paragraphs of `Campaign:none` substantially repeat the visible account of Cleansed control, chalyte profits, and support for the artifact search. Retain the distinct recruitment planning and unresolved future governance material, but remove the repeated summary. Copy-ready edit: delete the whole paragraph beginning “The Hetaeri Magica was the fulcrum of the whole thing”; retain the preceding paragraph for its distinct private motivation and Society of the Open Scroll recruitment guidance. Keep the final paragraph's uncertainty about DR 1750 and quorum explicitly unresolved.
 

@@ -23,7 +23,7 @@ Don't love the name.  It is the largest gate in the north wall, but not clear ho
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Merchants's Gate", role: "primary", language: "Common", notes: "The existing status/check/name indicates that the name remains under human review.", status: "unresolved"}
+- {name: "Merchants's Gate", role: "primary", language: "Common", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

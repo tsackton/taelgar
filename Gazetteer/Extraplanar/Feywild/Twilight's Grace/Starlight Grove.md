@@ -4,7 +4,7 @@ lintVersion: "3.5"
 tags: [place, status/wip, status/check/lint]
 typeOf: planar link
 typeOfAlias: fey portal
-name: The Starlight Grove
+name: Starlight Grove
 whereabouts:
   - {type: home, location: "Twilight's Grace"}
   - {type: secondary, location: Tyrwingha}
@@ -12,7 +12,7 @@ dm_owner: mike
 dm_notes: none
 POV: modern
 ---
-# The The Starlight Grove
+# The Starlight Grove
 > [!taelgar-header]
 > (fey portal, in Twilight's Grace / Tyrwingha)
 
@@ -62,7 +62,7 @@ On emerging in Tyrwingha, travelers first notice the smell of damp earth, leaves
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Starlight Grove, language: Common, status: disputed, notes: descriptive Common name; primary form follows the filename and heading while the differing opening form remains for human review}
+- {name: Starlight Grove, language: Common, status: disputed, notes: descriptive Common name; primary form follows the filename and heading while the differing opening form remains for human review}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -9,6 +9,7 @@ born: null
 gender: female
 player: Kate Sackton
 name: Nerissa
+pronunciation: "neh-RISS-ah"
 affiliations:
   - {org: Adventurers of Mawar}
 knownTo: [mawar]
@@ -17,6 +18,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Nerissa
+*(neh-RISS-ah)*
 > [!taelgar-header]
 > (human, she/her)
 
@@ -25,7 +27,7 @@ An older woman, not from Mawar but from the north, who retired to Hamri after a 
 %%SECRET[v2:4d8afe1b8d694311611d6455f2f3c225]%%
 
 %%^Metadata:names:v1%%
-- {name: Nerissa, language: Chardonian, pronunciation: neh-RISS-ah, notes: Proposed from a cautious spelling-based reading because no stronger language guidance is established., status: proposed}
+- {name: Nerissa, language: Chardonian, pronunciation: neh-RISS-ah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,6 +51,5 @@ Temporal coverage: a late-1740s portrait of Nerissa after her retirement to Hamr
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes **neh-RISS-ah** from a cautious spelling-based reading because no stronger language guidance is established. Accept the proposal by copying it to frontmatter and changing the entry to `status: documented`, or revise it with human pronunciation evidence.
 - [ ] **Suggestion — editorial.note_underdeveloped:** Develop the smallest public-safe account that explains Nerissa's prior adventuring or lore-gathering role, why she settled in Hamri, and what defines her current place in the [[Adventurers of Mawar]]. Do not expose the private backstory automatically; the private handoff contains a bounded candidate for human review.
 %%^End%%
