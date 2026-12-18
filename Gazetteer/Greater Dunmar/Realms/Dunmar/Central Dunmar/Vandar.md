@@ -21,7 +21,7 @@ An abandoned mining village in the [[Copper Hills]]. The village is set in the h
 %%SECRET[v2:8d389e192ccd06f166b65cb7743f64f4]%%
 
 %%^Metadata:names:v1%%
-- {name: Vandar, role: primary, language: unknown, pronunciation: van-DAR, status: proposed, notes: "Regional proposal informed by the Persian option in the Dunmari guidance in [[Languages]]: retain v, n, and d, read both a vowels as the short a in cat, and stress the final syllable. A Hindi-oriented reading could instead reduce the vowels and favor the first syllable. The name's language and exact in-world phonology are not established."}
+- {name: Vandar, role: primary, language: Dunmari, pronunciation: van-DAR, status: proposed, notes: "Regional proposal informed by the Persian option in the Dunmari guidance in [[Languages]]: retain v, n, and d, read both a vowels as the short a in cat, and stress the final syllable. A Hindi-oriented reading could instead reduce the vowels and favor the first syllable. The name's language and exact in-world phonology are not established."}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -27,7 +27,7 @@ A young halfling trader based out of Cleanseau, although he travels between [[Ri
 He was working with [[Gentza]] to potentially sell her remedy before she died and was shocked by her murder and the subsequent misuse of her medical investigations.
 
 %%^Metadata:names:v1%%
-- {name: "Mermin Stonebridge", language: "unknown", pronunciation: "MER-min STOHN-brij", status: "proposed", notes: "Proposed English-branch adaptation of the Sembaran analogue in Languages; a French reading would differ, and the name’s actual language is unestablished."}
+- {name: "Mermin Stonebridge", language: "Common", pronunciation: "MER-min STOHN-brij", status: "proposed", notes: "Proposed English-branch adaptation of the Sembaran analogue in Languages; a French reading would differ, and the name’s actual language is unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%

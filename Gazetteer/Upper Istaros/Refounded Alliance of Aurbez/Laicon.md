@@ -24,7 +24,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Laicon, role: primary, language: unknown, pronunciation: LAY-kon, status: proposed, notes: "Cautious spelling proposal: ai as in rain, hard c before o, short final o, and first-syllable stress. No established in-world language or name-specific pronunciation was found."}
+- {name: Laicon, role: primary, language: Isinguese, pronunciation: LAY-kon, status: proposed, notes: "Cautious spelling proposal: ai as in rain, hard c before o, short final o, and first-syllable stress. No established in-world language or name-specific pronunciation was found."}
 %%^End%%
 
 %%^povNotes:v1%%

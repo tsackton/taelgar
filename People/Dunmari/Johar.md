@@ -41,7 +41,7 @@ Johar is a confidant and close friend of [[Kenzo]]'s from the [[Lakan Monastery]
 %%SECRET[v2:43e9ada9e6fd5933610267a437baaef2]%%
 
 %%^Metadata:names:v1%%
-- {name: Johar, language: unknown, pronunciation: JOH-hur, notes: "Proposed from the Dunmari cultural context and the Hindi analogue in Languages: j as in judge, a long o, an audible h, a reduced final vowel and a light r, with initial stress. The documented Persian alternative could instead favor jo-HAR. The name's specific language and accepted pronunciation are not established.", status: proposed}
+- {name: Johar, language: Dunmari, pronunciation: JOH-hur, notes: "Proposed from the Dunmari cultural context and the Hindi analogue in Languages: j as in judge, a long o, an audible h, a reduced final vowel and a light r, with initial stress. The documented Persian alternative could instead favor jo-HAR. The name's specific language and accepted pronunciation are not established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

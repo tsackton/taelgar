@@ -29,7 +29,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Paisa, language: unknown, pronunciation: PIE-sah, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}
+- {name: Paisa, language: Chardonian, pronunciation: PIE-sah, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

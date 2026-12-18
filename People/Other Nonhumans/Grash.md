@@ -37,7 +37,7 @@ Grash was rumored to once have been a knight from an unknown land, a warrior, sk
 How he acquired the [[Ring of Undying]], and how he found himself in [[Apollyon|Apollyon]]'s service, are not known.
 
 %%^Metadata:names:v1%%
-- {name: Grash, language: unknown, pronunciation: GRASH, status: proposed, notes: "Cautious spelling-based proposal: one syllable, initial gr as in grasp, short a as in ash, and final sh as in ship. No name-specific pronunciation or source language is established in the reviewed evidence. The note also calls him Grash the Undying."}
+- {name: Grash, language: Orcish, pronunciation: GRASH, status: proposed, notes: "Cautious spelling-based proposal: one syllable, initial gr as in grasp, short a as in ash, and final sh as in ship. No name-specific pronunciation or source language is established in the reviewed evidence. The note also calls him Grash the Undying."}
 %%^End%%
 
 %%^povNotes:v1%%

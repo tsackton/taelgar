@@ -31,7 +31,7 @@ GL Arc 3 notes (campaign):
 %%
 
 %%^Metadata:names:v1%%
-- {name: Tumukhar, language: unknown, pronunciation: TOO-moo-khar, status: proposed, notes: "Tentative dwarf-context proposal using the Tolkien Dwarvish analogue in Languages: both u vowels as oo, kh as the throaty ch in loch, final ar as in far, and tentative initial stress. The exact name language and in-world stress rule are not established."}
+- {name: Tumukhar, language: Dwarvish, pronunciation: TOO-moo-khar, status: proposed, notes: "Tentative dwarf-context proposal using the Tolkien Dwarvish analogue in Languages: both u vowels as oo, kh as the throaty ch in loch, final ar as in far, and tentative initial stress. The exact name language and in-world stress rule are not established."}
 %%^End%%
 
 %%^Metadata:map:v2%%

@@ -42,7 +42,7 @@ Party saved her and her mother, will be forever grateful. Especially fond of See
 %%
 
 %%^Metadata:names:v1%%
-- {name: Jumi, language: unknown, pronunciation: joo-MEE, status: proposed, notes: "Proposal using the Persian option in [[Languages]] for Jumi's Dunmari cultural context: j as in jam, u as oo, i as ee, and final stress. The name's language and exact vowel lengths and stress are not recorded; a Hindi-informed reading could instead favor initial stress."}
+- {name: Jumi, language: Dunmari, pronunciation: joo-MEE, status: proposed, notes: "Proposal using the Persian option in [[Languages]] for Jumi's Dunmari cultural context: j as in jam, u as oo, i as ee, and final stress. The name's language and exact vowel lengths and stress are not recorded; a Hindi-informed reading could instead favor initial stress."}
 %%^End%%
 
 %%^povNotes:v1%%

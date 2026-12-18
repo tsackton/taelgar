@@ -33,7 +33,7 @@ A mysterious fey recently arrived in [[Peydon]]. Known by many in the village as
 %%^Metadata:names:v1%%
 - {name: The Midnight Lady, role: primary, language: Common, status: documented}
 - {name: Night Witch, role: alias, language: Common, status: documented}
-- {name: Moriel, role: personal name, language: unknown, pronunciation: moh-ree-EL, notes: "Proposed cautious spelling-based reading with three syllables, long o, ee for i, and final stress. The Sylvan guidance in Languages supplies no definite analogue or name-specific phonology.", status: proposed}
+- {name: Moriel, role: personal name, language: Sylvan, pronunciation: moh-ree-EL, notes: "Proposed cautious spelling-based reading with three syllables, long o, ee for i, and final stress. The Sylvan guidance in Languages supplies no definite analogue or name-specific phonology.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

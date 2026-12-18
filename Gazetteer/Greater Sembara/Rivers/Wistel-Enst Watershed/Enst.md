@@ -27,7 +27,7 @@ The lower reaches of the Enst, in [[Ozabal|Ozabal Swamp]] tend to be marshy and 
 There are ferries at [[Rinburg]], [[Fellburn]], and [[Stavenford]], amongst other places.
 
 %%^Metadata:names:v1%%
-- {name: "Enst", language: "unknown", pronunciation: "ENST", status: "proposed", notes: "Inferred from the documented ENST-bayn in [[Enstbain]], retaining its short e and final nst cluster; the river name itself has no accepted recorded pronunciation."}
+- {name: "Enst", language: "Sembaran", pronunciation: "ENST", status: "proposed", notes: "Inferred from the documented ENST-bayn in [[Enstbain]], retaining its short e and final nst cluster; the river name itself has no accepted recorded pronunciation."}
 %%^End%%
 
 %%^Metadata:map:v2%%

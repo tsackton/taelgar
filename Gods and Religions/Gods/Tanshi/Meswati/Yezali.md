@@ -27,7 +27,7 @@ Survived, however, in the demi-plane, and became associated with [[Delwath]], ca
 
 %%^Metadata:names:v1%%
 - {name: Yezali, language: Deno'qai, pronunciation: yeh-ZAH-lee, status: documented}
-- {name: Aaviskar, role: alias, language: unknown, pronunciation: AH-viss-kar, meaning: the Shadow, notes: "The account of Delwath's sacrifice in [[Delwath]] records the forgotten name and the adopted identity as the Shadow. The pronunciation is a cautious spelling-based proposal: aa as ah, i as in hiss, hard k, and initial stress; no name-specific pronunciation or established source language was found.", status: proposed}
+- {name: Aaviskar, role: alias, language: Deno'qai, pronunciation: AH-viss-kar, meaning: the Shadow, notes: "The account of Delwath's sacrifice in [[Delwath]] records the forgotten name and the adopted identity as the Shadow. The pronunciation is a cautious spelling-based proposal: aa as ah, i as in hiss, hard k, and initial stress; no name-specific pronunciation or established source language was found.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

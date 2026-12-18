@@ -34,7 +34,7 @@ Human wizard, originally from [[Ursk]], but fled the magocracy there, bringing a
 %% Various notes about his background exist in email / Discord and could usefully be incorporated %%
 
 %%^Metadata:names:v1%%
-- {name: Artem Novolozek, language: unknown, pronunciation: "ar-TYOM nuh-vuh-LOH-zyek", status: proposed, notes: "Proposal informed by his Urskan origin and the Russian analogue for Urskan in [[Languages]]: Artem is tentatively read as Artyom; unstressed o is reduced, z remains a z sound, and the surname stress is conjectural. Neither the name's source language nor its exact pronunciation is documented."}
+- {name: Artem Novolozek, language: Urskan, pronunciation: "ar-TYOM nuh-vuh-LOH-zyek", status: proposed, notes: "Proposal informed by his Urskan origin and the Russian analogue for Urskan in [[Languages]]: Artem is tentatively read as Artyom; unstressed o is reduced, z remains a z sound, and the surname stress is conjectural. Neither the name's source language nor its exact pronunciation is documented."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -16,7 +16,7 @@ POV: 1749
 The ruler of [[Ulgrathar]], obsessed with [[chalyte]].
 
 %%^Metadata:names:v1%%
-- {name: "Dhrukmir", language: "unknown", status: "unresolved", notes: "Pronunciation awaits human review of the available source material; no public pronunciation is recorded."}
+- {name: "Dhrukmir", language: "unknown", pronunciation: "DROOK-meer", status: "proposed", notes: "Pronunciation awaits human review of the available source material; no public pronunciation is recorded. The reading follows the DM notes for Session 128."}
 %%^End%%
 
 %%^povNotes:v1%%

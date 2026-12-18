@@ -16,7 +16,7 @@ POV: modern
 The smaller and more northerly of the twin islands of [[Illoria]].
 
 %%^Metadata:names:v1%%
-- {name: Burganos, language: unknown, pronunciation: "boor-GAH-nohs", status: proposed, notes: "Romance-informed proposal from the Illorian naming context in [[Languages]]: the specific Illorian analogue is not defined (a comment suggests Italian), while the Drankorian family supplies Hellenic/Romance guidance. This tentative Italian-like reading uses u as oo, hard g, a as ah, o as oh, a final s, and penultimate stress. The name's source language and exact phonology remain unrecorded."}
+- {name: Burganos, language: Illorian, pronunciation: "boor-GAH-nohs", status: proposed, notes: "Romance-informed proposal from the Illorian naming context in [[Languages]]: the specific Illorian analogue is not defined (a comment suggests Italian), while the Drankorian family supplies Hellenic/Romance guidance. This tentative Italian-like reading uses u as oo, hard g, a as ah, o as oh, a final s, and penultimate stress. The name's source language and exact phonology remain unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

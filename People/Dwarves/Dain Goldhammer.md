@@ -50,7 +50,7 @@ He thought working for the Open Scroll explorer's guild would give him opportuni
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Dain Goldhammer", language: "unknown", pronunciation: "DINE GOHLD-ham-er", notes: "Tolkien-inspired Dwarvish analogue from Languages; preferred ai diphthong as in eye, with pronounced d and n; English compound surname retained. DAYN is an alternative spelling-based reading, and no accepted in-world pronunciation is recorded.", status: "proposed"}
+- {name: "Dain Goldhammer", language: "Dwarvish", pronunciation: "DINE GOHLD-ham-er", notes: "Tolkien-inspired Dwarvish analogue from Languages; preferred ai diphthong as in eye, with pronounced d and n; English compound surname retained. DAYN is an alternative spelling-based reading, and no accepted in-world pronunciation is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

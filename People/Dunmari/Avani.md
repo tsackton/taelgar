@@ -24,7 +24,7 @@ POV: 1748
 The unnamed woman who was cured of lycanthropy by [[Riswynn]], one of the few survivors of the [[Fraternity of the Empty Moon]].
 
 %%^Metadata:names:v1%%
-- {name: Avani, language: unknown, pronunciation: uh-VUH-nee, notes: "Proposed from the Hindi analogue for Dunmari in [[Languages]]: short a vowels as uh, v near v/w, and final i as ee; the stress guide is tentative, and the name's in-world language is not independently established.", status: proposed}
+- {name: Avani, language: Dunmari, pronunciation: uh-VUH-nee, notes: "Proposed from the Hindi analogue for Dunmari in [[Languages]]: short a vowels as uh, v near v/w, and final i as ee; the stress guide is tentative, and the name's in-world language is not independently established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

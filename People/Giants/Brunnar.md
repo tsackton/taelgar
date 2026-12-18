@@ -19,7 +19,7 @@ POV: 1749
 A stone giant living under the rule of [[Dhrukmir]] in [[Ulgrathar]].
 
 %%^Metadata:names:v1%%
-- {name: Brunnar, language: unknown, pronunciation: BROON-nahr, status: proposed, notes: "Proposal informed by the Old Norse analogue for Giant in Languages: initial stress, short u (the oo of book), held nn, open a, and a pronounced or tapped final r. The name language and exact in-world phonology are not established."}
+- {name: Brunnar, language: Giant, pronunciation: BROON-nahr, status: proposed, notes: "Proposal informed by the Old Norse analogue for Giant in Languages: initial stress, short u (the oo of book), held nn, open a, and a pronounced or tapped final r. The name language and exact in-world phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

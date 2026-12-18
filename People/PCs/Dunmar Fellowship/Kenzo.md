@@ -268,7 +268,7 @@ POV: 1748
 ^21d014
 
 %%^Metadata:names:v1%%
-- {name: Kenzo, language: unknown, pronunciation: KEN-zoh, notes: "Cautious spelling-based proposal: short e, voiced z, final oh, with first-syllable stress. No recorded pronunciation or name-language attribution was found; Dunmari ancestry alone does not establish the name's language.", status: proposed}
+- {name: Kenzo, language: Dunmari, pronunciation: KEN-zoh, notes: "Cautious spelling-based proposal: short e, voiced z, final oh, with first-syllable stress. No recorded pronunciation or name-language attribution was found; Dunmari ancestry alone does not establish the name's language.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

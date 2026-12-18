@@ -36,7 +36,7 @@ During [[Grumella's War]], he led a dwarven host to [[Voltara]] at [[Brelith]]'s
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Orin Strongaxe", language: "unknown", pronunciation: "OH-rin STRONG-aks", notes: "Tolkien-inspired Dwarvish analogue from Languages; full o, short i, pronounced r and n, and first-syllable stress; English compound surname retained. This is an adaptation rather than an adopted phonological rule.", status: "proposed"}
+- {name: "Orin Strongaxe", language: "Dwarvish", pronunciation: "OH-rin STRONG-aks", notes: "Tolkien-inspired Dwarvish analogue from Languages; full o, short i, pronounced r and n, and first-syllable stress; English compound surname retained. This is an adaptation rather than an adopted phonological rule.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

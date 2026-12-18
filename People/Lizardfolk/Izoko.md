@@ -26,7 +26,7 @@ POV: 1719
 A young lizardfolk, sweet on [[Gentza]]. He is a skilled fisherman but not so skilled at keeping secrets.
 
 %%^Metadata:names:v1%%
-- {name: "Izoko", language: "unknown", pronunciation: "ee-SOH-koh", notes: "Proposal using the Basque analogue for Lizardling in [[Languages]]: i is ee, each o is a pure o, z is a voiceless s rather than English z, and k stays hard; penultimate stress is provisional because no precise in-world stress rule or accepted pronunciation is recorded.", status: "proposed"}
+- {name: "Izoko", language: "Lizardling", pronunciation: "ee-SOH-koh", notes: "Proposal using the Basque analogue for Lizardling in [[Languages]]: i is ee, each o is a pure o, z is a voiceless s rather than English z, and k stays hard; penultimate stress is provisional because no precise in-world stress rule or accepted pronunciation is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

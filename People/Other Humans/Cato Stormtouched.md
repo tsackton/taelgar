@@ -23,7 +23,7 @@ Cato Stormtouched is a human priest of [[The Wildling]] and an itinerant worker 
 After Brelith saved Cato from a bandit ambush near the [[Myraeni Gap]], Cato gave him a holy symbol of the Wildling as a mark of the god's favor. The two parted soon afterward, when Brelith turned toward [[Chardon]].
 
 %%^Metadata:names:v1%%
-- {name: Cato Stormtouched, language: unknown, pronunciation: KAY-toh STORM-tuhcht, status: proposed, notes: "Cautious spelling-based proposal; no name-specific pronunciation or source language is established in the consulted sources."}
+- {name: Cato Stormtouched, language: Chardonian, pronunciation: KAY-toh STORM-tuhcht, status: proposed, notes: "Cautious spelling-based proposal; no name-specific pronunciation or source language is established in the consulted sources."}
 %%^End%%
 
 %%^povNotes:v1%%

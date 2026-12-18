@@ -33,7 +33,7 @@ She has spent the afternoon of July 1st in prayer to Sonkar and will emerge in t
 %%
 
 %%^Metadata:names:v1%%
-- {name: Kaleha, language: unknown, pronunciation: kuh-LEH-hah, notes: "Proposal from the Dunmari cultural context and the Hindi analogue in Languages: unaspirated k, a reduced initial a, a steady e vowel without an English ay glide, a sounded h, and final a as ah; vowel length and middle-syllable emphasis remain tentative.", status: proposed}
+- {name: Kaleha, language: Dunmari, pronunciation: kuh-LEH-hah, notes: "Proposal from the Dunmari cultural context and the Hindi analogue in Languages: unaspirated k, a reduced initial a, a steady e vowel without an English ay glide, a sounded h, and final a as ah; vowel length and middle-syllable emphasis remain tentative.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

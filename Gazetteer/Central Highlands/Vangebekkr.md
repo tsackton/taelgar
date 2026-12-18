@@ -35,7 +35,7 @@ No real history developed. In the Great Library arc, a hag had corrupted the maj
 %%
 
 %%^Metadata:names:v1%%
-- {name: Vangebekkr, language: unknown, pronunciation: VAHNG-eh-bekr, status: proposed, notes: "Proposal informed by the Giant analogue to Old Norse in Languages: initial stress, a as ah, e as a short eh, retained ng, hard kk, and an audible final r. The name's language and exact in-world phonology are not established."}
+- {name: Vangebekkr, language: Giant, pronunciation: VAHNG-eh-bekr, status: proposed, notes: "Proposal informed by the Giant analogue to Old Norse in Languages: initial stress, a as ah, e as a short eh, retained ng, hard kk, and an audible final r. The name's language and exact in-world phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ POV: modern
 The Andonne is formed by the confluence of the [[Masance]] and the [[Aursen]], and flows for almost 300 miles until it joins the [[Valmont]] at [[Lake Aeulian]]. The western quarter of the river runs swiftly with numerous rapids, until a particular sequence of rapids and waterfalls known as the Washbasin. Since the Great War, the river, east of the Washbasin, has been ash-choked and corrupted, and unsafe to drink.
 
 %%^Metadata:names:v1%%
-- {name: "Andonne", language: "unknown", pronunciation: "ahn-DON", status: "proposed", notes: "Southern Sembaran regional French analogue: nasalized initial an approximated by ahn, final -onne as on with a pronounced n and silent final e, and final phrase stress. The name language and exact in-world phonology are unknown."}
+- {name: "Andonne", language: "Isinguese", pronunciation: "ahn-DON", status: "proposed", notes: "Southern Sembaran regional French analogue: nasalized initial an approximated by ahn, final -onne as on with a pronounced n and silent final e, and final phrase stress. The name language and exact in-world phonology are unknown."}
 %%^End%%
 
 %%^Metadata:map:v2%%

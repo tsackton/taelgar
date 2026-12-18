@@ -28,7 +28,7 @@ On one of these journeys, leaving Lunacosta late on a moonless autumn night with
 After escaping the manor, though Acescale never gave up gambling, he also began to invest in alchemical work.
 
 %%^Metadata:names:v1%%
-- {name: Acescale, language: unknown, status: unresolved, notes: Is Acescale a translation of a lizardfolk name or a byname the gambler uses?}
+- {name: Acescale, language: unknown, pronunciation: AYSS-skayl, status: proposed, notes: "Is Acescale a translation of a lizardfolk name or a byname the gambler uses? Read as ace plus scale, with the stress on ace."}
 %%^End%%
 
 %%^povNotes:v1%%

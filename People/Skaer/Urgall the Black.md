@@ -37,7 +37,7 @@ He was [[Session 81 (DuFr)|killed]] by [[Dunmar Fellowship]] in December 1748.
 %%SECRET[v2:397dceda5ccd6a7e9379563d594fb808]%%
 
 %%^Metadata:names:v1%%
-- {name: Urgall the Black, language: unknown, pronunciation: OOR-gahl the BLACK, status: proposed, notes: 'Proposal informed by the Finnish option in the Skaegish analogues in [[Languages]]: initial stress in Urgall, u as oo, hard g, open a, and a held double l; the English epithet keeps its ordinary reading. Norwegian-influenced u could be more fronted; exact in-world phonology is not established.'}
+- {name: Urgall the Black, language: Skaegish, pronunciation: OOR-gahl the BLACK, status: proposed, notes: 'Proposal informed by the Finnish option in the Skaegish analogues in [[Languages]]: initial stress in Urgall, u as oo, hard g, open a, and a held double l; the English epithet keeps its ordinary reading. Norwegian-influenced u could be more fronted; exact in-world phonology is not established.'}
 %%^End%%
 
 %%^povNotes:v1%%

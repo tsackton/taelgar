@@ -32,7 +32,7 @@ Vorgaz was a skilled [[Orcs|orc]] warrior and the commander of the garrison at [
 %%SECRET[v2:4f7630bc811d82de2e07d80e969e383a]%%
 
 %%^Metadata:names:v1%%
-- {name: Vorgaz, language: unknown, pronunciation: vor-GAHZ, notes: "Proposed using the Orcish cultural context and the Turkic analogue in Languages: pronounced v, rounded o, hard g, open a, voiced z, and final stress. This does not establish the name’s language or exact in-world phonology.", status: proposed}
+- {name: Vorgaz, language: Free Orcish, pronunciation: vor-GAHZ, notes: "Proposed using the Orcish cultural context and the Turkic analogue in Languages: pronounced v, rounded o, hard g, open a, voiced z, and final stress. This does not establish the name’s language or exact in-world phonology.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

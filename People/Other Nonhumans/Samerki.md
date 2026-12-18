@@ -29,7 +29,7 @@ A servant of [[Agata]].
 %%SECRET[v2:200f4d510da173340309a26554947e11]%%
 
 %%^Metadata:names:v1%%
-- {name: Samerki, language: unknown, pronunciation: SAH-mehr-kee, status: proposed, notes: "Analogue-informed proposal using the Old Norse guidance for Giant in Languages: initial stress, a as ah, e as eh, hard k, and final i as ee. The name's language, vowel lengths, and exact in-world pronunciation are unrecorded."}
+- {name: Samerki, language: Giant, pronunciation: SAH-mehr-kee, status: proposed, notes: "Analogue-informed proposal using the Old Norse guidance for Giant in Languages: initial stress, a as ah, e as eh, hard k, and final i as ee. The name's language, vowel lengths, and exact in-world pronunciation are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -32,7 +32,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Yamgov",language: "unknown",pronunciation: "YAHM-guhf",status: "proposed",notes: "Proposed using the Russian analogue for Urskan in [[Languages]] as a cultural guide: initial y is consonantal, a is ah, g is hard, unstressed o reduces toward uh, and final v devoices to f. First-syllable stress is provisional; the name's specific language and pronunciation are unrecorded."}
+- {name: "Yamgov",language: "Urskan",pronunciation: "YAHM-guhf",status: "proposed",notes: "Proposed using the Russian analogue for Urskan in [[Languages]] as a cultural guide: initial y is consonantal, a is ah, g is hard, unstressed o reduces toward uh, and final v devoices to f. First-syllable stress is provisional; the name's specific language and pronunciation are unrecorded."}
 %%^End%%
 
 %%^povNotes:v1%%

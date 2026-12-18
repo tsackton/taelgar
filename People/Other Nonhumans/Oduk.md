@@ -32,7 +32,7 @@ Later, the [[Dunmar Fellowship]] learned he had been summoned with the aid of th
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Oduk, language: unknown, pronunciation: OH-duhk, notes: "Cautious spelling-based proposal: two syllables with initial stress, long o in OH and a short uh vowel in duhk. No name-specific pronunciation or name-language evidence is established.", status: proposed}
+- {name: Oduk, language: Abyssal, pronunciation: OH-duhk, notes: "Cautious spelling-based proposal: two syllables with initial stress, long o in OH and a short uh vowel in duhk. No name-specific pronunciation or name-language evidence is established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ POV: modern
 A member of the court of the [[Cloudspinner]] and guardian of the [[Heartwood Grove]]. She was killed by [[Agata]], who later stole her identity while hiding in the [[Ring of the Warded Mind]].
 
 %%^Metadata:names:v1%%
-- {name: "Typhina", language: "unknown", pronunciation: "tih-FEE-nah", status: "proposed", notes: "Greek-inspired adaptation using the Fey naming guidance in Languages: Ty- rendered tih, ph as f, i as ee, final a as ah, with proposed penultimate stress. Sylvan has no fixed analogue or adopted phonology, and the name language is not established."}
+- {name: "Typhina", language: "Sylvan", pronunciation: "tih-FEE-nah", status: "proposed", notes: "Greek-inspired adaptation using the Fey naming guidance in Languages: Ty- rendered tih, ph as f, i as ee, final a as ah, with proposed penultimate stress. Sylvan has no fixed analogue or adopted phonology, and the name language is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

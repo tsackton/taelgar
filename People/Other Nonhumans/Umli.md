@@ -43,8 +43,8 @@ Though loosely affiliated with the [[University of Tollen]], she does not teach 
 %%SECRET[v2:fb83a07c7b5633edf08597937b2be2e7]%%
 
 %%^Metadata:names:v1%%
-- {name: "Umli the Exile", language: "unknown", pronunciation: "oo-MM-lee the EG-zyle", notes: "Proposed from the Stoneborn cultural context and its Xhosan analogue in [[Languages]]: the stem is read with a syllabic m between oo and lee, lengthened on that penultimate beat. The English epithet is read ordinarily; the complete name’s source language and tones are not established.", status: "proposed"}
-- {name: "Umli", role: "alias", language: "unknown", pronunciation: "oo-MM-lee", notes: "The existing alias and visible short form; same Stoneborn/Xhosan-informed proposed stem reading as the primary entry, with syllabic m.", status: "proposed"}
+- {name: "Umli the Exile", language: "Stoneborn", pronunciation: "oo-MM-lee the EG-zyle", notes: "Proposed from the Stoneborn cultural context and its Xhosan analogue in [[Languages]]: the stem is read with a syllabic m between oo and lee, lengthened on that penultimate beat. The English epithet is read ordinarily; the complete name’s source language and tones are not established.", status: "proposed"}
+- {name: "Umli", role: "alias", language: "Stoneborn", pronunciation: "oo-MM-lee", notes: "The existing alias and visible short form; same Stoneborn/Xhosan-informed proposed stem reading as the primary entry, with syllabic m.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

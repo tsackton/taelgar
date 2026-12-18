@@ -26,7 +26,7 @@ Hiyasa is [[Orden|Orden's]] daughter, a Mawaran thief and treasure hunter from [
 In DR 1747, she returned to Hamri, destitute but carrying maps and rumors of old treasure, apparently acquired in Chardon somehow. Eager to see herself and her dad in a better situation, she soon left to explore one of the ruins on her treasure map, but got into trouble and had to be rescued by the [[Adventurers of Mawar]].
 
 %%^Metadata:names:v1%%
-- {name: Hiyasa, language: unknown, pronunciation: "hee-YAH-sah", notes: "Proposed from the Mawaran cultural context and the Arabic analogue in Languages: h as in hat, i as ee, y as in yes, both a vowels as ah, and s unvoiced. Vowel length and middle-syllable stress are provisional; the name language is not explicitly established.", status: proposed}
+- {name: Hiyasa, language: Mawaran, pronunciation: "hee-YAH-sah", notes: "Proposed from the Mawaran cultural context and the Arabic analogue in Languages: h as in hat, i as ee, y as in yes, both a vowels as ah, and s unvoiced. Vowel length and middle-syllable stress are provisional; the name language is not explicitly established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

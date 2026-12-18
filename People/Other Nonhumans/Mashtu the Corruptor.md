@@ -29,7 +29,7 @@ Mashtu was the patron of the warlock [[Urgall the Black]], and charged him with 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Mashtu the Corruptor", language: "unknown", pronunciation: "MASH-too the kuh-RUP-ter", notes: "Cautious spelling-based proposal for Mashtu: sh as in ship, broad ah, final oo, and first-syllable stress; the English epithet is read ordinarily. No specific name-language or recorded pronunciation was found.", status: "proposed"}
+- {name: "Mashtu the Corruptor", language: "Abyssal", pronunciation: "MASH-too the kuh-RUP-ter", notes: "Cautious spelling-based proposal for Mashtu: sh as in ship, broad ah, final oo, and first-syllable stress; the English epithet is read ordinarily. No specific name-language or recorded pronunciation was found.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

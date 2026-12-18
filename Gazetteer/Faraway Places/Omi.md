@@ -49,7 +49,7 @@ Relevant sources: [[Western Ocean]], [[Merfolk]], [[Ballad of the Jade Garden]],
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Omi, language: unknown, pronunciation: OH-mee, notes: "Proposed from the Merfolk naming guidance in [[Languages]], which has no fixed analogue but notes Classical or Japanese patterns with alternating consonant and vowel syllables: two syllables, pure o and i vowels, and a tentative first-syllable stress. No accepted pronunciation or exact source language is recorded.", status: proposed}
+- {name: Omi, language: Merfolk, pronunciation: OH-mee, notes: "Proposed from the Merfolk naming guidance in [[Languages]], which has no fixed analogue but notes Classical or Japanese patterns with alternating consonant and vowel syllables: two syllables, pure o and i vowels, and a tentative first-syllable stress. No accepted pronunciation or exact source language is recorded.", status: proposed}
 %%^End%%
 
 %%^Metadata:map:v2%%

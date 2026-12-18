@@ -18,5 +18,5 @@ Hazelbeck is a village in [[Addermarch]] under the Earl of Westcliff. Its mill w
 %%
 
 %%^Metadata:names:v1%%
-- {name: Hazelbeck, language: unknown, pronunciation: HAY-zəl-beck, status: proposed, notes: Pronunciation suggested during session prep.}
+- {name: Hazelbeck, language: Addermarian, pronunciation: HAY-zəl-beck, status: proposed, notes: Pronunciation suggested during session prep.}
 %%^End%%

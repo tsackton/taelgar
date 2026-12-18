@@ -32,7 +32,7 @@ In April 1748, she argued for an evacuation of Karawa in the face of rampaging g
 %%SECRET[v2:140f53f80032792971bfd2bfa2e5c40a]%%
 
 %%^Metadata:names:v1%%
-- {name: Suma, language: unknown, pronunciation: SOO-mah, notes: "Proposed from the Hindi option in the Dunmari naming guidance in [[Languages]]: unvoiced s, an oo-like u and open final a, with light initial emphasis. The name language, vowel lengths and in-world stress are unconfirmed.", status: proposed}
+- {name: Suma, language: Dunmari, pronunciation: SOO-mah, notes: "Proposed from the Hindi option in the Dunmari naming guidance in [[Languages]]: unvoiced s, an oo-like u and open final a, with light initial emphasis. The name language, vowel lengths and in-world stress are unconfirmed.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

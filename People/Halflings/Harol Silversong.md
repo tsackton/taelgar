@@ -39,7 +39,7 @@ SORT choice(species, species, typeof)
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Harol Silversong", language: "unknown", pronunciation: "HAH-rohl SIL-ver-song", notes: "Proposed using the provisional Halfling analogue in Languages as guidance: full a and o vowels and sounded h, r, and l, retaining the written final consonant as a name adaptation; initial stress is tentative, no tone is inferred, and Silversong keeps its ordinary English reading. The full name language is unconfirmed.", status: "proposed"}
+- {name: "Harol Silversong", language: "Common", pronunciation: "HAH-rohl SIL-ver-song", notes: "Proposed using the provisional Halfling analogue in Languages as guidance: full a and o vowels and sounded h, r, and l, retaining the written final consonant as a name adaptation; initial stress is tentative, no tone is inferred, and Silversong keeps its ordinary English reading. The full name language is unconfirmed.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

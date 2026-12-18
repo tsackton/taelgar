@@ -98,7 +98,7 @@ The horse herders and traders descended from the Dharajun rulers remain prominen
 
 
 %%^Metadata:names:v1%%
-- {name: Tokra, language: unknown, pronunciation: "TOHK-raa", status: proposed, notes: "The source language is not established. The Dunmari cultural context supplies the Hindi or other Indo-Iranian (Persian) guidance in [[Languages]]; this Hindi-leaning proposal retains unaspirated t and k, reads o as oh and final a as ah, and uses a tapped r. Initial prominence and vowel lengths are tentative; no exact in-world phonology or etymology is established."}
+- {name: Tokra, language: Dunmari, pronunciation: "TOHK-raa", status: proposed, notes: "The source language is not established. The Dunmari cultural context supplies the Hindi or other Indo-Iranian (Persian) guidance in [[Languages]]; this Hindi-leaning proposal retains unaspirated t and k, reads o as oh and final a as ah, and uses a tapped r. Initial prominence and vowel lengths are tentative; no exact in-world phonology or etymology is established."}
 %%^End%%
 
 %%^Metadata:map:v2%%

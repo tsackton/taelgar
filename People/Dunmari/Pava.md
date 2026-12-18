@@ -34,7 +34,7 @@ A master of the Order of the Awakened Soul, an old man, bald, with striking blue
 %%SECRET[v2:d894d2b444da97bee6c2209210c4c70d]%%
 
 %%^Metadata:names:v1%%
-- {name: Pava, language: unknown, pronunciation: PAH-vah, status: proposed, notes: "Proposed from the Dunmari cultural context and the Hindi or Indo-Iranian analogue in Languages: two syllables, unaspirated p, v, and open ah vowels. Initial stress is a reading aid choice; the name's language, vowel lengths, and stress are not established."}
+- {name: Pava, language: Dunmari, pronunciation: PAH-vah, status: proposed, notes: "Proposed from the Dunmari cultural context and the Hindi or Indo-Iranian analogue in Languages: two syllables, unaspirated p, v, and open ah vowels. Initial stress is a reading aid choice; the name's language, vowel lengths, and stress are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

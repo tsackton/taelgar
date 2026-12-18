@@ -38,7 +38,7 @@ Although of varying sizes and designs, all share some common architectural featu
 
 
 %%^Metadata:names:v1%%
-- {name: Kharsan, language: unknown, pronunciation: KHUR-sun, status: proposed, notes: "No explicit name-specific pronunciation or source language was found. The Dunmari setting supplies the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]. Preferred Hindi-informed reading: kh is an aspirated k, both written a vowels are short uh, r/s/n are sounded, with tentative first-syllable stress. A Persian-informed alternative would use a throaty kh and could favor a final ah vowel and final stress. Exact in-world vowel values and stress remain unsettled."}
+- {name: Kharsan, language: Dunmari, pronunciation: KHUR-sun, status: proposed, notes: "No explicit name-specific pronunciation or source language was found. The Dunmari setting supplies the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]. Preferred Hindi-informed reading: kh is an aspirated k, both written a vowels are short uh, r/s/n are sounded, with tentative first-syllable stress. A Persian-informed alternative would use a throaty kh and could favor a final ah vowel and final stress. Exact in-world vowel values and stress remain unsettled."}
 %%^End%%
 
 %%^Metadata:map:v2%%

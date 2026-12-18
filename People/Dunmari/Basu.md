@@ -40,7 +40,7 @@ After aiding him in dealing with the power of Arborea in the elven ruins, he has
 %%
 
 %%^Metadata:names:v1%%
-- {name: Basu, language: unknown, pronunciation: BAH-soo, status: proposed, notes: "Proposed from the Hindi/Indo-Iranian analogue associated with Dunmari in Languages: b and s retain their ordinary consonant sounds, a is open ah, u is oo, and initial stress is a tentative reading aid. The name's exact language and in-world pronunciation are not established."}
+- {name: Basu, language: Dunmari, pronunciation: BAH-soo, status: proposed, notes: "Proposed from the Hindi/Indo-Iranian analogue associated with Dunmari in Languages: b and s retain their ordinary consonant sounds, a is open ah, u is oo, and initial stress is a tentative reading aid. The name's exact language and in-world pronunciation are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

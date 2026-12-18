@@ -29,7 +29,7 @@ Managed to organize a small horde of orcs in the northern parts of the [[Duchy o
 %% Most of the color is in [[Guy de Varan's Story]] %%
 
 %%^Metadata:names:v1%%
-- {name: Wakog, language: unknown, pronunciation: WAH-kog, status: proposed, notes: "Cautious spelling-based proposal with first-syllable stress; no name-specific pronunciation or established name language was found in the consulted sources."}
+- {name: Wakog, language: Orcish, pronunciation: WAH-kog, status: proposed, notes: "Cautious spelling-based proposal with first-syllable stress; no name-specific pronunciation or established name language was found in the consulted sources."}
 %%^End%%
 
 %%^povNotes:v1%%

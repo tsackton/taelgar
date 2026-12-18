@@ -29,7 +29,7 @@ But nothing made up is canonical or has come up in game so there is a lot of roo
 %%
 
 %%^Metadata:names:v1%%
-- {name: Breva, language: unknown, pronunciation: BREH-vah, notes: "Proposal informed by the Zimkovan Baltic analogue in Languages: pronounce consonants directly, e as eh and a as ah; prefer initial stress as in Latvian, while Lithuanian stress is not fixed. The name language and stress are not independently established.", status: proposed}
+- {name: Breva, language: Zimkovan, pronunciation: BREH-vah, notes: "Proposal informed by the Zimkovan Baltic analogue in Languages: pronounce consonants directly, e as eh and a as ah; prefer initial stress as in Latvian, while Lithuanian stress is not fixed. The name language and stress are not independently established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

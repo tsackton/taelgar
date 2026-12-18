@@ -34,8 +34,8 @@ Although now getting old and stiff and sometimes slow on her feet, she has been 
 - [[Corrin Wildheart]], cousin-in-law
 
 %%^Metadata:names:v1%%
-- {name: "Wella Brightmoon", language: "unknown", pronunciation: "WEH-lah BRYTE-moon", notes: "Adapted using the provisional Igbo analogue for Halfling in Languages: pronounced w and l, unglided e and a, two syllables. Initial emphasis is a reading aid, not an invented tone pattern; the English compound surname is retained. Halfling naming may be diverse and the individual name language remains unknown.", status: "proposed"}
-- {name: Wella, role: alias, language: unknown, pronunciation: WEH-lah, notes: Same provisional given-name reading as the primary entry., status: proposed}
+- {name: "Wella Brightmoon", language: "Common", pronunciation: "WEH-lah BRYTE-moon", notes: "Adapted using the provisional Igbo analogue for Halfling in Languages: pronounced w and l, unglided e and a, two syllables. Initial emphasis is a reading aid, not an invented tone pattern; the English compound surname is retained. Halfling naming may be diverse and the individual name language remains unknown.", status: "proposed"}
+- {name: Wella, role: alias, language: Common, pronunciation: WEH-lah, notes: Same provisional given-name reading as the primary entry., status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

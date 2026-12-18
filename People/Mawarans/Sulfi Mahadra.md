@@ -26,7 +26,7 @@ Sulfi Mahadra, known as the Queen of Ships, lives with her partner Iesha in a su
 In addition to her ships, she owns the North Dock, and controls a tollhouse (known as Sulfi's Tollhouse) there. She pays for guards that collect rents and walk the dock at night, making a good profit from tie ups here.
 
 %%^Metadata:names:v1%%
-- {name: Sulfi Mahadra, language: unknown, pronunciation: SUL-fee mah-HAHD-rah, notes: "Proposed using the Arabic analogue for the Mawaran cultural context in [[Languages]]: SUL rhymes with pull, final i is approximated as ee, h is pronounced, and stress falls on the closed middle syllable of Mahadra. Vowel lengths and the name language are not established.", status: proposed}
+- {name: Sulfi Mahadra, language: Mawaran, pronunciation: SUL-fee mah-HAHD-rah, notes: "Proposed using the Arabic analogue for the Mawaran cultural context in [[Languages]]: SUL rhymes with pull, final i is approximated as ee, h is pronounced, and stress falls on the closed middle syllable of Mahadra. Vowel lengths and the name language are not established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

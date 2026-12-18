@@ -21,7 +21,7 @@ no other details determined
 %%
 
 %%^Metadata:names:v1%%
-- {name: Lavila, language: unknown, pronunciation: lah-VEE-lah, status: proposed, notes: "Proposed using the Spanish option of the Cymean naming analogue in Languages: single l, clear a and i vowels, soft b/v, and penultimate stress; Portuguese could reduce the unstressed vowels. The village's Cymean location supplies context, not proof of the name language."}
+- {name: Lavila, language: Cymean, pronunciation: lah-VEE-lah, status: proposed, notes: "Proposed using the Spanish option of the Cymean naming analogue in Languages: single l, clear a and i vowels, soft b/v, and penultimate stress; Portuguese could reduce the unstressed vowels. The village's Cymean location supplies context, not proof of the name language."}
 %%^End%%
 
 %%^Metadata:map:v2%%

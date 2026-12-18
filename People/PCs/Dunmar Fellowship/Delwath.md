@@ -301,7 +301,7 @@ POV: 1748
 >
 
 %%^Metadata:names:v1%%
-- {name: Delwath, language: unknown, pronunciation: DEL-wahth, notes: "Proposed using the Tolkien-Elvish analogue in [[Languages]] as a cultural guide: e as in bed, a as in father, w as in English, th as in thin, and first-syllable stress. The name's in-world language is not established.", status: proposed}
+- {name: Delwath, language: Elvish, pronunciation: DEL-wahth, notes: "Proposed using the Tolkien-Elvish analogue in [[Languages]] as a cultural guide: e as in bed, a as in father, w as in English, th as in thin, and first-syllable stress. The name's in-world language is not established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

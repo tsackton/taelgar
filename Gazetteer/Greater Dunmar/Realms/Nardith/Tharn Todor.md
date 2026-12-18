@@ -29,7 +29,7 @@ Home of [[Riswynn]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Tharn Todor, language: unknown, pronunciation: "THARN TOH-dor", status: proposed, notes: "Tolkien Dwarvish, the analogue in [[Languages]], informs this tentative adaptation for a dwarven city: articulate the r sounds and use clear o vowels rather than reducing the final vowel to a schwa. The th as in thin, broad ah, and first-syllable stress in Todor remain proposed choices; no name-specific language, pronunciation, or phonological rule is recorded."}
+- {name: Tharn Todor, language: Dwarvish, pronunciation: "THARN TOH-dor", status: proposed, notes: "Tolkien Dwarvish, the analogue in [[Languages]], informs this tentative adaptation for a dwarven city: articulate the r sounds and use clear o vowels rather than reducing the final vowel to a schwa. The th as in thin, broad ah, and first-syllable stress in Todor remain proposed choices; no name-specific language, pronunciation, or phonological rule is recorded."}
 %%^End%%
 
 %%^Metadata:map:v2%%

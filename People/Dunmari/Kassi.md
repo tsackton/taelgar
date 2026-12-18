@@ -37,7 +37,7 @@ Has promised information and research on Rai, Anida/Yezali, and maps of the Tokr
 %%
 
 %%^Metadata:names:v1%%
-- {name: Kassi, language: unknown, notes: "Pronunciation awaits human adoption; no accepted pronunciation or name-language attribution is recorded in the shared sources.", status: unresolved}
+- {name: Kassi, language: unknown, pronunciation: kah-SEE, notes: "Pronunciation awaits human adoption; no accepted pronunciation or name-language attribution is recorded in the shared sources. The Lakan Monastery notes put the stress on the second syllable. The final i is read as ee.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -62,7 +62,7 @@ table without id embed(link(image, "240")) as "Image", link(file.name, name) as 
 > *Robin of Abenfyrd*
 
 %%^Metadata:names:v1%%
-- {name: Robin of Abenfyrd, language: unknown, pronunciation: "ROB-in uv AY-ben-veered", status: proposed, notes: "Complete-form proposal combines ordinary Robin and of with the accepted AY-ben-veered pronunciation in [[Abenfyrd]]; the name's source language is not independently recorded."}
+- {name: Robin of Abenfyrd, language: Tyrwinghan, pronunciation: "ROB-in uv AY-ben-veered", status: proposed, notes: "Complete-form proposal combines ordinary Robin and of with the accepted AY-ben-veered pronunciation in [[Abenfyrd]]; the name's source language is not independently recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

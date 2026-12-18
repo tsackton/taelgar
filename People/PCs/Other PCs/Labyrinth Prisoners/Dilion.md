@@ -32,8 +32,8 @@ Dilon was captured while spending a few days in [[Lunacosta]], a coastal market 
 After escaping the manor, Dilon left with both Kaiko and the steampup, returning to the wilderness with no settled destination.
 
 %%^Metadata:names:v1%%
-- {name: Dilon, language: unknown, status: unresolved, notes: Confirm the preferred spelling and language of the artificer’s name.}
-- {name: Dilion, role: alternate spelling, language: unknown, status: unresolved, notes: "Alternate spelling in [[Labyrinths of the Lost - Session 3]]. Does it have the same pronunciation as Dilon?"}
+- {name: Dilon, language: unknown, pronunciation: DIL-un, status: proposed, notes: "Confirm the preferred spelling and language of the artificer’s name. Read like Dillon, with a short i and a reduced final vowel."}
+- {name: Dilion, role: alternate spelling, language: unknown, pronunciation: DIL-ee-un, status: proposed, notes: "Alternate spelling in [[Labyrinths of the Lost - Session 3]]. Does it have the same pronunciation as Dilon? Read the extra i as a separate syllable, with stress on Dil."}
 %%^End%%
 
 %%^povNotes:v1%%

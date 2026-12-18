@@ -25,7 +25,7 @@ A stoneborn hermit living somewhere on the coast of [[Cedrano]], known for his s
 %%SECRET[v2:6e1c4517ac76b191c8bb0c0a0497143d]%%
 
 %%^Metadata:names:v1%%
-- {name: Kazuro, language: unknown, pronunciation: kah-ZOO-roh, status: proposed, notes: "Proposal informed by the Stoneborn language's Xhosan analogue in [[Languages]], with the written r retained as a cautious adaptation; the name's source language is unconfirmed."}
+- {name: Kazuro, language: Stoneborn, pronunciation: kah-ZOO-roh, status: proposed, notes: "Proposal informed by the Stoneborn language's Xhosan analogue in [[Languages]], with the written r retained as a cautious adaptation; the name's source language is unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

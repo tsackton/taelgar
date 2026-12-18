@@ -35,7 +35,7 @@ It is still unclear exactly how this will play out into DR 1750 and beyond. Form
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Hetaeri Magica, language: unknown, pronunciation: heh-TYE-ree MAH-gih-kah, status: proposed, notes: "Latin-leaning proposal using the Chardonian analogue in [[Languages]]: audible h, ae as eye, final i as ee, hard g and c, and stress on TYE and MAH. An Italian-leaning reading would soften g and reduce ae toward eh; exact language and pronunciation are not documented."}
+- {name: Hetaeri Magica, language: Chardonian, pronunciation: heh-TYE-ree MAH-gih-kah, status: proposed, notes: "Latin-leaning proposal using the Chardonian analogue in [[Languages]]: audible h, ae as eye, final i as ee, hard g and c, and stress on TYE and MAH. An Italian-leaning reading would soften g and reduce ae toward eh; exact language and pronunciation are not documented."}
 %%^End%%
 
 %%^povNotes:v1%%

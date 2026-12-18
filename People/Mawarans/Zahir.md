@@ -21,7 +21,7 @@ Zahir is a sailor from [[Sulqat]], who became famous for his story of surviving 
 %% no timing invented , but could be long dead %%
 
 %%^Metadata:names:v1%%
-- {name: Zahir, language: unknown, pronunciation: zah-HEER, status: proposed, notes: "Proposal guided by the Mawaran cultural context and the Arabic analogue in Languages: z, pronounced h, long ee in the stressed final syllable. The unmarked spelling also permits ZAH-hir, with first-syllable stress and short i. The name language and exact pronunciation are not documented."}
+- {name: Zahir, language: Mawaran, pronunciation: zah-HEER, status: proposed, notes: "Proposal guided by the Mawaran cultural context and the Arabic analogue in Languages: z, pronounced h, long ee in the stressed final syllable. The unmarked spelling also permits ZAH-hir, with first-syllable stress and short i. The name language and exact pronunciation are not documented."}
 %%^End%%
 
 %%^povNotes:v1%%

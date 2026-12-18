@@ -112,7 +112,7 @@ Notes from GDrive, might not be accurate:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Ursk, language: unknown, pronunciation: OORSK, status: proposed, notes: "Proposal informed by the Urskan cultural context and the Russian analogue in [[Languages]]: u is read as oo in food, r may be lightly rolled, and the final sk cluster is retained, producing one syllable. The name's language and exact in-world pronunciation are not established."}
+- {name: Ursk, language: Urskan, pronunciation: OORSK, status: proposed, notes: "Proposal informed by the Urskan cultural context and the Russian analogue in [[Languages]]: u is read as oo in food, r may be lightly rolled, and the final sk cluster is retained, producing one syllable. The name's language and exact in-world pronunciation are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

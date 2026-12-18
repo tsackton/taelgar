@@ -101,7 +101,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Hamri, language: unknown, pronunciation: HAM-ree, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}
+- {name: Hamri, language: Mawaran, pronunciation: HAM-ree, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

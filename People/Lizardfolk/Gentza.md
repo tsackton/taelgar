@@ -30,7 +30,7 @@ In October of 1719, she was working on a new remedy for stomach ailments in huma
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Gentza, language: unknown, pronunciation: GEHN-tsah, status: proposed, notes: "Proposal informed by the Basque analogue for Lizardling in Languages: hard g before e, e as eh, tz as a single ts sound, and final a as ah; light first-syllable stress is provisional. The name language and exact in-world phonology are not established."}
+- {name: Gentza, language: Lizardling, pronunciation: GEHN-tsah, status: proposed, notes: "Proposal informed by the Basque analogue for Lizardling in Languages: hard g before e, e as eh, tz as a single ts sound, and final a as ah; light first-syllable stress is provisional. The name language and exact in-world phonology are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

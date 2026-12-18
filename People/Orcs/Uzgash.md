@@ -21,7 +21,7 @@ POV: modern
 A revered leader of the [[People of the Rainbow]], who recovered the [[Cloak of Rainbows]] and founded the kingdom of [[Xurkhaz]].
 
 %%^Metadata:names:v1%%
-- {name: Uzgash, language: unknown, pronunciation: ooz-GAHSH, notes: "Proposed from the Orcish cultural context and the Turkic analogue in Languages; the name's source language and exact pronunciation are not established.", status: proposed}
+- {name: Uzgash, language: Free Orcish, pronunciation: ooz-GAHSH, notes: "Proposed from the Orcish cultural context and the Turkic analogue in Languages; the name's source language and exact pronunciation are not established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

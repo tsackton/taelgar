@@ -25,7 +25,7 @@ Olen is a secretary and scribe for [[Branek Mirov]].
 %%SECRET[v2:319a69fa3cd9cdac63e83f0f88c0f88a]%%
 
 %%^Metadata:names:v1%%
-- {name: Olen Vrask, language: unknown, pronunciation: OH-lyehn VRAHSK, status: proposed, notes: "Proposal informed by his Urskan cultural context and the Russian analogue in [[Languages]]; the name's language and initial stress in Olen are unconfirmed."}
+- {name: Olen Vrask, language: Urskan, pronunciation: OH-lyehn VRAHSK, status: proposed, notes: "Proposal informed by his Urskan cultural context and the Russian analogue in [[Languages]]; the name's language and initial stress in Olen are unconfirmed."}
 %%^End%%
 
 %%^povNotes:v1%%

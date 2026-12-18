@@ -23,7 +23,7 @@ POV: modern
 Nicole Ardouin was a Tollish cosmological and theological philosopher, most famous for her work on difficult or marginal planes, including the [[Far Realms]], the [[Nightmare Realm]], and [[Pandemonium]].
 
 %%^Metadata:names:v1%%
-- {name: Nicole Ardouin, language: unknown, pronunciation: "nih-KOHL ar-DOO-in", status: proposed, notes: "Proposed from the Tollish cultural context and its English analogue in [[Languages]]: ordinary Nicole, sounded r, ou as oo, and final in; the surname's syllabification and stress remain uncertain, and its source language is not established."}
+- {name: Nicole Ardouin, language: Tollish, pronunciation: "nih-KOHL ar-DOO-in", status: proposed, notes: "Proposed from the Tollish cultural context and its English analogue in [[Languages]]: ordinary Nicole, sounded r, ou as oo, and final in; the surname's syllabification and stress remain uncertain, and its source language is not established."}
 %%^End%%
 
 %%^povNotes:v1%%

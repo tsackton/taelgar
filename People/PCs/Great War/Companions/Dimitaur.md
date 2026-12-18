@@ -26,7 +26,7 @@ A small flying lizard, companion to [[Rai]].
 %%SECRET[v2:57ac90240b96d616c62210bc992db871]%%
 
 %%^Metadata:names:v1%%
-- {name: "Dimitaur", language: "unknown", pronunciation: "DIM-ih-tor", notes: "Cautious spelling-based proposal: initial DIM stress, unstressed middle i, and taur read as tor. No established language or recorded pronunciation was found.", status: "proposed"}
+- {name: "Dimitaur", language: "Draconic", pronunciation: "DIM-ih-tor", notes: "Cautious spelling-based proposal: initial DIM stress, unstressed middle i, and taur read as tor. No established language or recorded pronunciation was found.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

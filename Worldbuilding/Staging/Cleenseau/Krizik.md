@@ -18,7 +18,7 @@ Krizik is a kobold who led warriors loyal to [[Krauzeth]] and favored raids and 
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Krizik", language: "unknown", pronunciation: "KRIZ-ik", notes: "Cautious spelling-based proposal: first-syllable stress, short i vowels, and voiced z; no recorded pronunciation or name-language guidance was found in the target or its linked campaign sources.", status: "proposed"}
+- {name: "Krizik", language: "Draconic", pronunciation: "KRIZ-ik", notes: "Cautious spelling-based proposal: first-syllable stress, short i vowels, and voiced z; no recorded pronunciation or name-language guidance was found in the target or its linked campaign sources.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

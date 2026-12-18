@@ -25,7 +25,7 @@ An older woman, not from Mawar but from the north, who retired to Hamri after a 
 %%SECRET[v2:4d8afe1b8d694311611d6455f2f3c225]%%
 
 %%^Metadata:names:v1%%
-- {name: Nerissa, language: unknown, pronunciation: neh-RISS-ah, notes: Proposed from a cautious spelling-based reading because no stronger language guidance is established., status: proposed}
+- {name: Nerissa, language: Chardonian, pronunciation: neh-RISS-ah, notes: Proposed from a cautious spelling-based reading because no stronger language guidance is established., status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

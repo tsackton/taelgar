@@ -30,7 +30,7 @@ Menestheus joined the [[Tollen Misfits]] in DR 1740 when they entered the [[27th
 During this journey, Menestheus was attacked by fungal entities, children of the [[Prisoner in the 27th Room]], who infected him. He died in the library of the [[27th House]] after succumbing to this alien fungal infection.
 
 %%^Metadata:names:v1%%
-- {name: "Menestheus", language: "unknown", pronunciation: "meh-NES-tehws", notes: "Proposed from the Drankorian cultural context and the Classical Latin / Greek-loan analogue in [[Languages]]; Latin-style penultimate stress and aspirated t, with final eh-oo compressed into one syllable. The name’s language and in-world pronunciation are not explicitly recorded.", status: "proposed"}
+- {name: "Menestheus", language: "Drankorian", pronunciation: "meh-NES-tehws", notes: "Proposed from the Drankorian cultural context and the Classical Latin / Greek-loan analogue in [[Languages]]; Latin-style penultimate stress and aspirated t, with final eh-oo compressed into one syllable. The name’s language and in-world pronunciation are not explicitly recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

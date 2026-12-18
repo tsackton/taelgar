@@ -25,7 +25,7 @@ Kecha is a young kenku scout, a wanderer and traveler who loves the forests and 
 %%SECRET[v2:a9d359717dcf8861405fba0727e2fcdd]%%
 
 %%^Metadata:names:v1%%
-- {name: Kecha, language: unknown, pronunciation: "KEH-chah", notes: "Proposed from the Kenku cultural context and the Sioux analogue in Languages: k as in keep, e as a short clear eh, ch as in church, and a as ah. The source gives no dialect or stress rule; first-syllable stress is provisional, and the name language is not explicitly established.", status: proposed}
+- {name: Kecha, language: Kenku, pronunciation: "KEH-chah", notes: "Proposed from the Kenku cultural context and the Sioux analogue in Languages: k as in keep, e as a short clear eh, ch as in church, and a as ah. The source gives no dialect or stress rule; first-syllable stress is provisional, and the name language is not explicitly established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

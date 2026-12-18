@@ -23,7 +23,7 @@ POV: 1740s
 A Dunmari herder living on the northern plains, north of Tokra. Niece of [[Saka]], and has generally taken charge of helping Saka around camp.
 
 %%^Metadata:names:v1%%
-- {name: Jita, language: unknown, pronunciation: JEE-tah, notes: "Proposal from the Dunmari cultural context and the Hindi analogue in Languages: j as in English judge, i as ee, dental t, and final a as ah; the long i and first-syllable emphasis are tentative because the spelling does not encode vowel length or stress.", status: proposed}
+- {name: Jita, language: Dunmari, pronunciation: JEE-tah, notes: "Proposal from the Dunmari cultural context and the Hindi analogue in Languages: j as in English judge, i as ee, dental t, and final a as ah; the long i and first-syllable emphasis are tentative because the spelling does not encode vowel length or stress.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

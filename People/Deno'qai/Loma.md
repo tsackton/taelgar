@@ -36,7 +36,7 @@ GL Arc 3 notes (sources and constraints)
 %%
 
 %%^Metadata:names:v1%%
-- {name: Loma, language: unknown, pronunciation: loh-MAH, notes: "Proposed loh-MAH uses the Hebrew option in the Deno'qai guidance in [[Languages]], provisionally suggested by her background, with final stress and pure oh/ah vowels. Her name's language and exact in-world reading are unrecorded.", status: proposed}
+- {name: Loma, language: Deno'qai, pronunciation: loh-MAH, notes: "Proposed loh-MAH uses the Hebrew option in the Deno'qai guidance in [[Languages]], provisionally suggested by her background, with final stress and pure oh/ah vowels. Her name's language and exact in-world reading are unrecorded.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -25,7 +25,7 @@ A powerful frost giant king who ruled the frost giant realm of [[Kaldhalla]] in 
 He led the giants of [[Kaldhalla]] into [[Vimfrost's War|war]] against the ancient white dragon [[Vimfrost]], ultimately falling in battle.
 
 %%^Metadata:names:v1%%
-- {name: "Bjarnfrost", language: "unknown", pronunciation: "BYARN-frost", notes: "Proposal using the Old Norse analogue for Giant in [[Languages]]: bj begins by, a is ah, r is tapped or trilled, and stress falls on the first element; frost keeps its consonant cluster and short o. The exact in-world form and source language are not documented.", status: "proposed"}
+- {name: "Bjarnfrost", language: "Giant", pronunciation: "BYARN-frost", notes: "Proposal using the Old Norse analogue for Giant in [[Languages]]: bj begins by, a is ah, r is tapped or trilled, and stress falls on the first element; frost keeps its consonant cluster and short o. The exact in-world form and source language are not documented.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

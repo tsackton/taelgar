@@ -133,7 +133,7 @@ But he does wonder, now and then, what the bones will say, when the time is righ
 %%
 
 %%^Metadata:names:v1%%
-- {name: Wazir, language: unknown, pronunciation: wah-ZEER, notes: "Proposed using the Arabic analogue for his Mawaran cultural setting in [[Languages#Mawaran]]: w as in water, short a, z as in zero, long ee for i, and final stress. The name's language and in-world pronunciation are not established.", status: proposed}
+- {name: Wazir, language: Mawaran, pronunciation: wah-ZEER, notes: "Proposed using the Arabic analogue for his Mawaran cultural setting in [[Languages#Mawaran]]: w as in water, short a, z as in zero, long ee for i, and final stress. The name's language and in-world pronunciation are not established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

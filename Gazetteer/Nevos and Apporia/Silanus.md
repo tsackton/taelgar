@@ -16,7 +16,7 @@ POV: modern
 The larger and more southernly of the twin islands of [[Illoria]].
 
 %%^Metadata:names:v1%%
-- {name: Silanus, language: unknown, pronunciation: see-LAH-noos, status: proposed, notes: "Tentative cultural proposal: Basic World Outline - Old suggests Sardinian-flavored Chardonian names for Illoria, while Languages gives Italian/Latin analogues for Chardonian. Use full ee, ah, and oo vowels, s as s, n as n, and tentative penultimate stress. The historical Worldbuilding cue does not establish the subject's name language or exact in-world phonology."}
+- {name: Silanus, language: Illorian, pronunciation: see-LAH-noos, status: proposed, notes: "Tentative cultural proposal: Basic World Outline - Old suggests Sardinian-flavored Chardonian names for Illoria, while Languages gives Italian/Latin analogues for Chardonian. Use full ee, ah, and oo vowels, s as s, n as n, and tentative penultimate stress. The historical Worldbuilding cue does not establish the subject's name language or exact in-world phonology."}
 %%^End%%
 
 %%^povNotes:v1%%

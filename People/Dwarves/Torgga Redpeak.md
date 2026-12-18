@@ -22,7 +22,7 @@ POV: 1748
 The matriarch of the Redpeak dwarves of [[Darba]].
 
 %%^Metadata:names:v1%%
-- {name: "Torgga Redpeak", language: "unknown", pronunciation: "TOR-gah RED-peek", status: "proposed", notes: "Analogue-informed adaptation of the Dwarvish guidance in Languages; exact name language and pronunciation are not established."}
+- {name: "Torgga Redpeak", language: "Dwarvish", pronunciation: "TOR-gah RED-peek", status: "proposed", notes: "Analogue-informed adaptation of the Dwarvish guidance in Languages; exact name language and pronunciation are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

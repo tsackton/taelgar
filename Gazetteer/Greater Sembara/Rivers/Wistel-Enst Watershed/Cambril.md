@@ -22,7 +22,7 @@ POV: modern
 The Cambril is a fast flowing tributary of the [[Bollin]] that runs through gorges and rocky cascades before joining the river north of the [[Aine Hills]]. It forms the southern boundary of [[Ardlas]].
 
 %%^Metadata:names:v1%%
-- {name: Cambril, language: unknown, pronunciation: KAM-bril, status: proposed, notes: Northern Sembaran English analogue.}
+- {name: Cambril, language: Sembaran, pronunciation: KAM-bril, status: proposed, notes: Northern Sembaran English analogue.}
 %%^End%%
 
 %%^Metadata:map:v2%%

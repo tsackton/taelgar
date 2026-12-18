@@ -35,7 +35,7 @@ In early February DR 1749, [[Delwath]] scried [[Kaeso]] sitting quietly with [[Y
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Yaz, language: unknown, pronunciation: YAHZ, notes: "Proposed using the Arabic analogue for the Mawaran cultural context in [[Languages]]: one syllable, consonantal y, an open a vowel, and voiced z. Vowel length and the name language are not established.", status: proposed}
+- {name: Yaz, language: Mawaran, pronunciation: YAHZ, notes: "Proposed using the Arabic analogue for the Mawaran cultural context in [[Languages]]: one syllable, consonantal y, an open a vowel, and voiced z. Vowel length and the name language are not established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

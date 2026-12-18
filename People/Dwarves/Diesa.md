@@ -23,7 +23,7 @@ POV: 1740s
 Diesa is a prominent and wealthy dwarf, one of the elite of [[Zarkandur]]. She is also [[Brelith]]'s mother and [[Osrik]]'s wife. 
 
 %%^Metadata:names:v1%%
-- {name: Diesa Shockstone, language: unknown, pronunciation: DEE-eh-sah SHOK-stohn, notes: "Analogue-informed proposal using the Tolkien Dwarvish guidance in [[Languages]]: distinct i/e/a vowels, plain d and s consonants, and tentative first-syllable stress; the family-name reading follows [[Brelith]]. The source language and vowel grouping are not established.", status: proposed}
+- {name: Diesa Shockstone, language: Dwarvish, pronunciation: DEE-eh-sah SHOK-stohn, notes: "Analogue-informed proposal using the Tolkien Dwarvish guidance in [[Languages]]: distinct i/e/a vowels, plain d and s consonants, and tentative first-syllable stress; the family-name reading follows [[Brelith]]. The source language and vowel grouping are not established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

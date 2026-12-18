@@ -45,7 +45,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Uzgukhar", language: "unknown", pronunciation: "ooz-goo-KHAR", status: "proposed", notes: "A cultural-pattern proposal informed by the Orcish Turkic analogue inherited by Free Orcish in [[Languages]]: u as oo, hard g, kh as a rough back-of-mouth fricative, open ah, and tentative final stress. The People of the Rainbow context supports consulting that naming pattern, but it does not prove the name language or exact in-world phonology; no accepted pronunciation was found in the city, realm, or relevant session records."}
+- {name: "Uzgukhar", language: "Free Orcish", pronunciation: "ooz-goo-KHAR", status: "proposed", notes: "A cultural-pattern proposal informed by the Orcish Turkic analogue inherited by Free Orcish in [[Languages]]: u as oo, hard g, kh as a rough back-of-mouth fricative, open ah, and tentative final stress. The People of the Rainbow context supports consulting that naming pattern, but it does not prove the name language or exact in-world phonology; no accepted pronunciation was found in the city, realm, or relevant session records."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -39,7 +39,7 @@ She told her story and history to Kenzo while they wandered [[Tollen]] together 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Iskra, language: unknown, pronunciation: EES-krah, status: proposed, notes: 'Proposal informed by the Finnish option in the Skaegish analogues in [[Languages]]: initial stress, ee-like i, hard sk, and open final a. The name language and exact in-world phonology are not established.'}
+- {name: Iskra, language: Skaegish, pronunciation: EES-krah, status: proposed, notes: 'Proposal informed by the Finnish option in the Skaegish analogues in [[Languages]]: initial stress, ee-like i, hard sk, and open final a. The name language and exact in-world phonology are not established.'}
 %%^End%%
 
 %%^povNotes:v1%%

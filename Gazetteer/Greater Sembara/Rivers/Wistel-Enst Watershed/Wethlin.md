@@ -22,7 +22,7 @@ POV: modern
 The Wethlin is a tributary of the [[Bollin]], joining the river near its headwaters.
 
 %%^Metadata:names:v1%%
-- {name: "Wethlin", language: "unknown", pronunciation: "WETH-lin", status: "proposed", notes: "Regional northern Sembaran English analogue: initial stress, short e, voiceless th, and short i in the final syllable. No established name language or exact pronunciation is recorded."}
+- {name: "Wethlin", language: "Sembaran", pronunciation: "WETH-lin", status: "proposed", notes: "Regional northern Sembaran English analogue: initial stress, short e, voiceless th, and short i in the final syllable. No established name language or exact pronunciation is recorded."}
 %%^End%%
 
 %%^Metadata:map:v2%%

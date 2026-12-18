@@ -31,7 +31,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Lakan Mystai, language: unknown, pronunciation: "lah-KAHN mis-TAI", notes: "Proposed from the Dunmari cultural guidance in [[Languages]], choosing a Persian-leaning reading of this spelling with final-syllable stress. The source language and intended vowels are unestablished; y and ai are interpreted cautiously as short i and an eye-like diphthong.", status: proposed}
+- {name: Lakan Mystai, language: Dunmari, pronunciation: "lah-KAHN mis-TAI", notes: "Proposed from the Dunmari cultural guidance in [[Languages]], choosing a Persian-leaning reading of this spelling with final-syllable stress. The source language and intended vowels are unestablished; y and ai are interpreted cautiously as short i and an eye-like diphthong.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

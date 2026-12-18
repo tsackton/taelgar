@@ -65,7 +65,7 @@ Havdar is tall, imposing, and rugged, shaped by the relentless sun and winds of 
 %%SECRET[v2:2efb0c3bf03d749a162348cb77bc9589]%%
 
 %%^Metadata:names:v1%%
-- {name: Havdar, language: unknown, pronunciation: "hav-DAAR", notes: "Proposed from his Dunmari cultural context and the Hindi/Persian analogue in [[Languages]], favoring a Persian-style reading: short first a, long final a, v, a tapped r, and final prominence. The name's language, exact vowels, and stress are not explicitly recorded.", status: proposed}
+- {name: Havdar, language: Dunmari, pronunciation: "hav-DAAR", notes: "Proposed from his Dunmari cultural context and the Hindi/Persian analogue in [[Languages]], favoring a Persian-style reading: short first a, long final a, v, a tapped r, and final prominence. The name's language, exact vowels, and stress are not explicitly recorded.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

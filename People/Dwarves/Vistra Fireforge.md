@@ -51,7 +51,7 @@ Fairly old, late middle aged, maybe around 200. Born in the unsettled time after
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Vistra Fireforge", language: "unknown", pronunciation: "VIHS-trah FY-er-forj", notes: "Proposed using the Dwarvish analogue in Languages and the attested Vistra naming form in Dwarves; short i, sounded v and str, full final a, and tentative initial stress, with an ordinary English reading of Fireforge. The complete name language is not expressly attested.", status: "proposed"}
+- {name: "Vistra Fireforge", language: "Dwarvish", pronunciation: "VIHS-trah FY-er-forj", notes: "Proposed using the Dwarvish analogue in Languages and the attested Vistra naming form in Dwarves; short i, sounded v and str, full final a, and tentative initial stress, with an ordinary English reading of Fireforge. The complete name language is not expressly attested.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

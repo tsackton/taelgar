@@ -27,7 +27,7 @@ leader of the centaurs, older, wise, sage-like, speaks slowly and cryptically, c
 %%
 
 %%^Metadata:names:v1%%
-- {name: Herasto, language: unknown, pronunciation: "heh-RAHS-toh", notes: "Proposal informed by the provisional classical Greek element in centaur naming in [[Languages]]: retain h, use eh/ah/oh vowels and clear st; middle-syllable stress is tentative, not an adopted in-world rule.", status: proposed}
+- {name: Herasto, language: Centaur, pronunciation: "heh-RAHS-toh", notes: "Proposal informed by the provisional classical Greek element in centaur naming in [[Languages]]: retain h, use eh/ah/oh vowels and clear st; middle-syllable stress is tentative, not an adopted in-world rule.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

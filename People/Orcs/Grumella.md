@@ -38,7 +38,7 @@ Was a significant orc leader, amassing a much larger than is typical orc horde.
 %%
 
 %%^Metadata:names:v1%%
-- {name: Grumella the Vengeful, language: unknown, pronunciation: "groo-mel-LAH thuh VENJ-fuhl", status: proposed, notes: "Contextual proposal using the Turkic analogue for Orcish in [[Languages]]; the epithet is read in ordinary English. The name's source language and an accepted pronunciation are not recorded."}
+- {name: Grumella the Vengeful, language: Orcish, pronunciation: "groo-mel-LAH thuh VENJ-fuhl", status: proposed, notes: "Contextual proposal using the Turkic analogue for Orcish in [[Languages]]; the epithet is read in ordinary English. The name's source language and an accepted pronunciation are not recorded."}
 %%^End%%
 
 %%^povNotes:v1%%

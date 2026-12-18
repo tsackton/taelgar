@@ -29,7 +29,7 @@ He was also very close to his great-grandmother, [[Sokara]], a legendary tattoo 
 When she passed on, Trok was despondent, quit fighting, and turned to gatza. Moving away from home, he befriended [[Ryu]], a local human hunter, who helped him find better sources of gatza closer to the sea. For a time he lived alone on the beach, addicted to gatza, trying to reach [[Sokara]], his health wasting away. Gradually he developed relationships with some of the humans of the town, partially emerged from his haze, and came to serve a role as a sea watcher, using his extraordinary powers to make rescues, salvage wrecks, and defend the harbor.
 
 %%^Metadata:names:v1%%
-- {name: Trok, language: unknown, pronunciation: TROHK, notes: "Proposed using the Lizardling analogue in [[Languages]] as a cultural guide: one syllable, a pure o vowel, lightly tapped r, and hard t and k. Neither the name's language nor its pronunciation is explicitly recorded.", status: proposed}
+- {name: Trok, language: Lizardling, pronunciation: TROHK, notes: "Proposed using the Lizardling analogue in [[Languages]] as a cultural guide: one syllable, a pure o vowel, lightly tapped r, and hard t and k. Neither the name's language nor its pronunciation is explicitly recorded.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -48,7 +48,7 @@ heading: false
 %%SECRET[v2:35f6a8ac46d40b8f5f2bc91bee1dcce2]%%
 
 %%^Metadata:names:v1%%
-- {name: Darba, language: unknown, pronunciation: DAR-bah, notes: "Cautious two-syllable spelling-based proposal: d and r as written, with ah vowels and first-syllable stress; the name's source language and an accepted pronunciation are not established in the reviewed sources.", status: proposed}
+- {name: Darba, language: Dunmari, pronunciation: DAR-bah, notes: "Cautious two-syllable spelling-based proposal: d and r as written, with ah vowels and first-syllable stress; the name's source language and an accepted pronunciation are not established in the reviewed sources.", status: proposed}
 %%^End%%
 
 %%^Metadata:map:v2%%

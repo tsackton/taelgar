@@ -23,7 +23,7 @@ POV: 1720s
 The stablemaster of Essford Manor.
 
 %%^Metadata:names:v1%%
-- {name: "Genevote", language: "unknown", pronunciation: "zhuh-nuh-VOT", notes: "Proposed from the French possibility in the Isinguese guidance in [[Languages]], relevant to the recorded Isinguer ancestry: g before e becomes zh, unstressed e is reduced, final e is silent, and t remains audible. A Spanish-influenced reading would differ, including a guttural initial g and pronounced final e; ancestry alone does not settle the name’s language.", status: "proposed"}
+- {name: "Genevote", language: "Isinguese", pronunciation: "zhuh-nuh-VOT", notes: "Proposed from the French possibility in the Isinguese guidance in [[Languages]], relevant to the recorded Isinguer ancestry: g before e becomes zh, unstressed e is reduced, final e is silent, and t remains audible. A Spanish-influenced reading would differ, including a guttural initial g and pronounced final e; ancestry alone does not settle the name’s language.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

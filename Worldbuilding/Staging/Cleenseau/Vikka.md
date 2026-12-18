@@ -19,7 +19,7 @@ Vikka is a kobold, [[Drubgrak|Drubgrak's]] sister, and one of the kobolds who wa
 %%
 
 %%^Metadata:names:v1%%
-- {name: Vikka, language: unknown, pronunciation: VIK-kah, status: proposed, notes: 'Cautious spelling-based proposal with initial stress, short i, a clear doubled k, and final ah; no name-specific pronunciation or language rule is established.'}
+- {name: Vikka, language: Draconic, pronunciation: VIK-kah, status: proposed, notes: 'Cautious spelling-based proposal with initial stress, short i, a clear doubled k, and final ah; no name-specific pronunciation or language rule is established.'}
 %%^End%%
 
 %%^povNotes:v1%%

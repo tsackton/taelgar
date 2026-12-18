@@ -26,7 +26,7 @@ Standard cartographic name in Chardon is the Sukal Plains. In Dunmar would often
 
 %%^Metadata:names:v1%%
 - {name: Sukal Plains, role: primary, language: Dunmari, pronunciation: su-KAHL, notes: The authored naming comment identifies this as the standard cartographic name in Chardon., status: documented}
-- {name: "Sukalan", role: "local", language: "unknown", pronunciation: "su-KAHL-uhn", meaning: "Sukal Lands or Sukal Country", notes: "The authored naming comment describes this form as Dunmari usage and gives the translations, but it has not been adopted into visible prose. The proposal retains the accepted su-KAHL component in [[Sukal]] and treats the final an as an unstressed uhn, preferring a Hindi-like schwa under the Dunmari Hindi-or-other-Indo-Iranian guidance in [[Languages]]. A more open Persian-like ahn is possible; exact vowel quality and the language of this name remain unestablished.", status: "proposed"}
+- {name: "Sukalan", role: "local", language: "Dunmari", pronunciation: "su-KAHL-uhn", meaning: "Sukal Lands or Sukal Country", notes: "The authored naming comment describes this form as Dunmari usage and gives the translations, but it has not been adopted into visible prose. The proposal retains the accepted su-KAHL component in [[Sukal]] and treats the final an as an unstressed uhn, preferring a Hindi-like schwa under the Dunmari Hindi-or-other-Indo-Iranian guidance in [[Languages]]. A more open Persian-like ahn is possible; exact vowel quality and the language of this name remain unestablished.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

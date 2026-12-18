@@ -27,8 +27,8 @@ POV: modern
 Also known as Mezzar. A green dragon who made his lair in the Elderwood, and traveled widely in the guise of an elf, using the name Mezzar and poisoning the minds of the Deno'qai of the Elderwood.
 
 %%^Metadata:names:v1%%
-- {name: Grimbaskal, role: primary, language: unknown, pronunciation: GRIM-bass-kahl, status: proposed, notes: "Cautious spelling-based proposal: hard g, short i as in grim, short a as in bass (the fish), final ah vowel, and first-syllable stress. No name-specific pronunciation or source language is established."}
-- {name: Mezzar, role: alias, language: unknown, pronunciation: MEZ-ar, status: proposed, notes: "The article identifies this as his assumed elven identity. Cautious spelling-based proposal: short e, voiced z for zz, ar as in far, and first-syllable stress; the disguise does not establish the name's language."}
+- {name: Grimbaskal, role: primary, language: Draconic, pronunciation: GRIM-bass-kahl, status: proposed, notes: "Cautious spelling-based proposal: hard g, short i as in grim, short a as in bass (the fish), final ah vowel, and first-syllable stress. No name-specific pronunciation or source language is established."}
+- {name: Mezzar, role: alias, language: Elvish, pronunciation: MEZ-ar, status: proposed, notes: "The article identifies this as his assumed elven identity. Cautious spelling-based proposal: short e, voiced z for zz, ar as in far, and first-syllable stress; the disguise does not establish the name's language."}
 %%^End%%
 
 %%^povNotes:v1%%

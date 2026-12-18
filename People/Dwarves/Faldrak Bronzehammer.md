@@ -44,7 +44,7 @@ Despite his aging exterior and graying, rune-braided beard, Faldrak's eyes spark
 %%SECRET[v2:1da9cd38631c8b787cdfe27567301be9]%%
 
 %%^Metadata:names:v1%%
-- {name: Faldrak Bronzehammer, language: unknown, pronunciation: "FAHL-drahk BRONZ-ham-er", status: proposed, notes: "Faldrak follows the Dwarvish cultural context and the analogue in [[Languages]]: distinct consonants, both a vowels as ah, and provisional initial stress. Bronzehammer is read as the transparent English compound. The full name's source language and exact pronunciation are not established."}
+- {name: Faldrak Bronzehammer, language: Dwarvish, pronunciation: "FAHL-drahk BRONZ-ham-er", status: proposed, notes: "Faldrak follows the Dwarvish cultural context and the analogue in [[Languages]]: distinct consonants, both a vowels as ah, and provisional initial stress. Bronzehammer is read as the transparent English compound. The full name's source language and exact pronunciation are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

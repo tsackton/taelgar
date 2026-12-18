@@ -25,7 +25,7 @@ A major river in [[Ardlas]] and western [[Sembara]] that joins the [[Wistel]] ne
 * The [[Wethlin]], which flows south near the headwaters of the Bollin
 
 %%^Metadata:names:v1%%
-- {name: "Bollin", language: "unknown", pronunciation: "BOLL-in", status: "proposed", notes: "Regional northern Sembaran English analogue: initial stress, short o, doubled l as a single consonant, and a reduced second syllable; exact name language and pronunciation are unrecorded."}
+- {name: "Bollin", language: "Sembaran", pronunciation: "BOLL-in", status: "proposed", notes: "Regional northern Sembaran English analogue: initial stress, short o, doubled l as a single consonant, and a reduced second syllable; exact name language and pronunciation are unrecorded."}
 %%^End%%
 
 %%^Metadata:map:v2%%

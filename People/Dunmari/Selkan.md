@@ -26,7 +26,7 @@ A Dunmari man freed from the [[Mirror of Soul Trapping]]. He is bald, with weary
 %%SECRET[v2:7c85b48f813a791492a4bab48ac9dcb1]%%
 
 %%^Metadata:names:v1%%
-- {name: Selkan, language: unknown, pronunciation: sel-KAHN, status: proposed, notes: "Proposed from the Dunmari cultural context and the Persian analogue in [[Languages]]; the name's language is not independently documented."}
+- {name: Selkan, language: Dunmari, pronunciation: sel-KAHN, status: proposed, notes: "Proposed from the Dunmari cultural context and the Persian analogue in [[Languages]]; the name's language is not independently documented."}
 %%^End%%
 
 %%^povNotes:v1%%

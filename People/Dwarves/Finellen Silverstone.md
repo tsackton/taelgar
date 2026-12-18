@@ -22,7 +22,7 @@ POV: 1748
 A dwarven antiquities dealer in [[Darba]].
 
 %%^Metadata:names:v1%%
-- {name: Finellen Silverstone, language: unknown, pronunciation: fin-ELL-en SIL-ver-stohn, notes: 'Proposed from the Finellen naming example in [[Playing a Dwarf]] and the Tolkien Dwarvish analogue in [[Languages]]; short i, clear e vowels, sounded l and n, and a practical middle-syllable stress, with the ordinary English surname.', status: proposed}
+- {name: Finellen Silverstone, language: Dwarvish, pronunciation: fin-ELL-en SIL-ver-stohn, notes: 'Proposed from the Finellen naming example in [[Playing a Dwarf]] and the Tolkien Dwarvish analogue in [[Languages]]; short i, clear e vowels, sounded l and n, and a practical middle-syllable stress, with the ordinary English surname.', status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

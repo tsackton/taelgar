@@ -32,7 +32,7 @@ After coming of age, Loria traveled east through [[Tyrwingha]] and the lizardfol
 After escaping the manor, Loria left the other prisoners on the mountain road and continued south toward Orenlas.
 
 %%^Metadata:names:v1%%
-- {name: "Loria Underbough", language: "unknown", pronunciation: "LOH-ree-ah UN-der-bow", notes: "Proposed mixed reading: Loria uses separate o, i, and a vowels consistent with the provisional Igbo-based, possibly diverse Halfling analogue in Languages; initial stress is uncertain. Underbough is read as the transparent English compound, with bough rhyming with cow. No established name language or accepted pronunciation is recorded.", status: "proposed"}
+- {name: "Loria Underbough", language: "Common", pronunciation: "LOH-ree-ah UN-der-bow", notes: "Proposed mixed reading: Loria uses separate o, i, and a vowels consistent with the provisional Igbo-based, possibly diverse Halfling analogue in Languages; initial stress is uncertain. Underbough is read as the transparent English compound, with bough rhyming with cow. No established name language or accepted pronunciation is recorded.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

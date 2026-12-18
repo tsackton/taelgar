@@ -30,7 +30,7 @@ Current whereabouts unknown, but was active in the Plaguelands after the Great W
 %%
 
 %%^Metadata:names:v1%%
-- {name: Rai, language: unknown, pronunciation: RYE, notes: "Proposed using the Tolkien-style Elvish analogue in Languages as a guide: one syllable, with ai like the vowel in aisle. The name's in-world language and accepted pronunciation are not established.", status: proposed}
+- {name: Rai, language: Elvish, pronunciation: RYE, notes: "Proposed using the Tolkien-style Elvish analogue in Languages as a guide: one syllable, with ai like the vowel in aisle. The name's in-world language and accepted pronunciation are not established.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

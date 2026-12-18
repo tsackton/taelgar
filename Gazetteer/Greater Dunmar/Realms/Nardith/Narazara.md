@@ -24,7 +24,7 @@ A small mountain village on the upper slopes of the [[Yuvanti Mountains]] that r
 %%
 
 %%^Metadata:names:v1%%
-- {name: Narazara, language: unknown, pronunciation: "NAH-rah-zah-rah", notes: "Cautious spelling-based proposal: four syllables, open ah vowels, voiced z, and initial stress. The village is dwarven, but no source explicitly identifies the language or pronunciation of this name, so the Dwarvish analogue alone does not establish a name-language assignment.", status: proposed}
+- {name: Narazara, language: Dwarvish, pronunciation: "NAH-rah-zah-rah", notes: "Cautious spelling-based proposal: four syllables, open ah vowels, voiced z, and initial stress. The village is dwarven, but no source explicitly identifies the language or pronunciation of this name, so the Dwarvish analogue alone does not establish a name-language assignment.", status: proposed}
 %%^End%%
 
 %%^Metadata:map:v2%%

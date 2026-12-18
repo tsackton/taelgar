@@ -27,7 +27,7 @@ POV: 1720
 In spring 1720, she and Brot moved their workshop to [[Asineau]] and became its workshop masters.
 
 %%^Metadata:names:v1%%
-- {name: Diesla Starsearcher, language: unknown, pronunciation: DEE-ehs-lah STAR-sur-cher, notes: "Proposed adaptation using the Tolkien Dwarvish analogue in [[Languages]]; separate ee/eh vowels in Diesla and a plain-English reading of Starsearcher. The name's in-world language and accepted pronunciation are unrecorded.", status: proposed}
+- {name: Diesla Starsearcher, language: Dwarvish, pronunciation: DEE-ehs-lah STAR-sur-cher, notes: "Proposed adaptation using the Tolkien Dwarvish analogue in [[Languages]]; separate ee/eh vowels in Diesla and a plain-English reading of Starsearcher. The name's in-world language and accepted pronunciation are unrecorded.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

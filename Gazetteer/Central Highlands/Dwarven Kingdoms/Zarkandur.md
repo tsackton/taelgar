@@ -65,7 +65,7 @@ The dominant vibe is of beauty and elegance, although how this plays out varies 
 Almost any artisan or crafter can be found here, including magic shops specializing in armor and weapons. Gemcutters, jewelers, and similar are notably common. Spellcasting services (cleric or paladin spells, level 2 or lower) are available from the Temple in Brightcave; spellcasting services (wizard spells level 2 or lower) are also available from the Academy of History in Crystalrun. 
 
 %%^Metadata:names:v1%%
-- {name: Zarkandur, language: unknown, pronunciation: zar-KAHN-door, status: proposed, notes: "Proposal informed by the Tolkien Dwarvish analogue in [[Languages]] for this dwarven setting: pronounce both r sounds, keep a open and u as oo, and sound every syllable. Middle stress is tentative; the name's language and exact in-world pronunciation are not documented."}
+- {name: Zarkandur, language: Dwarvish, pronunciation: zar-KAHN-door, status: proposed, notes: "Proposal informed by the Tolkien Dwarvish analogue in [[Languages]] for this dwarven setting: pronounce both r sounds, keep a open and u as oo, and sound every syllable. Middle stress is tentative; the name's language and exact in-world pronunciation are not documented."}
 - {name: City of Gems, role: epithet, language: Common, status: documented}
 %%^End%%
 

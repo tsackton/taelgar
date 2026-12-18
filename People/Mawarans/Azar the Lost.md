@@ -41,8 +41,8 @@ Fate in 1749 is undetermined.
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Azar, language: unknown, pronunciation: AH-zahr, status: proposed, notes: "Proposed from the Mawaran cultural context and the Arabic analogue in [[Languages]]; the name's language and original spelling are not independently documented."}
-- {name: Azar the Lost, role: alias, language: unknown, pronunciation: AH-zahr thuh LOST, status: proposed, notes: "The epithet is documented in this note; the proposed full pronunciation uses the primary-name proposal and the ordinary English reading of the epithet."}
+- {name: Azar, language: Mawaran, pronunciation: AH-zahr, status: proposed, notes: "Proposed from the Mawaran cultural context and the Arabic analogue in [[Languages]]; the name's language and original spelling are not independently documented."}
+- {name: Azar the Lost, role: alias, language: Mawaran, pronunciation: AH-zahr thuh LOST, status: proposed, notes: "The epithet is documented in this note; the proposed full pronunciation uses the primary-name proposal and the ordinary English reading of the epithet."}
 %%^End%%
 
 %%^povNotes:v1%%

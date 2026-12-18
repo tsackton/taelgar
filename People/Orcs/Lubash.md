@@ -47,7 +47,7 @@ Lubash has a pale green complexion and is bald. His features are striking, chara
 %%SECRET[v2:9941da82556eb5be71d78ea4e8875676]%%
 
 %%^Metadata:names:v1%%
-- {name: "Lubash", language: "unknown", pronunciation: "loo-BAHSH", notes: "Proposal using the Turkic analogue for Orcish in [[Languages]]: u is oo, a is ah, sh represents sh, and final-syllable stress is a cautious choice; the broad analogue does not establish exact in-world phonology or the source language of this name.", status: "proposed"}
+- {name: "Lubash", language: "Free Orcish", pronunciation: "loo-BAHSH", notes: "Proposal using the Turkic analogue for Orcish in [[Languages]]: u is oo, a is ah, sh represents sh, and final-syllable stress is a cautious choice; the broad analogue does not establish exact in-world phonology or the source language of this name.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ POV: 1740s
 Mica Honeypot is a halfling trader, and the husband and traveling companion of [[Jenny Honeypot]].
 
 %%^Metadata:names:v1%%
-- {name: Mica Honeypot, language: unknown, pronunciation: "MEE-kah HUN-ee-pot", notes: "Tentative adaptation of Mica using the provisional Halfling analogue in [[Languages]], with an ordinary English reading of the transparent surname; the complete name's language and exact pronunciation are not attested.", status: proposed}
+- {name: Mica Honeypot, language: Common, pronunciation: "MEE-kah HUN-ee-pot", notes: "Tentative adaptation of Mica using the provisional Halfling analogue in [[Languages]], with an ordinary English reading of the transparent surname; the complete name's language and exact pronunciation are not attested.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

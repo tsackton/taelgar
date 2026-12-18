@@ -31,7 +31,7 @@ Nika Hyne is a sly young woman in her early twenties known to frequent [[The Win
 %%SECRET[v2:3f001fb5c152b8dedff766a722fbcec8]%%
 
 %%^Metadata:names:v1%%
-- {name: "Nika Hyne", language: "unknown", pronunciation: "NEE-kah HINE", notes: "Proposed using the Tollish English analogue with possible Germanic or Slavic loans in Languages: Nika has hard k, first-syllable stress and a long ee vowel as a possible loan-name reading; Hyne follows English long i and silent final e. NYE-kah remains possible; neither reading is established in-world.", status: "proposed"}
+- {name: "Nika Hyne", language: "Tollish", pronunciation: "NEE-kah HINE", notes: "Proposed using the Tollish English analogue with possible Germanic or Slavic loans in Languages: Nika has hard k, first-syllable stress and a long ee vowel as a possible loan-name reading; Hyne follows English long i and silent final e. NYE-kah remains possible; neither reading is established in-world.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%
