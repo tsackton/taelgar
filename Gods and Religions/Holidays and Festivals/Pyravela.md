@@ -33,7 +33,7 @@ The typical Pyravela celebration in [[Green Sea]] area is as follows:
 In [[Chardon]], state sponsored feasts and games dominate the celebration of Pyravela, and the first day especially has a very state-oriented feeling.
 
 %%^Metadata:names:v1%%
-- {name: Pyravela, language: unknown, pronunciation: PIE-ra-VEL-a, status: documented}
+- {name: Pyravela, language: Drankorian, pronunciation: PIE-ra-VEL-a, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

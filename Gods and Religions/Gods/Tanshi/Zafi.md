@@ -17,7 +17,7 @@ POV: modern
 The tanshi of fog, especially the morning fog that lingers in the sunlight.
 
 %%^Metadata:names:v1%%
-- {name: Zafi, language: unknown, pronunciation: ZAH-fee, status: documented}
+- {name: Zafi, language: Deno'qai, pronunciation: ZAH-fee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

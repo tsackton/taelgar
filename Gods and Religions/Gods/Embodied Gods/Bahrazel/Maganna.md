@@ -24,7 +24,7 @@ The patron of those who wander, whether seeking new tunnels and ore deep undergr
 
 %%^Metadata:names:v1%%
 - {name: Maganna, language: Dwarvish, pronunciation: MAH-gahn-nah, status: documented}
-- {name: The Traveler, role: epithet, language: Dwarvish}
+- {name: The Traveler, role: translated epithet, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

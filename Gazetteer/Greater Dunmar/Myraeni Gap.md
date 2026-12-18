@@ -5,14 +5,14 @@ tags: [place]
 typeOf: topographical feature
 typeOfAlias: line of hills
 name: Myraeni Gap
-pronunciation: my-RAY-nee GAP
+pronunciation: my-RAY-nee
 whereabouts: Greater Dunmar
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # The Myraeni Gap
-*(my-RAY-nee GAP)*
+*(my-RAY-nee)*
 > [!taelgar-header]
 > (line of hills, in Greater Dunmar)
 
@@ -39,7 +39,7 @@ An area of scrubby hills and rough terrain on the border of [[Dunmar]] and the [
 %%
 
 %%^Metadata:names:v1%%
-- {name: Myraeni Gap, language: unknown, pronunciation: my-RAY-nee GAP, status: documented, notes: "Cautious spelling-based proposal: my as in English my, ae as ay, final ni as nee, with stress on the middle syllable. No accepted pronunciation or source language is established by the reviewed sources; regional Dunmari naming guidance alone does not establish this name's language."}
+- {name: Myraeni Gap, language: unknown, pronunciation: my-RAY-nee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

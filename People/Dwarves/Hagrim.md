@@ -43,7 +43,7 @@ During the ensuing battle, [[Hagrim]] broke and turned on [[Nora Silverspark]], 
 
 %%^Metadata:names:v1%%
 - {name: Hagrim of Morkalan, language: Dwarvish, pronunciation: HAH-grim ov mor-KAH-lahn, status: documented}
-- {name: Hagrim Firebrand, role: historical, language: Dwarvish, status: documented}
+- {name: Hagrim Firebrand, role: historical, language: Dwarvish, pronunciation: HAH-grim, notes: Hagrim of Morkalan, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

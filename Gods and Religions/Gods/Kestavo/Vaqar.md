@@ -27,7 +27,7 @@ and more likely, this is the same as the Zeyfa. just mistaken belief with no met
 %%
 
 %%^Metadata:names:v1%%
-- {name: Vaqar, language: unknown, pronunciation: VAH-kar, status: documented}
+- {name: Vaqar, language: Old Zimkovan, pronunciation: VAH-kar, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -9,6 +9,7 @@ born: 1737
 campaignInfo:
   - {campaign: grli, type: met, date: 1748-09-18}
 name: Arturo
+pronunciation: ar-TOO-roh
 whereabouts:
   - {type: home, start: 1748-09-18, location: Castrella}
 knownTo: [grli]
@@ -17,6 +18,7 @@ dm_notes: none
 POV: 1748
 ---
 # Arturo
+*(ar-TOO-roh)*
 > [!taelgar-header]
 > (human, Chardonian, he/him, b. 1737)
 
@@ -27,7 +29,7 @@ After [[Great Library Session Notes - Arc 5|GL Session 63]], it is likely that h
 %%
 
 %%^Metadata:names:v1%%
-- {name: Arturo, language: Chardonian, status: inferred}
+- {name: Arturo, language: Chardonian, pronunciation: ar-TOO-roh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

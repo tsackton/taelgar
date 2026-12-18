@@ -28,7 +28,7 @@ The marid vibe has also tended a little more haughty/arrogant/domineering but wh
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Marid, language: unknown, pronunciation: MAH-rid, status: documented}
+- {name: Marid, language: Aquan, pronunciation: MAH-rid, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

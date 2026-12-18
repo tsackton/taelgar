@@ -53,5 +53,5 @@ Temporal coverage: a 1740s public portrait of Fausto with selected early-life ba
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Fausto, role: primary, language: Chardonian, pronunciation: FOW-stoh, status: inferred, notes: Chardonian is inferred from his ancestry and life in Chardon}
+- {name: Fausto, role: primary, language: Chardonian, pronunciation: FOW-stoh, status: documented}
 %%^End%%

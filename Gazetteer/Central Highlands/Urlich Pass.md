@@ -6,14 +6,14 @@ tags: [place]
 typeOf: topographical feature
 typeOfAlias: pass
 name: Urlich Pass
-pronunciation: UR-likh pass
+pronunciation: UR-likh
 whereabouts: Sentinel Range
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Urlich Pass
-*(UR-likh pass)*
+*(UR-likh)*
 > [!taelgar-header]
 > (pass, in Sentinel Range)
 
@@ -38,7 +38,7 @@ See also:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Urlich Pass, language: unknown, pronunciation: UR-likh pass, status: documented}
+- {name: Urlich Pass, language: unknown, pronunciation: UR-likh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

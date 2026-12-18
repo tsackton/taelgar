@@ -32,7 +32,7 @@ Her feast day is the [[Feast of Bhishma]].
 %% needs some thought on a holy symbol and some images %%
 
 %%^Metadata:names:v1%%
-- {name: Bhishma, language: unknown, pronunciation: BHEESH-ma, status: documented}
+- {name: Bhishma, language: Dunmari, pronunciation: BHEESH-ma, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

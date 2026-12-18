@@ -16,5 +16,5 @@ Pipri is a cloud fox who speaks much like a small child. He knows [[Nazeleen]] a
 %% [[P02 - The Outer Galleries]] gives the pronunciation and describes Pipri as a white fox with six legs, enormous ears and a tail like a thunderhead. %%
 
 %%^Metadata:names:v1%%
-- {name: Pipri, language: unknown, pronunciation: PIP-ree, status: documented}
+- {name: Pipri, language: Auran, pronunciation: PIP-ree, status: documented}
 %%^End%%

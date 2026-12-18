@@ -16,7 +16,7 @@ POV: modern
 Melua is an ancient kestavo associated with a waterfall on the [[Teft]], and possibly connected to the lost village of [[Melusa]].
 
 %%^Metadata:names:v1%%
-- {name: Melua, language: unknown, pronunciation: meh-LOO-ah, status: documented}
+- {name: Melua, language: Old Zimkovan, pronunciation: meh-LOO-ah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

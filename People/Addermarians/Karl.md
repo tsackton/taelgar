@@ -27,7 +27,7 @@ A soot‑stained charcoal burner of [[Haldrenn]]; father of [[Bran]] and husband
 %%
 
 %%^Metadata:names:v1%%
-- {name: Karl, language: Addermarian, status: inferred}
+- {name: Karl, language: Addermarian, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

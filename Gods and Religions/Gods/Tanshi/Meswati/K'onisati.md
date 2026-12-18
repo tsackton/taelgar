@@ -21,7 +21,7 @@ The tanshi of butterflies and other colorful insects. Loves the birth of new be
 One of the [[Meswati]], the lost tanshi, trapped during the [[Great War]] and silent since.
 
 %%^Metadata:names:v1%%
-- {name: K'onisati, language: unknown, pronunciation: koh-nee-SAH-tee, status: documented}
+- {name: K'onisati, language: Deno'qai, pronunciation: koh-nee-SAH-tee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

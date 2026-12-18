@@ -29,7 +29,7 @@ A sailor, pirate, and storm sorcerer, Thror felt remorse and prayed to the [[Bah
 
 %%^Metadata:names:v1%%
 - {name: Thror, role: primary, language: Dwarvish, pronunciation: THROHR, status: documented}
-- {name: Thror Redpeak, role: full name, language: Dwarvish, status: documented}
+- {name: Thror Redpeak, role: full name, language: Dwarvish, pronunciation: THROHR, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

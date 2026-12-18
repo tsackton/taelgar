@@ -27,7 +27,7 @@ A burly villager of [[Haldrenn]], father to [[Rowena]] and one of the hamlet’s
 %%
 
 %%^Metadata:names:v1%%
-- {name: Manfred, language: Addermarian, status: inferred}
+- {name: Manfred, language: Addermarian, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

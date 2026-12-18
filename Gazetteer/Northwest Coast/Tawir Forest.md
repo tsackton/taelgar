@@ -25,7 +25,7 @@ real world analogs might be something like forests of Brittany or the Black Fore
 %%
 
 %%^Metadata:names:v1%%
-- {name: Tawir Forest, language: unknown, pronunciation: tah-WEER, status: documented}
+- {name: Tawir Forest, language: Mawaran, pronunciation: tah-WEER, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

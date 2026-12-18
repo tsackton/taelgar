@@ -31,7 +31,7 @@ also might be called Maerwyn Ridge in some contexts
 
 %%^Metadata:names:v1%%
 - {name: Maerwyn Mountains, language: Tyrwinghan, pronunciation: MAIR-win, status: documented, notes: "[[Maerwyn Garrison]] records MAIR-win. The naming comment gives the full form via Sembaran."}
-- {name: Maerwyn, role: source form, language: Tyrwinghan, meaning: White Mountains, status: inferred, notes: "The local name-origin comment records this language and meaning; the provisional naming discussion in [[2026-07-30 - Mountain Names and Geographic Boundaries]] also associates the Maerwyns with the White Mountains. This records naming context rather than independent confirmation of an etymology."}
+- {name: Maerwyn, role: source form, language: Tyrwinghan, meaning: White Mountains, pronunciation: MAIR-win, notes: "The local name-origin comment records this language and meaning; the provisional naming discussion in [[2026-07-30 - Mountain Names and Geographic Boundaries]] also associates the Maerwyns with the White Mountains. This records naming context rather than independent confirmation of an etymology.", status: documented}
 - {name: White Mountains, role: translated, language: Common, derivedFrom: Maerwyn, notes: "Common rendering recorded in the local name-origin comment. That comment also mentions Maerwyn Ridge as a possible contextual form, without settling it.", status: documented}
 %%^End%%
 

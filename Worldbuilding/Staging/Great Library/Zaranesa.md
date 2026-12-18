@@ -19,6 +19,6 @@ His daughter [[Nazeleen]] is betrothed to [[Shourana]], the deposed Duke of the 
 %% [[S01 - The Conclave]] gives Zaranesa's name and pronunciation. The prepared departure has Orumei provide the carriage. The account above follows Session 69, which credits the Duke of the Singing Wind. %%
 
 %%^Metadata:names:v1%%
-- {name: Zaranesa, language: unknown, pronunciation: zah-rah-NEH-sah, status: documented}
+- {name: Zaranesa, language: Auran, pronunciation: zah-rah-NEH-sah, status: documented}
 - {name: Duke of the Singing Wind, language: unknown, role: alias}
 %%^End%%

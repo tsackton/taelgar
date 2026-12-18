@@ -24,7 +24,7 @@ The patron of those who lead, whether armies or kingdoms, and worshipped as the 
 
 %%^Metadata:names:v1%%
 - {name: "Uzdan", language: "Dwarvish", pronunciation: "UZ-dahn", status: "documented"}
-- {name: "The Ruler", role: "epithet", language: "Dwarvish", status: "documented"}
+- {name: The Ruler, role: translated epithet, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

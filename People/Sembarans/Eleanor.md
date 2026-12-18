@@ -26,7 +26,7 @@ A temple administrator of the Wyrdling, and well-known in the region. Has been m
 %% mother originally from [[Barony of Vaubonne]] %%
 
 %%^Metadata:names:v1%%
-- {name: Eleanor, role: primary, language: Sembaran, status: documented, notes: language inferred from the subject's Sembaran context}
+- {name: Eleanor, role: primary, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ POV: modern
 A collection of notes gathered by the ancient Drankorian society the [[Concordia Pyrae]], concerning the history of the [[Circular Island]] and the society. 
 
 %%^Metadata:names:v1%%
-- {name: Records of the Concordia Pyrae, language: unknown, pronunciation: kon-KOR-dee-ah PIE-ray, status: documented}
+- {name: Records of the Concordia Pyrae, language: Drankorian, pronunciation: kon-KOR-dee-ah PIE-ray, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

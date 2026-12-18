@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:02:51-04:00"
 lintVersion: "3.5"
-tags: [person]
+tags: [person, status/check/mike]
 species: human
 name: Alban of Ashcombe
 knownTo: [clee]
@@ -15,10 +15,12 @@ POV: 1720
 > [!taelgar-header]
 > (human, he/him, lives in Ashcombe)
 
+%% @Mike confirm pronunciation %%
+
 Alban is the current administrator of [[Ashcombe]]'s temple to [[The Wildling]], and [[Rufus of Ashcombe|Rufus]], his adopted son, serves as his apprentice. Alban lost a leg in an accident several years ago. He remains a repository of village wisdom, though he tends toward bitterness about his injury.
 
 %%^Metadata:names:v1%%
-- {name: Alban of Ashcombe, role: primary, language: Sembaran, status: documented, notes: Plain familiar given name plus place byname.}
+- {name: Alban of Ashcombe, role: primary, language: Sembaran, pronunciation: ASH-kuhm, status: proposed, notes: "Proposed in [[Ashcombe]]."}
 %%^End%%
 
 %%^povNotes:v1%%

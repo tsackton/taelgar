@@ -35,7 +35,7 @@ whether he actually died during the Sembaran War is left unresolved. Perhaps he 
 %%
 
 %%^Metadata:names:v1%%
-- {name: Avatus, language: unknown, pronunciation: AH-VAH-tus, status: documented}
+- {name: Avatus, language: Drankorian, pronunciation: AH-VAH-tus, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

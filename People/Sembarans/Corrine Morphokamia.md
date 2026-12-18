@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T09:37:56-04:00"
 lintVersion: "3.5"
-tags: [person]
+tags: [person, status/check/mike]
 species: human
 gender: female
 name: Corrine Morphokamia
@@ -16,6 +16,8 @@ POV: 1720
 *(kor-REE-neh mor-foh-KAH-mee-ah)*
 > [!taelgar-header]
 > (human, she/her, lives in Enclaut)
+
+%% @MIke - check name block below %%
 
 > [!image|right standard]
 > ![[corrine-healthy.webp]]
@@ -32,9 +34,7 @@ In January 1720, Corrine survived a failed expedition against the undead eel in 
 > *Corrine Morphokamia*
 
 %%^Metadata:names:v1%%
-- {language: "Drankorian", name: "Corrine Morphokamia", notes: "The played conversation identifies the name as Drankorian. Corrine has used her first name for as long as she can remember; Morphokamia sounds like a chosen name, but this is not confirmed.", pronunciation: "kor-REE-neh mor-foh-KAH-mee-ah", status: "documented"}
-- {language: "Drankorian", meaning: "maiden or girl", name: "Corrine", notes: "Meaning explicitly supplied by the GM in [[An Evening in Corrine's House - Authored Turns]].", role: "name component", status: "documented"}
-- {derivedFrom: "morph (transformation) + kamia (work or toil)", language: "Drankorian", name: "Morphokamia", notes: "[[An Evening in Corrine's House - Authored Turns]] says this sounds derived from those words, approximately Shape Toiler or Transformation Worker; the derivation and chosen-name interpretation remain qualified.", role: "name component", status: "inferred"}
+- {name: Corrine Morphokamia, language: Drankorian, pronunciation: kor-REE-neh mor-foh-KAH-mee-ah, status: documented, notes: "Corrine means maiden or girl. Morphokamia likely derives from morph (transformation) and kamia (work or toil), roughly Transformation Worker. Possibly a chosen name. See [[An Evening in Corrine's House - Authored Turns]]."}
 %%^End%%
 
 %%^povNotes:v1%%

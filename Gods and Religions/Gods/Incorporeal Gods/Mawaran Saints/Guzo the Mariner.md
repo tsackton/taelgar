@@ -32,8 +32,8 @@ Left unclear is exactly who Guzo was in the past, although the clear implication
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Guzo the Mariner", language: "unknown", pronunciation: "GOO-zoh", status: "documented"}
-- {name: "Guzo", role: "alias", language: "unknown", pronunciation: "GOO-zoh", status: "documented"}
+- {name: Guzo the Mariner, language: Mawaran, pronunciation: GOO-zoh, status: documented}
+- {name: Guzo, role: alias, language: Mawaran, pronunciation: GOO-zoh, status: documented}
 - {name: the ancestor of voyages and the western horizon, role: epithet, language: Common, status: documented}
 %%^End%%
 

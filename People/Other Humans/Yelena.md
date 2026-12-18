@@ -6,6 +6,7 @@ species: human
 ancestry: Urskan
 gender: female
 name: Yelena
+pronunciation: yeh-LEH-nah
 affiliations: [Rodnya Voknaz]
 whereabouts: Ursk
 knownTo: [dufr]
@@ -14,6 +15,7 @@ dm_notes: color
 POV: 1749
 ---
 # Yelena
+*(yeh-LEH-nah)*
 > [!taelgar-header]
 > (human, Urskan, she/her, lives in Ursk)
 
@@ -22,7 +24,7 @@ The sister of [[Radomir]].
 %%SECRET[v2:9d6e654a90f7801b39d540bd2a95acea]%%
 
 %%^Metadata:names:v1%%
-- {name: "Yelena", language: "Urskan", status: documented}
+- {name: Yelena, language: Urskan, pronunciation: yeh-LEH-nah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

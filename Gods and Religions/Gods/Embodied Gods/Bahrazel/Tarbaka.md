@@ -24,7 +24,7 @@ The patron of artisans and the forge, worshipped as the first crafter and smith 
 
 %%^Metadata:names:v1%%
 - {name: "Tarbaka", language: "Dwarvish", pronunciation: "tar-BAH-kah", status: "documented"}
-- {name: "Stoneworker", role: "alias", language: "Dwarvish", status: "documented", notes: "The epithet appears in the aliases and in [[Bahrazel]]; its original in-world language is not specified."}
+- {name: Stoneworker, role: translated alias, language: Common, notes: "The epithet appears in the aliases and in [[Bahrazel]].", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

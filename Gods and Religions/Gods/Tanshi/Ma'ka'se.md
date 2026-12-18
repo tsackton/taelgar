@@ -17,7 +17,7 @@ POV: modern
 The spirit of smoke, especially when used to preserve things. Likes bits of jerky or other smoked things as offerings.
 
 %%^Metadata:names:v1%%
-- {name: Ma'ka'se, language: unknown, pronunciation: mah-KAH-seh, status: documented}
+- {name: Ma'ka'se, language: Deno'qai, pronunciation: mah-KAH-seh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

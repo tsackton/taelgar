@@ -19,7 +19,7 @@ POV: 1720
 One of [[Marguerite Deschamps|Marguerite's]] senior assistant clerks. Since [[Marguerite Deschamps|Marguerite's]] death she has been serving as the chief clerk of the [[Barony of Aveil|barony]] although it is not clear if she will remain in this position. She is new to the post and easily flustered by unusual behavior, although she is also apologetic and conscientious.
 
 %%^Metadata:names:v1%%
-- {name: "Annette", language: "Sembaran"}
+- {name: Annette, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

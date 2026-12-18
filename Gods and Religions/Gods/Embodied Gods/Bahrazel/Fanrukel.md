@@ -24,7 +24,7 @@ The patron of storytellers and those who keep the histories of clans and kingdom
 
 %%^Metadata:names:v1%%
 - {name: Fanrukel, language: Dwarvish, pronunciation: FAN-roo-kel, status: documented}
-- {name: The Priest, role: alias, language: Dwarvish}
+- {name: The Priest, role: translated alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

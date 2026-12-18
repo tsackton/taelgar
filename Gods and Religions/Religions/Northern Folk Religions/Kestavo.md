@@ -12,6 +12,8 @@ POV: modern
 # Kestavo
 *(kes-TA-voh)*
 
+%% @Mike: Old Zimkovan or Zimkovan? %%
+
 %% tagging check/mike and status/gameupdate/chasm instead of errors, but feel free to add errors if needed: needs a pass to determine what is canon, what is brainstorming, what is obsolete %%
 
 %% notes - Romil and Besla are very ancient; Kamak is as well but needs a more arabic name  %%
@@ -177,7 +179,7 @@ Alternatively, with a bit of tweaking the wind and the earth could be Ahra and M
  %%
 
 %%^Metadata:names:v1%%
-- {name: Kestavo, language: unknown, pronunciation: kes-TA-voh, status: documented}
+- {name: Kestavo, language: Old Zimkovan, pronunciation: kes-TA-voh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

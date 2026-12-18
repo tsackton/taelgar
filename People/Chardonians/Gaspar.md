@@ -6,6 +6,7 @@ species: human
 ancestry: Chardonian
 gender: male
 name: Gaspar
+pronunciation: GAHS-par
 whereabouts: Nera Domains
 knownTo: [dufr]
 dm_owner: tim
@@ -13,13 +14,14 @@ dm_notes: important
 POV: 1749
 ---
 # Gaspar
+*(GAHS-par)*
 > [!taelgar-header]
 > (human, Chardonian, he/him, lives in Nera Domains)
 
 Gaspar is a prominent member of the [[Chamber of Stamps]], involved in the Chalyte Council. He is currently recovering, slowly, from many years living under [[Fausto]]'s control.
 
 %%^Metadata:names:v1%%
-- {name: Gaspar, role: primary, language: Chardonian, status: inferred, notes: Language inferred from Chardonian ancestry and context.}
+- {name: Gaspar, role: primary, language: Chardonian, pronunciation: GAHS-par, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

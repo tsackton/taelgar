@@ -27,7 +27,7 @@ Behind the assumption they are under the command of the Magistros in some fashio
 %%
 
 %%^Metadata:names:v1%%
-- {name: Praecanti Vigiles, language: unknown, pronunciation: pry-KAHN-tee VEE-gel-ays, status: documented}
+- {name: Praecanti Vigiles, language: Chardonian, pronunciation: pry-KAHN-tee VEE-gel-ays, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

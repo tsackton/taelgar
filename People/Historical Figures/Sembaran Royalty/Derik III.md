@@ -34,7 +34,7 @@ He had two sons ([[Reginald]] and [[Hugh of Wisenfold|Hugh]]) with his first wif
 Mostly due to the influence of his powerful second wife, [[Bertram I|Bertram]] succeeds him upon his death.
 
 %%^Metadata:names:v1%%
-- {name: Derik III, role: regnal, language: Sembaran, notes: "Sembaran regnal name; the ordinary reading of Derik and the regnal number does not require a separate pronunciation guide.", status: inferred}
+- {name: Derik III, role: regnal, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

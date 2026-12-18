@@ -24,7 +24,7 @@ POV: 1720
 [[Lionel Mortagne|Lionel's]] right hand, and the magistrate of [[Beury]].
 
 %%^Metadata:names:v1%%
-- {name: "Blanche", language: "Sembaran", status: "inferred", notes: "Language inferred from the subject’s established cultural and local naming context; this ordinary personal name needs no pronunciation guide."}
+- {name: Blanche, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

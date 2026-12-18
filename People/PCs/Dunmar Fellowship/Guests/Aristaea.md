@@ -28,7 +28,7 @@ A stoneborn paladin, a frequent wanderer in the [[Forest of Nightmares]], who jo
 
 %%^Metadata:names:v1%%
 - {name: "Aristaea", language: "Stoneborn", pronunciation: "ah-res-TEA-ah", status: "documented"}
-- {name: "Aristaea Mountainhands", role: "full name", language: "Stoneborn", status: "documented"}
+- {name: Aristaea Mountainhands, role: full name, language: Stoneborn, pronunciation: ah-res-TEA-ah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

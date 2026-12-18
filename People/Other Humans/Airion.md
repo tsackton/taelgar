@@ -59,7 +59,7 @@ Older source caveat: Great Library DM notes sometimes use variant spellings for 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Airion the Mistspeaker, language: unknown, pronunciation: AIR-ee-on, status: documented}
+- {name: Airion the Mistspeaker, language: Amani, pronunciation: AIR-ee-on, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

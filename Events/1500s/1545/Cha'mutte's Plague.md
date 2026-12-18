@@ -45,7 +45,7 @@ The extent of plague damage should be fairly contained, though, largely to the r
 
 %%^Metadata:names:v1%%
 - {name: Cha'mutte's Plague, role: primary, language: Common, status: documented, notes: Descriptive event title.}
-- {name: Cha'mutte, role: component, language: unknown, pronunciation: shah-MUTT, status: documented}
+- {name: Cha'mutte, role: component, language: Draconic, pronunciation: shah-MUTT, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

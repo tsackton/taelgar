@@ -28,7 +28,7 @@ Although he mostly sells charcoal legally to the [[Essfords]], he runs a small b
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Hugh Darrow", language: "Sembaran", status: "inferred", notes: "Language inferred from the subject’s established cultural and local naming context; this ordinary personal name needs no pronunciation guide."}
+- {name: Hugh Darrow, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-28T16:53:46-04:00"
 lintVersion: "3.5"
-tags: [person]
+tags: [person, status/check/mike]
 species: human
 ancestry: Sembaran
 born: 1482
@@ -19,6 +19,8 @@ POV: modern
 > [!taelgar-header]
 > (human, Sembaran, he/him, b. 1482, d. 1518)
 
+%% @Mike confirm pronunciation %%
+
 Hugh was the eldest son of [[Charlotte I]]. 
 
 %% 
@@ -26,7 +28,7 @@ No canonical details, exists only as a name. He predeceased his mother and exist
 %%
 
 %%^Metadata:names:v1%%
-- {name: Hugh of Sewick, language: Sembaran}
+- {name: Hugh of Sewick, language: Sembaran, pronunciation: SEH-wik, status: proposed, notes: "Proposed in [[House of Sewick]]."}
 %%^End%%
 
 %%^povNotes:v1%%

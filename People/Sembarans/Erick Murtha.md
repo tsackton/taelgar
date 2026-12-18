@@ -8,6 +8,7 @@ born: 1671
 gender: male
 title: Lord
 name: Erick Murtha
+pronunciation: MUR-thuh
 affiliations:
   - {place: Manor of Beury}
 whereabouts: Beury
@@ -17,6 +18,7 @@ dm_notes: color
 POV: 1720s
 ---
 # Lord Erick Murtha
+*(MUR-thuh)*
 > [!taelgar-header]
 > (human, Sembaran, he/him, b. 1671, lives in Beury)
 
@@ -29,7 +31,7 @@ The lord of the manorial town of [[Beury]], a vassal of the [[Barony of Aveil|Ba
 His father, Philip Murtha, was especially hard-working and as a young man he often struggled to live up to his father's reputation.
 
 %%^Metadata:names:v1%%
-- {name: "Erick Murtha", language: "Sembaran", status: "inferred"}
+- {name: Erick Murtha, language: Sembaran, pronunciation: MUR-thuh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

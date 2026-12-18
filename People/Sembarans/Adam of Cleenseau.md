@@ -27,7 +27,7 @@ POV: 1720s
 A soldier in the [[Army Garrison of Cleenseau|Bridge Patrol]], who went into the forest with the [[Heroes of Cleenseau]] after the spider attacks on [[Taviose]]. He greatly admires [[Robin of Abenfyrd|Robin]].
 
 %%^Metadata:names:v1%%
-- {name: "Adam", language: "Sembaran"}
+- {name: Adam, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

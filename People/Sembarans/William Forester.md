@@ -30,7 +30,7 @@ still in Aslain or neighborhood; wants to return to Ashcombe
 %%
 
 %%^Metadata:names:v1%%
-- {name: "William Forester", language: "Sembaran", status: "inferred"}
+- {name: William Forester, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -8,6 +8,7 @@ born: 1621
 gender: female
 died: 1699
 name: Celine Essford
+pronunciation: seh-LEEN ESS-ford
 whereabouts:
   - {type: home, location: Cleenseau, start: 1651}
 knownTo: [clee]
@@ -16,13 +17,14 @@ dm_notes: color
 POV: modern
 ---
 # Celine Essford
+*(seh-LEEN ESS-ford)*
 > [!taelgar-header]
 > (human, Sembaran, she/her, b. 1621, d. 1699)
 
 The wife of [[Reginald Essford]] and mother of [[Wymar Essford]].
 
 %%^Metadata:names:v1%%
-- {name: "Celine Essford", language: "Sembaran"}
+- {name: Celine Essford, language: Sembaran, pronunciation: seh-LEEN ESS-ford, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -8,7 +8,7 @@ ancestry: unknown
 gender: female
 died: 1053
 name: Khemut of Targu
-pronunciation: KEH-mutt uv TAR-goo
+pronunciation: KEH-mutt TAR-goo
 whereabouts:
   - {type: home, location: Far South}
   - {type: away, location: Apollyon's Tower, start: 1043, end: 1053}
@@ -18,7 +18,7 @@ dm_notes: important
 POV: modern
 ---
 # Khemut of Targu
-*(KEH-mutt uv TAR-goo)*
+*(KEH-mutt TAR-goo)*
 > [!taelgar-header]
 > (human, she/her, d. 1053, lives in Far South)
 
@@ -37,7 +37,7 @@ On (DR:: 1749-05-24), [[Wellby]] freed her soul in the [[Land of the Dead]] by d
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Khemut of Targu, language: unknown, pronunciation: KEH-mutt uv TAR-goo, status: documented}
+- {name: Khemut of Targu, language: unknown, pronunciation: KEH-mutt TAR-goo, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

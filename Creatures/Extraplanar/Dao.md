@@ -26,7 +26,7 @@ not clear if Dao is the Terran word they use for themselves or some kind of huma
 %%
 
 %%^Metadata:names:v1%%
-- {name: Dao, role: primary, language: unknown, pronunciation: DOW, status: documented, notes: Follows the ordinary fantasy spelling; no exact Taelgar source language or recorded pronunciation was found.}
+- {name: Dao, role: primary, language: Terran, pronunciation: DOW, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

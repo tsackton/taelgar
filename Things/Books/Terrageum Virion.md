@@ -21,7 +21,7 @@ POV: modern
 *Terrageum Virion*, often translated as "The Geography of Wonder," is an ancient book on the [[Feywild]]. The largest surviving fragment is preserved in [[The Lore of the Feywild]], where Ulfgar Frostbeard treats it as an important rare source within the *Fey Discourses*.
 
 %%^Metadata:names:v1%%
-- {name: Terrageum Virion, language: unknown, pronunciation: ter-RAH-gee-um VEER-ee-on, notes: "Pronunciation recorded in [[The Lore of the Feywild]].", status: documented}
+- {name: Terrageum Virion, language: Drankorian, pronunciation: ter-RAH-gee-um VEER-ee-on, notes: "Pronunciation recorded in [[The Lore of the Feywild]].", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

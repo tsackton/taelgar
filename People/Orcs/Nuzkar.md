@@ -65,7 +65,7 @@ Her sister is eager to go with her -- Aygul has always been the type who would h
 %%SECRET[v2:0d1ddb96d55f4820f2fff7fd0c990987]%%
 
 %%^Metadata:names:v1%%
-- {name: Nuzkar, role: primary, language: Orcish, pronunciation: NUZ-car}
+- {name: Nuzkar, role: primary, language: Orcish, pronunciation: NUZ-car, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

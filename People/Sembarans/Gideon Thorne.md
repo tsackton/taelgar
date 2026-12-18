@@ -29,7 +29,7 @@ A fisherman and the most prominent person in the small hamlet of [[Auloutte]]. M
 He knows the river well, and is an admirer of the lizardfolk of [[Ganboa]]. He went with [[Rinault Essford|Rinault]] on his ill-advised trip searching the river after the [[Tragic Flood of the River Enst]].
 
 %%^Metadata:names:v1%%
-- {name: "Gideon Thorne", language: "Sembaran"}
+- {name: Gideon Thorne, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

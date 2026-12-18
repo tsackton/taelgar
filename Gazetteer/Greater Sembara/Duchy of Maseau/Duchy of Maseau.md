@@ -41,7 +41,7 @@ I think also the region south of the Mostreve hills on the central mountains sid
 %%^Metadata:names:v1%%
 - {name: Duchy of Maseau, role: primary, language: Sembaran, pronunciation: mah-ZOH, status: documented}
 - {name: Maseau, role: short name, language: Sembaran, pronunciation: mah-ZOH, status: documented}
-- {name: Mazeanne, role: demonym, language: unknown, pronunciation: mah-zay-EN, status: documented, notes: "The demonym and its pronunciation are recorded in [[2025-12-18 - Maseau]]."}
+- {name: Mazeanne, role: demonym, language: Sembaran, pronunciation: mah-zay-EN, status: documented, notes: "The demonym and its pronunciation are recorded in [[2025-12-18 - Maseau]]."}
 %%^End%%
 
 %%^povNotes:v1%%

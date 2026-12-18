@@ -21,7 +21,7 @@ Charlotte is a Sembaran actor with [[Mahaut's Miracle Players]], who formerly tr
 %% Note she is a transwoman %%
 
 %%^Metadata:names:v1%%
-- {name: "Charlotte", language: "Sembaran", status: "inferred", notes: "Language inferred from the subject’s established cultural and local naming context; this ordinary personal name needs no pronunciation guide."}
+- {name: Charlotte, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

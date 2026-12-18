@@ -20,7 +20,7 @@ Kaikkea, known as the Great Ocean Mother, the Water of Life, and the Eternal Sou
 Kaikkea is an ancient god. Her worship dates to well before [[The Downfall]], among the mariner culture of Hkar. These mariners brought the worship of Kaikkea to the [[Green Sea]] when they emigrated from Hkar thousands of years ago. 
 
 %%^Metadata:names:v1%%
-- {name: Kaikkea, role: primary, language: unknown, pronunciation: KAI-key-ah, status: documented}
+- {name: Kaikkea, role: primary, language: Skaegish, pronunciation: KAI-key-ah, status: documented}
 - {name: Great Ocean Mother, role: epithet, language: Common, status: documented}
 - {name: Water of Life, role: epithet, language: Common, status: documented}
 - {name: Eternal Source, role: epithet, language: Common, status: documented}

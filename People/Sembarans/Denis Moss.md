@@ -2,7 +2,7 @@
 lintedAt: "2026-10-03T09:37:56-04:00"
 lintVersion: "3.5"
 displayDefaults: {endStatus: killed by spiders}
-tags: [person]
+tags: [person, status/check/mike]
 species: human
 ancestry: Sembaran
 gender: male
@@ -19,10 +19,12 @@ POV: modern
 > [!taelgar-header]
 > (human, Sembaran, he/him, b. 1666, d. 1719, lives in Taviose)
 
+%% @Mike confirm pronunciation %%
+
 The father of [[Abigail Moss]] and her two sisters, he was killed by spiders during the [[Cleenseau Spider Attacks]], as were his wife and two of his daughters.
 
 %%^Metadata:names:v1%%
-- {name: "Denis Moss", language: "Sembaran", status: "inferred", notes: "Language inferred from the subject’s established cultural and local naming context; this ordinary personal name needs no pronunciation guide."}
+- {name: Denis Moss, language: Sembaran, pronunciation: duh-NEE, status: proposed, notes: "French reading. English alternative DEN-iss."}
 %%^End%%
 
 %%^povNotes:v1%%

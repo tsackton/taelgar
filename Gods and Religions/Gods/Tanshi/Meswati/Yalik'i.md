@@ -25,7 +25,7 @@ In the fall of 1748 DR, Yalik'i was [[Session 54 (DuFr)|freed]] by [[Delwath]], 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Yalik'i", language: unknown, pronunciation: yah-LEEK-ee, status: documented}
+- {name: Yalik'i, language: Deno'qai, pronunciation: yah-LEEK-ee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

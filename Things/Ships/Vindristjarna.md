@@ -103,7 +103,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Vindristjarna, language: unknown, pronunciation: vin-dree-SHAR-na, status: documented}
+- {name: Vindristjarna, language: Giant, pronunciation: vin-dree-SHAR-na, status: documented}
 - {name: Star on the Wind, role: alias, language: unknown, status: documented}
 %%^End%%
 

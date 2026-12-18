@@ -5,13 +5,13 @@ tags: [event]
 typeOf: treaty
 DR: 402
 name: Treaty of Marhavn
-pronunciation: treaty of Mar-hahvn
+pronunciation: Mar-hahvn
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Treaty of Marhavn
-*(treaty of Mar-hahvn)*
+*(Mar-hahvn)*
 > [!taelgar-header]
 > (treaty, 402)
 
@@ -27,7 +27,7 @@ This treaty forbids the Skaer from bringing ships up the [[Volta]].
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Treaty of Marhavn", language: "unknown", pronunciation: "treaty of Mar-hahvn", notes: "The visible treaty article explicitly supplies Mar-hahvn for Marhavn; the complete rendering retains that guide with the ordinary title words.", status: "documented"}
+- {name: Treaty of Marhavn, language: Skaegish, pronunciation: Mar-hahvn, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

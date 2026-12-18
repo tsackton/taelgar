@@ -17,7 +17,7 @@ POV: modern
 The tanshi of bears.
 
 %%^Metadata:names:v1%%
-- {name: Bita, language: unknown, pronunciation: BEE-tah, status: documented}
+- {name: Bita, language: Deno'qai, pronunciation: BEE-tah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

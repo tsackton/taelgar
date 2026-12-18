@@ -34,7 +34,7 @@ Edric was born in the small village of [[Wickerley]], a good two days' walk nort
 
 
 %%^Metadata:names:v1%%
-- {name: Edric, role: primary, language: Sembaran, pronunciation: ED-rik}
+- {name: Edric, role: primary, language: Sembaran, pronunciation: ED-rik, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

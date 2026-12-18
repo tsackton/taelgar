@@ -27,7 +27,7 @@ A ruler of Sembara and Tyrwingha. Succeeded by her sister, [[Cece I]].
 %% Some notes on her life in the [[Timeline of Sembaran History]]; she probably needs a sentence or two as she was queen during the third hobgoblin war which is an important recent historical event %%
 
 %%^Metadata:names:v1%%
-- {name: Charlotte II, role: regnal, language: Sembaran, notes: "Sembaran regnal name; the ordinary reading of Charlotte and the regnal number does not require a separate pronunciation guide.", status: inferred}
+- {name: Charlotte II, role: regnal, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

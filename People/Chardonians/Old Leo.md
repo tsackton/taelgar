@@ -34,7 +34,7 @@ Old Leo is the proprietor of [[The Whale's Spout]] in [[Castrella]], a tavern an
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Old Leo, language: Chardonian, status: inferred}
+- {name: Old Leo, language: Chardonian, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

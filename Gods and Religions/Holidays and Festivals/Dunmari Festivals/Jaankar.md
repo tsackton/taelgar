@@ -21,7 +21,7 @@ In most years, the monsoon rains arrive in the weeks before Jaankar, and the fes
 In the rare years where the monsoon rains are late, Jaankar is a subdued celebration and an opportunity to pray for aid and protection for the animals on which the Dunmari depend.
 
 %%^Metadata:names:v1%%
-- {name: Jaankar, language: unknown, pronunciation: JAWN-kar, status: documented}
+- {name: Jaankar, language: Dunmari, pronunciation: JAWN-kar, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

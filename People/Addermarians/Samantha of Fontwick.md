@@ -32,7 +32,7 @@ Samantha is a villager from [[Fontwick]], a small village west of [[Roscombe]]. 
 %%
 
 %%^Metadata:names:v1%%
-- {name: Samantha of Fontwick, language: Addermarian, status: inferred}
+- {name: Samantha of Fontwick, language: Addermarian, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

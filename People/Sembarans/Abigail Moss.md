@@ -32,7 +32,7 @@ In late April 1720, she came to [[Asineau]] with Odo and his younger brother [[S
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Abigail Moss", language: "Sembaran", status: "documented"}
+- {name: Abigail Moss, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

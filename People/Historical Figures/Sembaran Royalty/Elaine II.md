@@ -28,7 +28,7 @@ Note: There are some events around the transition from Robert I to Elaine II as 
 %%
 
 %%^Metadata:names:v1%%
-- {name: Elaine II, role: primary, language: Sembaran, status: inferred, notes: Sembaran regnal name inferred from the subject's dynasty and realms}
+- {name: Elaine II, role: primary, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

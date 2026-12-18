@@ -25,7 +25,7 @@ The Patelios dynasty is one of the four major oligarch families that controls [[
 They have invested heavily in refinery operations in [[Chardon]], rapidly expanding the fraction of refined ore controlled by them, though some wonder about the source of the funds to support this seemingly endless expansion.
 
 %%^Metadata:names:v1%%
-- {name: Patelios Family, language: unknown, pronunciation: pah-TAY-lee-ohs, status: documented}
+- {name: Patelios Family, language: Chardonian, pronunciation: pah-TAY-lee-ohs, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

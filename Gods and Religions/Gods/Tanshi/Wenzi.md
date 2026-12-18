@@ -17,7 +17,7 @@ POV: modern
 The tanshi of flowing water, especially forest streams and brooks. Often offered water, splashed with the fingers, instead of a more traditional burnt offering.
 
 %%^Metadata:names:v1%%
-- {name: Wenzi, language: unknown, pronunciation: WEHN-zee, status: documented}
+- {name: Wenzi, language: Deno'qai, pronunciation: WEHN-zee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

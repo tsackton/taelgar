@@ -32,7 +32,7 @@ Norman is a hermit who typically wanders the western [[Stonewolds]], living off 
 %%
 
 %%^Metadata:names:v1%%
-- {name: Norman the Wanderer, language: Addermarian, status: inferred}
+- {name: Norman the Wanderer, language: Addermarian, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

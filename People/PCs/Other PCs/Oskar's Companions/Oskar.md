@@ -43,7 +43,7 @@ I spent most of my childhood playing and practicing archery with my sisters. The
 %%
 
 %%^Metadata:names:v1%%
-- {name: Oskar, language: Dwarvish, status: inferred, notes: "Listed among traditional dwarven personal names in [[Dwarves#Dwarven Names]]; pronunciation omitted as an obvious ordinary name."}
+- {name: Oskar, language: Dwarvish, status: documented, notes: "Listed among traditional dwarven personal names in [[Dwarves#Dwarven Names]]."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ Megren is a [[Dragonets|dragonet]] who lives in a well-maintained tower on the [
 Despite accepting this reward, she has little loyalty to the black dragon.
 
 %%^Metadata:names:v1%%
-- {name: Megren, language: unknown, pronunciation: MEG-ren, status: documented}
+- {name: Megren, language: Draconic, pronunciation: MEG-ren, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

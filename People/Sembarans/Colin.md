@@ -22,7 +22,7 @@ POV: 1720
 A guard in the Cleenseau town watch, he has managed to survive the [[Undead Attacks in Sembara]] and other incidents in 1719-1720 without making a name for himself.
 
 %%^Metadata:names:v1%%
-- {name: "Colin", language: "Sembaran"}
+- {name: Colin, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

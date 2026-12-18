@@ -26,7 +26,7 @@ POV: 1720s
 The son of [[Gideon Thorne]] and husband to [[Beatrix Thorne|Beatrix]]. A yeoman.
 
 %%^Metadata:names:v1%%
-- {name: "Gabriel Thorne", language: "Sembaran"}
+- {name: Gabriel Thorne, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

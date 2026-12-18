@@ -17,7 +17,7 @@ POV: modern
 The spirit of redwoods, the tall trees of the forests, and also associated with the Elder trees, the remnants of the ancient elven kingdoms.
 
 %%^Metadata:names:v1%%
-- {name: Deni, language: unknown, pronunciation: DEH-nee, status: documented}
+- {name: Deni, language: Deno'qai, pronunciation: DEH-nee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

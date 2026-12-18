@@ -17,7 +17,7 @@ POV: modern
 The tanshi of bare rock, rocky outcroppings, and high points of land, particularly those with views. Prefers offerings made from high, open points, when possible.
 
 %%^Metadata:names:v1%%
-- {name: Tera, role: primary, language: unknown, pronunciation: TEH-rah, status: documented}
+- {name: Tera, role: primary, language: Deno'qai, pronunciation: TEH-rah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

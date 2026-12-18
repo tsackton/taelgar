@@ -7,14 +7,14 @@ typeOf: battle
 DR: 1545
 partOf: Great War
 name: Battle of Urlich Pass
-pronunciation: BAT-ul uv UR-likh pass
+pronunciation: UR-likh
 whereabouts: Urlich Pass
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Battle of Urlich Pass
-*(BAT-ul uv UR-likh pass)*
+*(UR-likh)*
 > [!taelgar-header]
 > (battle, Great War, 1545)
 
@@ -29,7 +29,7 @@ Vahaiya, elf now in [[Orenlas]], canonically fought in the Battle of Urlich Pass
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Battle of Urlich Pass", language: "unknown", pronunciation: "BAT-ul uv UR-likh pass", status: "documented", notes: "Proposed complete reading using the accepted UR-likh pass pronunciation in [[Urlich Pass]] and ordinary English Battle of; the complete event title is not separately documented."}
+- {name: Battle of Urlich Pass, language: unknown, pronunciation: UR-likh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

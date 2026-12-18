@@ -38,7 +38,7 @@ There are two major islands:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Illoria, role: primary, language: unknown, pronunciation: ih-LOHR-ee-ah, status: documented}
+- {name: Illoria, role: primary, language: Illorian, pronunciation: ih-LOHR-ee-ah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

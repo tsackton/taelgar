@@ -30,7 +30,7 @@ In the DR 1680s, Chardonian explorers found chalyte in the mountains near Voltar
 %%SECRET[v2:8f73d047076085f08724a1dc475f19b8]%%
 
 %%^Metadata:names:v1%%
-- {name: Chalyte, language: unknown, pronunciation: CHAY-lite, notes: "Recorded from the Chalyte component of the documented pronunciation CHAY-lite hills in [[Chalyte Hills]].", status: documented}
+- {name: Chalyte, language: Drankorian, pronunciation: CHAY-lite, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -6,7 +6,7 @@ tags: [group, testcase, status/gameupdate/clee, status/check/lint]
 typeOf: garrison
 partOf: Dunfry Regiment
 name: Army Garrison of Cleenseau
-pronunciation: "AR-mee GAR-ih-sun of Klen-sew"
+pronunciation: Klen-sew
 whereabouts:
   - {type: home, location: Cleenseau}
   - {type: away, end: 1720-01-10, location: Dunfry}
@@ -15,6 +15,9 @@ dm_notes: important
 POV: 1719
 ---
 # The Army Garrison of Cleenseau
+*(Klen-sew)*
+> [!taelgar-header]
+> (garrison)
 
 The Cleenseau Garrison is the furthest east-most garrison of the [[Army of the West]]. It is commanded by [[Ida Rosfeld|Captain Ida Rosfeld]] and consists of two patrols:
 
@@ -58,7 +61,7 @@ heading: false
 %% Bertram the quartermaster %%
 
 %%^Metadata:names:v1%%
-- {name: "Army Garrison of Cleenseau", language: "unknown", pronunciation: "AR-mee GAR-ih-sun of Klen-sew", status: "documented", notes: "The place-name pronunciation Klen-sew is recorded in [[Cleenseau]]; the descriptive English words retain their ordinary pronunciations."}
+- {name: Army Garrison of Cleenseau, language: Sembaran, pronunciation: Klen-sew, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

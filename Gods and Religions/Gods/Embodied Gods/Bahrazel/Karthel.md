@@ -24,8 +24,8 @@ The patron of scholars and rune-mages and seekers of lost lore, worshipped as th
 
 %%^Metadata:names:v1%%
 - {name: "Karthel", language: "Dwarvish", pronunciation: "KAR-thel", status: "documented"}
-- {name: "Runecrafter", role: "epithet", language: "Dwarvish", status: "documented"}
-- {name: "The Runecrafter", role: "epithet", language: "Dwarvish", status: "documented"}
+- {name: Runecrafter, role: translated epithet, language: Common, status: documented}
+- {name: The Runecrafter, role: translated epithet, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

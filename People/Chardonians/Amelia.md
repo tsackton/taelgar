@@ -7,6 +7,7 @@ ancestry: Chardonian
 born: 1728
 gender: female
 name: Amelia
+pronunciation: ah-MEH-lee-ah
 whereabouts: Chardon
 knownTo: [dufr]
 dm_owner: none
@@ -14,6 +15,7 @@ dm_notes: none
 POV: 1749
 ---
 # Amelia
+*(ah-MEH-lee-ah)*
 > [!taelgar-header]
 > (human, Chardonian, she/her, b. 1728, lives in Chardon)
 
@@ -24,7 +26,7 @@ Amelia was controlled for some time by [[Fausto]] using the [[Crown of Purity]],
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Amelia, language: Chardonian}
+- {name: Amelia, language: Chardonian, pronunciation: ah-MEH-lee-ah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

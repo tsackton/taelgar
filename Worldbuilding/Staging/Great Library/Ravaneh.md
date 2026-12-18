@@ -19,6 +19,6 @@ At [[Great Library Session Notes - Arc 6#Session 69|the conclave at Orumei's ref
 %% [[S01 - The Conclave]] gives Ravaneh's name and pronunciation. The session account identifies her by title. %%
 
 %%^Metadata:names:v1%%
-- {name: Ravaneh, language: unknown, pronunciation: rah-vah-NEH, status: documented}
+- {name: Ravaneh, language: Auran, pronunciation: rah-vah-NEH, status: documented}
 - {name: Duke of the Vanishing Wind, language: unknown, role: alias}
 %%^End%%

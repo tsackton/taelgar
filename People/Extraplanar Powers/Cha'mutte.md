@@ -40,7 +40,7 @@ Killed by Beryl, Rai, Aerin, and Kyr at site of Urlich Monastery in the central 
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Cha'mutte", language: unknown, pronunciation: shah-MUTT, status: documented}
+- {name: Cha'mutte, language: Draconic, pronunciation: shah-MUTT, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

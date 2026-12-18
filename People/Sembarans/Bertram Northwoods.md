@@ -24,7 +24,7 @@ POV: 1719
 Bertram is the groom and stablemaster at [[Asineau]]. Formerly employed by [[Lorin Valbert]], he remained at the manor after Lorin’s departure. A cousin of [[Phillipa Northwood]].
 
 %%^Metadata:names:v1%%
-- {name: "Bertram Northwoods", language: "Sembaran", status: "inferred", notes: "Language inferred from the subject’s established cultural and local naming context; this ordinary personal name needs no pronunciation guide."}
+- {name: Bertram Northwoods, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

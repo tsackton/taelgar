@@ -21,7 +21,7 @@ The tanshi of tales around the campfire, the spirit of hospitality of a friendly
 One of the [[Meswati]], the lost tanshi, trapped during the [[Great War]] and silent since.
 
 %%^Metadata:names:v1%%
-- {name: Taraka, language: unknown, pronunciation: TAH-rah-kah, status: documented}
+- {name: Taraka, language: Deno'qai, pronunciation: TAH-rah-kah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

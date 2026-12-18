@@ -29,7 +29,7 @@ DM notes in [[Adventure 4 - Into the Underdark]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Godfrey of Fontwick, language: Addermarian, status: inferred}
+- {name: Godfrey of Fontwick, language: Addermarian, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

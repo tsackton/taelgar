@@ -31,7 +31,7 @@ Since the [[Heroes of Cleenseau]] arrived in town, he has become somewhat of a c
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Conrad", language: "Sembaran", status: "inferred", notes: "Language inferred from the subject’s established cultural and local naming context; this ordinary personal name needs no pronunciation guide."}
+- {name: Conrad, language: Sembaran, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

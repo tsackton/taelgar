@@ -25,7 +25,7 @@ POV: 1715
 Emma Cole is a curious and excitable young woman who works as a chambermaid at [[The Traveler's Rest]] in [[Roscombe]], alongside her uncle [[Bertrand LeBlanc]]. 
 
 %%^Metadata:names:v1%%
-- {name: Emma Cole, language: Addermarian, status: inferred}
+- {name: Emma Cole, language: Addermarian, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
