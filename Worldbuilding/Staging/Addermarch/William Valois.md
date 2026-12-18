@@ -5,10 +5,13 @@ gender: male
 title: Earl
 name: William Valois
 aliases: [Earl William Valois, Earl of Westcliff]
+pronunciation: "VAL-wah"
 knownTo: [adma]
 ---
 # Earl William Valois
+*(VAL-wah)*
 > [!taelgar-header]
+> (he/him)
 
 William Valois is the Earl of Westcliff in [[Addermarch]]. [[Elowen Duval]], castellan of [[Roscombe]], is his vassal. [[Aline Vey]] serves as his adviser.
 
@@ -21,5 +24,5 @@ At [[Addermarch - Session 24|Solenna in Roscombe in 1715]], William heard grieva
 %%
 
 %%^Metadata:names:v1%%
-- {name: William Valois, language: Addermarian, pronunciation: VAL-wah, status: proposed, notes: "The surname is pronounced VAL-wah in [[NPCs of Roscombe and Surrounding]]."}
+- {name: William Valois, language: Addermarian, pronunciation: VAL-wah, status: documented}
 %%^End%%

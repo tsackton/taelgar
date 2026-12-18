@@ -37,7 +37,7 @@ Demanded to be killed and eventually got Seeker to do it with the _command_ spel
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Gorkil", language: "Orcish", pronunciation: "gor-KEEL", status: "proposed", notes: "Proposed from the Turkic analogue for Orcish in Languages: hard g and k, a pure o vowel, tapped r, clear ee for i, and final-syllable stress. The name language and exact in-world phonology are not established."}
+- {name: "Gorkil", language: "Orcish", pronunciation: "gor-KEEL", status: "proposed", notes: "Proposed from the Turkic analogue for Orcish in Languages: hard g and k, a pure o vowel, tapped r, clear ee for i, and final-syllable stress."}
 %%^End%%
 
 %%^povNotes:v1%%

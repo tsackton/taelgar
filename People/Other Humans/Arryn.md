@@ -33,7 +33,7 @@ In the fall of 1748, vanished into the [[Mirror Realm]] after an experiment went
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Arryn of Tollen", language: "Tollish", pronunciation: "AIR-in uhv TOL-en", status: "proposed", notes: "Tollender context supplies the Tollish English analogue in [[Languages]]; proposed first-syllable stress, Arryn rhyming with Aaron, and Tollen with a short o and unstressed final syllable. The exact name language and pronunciation are unrecorded."}
+- {name: "Arryn of Tollen", language: "Tollish", pronunciation: "AIR-in uhv TOL-en", status: "proposed", notes: "Tollender context supplies the Tollish English analogue in [[Languages]]; proposed first-syllable stress, Arryn rhyming with Aaron, and Tollen with a short o and unstressed final syllable."}
 - {name: "Arryn the Wanderer", role: "alias", language: "Tollish", pronunciation: "AIR-in thuh WAHN-der-er", status: "proposed", notes: "Name attested in [[Session 66 (DuFr)]]. Uses the same proposed Tollish-English reading of Arryn as the primary form and the ordinary English epithet."}
 %%^End%%
 

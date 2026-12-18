@@ -25,7 +25,7 @@ Archon (AR-keh-on.) - home of urban
 %%
 
 %%^Metadata:names:v1%%
-- {name: Hkar, language: Hkaran, pronunciation: h-KAHR, notes: "No accepted pronunciation or language of this name is established in the reviewed sources. Proposal informed by the broad Indo-European analogue for Hkaran in [[Languages#Hkaran|Languages]]: one syllable, a brief h before hard k, an open ah vowel, and a pronounced r. The initial hk and vowel length remain uncertain; this is an adaptation, not an adopted language rule.", status: proposed}
+- {name: Hkar, language: Hkaran, pronunciation: h-KAHR, notes: "Following the Hkaran guidance in [[Languages#Hkaran|Languages]], read as one syllable with a brief h before hard k, an open ah and a sounded r.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

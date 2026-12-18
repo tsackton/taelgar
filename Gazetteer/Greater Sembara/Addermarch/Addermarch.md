@@ -5,12 +5,14 @@ tags: [place, status/check/errors, status/check/lint]
 typeOf: realm
 name: Addermarch
 aliases: [Addermarian]
+pronunciation: "AD-er-march"
 whereabouts: Greater Sembara
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Addermarch
+*(AD-er-march)*
 > [!taelgar-header]
 > (realm, in Greater Sembara)
 
@@ -249,7 +251,7 @@ Earl of HIghlands is poorest, at least in the 1710s. This is both sparsely popul
 Addermarch does not have major trade connections to elsewhere, despite being rich in raw materials. The largest export industry is brandy, which is produced by a number of brandy houses based in Adderfell, and exported down river to Sembaran and beyond. 
 
 %%^Metadata:names:v1%%
-- {name: Addermarch, language: Addermarian, pronunciation: AD-er-march, status: proposed, notes: "Same opening as [[Adderfell]] (AD-er-fell)."}
+- {name: Addermarch, language: Addermarian, pronunciation: AD-er-march, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -5,12 +5,14 @@ tags: [place, status/check/lint]
 typeOf: realm
 typeOfAlias: shire
 name: Carlinshire
+pronunciation: "CAR-lin-shur"
 whereabouts: Addermarch
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Carlinshire
+*(CAR-lin-shur)*
 > [!taelgar-header]
 > (shire, in Addermarch)
 
@@ -31,7 +33,7 @@ The [[Torvaine Forest]] is a mixed hardwood forest; the [[Umber]] cuts through i
 On the higher slopes of [[Carlinshire]] are the highland moors, divided into the lower rolling hills of the [[Stonewolds]] to the west, and the steeper, wind-swept plains of the [[Highmoor]] to the east and north on the edges of the highest peaks of the [[Mostreve Hills]]. This land is lightly settled, with only one significant town ([[Roscombe]]), though numerous tiny villages dot the moors, sustained by hardy crops, sheep, and hearty highland cattle.
 
 %%^Metadata:names:v1%%
-- {name: "Carlinshire", language: "Addermarian", pronunciation: "CAR-lin-shur", status: "proposed", notes: "The English analogue for northern Sembaran and Addermarch in [[Languages]] supports hard c, short a and i, first-syllable stress, and reduced shire as shur. The French and Welsh influences on Addermarian do not establish a competing reading of this English-shaped compound. Exact in-world pronunciation remains unconfirmed."}
+- {name: "Carlinshire", language: "Addermarian", pronunciation: "CAR-lin-shur", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -53,5 +55,4 @@ Temporal coverage: broadly modern geography, settlement, and economy, with the S
 ### Open findings
 
 - [ ] **Warning — correctness.cross_note_conflict:** The opening says the three shires owe allegiance to the “Earl of the Mostreve,” while [[Addermarch#Political Organization, Justice, and the Law]] identifies the Earl of Westcliff as lord of [[Bramshire]], Carlinshire, and [[Weskershire]]. Addermarch itself carries review status, so retain both accounts pending confirmation. If its political account is authoritative, replace only `Earl of the Mostreve` with `Earl of Westcliff`; otherwise correct or explain the corresponding title in Addermarch.
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent primary entry proposes `CAR-lin-shur`. The English analogue for northern Sembaran and Addermarch in [[Languages]] supports hard c, short a and i, first-syllable stress, and reduced shire as shur. The French and Welsh influences on Addermarian do not establish a competing reading of this English-shaped compound. This is an analogue-informed proposal, not established in-world phonology. Accept or revise it; if accepted, copy the complete pronunciation to frontmatter and set the entry to `status: documented`.
 %%^End%%

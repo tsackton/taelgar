@@ -25,7 +25,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Kunda, language: Stoneborn, pronunciation: KOON-dah, status: proposed, notes: "Proposal informed by the Stoneborn analogue to Xhosan in Languages: pure u as oo and a as ah, retained n and d, and penultimate stress. The name's language and exact in-world phonology are not established."}
+- {name: Kunda, language: Stoneborn, pronunciation: KOON-dah, status: proposed, notes: "Proposal informed by the Stoneborn analogue to Xhosan in Languages: pure u as oo and a as ah, retained n and d, and penultimate stress."}
 %%^End%%
 
 %%^povNotes:v1%%

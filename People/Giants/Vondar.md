@@ -25,7 +25,7 @@ POV: 1748
 A cursed giant who guards the passes from [[Shimmersong]] into [[Amberglow]], asking for a toll of a memory in order to pass. Killed, but presumably not permanently, by [[Seeker]] and friends.
 
 %%^Metadata:names:v1%%
-- {name: "Vondar", language: "Giant", pronunciation: "VON-dahr", notes: "Proposed using the Old Norse analogue in Languages for Giant: initial stress, short rounded o, open a, and a tapped or rolled final r. The name language and exact in-world phonology are not recorded.", status: "proposed"}
+- {name: "Vondar", language: "Giant", pronunciation: "VON-dahr", notes: "Proposed using the Old Norse analogue in Languages for Giant: initial stress, short rounded o, open a, and a tapped or rolled final r.", status: "proposed"}
 - {name: "Vondar One-Eye", role: "epithet", language: "Giant", pronunciation: "VON-dahr WUN-eye", notes: "The complete form is recorded in Session 65 (DuFr); the Vondar component uses the proposed Old Norse-informed reading above, followed by the ordinary English epithet.", status: "proposed"}
 %%^End%%
 

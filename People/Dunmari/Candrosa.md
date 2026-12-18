@@ -71,7 +71,7 @@ _AI generated_
 %%SECRET[v2:9b0493d400e7e78f596f8fafd538437d]%%
 
 %%^Metadata:names:v1%%
-- {name: Candrosa, language: Dunmari, pronunciation: "chun-DROH-sah", status: proposed, notes: "No name-specific language or pronunciation is recorded. This proposal uses the Dunmari cultural context and the Hindi analogue in [[Languages]]: c as ch, initial a as uh, dr retained, o as oh, and final a as ah; stress on DROH is a reading aid, not an established in-world rule."}
+- {name: Candrosa, language: Dunmari, pronunciation: "chun-DROH-sah", status: proposed, notes: "This proposal uses the Dunmari cultural context and the Hindi analogue in [[Languages]]: c as ch, initial a as uh, dr retained, o as oh, and final a as ah; stress on DROH is a reading aid, not an established in-world rule."}
 %%^End%%
 
 %%^povNotes:v1%%

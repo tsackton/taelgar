@@ -17,7 +17,7 @@ POV: modern
 The Sibylinites were a magical society in [[Drankor]] devoted to secret knowledge of [[The Sibyl]]. In DR 688, they founded the Sibyline Archives, a small library on the south bank of the [[Chasa]] in [[Chardon]]. It is now called the [[Great Library]].
 
 %%^Metadata:names:v1%%
-- {name: Sibylinites, language: Drankorian, pronunciation: sih-bih-lih-NEE-tehs, notes: "Tentative reading informed by the Classical Latin and occasional Greek analogue for Drankorian names in [[Languages]]: short i is ih, y is approximated as ih, and the learned -ites ending is read NEE-tehs with long penultimate i. Vowel quantities and the in-world name language are unrecorded; human approval is required.", status: proposed}
+- {name: Sibylinites, language: Drankorian, pronunciation: sih-bih-lih-NEE-tehs, notes: "Tentative reading informed by the Classical Latin and occasional Greek analogue for Drankorian names in [[Languages]]: short i is ih, y is approximated as ih, and the learned -ites ending is read NEE-tehs with long penultimate i. Vowel quantities and the in-world name language are unrecorded.", status: proposed}
 %%^End%%
 
 %%^povNotes:v1%%

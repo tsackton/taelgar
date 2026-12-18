@@ -29,7 +29,7 @@ A middle aged woman, who became a soldier in her later life. She worked for the 
 Her story is [[Elizabeth of Cassen's Story|here]].
 
 %%^Metadata:names:v1%%
-- {name: "Elizabeth of Cassen", language: "Sembaran", pronunciation: "ih-LIZ-uh-beth uv KASS-en", status: "proposed", notes: "The English strand of Sembaran in [[Languages]] supports the ordinary Elizabeth reading and short-a, first-stressed KASS-en. A French-influenced alternative is eh-lee-zah-BET uv kah-SAHN, with th simplified to t and the final en of Cassen nasalized; the English reading is preferred because Elizabeth is presented in its familiar English form. The village note supplies no accepted pronunciation, so the complete name remains proposed."}
+- {name: "Elizabeth of Cassen", language: "Sembaran", pronunciation: "ih-LIZ-uh-beth uv KASS-en", status: "proposed", notes: "The English strand of Sembaran in [[Languages]] supports the ordinary Elizabeth reading and short-a, first-stressed KASS-en. A French-influenced alternative is eh-lee-zah-BET uv kah-SAHN, with th simplified to t and the final en of Cassen nasalized; the English reading is preferred because Elizabeth is presented in its familiar English form. The village note supplies no accepted pronunciation."}
 %%^End%%
 
 %%^povNotes:v1%%

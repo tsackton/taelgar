@@ -5,6 +5,7 @@ tags: [person]
 species: human
 gender: male
 name: Kelvyn
+pronunciation: "KEL-vin"
 whereabouts: Adderfell
 knownTo: [adma]
 dm_owner: tim
@@ -12,13 +13,14 @@ dm_notes: none
 POV: 1715
 ---
 # Kelvyn
+*(KEL-vin)*
 > [!taelgar-header]
 > (human, he/him, lives in Adderfell)
 
 A mysterious associate of [[Duncan of Haldrenn]], now a guard in the household of the Earl of Adderfell. 
 
 %%^Metadata:names:v1%%
-- {name: Kelvyn, language: Addermarian, pronunciation: KEL-vin, status: proposed, notes: "The Adderfell guard’s name reads like Kelvin, with y for short i."}
+- {name: Kelvyn, language: Addermarian, pronunciation: KEL-vin, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

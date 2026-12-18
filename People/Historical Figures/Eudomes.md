@@ -25,7 +25,7 @@ A wizard from the last days of the [[Drankorian Empire]]. Trapped the storm gian
 %%SECRET[v2:3823b1bf8f67081a8cd834c6843d1a35]%%
 
 %%^Metadata:names:v1%%
-- {name: Eudomes, language: Drankorian, pronunciation: EHW-doh-mehs, status: proposed, notes: "No name-specific language or pronunciation is recorded in the reviewed sources. Proposal uses his Drankorian cultural context and the Classical Latin analogue in [[Languages]]: eu as one ehw glide, ordinary d and m, o as oh, final es as ehs, and initial stress assuming a short unmarked penultimate o; vowel lengths and exact in-world stress remain unestablished."}
+- {name: Eudomes, language: Drankorian, pronunciation: EHW-doh-mehs, status: proposed, notes: "His Drankorian background suggests the Classical Latin model in [[Languages]]. Read eu as one ehw glide, o as oh and final es as ehs. Initial stress assumes a short penultimate o."}
 %%^End%%
 
 %%^povNotes:v1%%

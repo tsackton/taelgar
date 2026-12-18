@@ -32,7 +32,7 @@ Currently hiding in a cave from rot trolls that have caught his scent (or some o
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Tak", language: "Dwarvish", pronunciation: "TAHK", notes: "Tolkien-inspired Dwarvish analogue from Languages; one syllable with an open ah vowel and pronounced t and final k. No accepted in-world pronunciation is recorded.", status: "proposed"}
+- {name: "Tak", language: "Dwarvish", pronunciation: "TAHK", notes: "Tolkien-inspired Dwarvish analogue from Languages; one syllable with an open ah vowel and pronounced t and final k.", status: "proposed"}
 %%^End%%
 
 %%^povNotes:v1%%

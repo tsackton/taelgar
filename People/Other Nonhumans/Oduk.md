@@ -7,6 +7,7 @@ campaignInfo:
   - {campaign: dufr, date: 1748-04-12, type: Banished back to the Abyss}
 gender: male
 name: Oduk
+pronunciation: "OH-duhk"
 whereabouts:
   - {type: home, location: Abyss}
   - {type: away, start: 1748-03-19, end: 1748-04-12, location: "Raven's Hold"}
@@ -16,6 +17,7 @@ dm_notes: important
 POV: modern
 ---
 # Oduk
+*(OH-duhk)*
 > [!taelgar-header]
 > (demon, he/him, lives in Abyss)
 
@@ -32,7 +34,7 @@ Later, the [[Dunmar Fellowship]] learned he had been summoned with the aid of th
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Oduk, language: Abyssal, pronunciation: OH-duhk, notes: "Cautious spelling-based proposal: two syllables with initial stress, long o in OH and a short uh vowel in duhk. No name-specific pronunciation or name-language evidence is established.", status: proposed}
+- {name: Oduk, language: Abyssal, pronunciation: OH-duhk, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,7 +57,6 @@ Temporal coverage: broadly modern demon identity, with a dated DR 1748 summoning
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `OH-duhk`, using a cautious spelling-based reading with initial stress, long o, and a short uh vowel in the second syllable. No established pronunciation or name-language evidence supplies a stronger basis. Confirm or replace the proposal; if accepted, add `pronunciation: OH-duhk` to frontmatter and set the name entry to `status: documented`.
 - [ ] **Warning — temporal.date_visibility:** The `Date:1748-03-01` block exposes the summoning and April banishment before either happened: [[Fraternity of the Empty Moon]] dates the summoning to March 19, and [[Session 11 (DuFr)]] dates the banishment to April 12. For date-filtered publication, replace the opening marker with `%%^Date:1748-03-19%%`, close that block after the sentence ending “Dunmari frontier,” and place the following banishment sentence in a separate `%%^Date:1748-04-12%%` block. Preserve the prose and use the standard closing marker for each block. These visibility changes require human approval.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The final paragraph uses `%%^Campaign:dufr%%`. Replace that opening marker with `%%^Campaign:dufr%%`, retaining the enclosed paragraph and its closing boundary. The existing visibility marker is preserved for human review.
 
