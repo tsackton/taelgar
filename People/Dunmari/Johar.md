@@ -14,6 +14,7 @@ campaignInfo:
 born: 1721
 gender: male
 name: Johar
+pronunciation: "jo-HAR"
 whereabouts:
   - {type: home, location: Tokra}
   - {type: away, start: 1748-07-17, end: 1748-08-07, location: dufr}
@@ -29,6 +30,7 @@ dm_notes: important
 POV: 1748
 ---
 # Johar
+*(jo-HAR)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1721, lives in Tokra)
 
@@ -41,7 +43,7 @@ Johar is a confidant and close friend of [[Kenzo]]'s from the [[Lakan Monastery]
 %%SECRET[v2:43e9ada9e6fd5933610267a437baaef2]%%
 
 %%^Metadata:names:v1%%
-- {name: Johar, language: Dunmari, pronunciation: JOH-hur, notes: "Proposed from the Dunmari cultural context and the Hindi analogue in Languages: j as in judge, a long o, an audible h, a reduced final vowel and a light r, with initial stress. The documented Persian alternative could instead favor jo-HAR. The name's specific language and accepted pronunciation are not established.", status: proposed}
+- {name: Johar, language: Dunmari, pronunciation: jo-HAR, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -69,7 +71,6 @@ Temporal coverage: a DR 1748 portrait of Johar as Kenzo's friend and a Tokra arc
 
 - [ ] **Warning — coverage.later_material_change:** The visible article stops at Johar's archive work, although [[Session 41 (DuFr)]] establishes Lara's diplomatic commission, [[Scrying Late Dec 1748]] records his hostage status, and [[Session 90 (DuFr)]] plus [[Scrying Delwath Tollen Downtime]] establish his later work between the camps and planned return with a request for a conclave. These are defining changes in his role and circumstances, beyond the dated locations already in metadata. Decide whether to update the article and POV, defer the update with the appropriate game-update status, or deliberately retain the pre-mission DR 1748 portrait and its POV. Copy-ready addition for an updated account: “In July DR 1748, Speaker [[Lara]] sent Johar to [[Nayahar]] to seek peace between [[Nayan Karnas]] and [[Sura]]. By late December, Karnas was taking him north as a hostage. By February DR 1749, Johar was carrying letters between the rival camps in the [[Copper Hills]] and helped arrange contact with [[Abha]]. In early March, he was seen traveling northeast, apparently returning to [[Tokra]] with a request for Lara to summon a conclave of Dunmar's religious leaders.” The early-March destination and mission retain the scrying record's uncertainty. If the pre-mission portrait should remain the visible frame, the smallest useful dated alternatives are a `Date:1748-07-13` passage for Lara's commission and a `Date:1749-03` passage for the retrospective diplomatic account; any such visibility change requires human adoption.
 - [ ] **Warning — metadata.whereabouts_date_conflict:** The first traveling `away` entry begins on `1748-07-17`, one day after both the note's “began traveling” campaign interaction and [[Session 42 (DuFr)]] place Johar leaving Tokra with the party on July 16. Confirm replacing only that entry's start date with `{type: away, start: 1748-07-16, end: 1748-08-07, location: dufr}`; all other location boundaries remain unchanged.
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed pronunciation `JOH-hur` in the persistent name block. [[Languages]] supplies Hindi or other Indo-Iranian (Persian) guidance for Dunmari; the preferred Hindi-informed proposal uses j as in “judge”, a long o, audible h, reduced final vowel and light r, with initial stress. A Persian-informed alternative could favor `jo-HAR`. No exact in-world phonology or accepted pronunciation is documented, and the particular name's language is left unknown. If accepted, copy `pronunciation: JOH-hur` to frontmatter and mark the entry documented; otherwise revise the proposal.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** Refresh the six generated-header campaign markers from `%%^Campaign:dufr%%` to the canonical `%%^Campaign:dufr%%` required by [[Campaign Registry]], preserving their contents, hard line breaks and end markers. The export filter casefolds these identifiers, so this casing change has identical visibility. It remains a human refresh proposal because the current lint whitespace check rejects those changed lines with their existing two-space Markdown hard breaks preserved. During that same bounded header refresh, correct “October 22th” to “October 22nd”; the underlying date stays unchanged.
 
 ### DM evidence

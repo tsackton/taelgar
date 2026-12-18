@@ -7,6 +7,7 @@ ancestry: Dunmari
 born: 1707
 gender: female
 name: Suma
+pronunciation: "SOO-mah"
 whereabouts: Karawa
 knownTo: [dufr]
 dm_owner: tim
@@ -14,6 +15,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Suma
+*(SOO-mah)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1707, lives in Karawa)
 
@@ -32,7 +34,7 @@ In April 1748, she argued for an evacuation of Karawa in the face of rampaging g
 %%SECRET[v2:140f53f80032792971bfd2bfa2e5c40a]%%
 
 %%^Metadata:names:v1%%
-- {name: Suma, language: Dunmari, pronunciation: SOO-mah, notes: "Proposed from the Hindi option in the Dunmari naming guidance in [[Languages]]: unvoiced s, an oo-like u and open final a, with light initial emphasis. The name language, vowel lengths and in-world stress are unconfirmed.", status: proposed}
+- {name: Suma, language: Dunmari, pronunciation: SOO-mah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -53,7 +55,6 @@ Temporal coverage: a 1740s portrait of Karawa’s middle-aged priestess, with a 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace the persistent proposal `SOO-mah`. [[Languages]] gives Dunmari the analogue “Hindi or other Indo-Iranian (Persian)”; the Hindi-informed proposal uses unvoiced s, an oo-like u, and an open final a. Light initial emphasis is a reading aid; the name’s language, vowel lengths and in-world stress are unconfirmed. If accepted, copy `pronunciation: SOO-mah` to frontmatter and mark the matching name entry `status: documented`.
 - [ ] **Suggestion — editorial.prose_clarity:** In the description paragraph, “a servant of all [[Dunmari Religion|Dunmari Religion]]” has a malformed noun phrase. Suggested correction: “Although a servant of all the [[Dunmari Religion|Dunmari gods]], she is particularly connected to [[Jeevali]] and deeply appreciates the [[Festival of Rebirth]].” In the same paragraph, use “Suma is a middle-aged woman” for the compound adjective. These are bounded wording and punctuation proposals; preserve the paragraph’s existing two-space Markdown line break when applying them.
 
 ### DM evidence

@@ -8,6 +8,7 @@ subspecies: black dragon
 gender: male
 died: 1748-02-15
 name: Nymthrax
+pronunciation: "NIM-thraks"
 whereabouts:
   - {type: home, location: Unknown}
   - {type: home, location: Blackwater Fens}
@@ -17,6 +18,7 @@ dm_notes: none
 POV: modern
 ---
 # Nymthrax
+*(NIM-thraks)*
 > [!taelgar-header]
 > (dragon, he/him, d. 1748)
 
@@ -39,7 +41,7 @@ Exact history is not determined, but spent a long time collecting treasure from 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Nymthrax",language: "Draconic",pronunciation: "NIM-thraks",status: "proposed",notes: "Cautious spelling-based proposal: y as the vowel in him, th as in thin, final x as ks, and first-syllable stress; no established language or pronunciation source was found."}
+- {name: "Nymthrax", language: "Draconic", pronunciation: "NIM-thraks", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -58,6 +60,5 @@ Temporal coverage: a modern retrospective account of Nymthrax’s rise in the DR
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review proposed `NIM-thraks` in the name block. This is a cautious spelling-based reading, with y as in him, th as in thin, x as ks, and first-syllable stress; no established pronunciation or language rule was found. Accept and copy it to frontmatter, or provide the intended reading.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The source-pointer block begins with `%%^Campaign:None%%`; the adopted private sentinel is `%%^Campaign:none%%`. Replace only the opening marker with the lowercase form after confirming its intended visibility. The block’s research caveat and source pointers should remain private.
 %%^End%%

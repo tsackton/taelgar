@@ -8,6 +8,7 @@ typeOfAlias: city
 ancestry: Dunmari
 destroyed: 1545
 name: Kharsan
+pronunciation: "KHAR-sun"
 whereabouts:
   - {type: home, end: 1544, location: Dunmar, wOrigin: "Originally part of <origin:1><(, )endstatus> <(in )enddate>"}
   - {type: home, start: 1545, location: Nashtkar, wPastHome: "Ruined <ancestry> <typeOf> <home:2qr>"}
@@ -16,6 +17,7 @@ dm_notes: important
 POV: modern
 ---
 # Kharsan
+*(KHAR-sun)*
 > [!taelgar-header]
 > (city)
 
@@ -38,7 +40,7 @@ Although of varying sizes and designs, all share some common architectural featu
 
 
 %%^Metadata:names:v1%%
-- {name: Kharsan, language: Dunmari, pronunciation: KHUR-sun, status: proposed, notes: "No explicit name-specific pronunciation or source language was found. The Dunmari setting supplies the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]. Preferred Hindi-informed reading: kh is an aspirated k, both written a vowels are short uh, r/s/n are sounded, with tentative first-syllable stress. A Persian-informed alternative would use a throaty kh and could favor a final ah vowel and final stress. Exact in-world vowel values and stress remain unsettled."}
+- {name: Kharsan, language: Dunmari, pronunciation: KHAR-sun, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -72,7 +74,6 @@ Temporal coverage: a modern description of the surviving ruins, treating Grash's
 
 - [ ] **Warning — coverage.later_material_change:** [[Session 89 (DuFr)]] records a durable change absent from this account: on January 26, DR 1749, the Fellowship burned the empty orc warren, and Kenzo and Riswynn cleansed spirits there, releasing trapped souls. Copy-ready addition: `On January 26, DR 1749, the [[Dunmar Fellowship]] burned the abandoned orc warren near Kharsan; [[Kenzo]] and [[Riswynn]] cleansed the site, freeing trapped souls.` This establishes the warren's fate, not a citywide end to the haunting. Choose whether to update the article and reassess its POV, defer while retaining `status/gameupdate/dufr`, or intentionally preserve the earlier account and dispose of that tag. A proposed `%%^Date:1749-01-26%%` / `%%^End%%` wrapper around only this new sentence would isolate its later visibility. No prose, date block, or game-update tag was changed automatically.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the persistent proposal `KHUR-sun`. No accepted pronunciation or source language was found. The Dunmari context supports the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]: the preferred Hindi-informed reading uses an aspirated `kh`, short `uh` for both written `a` vowels, sounded `r`, `s`, and `n`, and tentative first-syllable stress. A Persian-informed alternative uses a throaty `kh` and could favor final `ah` and final stress. Exact in-world vowels and stress remain uncertain. Accept or revise the proposal; if accepted, set `pronunciation: KHUR-sun` in frontmatter and mark the entry `status: documented`.
 
 
 ### DM evidence

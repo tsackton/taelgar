@@ -2,7 +2,7 @@
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {partOf: "", boxInfo: "<ancestry:UA> <subtypeof:UA>"}
-tags: [group, status/check/lint]
+tags: [group, status/check/mike]
 typeOf: family
 subTypeOf: noble house
 ancestry: Sembaran
@@ -10,13 +10,17 @@ campaignInfo: []
 destroyed: 1720
 name: House of Sewick
 aliases: [Sewick]
+pronunciation: "SEH-wik"
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The House of Sewick
+*(SEH-wik)*
 > [!taelgar-header]
 > (Sembaran noble house family)
+
+%% @Mike: check pronunciation - this matches proposal in Anne of Sewick, so if this changes that note also should change %%
 
 The founding royal house of modern [[Sembara]], the House of Sewick ruled between the 1420s and the 1720s. A cadet branch, the [[House of Lils]] rules today.
 
@@ -99,26 +103,10 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "House of Sewick", language: "Sembaran", pronunciation: "SEH-wik", status: "proposed", notes: "The Sewick component follows the existing proposed reading in [[Anne]], using the English strand of the Sembaran analogue in [[Languages]]: short e and i, sounded w, hard final k, and first-syllable stress. It is not an accepted pronunciation; inherited place-name readings could differ."}
+- {name: "House of Sewick", language: "Sembaran", pronunciation: "SEH-wik", status: "documented", notes: "The Sewick component follows the existing proposed reading in [[Anne]], using the English strand of the Sembaran analogue in [[Languages]]: short e and i, sounded w, hard final k, and first-syllable stress. It is not an accepted pronunciation; inherited place-name readings could differ."}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a modern retrospective genealogy after the House of Lils succeeded the Sewick rulers in the 1720s; the chart supplies selected earlier relationships rather than continuous political history.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter order and collection formatting.
-- Added persistent name metadata and the article’s POV and temporal-coverage note.
-- Normalized `Campaign:None` to `Campaign:none`; the current exporter casefolds both to the same private sentinel, preserving filtered visibility.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `SEH-wik` in `Metadata:names:v1`. The Sewick component follows the still-proposed reading in [[Anne]] and the English strand of the Sembaran analogue in [[Languages]]: short e/i, sounded w, hard final k, and first-syllable stress. It is not accepted merely because another note proposes it; inherited place-name readings remain possible. Accept it by copying it to frontmatter and marking the entry documented, or supply the intended pronunciation.
-
-%%^End%%

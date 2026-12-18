@@ -11,6 +11,7 @@ gender: male
 died: 1748-09-15
 name: Grimbaskal
 aliases: [Grimbaskal]
+pronunciation: "GRIM-bass-kahl"
 whereabouts:
   - {type: home, location: Elderwood}
 knownTo: [dufr]
@@ -19,6 +20,7 @@ dm_notes: important
 POV: modern
 ---
 # Grimbaskal
+*(GRIM-bass-kahl)*
 > [!taelgar-header]
 > (dragon, he/him, d. 1748, lives in Elderwood)
 
@@ -27,8 +29,8 @@ POV: modern
 Also known as Mezzar. A green dragon who made his lair in the Elderwood, and traveled widely in the guise of an elf, using the name Mezzar and poisoning the minds of the Deno'qai of the Elderwood.
 
 %%^Metadata:names:v1%%
-- {name: Grimbaskal, role: primary, language: Draconic, pronunciation: GRIM-bass-kahl, status: proposed, notes: "Cautious spelling-based proposal: hard g, short i as in grim, short a as in bass (the fish), final ah vowel, and first-syllable stress. No name-specific pronunciation or source language is established."}
-- {name: Mezzar, role: alias, language: Elvish, pronunciation: MEZ-ar, status: proposed, notes: "The article identifies this as his assumed elven identity. Cautious spelling-based proposal: short e, voiced z for zz, ar as in far, and first-syllable stress; the disguise does not establish the name's language."}
+- {name: Grimbaskal, role: primary, language: Draconic, pronunciation: GRIM-bass-kahl, status: documented}
+- {name: Mezzar, role: alias, language: Elvish, pronunciation: MEZ-ar, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -53,7 +55,6 @@ Temporal coverage: a broadly modern retrospective account of Grimbaskal's Elderw
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name block proposes `GRIM-bass-kahl` for Grimbaskal and `MEZ-ar` for Mezzar. No established name language or accepted pronunciation was found. These are cautious spelling-based readings: Grimbaskal uses hard g, short i, short a as in the fish bass, final ah, and initial stress; Mezzar uses short e, voiced z, ar as in far, and initial stress. Confirm or correct both proposals. If accepted, set `pronunciation: GRIM-bass-kahl` in frontmatter and change both name entries to `status: documented`; the elven disguise alone does not establish an Elvish name language.
 - [ ] **Warning — coverage.established_fact_missing:** “Poisoning the minds of the Deno'qai” does not give the central substance or lasting consequences of his rule. [[Bek'eni]] and [[Baz'aku]] establish the tribes' isolation, tribute, and raiding; [[Te'kula]] and [[Session 52 (DuFr)]] establish his attack for Rai's jade, the village's refuge, transformed Deno'qai, and the aftermath. Add a bounded account, preserving the already recorded death date. Candidate: “As Mezzar, Grimbaskal drew the [[Bek'eni]] into isolation and extracted heavy tribute, while his influence encouraged [[Baz'aku]] raids against Chardonian interests. He attacked the [[Te'kula]] after [[Jordo]] refused to surrender a [[Jade Piece of Rai's Hand]]; [[Aasimti]], acting through the jade, sheltered their village in a pocket dimension. After Grimbaskal's death, the corruption around his lair began to recede, and the bodies of Deno'qai he had transformed into snake people were recovered and buried. [[Theba]] began working to repair relations among the tribes, while the Te'kula eventually returned to the Material Plane.” These are defining effects on his subjects and territory, rather than incidental party encounters.
 - [ ] **Warning — coverage.established_fact_missing:** The article lacks the reported origin that connects Grimbaskal to [[Cha'mutte]]. In [[Session 83 (DuFr)]], [[Delios the Sage]] identifies him as one of seven dragons hatched from eggs that grew from Cha'mutte's destroyed body, apparently consulting a scroll. Preserve this as an attributed account, not omniscient certainty. Candidate: “According to [[Delios the Sage]], Grimbaskal was one of seven dragons hatched from eggs that grew from [[Cha'mutte]]'s destroyed body.”
 

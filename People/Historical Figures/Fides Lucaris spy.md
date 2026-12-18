@@ -6,19 +6,21 @@ species: human
 gender: female
 died: 1
 name: Fides Lucaris Spy
+pronunciation: "FEE-dehs loo-KAH-rees"
 knownTo: [dufr]
 dm_owner: none
 dm_notes: color
 POV: modern
 ---
 # Fides Lucaris Spy
+*(FEE-dehs loo-KAH-rees)*
 > [!taelgar-header]
 > (human, she/her)
 
 A dead woman, of unknown name, who was on a mission to destroy the [[Edge of Echoes]] during the time of the Drankorian Empire. Did not succeed, and was killed.
 
 %%^Metadata:names:v1%%
-- {name: Fides Lucaris Spy, language: Drankorian, pronunciation: FEE-dehs loo-KAH-rees, status: proposed, notes: "Descriptive label for an unnamed woman. The group name follows [[Fides Lucaris]]."}
+- {name: Fides Lucaris Spy, language: Drankorian, pronunciation: FEE-dehs loo-KAH-rees, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

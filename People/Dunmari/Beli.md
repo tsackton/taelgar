@@ -9,6 +9,7 @@ campaignInfo:
 born: 1720
 gender: female
 name: Beli
+pronunciation: "BEH-lee"
 affiliations: [Shakun Mystai]
 whereabouts: Karawa
 knownTo: [dufr]
@@ -17,6 +18,7 @@ dm_notes: color
 POV: 1748
 ---
 # Beli
+*(BEH-lee)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1720, lives in Karawa)
 
@@ -29,7 +31,7 @@ In March 1748, helped the [[Dunmar Fellowship]] battle giant hyenas attacking Ka
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Beli", language: "Dunmari", pronunciation: "BAY-lee", notes: "Using the Dunmari cultural context and the Hindi-or-other-Indo-Iranian analogue in [[Languages]], this proposal prefers a Hindi-like reading: e is a clear eh/ay vowel without a strong English glide, i is ee, b and l retain their ordinary consonant sounds, and the first syllable receives light emphasis. A Persian-influenced beh-LEE reading is also possible; the exact name language is unrecorded.", status: "proposed"}
+- {name: "Beli", language: "Dunmari", pronunciation: "BEH-lee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,7 +52,6 @@ Temporal coverage: a DR 1748 portrait of Beli as a young Shakun initiate in Kara
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed pronunciation `BAY-lee` for Beli awaits human acceptance. Using the Dunmari cultural context and the Hindi-or-other-Indo-Iranian analogue in [[Languages]], this proposal prefers a Hindi-like reading: e is a clear eh/ay vowel without a strong English glide, i is ee, b and l retain their ordinary consonant sounds, and the first syllable receives light emphasis. A Persian-influenced beh-LEE reading is also possible; the exact name language is unrecorded. Accept this form by setting the name entry to `status: documented` and adding `pronunciation: BAY-lee` to frontmatter, or provide a corrected pronunciation.
 - [ ] **Error — privacy.secret_marker_misspelled:** The comment immediately after the opening paragraph starts with the misspelled marker word `SECERT`, which is an ordinary Git-shared comment rather than a recognized local-only secret marker. Confirm the intended privacy and, if local-only was intended, replace only `SECERT` with `SECRET` immediately after the opening percent signs, leaving the enclosed text and closing delimiter unchanged. This visibility-changing correction requires human approval.
 - [ ] **Warning — coverage.established_fact_missing:** The opening description mentions “a hint of divine magic,” but [[Dunmar Frontier - Session 01]] records her repeated failure to call on that power during the March 1748 attack. Qualify the account so her magical ability is not left without this material limitation. A bounded addition within the existing campaign paragraph is: “Her divine magic failed during the fight, though she later treated the wounded with the temple’s red ochre healing paste.” The source establishes that event, not permanent loss of her powers.
 

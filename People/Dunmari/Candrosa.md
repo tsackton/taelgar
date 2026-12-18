@@ -12,6 +12,7 @@ born: 1715
 gender: male
 name: Candrosa
 image: candrosa-portrait.webp
+pronunciation: "can-DROH-sah"
 affiliations:
   - {org: Shakun Mystai, title: Speaker, type: leader}
 whereabouts:
@@ -22,6 +23,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Candrosa
+*(can-DROH-sah)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1715, lives in Karawa)
 
@@ -71,7 +73,7 @@ _AI generated_
 %%SECRET[v2:9b0493d400e7e78f596f8fafd538437d]%%
 
 %%^Metadata:names:v1%%
-- {name: Candrosa, language: Dunmari, pronunciation: "chun-DROH-sah", status: proposed, notes: "This proposal uses the Dunmari cultural context and the Hindi analogue in [[Languages]]: c as ch, initial a as uh, dr retained, o as oh, and final a as ah; stress on DROH is a reading aid, not an established in-world rule."}
+- {name: Candrosa, language: Dunmari, pronunciation: "can-DROH-sah", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -93,7 +95,6 @@ Temporal coverage: a late-1740s portrait of Candrosa as Speaker in Karawa; the d
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `chun-DROH-sah`. No accepted name-specific pronunciation or language was found. The proposal uses Candrosa’s Dunmari cultural context and the Hindi branch of the “Hindi or other Indo-Iranian (Persian)” analogue in [[Languages]]: `c` as `ch`, initial `a` as `uh`, the `dr` cluster retained, `o` as `oh`, and final `a` as `ah`. Stress on `DROH` is a reading aid, not established in-world phonology; the Persian alternative does not fix how this spelling was intended. The name’s language remains `unknown`. If accepted, use `pronunciation: chun-DROH-sah` in frontmatter and change the existing name entry to `status: documented`; otherwise supply the intended pronunciation.
 - [ ] **Warning — correctness.cross_note_conflict:** In `Relationships & Resources`, “Mentors acolytes like [[Alesh]]” makes Alesh a Shakun acolyte, while [[Alesh#Relationships]] explicitly describes her as independent and not particularly associated with Candrosa or the Shakun Mystai. [[Session 32 (DuFr)]] establishes Kenzo and Drikod’s initiation, not Alesh’s. Resolve the relationship rather than adopting the draft as evidence. Supported replacement for that bullet: “**Mystai Initiates:** [[Kenzo]] and [[Drikod]] completed their initiation into the [[Shakun Mystai]] on 17 June 1748.”
 - [ ] **Warning — correctness.source_attribution:** The shared draft’s “Restored Web (Session 32)” places Candrosa’s funeral rites in the wrong session, and its `1748-06-18` entry attributes Sura’s rally and the Tokra mission to him without support from the cited session. [[Session 27 (DuFr)]] records Candrosa leading the funeral on 24 May; [[Session 32 (DuFr)]] dates Sura’s public declaration to 19 June and does not say Candrosa orchestrated it or assigned the Fellowship’s journey; [[Session 29 (DuFr)]] records the party deciding to seek lore in Tokra. Replace the “Restored Web” bullet with “**Funeral rites (Session 27):** Led the funeral for the mystai killed in the shadow attack on 24 May 1748.” Remove the `1748-06-18` bullet unless a source for Candrosa’s asserted role is supplied. Keep these corrections in the shared draft; do not promote its other claims automatically.
 - [ ] **Suggestion — temporal.date_block_proposal:** The existing `Campaign:dufr` sentence beginning “Since the Heart’s recovery” describes a state that cannot apply before its return, dated 1 June 1748 in [[Session 29 (DuFr)]]. To preserve the broader late-1740s reference frame, wrap only “Since the Heart’s recovery he is humbler, quicker to confer with allies, and intent on rebuilding a wider circle of initiates.” in `%%^Date:1748-06-01%%` and `%%^End%%`, inside the existing campaign block. This visibility change requires human approval; no date block was added.

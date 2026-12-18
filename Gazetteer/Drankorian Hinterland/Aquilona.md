@@ -5,19 +5,21 @@ tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Aquilona
+pronunciation: "ah-KWEE-loh-nah"
 whereabouts: Drankorian Empire
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Aquilona
+*(ah-KWEE-loh-nah)*
 > [!taelgar-header]
 > (city, in Drankorian Empire)
 
 Aquilona was a small city in the [[Drankorian Empire]]. Though known from names and sources, its location has been lost.
 
 %%^Metadata:names:v1%%
-- {name: "Aquilona", language: "Drankorian", pronunciation: "ah-KWEE-loh-nah", notes: "Proposed from the Drankorian cultural context and the Classical Latin analogue in [[Languages]]: qu is kw, vowels are kept separate, and stress is antepenultimate assuming short penultimate o. A long o would yield ah-kwee-LOH-nah; name-specific language and vowel quantities are not established.", status: "proposed"}
+- {name: "Aquilona", language: "Drankorian", pronunciation: "ah-KWEE-loh-nah", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -42,5 +44,4 @@ Temporal coverage: a broadly modern retrospective identification of an ancient D
 
 - [ ] **Warning — metadata.map_location_missing:** The required settlement map block now has its typed skeleton, but `locations[0].locator` is blank. Supply a verified world-map locator in `{map: world, locator: <verified locator>}`; no coordinate is established by the consulted text sources.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `ah-KWEE-loh-nah`, retained as proposed in `Metadata:names:v1`. The Drankorian cultural context and Classical Latin analogue in [[Languages]] support qu = kw and separate vowels; antepenultimate stress assumes a short penultimate o. A long o would instead give `ah-kwee-LOH-nah`. Exact source language and vowel quantities are unrecorded. Accept or revise the proposal; copy an accepted primary pronunciation to frontmatter and mark its entry documented.
 %%^End%%

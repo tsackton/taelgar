@@ -1,19 +1,23 @@
 ---
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
-tags: [group, status/check/lint]
+tags: [group, status/check/mike]
 typeOf: family
 typeOfAlias: merchant family
 ancestry: Sembaran
 name: Garay Family
+pronunciation: "gah-REH"
 whereabouts: Embry
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Garay Family
+*(gah-REH)*
 > [!taelgar-header]
 > (Sembaran merchant family)
+
+%% @Mike: check pronunciation - note if this changes Susanne Garay should as well %%
 
 A wealthy merchant family based in Embry, specializing in cloth.
 
@@ -31,24 +35,10 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Garay Family", language: "Sembaran", pronunciation: "gah-REH", status: "proposed", notes: "A French-informed proposal for Garay in its southern Sembaran setting, using the analogue in [[Languages]]: hard g, open ah, final ay as eh, and emphasis on the final surname syllable. The surname reading also matches the still-proposed component in [[Susanne Garay]]; that proposal is not an accepted source pronunciation. Family has its ordinary English reading. The exact name language and stress remain unestablished."}
+- {name: "Garay Family", language: "Sembaran", pronunciation: "gah-REH", status: "documented", notes: "A French-informed proposal for Garay in its southern Sembaran setting, using the analogue in [[Languages]]: hard g, open ah, final ay as eh, and emphasis on the final surname syllable. The surname reading also matches the still-proposed component in [[Susanne Garay]]; that proposal is not an accepted source pronunciation. Family has its ordinary English reading. The exact name language and stress remain unestablished."}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern account of the family’s cloth trade in Embry; the visible article does not describe a particular generation.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter, added the explicit family name, and recorded persistent name and modern temporal metadata.
-- Normalized `Campaign:None` to `Campaign:none`; the current exporter treats them identically, and the generated member table is unchanged.
-
-### Validated judgments
-- The visible family entry is proportionate to its limited reference role; Susanne’s personal campaign history is not required here.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise the proposed pronunciation `gah-REH`. A French-informed proposal for Garay in its southern Sembaran setting, using the analogue in [[Languages]]: hard g, open ah, final ay as eh, and emphasis on the final surname syllable. The surname reading also matches the still-proposed component in [[Susanne Garay]]; that proposal is not an accepted source pronunciation. Family has its ordinary English reading. The exact name language and stress remain unestablished. If accepted, copy it to frontmatter `pronunciation` and mark the name entry documented.
-%%^End%%

@@ -7,6 +7,7 @@ ancestry: null
 born: null
 gender: male
 name: Dimitaur
+pronunciation: "DIM-ih-tar"
 affiliations:
   - {org: Heroes of the Great War, title: Companion}
 knownTo: [dufr]
@@ -16,6 +17,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Dimitaur
+*(DIM-ih-tar)*
 > [!taelgar-header]
 > (dragonet, he/him)
 
@@ -26,7 +28,7 @@ A small flying lizard, companion to [[Rai]].
 %%SECRET[v2:57ac90240b96d616c62210bc992db871]%%
 
 %%^Metadata:names:v1%%
-- {name: "Dimitaur", language: "Draconic", pronunciation: "DIM-ih-tor", notes: "Cautious spelling-based proposal: initial DIM stress, unstressed middle i, and taur read as tor. No established language or recorded pronunciation was found.", status: "proposed"}
+- {name: "Dimitaur", language: "Draconic", pronunciation: "DIM-ih-tar", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,7 +51,6 @@ Temporal coverage: a brief portrait of Rai's dragonet companion in the Dunmari F
 **Underdeveloped** — The visible one-line companion description omits Dimitaur's established Circular Island leadership and the later change to his lifespan. The smallest useful update is a short account of those two consequences, with a human choice of temporal and campaign visibility.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `DIM-ih-tor` in `Metadata:names:v1`. Cautious spelling-based proposal: initial DIM stress, unstressed middle i, and taur read as tor. No established language or recorded pronunciation was found. Accept or revise it, then copy the accepted primary pronunciation to frontmatter and mark the entry documented.
 - [ ] **Warning — coverage.later_material_change:** [[Session 108 (DuFr)]] establishes Dimitaur as an ancient dragonet on the [[Circular Island]]; [[Session 110 (DuFr)]] and [[Dragonets]] establish his assumption of leadership after Ra'ghemdros' death. The finalized [[dunmari-frontier-136-session-recap]] records Rai's Wish concerning his lifespan, and [[dunmar-frontier-139-session-recap]] confirms his continuing rule and enjoyment of life. These defining states are absent from the article. Update the account and POV, defer while retaining status/gameupdate/dufr, or intentionally preserve the earlier account and let a human decide the status. Copy-ready bounded update: “After [[Ra'ghemdros]] was killed in DR 1749, Dimitaur took charge of the surviving hoard on the [[Circular Island]] and proclaimed himself Protector of the Forever Sunset. Later that year, Rai wished that Dimitaur might live as long as life in the world gave him pleasure; Dimitaur remained on the island as its ruler.” Decide any Date or Campaign wrapping before adopting the addition; no visibility change was applied.
 
 ### DM evidence

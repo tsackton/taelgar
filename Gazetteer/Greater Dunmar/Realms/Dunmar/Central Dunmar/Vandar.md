@@ -7,12 +7,14 @@ subTypeOf: null
 typeOfAlias: village
 ancestry: Dunmari
 name: Vandar
+pronunciation: "van-DAR"
 whereabouts: Copper Hills
 dm_owner: tim
 dm_notes: important
 POV: 1748
 ---
 # Vandar
+*(van-DAR)*
 > [!taelgar-header]
 > (village, in Copper Hills)
 
@@ -21,7 +23,7 @@ An abandoned mining village in the [[Copper Hills]]. The village is set in the h
 %%SECRET[v2:8d389e192ccd06f166b65cb7743f64f4]%%
 
 %%^Metadata:names:v1%%
-- {name: Vandar, role: primary, language: Dunmari, pronunciation: van-DAR, status: proposed, notes: "Regional proposal informed by the Persian option in the Dunmari guidance in [[Languages]]: retain v, n, and d, read both a vowels as the short a in cat, and stress the final syllable. A Hindi-oriented reading could instead reduce the vowels and favor the first syllable."}
+- {name: Vandar, role: primary, language: Dunmari, pronunciation: van-DAR, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -48,7 +50,6 @@ Temporal coverage: a pre-fire DR 1748 description of the abandoned village and i
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `van-DAR` in the name block. The Dunmari entry in [[Languages]] allows Hindi or Persian guidance; the preferred regional proposal follows its Persian option, retaining v, n, and d, reading both a vowels as the short a in “cat”, and stressing the last syllable. A Hindi-oriented alternative could reduce the vowels and favor initial stress. The name's language and exact in-world phonology remain unestablished. If accepted, copy the pronunciation to frontmatter and mark the entry `documented`; otherwise revise the proposal.
 - [ ] **Warning — metadata.map_location_missing:** The required settlement map entry has no `locator`. Supply the established world-map position in `locations: [{map: world, locator: <confirmed locator>}]`; do not infer a world-map coordinate from an unidentified legacy map.
 - [ ] **Warning — coverage.later_material_change:** The article describes the temple as largely intact, but [[Session 45 (DuFr)#Narrative]] records a fire starting in its ruins during the fighting on the night of July 23rd, DR 1748. The source does not establish that the temple or village was completely destroyed. Candidate addition: “On the night of July 23rd, DR 1748, a fire started in the temple ruins during a battle; the extent of lasting damage is not recorded.” Choose whether to update the account and its POV, defer the update with a human-selected game-update tag, or intentionally preserve the earlier snapshot. If retaining a broader article with a dated later layer, the smallest proposed layer is `%%^Date:1748-07-24%%`, that retrospective sentence, and `%%^End%%`; separately date the surviving pre-fire temple description rather than implying it remains current. No visibility block or non-lint status was changed automatically.
 

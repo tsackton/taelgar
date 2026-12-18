@@ -7,11 +7,13 @@ typeOf: magical bloodline
 ancestry: Urskan
 partOf: Rodnya
 name: Rodnya Zoryana
+pronunciation: "rod-NYAH zuhr-YAH-nuh"
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Rodnya Zoryana
+*(rod-NYAH zuhr-YAH-nuh)*
 > [!taelgar-header]
 > (Urskan magical bloodline)
 
@@ -30,7 +32,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Rodnya Zoryana", language: "Urskan", pronunciation: "rod-NYAH zuhr-YAH-nuh", status: "proposed", notes: "Rodnya follows rod-NYAH in [[Rodnya]]. Uses the Russian analogue for Urskan in [[Languages]]: Zoryana has middle stress, unstressed o reduced toward uh, ry as a softened r plus y, stressed ya as yah, and final unstressed a as uh. This is an analogue-informed proposal, not an established in-world pronunciation; the exact name language and stress are unrecorded."}
+- {name: "Rodnya Zoryana", language: "Urskan", pronunciation: "rod-NYAH zuhr-YAH-nuh", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,7 +51,6 @@ Temporal coverage: broadly modern account of the bloodline’s divination specia
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise the complete proposed pronunciation `rod-NYAH zuhr-YAH-nuh`. Rodnya follows rod-NYAH in [[Rodnya]]. Uses the Russian analogue for Urskan in [[Languages]]: Zoryana has middle stress, unstressed o reduced toward uh, ry as a softened r plus y, stressed ya as yah, and final unstressed a as uh. This is an analogue-informed proposal, not an established in-world pronunciation; the exact name language and stress are unrecorded. If accepted, copy it to frontmatter `pronunciation` and mark the name entry documented.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The positive `important` attestation may represent remembered or off-vault information and remains unchanged.
 %%^End%%

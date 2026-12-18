@@ -7,19 +7,21 @@ ancestry: null
 title: Emperor
 gender: female
 name: Helea
+pronunciation: "HEH-leh-ah"
 knownTo: [dufr]
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Emperor Helea
+*(HEH-leh-ah)*
 > [!taelgar-header]
 > (human, she/her)
 
 A Drankorian emperor, supposedly assassinated by the [[Omnis Pura]].
 
 %%^Metadata:names:v1%%
-- {name: "Helea", language: "Drankorian", pronunciation: "HEH-leh-ah", notes: "Proposed using the Classical Latin analogue for Drankorian in [[Languages]]: pronounced h, separate e-a vowels, and first-syllable stress assuming a short penultimate e. The name could instead reflect the documented Greek naming influence; its source language and exact pronunciation remain unestablished.", status: "proposed"}
+- {name: "Helea", language: "Drankorian", pronunciation: "HEH-leh-ah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -41,7 +43,6 @@ Temporal coverage: broadly modern retrospective reference to a Drankorian empero
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `HEH-leh-ah` in `Metadata:names:v1`. Proposed using the Classical Latin analogue for Drankorian in [[Languages]]: pronounced h, separate e-a vowels, and first-syllable stress assuming a short penultimate e. The name could instead reflect the documented Greek naming influence; its source language and exact pronunciation remain unestablished. Candidate: accept the intended full reading in frontmatter and mark the name entry documented, or supply the intended pronunciation.
 - [ ] **Warning — coverage.established_fact_missing:** The article identifies Helea’s assassination but omits its defining historical consequence. [[History of the Drankorian Empire]] dates her reign to DR 943–965 and identifies her death as the end of the Golden Age and the start of the [[Drankorian Civil War]]; [[Jorundr's Story]] corroborates the war and the defeat of her allied faction. Add, preserving the existing qualification about the assassins: “Helea ruled the [[Drankorian Empire]] from DR 943 to DR 965. Her assassination ended the Golden Age and began the [[Drankorian Civil War]], in which her ally [[Ysabel of Drankor]] was defeated by [[Vestian]] and the faction associated with the [[Omnis Pura]].”
 
 ### DM evidence

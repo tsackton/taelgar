@@ -10,6 +10,7 @@ campaignInfo:
 born: 1673
 gender: male
 name: Pava
+pronunciation: "PAH-vah"
 affiliations: [Order of the Awakened Soul]
 whereabouts:
   - {type: home, location: plains of Songara}
@@ -20,6 +21,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Pava
+*(PAH-vah)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1673)
 
@@ -34,7 +36,7 @@ A master of the Order of the Awakened Soul, an old man, bald, with striking blue
 %%SECRET[v2:d894d2b444da97bee6c2209210c4c70d]%%
 
 %%^Metadata:names:v1%%
-- {name: Pava, language: Dunmari, pronunciation: PAH-vah, status: proposed, notes: "Proposed from the Dunmari cultural context and the Hindi or Indo-Iranian analogue in Languages: two syllables, unaspirated p, v, and open ah vowels. Initial stress is a reading aid choice; the name's language, vowel lengths, and stress are not established."}
+- {name: Pava, language: Dunmari, pronunciation: PAH-vah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -60,7 +62,6 @@ Temporal coverage: a portrait of Pava as an elderly master in the DR 1740s, cons
 
 - [ ] **Warning — coverage.established_fact_missing:** The single visible description leaves Pava's defining relationships and work unstated. [[Avaras]] identifies him as Avaras's partner and companion in preserving stories and tending the forgotten dead; [[Session 20 (DuFr)]] establishes their decades at the desert house, their student Amil, and Pava's teaching of Kenzo. Add a compact reference account, for example: `Pava lives with his partner [[Avaras]] at [[Pava and Avaras' House|their house]] on the edge of the [[Garamjala Desert]]. Together they preserve the stories of the people and help the forgotten dead find peace. They had lived there for nearly thirty years by DR 1748. Pava and Avaras trained [[Amil]], and Pava taught [[Kenzo]] techniques for manipulating an opponent's ki.` These are enduring roles and relationships; the visits themselves need no recap.
 - [ ] **Warning — coverage.later_material_change:** [[Session 89 (DuFr)]] establishes a lasting change in Pava's teaching relationships: he asked Kenzo to take Amil as an apprentice, and Amil left with him on DR 1749-01-30. If bringing the account through that change, append: `In DR 1749, impressed by [[Kenzo]]'s development of Bhishma's storytelling traditions, Pava asked him to take [[Amil]] as an apprentice. Amil left to travel with Kenzo on January 30th.` Choose whether to incorporate that development, defer it with the appropriate game-update tag, or intentionally preserve an earlier account; the linter has not made that choice or changed a game-update tag.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed `PAH-vah`. The strongest available guide is the Dunmari Hindi or Indo-Iranian analogue in [[Languages]], used as cultural context rather than proof of the name's language: two syllables, unaspirated p, v, and open ah vowels. Initial stress is provisional, and a Persian-influenced final stress is also possible; exact vowel lengths and stress are not recorded. Accept a reading by adding the chosen `pronunciation` to frontmatter and marking the name entry `documented`, or replace the proposal with the intended pronunciation.
 
 ### DM evidence
 - [[_DM_/Timelines/Old Timeline (Table)]]

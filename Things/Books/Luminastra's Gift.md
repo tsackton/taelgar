@@ -9,12 +9,14 @@ ancestry: Tollish
 author: Thomas Hawke
 created: 1744
 name: "Luminastra's Gift"
+pronunciation: "loo-mih-NAS-trah"
 knownTo: [dufr]
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Luminastra's Gift
+*(loo-mih-NAS-trah)*
 > [!taelgar-header]
 > (Tollish play)
 
@@ -23,7 +25,7 @@ A popular comedic play written by [[Thomas Hawke]], a playwright in [[Tollen]]. 
 The inspiration for this play, according to [[Thomas Hawke]], was in part the rumors and songs from [[Apporia]] of a garden of magical jade beneath the oceans, tended by [[Merfolk]] who could grow names.
 
 %%^Metadata:names:v1%%
-- {name: Luminastra's Gift, language: Tollish, pronunciation: loo-mih-NAS-trah, status: proposed, notes: Luminastra is the whale in Thomas Hawke’s play. Read the name in four syllables with stress on nas.}
+- {name: Luminastra's Gift, language: "unknown", pronunciation: loo-mih-NAS-trah, status: "documented", notes: "While Thomas Hawke is Tollish, it is not entirely clear what language Luminastra is supposed to be."}
 %%^End%%
 
 %%^povNotes:v1%%

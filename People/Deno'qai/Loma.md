@@ -9,6 +9,7 @@ campaignInfo:
 born: 1733
 gender: female
 name: Loma
+pronunciation: "loh-MAH"
 whereabouts: Raha
 knownTo: [grli]
 dm_owner: none
@@ -16,6 +17,7 @@ dm_notes: none
 POV: 1747
 ---
 # Loma
+*(loh-MAH)*
 > [!taelgar-header]
 > (human, Deno'qai, she/her, b. 1733, lives in Raha)
 
@@ -36,7 +38,7 @@ GL Arc 3 notes (sources and constraints)
 %%
 
 %%^Metadata:names:v1%%
-- {name: Loma, language: Deno'qai, pronunciation: loh-MAH, notes: "Proposed loh-MAH uses the Hebrew option in the Deno'qai guidance in [[Languages]], provisionally suggested by her background, with final stress and pure oh/ah vowels. Her name's language and exact in-world reading are unrecorded.", status: proposed}
+- {name: Loma, language: Deno'qai, pronunciation: loh-MAH, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -57,6 +59,5 @@ Temporal coverage: a DR 1747 portrait of Loma as a young scout, with a dated acc
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes `loh-MAH`. This uses the Hebrew option in [[Languages]] for Deno'qai names provisionally from Loma's cultural background: ordinary l/m consonants, a pure oh vowel, ah for a, and final stress. The name's source language is unrecorded, and the alternative Arabic analogue does not uniquely resolve the vowels or stress; no exact in-world rule was found. Confirm or correct the reading. If accepted, add `pronunciation: loh-MAH` to frontmatter and change the entry to `status: documented`, retaining its derivation and `language: unknown` until the language is established.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated header uses `Campaign:GL`, which resolves to `grli` in the campaign registry. The current site exporter compares casefolded literal identifiers without expanding aliases, so changing this marker would switch which campaign exports show the header. After confirming the intended export audience and aligning its configuration, replace only the opening marker `%%^Campaign:grli%%` with `%%^Campaign:grli%%`; preserve the header text and closing marker. This remains a proposal so the existing filtering is preserved.
 %%^End%%

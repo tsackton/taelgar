@@ -7,11 +7,13 @@ typeOf: magical bloodline
 ancestry: Urskan
 partOf: Rodnya
 name: Rodnya Voknaz
+pronunciation: "rod-NYAH vahk-NAHS"
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Rodnya Voknaz
+*(rod-NYAH vahk-NAHS)*
 > [!taelgar-header]
 > (Urskan magical bloodline)
 
@@ -32,7 +34,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Rodnya Voknaz", language: "Urskan", pronunciation: "rod-NYAH vahk-NAHS", status: "proposed", notes: "Rodnya follows rod-NYAH in [[Rodnya]]. Proposed using the Russian analogue for Urskan in [[Languages]]: Voknaz has retained vk/n consonants, and final z devoiced to s. Final stress in Voknaz is tentative; exact in-world phonology and the full name language remain unrecorded."}
+- {name: "Rodnya Voknaz", language: "Urskan", pronunciation: "rod-NYAH vahk-NAHS", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,7 +57,6 @@ Temporal coverage: a broadly modern description of the bloodline, its magical sp
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `rod-NYAH vahk-NAHS`. Rodnya follows rod-NYAH in [[Rodnya]]. Voknaz follows the Russian analogue for Urskan in [[Languages]], with retained consonants and a final z devoiced to s. Final stress in Voknaz is tentative; no exact in-world pronunciation or full-name language is documented in the consulted component and organization sources. Accept or revise, then copy an accepted primary pronunciation to frontmatter and mark the entry documented.
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Philosopher's Information Concerning Rodnya Voknaz]] establishes a defining political distinction absent from the article: the Voknaz have long accepted novja members, unlike opponents who question their place in Ursk. Candidate attributed addition: “According to [[Philosopher's Information Concerning Rodnya Voknaz|the Forgotten Chronicler]], Voknaz has long accepted [[Vargaldi|novja]] members and favors a pragmatic approach to their place in Ursk.” Preserve the source’s attribution and the difference between this policy and the present military-specialization paragraph.
 

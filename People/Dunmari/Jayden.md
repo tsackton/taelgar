@@ -9,6 +9,7 @@ campaignInfo:
 born: 1729
 gender: female
 name: Jayden
+pronunciation: "JAY-den"
 whereabouts:
   - {type: home, location: Karawa}
 knownTo: [dufr]
@@ -17,6 +18,7 @@ dm_notes: none
 POV: 1740s
 ---
 # Jayden
+*(JAY-den)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1729, lives in Karawa)
 
@@ -29,7 +31,7 @@ In April 1748, entered the staff dancing contest prior to the [[Festival of Rebi
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Jayden, language: Dunmari, pronunciation: JAY-den, status: proposed, notes: "Karawa given name. Read ay as in day, with stress on Jay."}
+- {name: Jayden, language: Dunmari, pronunciation: JAY-den, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

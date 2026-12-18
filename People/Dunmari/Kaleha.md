@@ -10,6 +10,7 @@ born: 1699
 gender: female
 title: Head Priest
 name: Kaleha
+pronunciation: "kuh-LEH-hah"
 affiliations:
   - {place: Tokra, type: leader, start: 1742}
 whereabouts: Tokra
@@ -19,6 +20,7 @@ dm_notes: none
 POV: 1740s
 ---
 # Head Priest Kaleha
+*(kuh-LEH-hah)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1699, lives in Tokra)
 
@@ -33,7 +35,7 @@ She has spent the afternoon of July 1st in prayer to Sonkar and will emerge in t
 %%
 
 %%^Metadata:names:v1%%
-- {name: Kaleha, language: Dunmari, pronunciation: kuh-LEH-hah, notes: "Proposal from the Dunmari cultural context and the Hindi analogue in Languages: unaspirated k, a reduced initial a, a steady e vowel without an English ay glide, a sounded h, and final a as ah; vowel length and middle-syllable emphasis remain tentative.", status: proposed}
+- {name: Kaleha, language: Dunmari, pronunciation: kuh-LEH-hah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,7 +57,6 @@ Temporal coverage: a 1740s portrait of Kaleha as head priest and civil administr
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `kuh-LEH-hah` in `Metadata:names:v1`. The Dunmari cultural context points to the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]; this proposal follows Hindi with unaspirated k, a reduced first a, a steady e vowel without an English “ay” glide, an audible h, and final a as “ah.” Vowel lengths and middle-syllable emphasis are tentative; the Latin spelling does not determine them. Accept or revise it, then copy an accepted pronunciation to frontmatter and mark the entry documented. The name's in-world source language remains unknown.
 - [ ] **Warning — coverage.established_fact_missing:** The visible paragraph omits the consequential political decisions recorded in [[Session 36 (DuFr)]] and [[Vision of Govir's research]]. Add a bounded account of her efforts to prevent civil war, or explicitly retain the earlier portrait. Copy-ready text for the dated decision: “On July 2, DR 1748, after a vision of [[Sonkar]] that she interpreted as opposing war between Dunmari, Kaleha asked [[Illyan]] to seek a truce with [[Sura]] while the priests discerned the gods' will.” If adopted, enclose only that sentence in a `Date:1748-07-02` block. Separate copy-ready text for the later reported policy: “In a later letter, [[Govir]] reported that Kaleha had declared [[Tokra]] a city of sanctuary and forbidden weapons within its walls, seeking to prevent bloodshed near Sonkar's Day.” The letter's date is not established in the cited source; establish its date before adding a visibility cutoff. Preserve the distinction between her interpretation and Govir's report. If deferring the update, consider `status/gameupdate/dufr`; if preserving an explicitly earlier article, retain its earlier framing. These content, visibility, and status decisions require human review.
 
 ### DM evidence

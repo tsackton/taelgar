@@ -10,6 +10,7 @@ campaignInfo:
 born: 1705
 gender: male
 name: Basu
+pronunciation: "BAH-soo"
 affiliations: [Lakan mystai]
 whereabouts: Lakan Monastery
 knownTo: [dufr]
@@ -18,6 +19,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Basu
+*(BAH-soo)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1705, lives in Lakan Monastery)
 
@@ -40,7 +42,7 @@ After aiding him in dealing with the power of Arborea in the elven ruins, he has
 %%
 
 %%^Metadata:names:v1%%
-- {name: Basu, language: Dunmari, pronunciation: BAH-soo, status: proposed, notes: "Proposed from the Hindi/Indo-Iranian analogue associated with Dunmari in Languages: b and s retain their ordinary consonant sounds, a is open ah, u is oo, and initial stress is a tentative reading aid. The name's exact language and in-world pronunciation are not established."}
+- {name: Basu, language: Dunmari, pronunciation: BAH-soo, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -61,7 +63,6 @@ Temporal coverage: a DR 1740s portrait of Basu as the Lakan monastery's craftsma
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes **BAH-soo**, using the Dunmari Hindi/Indo-Iranian analogue in [[Languages]]: ordinary b and s consonants, an open ah vowel followed by oo, and tentative initial stress. Neither the precise language of this name nor its vowel lengths and stress are documented; this remains a proposal. Confirm or replace it; if accepted, set `pronunciation: BAH-soo` in frontmatter and change the entry to `status: documented`.
 - [ ] **Suggestion — editorial.public_material_candidate:** The `%%Notes` paragraph beginning “Crotchety and a bit rude” preserves a coherent character sketch about expertise and difficulty finding pupils that is absent from the visible reference. Decide whether to adopt this public-safe addition: “Although knowledgeable about the fabric of reality, Basu is unpopular in the monastery and struggles to find acolytes to train with him.” This would make his working relationships more useful for future scenes. If adopted, remove the repeated workshop and commission summaries from the comment, while retaining distinct item-design guidance privately. This is a proposal for the shared comment's material, not an established addition from the campaign records.
 
 ### DM evidence

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
-tags: [group, status/check/lint]
+tags: [group]
 typeOf: magical bloodline
 ancestry: Urskan
 partOf: Rodnya
@@ -26,31 +26,11 @@ They were once the ninth [[Rodnya]], known as the Rodnya Okolov. However, after 
 %%^Metadata:names:v1%%
 - {name: Eyes of Vedmakov, language: Urskan, pronunciation: vyid-MAH-kuhf, status: documented}
 - {name: Watchers, role: alias, language: Common, status: documented}
-- {name: "Okolov", role: "alias", language: "unknown", pronunciation: "o-KO-lov", status: "proposed", notes: "Pronunciation requires human adoption into shared name metadata. The reading follows the pronunciation in [[Ursk]]."}
-- {name: "Rodnya Okolov", role: "historical", language: "unknown", pronunciation: "rod-NYAH o-KO-lov", status: "proposed", notes: "The historical form is recorded in the article; its complete pronunciation requires human adoption. Combines the singular in [[Rodnya]] with the reading of Okolov in [[Ursk]]."}
+- {name: "Okolov", role: "alias", language: "unknown", pronunciation: "o-KO-lov", status: "documented"}
+- {name: "Rodnya Okolov", role: "historical", language: "unknown", pronunciation: "rod-NYAH o-KO-lov", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a broadly modern account of the Watchers’ role, with campaign-scoped history of the former Rodnya Okolov and its subordination after Rhodar’s betrayal; exact dates for that transition are not established.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter ordering and collection formatting.
-- Added persistent name and temporal metadata; preserved the header version and human attestations.
-- Added the explicit subject name from the existing filename and article identity.
-
-### Validated judgments
-- Confirmed local DM evidence supports the positive attestation; private contents remain outside this report.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** The Okolov and Rodnya Okolov entries await human adoption of their pronunciations.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 94 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 95 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 97 - DM Notes]]
-%%^End%%

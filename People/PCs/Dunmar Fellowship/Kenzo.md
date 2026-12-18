@@ -9,6 +9,7 @@ born: null
 gender: male
 player: David Kong
 name: Kenzo
+pronunciation: "KEN-zoh"
 affiliations:
   - {org: Dunmar Fellowship, type: primary}
 knownTo: [dufr]
@@ -17,6 +18,7 @@ dm_notes: important
 POV: 1748
 ---
 # Kenzo
+*(KEN-zoh)*
 > [!taelgar-header]
 > (human, Dunmari, he/him)
 
@@ -268,7 +270,7 @@ POV: 1748
 ^21d014
 
 %%^Metadata:names:v1%%
-- {name: Kenzo, language: Dunmari, pronunciation: KEN-zoh, notes: "Cautious spelling-based proposal: short e, voiced z, final oh, with first-syllable stress. No recorded pronunciation or name-language attribution was found; Dunmari ancestry alone does not establish the name's language.", status: proposed}
+- {name: Kenzo, language: Dunmari, pronunciation: KEN-zoh, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -295,7 +297,6 @@ Temporal coverage: a DR 1748 character dossier combining childhood and Lakan tra
 
 - [ ] **Warning — coverage.later_material_change:** The account stops with early-campaign experiences, before defining spiritual achievements and relationships. [[Session 89 (DuFr)]] establishes Amil becoming Kenzo’s apprentice; [[dunmari-frontier-135-session-recap]] records the return of Rai’s assembled hand, and [[dunmari-frontier-138-session-recap]] records Kenzo shattering the corrupted core and restoring the Heartroot. These materially change the DR 1748 portrait. Choose whether to update the account and `POV`, defer with the appropriate game-update status, or intentionally preserve the earlier portrait. Copy-ready later account: `By DR 1749, Kenzo had taken [[Amil]] as his apprentice. In [[Limbo]], he returned the assembled jade hand to [[Rai]], completing the quest begun with the fragment he had carried since childhood. At [[Isingue]], he shattered the corrupted fragment of Limbo sustaining the ooze and helped return the [[Heartroot]] to its cistern, where it began cleansing the waters.` The recap’s inferred September 19 restoration date and tentative October endpoint should not become exact biographical dates without review.
 - [ ] **Warning — coverage.later_material_change:** Kenzo’s formative account of leaving Chardon is not followed by his important return as a civic reformer. [[Session 129 (DuFr)]] establishes his land grant and work securing worker representation; [[dunmar-frontier-139-session-recap]] records his remaining commitments as the companions prepare to part. Add a bounded account if adopting the later POV: `In July DR 1749, the [[Mitus Verina Auratan|Magistros]] granted Kenzo ruined properties in the [[Ragwater Basin]] and [[Riverside Quarter]]. Kenzo helped establish the [[Chalyte Refining Corporation]], securing equal board representation for the [[Guild of Chalyte Workers]] and [[Windcallers]], and began planning the recovery of the community where he had grown up. As the fellowship prepared to part, he intended to keep watch on Chardon, help [[Kazuro]] find an apprentice and establish a monastery in [[Apporia]], and continue preserving stories.` Keep the last sentence as intentions, not completed achievements; the farewell’s exact November 3 date is provisional. The same update/defer/preserve decision applies. If retaining the 1748 frame while adding the civic passage, a human may wrap only its July 1749 sentences in `%%^Date:1749-07-09%%` … `%%^End%%`; do not give the later, provisionally dated intentions that July boundary.
-- [ ] **Warning — metadata.names_unresolved_status:** `KEN-zoh` remains proposed in the name block. It is a cautious reading of the spelling, with short e, voiced z, final oh, and first-syllable stress; no attested pronunciation or name-language attribution was found. Dunmari ancestry does not by itself establish the name’s language, so the packet’s Dunmari language analogue is not assigned to this name. Confirm or replace the proposal before accepting it as frontmatter pronunciation.
 - [ ] **Suggestion — editorial.prose_clarity:** The Session 5 and Session 32 visions repeatedly use the full artifact title as though it meant the material jade, producing phrases such as `a [[Jade Piece of Rai's Hand]] hand`, `a hand made of [[Jade Piece of Rai's Hand]]`, and `His other hand, and seemingly part or all of his arm, is made of [[Jade Piece of Rai's Hand]]`. This also causes the three deterministic “hand hand” findings. Review these bounded passages and use material wording where the vision describes a jade body, retaining artifact links for the actual fragment; copy-ready forms include `a jade hand`, `a hand made of jade`, and `His other hand, and seemingly part or all of his arm, is made of jade.` Keep `[[Jade Piece of Rai's Hand|jade fragment]]` for the object Kenzo carries. Also repair the two damaged Session 32 clauses after confirming the intended motion and perception: `or try towards a building` → `or try to move towards a building`; `as of as they grow they are not just themselves` → `as if, as they grow, they are not just themselves`.
 - [ ] **Warning — source.attribution_conflict:** The letter callout says “Letter from Kaeso to Kenzo, Session 61,” while its inner heading links [[Session 67 (DuFr)]]. These are conflicting source labels, distinct from the letter’s written date of September 10, 1748. Confirm the delivery/session attribution and align both headings. If it cannot yet be confirmed, a neutral copy-ready pair is `> [!warning]- Letter from Kaeso to Kenzo` and `> #### Letter from [[Kaeso]] to Kenzo`; preserve the written date and letter text.
 %%^End%%

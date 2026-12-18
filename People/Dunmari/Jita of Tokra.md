@@ -9,6 +9,7 @@ campaignInfo:
 born: 1713
 gender: female
 name: Jita
+pronunciation: "JEE-tah"
 whereabouts:
   - {type: home, location: Varashan}
 knownTo: [dufr]
@@ -17,13 +18,14 @@ dm_notes: color
 POV: 1740s
 ---
 # Jita
+*(JEE-tah)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1713, lives in Varashan)
 
 A Dunmari herder living on the northern plains, north of Tokra. Niece of [[Saka]], and has generally taken charge of helping Saka around camp.
 
 %%^Metadata:names:v1%%
-- {name: Jita, language: Dunmari, pronunciation: JEE-tah, notes: "Proposal from the Dunmari cultural context and the Hindi analogue in Languages: j as in English judge, i as ee, dental t, and final a as ah; the long i and first-syllable emphasis are tentative because the spelling does not encode vowel length or stress.", status: proposed}
+- {name: Jita, language: Dunmari, pronunciation: JEE-tah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -42,6 +44,5 @@ Temporal coverage: a 1740s portrait of Jita as Saka's niece and helper on the pl
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `JEE-tah` in `Metadata:names:v1`. The Dunmari cultural context points to the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]; this proposal follows Hindi, with j as in “judge,” i as “ee,” dental t, and final a as “ah.” The spelling supplies no vowel-length or stress marks, so the long i and first-syllable emphasis are tentative; a short-i reading remains possible. Accept or revise the proposal, then copy an accepted pronunciation to frontmatter and mark the entry documented. The name's in-world source language remains unknown.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. It may represent remembered information or another off-vault source. Retain the attestation unless its owner decides no useful private information remains.
 %%^End%%

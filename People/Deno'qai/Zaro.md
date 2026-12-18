@@ -8,6 +8,7 @@ campaignInfo:
   - {campaign: dufr, type: met, date: 1748-09-06}
 gender: male
 name: Zaro
+pronunciation: "zah-ROH"
 affiliations:
   - {org: "Bek'eni", type: primary}
 whereabouts: Talem
@@ -17,6 +18,7 @@ dm_notes: color
 POV: 1748
 ---
 # Zaro
+*(zah-ROH)*
 > [!taelgar-header]
 > (human, Deno'qai, he/him, lives in Talem)
 
@@ -30,7 +32,7 @@ Zaro was a loyal follower of [[Mezzar]], who he believed to be an elf seeking to
 %%SECRET[v2:40c42aa8dffbf2b90763994c7960db21]%%
 
 %%^Metadata:names:v1%%
-- {name: "Zaro", language: "Deno'qai", pronunciation: "zah-ROH", notes: "Proposed from the Hebrew side of the Deno'qai analogue in Languages: z remains voiced, a is ah, o is oh, and final stress is preferred; the Arabic alternative gives no name-specific stress rule, so this remains tentative.", status: "proposed"}
+- {name: "Zaro", language: "Deno'qai", pronunciation: "zah-ROH", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,7 +53,6 @@ Temporal coverage: Zaro's village leadership and appearance are a September DR 1
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed pronunciation is `zah-ROH`, using voiced z, ah and oh vowels, and final stress from the Hebrew side of the Deno'qai analogue in [[Languages]]. The Arabic alternative does not establish this particular name's stress, and no accepted name-specific pronunciation was found. Accept it in frontmatter and mark the entry `documented`, or provide a correction.
 - [ ] **Warning — identity.header_mismatch:** The header says “of Bek'ena,” while the affiliation metadata, visible prose, [[Bek'eni]], and [[Session 51 (DuFr)]] identify Zaro with the Bek'eni. Regenerate or correct that header phrase to “of Bek'eni”; preserve the existing affiliation metadata.
 
 ### DM evidence

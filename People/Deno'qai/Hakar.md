@@ -10,6 +10,7 @@ gender: male
 campaignInfo:
   - {campaign: grli, type: met, date: 1747-11-21}
 name: Hakar
+pronunciation: "hah-KAHR"
 affiliations:
   - {org: Raha, title: chief, type: leader}
 whereabouts:
@@ -20,6 +21,7 @@ dm_notes: none
 POV: 1740s
 ---
 # Chief Hakar
+*(hah-KAHR)*
 > [!taelgar-header]
 > (human, Deno'qai, he/him, b. 1691, lives in Raha)
 
@@ -30,7 +32,7 @@ He is an older man, in his late 50s, with a graying beard, but still wiry and st
 He is devoted to his village and community and concerned about Chardonian incursions. 
 
 %%^Metadata:names:v1%%
-- {name: "Hakar", language: "Deno'qai", pronunciation: "hah-KAHR", notes: "Using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]], this proposal prefers a Hebrew-like final stress: both a vowels as in father, plain h and k, and an audible r. The exact name language and in-world stress are unrecorded; an Arabic-informed first-stressed reading is also possible.", status: "proposed"}
+- {name: "Hakar", language: "Deno'qai", pronunciation: "hah-KAHR", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,6 +54,5 @@ Temporal coverage: a late-1740s portrait of Hakar as Raha's chief, with an appro
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed pronunciation `hah-KAHR` for Hakar awaits human acceptance. Using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]], this proposal prefers a Hebrew-like final stress: both a vowels as in father, plain h and k, and an audible r. The exact name language and in-world stress are unrecorded; an Arabic-informed first-stressed reading is also possible. Accept this form by setting the name entry to `status: documented` and adding `pronunciation: hah-KAHR` to frontmatter, or provide a corrected pronunciation.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated met-by header uses `Campaign:GL`; [[Campaign Registry]] defines the canonical value `grli`. The site builder’s `website/site_builder/comment_blocks.py` compares campaign identifiers directly after case-folding and does not resolve aliases, so changing this marker can change which exports display the line. Proposal for human approval: after confirming the intended Great Library export visibility, replace only `Campaign:GL` with `Campaign:grli` in that header marker, leaving the enclosed text and closing marker unchanged.
 %%^End%%

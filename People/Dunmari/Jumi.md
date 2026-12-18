@@ -8,6 +8,7 @@ campaignInfo: []
 born: 1745-12-28
 gender: female
 name: Jumi
+pronunciation: "joo-MEE"
 whereabouts: Karawa
 knownTo: [dufr]
 dm_owner: tim
@@ -15,6 +16,7 @@ dm_notes: important
 POV: 1748
 ---
 # Jumi
+*(joo-MEE)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1745, lives in Karawa)
 
@@ -42,7 +44,7 @@ Party saved her and her mother, will be forever grateful. Especially fond of See
 %%
 
 %%^Metadata:names:v1%%
-- {name: Jumi, language: Dunmari, pronunciation: joo-MEE, status: proposed, notes: "Proposal using the Persian option in [[Languages]] for Jumi's Dunmari cultural context: j as in jam, u as oo, i as ee, and final stress. The name's language and exact vowel lengths and stress are not recorded; a Hindi-informed reading could instead favor initial stress."}
+- {name: Jumi, language: Dunmari, pronunciation: joo-MEE, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -63,7 +65,6 @@ Temporal coverage: a DR 1748 portrait of Jumi as a very young child, with a date
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry proposes `joo-MEE`. The Persian option in [[Languages]] supplies a cultural analogue for this Dunmari name context: `j` as in "jam," `u` as "oo," `i` as "ee," and final stress. The source language and exact in-world vowel lengths and stress are unrecorded; a Hindi-informed reading could favor initial stress instead. If accepted, add `pronunciation: joo-MEE` to frontmatter and set the name entry's `status` to `documented`; otherwise revise the proposal and its derivation.
 - [ ] **Warning — correctness.date_conflict:** The dated paragraph says "In the spring of 1748," but [[Session 28 (DuFr)]] explicitly places the kidnapping in February, consistent with the hidden Notes comment's early-February start. Review the seasonal wording and use the established month to make the chronology clear. Copy-ready replacement for the opening clause: "In February 1748, Jumi was kidnapped by the hag [[Agata]], and partially turned to wood." Preserve the existing Date block unless a separate visibility change is approved.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The final `Notes` comment repeats the visible daughter relationship, partial wooden transformation, and rescue by Seeker. Keep the distinct appearance, mechanical characterization, and roleplaying guidance, but remove the duplicated relationship and rescue passages. Retain the more specific captivity timing as a short editorial note until the date above is resolved. The statements predicting what Jumi will remember should remain private guidance, not become public facts. This bounded split reduces duplicate accounts without discarding the comment's distinct material.
 

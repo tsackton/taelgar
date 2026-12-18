@@ -9,6 +9,7 @@ campaignInfo:
 born: 1724
 gender: male
 name: Havdar
+pronunciation: "hav-DAAR"
 affiliations:
   - {org: "Havdar's Warband", type: leader, title: Commander}
 whereabouts:
@@ -21,6 +22,7 @@ dm_notes: important
 POV: 1748
 ---
 # Havdar
+*(hav-DAAR)*
 > [!taelgar-header]
 > (human, Dunmari, he/him, b. 1724)
 
@@ -65,7 +67,7 @@ Havdar is tall, imposing, and rugged, shaped by the relentless sun and winds of 
 %%SECRET[v2:2efb0c3bf03d749a162348cb77bc9589]%%
 
 %%^Metadata:names:v1%%
-- {name: Havdar, language: Dunmari, pronunciation: "hav-DAAR", notes: "Proposed from his Dunmari cultural context and the Hindi/Persian analogue in [[Languages]], favoring a Persian-style reading: short first a, long final a, v, a tapped r, and final prominence. The name's language, exact vowels, and stress are not explicitly recorded.", status: proposed}
+- {name: Havdar, language: Dunmari, pronunciation: "hav-DAAR", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -88,7 +90,6 @@ Temporal coverage: a late-DR 1748 portrait of Havdar as Sura's chief general, wi
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new Havdar entry proposes `hav-DAAR`. [[Languages]] gives Dunmari a Hindi or other Indo-Iranian (Persian) analogue; this proposal favors a Persian-style reading with a short first a, long final a, v, tapped r, and final prominence. This is cultural guidance, not established in-world phonology, and the name's language remains `unknown`. Accept or revise the proposal; on acceptance, copy the agreed pronunciation to frontmatter and mark the entry `documented`.
 - [ ] **Warning — correctness.cross_note_conflict:** `born: 1724` makes Havdar about fourteen around DR 1738. [[Wellby#Journey with Havdar|Wellby's account of the Session 32 journey]] instead remembers the royal visit about ten years before DR 1748, when Havdar was “in his late teens.” The target's Sura relationship also calls him a teenager when she disappeared in DR 1740. These approximate recollections do not establish one safe replacement birth year. Confirm the birth year and the intended age at the visit/disappearance together; preserve the source account and do not derive a new exact year solely from “about 10 years ago.”
 - [ ] **Warning — temporal.mixed_viewpoints:** The Sura relationship says Havdar supports her claim “even if it leads to civil war,” but Events already records his participation in the December 1748 [[Battle of Tokra]], part of the [[Sibling War]]. Choose a coherent retrospective or explicitly earlier framing. For the late-1748 portrait, replace that sentence with: “Their bond is strong, and he supported her claim against her brother during the [[Sibling War]].”
 - [ ] **Warning — coverage.later_material_change:** The article stops at the Battle of Tokra and omits Havdar's subsequent border command. [[Session 90 (DuFr)]] records Sura's February 1, 1749 report that he was fortifying Dunmar's northwestern border along the [[Myraeni Gap]]; [[Havdar's Warband]] also records his force's later role as Sura's elite guard based in Tokra. This gives his command a later setting and purpose beyond the eastern frontier and the contest for the throne. Decide whether to update the article and POV, defer with `status/gameupdate/dufr`, or intentionally retain the late-1748 portrait and remove that tag after human review. If updating, a bounded addition is: “By early DR 1749, Havdar was fortifying Dunmar's northwestern border along the [[Myraeni Gap]]. His [[Havdar's Warband|warband]] developed into Nayan [[Sura]]'s elite guard, based in [[Tokra]].”

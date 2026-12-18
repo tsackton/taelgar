@@ -10,6 +10,7 @@ title: Samraat
 died: 1460
 name: Dharajun Jita
 aliases: [Samraat Jita]
+pronunciation: "dhuh-RAH-jun JEE-tah"
 affiliations:
   - {org: Dharajun Dynasty, type: primary}
   - {org: Dunmar, start: 1402, type: leader}
@@ -22,6 +23,7 @@ dm_notes: color
 POV: modern
 ---
 # Samraat Dharajun Jita
+*(dhuh-RAH-jun JEE-tah)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1386, d. 1460)
 
@@ -32,7 +34,7 @@ Jita was born in the empty plains of northwestern Dunmar, near current-day [[Son
 Her primary court was based in Tokra, which grew dramatically during the 57 years of her rule.
 
 %%^Metadata:names:v1%%
-- {name: "Dharajun Jita", language: "Dunmari", pronunciation: "dhuh-RAH-jun JEE-tah", notes: "The Dunmari cultural context uses the Hindi or Persian analogue in [[Languages]]. This proposal favors Hindi: dh is a breathy voiced d, j is as in judge, i is read ee, and a is rendered ah or an unstressed uh. The preferred stress and vowel lengths are tentative; a Persian adaptation would normally lose the dh aspiration.", status: "proposed"}
+- {name: "Dharajun Jita", language: "Dunmari", pronunciation: "dhuh-RAH-jun JEE-tah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -53,7 +55,6 @@ Temporal coverage: modern retrospective account of Jita’s birth, victories, fo
 
 - [ ] **Warning — correctness.cross_note_conflict:** The Dunmar leadership affiliation starts in DR 1402, whereas [[Dunmar#Dharajun Dynasty]] dates the dynasty’s foundation to DR 1403. The prose separates her DR 1402 victories from a proclamation soon afterward, and its 57-year reign ending in DR 1460 also fits DR 1403. Confirm the accession date; if the dynasty chronology is intended, use `{org: Dunmar, start: 1403, type: leader}` while retaining the DR 1402 victories.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `dhuh-RAH-jun JEE-tah`. The Dunmari cultural context uses the Hindi or Persian analogue in [[Languages]]. This proposal favors Hindi: dh is a breathy voiced d, j is as in judge, i is read ee, and a is rendered ah or an unstressed uh. The preferred stress and vowel lengths are tentative; a Persian adaptation would normally lose the dh aspiration. Confirm or revise the pronunciation, then mark the entry documented and copy the accepted primary pronunciation to frontmatter.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

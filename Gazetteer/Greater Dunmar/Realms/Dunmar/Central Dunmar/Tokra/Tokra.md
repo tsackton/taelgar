@@ -5,12 +5,14 @@ tags: [place, status/cleanup/text, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Tokra
+pronunciation: "TOHK-raa"
 whereabouts: Central Dunmar
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Tokra
+*(TOHK-raa)*
 > [!taelgar-header]
 > (city, in Central Dunmar)
 
@@ -98,7 +100,7 @@ The horse herders and traders descended from the Dharajun rulers remain prominen
 
 
 %%^Metadata:names:v1%%
-- {name: Tokra, language: Dunmari, pronunciation: "TOHK-raa", status: proposed, notes: "The source language is not established. The Dunmari cultural context supplies the Hindi or other Indo-Iranian (Persian) guidance in [[Languages]]; this Hindi-leaning proposal retains unaspirated t and k, reads o as oh and final a as ah, and uses a tapped r. Initial prominence and vowel lengths are tentative; no exact in-world phonology or etymology is established."}
+- {name: Tokra, language: Dunmari, pronunciation: "TOHK-raa", status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -129,7 +131,6 @@ Temporal coverage: broadly modern geography and civic institutions, with histori
 **Underdeveloped**: The article describes Tokra's landmarks and early history, but omits its central modern political state: Sura's victory in the Sibling War, the subsequent attack and defense during the Chardon-Dunmar War, and the settlement placing central Dunmar under Sura. One compact, dated recent-history paragraph would close this established gap. No separate uninvented central dimension is asserted.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `TOHK-raa` in the persistent name entry. The name's source language is not established, so `language: unknown` is retained. The Dunmari cultural context supplies the Hindi or other Indo-Iranian (Persian) analogue in [[Languages]]; this proposal favors a Hindi-like reading with unaspirated t and k, o as oh, a tapped r, and final a as ah. Initial prominence and vowel lengths are tentative, and the Persian alternative does not establish exact in-world phonology. Accept or revise the proposal; if accepted, set frontmatter `pronunciation: TOHK-raa` and mark the name entry `status: documented`.
 
 - [ ] **Warning — metadata.map_location_missing:** The required settlement map block now has its typed entry, but the world-map position is unknown. Supply the established locator in `locations: [{map: world, locator: <confirmed locator>}]`; do not substitute a local-area-map grid coordinate or guess a world position.
 

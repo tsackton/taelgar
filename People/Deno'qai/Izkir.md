@@ -8,6 +8,7 @@ gender: male
 campaignInfo:
   - {campaign: grli, type: met, date: 1748-02-01}
 name: Izkir
+pronunciation: "iz-KEER"
 affiliations:
   - {org: Bita, title: godcaller, type: member}
 whereabouts:
@@ -20,6 +21,7 @@ dm_notes: none
 POV: 1740s
 ---
 # Izkir
+*(iz-KEER)*
 > [!taelgar-header]
 > (human, Deno'qai, he/him, lives in Highveil Forest)
 
@@ -40,7 +42,7 @@ Izkir is a Deno'qai godcaller from the [[Highveil Forest]], associated with [[Bi
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Izkir", language: "Deno'qai", pronunciation: "iz-KEER", notes: "Using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]], this proposal prefers a Hebrew-like final stress: initial i as in bit, z as in zoo, k as in key, and final ir approximately eer with an audible r. The vowel length and exact name language are unrecorded, so this remains a proposal.", status: "proposed"}
+- {name: "Izkir", language: "Deno'qai", pronunciation: "iz-KEER", notes: "nitial i as in bit, z as in zoo, k as in key, and final ir approximately eer with an audible r", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -61,7 +63,6 @@ Temporal coverage: Izkir's godcaller role is described from the late-1740s campa
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed pronunciation `iz-KEER` for Izkir awaits human acceptance. Using the Deno'qai cultural context and the Hebrew-or-Arabic analogue in [[Languages]], this proposal prefers a Hebrew-like final stress: initial i as in bit, z as in zoo, k as in key, and final ir approximately eer with an audible r. The vowel length and exact name language are unrecorded, so this remains a proposal. Accept this form by setting the name entry to `status: documented` and adding `pronunciation: iz-KEER` to frontmatter, or provide a corrected pronunciation.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The third bullet under the `Campaign:none` DM notes repeats the public opening sentence’s identification of Izkir with [[Bita]]. Replace only that bullet with `- Sources for the public description: [[Great Library Session Notes - Arc 4]]; [[Bita]].` This preserves its provenance without repeating the public fact. Retain the distinct dated chronology and other private campaign guidance separately; no private guidance is proposed for public adoption.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated met-by header uses `Campaign:GL`; [[Campaign Registry]] defines the canonical value `grli`. The site builder’s `website/site_builder/comment_blocks.py` compares campaign identifiers directly after case-folding and does not resolve aliases, so changing this marker can change which exports display the line. Proposal for human approval: after confirming the intended Great Library export visibility, replace only `Campaign:GL` with `Campaign:grli` in that header marker, leaving the enclosed text and closing marker unchanged.
 %%^End%%

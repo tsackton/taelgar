@@ -25,8 +25,8 @@ Standard cartographic name in Chardon is the Sukal Plains. In Dunmar would often
 %%
 
 %%^Metadata:names:v1%%
-- {name: Sukal Plains, role: primary, language: Dunmari, pronunciation: su-KAHL, notes: The authored naming comment identifies this as the standard cartographic name in Chardon., status: documented}
-- {name: "Sukalan", role: "local", language: "Dunmari", pronunciation: "su-KAHL-uhn", meaning: "Sukal Lands or Sukal Country", notes: "The authored naming comment describes this form as Dunmari usage and gives the translations, but it has not been adopted into visible prose. The proposal retains the accepted su-KAHL component in [[Sukal]] and treats the final an as an unstressed uhn, preferring a Hindi-like schwa under the Dunmari Hindi-or-other-Indo-Iranian guidance in [[Languages]]. A more open Persian-like ahn is possible; exact vowel quality and the language of this name remain unestablished.", status: "proposed"}
+- {name: Sukal Plains, role: primary, language: Dunmari, pronunciation: su-KAHL, notes: "The standard cartographic name in Chardon.", status: documented}
+- {name: "Sukalan", role: "local", language: "Dunmari", pronunciation: "su-KAHL-ahn", meaning: "Sukal Lands or Sukal Country", notes: "Dunmari name ", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -47,7 +47,6 @@ Temporal coverage: a broadly modern description of the arid plains south of Tokr
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `Sukalan: su-KAHL-uhn`. [[Sukal]] supplies the accepted component `su-KAHL`. The local form preserves that component and prefers an unstressed Hindi-like final schwa under the Dunmari analogue in [[Languages]], while a Persian-like final “ahn” is also possible. Exact local vowel quality is unestablished.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The scan and bounded variant search covered Sukal Plains, Sukal Lands, Sukalan, and plains south of Tokra. Retain or revise the human attestation after checking off-vault or unrecorded information.
 - [ ] **Suggestion — editorial.public_material_candidate:** The authored `%% names` comment preserves a coherent naming account absent from the visible article, but ordinary comments are noncanonical. Human adoption would explain the region's existing aliases and local usage. Proposed public addition: “In Chardon, this region is known as the Sukal Plains. In Dunmar, it is often called Sukalan, translated as ‘Sukal Lands’ or ‘Sukal Country’.” Approve or revise that account before adding it; afterward, remove only duplicated naming explanation from the comment while retaining distinct editorial guidance.
 %%^End%%

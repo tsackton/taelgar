@@ -1,18 +1,22 @@
 ---
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
-tags: [group, status/check/lint]
+tags: [group, status/check/mike]
 typeOf: family
 typeOfAlias: noble family
 name: House of Teckberg
+pronunciation: "TEK-berg"
 whereabouts: Sembara
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The House of Teckberg
+*(TEK-berg)*
 > [!taelgar-header]
 > (noble family)
+
+%% @Mike: check pronunciation - also using English-flavored version as other Sembaran houses %%
 
 A cadet branch of the [[House of Sewick]]. 
 
@@ -33,24 +37,10 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "House of Teckberg", language: "Sembaran", pronunciation: "TEK-berg", status: "proposed", notes: "Proposal favoring the English strand of the Sembaran analogue in [[Languages]] for the title and Teckberg: short e, ck as k, hard g and initial stress, with the ordinary English House of. A French-influenced tek-BEHR is another possible adaptation. Neither name language nor exact pronunciation is documented in [[Gyles of Teckberg]]."}
+- {name: "House of Teckberg", language: "Sembaran", pronunciation: "TEK-berg", status: "documented", notes: "Proposal favoring the English strand of the Sembaran analogue in [[Languages]] for the title and Teckberg: short e, ck as k, hard g and initial stress, with the ordinary English House of. A French-influenced tek-BEHR is another possible adaptation. Neither name language nor exact pronunciation is documented in [[Gyles of Teckberg]]."}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern identification of the house as a cadet branch of the House of Sewick; its founding history is not developed in the visible article.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter ordering and formatting; added supported primary name and temporal metadata.
-- Canonicalized the private sentinel after verifying identical current and legacy export output.
-
-### Validated judgments
-- The cadet-branch identification performs a bounded genealogical reference role; the family-tree comment records limited development and does not establish an adopted account of political power.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Review `TEK-berg` in the name block. This favors the English strand of the Sembaran analogue in [[Languages]]: ordinary House of, short e, ck as k, hard g and initial Teckberg stress. A French-influenced tek-BEHR is possible. [[Gyles of Teckberg]] supplies no accepted pronunciation; the name language and pronunciation remain unconfirmed. Accept or replace the proposal before copying the value to frontmatter and marking the entry documented.
-%%^End%%

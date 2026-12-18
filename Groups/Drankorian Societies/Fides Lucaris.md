@@ -6,11 +6,13 @@ tags: [group, status/check/lint]
 typeOf: secret society
 ancestry: Drankorian
 name: Fides Lucaris
+pronunciation: "FEE-dehs loo-KAH-rees"
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # Fides Lucaris
+*(FEE-dehs loo-KAH-rees)*
 > [!taelgar-header]
 > (Drankorian secret society)
 
@@ -19,7 +21,7 @@ The Fides Lucaris was a Drankorian secret society associated with clandestine ac
 %%SECRET[v2:f416bc0b6475126c7fd7fd45cedb3de2]%%
 
 %%^Metadata:names:v1%%
-- {name: Fides Lucaris, language: Drankorian, pronunciation: FEE-dehs loo-KAH-rees, status: proposed, notes: Pronunciation recorded in this note’s private naming material.}
+- {name: Fides Lucaris, language: Drankorian, pronunciation: FEE-dehs loo-KAH-rees, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -43,7 +45,6 @@ Temporal coverage: a modern retrospective of a Drankorian secret society; the vi
 ### Open findings
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Drankorian Empire#Drankorian Secret Societies]] identifies the Fides Lucaris with Helea’s losing side in the civil war, describes an apparently cross-species alliance, and distinguishes the sparse historical record from its actual activities. [[Arheste#Arheste's Story]] describes a guerrilla band active during the civil war and later cooperation in defending Rostaurë; [[Session 86 (DuFr)]] records an agent’s testimony about attempting to free a captive elemental. The current phrase “in the years following” leaves the wartime role and political identity unclear. Candidate replacement for the visible introduction: “The Fides Lucaris was a Drankorian secret society associated with [[Helea]] and the losing side of the [[Drankorian Civil War]]. It appears to have been a cross-species alliance including humans and elves. Its later activities are poorly documented in surviving historical records, which chiefly record the execution or exile of captured members.” If adding the campaign testimony, retain its narrower audience in a proposed `Campaign:dufr` block: “According to [[Arheste]], a band including her daughter kept a guerrilla resistance alive in Helea’s name during the civil war, and the Fides Lucaris later aided the defense of [[Rostaure|Rostaurë]]. An unnamed [[Fides Lucaris spy|agent]] also attempted to free an elemental imprisoned by the [[Occulta Ludum]], destroying two of its anchors before [[Drusilia]] killed her, according to the agent’s [[Session 86 (DuFr)|testimony after death]].” These are proposals; neither prose nor audience blocks were changed.
-- [ ] **Warning — pronunciation.missing_or_exception:** The non-English group name lacks a shareable accepted pronunciation. The recorded private naming material is supplied only in the private handoff; review it there before authorizing its transfer into frontmatter and the persistent name entry. No replacement sound sequence is invented or published to bypass that privacy boundary.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Circular Island/OLD/adventure_overview]]
