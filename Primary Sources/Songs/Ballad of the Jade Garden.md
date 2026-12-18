@@ -58,7 +58,7 @@ Merfolk's whisper, ocean's call,
 In the jade, the names of all.
 
 %%^Metadata:names:v1%%
-- {name: Ballad of the Jade Garden, language: Common, status: inferred}
+- {name: Ballad of the Jade Garden, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

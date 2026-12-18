@@ -40,5 +40,5 @@ Temporal coverage: DR 1747–1748. This describes the Silver Tempests' manor dur
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Tempest Towers, role: primary name, language: Common, status: inferred, notes: descriptive plain-English title}
+- {name: Tempest Towers, language: Common, status: documented}
 %%^End%%

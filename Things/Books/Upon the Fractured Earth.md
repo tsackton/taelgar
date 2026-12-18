@@ -19,7 +19,7 @@ POV: modern
 *Upon the Fractured Earth* is an ancient treatise that survives only in fragments. It argues that even a brief portal to the [[Abyss]] can blight the land, twisting plants, imbuing stones with whispers of madness, and leaving scars that may endure for centuries.
 
 %%^Metadata:names:v1%%
-- {name: Upon the Fractured Earth, language: Common, status: inferred}
+- {name: Upon the Fractured Earth, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

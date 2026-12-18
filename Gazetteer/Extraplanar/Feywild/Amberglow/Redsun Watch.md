@@ -25,7 +25,7 @@ According to [[Lirien|Lirien]], who was the Lanternkeeper of Redsun Watch, some 
 %%SECRET[v2:23366c3f52dc1d5737e66eea6b4fe0a3]%%
 
 %%^Metadata:names:v1%%
-- {name: Redsun Watch, language: Common, status: inferred, notes: descriptive Common name}
+- {name: Redsun Watch, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -7,12 +7,14 @@ typeOf: wondrous item
 subTypeOf: magic
 ancestry: Dunmari
 name: "Aagir's Everlight"
+pronunciation: AA-gir
 knownTo: [dufr]
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Aagir's Everlight
+*(AA-gir)*
 > [!taelgar-header]
 > (Dunmari magic wondrous item)
 
@@ -23,7 +25,7 @@ The flame that burns on these spear points never goes out and does not give off 
 %% simply a holy symbol / statuette enchanted with the Continual Light spell %%
 
 %%^Metadata:names:v1%%
-- {name: "Aagir's Everlight", language: "Common"}
+- {name: Aagir's Everlight, language: Dunmari, pronunciation: AA-gir, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

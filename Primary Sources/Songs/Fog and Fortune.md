@@ -59,7 +59,7 @@ The merfolk sing, twixt wave and dune,
 The merfolk sing, a sailor's boon
 
 %%^Metadata:names:v1%%
-- {name: Fog and Fortune, language: Common, status: inferred}
+- {name: Fog and Fortune, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

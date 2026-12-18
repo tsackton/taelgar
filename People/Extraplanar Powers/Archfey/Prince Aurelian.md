@@ -25,9 +25,9 @@ Prince Aurelian, known as the Golden Prince, the Hearthkeeper, and the Sunbound 
 
 %%^Metadata:names:v1%%
 - {name: "Prince Aurelian", language: "Sylvan", pronunciation: "PRINSS aw-REE-lee-un", notes: "Cautious spelling-based proposal: ordinary Prince, aw for Au, ee for stressed re, and lee-un for lian; no source establishes the name language or an adopted pronunciation.", status: "documented"}
-- {name: "Golden Prince", role: "alias", language: "Common"}
-- {name: "Hearthkeeper", role: "alias", language: "Common"}
-- {name: "Sunbound Oracle", role: "alias", language: "Common"}
+- {name: Golden Prince, role: alias, language: Common, status: documented}
+- {name: Hearthkeeper, role: alias, language: Common, status: documented}
+- {name: Sunbound Oracle, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

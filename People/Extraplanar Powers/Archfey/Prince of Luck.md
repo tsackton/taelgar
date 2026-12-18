@@ -25,8 +25,8 @@ POV: modern
 The Prince of Luck, known as the Chanceweaver, is the ruler of the domain of Fortune’s Rest, and a charming gambler ruling over an endless casino court.
 
 %%^Metadata:names:v1%%
-- {name: Prince of Luck, role: primary, language: Common, status: inferred}
-- {name: Chanceweaver, role: alias, language: Common, status: inferred}
+- {name: Prince of Luck, role: primary, language: Common, status: documented}
+- {name: Chanceweaver, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

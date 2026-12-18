@@ -18,7 +18,7 @@ Though many mortals of the Material Plane think little of elementals beyond thei
 
 
 %%^Metadata:names:v1%%
-- {name: Elementals, language: Common, status: inferred}
+- {name: Elementals, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -31,7 +31,7 @@ Traded to [[Fausto]] as part of the deal for [[Hralgar's Eyes]]. Kept by [[Faust
 %%SECRET[v2:12f2cd58866a6344d8909691564dc5d8]%%
 
 %%^Metadata:names:v1%%
-- {name: Pandemonium Scroll, language: Common, status: inferred, notes: "Ordinary English descriptive title; this does not identify the language of the scroll's text."}
+- {name: Pandemonium Scroll, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -91,7 +91,7 @@ Under open skies.
 Family divine, together we stand.
 
 %%^Metadata:names:v1%%
-- {name: Praise the Divine Family, language: Common, status: inferred}
+- {name: Praise the Divine Family, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

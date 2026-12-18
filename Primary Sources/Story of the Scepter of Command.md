@@ -33,7 +33,7 @@ POV: modern
 *But the howls are trapped, for the mystical will of the people of the land of the desert is strong, was strong, will be strong.*
 
 %%^Metadata:names:v1%%
-- {name: The Story of the Scepter of Command, role: translated, language: Common, notes: "The note explicitly presents an English translation; this records the displayed title form rather than the original Halfling title.", status: inferred}
+- {name: The Story of the Scepter of Command, role: translated, language: Common, notes: The note explicitly presents an English translation; this records the displayed title form rather than the original Halfling title., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

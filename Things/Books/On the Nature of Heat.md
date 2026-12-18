@@ -20,7 +20,7 @@ POV: modern
 *On the Nature of Heat* is a famous Drankorian work of natural history. Although not primarily a planar treatise, it provides the best-known summary of [[Frostfell]] as a land of bitter cold, ice fields, freezing pools, glaciers, icebergs, and endless storms of snow and wind.
 
 %%^Metadata:names:v1%%
-- {name: On the Nature of Heat, language: Common, status: inferred}
+- {name: On the Nature of Heat, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -27,7 +27,7 @@ See: [[Great Library Session Notes - Arc 1]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Deepwater Scroll, language: Common}
+- {name: Deepwater Scroll, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

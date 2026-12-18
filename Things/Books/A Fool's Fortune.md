@@ -20,7 +20,7 @@ POV: modern
 A Drankorian play about a merchant who gets lost in the [[Feywild]] and slowly loses all his money to a variety of fey tricksters, thinking he is getting richer and richer all the time.
 
 %%^Metadata:names:v1%%
-- {name: A Fool's Fortune, language: Common, status: inferred}
+- {name: A Fool's Fortune, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

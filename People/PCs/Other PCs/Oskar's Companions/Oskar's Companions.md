@@ -18,7 +18,7 @@ Oskar's Companions are the adventurers connected to the dwaren ranger [[Oskar]] 
 In addition to [[Oskar]], [[Stoneclaw]], and [[Riswynn]], other companions included [[Agnor]], [[Ken-to|Ken-To]], [[Ghemdorn]], and [[Eva]].
 
 %%^Metadata:names:v1%%
-- {name: "Oskar's Companions", language: Common}
+- {name: Oskar's Companions, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

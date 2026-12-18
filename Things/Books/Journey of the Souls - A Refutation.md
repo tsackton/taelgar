@@ -18,7 +18,7 @@ POV: modern
 %% no details about the refutation's author or arguments is invented %%
 
 %%^Metadata:names:v1%%
-- {name: "Journey of the Souls: A Refutation", language: Common, status: inferred}
+- {name: "Journey of the Souls: A Refutation", language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

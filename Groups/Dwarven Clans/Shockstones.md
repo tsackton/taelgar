@@ -31,7 +31,7 @@ heading: false
 ```
 
 %%^Metadata:names:v1%%
-- {name: Shockstone Clan, language: Common}
+- {name: Shockstone Clan, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

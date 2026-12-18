@@ -40,7 +40,7 @@ Open questions:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Plane of Creation, language: Common, status: inferred, notes: Plain Common theological-cosmology title.}
+- {name: Plane of Creation, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

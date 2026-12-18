@@ -27,7 +27,7 @@ It is said that from the moment a living being dies on the material plane, it on
 The author speculates on the metaphysics of the choice of the gods, and how souls are claimed, for some time, without any firm conclusions.
 
 %%^Metadata:names:v1%%
-- {name: Journey of the Souls, language: Common, status: inferred}
+- {name: Journey of the Souls, language: Common, status: documented}
 - {name: Journeys of Souls, role: alternate translation of the title, language: Common, status: documented}
 %%^End%%
 

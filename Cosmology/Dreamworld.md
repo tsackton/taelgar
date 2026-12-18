@@ -40,7 +40,7 @@ Some notable Dunmar Frontier Dreamworld experiences:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Dreamworld, language: Common}
+- {name: Dreamworld, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

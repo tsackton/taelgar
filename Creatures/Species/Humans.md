@@ -131,7 +131,7 @@ Now, the world is a place shaped by these catastrophes, and by human resilience 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Humans, language: Common}
+- {name: Humans, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

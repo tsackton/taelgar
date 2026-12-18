@@ -34,7 +34,7 @@ The Heart of the Mountain is perhaps the most well-known of the [[Divine Realms]
 *See also: [[Dwarven Religious Practice]].*
 
 %%^Metadata:names:v1%%
-- {name: Heart of the Mountain, language: Common}
+- {name: Heart of the Mountain, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

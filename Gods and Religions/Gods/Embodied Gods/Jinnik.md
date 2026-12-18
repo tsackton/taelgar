@@ -21,7 +21,7 @@ Jinnik is also associated with the plane of [[Pandemonium]].
 
 %%^Metadata:names:v1%%
 - {name: Jinnik, language: unknown, pronunciation: JIN-ik, status: documented}
-- {name: Mad One, language: Common}
+- {name: Mad One, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

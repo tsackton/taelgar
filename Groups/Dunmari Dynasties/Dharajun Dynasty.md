@@ -32,7 +32,7 @@ heading: false
 
 %%^Metadata:names:v1%%
 - {name: Dharajun dynasty, role: primary, language: "Dunmari", pronunciation: "dhuh-RAH-jun", status: "documented", notes: "dh as a breathy voiced d, j as in judge, the medial a as ah, and unstressed vowels as uh"}
-- {name: Dynasty of the Horse, role: alias, language: Common, status: inferred, notes: "This descriptive title is recorded in [[Dunmari Government]]; its displayed form is ordinary English."}
+- {name: Dynasty of the Horse, role: alias, language: Common, notes: "This descriptive title is recorded in [[Dunmari Government]].", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ The Unstable Sphere is an ancient work on [[Limbo]], already a lost tome even du
 The text depicts [[Limbo]] as utterly unstable, with solid matter and even the air itself prone to sudden transformation, trapping travelers unless held in check by extraordinary concentration. Much of its argument concerns whether Limbo’s instability lies in mutable geometry or in ceaseless metamorphosis of substance, themes that shaped later metaphysical debates.
 
 %%^Metadata:names:v1%%
-- {name: The Unstable Sphere, role: translated, language: Common, status: inferred}
+- {name: The Unstable Sphere, role: translated, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

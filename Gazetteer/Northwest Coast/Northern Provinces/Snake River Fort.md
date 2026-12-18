@@ -27,7 +27,7 @@ DM Notes: [[Border Fort - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Snake River Fort, language: Common}
+- {name: Snake River Fort, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

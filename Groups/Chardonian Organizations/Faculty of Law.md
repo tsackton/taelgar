@@ -18,7 +18,7 @@ POV: modern
 The Faculty of Law is one of the five graduate faculties of the [[University of Chardon]].
 
 %%^Metadata:names:v1%%
-- {name: Faculty of Law, role: primary, language: Common, status: inferred, notes: Plain-English descriptive institutional title; no pronunciation guide is needed.}
+- {name: Faculty of Law, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

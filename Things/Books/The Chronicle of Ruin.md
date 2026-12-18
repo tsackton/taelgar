@@ -18,7 +18,7 @@ POV: modern
 *The Chronicle of Ruin* is the most comprehensive known collection of tales concerning the [[Abyss]]. It describes the Abyss as a place of endless decay, ruined fortresses, collapsing kingdoms, rivers of blood, shifting landscapes, and layers spiraling downward into the domains of demon lords.
 
 %%^Metadata:names:v1%%
-- {name: The Chronicle of Ruin, language: Common, status: inferred}
+- {name: The Chronicle of Ruin, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

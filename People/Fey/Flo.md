@@ -24,7 +24,7 @@ Flo is a young foxling of the [[Thornweald]], and [[Kip]]'s sister. She is curio
 %%
 
 %%^Metadata:names:v1%%
-- {name: Flo, language: Common}
+- {name: Flo, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

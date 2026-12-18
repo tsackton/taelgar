@@ -37,7 +37,7 @@ In the "Into the Chasm" miniseries the idea of a large planar stabilizing artifa
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Great Chasm, language: Common, status: inferred}
+- {name: Great Chasm, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

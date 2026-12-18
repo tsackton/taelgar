@@ -20,7 +20,7 @@ A quiet place known for its fried trout. This inn is where the villagers from [[
 The building was originally built in 1709 after a bad flood damaged [[The Fox's Flagon]] and [[The Bandit’s End]], originally as a temporary venture, by an offshoot of the [[Stonebridges]]. It was sold in 1711 to the Farnham family.
 
 %%^Metadata:names:v1%%
-- {name: "The River's Blessing", language: Common }
+- {name: The River's Blessing, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

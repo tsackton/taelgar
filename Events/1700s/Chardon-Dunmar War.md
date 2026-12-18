@@ -82,7 +82,7 @@ The treaty ended the open war, but not its consequences. In Chardon, Fausto's fa
 %%SECRET[v2:bd0db4f3351dbfed625bbab96e189ba8]%%
 
 %%^Metadata:names:v1%%
-- {name: Chardon-Dunmar War, role: primary, language: Common, status: inferred, notes: descriptive Common title formed from the two belligerent realms}
+- {name: Chardon-Dunmar War, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

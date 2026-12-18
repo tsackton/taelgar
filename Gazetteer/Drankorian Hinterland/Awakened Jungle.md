@@ -43,7 +43,7 @@ DM Notes (private):
 
 
 %%^Metadata:names:v1%%
-- {name: Awakened Jungle, role: primary, language: Common, status: inferred, notes: Descriptive plain-Common name.}
+- {name: Awakened Jungle, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

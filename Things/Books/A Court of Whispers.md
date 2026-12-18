@@ -20,7 +20,7 @@ POV: modern
 *A Court of Whispers* is a tragedy about Avim of Cedrano, who enters a strange fey court full of games of chance and rare delicacies. Avim believes he spends only an afternoon there, but returns to [[Cedrano]] to find that ten years have passed.
 
 %%^Metadata:names:v1%%
-- {name: A Court of Whispers, role: primary, language: Common, status: inferred}
+- {name: A Court of Whispers, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

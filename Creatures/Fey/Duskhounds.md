@@ -17,7 +17,7 @@ POV: modern
 Duskhounds are fearsome [[Fey|fey]] who serve [[Lord Umbraeth]] as hunters and enforcers. They appear as gaunt, antlered humanoids cloaked in dark, ragged garments.
 
 %%^Metadata:names:v1%%
-- {name: Duskhounds, language: Common}
+- {name: Duskhounds, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

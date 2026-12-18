@@ -28,7 +28,7 @@ See: [[Great Library Session Notes - Arc 1]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Flamekeeper Scroll, language: Common, status: inferred}
+- {name: Flamekeeper Scroll, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

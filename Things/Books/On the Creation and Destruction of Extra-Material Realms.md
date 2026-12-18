@@ -22,7 +22,7 @@ A Drankorian book about the creation and destruction of realms in places like th
 The surviving Feywild excerpts argue that each fey realm bends to the character of its ruler. 
 
 %%^Metadata:names:v1%%
-- {name: On the Creation and Destruction of Extra-Material Realms, language: Common, status: inferred}
+- {name: On the Creation and Destruction of Extra-Material Realms, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

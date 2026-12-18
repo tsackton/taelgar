@@ -21,7 +21,7 @@ POV: modern
 *Studies of the Aerial Sphere* is a monograph series on travel in the [[Elemental Plane of Air]], published by the Drankorian scholarly society known as the [[Occulta Ludum]]. Only three of a reported ten volumes survive in full, but the surviving volumes preserve first-hand accounts of falling, flight, wind currents, and navigation in the plane.
 
 %%^Metadata:names:v1%%
-- {name: Studies of the Aerial Sphere, language: Common, status: inferred}
+- {name: Studies of the Aerial Sphere, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

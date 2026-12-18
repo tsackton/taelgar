@@ -22,7 +22,7 @@ An ancient scholarly treatise on [[giants]], written in a strange language presu
 The book describes the magical and metaphysical underpinnings that human scholars thought resulted in the well-known differences among types of giants.
 
 %%^Metadata:names:v1%%
-- {name: On the Ordering of Giants, language: Common, status: inferred}
+- {name: On the Ordering of Giants, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -89,7 +89,7 @@ Red 5: The Vostok high plateau. Unclear what is here.
 
 %%^Metadata:names:v1%%
 - {name: Zimkova, language: Zimkovan, pronunciation: "ZIM-koh-vah", status: documented}
-- {name: Highland Kingdoms, role: alias, language: Common}
+- {name: Highland Kingdoms, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

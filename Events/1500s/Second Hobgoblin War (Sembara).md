@@ -36,7 +36,7 @@ See:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Second Hobgoblin War (Sembara)", language: "Common"}
+- {name: Second Hobgoblin War (Sembara), language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

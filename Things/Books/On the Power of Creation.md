@@ -30,7 +30,7 @@ Historical note from Codex: The work's intended tone is modeled chiefly on Ibn '
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: On the Power of Creation, language: Common, status: inferred}
+- {name: On the Power of Creation, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

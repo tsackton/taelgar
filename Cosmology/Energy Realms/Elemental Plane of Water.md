@@ -59,7 +59,7 @@ The few solid landforms in the Plane of Water do not seem to remain fixed in loc
 %%SECRET[v2:46a2d31e1736c7eec808af160aea7112]%%
 
 %%^Metadata:names:v1%%
-- {name: Elemental Plane of Water, language: Common, status: inferred, notes: Plain Common descriptive cosmological title.}
+- {name: Elemental Plane of Water, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

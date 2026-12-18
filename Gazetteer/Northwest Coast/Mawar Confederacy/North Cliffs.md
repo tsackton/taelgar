@@ -26,7 +26,7 @@ Though many of the ruined seawatch towers dotting the bluff above the North Clif
 [[Azar the Lost]] used the tower and cave as a temporary hiding place before the party traced him through Hamri's informants.
 
 %%^Metadata:names:v1%%
-- {name: North Cliffs, language: Common, status: inferred}
+- {name: North Cliffs, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

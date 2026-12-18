@@ -23,7 +23,7 @@ The Serpentine Register was a [[Rangers|Ranger]] record of known [[Serpentine]] 
 Originally produced by the [[Rangers]] of [[Carlinshire]], the local copy was lost, but surviving copies may exist in [[Adderfell]], [[Sembara]], or elsewhere. 
 
 %%^Metadata:names:v1%%
-- {name: Serpentine Register, language: Common, status: inferred}
+- {name: Serpentine Register, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

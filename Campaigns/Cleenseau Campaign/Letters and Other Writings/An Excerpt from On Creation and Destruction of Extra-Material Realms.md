@@ -43,6 +43,6 @@ Although of course fiction is welcome to take liberties with the truth, in this 
 %%
 
 %%^Metadata:names:v1%%
-- {name: On Creation and Destruction of Extra-Material Realms, language: Common, status: inferred, notes: "Displayed English title form; this does not establish the language of the original work."}
-- {name: On Creation and Destruction of the Immaterial Realms, role: translated, language: Common, status: inferred, notes: "Alternate title rendering in the visible translated quotation."}
+- {name: On Creation and Destruction of Extra-Material Realms, language: Common, status: documented}
+- {name: On Creation and Destruction of the Immaterial Realms, role: translated, language: Common, notes: Alternate title rendering in the visible translated quotation., status: documented}
 %%^End%%

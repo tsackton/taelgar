@@ -35,7 +35,7 @@ They learned that Apollyon used the site's forge and ritual chambers to prepare 
 %%SECRET[v2:37460b525e99cba6a30986fd7729f371]%%
 
 %%^Metadata:names:v1%%
-- {name: "Apollyon's Tower", role: primary, language: Common, status: inferred, notes: Descriptive possessive title.}
+- {name: Apollyon's Tower, role: primary, language: Common, status: documented}
 - {name: Apollyon, role: name component, language: Drankorian, pronunciation: ah-pol-LEE-on, status: documented, notes: Accepted pronunciation recorded on the Apollyon subject note.}
 %%^End%%
 

@@ -31,7 +31,7 @@ Metagame and campaign notes
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Purple Pig, role: primary, language: Common, notes: Plain Common descriptive title, status: inferred}
+- {name: The Purple Pig, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

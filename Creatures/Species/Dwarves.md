@@ -210,7 +210,7 @@ Much later, the [[Great War]] transformed the dwarven kingdoms of the western mo
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Dwarves, language: Common}
+- {name: Dwarves, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -28,7 +28,7 @@ A dining establishment inside the walls of [[Voltara]], opened by [[Brelith]] af
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Hero's Feast, role: primary, language: Common, notes: Plain Common descriptive title, status: inferred}
+- {name: The Hero's Feast, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -18,7 +18,7 @@ POV: modern
 *The Song of the Shattered, Reborn* is an epic poem whose depiction of the [[Land of the Dead]] is among the most famous in Taelgar. It describes the realm as a gray expanse under a monochrome sun, where the ground flows like an outgoing tide and draws souls toward a far shore.
 
 %%^Metadata:names:v1%%
-- {name: "The Song of the Shattered, Reborn", language: Common, status: inferred}
+- {name: "The Song of the Shattered, Reborn", language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

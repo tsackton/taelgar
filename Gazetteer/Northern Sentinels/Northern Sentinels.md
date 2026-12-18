@@ -115,7 +115,7 @@ SORT length(file.inlinks) DESC
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Northern Sentinels, language: Common, status: inferred, notes: "The displayed form is an ordinary English geographic title."}
+- {name: Northern Sentinels, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

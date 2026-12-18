@@ -140,7 +140,7 @@ Deserts to snow, through calm and through storm,
 Halflings wander, sea tales to form.
 
 %%^Metadata:names:v1%%
-- {name: Halfling Shanties of the Green Sea, language: Common, status: inferred}
+- {name: Halfling Shanties of the Green Sea, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

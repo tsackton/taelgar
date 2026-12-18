@@ -62,7 +62,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Bleakhold, language: Common, status: inferred, notes: descriptive Common name}
+- {name: Bleakhold, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ POV: modern
 One of the southernmost major peaks of the [[Fiatara Mountains]], notable for the [[Goldpeak Mines|extensive dwarven mines]] beneath it. 
 
 %%^Metadata:names:v1%%
-- {name: Goldpeak Mountain, role: primary, language: Common, notes: "Plain Common descriptive name.", status: inferred}
+- {name: Goldpeak Mountain, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

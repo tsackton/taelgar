@@ -28,7 +28,7 @@ The Material Plane, sometimes called the Prime Material Plane or simply the Prim
 %% note: This description is meant to leave open the possibility of other worlds ala Spelljammer, but the general feeling is that the Spelljammer vibe is not very compatible with Taelgar. The celestial bodies (the Sun, the [[Moon]], and the [[Stars]]) obviously exist, and largely are similar to our world (there are not two moons or anything like that) but what they actually are is not defined %%
 
 %%^Metadata:names:v1%%
-- {name: Material Plane, language: Common}
+- {name: Material Plane, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

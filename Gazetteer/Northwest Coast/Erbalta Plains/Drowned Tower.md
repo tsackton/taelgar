@@ -45,7 +45,7 @@ Original prep:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Drowned Tower, language: Common}
+- {name: Drowned Tower, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

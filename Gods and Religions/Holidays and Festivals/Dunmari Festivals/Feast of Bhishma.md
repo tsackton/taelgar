@@ -31,7 +31,7 @@ After the last prayer comes the party. There are usually bonfires, and several t
 Next day: the following day is strictly a day of rest. No work is done. Families tell stories, there is music and dancing, and often informal competitions (music, storytelling, dancing). At sunset, any of the special wine or food that was not consumed is given to the ancestors, and the shrines are packed up again.
 
 %%^Metadata:names:v1%%
-- {name: Feast of Bhishma, language: Common}
+- {name: Feast of Bhishma, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

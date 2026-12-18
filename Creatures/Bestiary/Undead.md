@@ -68,7 +68,7 @@ A few other notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Undead, language: Common}
+- {name: Undead, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

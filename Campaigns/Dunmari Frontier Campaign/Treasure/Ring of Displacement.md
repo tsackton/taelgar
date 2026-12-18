@@ -34,7 +34,7 @@ Seen in [[Mirror of the Past]]:
 %%SECRET[v2:cab234c892ec56e6442a40fa51361b00]%%
 
 %%^Metadata:names:v1%%
-- {name: "Ring of Displacement", language: Common}
+- {name: Ring of Displacement, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

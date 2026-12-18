@@ -168,7 +168,7 @@ Urtaro: Urtaro is the name for a lilypad that grows in still water and swamps, f
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Lizardfolk, language: Common}
+- {name: Lizardfolk, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

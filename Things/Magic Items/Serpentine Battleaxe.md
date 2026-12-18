@@ -31,7 +31,7 @@ Significant background in DM Notes, though some dates may be incorrect in these.
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Serpentine Battleaxe, language: Common, status: inferred}
+- {name: Serpentine Battleaxe, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

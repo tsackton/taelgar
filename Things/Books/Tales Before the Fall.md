@@ -22,7 +22,7 @@ Tales Before the Fall is a large book, standing 4 feet tall, written in Giant, t
 The extant copy was originally discovered by the [[Dunmar Fellowship]] in the library of [[Eudomes]] at [[Stormcaller Tower]], alongside other rare and ancient works on giants.
 
 %%^Metadata:names:v1%%
-- {name: Tales Before the Fall, language: Common, status: inferred}
+- {name: Tales Before the Fall, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

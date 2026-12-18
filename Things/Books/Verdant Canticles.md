@@ -19,7 +19,7 @@ POV: modern
 *Verdant Canticles* is an elven collection of tales and poems about [[Arborea]]. Its songs describe a paradise of untouched beauty, with storms galloping across plains like wild beasts and trees reaching so high their crowns fade into the sky, while also warning that such nature may be too vast and uncontrolled to be safe.
 
 %%^Metadata:names:v1%%
-- {name: Verdant Canticles, language: Common, status: inferred}
+- {name: Verdant Canticles, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

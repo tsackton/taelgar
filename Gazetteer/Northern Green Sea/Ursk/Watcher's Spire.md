@@ -28,7 +28,7 @@ Meta/DM notes and campaign interactions:
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Watcher's Spire", language: Common, status: inferred, notes: "The displayed form is an ordinary English descriptive title."}
+- {name: Watcher's Spire, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

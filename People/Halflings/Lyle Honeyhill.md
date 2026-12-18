@@ -27,7 +27,7 @@ POV: 1748
 The navigator of the [[Emerald Song]]. He joined the crew after the tragic loss of the Twilight Breeze and the Starlight Bough, his family's ships. Lyle knows the waters of the Nevos Sea exceedingly well.
 
 %%^Metadata:names:v1%%
-- {name: Lyle Honeyhill, role: primary, language: Common, status: inferred}
+- {name: Lyle Honeyhill, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

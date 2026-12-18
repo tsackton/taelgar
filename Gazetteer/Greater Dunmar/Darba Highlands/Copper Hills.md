@@ -27,7 +27,7 @@ The Copper Hills are a rugged, arid region of dry valleys and rocky, sun-baked s
 While several seasonal and intermittent rivers flow north from the Copper Hills, the only perennial river with the Copper Hills as its source is the [[Sukal]], which flows east to its confluence with the [[Hara]]. 
 
 %%^Metadata:names:v1%%
-- {name: Copper Hills, role: primary, language: Common, status: inferred, notes: "Descriptive plain-Common name documented by [[Languages]]."}
+- {name: Copper Hills, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

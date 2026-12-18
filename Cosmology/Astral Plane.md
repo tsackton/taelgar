@@ -36,7 +36,7 @@ See the following links for relevant brainstorming notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Astral Plane, language: Common, status: inferred}
+- {name: Astral Plane, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

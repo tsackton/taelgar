@@ -21,7 +21,7 @@ nothing else invented, but think Florence Piazzo
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Guildgate", language: "Common"}
+- {name: Guildgate, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

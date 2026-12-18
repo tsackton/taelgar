@@ -23,7 +23,7 @@ A collection of lore and information about the [[Elemental Plane of Fire]] gathe
 Only one copy is known to exist and is currently in the possession of [[Seeker]].
 
 %%^Metadata:names:v1%%
-- {name: Compendium of Fire, language: Common, status: inferred}
+- {name: Compendium of Fire, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

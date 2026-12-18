@@ -21,7 +21,7 @@ Sunwine Hall is the court of [[Lord Soven]], the Master of Revels and ruler of [
 %%SECRET[v2:51724b85beaf8d6a4d53b6d932fc9fd1]%%
 
 %%^Metadata:names:v1%%
-- {name: Sunwine Hall, language: Common, status: inferred, notes: descriptive Common name}
+- {name: Sunwine Hall, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

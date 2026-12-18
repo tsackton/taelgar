@@ -21,7 +21,7 @@ The [[Rangers]] and the [[Refounded Alliance of Aurbez|Aurbeze]] and [[Lizardfol
 Noticing the deception, the [[Dunmar Fellowship]] raced to intercept the [[Empress of Chaos]], using _Teleport_ to arrive at the vale in time. With a _Force Cage_ protecting the [[Heartroot]] itself, the [[Dunmar Fellowship|Fellowship]] attacked. The battle seemed to be won when the party defeated the [[Empress of Chaos|Empress]], but her [[Chaos Metal]] armor erupted into a cataclysm of elemental chaos, unleashing a devastating attack that disrupted the _Force Cage_ and exposed the vulnerable [[Heartroot]]. To stop it, [[Kenzo]] transformed into a silver dragon, destroying the elemental cataclysm, saving the [[Heartroot]], and then turning on the last of the [[Iron Fang]] survivors, leading a devastating counterattack that shattered the hobgoblin lines.
 
 %%^Metadata:names:v1%%
-- {name: Battle of Heartroot Vale, role: primary, language: Common, status: inferred, notes: descriptive title from the battle's location}
+- {name: Battle of Heartroot Vale, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

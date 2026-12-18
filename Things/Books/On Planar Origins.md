@@ -21,7 +21,7 @@ POV: modern
 On Planar Origins was meant to be [[Gaius Devarro|Gaius Devarro's]] magisterial treatise on the origin of planes, drawing together several extant Hkaran and Drankorian works, and reconciling them with the emerging [[Standard Multiversal Model]], but it was not finished. Nevertheless, it remains valuable for its terminology: it is widely credited with popularizing both the term the [[Riving]] and the metaphorical description of this event as a shattering, a violent separation of energies, akin to a _Fireball_, especially among scholarly circles. 
 
 %%^Metadata:names:v1%%
-- {name: On Planar Origins, language: Common, status: inferred}
+- {name: On Planar Origins, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

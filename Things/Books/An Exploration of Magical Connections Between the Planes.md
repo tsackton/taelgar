@@ -23,7 +23,7 @@ POV: modern
 %% timing is assumed to be after DR 939 when University of Chardon is founded, but before the 990s when the true decline and war started %%
 
 %%^Metadata:names:v1%%
-- {name: An Exploration of Magical Connections Between the Planes, language: Common, status: inferred}
+- {name: An Exploration of Magical Connections Between the Planes, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

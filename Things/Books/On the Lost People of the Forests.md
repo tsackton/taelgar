@@ -53,7 +53,7 @@ Since then, [[Gnaeus]] learned, [[Aasimti]] has kept the [[Te'kula]] hidden and 
 After 30 days, when his guide's enchantment ceased, the guide turned on him, and the [[Te'kula]] followed. [[Gnaeus]] fled downriver, barely escaping with his life."
 
 %%^Metadata:names:v1%%
-- {name: On the Lost People of the Forests, language: Common, status: inferred}
+- {name: On the Lost People of the Forests, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

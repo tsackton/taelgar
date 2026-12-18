@@ -31,7 +31,7 @@ The [[Barony of Dunfry]] is also a major military district, responsible for the 
 The [[Marches of Brovna]] have much in common with [[Ardlas]], and like in the [[Marches of Enford]] large parcels of land have been granted freehold to anyone who will pledge to defend the land. 
 
 %%^Metadata:names:v1%%
-- {name: Western Marches, role: primary, language: Common, status: inferred}
+- {name: Western Marches, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -26,7 +26,7 @@ On May 3, DR 1749, the [[Dunmar Fellowship]] [[Session 96 (DuFr)|interrupted an 
 %%SECRET[v2:b43127d877b4852aa5925817d3240dab]%%
 
 %%^Metadata:names:v1%%
-- {name: Shadowkeep, language: Common}
+- {name: Shadowkeep, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -18,7 +18,7 @@ POV: modern
 *On the Nature of Extraplanar Travel* is a seminal work recording careful experimentation with planar travel. Its best-attested conclusion is that [[Extraplanar Weak Point|extraplanar weak points]] do not make it easier to physically cross from one plane to another.
 
 %%^Metadata:names:v1%%
-- {name: On the Nature of Extraplanar Travel, language: Common, status: inferred}
+- {name: On the Nature of Extraplanar Travel, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

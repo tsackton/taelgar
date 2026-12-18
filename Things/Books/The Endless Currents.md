@@ -20,7 +20,7 @@ POV: modern
 *The Endless Currents* is an epic poem by the lizardfolk mystic [[Aznoke|Aznoke]]. It describes the Eightfold Essences as physical energies, fundamental energies, and cyclical energies, and speaks of life and death as flowing currents within the larger natural cycle.
 
 %%^Metadata:names:v1%%
-- {name: The Endless Currents, language: Common, status: inferred}
+- {name: The Endless Currents, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

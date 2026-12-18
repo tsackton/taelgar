@@ -20,8 +20,7 @@ POV: 1740
 A badger-like fey attendant of [[Lord Endless Ending]] at [[Lord Endless Ending's Manor]]. He appears as a humanoid badger about the size of a halfling, dressed in formal clothes and plainly responsible for the household. He presents Lord Endless Ending to guests, asks who may be presented to his lord, and helps manage the etiquette of gifts and introductions.
 
 %%^Metadata:names:v1%%
-- {name: "Endlessly Ending's Butler", language: "Common", status: "inferred", notes: "Plain-English descriptive title; a personal name is not established."}
-- {name: "badger butler", role: "alias", language: "Common", status: "inferred"}
+- {name: Endlessly Ending's Butler, language: Common, notes: A personal name is not established., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

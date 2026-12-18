@@ -62,7 +62,7 @@ Was reluctant to speak with PCs and discuss Ander. But will be extremely gratefu
 %%
 
 %%^Metadata:names:v1%%
-- {name: Bree Charmheart, role: primary, language: Common, status: inferred, notes: "Charmheart follows the plain-English Common naming pattern documented for halfling family names."}
+- {name: Bree Charmheart, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

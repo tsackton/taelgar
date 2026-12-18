@@ -29,7 +29,7 @@ Relevant brainstorming and other notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Outer Realms, language: Common, status: inferred, notes: Plain Common Yendalist classification term.}
+- {name: Outer Realms, language: Common, notes: Yendalist classification term., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

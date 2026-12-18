@@ -25,7 +25,7 @@ In DR 1747, [[Azar the Lost]] kept a lair in the Splinters while carrying out hi
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Splinters, language: Common, status: inferred}
+- {name: Splinters, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

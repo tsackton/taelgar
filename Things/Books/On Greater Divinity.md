@@ -25,7 +25,7 @@ A short section on comparative theology argues that the recurrence of one or two
 
 
 %%^Metadata:names:v1%%
-- {name: On Greater Divinity, language: Common, status: inferred}
+- {name: On Greater Divinity, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -152,7 +152,7 @@ Delwath specifically:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Elves, language: Common}
+- {name: Elves, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

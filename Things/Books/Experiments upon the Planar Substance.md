@@ -33,7 +33,7 @@ Experiments upon the Planar Substance is the seminal work of [[Arryn|Arryn of To
 - **VI. Attention is gravity.**  Minds attract matter. Strong intellects draw fragments of the plane into orbit, while the unfocused drift helplessly, consumed by shifting substance.
 
 %%^Metadata:names:v1%%
-- {name: Experiments upon the Planar Substance, language: Common, status: inferred}
+- {name: Experiments upon the Planar Substance, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

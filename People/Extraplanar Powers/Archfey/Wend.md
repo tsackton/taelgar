@@ -43,7 +43,7 @@ Stat block ideas for minions of Harrow and Wend:
 
 %%^Metadata:names:v1%%
 - {name: "Wend", language: "unknown"}
-- {name: "the Silence That Follows", role: "epithet", language: "Common", status: "inferred", notes: "Plain-English epithet recorded in the visible article."}
+- {name: the Silence That Follows, role: epithet, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

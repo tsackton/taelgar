@@ -114,7 +114,7 @@ Among the People of the Rainbow it is believed that a life well lived becomes po
 
 
 %%^Metadata:names:v1%%
-- {name: Orcs, language: Common}
+- {name: Orcs, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

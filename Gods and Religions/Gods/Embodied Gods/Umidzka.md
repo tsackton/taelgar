@@ -18,7 +18,7 @@ Umidzka is one of the god-like entities born of the Void Mind, the power that se
 
 %%^Metadata:names:v1%%
 - {name: Umidzka, language: unknown, pronunciation: "oo-MIDZ-kah",  status: documented}
-- {name: The Empty, role: epithet, language: Common}
+- {name: The Empty, role: epithet, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

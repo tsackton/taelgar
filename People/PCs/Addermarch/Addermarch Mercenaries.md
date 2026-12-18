@@ -21,7 +21,7 @@ The Addermarch Mercenaries are:
 - [[Yvan Greenrabbit|Yvan]], a halfling sorcerer from the roads of [[Sembara]]
 
 %%^Metadata:names:v1%%
-- {name: Addermarch Mercenaries, role: primary, language: Common, notes: "Plain Common descriptive party name.", status: inferred}
+- {name: Addermarch Mercenaries, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

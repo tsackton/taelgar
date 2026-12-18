@@ -34,7 +34,7 @@ Later it was discovered that a stanza from *A Lament for Lost Thunder* was used 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Lyrics of a New Age, language: Common, status: inferred}
+- {name: Lyrics of a New Age, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

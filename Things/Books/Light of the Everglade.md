@@ -21,7 +21,7 @@ POV: modern
 %% not clear if Laurlinde is a fictional person or real historical person; for now her page is in Worldbuilding/Tentative %%
 
 %%^Metadata:names:v1%%
-- {name: Light of the Everglade, language: Common, status: inferred}
+- {name: Light of the Everglade, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

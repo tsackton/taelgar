@@ -24,7 +24,7 @@ The author, an early member of the [[Arithrimos Lamperum]], argues that after a 
 The book also speaks disparagingly of what the author calls soul hoarders: "A soul hoarder is like the greatwyrm whose hoard-lust has become its master. Whether it be the spice scented timbers of Illoria or the gold wrought statues which the forest people create when they wish to fashion a new god, such treasure ought not merely be sat upon and counted, but put to use. Eucaustis relates a story (on a scroll since destroyed) that Yendalo once met a sojourner who had themself escaped from such a soul-hoard the door to which sits inside a tree root beyond the setting sun.” Leaving aside the veracity of such a story, I will comment merely on the absurdity and waste that such fecundity of soul energy should sit idle.”
 
 %%^Metadata:names:v1%%
-- {name: On the Science and Possibilities of Soul Bindery, language: Common}
+- {name: On the Science and Possibilities of Soul Bindery, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

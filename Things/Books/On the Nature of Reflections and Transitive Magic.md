@@ -18,7 +18,7 @@ POV: modern
 *On the Nature of Reflections and Transitive Magic* collects the most extensive speculation on the hypothesized [[Mirror Realm]]. The work claims the Mirror Realm is real but dangerous to access, because a traveler who enters it allows their reflection to leave and potentially replace them in the [[Material Plane]].
 
 %%^Metadata:names:v1%%
-- {name: On the Nature of Reflections and Transitive Magic, language: Common, status: inferred}
+- {name: On the Nature of Reflections and Transitive Magic, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

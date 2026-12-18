@@ -57,7 +57,7 @@ Un-secreting unshared DM note links. Can clean up and share if ever needed
 %%
 
 %%^Metadata:names:v1%%
-- {name: Limbo, language: Common}
+- {name: Limbo, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -51,7 +51,7 @@ Due to the harsh conditions, reliable maps of the Plane of Fire do not exist, an
 %%SECRET[v2:8ddfc7a990901f5011eef47b34722e9d]%%
 
 %%^Metadata:names:v1%%
-- {name: Elemental Plane of Fire, language: Common, status: inferred, notes: descriptive Common name}
+- {name: Elemental Plane of Fire, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

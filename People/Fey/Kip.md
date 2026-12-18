@@ -24,7 +24,7 @@ Kip is a young foxling of the [[Thornweald]], and [[Flo]]'s brother. He is curio
 %%
 
 %%^Metadata:names:v1%%
-- {name: Kip, language: Common}
+- {name: Kip, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

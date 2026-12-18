@@ -32,7 +32,7 @@ Sources: [[Addermarch Fey Politics|Addermarch Fey Politics]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Sunward Reach, language: Common, status: inferred, notes: "Plain-English descriptive place name; no pronunciation guide is needed."}
+- {name: Sunward Reach, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

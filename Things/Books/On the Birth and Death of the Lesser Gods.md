@@ -27,7 +27,7 @@ The kestavo are largely dismissed. Esa proposes that some of these, or perhaps m
 The tanshi, which occupy much of the text, present Esa with a different problem. She accepts them as genuine gods, yet observes that many appear to have vanished as their worshippers were dispersed or destroyed. Drawing on accounts of the Drankorian conquest of the north and later devastation during the [[Great War]], the [[Blood Years]], and the hobgoblin wars, she asks whether a god can truly die when the community sustaining its connection to the world is destroyed. Esa argues that divine energy cannot itself be destroyed. A god whose worship disappears should therefore be understood not as dead but as severed: a surviving divinity whose connection to the world has faded away. If belief creates or sustains that connection, she reasons, renewed worship might restore it. The work consequently imagines lost divinities wandering in some unknown realm beyond the [[Land of the Dead|Divine Veil]], cut off from Taelgar but potentially capable of return.
 
 %%^Metadata:names:v1%%
-- {name: On the Birth and Death of the Lesser Gods, language: Common, status: inferred}
+- {name: On the Birth and Death of the Lesser Gods, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

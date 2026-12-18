@@ -29,7 +29,7 @@ locations:
 
 %%^Metadata:names:v1%%
 - {name: K'eye, language: Deno'qai, pronunciation: keh-EYE, meaning: Red River, status: documented, notes: Named for reddish silt carried from the highland pine forests.}
-- {name: Red River, role: translated, language: Common, status: inferred, notes: "Halfling translation recorded in [[Northern Sentinels]]."}
+- {name: Red River, role: translated, language: Common, notes: "Halfling translation recorded in [[Northern Sentinels]].", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

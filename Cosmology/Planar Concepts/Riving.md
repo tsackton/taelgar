@@ -49,8 +49,8 @@ Several ideas have often come up in brainstorming around the Riving, and althoug
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Riving, language: Common}
-- {name: Long Pause, role: alias, language: Common}
+- {name: Riving, language: Common, status: documented}
+- {name: Long Pause, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

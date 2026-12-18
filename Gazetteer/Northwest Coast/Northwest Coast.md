@@ -165,7 +165,7 @@ _See also: [[Places in the Northwest Coast]]
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Northwest Coast, language: Common}
+- {name: Northwest Coast, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

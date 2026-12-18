@@ -36,7 +36,7 @@ Original prep:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Crystal Cavern, language: Common, status: inferred}
+- {name: Crystal Cavern, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

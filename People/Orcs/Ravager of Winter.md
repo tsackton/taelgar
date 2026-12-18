@@ -22,7 +22,7 @@ In August 1729, her horde emerged from the [[Sentinel Range|Sentinels]] and ramp
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Ravager of Winter, language: Common, status: inferred}
+- {name: Ravager of Winter, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

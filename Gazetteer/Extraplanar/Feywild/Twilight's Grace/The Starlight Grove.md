@@ -62,7 +62,7 @@ On emerging in Tyrwingha, travelers first notice the smell of damp earth, leaves
 %%
 
 %%^Metadata:names:v1%%
-- {name: The Starlight Grove, language: Common, status: inferred, notes: descriptive Common name; primary form follows the filename and heading while the differing opening form remains for human review}
+- {name: The Starlight Grove, language: Common, status: disputed, notes: descriptive Common name; primary form follows the filename and heading while the differing opening form remains for human review}
 %%^End%%
 
 %%^povNotes:v1%%

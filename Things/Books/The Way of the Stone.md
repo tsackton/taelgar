@@ -22,7 +22,7 @@ POV: modern
 One extant copy was found on [[Grimstone]]'s corpse after the [[Labyrinth Prisoners]] killed him in his laboratory beneath [[Perdoli Manor]]; based on Grimstone's notes, he believed that the Prime Arcana could be made from the right petrified living victim, but the veracity of this statement is unknown.
 
 %%^Metadata:names:v1%%
-- {name: The Way of the Stone, language: Common, status: inferred}
+- {name: The Way of the Stone, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -26,7 +26,7 @@ The treatise argues that every moment contains a finite number of possibilities,
 The book uses a story as a metaphor, where the full story exists on the page at once but is experienced sequentially by a reader.
 
 %%^Metadata:names:v1%%
-- {name: The Shape of Possibility, language: Common, status: inferred}
+- {name: The Shape of Possibility, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ POV: modern
 %% timing note: The current date only places this after the [[Fall of Drankor]]. Since [[The Lore of the Feywild]] treats it as a classic Chardonian ballad and was completed in DR 1733, this ballad must predate DR 1733 if that relationship is retained. most likely it pre-dates the Great War %%
 
 %%^Metadata:names:v1%%
-- {name: Curse of the Thorned Feast, language: Common, status: inferred}
+- {name: Curse of the Thorned Feast, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

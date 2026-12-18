@@ -26,7 +26,7 @@ POV: 1749
 Willow Copperharp is a halfling sailor, formerly part of the crew of the [[Stormdancer]], who joined the [[Dunmar Fellowship]] out of a desire to witness and document their quest to end [[Apollyon]]. She is a storyteller, a poet; serious and soft-spoken, but eloquent. She is religious as halflings go, devoted to the [[First Ones]].
 
 %%^Metadata:names:v1%%
-- {name: Willow Copperharp, role: primary, language: Common, status: inferred, notes: "Willow and Copperharp follow the plain-English Common naming pattern documented for halfling names."}
+- {name: Willow Copperharp, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

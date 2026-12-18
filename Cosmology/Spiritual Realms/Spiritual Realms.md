@@ -37,7 +37,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Spiritual Realms, language: Common, status: inferred, notes: Plain Common Standard Multiversal Model classification term.}
+- {name: Spiritual Realms, language: Common, notes: Standard Multiversal Model classification term., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

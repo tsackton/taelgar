@@ -29,7 +29,7 @@ See: [[Great Library Session Notes - Arc 1]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Skyborn Scroll, language: Common, status: inferred}
+- {name: Skyborn Scroll, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

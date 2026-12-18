@@ -59,8 +59,8 @@ Original Brainstorming/Source Archive:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Five Kingdoms, language: Common}
-- {name: Dwarven Kingdoms, language: Common}
+- {name: Five Kingdoms, language: Common, status: documented}
+- {name: Dwarven Kingdoms, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -122,7 +122,7 @@ Preserving some brainstorming details to mine for color as needed. If details co
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Serpentine Wars, language: Common, status: inferred}
+- {name: Serpentine Wars, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

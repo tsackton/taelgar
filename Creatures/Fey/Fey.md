@@ -117,7 +117,7 @@ Relationships with mortals:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Fey, language: Common}
+- {name: Fey, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

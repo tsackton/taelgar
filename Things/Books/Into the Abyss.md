@@ -20,7 +20,7 @@ POV: modern
 *Into the Abyss* is a Drankorian epic that depicts the [[Elemental Plane of Water]] as a realm of twilight depths. One popular image from the epic describes monstrous whales of unimaginable size drifting slowly through the dark, following trails of bioluminescence toward unknown secrets.
 
 %%^Metadata:names:v1%%
-- {name: Into the Abyss, language: Common, status: inferred}
+- {name: Into the Abyss, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

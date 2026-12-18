@@ -29,7 +29,7 @@ Recovered items included temple silver and order‑marked relics; Abyssal corrup
 %%
 
 %%^Metadata:names:v1%%
-- {name: Order of Twilight Temple (Voltara), role: primary, language: Common, notes: "Plain Common descriptive title; the parenthetical distinguishes this temple from other Order of Twilight sites.", status: inferred}
+- {name: Order of Twilight Temple (Voltara), language: Common, notes: The parenthetical distinguishes this temple from other Order of Twilight sites., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

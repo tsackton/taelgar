@@ -159,7 +159,7 @@ In these ancient tales of years, halflings tell of wandering even when the world
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Halflings, language: Common}
+- {name: Halflings, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -27,7 +27,7 @@ Gaius also attempts to catalog what few physical landmarks can be said to exist 
 %% timing is assumed to be after DR 939 when University of Chardon is founded, but before the 990s when the true decline and war started %%
 
 %%^Metadata:names:v1%%
-- {name: On Minds and Chaos, language: Common, status: inferred}
+- {name: On Minds and Chaos, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

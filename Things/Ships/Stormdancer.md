@@ -29,7 +29,7 @@ The Stormdancer was a fast, sleek ship, crewed and equipped for long voyages int
 For many years, Milo, his wife and the ship's navigator [[Tilly Brineheart]], and their crew sailed regularly to distance destinations, including crossing the [[Sea of Storms]] to sail the oceans of the [[Far South]]. On it's final journey, the Stormdancer sailed this route, returning to the [[Gulf of Chardon]] via the western coast of the [[Apporia|Apporian Peninsula]]. It was wrecked above the merfolk city of [[Omi]] in (DR:: 1749-04), after [[Milo Thistlefoot]], [[Tilly Brineheart]], and most of the crew left to investigate the merfolk city and were captured by [[Buruli]].
 
 %%^Metadata:names:v1%%
-- {name: Stormdancer, language: Common}
+- {name: Stormdancer, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -99,7 +99,7 @@ Like many long-lived species, stoneborn perceive the flow of time differently th
 Stoneborn often remain on the edges of the affairs of larger kingdoms, absorbed in their own homes and pursuits, seemingly leaving little impact on history. Yet respect for another’s skill, courage, or dedication can become the foundation of a lasting commitment. During the [[Fire War]], stoneborn helped relieve the siege of the [[Lakan Monastery]] and, impressed by the monks’ valor and knowledge, promised further aid. In the [[Three Kin's War]], they fought alongside humans and lizardfolk to drive hobgoblins from the [[Aurbez Plateau]]. Such ties can draw stoneborn far beyond their mountain homes.
 
 %%^Metadata:names:v1%%
-- {name: Stoneborn, language: Common}
+- {name: Stoneborn, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

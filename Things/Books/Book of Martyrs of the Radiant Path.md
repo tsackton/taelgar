@@ -31,7 +31,7 @@ reference:[[Seven Souls - Book of Martyrs]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Book of Martyrs of the Radiant Path, language: Common, status: inferred}
+- {name: Book of Martyrs of the Radiant Path, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

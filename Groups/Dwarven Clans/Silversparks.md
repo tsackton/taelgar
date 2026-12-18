@@ -30,7 +30,7 @@ heading: false
 
 
 %%^Metadata:names:v1%%
-- {name: Silverspark Clan, language: Common}
+- {name: Silverspark Clan, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

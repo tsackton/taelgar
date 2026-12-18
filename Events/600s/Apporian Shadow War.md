@@ -22,7 +22,7 @@ DM notes: [[GL - Session 62 - DM Notes]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Apporian Shadow War", language: "Common"}
+- {name: Apporian Shadow War, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

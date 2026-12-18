@@ -25,7 +25,7 @@ The Temple of the Sibyl in [[Tollen]] is a vast domed temple in [[Godshome]], it
 >   *Interior of the Temple of the Sibyl*
 
 %%^Metadata:names:v1%%
-- {name: Temple of the Sibyl (Tollen), role: primary, language: Common, notes: "Plain Common descriptive title; the parenthetical distinguishes this temple from others in the vault.", status: inferred}
+- {name: Temple of the Sibyl (Tollen), language: Common, notes: The parenthetical distinguishes this temple from others in the vault., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

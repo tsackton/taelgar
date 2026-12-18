@@ -23,7 +23,7 @@ POV: modern
 Though many planar geographers consider this work to be a fringe treatise of little value, [[Emyr of Tafolwern]] used the ideas Ishara developed in _The Seams Between Worlds_ as the starting point for his broader theory of planar upwellings.
 
 %%^Metadata:names:v1%%
-- {name: The Seams Between Worlds, language: Common, status: inferred}
+- {name: The Seams Between Worlds, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

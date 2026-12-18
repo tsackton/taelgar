@@ -21,7 +21,7 @@ The Elemental Plane of Metal is a hypothesized Energy Realm that is implied to e
 The plane's existence is disputed. [[Lyrannis of Aquilona]] dismissed the idea, citing a lack of evidence for pure metal elementals. Other metaphysicists point to descriptions of massive twisted caverns of iron, usually assumed to be part of the [[Elemental Plane of Earth]], as possible evidence for the Elemental Plane of Metal. Alternatively, the dwarven Plane of Metal may actually be [[Airion|Airion's]] [[Ironroot]] and [[Pyreforge]], two compound realms associated with the Elemental Plane of Earth.
 
 %%^Metadata:names:v1%%
-- {name: Elemental Plane of Metal, role: primary, language: Common, status: inferred, notes: descriptive Common label for a hypothesized realm in dwarven and human scholarly models}
+- {name: Elemental Plane of Metal, role: primary, language: Common, notes: descriptive Common label for a hypothesized realm in dwarven and human scholarly models, status: documented}
 - {name: Plane of Metal, role: alias, language: Common, status: documented}
 %%^End%%
 

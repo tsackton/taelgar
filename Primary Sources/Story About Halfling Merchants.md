@@ -20,7 +20,7 @@ And then before the caravan leaves, they throw a party, telling tall tales of st
 So of course you'll keep doing business with the halflings that show up. Sometimes maybe you'll have good luck, and they'll offer a great price; other times, bad luck, and you'll find yourself selling low. But what can you do? You don't want your descendants cursing your name for some slight you gave the halflings, and they bring stories and ale and music, and you have a great time drinking and eating with them, and every now and then they'll have something strange and unexpected to sell, and you never know.
 
 %%^Metadata:names:v1%%
-- {name: A Story about Halfling Merchants, language: Common, status: inferred}
+- {name: A Story about Halfling Merchants, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

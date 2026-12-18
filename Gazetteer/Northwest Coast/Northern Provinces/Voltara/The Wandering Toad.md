@@ -20,7 +20,7 @@ The Wandering Toad is a small but welcoming and friendly inn just inside the cit
 %% Considered comfortable accommodations, 2 gp for food, drink, lodging %%
 
 %%^Metadata:names:v1%%
-- {name: The Wandering Toad, language: Common}
+- {name: The Wandering Toad, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

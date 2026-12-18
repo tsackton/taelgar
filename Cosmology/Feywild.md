@@ -143,7 +143,7 @@ It is clear that some archfey are more powerful and central than others, and som
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Feywild, language: Common}
+- {name: Feywild, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

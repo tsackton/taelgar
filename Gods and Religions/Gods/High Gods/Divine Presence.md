@@ -35,7 +35,7 @@ In the [[Mos Numena]] tradition, these Divinities are known as Arha (sometimes A
 In the [[Dunmari Religion|Dunmari Tradition]], the creator gods are known as Sampa, the Earth Father, associated with death and endings, and Shurat, the Sky Mother, associated with birth and beginnings. Neither are directly worshipped; they are seen as distant and uninvolved in the world, having gifted it to their children and moved on.
 
 %%^Metadata:names:v1%%
-- {name: Divine Presence, language: Common}
+- {name: Divine Presence, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ The Nightsong Roots are a fog-filled hollow around the roots of a massive fallen
 The far side of the crossing leads to the [[Thornweald]], the domain of the [[Morlaith|Briarheart]].
 
 %%^Metadata:names:v1%%
-- {name: Nightsong Roots, language: Common, notes: Plain Common descriptive name, status: inferred}
+- {name: Nightsong Roots, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

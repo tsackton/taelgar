@@ -22,7 +22,7 @@ POV: modern
 %% timing note: The current DR 1500s date must be understood as no later than DR 1545, since [[Airion|Airion the Mistspeaker]] died during the [[Great War]]. %%
 
 %%^Metadata:names:v1%%
-- {name: The Codex of Compound Planes, language: Common, status: inferred}
+- {name: The Codex of Compound Planes, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

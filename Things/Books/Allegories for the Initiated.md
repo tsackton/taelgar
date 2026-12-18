@@ -20,7 +20,7 @@ POV: modern
 *Allegories for the Initiated* is a collection of short fairy tales and riddles intended to reveal the deep secrets of the [[Arithrimos Lamperum]] to members who already understand their meanings. 
 
 %%^Metadata:names:v1%%
-- {name: Allegories for the Initiated, language: Common, status: inferred}
+- {name: Allegories for the Initiated, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

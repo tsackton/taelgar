@@ -51,7 +51,7 @@ When [[Derik I]] became king of Tyrwingha, he organized the Iron Guard to fight 
 The current garrison system was established during the [[Blood Years]] in the aftermath of the [[Great War]]. During the [[Third Hobgoblin War (Sembara)]] many of the Army of Mostreve joined with their Sembaran brethren to fight in the west, and in the aftermath during Cece's long reign, a number of veterans of the hobgoblin wars continued to serve in the Iron Guard, and during this period some degree of cultural mixing occurred, although the Twilight Guard and Color Guard remained uniquely Tyrwinghan.
 
 %%^Metadata:names:v1%%
-- {name: "Army of Mostreve", language: "Common"}
+- {name: Army of Mostreve, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

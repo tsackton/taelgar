@@ -38,7 +38,7 @@ Dwarves of Goldspire Peak and other places around - sword wraiths cursed to haun
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Goldpeak Mines", role: "primary", language: "Common", status: "inferred"}
+- {name: Goldpeak Mines, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

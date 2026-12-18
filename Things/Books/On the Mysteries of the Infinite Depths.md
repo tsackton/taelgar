@@ -21,7 +21,7 @@ POV: modern
 *On the Mysteries of the Infinite Depths* is [[Leandros of Drankor]]'s catalog of leviathans and other deep creatures of the [[Elemental Plane of Water]]. It describes colossal squids the size of cities, endless serpents, shadowy unidentified forms, and the vast being called [[Gazankoa]].
 
 %%^Metadata:names:v1%%
-- {name: On the Mysteries of the Infinite Depths, language: Common, status: inferred}
+- {name: On the Mysteries of the Infinite Depths, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

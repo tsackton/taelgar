@@ -47,7 +47,7 @@ Possible quotes, but need consideration before using:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Harrow, role: primary, language: Common, status: inferred, notes: Common title-name matching the visible fear-of-darkness framing}
+- {name: Harrow, language: Common, notes: Common title-name matching the visible fear-of-darkness framing, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

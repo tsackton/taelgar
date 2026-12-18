@@ -27,7 +27,7 @@ Later, during the [[Third Hobgoblin War (Sembara)|Third Hobgoblin War]] a small 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: The Crossroads Inn, language: Common }
+- {name: The Crossroads Inn, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

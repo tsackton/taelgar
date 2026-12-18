@@ -24,7 +24,7 @@ POV: 1740
 Within the [[Arithrimos Lamperum]] brilliant numbers served as encoded location keys: by memorizing the right factors, members of the order could record maps of extraplanar weak points with locations concealed in plain sight.
 
 %%^Metadata:names:v1%%
-- {name: Brilliant Numbers, language: Common, status: inferred}
+- {name: Brilliant Numbers, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -28,7 +28,7 @@ heading: false
 
 
 %%^Metadata:names:v1%%
-- {name: Redpeak Clan, language: Common}
+- {name: Redpeak Clan, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

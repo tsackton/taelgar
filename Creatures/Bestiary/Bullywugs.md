@@ -43,7 +43,7 @@ However, this invention did not establish much about them beyond their existence
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Bullywugs, language: Common}
+- {name: Bullywugs, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

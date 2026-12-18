@@ -18,7 +18,7 @@ POV: 1748
 A powerful magical warhammer, of dwarven make, currently wielded by [[Adrik]]. It was lost in the [[Goldpeak Mines]] under [[Goldpeak Mountain]] for many years, with the magical shield [[Coldguard]], until both were recovered by the [[Silver Tempests]].
 
 %%^Metadata:names:v1%%
-- {name: Thunderbrand, role: primary, language: Common, status: inferred, notes: descriptive Common compound}
+- {name: Thunderbrand, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

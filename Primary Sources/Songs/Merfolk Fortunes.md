@@ -50,7 +50,7 @@ Heave ho, sail high, watch where the kelp beds lie,
 Sing loud, stay clear, lest the merfolk draw you near!
 
 %%^Metadata:names:v1%%
-- {name: Merfolk Fortunes, language: Common, status: inferred}
+- {name: Merfolk Fortunes, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

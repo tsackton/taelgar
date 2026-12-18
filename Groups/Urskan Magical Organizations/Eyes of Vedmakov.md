@@ -25,7 +25,7 @@ They were once the ninth [[Rodnya]], known as the Rodnya Okolov. However, after 
 
 %%^Metadata:names:v1%%
 - {name: Eyes of Vedmakov, language: Urskan, pronunciation: vyid-MAH-kuhf, status: documented}
-- {name: "Watchers", role: "alias", language: "Common", status: "inferred", notes: "The displayed alias is an ordinary English word."}
+- {name: Watchers, role: alias, language: Common, status: documented}
 - {name: "Okolov", role: "alias", language: "unknown", status: "unresolved", notes: "Pronunciation requires human adoption into shared name metadata."}
 - {name: "Rodnya Okolov", role: "historical", language: "unknown", status: "unresolved", notes: "The historical form is recorded in the article; its complete pronunciation requires human adoption."}
 %%^End%%

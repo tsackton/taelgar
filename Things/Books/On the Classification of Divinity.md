@@ -20,7 +20,7 @@ POV: modern
 *On the Classification of Divinity* is an influential early Drankorian work of theological cosmology. Later scholars often cite it as source for the distinction between [[Embodied Gods]], powerful celestial beings with embodied manifestations, and [[Incorporeal Gods]], spiritual essences drawn from the divine power of creation, though the treatise itself does not claim to have discovered this theological distinction.
 
 %%^Metadata:names:v1%%
-- {name: On the Classification of Divinity, language: Common, status: inferred}
+- {name: On the Classification of Divinity, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

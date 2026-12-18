@@ -23,8 +23,8 @@ The First Ones are deeply connected to the shared ancestral mind of the [[Halfli
 %% The First Ones are necessary for the ancestral mind to function, and ancestral memory and silent speech are connected. The metaphysical arrangement remains undecided: the ancestral mind might be the First Ones’ divine realm, or might exist elsewhere and depend on them in some other way. Halflings themselves may not know the answer. These possibilities need not be resolved to describe their religion or abilities. See [[Halflings#Religion and Metaphysics]] for further discussion. %%
 
 %%^Metadata:names:v1%%
-- {name: First Ones, role: primary, language: Common}
-- {name: First Ancestors, role: alias, language: Common}
+- {name: First Ones, role: primary, language: Common, status: documented}
+- {name: First Ancestors, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

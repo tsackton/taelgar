@@ -22,7 +22,7 @@ POV: modern
 Few copies are known to have survived the [[The Downfall|Downfall]]. A [[Airion's Elemental Research|notable copy]] was owned and annotated by [[Airion|Airion the Mistspeaker]], whose marginal glosses identify some of the treatise's strangest passages with [[Sentient Ocean|Yi'weti]], the old mages' name for the [[Sentient Ocean]].
 
 %%^Metadata:names:v1%%
-- {name: Studies of the Westward Deeps, language: Common, status: inferred}
+- {name: Studies of the Westward Deeps, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

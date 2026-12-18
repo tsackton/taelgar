@@ -23,7 +23,7 @@ The work survives intact, with several copies held in the libraries of the [[Uni
 
 
 %%^Metadata:names:v1%%
-- {name: The Path of Unmaking, language: Common, status: inferred}
+- {name: The Path of Unmaking, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

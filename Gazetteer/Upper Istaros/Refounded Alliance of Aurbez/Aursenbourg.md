@@ -21,7 +21,7 @@ Aursenbourg is a walled market town where the [[Maseau - Dunmar Road]] crosses t
 
 %%^Metadata:names:v1%%
 - {name: "Aursenbourg", language: "Isinguese", pronunciation: "or-sen-BOOR", status: "documented"}
-- {name: "Aursen's Crossing", role: "historical", language: "Common"}
+- {name: Aursen's Crossing, role: historical, language: Common, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%

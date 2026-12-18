@@ -23,7 +23,7 @@ North and west of Cheimen the foothills of the [[Sentinel Range]] raise the land
 Recent revitalization of trade has seen a growth in the importance of woolen fabrics, and a handful of baronies have seen their fortunes grow substantially during the peaceful years of Cece I. This land is especially welcoming to traders, and halflings are common here. Several halfling clans have established a significant presence, especially in the Wistel watershed, where regular caravans of goods travel down the river to Wisford, overland to Embry along the North Road, and then along the coast to [[Tollen]] and the [[Duchy of Telham]], where the wool is spun into fine fabrics sold all over the [[Green Sea]].
 
 %%^Metadata:names:v1%%
-- {name: Highlands, role: primary, language: Common, status: inferred, notes: "Plain Common descriptive name."}
+- {name: Highlands, role: primary, language: Common, status: documented}
 - {name: Sembaran Highlands, role: descriptive alias, language: Common, status: documented, notes: "This regional form is used in [[Timeline of Sembaran History]]."}
 %%^End%%
 

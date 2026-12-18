@@ -31,7 +31,7 @@ However, Harbek's mathematical predictions were discredited in DR 1720, when the
 Subsequently, Harbek's work fell into obscurity. Nonetheless, Ferrystone’s work continues to be cited in discussions of Limbo’s influence on the Plaguelands.
 
 %%^Metadata:names:v1%%
-- {name: Planar Tides in Relation to the Dangers of the Plaguelands, language: Common, status: inferred}
+- {name: Planar Tides in Relation to the Dangers of the Plaguelands, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

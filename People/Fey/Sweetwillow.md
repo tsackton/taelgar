@@ -25,7 +25,7 @@ Sweetwillow was a dryad of the [[Thornweald]]. She occupied a large willow incon
 %%
 
 %%^Metadata:names:v1%%
-- {name: Sweetwillow, language: Common}
+- {name: Sweetwillow, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

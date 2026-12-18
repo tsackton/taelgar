@@ -24,5 +24,5 @@ As the tree's song ends, after a moment of silence, [[Yvan Greenrabbit]], in a m
 
 
 %%^Metadata:names:v1%%
-- {name: The Story of Sweetwillow, language: Common, status: inferred}
+- {name: The Story of Sweetwillow, language: Common, status: documented}
 %%^End%%

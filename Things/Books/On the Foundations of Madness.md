@@ -21,7 +21,7 @@ POV: modern
 *On the Foundations of Madness* is a rarely studied work by [[Nicole Ardouin]] on [[Pandemonium]]. Nicole collects fragments of lost writing and deep history concerning the plane, arguing that Pandemonium may be a divine realm of the embodied god known as [[Jinnik]], and that its apparent connection to [[Lycanthropes|lycanthropy]] is important evidence for this claim.
 
 %%^Metadata:names:v1%%
-- {name: On the Foundations of Madness, language: Common, status: inferred}
+- {name: On the Foundations of Madness, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

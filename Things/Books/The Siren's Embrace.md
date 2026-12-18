@@ -19,7 +19,7 @@ POV: modern
 *The Siren's Embrace* is a famous tragedy that shaped poetic images of the [[Elemental Plane of Water]]. It includes a vision of a vast coral reef bursting with life beneath a shimmering sea.
 
 %%^Metadata:names:v1%%
-- {name: The Siren's Embrace, language: Common, status: inferred}
+- {name: The Siren's Embrace, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

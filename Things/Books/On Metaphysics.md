@@ -20,7 +20,7 @@ POV: modern
 *On Metaphysics* is a classic Drankorian text and one of the foundational early works in extraplanar cosmology. 
 
 %%^Metadata:names:v1%%
-- {name: On Metaphysics, language: Common, status: inferred}
+- {name: On Metaphysics, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

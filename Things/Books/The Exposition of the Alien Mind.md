@@ -21,7 +21,7 @@ POV: modern
 *The Exposition of the Alien Mind* is a seminal work by [[Nicole Ardouin]] on the [[Far Realms]]. Nicole argues that good and evil are poor measures for understanding alien minds, and that some Far Realms may contain beings whose communication could bring new knowledge to the world.
 
 %%^Metadata:names:v1%%
-- {name: The Exposition of the Alien Mind, language: Common, status: inferred}
+- {name: The Exposition of the Alien Mind, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

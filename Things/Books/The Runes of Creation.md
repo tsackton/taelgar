@@ -31,7 +31,7 @@ This book seems to be about the theory of runes and how each piece of a runic in
 While you only scratched the surface of this tome, there is much still to be learned from your brief study. You begin to see how you can add elaboration lines to your runes of inspiration, adding more power and depth to those runes. You learn from the book a few new complex runic incantations."
 
 %%^Metadata:names:v1%%
-- {name: The Runes of Creation, language: Common, status: inferred}
+- {name: The Runes of Creation, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
