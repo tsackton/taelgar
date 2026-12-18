@@ -95,7 +95,7 @@ More notes from GDrive, could be old
 
 %%^Metadata:names:v1%%
 - {name: Vostok, language: Vosic, pronunciation: VOS-tok, meaning: homeland of the Vos, status: documented, notes: Pronunciation and meaning are recorded in the visible article. Vosic etymology and the proposed Drankorian naming history remain explicitly tentative in the opening comment.}
-- {name: Vosland, role: alias, language: unknown}
+- {name: Vosland, role: alias, language: Sembaran, pronunciation: VOS-land, status: proposed, notes: The opening follows VOS-tok. The naming notes suggest a Sembaran or Common translation meaning land of the Vos.}
 %%^End%%
 
 %%^povNotes:v1%%

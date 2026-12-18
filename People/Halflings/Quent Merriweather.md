@@ -19,7 +19,7 @@ POV: 1720
 Quent Merriweather is an older, one-eyed halfling with a keen fashion sense who leads a three-wagon [[Merriweathers|Merriweather]] trading caravan.
 
 %%^Metadata:names:v1%%
-- {name: Quent Merriweather, language: unknown}
+- {name: Quent Merriweather, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

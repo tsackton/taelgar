@@ -31,7 +31,7 @@ Daisy Lightfoot is a halfling scout master and member of the [[Rangers]].  She h
 %%SECRET[v2:126b38724dc8a9de83ea1477881e611d]%%
 
 %%^Metadata:names:v1%%
-- {name: "Daisy Lightfoot", language: "unknown"}
+- {name: Daisy Lightfoot, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

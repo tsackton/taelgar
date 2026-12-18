@@ -22,7 +22,7 @@ POV: 1748
 Clara is a teenage girl from [[Suwi]], a coastal village near the [[Slate Sea]].
 
 %%^Metadata:names:v1%%
-- {name: Clara, language: unknown}
+- {name: Clara, language: unknown, status: unresolved, notes: "Clara is from [[Suwi]]. Which language is used for names on this part of the Slate Sea coast?"}
 %%^End%%
 
 %%^povNotes:v1%%

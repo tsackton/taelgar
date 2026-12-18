@@ -16,7 +16,7 @@ Planar dualists often describe the multiverse through images of flow rather than
 This model is not dominant at the [[University of Chardon]], but some of its metaphors are common even among scholars who reject the doctrine itself. In particular, planar dualist language is often used to describe [[Extraplanar Weak Point|extraplanar weak points]] as currents or conduits of planar energy rather than simple places where two planes are geometrically close.
 
 %%^Metadata:names:v1%%
-- {name: Planar Dualism, language: unknown}
+- {name: Planar Dualism, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

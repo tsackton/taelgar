@@ -59,7 +59,7 @@ POV: 1748
 - (DR::1748-08-30): Blue finds a dead messenger on the road north of [[Lake Valandros]], with a letter about the [[Umbral Covenant]] addressed to the [[Silver Tempests]] in [[Voltara]], and decides to deliver the message herself
 
 %%^Metadata:names:v1%%
-- {name: Blue, language: unknown, notes: The name she calls herself; no earlier name is established.}
+- {name: Blue, language: Common, notes: The name she calls herself; no earlier name is established., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

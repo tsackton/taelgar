@@ -20,7 +20,7 @@ The Three Despairs are:
 - [[G'Zab]], called the All-Consuming, associated with selfishness, greed, destruction, and war
 
 %%^Metadata:names:v1%%
-- {name: Three Despairs, language: unknown}
+- {name: Three Despairs, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

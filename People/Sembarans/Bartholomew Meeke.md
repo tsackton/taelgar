@@ -26,7 +26,7 @@ He was one of the first messengers to be enchanted by [[The Hunter]], and he car
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Bartholomew Meeke, language: unknown}
+- {name: Bartholomew Meeke, language: Sembaran, pronunciation: MEEK, status: proposed, notes: Sembaran trader on the Rinburg route. Read Meeke like meek.}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ POV: 1740s
 One of several animated ladders created by [[Seeker]]'s magic, usually the best warrior in the party.
 
 %%^Metadata:names:v1%%
-- {name: Ladder, language: unknown}
+- {name: Ladder, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -29,7 +29,7 @@ Whether they have any in-world or mechanical effects is less clear:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Ley Lines, language: unknown}
+- {name: Ley Lines, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

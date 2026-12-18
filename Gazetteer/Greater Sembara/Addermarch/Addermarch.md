@@ -249,7 +249,7 @@ Earl of HIghlands is poorest, at least in the 1710s. This is both sparsely popul
 Addermarch does not have major trade connections to elsewhere, despite being rich in raw materials. The largest export industry is brandy, which is produced by a number of brandy houses based in Adderfell, and exported down river to Sembaran and beyond. 
 
 %%^Metadata:names:v1%%
-- {name: Addermarch, language: unknown}
+- {name: Addermarch, language: Addermarian, pronunciation: AD-er-march, status: proposed, notes: "Same opening as [[Adderfell]] (AD-er-fell)."}
 %%^End%%
 
 %%^povNotes:v1%%

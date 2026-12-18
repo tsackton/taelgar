@@ -14,7 +14,7 @@ POV: modern
 Twisted [[Humans]], created by [[Ithilids]] as a slave race. Blind. Some lived with [[Inakara]] and her [[Derro]] band in the [[Dwarven Outpost (Raven's Hold)|dwarven outpost]] near [[Raven's Hold]] until they were slain by a dwarven mission there.
 
 %%^Metadata:names:v1%%
-- {name: Grimlocks, language: unknown}
+- {name: Grimlocks, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

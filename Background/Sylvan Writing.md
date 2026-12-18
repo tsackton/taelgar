@@ -26,7 +26,7 @@ Additionally, although this might not be well known, the fey have developed a wa
 %%
 
 %%^Metadata:names:v1%%
-- {name: Sylvan Writing, language: unknown}
+- {name: Sylvan Writing, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

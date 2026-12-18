@@ -21,7 +21,7 @@ In its common form, the model divides the planes into four broad classes:
 The model is a classification scheme, not a universally accepted statement of metaphysical truth. [[Yendalism]] rejects many of its distinctions in favor of the division between the [[Inner Realms]] and [[Outer Realms]], while [[Planar Dualism|planar dualists]] collapse much of the model into the paired fundamentals of the Astral and Ethereal realms.
 
 %%^Metadata:names:v1%%
-- {name: Standard Multiversal Model, language: unknown}
+- {name: Standard Multiversal Model, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

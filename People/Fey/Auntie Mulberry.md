@@ -27,7 +27,7 @@ Auntie Mulberry is a haregon -- a half-human, half-rabbit humanoid fey -- who li
 Her cottage often appears larger on the inside than the outside, but whether this is some trick of the light, a quirk of the [[Feywild]], or her special magic, she will not say.
 
 %%^Metadata:names:v1%%
-- {name: "Auntie Mulberry", language: "unknown"}
+- {name: Auntie Mulberry, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

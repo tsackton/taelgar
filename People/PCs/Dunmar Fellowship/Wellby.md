@@ -176,7 +176,7 @@ POV: 1748
 > Dee
 
 %%^Metadata:names:v1%%
-- {name: Wellby, language: unknown}
+- {name: Wellby, language: Common, status: documented}
 - {name: Wellby Goodbarrel, role: full name, language: unknown, notes: "Full form recorded in [[Goodbarrels]].", status: documented}
 %%^End%%
 

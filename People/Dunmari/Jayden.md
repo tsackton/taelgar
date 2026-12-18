@@ -29,7 +29,7 @@ In April 1748, entered the staff dancing contest prior to the [[Festival of Rebi
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Jayden, language: unknown}
+- {name: Jayden, language: Dunmari, pronunciation: JAY-den, status: proposed, notes: "Karawa given name. Read ay as in day, with stress on Jay."}
 %%^End%%
 
 %%^povNotes:v1%%

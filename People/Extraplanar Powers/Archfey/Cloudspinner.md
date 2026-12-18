@@ -45,9 +45,9 @@ Her memories opened [[Session 67 (DuFr)]]:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Cloudspinner, language: unknown}
-- {name: Queen of Sunset, role: alias, language: unknown}
-- {name: Queen of Sunsets, role: alias, language: unknown}
+- {name: Cloudspinner, language: Common, status: documented}
+- {name: Queen of Sunset, role: alias, language: Common, status: documented}
+- {name: Queen of Sunsets, role: alias, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -38,7 +38,7 @@ She also knows many tales from the north about the [[Tanshi]]: about [[Yezali]],
 - (DR:: 1748-09-11) *(Ariel)*: [[Session 52 (DuFr)|Meets]] [[Dunmar Fellowship]], and tells [[Delwath]] stories of the [[Deno'qai]] and the [[Meswati]]
 
 %%^Metadata:names:v1%%
-- {name: Ariel, language: unknown}
+- {name: Ariel, language: Deno'qai, pronunciation: ah-ree-EL, status: proposed, notes: "Ariel belongs to the Shu’anra. The Hebrew reading separates the vowels. Final stress also occurs in [[Obel]]."}
 %%^End%%
 
 %%^povNotes:v1%%

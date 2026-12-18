@@ -122,9 +122,9 @@ Contradictions and weak points:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Northerners, language: unknown, notes: "Later exonym for the first major migrants from Hkar and their descendants; no shared original endonym is recorded."}
-- {name: Northerner, role: alias, language: unknown, notes: Singular form of the later exonym.}
-- {name: Northlander, role: alias, language: unknown, notes: "Exonym used in some western and Drankorian-influenced contexts."}
+- {name: Northerners, language: Common, notes: Later exonym for the first major migrants from Hkar and their descendants; no shared original endonym is recorded., status: documented}
+- {name: Northerner, role: alias, language: Common, notes: Singular form of the later exonym., status: documented}
+- {name: Northlander, role: alias, language: Common, notes: Exonym used in some western and Drankorian-influenced contexts., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

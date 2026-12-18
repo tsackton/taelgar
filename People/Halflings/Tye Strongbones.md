@@ -36,7 +36,7 @@ SORT choice(species, species, typeof)
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Tye Strongbones, language: unknown}
+- {name: Tye Strongbones, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

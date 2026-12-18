@@ -20,5 +20,5 @@ At [[Great Library Session Notes - Arc 6#Session 69|the conclave at Orumei's ref
 
 %%^Metadata:names:v1%%
 - {name: Ravaneh, language: Auran, pronunciation: rah-vah-NEH, status: documented}
-- {name: Duke of the Vanishing Wind, language: unknown, role: alias}
+- {name: Duke of the Vanishing Wind, language: Common, role: alias, status: documented}
 %%^End%%

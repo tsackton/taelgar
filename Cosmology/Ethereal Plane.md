@@ -33,7 +33,7 @@ See the following links for relevant brainstorming notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Ethereal Plane, language: unknown}
+- {name: Ethereal Plane, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

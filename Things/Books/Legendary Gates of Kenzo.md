@@ -21,7 +21,7 @@ POV: 1748
 An illustrated story first written by Seeker in DR 1748, innovating with the literary art forms of Taelgar. Two copies are known. One was gifted by [[Seeker]] to the Dunmari [[Saka]]; the other to the fey [[Caelynn]].
 
 %%^Metadata:names:v1%%
-- {name: Legendary Gates of Kenzo, language: unknown}
+- {name: Legendary Gates of Kenzo, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

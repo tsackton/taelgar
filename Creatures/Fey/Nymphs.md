@@ -23,7 +23,7 @@ Most rarely, if ever, leave the places they call home, although a rare nymph may
 %%
 
 %%^Metadata:names:v1%%
-- {name: Nymphs, language: unknown}
+- {name: Nymphs, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person, status/check/lint, status/check/name]
 species: human
 gender: male
 player: Dylan
@@ -23,6 +23,8 @@ POV: 1748
 > [!taelgar-header]
 > (human, he/him)
 
+%% Confirm the spelling. The heading uses Dilon. The filename, alias and [[Labyrinths of the Lost - Session 3]] use Dilion. %%
+
 Dilon is a [[Humans|human]] artificer and battlesmith who left his home to seek adventure. Dilon travels with [[Pikeia|Kaiko]], his trusted dog, and the [[Steampup]], his magical steel defender. He is most comfortable on the road and in the wilderness, still looking for a place to settle.
 
 Dilon was captured while spending a few days in [[Lunacosta]], a coastal market town with a river harbor. After dinner at an inn, Kaiko bolted up the upriver road barking; while Dilon chased the dog, goblins shot him, bound him, threw him into a cart, and clubbed him unconscious. He woke in [[Perdoli Manor]] as one of the [[Labyrinth Prisoners]].
@@ -30,8 +32,8 @@ Dilon was captured while spending a few days in [[Lunacosta]], a coastal market 
 After escaping the manor, Dilon left with both Kaiko and the steampup, returning to the wilderness with no settled destination.
 
 %%^Metadata:names:v1%%
-- {name: "Dilon",language: "unknown"}
-- {name: "Dilion",role: "alternate spelling",language: "unknown",notes: "Alternate spelling retained in the note’s existing aliases and in the Labyrinths of the Lost records; no canonical display-name change is proposed."}
+- {name: Dilon, language: unknown, status: unresolved, notes: Confirm the preferred spelling and language of the artificer’s name.}
+- {name: Dilion, role: alternate spelling, language: unknown, status: unresolved, notes: "Alternate spelling in [[Labyrinths of the Lost - Session 3]]. Does it have the same pronunciation as Dilon?"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -28,7 +28,7 @@ She lives with her wife and their two teenage children and her older brother, wh
 The Northwood family is the largest family in Tavoise, especially after the spider attacks decimated the Moss family, but they have always been poorer, labor-and-leaseholders, not freeholders, and that has not changed.
 
 %%^Metadata:names:v1%%
-- {name: "Phillipa Northwood", language: "unknown"}
+- {name: Phillipa Northwood, language: Sembaran, pronunciation: FIL-ih-pah, status: proposed, notes: Sembaran given name with initial ph as f and stress on the first syllable.}
 %%^End%%
 
 %%^povNotes:v1%%

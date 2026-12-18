@@ -34,7 +34,7 @@ The secret does not have any relevance to mind flayers or related aberrations.
 %%SECRET[v2:f3681d0bc3d4ff2212e4c84730913292]%%
 
 %%^Metadata:names:v1%%
-- {name: Far Realms, language: unknown}
+- {name: Far Realms, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

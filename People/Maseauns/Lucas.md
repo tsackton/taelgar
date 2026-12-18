@@ -20,7 +20,7 @@ POV: 1710s
 An acolyte of [[The Wanderer]], captured by [[Wakog]] and rescued from his camp after the [[Battle Against Wakog]]. He shepherded many of the survivors back to [[Evis]].
 
 %%^Metadata:names:v1%%
-- {name: "Lucas", language: "unknown"}
+- {name: Lucas, language: Sembaran, pronunciation: LOO-kus, status: proposed, notes: "Maseau usage, following the proposed reading of [[Lucas Asa]]."}
 %%^End%%
 
 %%^povNotes:v1%%

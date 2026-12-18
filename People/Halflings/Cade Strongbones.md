@@ -26,7 +26,7 @@ POV: 1740s
 One of the twin sons of [[Wes Strongbones]]; Cade helps run [[The Red Lily Inn]] in [[Tokra]].
 
 %%^Metadata:names:v1%%
-- {name: Cade Strongbones, language: unknown}
+- {name: Cade Strongbones, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

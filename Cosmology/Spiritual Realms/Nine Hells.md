@@ -22,7 +22,7 @@ The archdevils of the Nine Hells exist in a rigid hierarchy of power and influen
 %% while few details have been invented, the standard D&D Nine Hells is a reasonable first proxy if needed for quick invention %%
 
 %%^Metadata:names:v1%%
-- {name: Nine Hells, language: unknown}
+- {name: Nine Hells, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

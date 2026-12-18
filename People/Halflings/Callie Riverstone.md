@@ -34,7 +34,7 @@ Roleplaying Notes:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Callie Riverstone, language: unknown}
+- {name: Callie Riverstone, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

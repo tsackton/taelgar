@@ -15,5 +15,5 @@ POV: 1752
 %% The name is descriptive. [[Dinia]] distinguishes the refuge from her earlier home near Blacksilver Peak. %%
 
 %%^Metadata:names:v1%%
-- {name: Brelith and Dinia's Refuge, language: unknown}
+- {name: Brelith and Dinia's Refuge, language: Common, status: documented}
 %%^End%%

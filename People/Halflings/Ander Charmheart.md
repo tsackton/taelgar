@@ -83,7 +83,7 @@ Has spoken to Wellby telepathically, and if cured may remember him vaguely.
 %%
 
 %%^Metadata:names:v1%%
-- {name: Ander Charmheart, language: unknown}
+- {name: Ander Charmheart, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

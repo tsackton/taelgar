@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
-tags: [person, status/gameupdate/clee, status/check/lint]
+tags: [person, status/gameupdate/clee, status/check/lint, status/check/mike]
 species: human
 ancestry: Sembaran
 born: 1706-10-01
@@ -22,6 +22,8 @@ POV: 1719
 # Viepuck
 > [!taelgar-header]
 > (human, Sembaran, he/him, b. 1706)
+
+%% @Mike review language and pronunciation for Viepuck’s five aliases. %%
 
 %% This page still reflects early game when Viepuck was disguised as Najeer. Needs a minimal rewrite %%
 
@@ -110,11 +112,11 @@ table without id embed(link(image, "240")) as "Image", link(file.name, name) as 
 
 %%^Metadata:names:v1%%
 - {name: "Viepuck", language: "unknown", pronunciation: "vyeh-PÜK", status: "proposed", notes: "Sembaran context supports a French-informed proposal using the southern analogue in [[Languages]]: ie as a glide plus eh, u as rounded ee, final ck as k, and final-syllable stress. An English-influenced VEE-puck is also possible; language and pronunciation are unconfirmed."}
-- {name: "Najeer Garay", role: "alias", language: "unknown", notes: "A merchant disguise used by Viepuck, not a separate son of Susanne Garay."}
-- {name: "Najeer", role: "alias", language: "unknown"}
-- {name: "Vala Xendra", role: "alias", language: "unknown", notes: "A servant-woman disguise used by Viepuck."}
-- {name: "Treph Hardpick", role: "alias", language: "unknown", notes: "A dwarven laborer disguise used by Viepuck."}
-- {name: "Sarlana Silversword", role: "alias", language: "unknown", notes: "A warrior disguise used by Viepuck."}
+- {name: "Najeer Garay", role: "alias", language: "Sembaran", pronunciation: "nah-JEER gah-REH", status: "proposed", notes: "A merchant disguise used by Viepuck, not a separate son of Susanne Garay. Viepuck poses as a son of the Embry merchant [[Susanne Garay]]. Read jeer as in English. The surname follows the proposal in [[Garay Family]]."}
+- {name: "Najeer", role: "alias", language: "Sembaran", pronunciation: "nah-JEER", status: "proposed", notes: "Short form of Najeer Garay, with the same stress on jeer."}
+- {name: "Vala Xendra", role: "alias", language: "Sembaran", pronunciation: "VAH-lah ZEN-drah", status: "proposed", notes: "A servant-woman disguise used by Viepuck. The servant disguise has no fixed origin. Sembaran is a guess based on Viepuck’s upbringing in Embry. Read initial x as z and stress the first syllable of each name."}
+- {name: "Treph Hardpick", role: "alias", language: "Dwarvish", pronunciation: "TREF", status: "proposed", notes: "A dwarven laborer disguise used by Viepuck. The dwarven laborer is from Nardith. Read Treph as one syllable with ph as f."}
+- {name: "Sarlana Silversword", role: "alias", language: "Tollish", pronunciation: "sar-LAH-nah", status: "proposed", notes: "A warrior disguise used by Viepuck. The warrior is from Tollen. Read the given name with an open a and stress on the middle syllable."}
 %%^End%%
 
 %%^povNotes:v1%%

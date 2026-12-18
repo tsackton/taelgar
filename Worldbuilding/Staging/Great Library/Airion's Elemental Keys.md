@@ -19,5 +19,5 @@ By the time the [[Silver Tempests]] arrived, the mirror lay in pieces. They took
 %%
 
 %%^Metadata:names:v1%%
-- {name: Airion's Elemental Keys, language: unknown}
+- {name: Airion's Elemental Keys, language: Common, status: documented}
 %%^End%%

@@ -23,7 +23,7 @@ A popular comedic play written by [[Thomas Hawke]], a playwright in [[Tollen]]. 
 The inspiration for this play, according to [[Thomas Hawke]], was in part the rumors and songs from [[Apporia]] of a garden of magical jade beneath the oceans, tended by [[Merfolk]] who could grow names.
 
 %%^Metadata:names:v1%%
-- {name: Luminastra's Gift, language: unknown}
+- {name: Luminastra's Gift, language: Tollish, pronunciation: loo-mih-NAS-trah, status: proposed, notes: Luminastra is the whale in Thomas Hawke’s play. Read the name in four syllables with stress on nas.}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ Curse of Lycanthropy cannot be cured by simply a Remove Curse spell. Requires tw
 %%
 
 %%^Metadata:names:v1%%
-- {name: Lycanthropes, language: unknown}
+- {name: Lycanthropes, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

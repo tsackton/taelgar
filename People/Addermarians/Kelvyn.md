@@ -18,7 +18,7 @@ POV: 1715
 A mysterious associate of [[Duncan of Haldrenn]], now a guard in the household of the Earl of Adderfell. 
 
 %%^Metadata:names:v1%%
-- {name: Kelvyn, language: unknown}
+- {name: Kelvyn, language: Addermarian, pronunciation: KEL-vin, status: proposed, notes: "The Adderfell guard’s name reads like Kelvin, with y for short i."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -66,7 +66,7 @@ No reliable maps exist of the Plane of Air. Nonetheless, careful scholarship sug
 - The [[Azure Archipelago]], a cluster of floating islands, described in [[The Lay of Estar]] and in many subsequent reports. They are said to be lush, verdant islands, drifting in a synchronized dance, surrounded by walls of perpetual mist. 
 
 %%^Metadata:names:v1%%
-- {name: Elemental Plane of Air, language: unknown}
+- {name: Elemental Plane of Air, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -21,7 +21,7 @@ POV: 1540s
 A mystical fox spirit, the companion of [[Beryl]]
 
 %%^Metadata:names:v1%%
-- {name: Willow Wind, language: unknown}
+- {name: Willow Wind, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

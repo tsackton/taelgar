@@ -23,7 +23,7 @@ POV: 1720
 One of [[Anselm|Anselm's]] assistants.
 
 %%^Metadata:names:v1%%
-- {name: "Elaine", language: "unknown"}
+- {name: Elaine, language: Sembaran, pronunciation: eh-LAYN, status: proposed, notes: "The spelling matches [[Elaine I]] and [[Elaine II]]. Her Zimka ancestry also makes Zimkovan possible."}
 %%^End%%
 
 %%^povNotes:v1%%

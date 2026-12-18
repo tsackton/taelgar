@@ -21,5 +21,5 @@ At [[Addermarch - Session 24|Solenna in Roscombe in 1715]], William heard grieva
 %%
 
 %%^Metadata:names:v1%%
-- {name: William Valois, language: unknown, notes: "The surname is pronounced VAL-wah in [[NPCs of Roscombe and Surrounding]]."}
+- {name: William Valois, language: Addermarian, pronunciation: VAL-wah, status: proposed, notes: "The surname is pronounced VAL-wah in [[NPCs of Roscombe and Surrounding]]."}
 %%^End%%

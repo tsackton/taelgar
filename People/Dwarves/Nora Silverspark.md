@@ -28,7 +28,7 @@ POV: 1748
 A dwarven warrior, once a ghost in [[Morkalan]] and now passed on. The first victim of [[Hagrim]]'s betrayal.
 
 %%^Metadata:names:v1%%
-- {name: "Nora Silverspark", language: "unknown"}
+- {name: Nora Silverspark, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

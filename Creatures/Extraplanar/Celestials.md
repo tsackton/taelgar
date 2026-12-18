@@ -29,7 +29,7 @@ Celestials as a word and a category feels like it definitely exists in-world, to
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Celestials, language: unknown}
+- {name: Celestials, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -16,6 +16,6 @@ As the [[Silver Tempests]] [[Great Library Session Notes - Arc 6#Session 69|defe
 %% [[P03 - The Great Hall]] calls this elemental the Devouring Storm. The recap uses Devouring Wind. The vision does not establish that the storm killed the Brittle Wind. %%
 
 %%^Metadata:names:v1%%
-- {name: Devouring Wind, language: unknown}
-- {name: Devouring Storm, language: unknown, role: alias}
+- {name: Devouring Wind, language: Common, status: documented}
+- {name: Devouring Storm, language: Common, role: alias, status: documented}
 %%^End%%

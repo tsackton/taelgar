@@ -76,7 +76,7 @@ Nonetheless, it is clear that in some places, as Ulfgar puts it, "the barrier be
 - [[Golden Door]], described as a door of shining afternoon sunlight, said to only appear to those who fortune favors. It is located somewhere along the ancient road that follows the north bank of the [[Yeraad]] in the [[Material Plane]], and connects to the fey realm of [[Fortune's Rest]].
 
 %%^Metadata:names:v1%%
-- {name: The Lore of the Feywild, language: unknown}
+- {name: The Lore of the Feywild, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

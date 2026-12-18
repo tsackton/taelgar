@@ -22,5 +22,5 @@ According to [[Great Library Session Notes - Arc 6#Session 68|Orumei's account]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Dukes of the Four Winds, language: unknown}
+- {name: Dukes of the Four Winds, language: Common, status: documented}
 %%^End%%

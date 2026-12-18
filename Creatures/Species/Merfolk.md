@@ -25,7 +25,7 @@ Merfolk trace their origin to the [[Sentient Ocean]], a powerful psychic alien e
 Merfolk make their homes beneath the ocean, typically constructing villages and even cities out of coral, rock, and tough fibers woven from seaweed, especially kelp. They rarely seek contact with surface dwellers, and even fewer surface dwellers visit their cities. Most merfolk settlements are self-sufficient, and the limitations of their underwater environment mean that they work no metal, and have no writing, though they carve pictographs and glyphs to record their history.
 
 %%^Metadata:names:v1%%
-- {name: Merfolk, language: unknown}
+- {name: Merfolk, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

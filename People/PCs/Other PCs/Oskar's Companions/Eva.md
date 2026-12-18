@@ -24,7 +24,7 @@ POV: 1748
 Eva is an elven druid, known to travel with [[Ghemdorn]]. 
 
 %%^Metadata:names:v1%%
-- {name: Eva, language: unknown}
+- {name: Eva, language: Elvish, pronunciation: EH-vah, status: proposed, notes: "Elven druid. Read both vowels distinctly, with the final a as in [[Eira]]."}
 %%^End%%
 
 %%^povNotes:v1%%

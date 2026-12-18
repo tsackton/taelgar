@@ -30,7 +30,7 @@ In May 1749, Rayna came to the [[Leviathan Inn]] and asked the [[Adventurers of 
 %%SECRET[v2:61074ec405fc4d60bbfba0526a963856]%%
 
 %%^Metadata:names:v1%%
-- {name: Rayna, language: unknown}
+- {name: Rayna, language: Mawaran, pronunciation: RAY-nah, status: proposed, notes: Mawaran sailor from Caleb’s family. Read ay as in day and final a as ah.}
 %%^End%%
 
 %%^povNotes:v1%%

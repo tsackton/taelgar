@@ -24,7 +24,7 @@ POV: modern
 Mossfoot is [[Edric|Edric's]] pony: stalwart, stubborn, loyal to Edric, but not especially brave. After escaping the destruction of [[Dandelion House]] in DR 1740, Mossfoot lived for several years in [[Varrow Forest]], before meeting his end.
 
 %%^Metadata:names:v1%%
-- {name: Mossfoot, language: unknown}
+- {name: Mossfoot, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

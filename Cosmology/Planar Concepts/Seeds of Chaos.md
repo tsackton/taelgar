@@ -26,7 +26,7 @@ The same process could be reused for other upheavals, e.g. the end of the [[Down
 %%SECRET[v2:fe8eb2d5416b43887a2ef3f6d1201472]%%
 
 %%^Metadata:names:v1%%
-- {name: Seeds of Chaos, language: unknown}
+- {name: Seeds of Chaos, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

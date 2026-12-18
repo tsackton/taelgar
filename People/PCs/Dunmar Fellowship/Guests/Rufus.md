@@ -27,7 +27,7 @@ POV: 1748
 Kenku monster hunter and unofficial protector of [[Wahacha]]. Excellent with bow and arrow. Helped kill the aboleth. Now returned to [[Wahacha]], continuing to guard against monsters of the deeps. Hates crabs.
 
 %%^Metadata:names:v1%%
-- {name: "Rufus",language: "unknown"}
+- {name: Rufus, language: Kenku, pronunciation: ROO-fus, status: proposed, notes: "Possible Kenku name from Wahacha. The reading follows the same spelling in [[Rufus of Ashcombe]]."}
 %%^End%%
 
 %%^povNotes:v1%%

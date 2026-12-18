@@ -16,7 +16,7 @@ POV: modern
 Rarely encountered, but often sought, dragons are creatures of myth and legend: powerful, unfathomable creatures of inscrutable purpose.
 
 %%^Metadata:names:v1%%
-- {name: Dragons, language: unknown}
+- {name: Dragons, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

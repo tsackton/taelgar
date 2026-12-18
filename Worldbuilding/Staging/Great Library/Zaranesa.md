@@ -20,5 +20,5 @@ His daughter [[Nazeleen]] is betrothed to [[Shourana]], the deposed Duke of the 
 
 %%^Metadata:names:v1%%
 - {name: Zaranesa, language: Auran, pronunciation: zah-rah-NEH-sah, status: documented}
-- {name: Duke of the Singing Wind, language: unknown, role: alias}
+- {name: Duke of the Singing Wind, language: Common, role: alias, status: documented}
 %%^End%%

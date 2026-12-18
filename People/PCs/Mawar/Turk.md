@@ -20,7 +20,7 @@ POV: 1740s
 Turk is one form of [[Ryu]]'s shapeshifting beast companion, a primal spirit also known as [[Blu]] in osprey form and [[Geo]] in bear form.
 
 %%^Metadata:names:v1%%
-- {name: "Turk", language: "unknown"}
+- {name: Turk, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

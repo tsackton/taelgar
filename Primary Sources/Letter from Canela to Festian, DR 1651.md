@@ -19,7 +19,7 @@ I hope this letter finds you well. As promised, I am recording my observations o
 The land here is beautiful, but dry. It reminds me of the Myraeni Gap, in some ways. Tall aspen and pine, and rushing water everywhere, but outside the rocky and gravelly streams, there is little sign of water. Patches of snow still dotted the high road as I came down from the high pass two days ago, but today I saw no snow. The land seems quiet. I have seen any people, although I saw a spiral of smoke from a cave in the mountainside yesterday. It seems the people here shy away from strangers, and I am walking with my sword and shield at the ready.
 
 %%^Metadata:names:v1%%
-- {name: "Letter from Canela to Festian, DR 1651", language: unknown, notes: "Descriptive correspondence label; no in-world title or title language is established."}
+- {name: "Letter from Canela to Festian, DR 1651", language: Common, notes: Descriptive correspondence label., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

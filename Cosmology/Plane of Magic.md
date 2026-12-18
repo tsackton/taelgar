@@ -39,7 +39,7 @@ Fundamentally, the source of arcane magic. However, the deeper metaphysics are a
 %%SECRET[v2:a5ea74cfc71174ad0f6fd6451ab3f0c4]%%
 
 %%^Metadata:names:v1%%
-- {name: Plane of Magic, language: unknown}
+- {name: Plane of Magic, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

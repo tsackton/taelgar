@@ -26,7 +26,7 @@ Ander is a native of Hamri, who left at 15 for Chardon. There, he enlisted in th
 Ander and Ryu are childhood friends, recently reconnected; Ander and Nerissa met a few times, while Nerissa was wandering the [[Northern Provinces]].
 
 %%^Metadata:names:v1%%
-- {name: Ander, language: unknown}
+- {name: Ander, language: Mawaran, pronunciation: AHN-der, status: proposed, notes: Hamri given name. Use an open a and a pronounced final r.}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -22,7 +22,7 @@ POV: 1720
 A deputy of [[Ysabel]] and gateguard; strong and quick with a spear. He was on the bridge during the [[Undead Attacks in Sembara]] and distinguished himself. A strong supporter of [[Beatrix Thorne|Béatrix Thorne]].
 
 %%^Metadata:names:v1%%
-- {name: "Jon", language: "unknown"}
+- {name: Jon, language: Sembaran, status: proposed, notes: "Same given name as [[Jon Thorne]]."}
 %%^End%%
 
 %%^povNotes:v1%%

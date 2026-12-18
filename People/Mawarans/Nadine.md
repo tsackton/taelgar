@@ -23,7 +23,7 @@ Nadine was the wife of [[Azar the Lost]]. She and their two teenage sons drowned
 Her death drove Azar into grief, [[Gatza|gatza]] addiction, and eventually the influence of [[Gazankoa]]. Azar believed that the voice he heard through gatza dreams was Nadine, and his [[Azar's Tale|attempts to restore her]] led to [[Mawar Adventures Episode 02|murders]] in [[Hamri]].
 
 %%^Metadata:names:v1%%
-- {name: Nadine, language: unknown}
+- {name: Nadine, language: Mawaran, pronunciation: nah-DEEN, status: proposed, notes: Mawakel Peninsula name with a long stressed i and silent final e.}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ POV: 1720
 Tobin Merriweather is [[Quent Merriweather|Quent's]] younger cousin and conducts much of the trading for their [[Merriweathers|family caravan]].
 
 %%^Metadata:names:v1%%
-- {name: "Tobin Merriweather", language: "unknown"}
+- {name: Tobin Merriweather, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

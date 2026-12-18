@@ -22,7 +22,7 @@ POV: 1740s
 Friend is a magically shrunken black bear companion of [[Samso]]. Samso found and adopted Friend in the [[Crystal Cavern]] during the recovery of the [[Stonemaster Scroll]] in DR 1747.
 
 %%^Metadata:names:v1%%
-- {name: Friend, language: unknown, notes: "Named by Samso on DR 1747-04-17; see [[Great Library Session Notes - Arc 1]]."}
+- {name: Friend, language: Common, notes: "Named by Samso on DR 1747-04-17; see [[Great Library Session Notes - Arc 1]].", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

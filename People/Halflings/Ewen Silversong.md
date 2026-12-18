@@ -37,7 +37,7 @@ SORT choice(species, species, typeof)
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Ewen Silversong, language: unknown}
+- {name: Ewen Silversong, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

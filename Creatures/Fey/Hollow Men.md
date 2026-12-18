@@ -31,7 +31,7 @@ any statblock can work, but general vibe should be sickle, cut off heads, vulner
 %%
 
 %%^Metadata:names:v1%%
-- {name: Hollow Men, language: unknown}
+- {name: Hollow Men, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

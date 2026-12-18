@@ -33,7 +33,7 @@ Last location (July 1 1748): riding east with many Mystai in service of visions 
 %%
 
 %%^Metadata:names:v1%%
-- {name: Lara, language: unknown}
+- {name: Lara, language: Dunmari, pronunciation: LAH-rah, status: proposed, notes: "Dunmari name from the Lakan tradition. The first vowel follows [[Lakan Monastery]]."}
 %%^End%%
 
 %%^povNotes:v1%%

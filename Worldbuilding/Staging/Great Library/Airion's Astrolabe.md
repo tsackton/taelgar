@@ -15,5 +15,5 @@ The [[Silver Tempests]] [[Great Library Session Notes - Arc 6#Session 68|found t
 %% [[S09 - Through the Treasury Portal#The Astrolabe and Airion's Notebook|Treasury prep]] describes the moving rings and the coded notebook. The papers on the workings of the lair found in [[Great Library Session Notes - Arc 6#Session 67|the fire realm]] were a separate find. %%
 
 %%^Metadata:names:v1%%
-- {name: Airion's Astrolabe, language: unknown}
+- {name: Airion's Astrolabe, language: Common, status: documented}
 %%^End%%

@@ -29,7 +29,7 @@ No canonical age; male
 %%
 
 %%^Metadata:names:v1%%
-- {name: Fin Merriweather, language: unknown}
+- {name: Fin Merriweather, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

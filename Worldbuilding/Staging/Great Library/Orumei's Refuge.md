@@ -20,5 +20,5 @@ After [[Azravan]] drove Orumei from [[Sulmana]], Orumei received [[Zaranesa]] an
 %%
 
 %%^Metadata:names:v1%%
-- {name: Orumei's Refuge, language: unknown}
+- {name: Orumei's Refuge, language: Common, status: documented}
 %%^End%%

@@ -21,7 +21,7 @@ In the ruins of her [[Crystal Palace]], the [[Silver Tempests]] saw a [[Great Li
 %%
 
 %%^Metadata:names:v1%%
-- {name: Shourana, language: unknown}
-- {name: Duke of the Brittle Wind, language: unknown, role: alias}
-- {name: Shuri, language: unknown, role: alias}
+- {name: Shourana, language: Auran, pronunciation: shoo-RAH-nah, status: proposed, notes: "The Duke of the Brittle Wind. Read ou as oo, as suggested by the u in Shuri."}
+- {name: Duke of the Brittle Wind, language: Common, role: alias, status: documented}
+- {name: Shuri, role: alias, language: Auran, pronunciation: SHOO-ree, status: proposed, notes: "[[Pipri]] uses this short form of Shourana, retaining the shoo sound."}
 %%^End%%

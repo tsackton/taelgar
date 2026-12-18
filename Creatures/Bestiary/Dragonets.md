@@ -68,7 +68,7 @@ For the Circular Island factions, encounter guidance, and provisional combat mec
 %%
 
 %%^Metadata:names:v1%%
-- {name: Dragonets, language: unknown}
+- {name: Dragonets, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

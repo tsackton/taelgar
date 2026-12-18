@@ -30,7 +30,7 @@ Nearly a year later, in March of DR 1748, Alton joined a group of adventurers, i
 Since then, Alton has been living in [[Voltara]] and occasionally traveling with the [[Silver Tempests]].
 
 %%^Metadata:names:v1%%
-- {name: Alton, role: primary, language: unknown}
+- {name: Alton, role: primary, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

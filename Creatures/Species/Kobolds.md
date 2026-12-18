@@ -133,7 +133,7 @@ The bandits + dao scouts both had extensive lairs with traps. The beholder slave
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Kobolds, language: unknown}
+- {name: Kobolds, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

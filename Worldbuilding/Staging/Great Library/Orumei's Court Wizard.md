@@ -19,5 +19,5 @@ A [[Djinn|djinn]] scholar at [[Orumei]]'s court studied [[Airion's Astrolabe]] a
 %%
 
 %%^Metadata:names:v1%%
-- {name: Orumei's Court Wizard, language: unknown}
+- {name: Orumei's Court Wizard, language: Common, status: documented}
 %%^End%%

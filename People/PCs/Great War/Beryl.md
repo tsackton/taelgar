@@ -26,7 +26,7 @@ A hero of the [[Great War]], and the leader of [[Rangers]] in the 1540s, now in 
 Known for his staff, [[Analadin]], and his fox companion, [[Willow Wind]].
 
 %%^Metadata:names:v1%%
-- {name: Beryl, language: unknown}
+- {name: Beryl, language: Isinguese, pronunciation: BEH-ril, status: proposed, notes: "From the Istabor Alliance. Read y as a short i, with stress on Ber."}
 %%^End%%
 
 %%^povNotes:v1%%

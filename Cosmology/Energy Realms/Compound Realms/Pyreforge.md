@@ -20,7 +20,7 @@ Pyreforge is a poorly described [[Energy Realms|Energy Realm]], associated in [[
 It is variously considered a compound elemental realm, mixing the [[Elemental Plane of Fire]] and the [[Elemental Plane of Earth]]; a border region between those two planes; or its own unique realm of heat and transformation.
 
 %%^Metadata:names:v1%%
-- {name: Pyreforge, language: unknown}
+- {name: Pyreforge, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

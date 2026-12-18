@@ -28,7 +28,7 @@ Important in Sembaran history because for much of his reign he was actually a li
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Robert I", language: "unknown"}
+- {name: Robert I, language: Sembaran, status: proposed, notes: "Sembaran regnal name, like that of his mother [[Cece I]]."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -28,7 +28,7 @@ Among the [[Lakan Mystai]], it is said that [[Laka]] was there as well, and turn
 It is also said among the [[Lakan Mystai]] that [[Bhishma]] and [[Laka]] spent the night together, and from that union two children were born, twins, one divine and one mortal. The Divine, [[Shakun]], looked to dangers and needs of the people that were not visible; the mortal, [[Kotana]], looked outward to the physical needs of the people and the land, and would become the next ruler of [[Dunmar]].
 
 %%^Metadata:names:v1%%
-- {name: The Founding of Dunmar, language: unknown}
+- {name: The Founding of Dunmar, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -15,7 +15,7 @@ Demons are the personification of the violent, chaotic evil, engines of rage and
 The great demon lords of the Abyss seek nothing more than to grow in power.
 
 %%^Metadata:names:v1%%
-- {name: Demons, language: unknown}
+- {name: Demons, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -24,7 +24,7 @@ Many hags leave the [[Feywild]] to prey on mortals, pursuing their schemes throu
 %%
 
 %%^Metadata:names:v1%%
-- {name: Hags, language: unknown}
+- {name: Hags, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

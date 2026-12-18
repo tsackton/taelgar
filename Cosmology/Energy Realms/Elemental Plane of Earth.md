@@ -64,7 +64,7 @@ The Elemental Plane of Earth is an endless labyrinth, and mapping it is an impos
 - The [[Emerald Chasm]]: A vast abyss lined with massive emerald crystals, some as large as towers, which glow faintly with an eerie green light. The greatest and most powerful dao are said to have carved homes into the chasm's emerald-lined walls.
 
 %%^Metadata:names:v1%%
-- {name: Elemental Plane of Earth, language: unknown}
+- {name: Elemental Plane of Earth, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

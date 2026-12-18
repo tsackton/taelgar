@@ -29,7 +29,7 @@ Pearl is a halfling woman in her prime, who serves as the captain of the guard a
 - [[Rose Brightmoon]], cousin by marriage
 
 %%^Metadata:names:v1%%
-- {name: "Pearl Brightmoon", language: "unknown"}
+- {name: Pearl Brightmoon, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

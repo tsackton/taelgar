@@ -33,8 +33,8 @@ whether Silverstorm makes a home on the material plane, or the plane of air, is 
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Silver Feathers of the Storm Cloud, Thunder and Lightning", language: unknown}
-- {name: Silverstorm, role: alias, language: unknown, notes: Short form recorded in the visible article.}
+- {name: "Silver Feathers of the Storm Cloud, Thunder and Lightning", language: Common, status: documented}
+- {name: Silverstorm, role: alias, language: Common, notes: Short form recorded in the visible article., status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

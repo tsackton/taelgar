@@ -33,7 +33,7 @@ However, very little has been settled in-game, even to the point it is not obvio
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Divine Spark, language: unknown}
+- {name: Divine Spark, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

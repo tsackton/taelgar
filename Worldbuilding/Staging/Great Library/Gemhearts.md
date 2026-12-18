@@ -25,5 +25,5 @@ Gemhearts are gemstones imbued with elemental power. The [[Silver Tempests]] fou
 %%
 
 %%^Metadata:names:v1%%
-- {name: Gemhearts, language: unknown}
+- {name: Gemhearts, language: Common, status: documented}
 %%^End%%

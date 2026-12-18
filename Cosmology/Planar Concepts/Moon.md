@@ -49,7 +49,7 @@ There are many many stories about the origins and true nature of the moon and yo
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Moon, language: unknown}
+- {name: Moon, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

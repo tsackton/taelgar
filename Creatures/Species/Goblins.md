@@ -45,7 +45,7 @@ Overall:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Goblins, language: unknown}
+- {name: Goblins, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

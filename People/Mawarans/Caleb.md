@@ -30,7 +30,7 @@ Source links:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Caleb, language: unknown}
+- {name: Caleb, language: Mawaran, pronunciation: KAY-leb, status: proposed, notes: "Grandfather of the Mawaran sailor [[Rayna]]. Read the first syllable as Kay."}
 %%^End%%
 
 %%^povNotes:v1%%

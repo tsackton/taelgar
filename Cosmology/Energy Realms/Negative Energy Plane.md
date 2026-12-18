@@ -21,7 +21,7 @@ The Negative Energy Plane is a hypothesized [[Energy Realms|Energy Realm]], desc
 No planar traveler is known to have reached the Negative Energy Plane and returned safely.
 
 %%^Metadata:names:v1%%
-- {name: Negative Energy Plane, language: unknown}
+- {name: Negative Energy Plane, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

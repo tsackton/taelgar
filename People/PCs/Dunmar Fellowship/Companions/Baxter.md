@@ -26,7 +26,7 @@ POV: 1740s
 [[Wellby]]'s reliable mount, now well-trained in battle and exploration.
 
 %%^Metadata:names:v1%%
-- {name: Baxter, language: unknown}
+- {name: Baxter, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

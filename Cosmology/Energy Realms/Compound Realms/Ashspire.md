@@ -20,7 +20,7 @@ Ashspire is a poorly described [[Energy Realms|Energy Realm]], a land of explosi
 It is variously considered a compound elemental realm, mixing the [[Elemental Plane of Fire]] and the [[Plane of Magic]]; a border region of the [[Elemental Plane of Fire]]; or its own unique realm of death and destruction.
 
 %%^Metadata:names:v1%%
-- {name: Ashspire, language: unknown}
+- {name: Ashspire, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

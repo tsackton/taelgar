@@ -20,7 +20,7 @@ POV: modern
 Bella Stormwind was a halfling sailor of the [[Green Sea]], most famous for her story of surviving a typhoon only to find her ship carried into a strange tropical sea.
 
 %%^Metadata:names:v1%%
-- {name: Bella Stormwind, language: unknown}
+- {name: Bella Stormwind, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -23,7 +23,7 @@ POV: 1748
 The steampup is [[Dilion|Dilon's]] magical steel defender, built in the form of a dog-like construct. During the escape from [[Perdoli Manor]], the steampup served as scout, decoy, combatant, and companion. After [[Grimstone]] was killed, the steampup left the manor with Dilon and [[Pikeia]].
 
 %%^Metadata:names:v1%%
-- {name: Steampup, language: unknown}
+- {name: Steampup, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -19,7 +19,7 @@ The Fides Lucaris was a Drankorian secret society associated with clandestine ac
 %%SECRET[v2:f416bc0b6475126c7fd7fd45cedb3de2]%%
 
 %%^Metadata:names:v1%%
-- {name: Fides Lucaris, language: unknown}
+- {name: Fides Lucaris, language: Drankorian, pronunciation: FEE-dehs loo-KAH-rees, status: proposed, notes: Pronunciation recorded in this note’s private naming material.}
 %%^End%%
 
 %%^povNotes:v1%%

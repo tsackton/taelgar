@@ -129,7 +129,7 @@ Relationships with other species. Not necessarily canon; some of this was [[Thar
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Centaurs, language: unknown}
+- {name: Centaurs, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

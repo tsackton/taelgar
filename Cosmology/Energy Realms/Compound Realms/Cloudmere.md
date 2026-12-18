@@ -20,7 +20,7 @@ Cloudmere is a poorly described [[Energy Realms|Energy Realm]], a place of vast 
 It is variously considered a compound elemental realm, mixing the [[Elemental Plane of Air]] and the [[Plane of Magic]]; a border region of the [[Elemental Plane of Air]]; or its own unique realm of lightning and transience.
 
 %%^Metadata:names:v1%%
-- {name: Cloudmere, language: unknown}
+- {name: Cloudmere, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

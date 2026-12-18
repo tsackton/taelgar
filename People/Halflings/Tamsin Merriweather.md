@@ -19,7 +19,7 @@ POV: 1720s
 Tamsin Merriweather is [[Tobin Merriweather|Tobin's]] talkative niece and a member of the [[Merriweathers|Merriweather]] trading caravan.
 
 %%^Metadata:names:v1%%
-- {name: Tamsin Merriweather, language: unknown}
+- {name: Tamsin Merriweather, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

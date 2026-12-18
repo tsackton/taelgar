@@ -21,7 +21,7 @@ A young Windcaller and advisor to [[Mitus Verina Auratan]].
 %%SECRET[v2:6452e9701ea7ea40ebcbab043813c763]%%
 
 %%^Metadata:names:v1%%
-- {name: Tristan Brighteyes, language: unknown, notes: The descriptive Common surname is obvious; the language of the given name is not established., status: inferred}
+- {name: Tristan Brighteyes, language: Chardonian, pronunciation: TREES-tahn, status: proposed, notes: "Chardonian given name with a clear i as in [[Amelia]]. Brighteyes is a descriptive Common surname."}
 %%^End%%
 
 %%^povNotes:v1%%

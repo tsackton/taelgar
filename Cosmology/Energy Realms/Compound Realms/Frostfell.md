@@ -22,7 +22,7 @@ The famous Drankorian work [[On the Nature of Heat]], although primarily a text 
 While [[Lyrannis of Aquilona]] did not catalog any powerful genies of ice or cold native to Frostfell, [[On Elemental Forms]] does contain an extended discussion of creatures of ice and snow, including snow trolls, frost giants, and massive ice constructs, that are thought to dwell in Frostfell. However, [[Lyrannis of Aquilona|Lyrannis]] argued that as Frostfell has no true native creatures, merely inhabitants who are at home in the cold, it should not be considered a true elemental realm. The truth of this conjecture remains a subject of much scholarly debate.
 
 %%^Metadata:names:v1%%
-- {name: Frostfell, language: unknown}
+- {name: Frostfell, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

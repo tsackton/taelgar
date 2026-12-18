@@ -124,7 +124,7 @@ Much of the decades after the [[Great War]], however, were defined by hobgoblin 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Hobgoblins, language: unknown}
+- {name: Hobgoblins, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

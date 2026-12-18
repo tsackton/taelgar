@@ -38,7 +38,7 @@ Wendel knows several regulars of [[The Windward Sail]] well, including:
 %%SECRET[v2:284222bcc889df56acc82e5a3df5e98e]%%
 
 %%^Metadata:names:v1%%
-- {name: Wendel Quickstep, language: unknown}
+- {name: Wendel Quickstep, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -17,6 +17,6 @@ Nazeleen is the daughter of [[Zaranesa]], Duke of the Singing Wind, and the betr
 %% The identification of both women as djinn follows [[02 Backstory - The Plane of Air]] and [[P07 - The Bedchamber]]. %%
 
 %%^Metadata:names:v1%%
-- {name: Nazeleen, language: unknown}
-- {name: Nazy, language: unknown, role: alias}
+- {name: Nazeleen, language: Auran, pronunciation: nah-zeh-LEEN, status: proposed, notes: "Daughter of [[Zaranesa]]. The spelling suggests a long stressed ee in the final syllable."}
+- {name: Nazy, role: alias, language: Auran, pronunciation: NAZ-ee, status: proposed, notes: "[[Pipri]] shortens Nazeleen to Nazy. Read Naz with a short a and the final y as ee."}
 %%^End%%

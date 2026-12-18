@@ -30,7 +30,7 @@ Oona Stonebridge is a wanderer and merchant, who unlike much of her sedentary fa
 - (DR:: 1715-05-01): Parted from the party in [[Roscombe]] after the escort was complete.
 
 %%^Metadata:names:v1%%
-- {name: Oona Stonebridge, language: unknown}
+- {name: Oona Stonebridge, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -48,7 +48,7 @@ A few not-quite-canonical notes:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Extraplanar Weak Point, language: unknown}
+- {name: Extraplanar Weak Point, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

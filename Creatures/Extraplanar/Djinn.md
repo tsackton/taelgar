@@ -29,7 +29,7 @@ Old sources:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Djinn, language: unknown}
+- {name: Djinn, language: Auran, pronunciation: JIN, status: proposed, notes: "Auran for air genies by analogy with [[Marid]] and [[Dao]]. Read dj as j in jam."}
 %%^End%%
 
 %%^povNotes:v1%%

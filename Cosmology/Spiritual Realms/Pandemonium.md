@@ -37,7 +37,7 @@ Those who have studied [[On the Foundations of Madness]] believe the strongest e
 %%SECRET[v2:027660a5b2d69a2524819955e6fb525b]%%
 
 %%^Metadata:names:v1%%
-- {name: Pandemonium, language: unknown}
+- {name: Pandemonium, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

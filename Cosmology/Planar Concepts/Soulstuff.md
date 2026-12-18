@@ -30,7 +30,7 @@ Some relevant open questions:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Soulstuff, language: unknown}
+- {name: Soulstuff, language: Common, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
