@@ -8,7 +8,7 @@ born: 1633
 died: 1702
 gender: female
 name: Lizette Ausson
-pronunciation: "lee-ZET oh-SOH(n)"
+pronunciation: "lee-ZET ah-SOHN"
 affiliations:
   - {org: "Ausson's Crossing", type: leader, title: Proprietor, start: 1688, end: 1699}
 whereabouts: Laicon
@@ -18,7 +18,7 @@ dm_notes: important
 POV: 1700
 ---
 # Lizette Ausson
-*(lee-ZET oh-SOH(n))*
+*(lee-ZET ah-SOHN)*
 > [!taelgar-header]
 > (human, Isinguer, she/her, b. 1633, d. 1702, lives in Laicon)
 
@@ -33,7 +33,7 @@ The mother of four children, owner and operator of the [[Ausson's Crossing]] inn
 Her daughter, [[Giselle Ausson]], now runs the inn.
 
 %%^Metadata:names:v1%%
-- {name: "Lizette Ausson", language: "Isinguese", pronunciation: "lee-ZET oh-SOH(n)", notes: "z is voiced, ette ends in et with silent final e, Au is oh, ss is s, and final on is nasal, marked (n)", status: "documented"}
+- {name: "Lizette Ausson", language: "Isinguese", pronunciation: "lee-ZET ah-SOHN", notes: "z is voiced, ette ends in et with silent final e, Au is ah, ss is s, and final on is nasal, written OHN", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

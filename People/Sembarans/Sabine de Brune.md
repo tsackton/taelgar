@@ -49,7 +49,7 @@ Istarias was sent by his lord as a favor to [[Archfey Ethlenn]], who had a proph
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Sabine de Brune", language: "Sembaran", pronunciation: "sah-BEEN duh BRÜN", status: "proposed", notes: "The French strand of the Sembaran analogue in [[Languages]] gives Sabine ah and ee vowels, de a reduced duh, and Brune a rounded ü vowel with audible n and silent final e. Ü means an ee tongue position with rounded lips. This is analogue-based rather than adopted in-world phonology."}
+- {name: "Sabine de Brune", language: "Sembaran", pronunciation: "sah-BEEN duh BROON", status: "proposed", notes: "The French strand of the Sembaran analogue in [[Languages]] gives Sabine ah and ee vowels, de a reduced duh, and Brune a rounded ü vowel with audible n and silent final e. BROON approximates the rounded ü, made with an ee tongue position and rounded lips. This is analogue-based rather than adopted in-world phonology."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -74,5 +74,5 @@ Temporal coverage: a DR 1720 portrait spanning her disappearance and escape; the
 
 - [ ] **Suggestion — identity.inconsistent_spelling:** The campaign paragraph says “Tywingha”; the established realm spelling is [[Tyrwingha]]. Proposed correction: “Sabine and Istarias fled towards Tyrwingha”.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name-block pronunciation `sah-BEEN duh BRÜN` is proposed. The French strand of the Sembaran analogue in [[Languages]] gives Sabine ah and ee vowels, de a reduced duh, and Brune a rounded ü vowel with audible n and silent final e. Ü means an ee tongue position with rounded lips. This is analogue-based rather than adopted in-world phonology. Confirm it or supply the accepted full pronunciation before copying it to frontmatter and marking the entry documented.
+- [ ] **Warning — metadata.names_unresolved_status:** The name-block pronunciation `sah-BEEN duh BROON` is proposed. The French strand of the Sembaran analogue in [[Languages]] gives Sabine ah and ee vowels, de a reduced duh, and Brune a rounded ü vowel with audible n and silent final e. BROON approximates the rounded ü, made with an ee tongue position and rounded lips. This is analogue-based rather than adopted in-world phonology. Confirm it or supply the accepted full pronunciation before copying it to frontmatter and marking the entry documented.
 %%^End%%

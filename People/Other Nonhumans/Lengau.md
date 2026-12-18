@@ -9,19 +9,21 @@ born: null
 gender: nonbinary
 pronouns: he/him or she/her (as they desire)
 name: Lengau
+pronunciation: "LEN-gow"
 knownTo: [dufr]
 dm_owner: tim
 dm_notes: important
 POV: 1748
 ---
 # Lengau
+*(LEN-gow)*
 > [!taelgar-header]
 > (celestial, he/him or she/her (as they desire))
 
 The spirit of the [[Azta Lekua]], often appearing as a jaguar. Protector of the jungle, but weakened and forced to flee by [[Motua]]’s pain and rage. Reborn again and again in a new form each generation; imbued the babies [[Izzarak]] is protecting with part of his soul.
 
 %%^Metadata:names:v1%%
-- {name: "Lengau", language: "Celestial", pronunciation: "LEN-gow", status: "proposed", notes: "Cautious spelling-based proposal with two syllables, short e, hard g, au as ow in cow, and initial stress; no established name language or pronunciation rule was found."}
+- {name: "Lengau", language: "Celestial", pronunciation: "LEN-gow", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -43,7 +45,6 @@ Temporal coverage: a DR 1748 account of Lengau as guardian of Azta Lekua during 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `LEN-gow`, a cautious spelling-based reading with two syllables, short e, hard g, au like ow in cow, and initial stress. No established name language or stronger pronunciation rule was found in the reviewed sources. Confirm or replace this proposal; if accepted, copy it to frontmatter and mark the entry documented.
 - [ ] **Warning — coverage.later_material_change:** The visible “weakened and forced to flee” state omits [[Session 64 (DuFr)]]: after Motua was healed on DR 1748-11-06, Lengau returned in jaguar form and promised to restore the jungle with Motua’s help; Izzarak remained to raise the children. Choose whether to update the article and viewpoint, defer with an appropriate game-update tag, or preserve the earlier snapshot. Candidate addition: “After [[Motua]] was healed on November 6, DR 1748, Lengau returned to [[Azta Lekua]] in jaguar form and undertook to restore the jungle with Motua’s help. [[Izzarak]] remained there to raise Lengau’s children.” If retaining the earlier frame, put only this addition in a `Date:1748-11-06` block and make the existing flight explicitly historical. Do not imply that the restoration was already complete.
 
 ### DM evidence

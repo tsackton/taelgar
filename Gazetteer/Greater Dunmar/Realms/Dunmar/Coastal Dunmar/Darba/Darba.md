@@ -5,12 +5,14 @@ tags: [place, status/cleanup/text, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Darba
+pronunciation: DAR-bah
 whereabouts: Coastal Dunmar
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Darba
+*(DAR-bah)*
 > [!taelgar-header]
 > (city, in Coastal Dunmar)
 
@@ -48,7 +50,7 @@ heading: false
 %%SECRET[v2:35f6a8ac46d40b8f5f2bc91bee1dcce2]%%
 
 %%^Metadata:names:v1%%
-- {name: Darba, language: Dunmari, pronunciation: DAR-bah, notes: "Cautious two-syllable spelling-based proposal: d and r as written, with ah vowels and first-syllable stress; the name's source language and an accepted pronunciation are not established in the reviewed sources.", status: proposed}
+- {name: Darba, language: Dunmari, pronunciation: DAR-bah, notes: "Two-syllable spelling-based reading: d and r as written, with ah vowels and first-syllable stress.", status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -82,7 +84,7 @@ Temporal coverage: a broadly modern city portrait during the summer monsoon, wit
 
 - [ ] **Warning — coverage.later_material_change:** The visible history stops in DR 1644 and the header still places Darba in Dunmar. [[Session 117 (DuFr)]] records news of a Chardonian naval victory and entry into the city; [[Session 129 (DuFr)]] records the DR 1749-07-25 free-port settlement. [[Chardon-Dunmar War#Settlement and Ramifications]] additionally establishes Chardonian suzerainty and continuing Darban temple authority over Dunmari civic affairs. These are durable changes central to the city's reference account. Candidate addition: “After a Chardonian naval victory outside Darba in May DR 1749, the peace treaty of DR 1749-07-25 established the city as a free port under the suzerainty of the [[Chardonian Empire]]. The Darban temple administration retained authority over local Dunmari civic affairs.” Choose to update the article and its POV interpretation, defer with an appropriate human-assigned game-update tag, or explicitly preserve the earlier city portrait. For a layered update, the settlement passage could be placed in `%%^Date:1749-07-25%%` / `%%^End%%`; this visibility change remains a proposal.
 - [ ] **Warning — correctness.internal_conflict:** The information callout says “A city in [[Western Dunmar]]” while frontmatter locates Darba in Coastal Dunmar. [[Dunmar#Regions]], [[Coastal Dunmar]], and [[Western Dunmar]] distinguish the Darba/Rudhan coastal region from the Nayan Floodplains region. Candidate header correction: “A city in [[Coastal Dunmar]], [[Greater Dunmar]].” Resolve the regional label together with the chosen political snapshot; the existing location metadata has been preserved.
-- [ ] **Warning — metadata.names_unresolved_status:** The new primary name entry remains `status: proposed`. The reviewed sources do not establish the name's source language or an accepted pronunciation, so the language remains `unknown`. `DAR-bah` is a cautious spelling-based proposal: two syllables, d and r as written, ah vowels, and first-syllable stress. The Dunmari analogue guidance in [[Languages]] was consulted, but the city's location alone does not establish the name as Dunmari or justify assigning that language. Accept or correct the pronunciation; after acceptance, copy it to frontmatter and mark the entry documented.
+- [x] **Warning — metadata.names_unresolved_status:** The new primary name entry remains `status: proposed`. The reviewed sources do not establish the name's source language or an accepted pronunciation, so the language remains `unknown`. `DAR-bah` is a cautious spelling-based proposal: two syllables, d and r as written, ah vowels, and first-syllable stress. The Dunmari analogue guidance in [[Languages]] was consulted, but the city's location alone does not establish the name as Dunmari or justify assigning that language. Accept or correct the pronunciation; after acceptance, copy it to frontmatter and mark the entry documented.
 - [x] **Warning — metadata.map_location_missing:** The required settlement map entry now exists with `map: world`, but its `locator` is blank. Supply the verified world-map hex in that entry; the reviewed textual sources establish the city's position at the Rudhan estuary but do not provide an adopted world-map coordinate.
 
 ### DM evidence

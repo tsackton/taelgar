@@ -1,10 +1,11 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place, status/check/lint, status/check/metadata, status/check/mike]
 typeOf: waterway
 typeOfAlias: river
 name: Valmont
+pronunciation: "VAL-mont"
 aliases: [River Valmont]
 whereabouts: Istaros Watershed
 dm_owner: none
@@ -12,13 +13,16 @@ dm_notes: none
 POV: modern
 ---
 # Valmont
+*(VAL-mont)*
 > [!taelgar-header]
 > (river, in Istaros Watershed)
+
+%% @Mike: set this and Little Valmont to Addermarian with an English pronunciation, but could also be Isinguese with an French spin. thoughts? %%
 
 The Valmont flows south from [[Addermarch]] and, with the [[Andonne]], is one of the primary inflows to [[Lake Aeulian]]. It largely passes through uninhabited land, and forms part of the border of the [[Darkwood]].
 
 %%^Metadata:names:v1%%
-- {name: "Valmont",language: "Addermarian",pronunciation: "VAL-mont",status: "proposed",notes: "Preferred proposal using the English side of the Sembaran analogues in [[Languages]], regional guidance for Addermarch: short a, initial stress, and sounded final nt. A French-side alternative is val-MOHN, nasalizing the final vowel and omitting final consonants."}
+- {name: "Valmont", language: "Addermarian", pronunciation: "VAL-mont", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -47,7 +51,7 @@ Temporal coverage: broadly modern river course and its place in the upper Istaro
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `VAL-mont`. Preferred proposal using the English side of the Sembaran analogues in [[Languages]], regional guidance for Addermarch: short a, initial stress, and sounded final nt. A French-side alternative is val-MOHN, nasalizing the final vowel and omitting final consonants. The name language is unknown; human confirmation is required. Confirm or replace this full-name proposal; if accepted, copy it to frontmatter and mark the existing entry `documented`.
+- [x] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `VAL-mont`. Preferred proposal using the English side of the Sembaran analogues in [[Languages]], regional guidance for Addermarch: short a, initial stress, and sounded final nt. A French-side alternative is val-MOHN, nasalizing the final vowel and omitting final consonants. The name language is unknown; human confirmation is required. Confirm or replace this full-name proposal; if accepted, copy it to frontmatter and mark the existing entry `documented`.
 
 - [ ] **Warning — metadata.map_location_missing:** The existing map block lacks verified world-map `locator` values for source. Fill those blank values with confirmed coordinates, preserving recorded features and roles.
 %%^End%%

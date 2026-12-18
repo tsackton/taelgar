@@ -7,7 +7,7 @@ ancestry: Isinguer
 born: 1661
 gender: female
 name: Giselle Ausson
-pronunciation: "zhee-ZEL oh-SOH(n)"
+pronunciation: "zhee-ZEL ah-SOHN"
 affiliations:
   - {org: "Ausson's Crossing", type: leader, title: Proprietor, start: 1700}
 whereabouts: Laicon
@@ -17,7 +17,7 @@ dm_notes: color
 POV: 1720s
 ---
 # Giselle Ausson
-*(zhee-ZEL oh-SOH(n))*
+*(zhee-ZEL ah-SOHN)*
 > [!taelgar-header]
 > (human, Isinguer, she/her, b. 1661, lives in Laicon)
 
@@ -30,7 +30,7 @@ The youngest of [[Lizette Ausson|Lizette's]] children, a seamstress, weaver, and
 Her son Pierre is her constant companion, and she is the teacher and surrogate mother for many of her nieces and nephew and now grandchildren. She keeps in touch with a wide range of Isinguens across [[Duchy of Maseau|Maseau]], [[Sembara]], and even as far north as [[Tollen]].
 
 %%^Metadata:names:v1%%
-- {name: "Giselle Ausson", language: "Isinguese", status: "documented", pronunciation: "zhee-ZEL oh-SOH(n)", notes: "initial g before i is zh, intervocalic s is z, Au is oh, ss stays s, and final on is nasal, indicated by (n)"}
+- {name: "Giselle Ausson", language: "Isinguese", status: "documented", pronunciation: "zhee-ZEL ah-SOHN", notes: "initial g before i is zh, intervocalic s is z, Au is ah, ss stays s, and final on is nasal, written OHN"}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -3,6 +3,7 @@ lintedAt: "2026-09-29T12:34:03-04:00"
 lintVersion: "3.5"
 tags: [creature]
 name: Djinn
+pronunciation: "JIN"
 dm_owner: tim
 dm_notes: none
 POV: modern
@@ -29,7 +30,7 @@ Old sources:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Djinn, language: Auran, pronunciation: JIN, status: proposed, notes: "Auran for air genies by analogy with [[Marid]] and [[Dao]]. Read dj as j in jam."}
+- {name: Djinn, language: Auran, pronunciation: JIN, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

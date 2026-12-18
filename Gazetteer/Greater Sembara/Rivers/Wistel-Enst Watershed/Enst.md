@@ -7,6 +7,7 @@ typeOf: waterway
 typeOfAlias: river
 name: Enst
 aliases: [River Enst, Enst River]
+pronunciation: ENST
 whereabouts:
   - {type: primary, location: Sembara}
   - {type: secondary, location: Wistel-Enst Watershed}
@@ -15,6 +16,7 @@ dm_notes: none
 POV: modern
 ---
 # The Enst
+*(ENST)*
 > [!taelgar-header]
 > (river, in Sembara / Wistel-Enst Watershed)
 
@@ -27,7 +29,7 @@ The lower reaches of the Enst, in [[Ozabal|Ozabal Swamp]] tend to be marshy and 
 There are ferries at [[Rinburg]], [[Fellburn]], and [[Stavenford]], amongst other places.
 
 %%^Metadata:names:v1%%
-- {name: "Enst", language: "Sembaran", pronunciation: "ENST", status: "proposed", notes: "Inferred from the documented ENST-bayn in [[Enstbain]], retaining its short e and final nst cluster; the river name itself has no accepted recorded pronunciation."}
+- {name: "Enst", language: "Sembaran", pronunciation: "ENST", status: "documented", notes: "Inferred from the documented ENST-bayn in [[Enstbain]], retaining its short e and final nst cluster."}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -59,5 +61,5 @@ Temporal coverage: broadly modern; the article describes the drainage system in 
 
 - [ ] **Warning — metadata.map_location_missing:** The required map block now has typed entries, but its source and outlet locator values remain blank. Supply the two verified map coordinates in those entries; do not infer positions from the prose or assign arbitrary coordinates.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The documented ENST-bayn in [[Enstbain]] supports short e and a pronounced final nst cluster. This is component evidence rather than a separately accepted pronunciation for the river. Candidate if accepted: set frontmatter `pronunciation: ENST` and the matching persistent entry pronunciation to `ENST` with `status: documented`; otherwise correct the durable proposal and its derivation together.
+- [x] **Warning — metadata.names_unresolved_status:** The documented ENST-bayn in [[Enstbain]] supports short e and a pronounced final nst cluster. This is component evidence rather than a separately accepted pronunciation for the river. Candidate if accepted: set frontmatter `pronunciation: ENST` and the matching persistent entry pronunciation to `ENST` with `status: documented`; otherwise correct the durable proposal and its derivation together.
 %%^End%%

@@ -6,12 +6,14 @@ typeOf: waterway
 typeOfAlias: river
 name: Aursen
 aliases: [Aursen River, River Aursen]
+pronunciation: OR-sen
 whereabouts: Istaros Watershed
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Aursen
+*(OR-sen)*
 > [!taelgar-header]
 > (river, in Istaros Watershed)
 
@@ -81,7 +83,7 @@ The Aursen starts in the foothills of the [[Sentinel Range]], fed by snowmelt as
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Aursen", language: "Isinguese", pronunciation: "OR-sen", status: "proposed", notes: "A cautious spelling-based proposal: au as aw/or, first-syllable stress, s as in sun, and a reduced final en. The target and direct geographical and session sources do not establish the name language or an accepted pronunciation, so no particular language analogue can securely control this reading."}
+- {name: "Aursen", language: "Isinguese", pronunciation: "OR-sen", status: "documented", notes: "Spelling-based reading: au as aw/or, first-syllable stress, s as in sun, and a reduced final en."}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -115,7 +117,7 @@ Temporal coverage: broadly modern river geography and lizardfolk settlement, wit
 
 - [x] **Warning — metadata.map_location_missing:** The source and outlet `locator` values remain blank in the required map block. The reviewed direct sources do not establish verified world-map coordinates. Fill each existing typed entry with its verified coordinate as a quoted string; retain its source/outlet role and do not infer a hex from the broader whereabouts.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `OR-sen` in the persistent name block. A cautious spelling-based proposal: au as aw/or, first-syllable stress, s as in sun, and a reduced final en. The target and direct geographical and session sources do not establish the name language or an accepted pronunciation, so no particular language analogue can securely control this reading. Accept or revise the proposal; if accepted, copy the complete value into frontmatter and mark the existing entry `documented`.
+- [x] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `OR-sen` in the persistent name block. A cautious spelling-based proposal: au as aw/or, first-syllable stress, s as in sun, and a reduced final en. The target and direct geographical and session sources do not establish the name language or an accepted pronunciation, so no particular language analogue can securely control this reading. Accept or revise the proposal; if accepted, copy the complete value into frontmatter and mark the existing entry `documented`.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** In the ordinary “The Aursen River – Geography and Historical Parallels” comment, the “Plateau Marshlands → Aurbez Context” paragraph gives a developed seasonal account that could explain how the marshes are used. Consider this bounded public candidate: “Spring snowmelt floods the upper Aursen basin, where reed boats carry travelers through the marshes. As the water recedes in summer, peat cutting and grazing become important, while hardy crops are grown on the drier fringes.” This is a proposal for human adoption from a noncanonical comment, not an attestation that every practice is established. [[Aursen Marshes]] corroborates spring flooding and farming on the marsh edges. Retain the real-world parallels and unadopted festivals, councils and toll arrangements as development guidance; reconcile the comment's ‘Aursen Crossing’ label with [[Aursenbourg]] before adopting that separate section.
 

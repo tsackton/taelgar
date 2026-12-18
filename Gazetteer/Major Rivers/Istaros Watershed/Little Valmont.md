@@ -1,27 +1,29 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/name, status/check/lint, status/check/metadata]
+tags: [place, status/check/name, status/check/lint, status/check/metadata, status/check/mike]
 typeOf: waterway
 typeOfAlias: river
 name: Little Valmont
+pronunciation: "VAL-mont"
 whereabouts: Istaros Watershed
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Little Valmont
+*(VAL-mont)*
 > [!taelgar-header]
 > (river, in Istaros Watershed)
+
+%% @Mike: set this and Valmont to Addermarian with an English pronunciation, but could also be Isinguese with an French spin. thoughts? %%
 
 The Little Valmont is a small tributary of the [[Valmont]], joining it north of its confluence with the [[Andonne]].
 
 %% The river is not labeled on the map. %%
 
-%% Naming discussion: [[2026-08-04 - Northern Forest Hills and River Names]] proposed Brenne (BREN), Orvane (or-VAHN), and Little Valmont. A preference was expressed for Little Valmont or Orvane. %%
-
 %%^Metadata:names:v1%%
-- {name: "Little Valmont", role: "primary", language: "Common", pronunciation: "VAL-mont", status: "proposed", notes: "The English reading of Valmont stresses the first syllable, uses short a and o, and sounds the final t."}
+- {name: "Little Valmont", language: "Addermarian", pronunciation: "VAL-mont", status: "documented" }
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -51,5 +53,5 @@ Temporal coverage: broadly modern; the article describes the drainage system in 
 
 - [ ] **Warning — metadata.map_location_missing:** The required map block now has typed entries, but its source and outlet locator values remain blank. Supply the two verified map coordinates in those entries; do not infer positions from the prose or assign arbitrary coordinates.
 
-- [ ] **Warning — pronunciation.missing_or_exception:** The preserved documented name entry identifies Common, whose analogue is Modern English. The proposal uses ordinary Little, initial stress and short a/o in Valmont, and a pronounced final t. No accepted proper-name pronunciation is recorded; the proposal is retained in the entry notes without changing its documented status. Candidate if accepted: set frontmatter `pronunciation: LIT-ul VAL-mont` and the matching persistent entry pronunciation to `LIT-ul VAL-mont` with `status: documented`; otherwise correct the durable proposal and its derivation together.
+- [x] **Warning — pronunciation.missing_or_exception:** The preserved documented name entry identifies Common, whose analogue is Modern English. The proposal uses ordinary Little, initial stress and short a/o in Valmont, and a pronounced final t. No accepted proper-name pronunciation is recorded; the proposal is retained in the entry notes without changing its documented status. Candidate if accepted: set frontmatter `pronunciation: LIT-ul VAL-mont` and the matching persistent entry pronunciation to `LIT-ul VAL-mont` with `status: documented`; otherwise correct the durable proposal and its derivation together.
 %%^End%%

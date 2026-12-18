@@ -6,7 +6,7 @@ species: dwarf
 ancestry: Nardikhun
 gender: male
 name: Harbek Ferrystone
-pronunciation: HAR-bek FERR-ee-stohn
+pronunciation: HAR-bek FAIR-ee-stohn
 affiliations:
  - {org: Ferrystones, type: primary}
 whereabouts: Rinburg
@@ -16,14 +16,14 @@ dm_notes: none
 POV: modern
 ---
 # Harbek Ferrystone
-*(HAR-bek FERR-ee-stohn)*
+*(HAR-bek FAIR-ee-stohn)*
 > [!taelgar-header]
 > (dwarf, Nardikhun, he/him, lives in Rinburg)
 
 Harbek Ferrystone is a dwarven mathematical cosmologist, based in Rinburg in the Barony of Aveil. He is most famous for his scholarly work on planar tides, particularly [[Planar Tides in Relation to the Dangers of the Plaguelands ]] (DR 1703), proposing that cyclical “planar tides” modulate [[Limbo]]’s influence upon the world and predict dangerous outbursts. His model was later discredited after the [[War of the Ashen Horde]] broke out in DR 1720, contrary to his predictions that planar influences should be very weak at that time, but his work remains a notable attempt to quantify Plaguelands phenomena.
 
 %%^Metadata:names:v1%%
-- {name: "Harbek Ferrystone", language: "Dwarvish", pronunciation: "HAR-bek FERR-ee-stohn", status: "documented", notes: "Analogue-informed adaptation of the Dwarvish guidance in Languages; the exact name language and stress are not established."}
+- {name: "Harbek Ferrystone", language: "Dwarvish", pronunciation: "HAR-bek FAIR-ee-stohn", status: "documented", notes: "Analogue-informed adaptation of the Dwarvish guidance in Languages; the exact name language and stress are not established."}
 %%^End%%
 
 %%^povNotes:v1%%

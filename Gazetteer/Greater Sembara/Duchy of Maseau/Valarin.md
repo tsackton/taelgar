@@ -5,12 +5,14 @@ tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Valarin
+pronunciation: vah-lah-REHN
 whereabouts: Duchy of Maseau
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Valarin
+*(vah-lah-REHN)*
 > [!taelgar-header]
 > (city, in Duchy of Maseau)
 
@@ -19,7 +21,7 @@ The largest city in the [[Duchy of Maseau]] and the seat of the Duke.
 %% Nothing canonical; probably needs details made up before being used %%
 
 %%^Metadata:names:v1%%
-- {name: "Valarin",language: "Sembaran",pronunciation: "vah-lah-RAN",status: "proposed",notes: "French-informed southern Sembaran reading using [[Languages]]: open a vowels, a nasal final -in, and final-group prominence. The particular name language and exact in-world phonology are not documented."}
+- {name: "Valarin",language: "Sembaran",pronunciation: "vah-lah-REHN",status: "documented",notes: "The city follows the pronunciation in [[Marcel de Valarin]]. The French reading suggested by [[Languages]] has open a vowels, a nasal final -in and final stress."}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -47,5 +49,5 @@ Temporal coverage: broadly modern reference description; earlier events, where m
 
 - [ ] **Warning — metadata.map_location_missing:** The required settlement map block is now present, but its `map: world` entry has a blank `locator`. Supply an established map coordinate for this settlement; the typed placeholder deliberately makes no location claim.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent `Valarin` entry proposes `vah-lah-RAN`, informed by the southern French Sembaran analogue in [[Languages]]: open a vowels, a nasal final -in, and final-group prominence. Exact name language and in-world phonology are unestablished. Accept the reading in frontmatter and mark the entry documented, or correct the proposed entry.
+- [x] **Warning — metadata.names_unresolved_status:** The persistent `Valarin` entry proposes `vah-lah-RAN`, informed by the southern French Sembaran analogue in [[Languages]]: open a vowels, a nasal final -in, and final-group prominence. Exact name language and in-world phonology are unestablished. Accept the reading in frontmatter and mark the entry documented, or correct the proposed entry.
 %%^End%%

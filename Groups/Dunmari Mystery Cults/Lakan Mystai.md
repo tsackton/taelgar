@@ -5,6 +5,7 @@ tags: [group, status/check/lint]
 typeOf: mystery cult
 ancestry: Dunmari
 name: Lakan Mystai
+pronunciation: LAH-kahn mis-TIE
 affiliations:
   - {type: primary, org: Laka}
 dm_owner: tim
@@ -12,6 +13,7 @@ dm_notes: important
 POV: modern
 ---
 # The Lakan Mystai
+*(LAH-kahn mis-TIE)*
 > [!taelgar-header]
 > (Dunmari mystery cult, of Laka)
 
@@ -31,7 +33,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Lakan Mystai, language: Dunmari, pronunciation: "lah-KAHN mis-TAI", notes: "Proposed from the Dunmari cultural guidance in [[Languages]], choosing a Persian-leaning reading of this spelling with final-syllable stress. The source language and intended vowels are unestablished; y and ai are interpreted cautiously as short i and an eye-like diphthong.", status: proposed}
+- {name: Lakan Mystai, language: Dunmari, pronunciation: "LAH-kahn mis-TIE", notes: "Lakan follows [[Lakan Monastery]]. The Persian reading of Mystai in the Dunmari context of [[Languages]] uses final stress, y as short i and ai as in eye.", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,7 +57,7 @@ Temporal coverage: broadly modern; the visible account describes the cult's endu
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Dunmari Mystery Cults]] establishes the cult’s role as keeper of Dunmari history and its base at the monastery near Tokra; [[Dunmari Government]] establishes the Speaker’s significant historical role in choosing the Samraat. Omitting that institutional account leaves the reference reduced to magical interests. Add: “The Lakan Mystai keep the secrets of Dunmari history and are based at the [[Lakan Monastery]] near [[Tokra]], with a presence elsewhere in Dunmar. During the Aatmaji Dynasty, their Speaker traditionally received dreams and visions from [[Laka]] guiding the choice of the Samraat; the temple conclave often confirmed the Speaker’s choice.” This keeps the succession role explicitly historical and does not infer a present selection procedure.
-- [ ] **Warning — metadata.names_unresolved_status:** Review `lah-KAHN mis-TAI` in the persistent name entry. The proposal uses the Persian option in [[Languages]]’ Dunmari cultural analogue: distinct l/k/n/m/s/t consonants, short i for y, an eye-like ai diphthong, and final-syllable stress. This is an analogue-informed proposal, not an attested pronunciation or proof that the whole form is Dunmari; the Hindi alternative, intended vowels and stress remain uncertain. If accepted, copy `pronunciation: lah-KAHN mis-TAI` to frontmatter and change the entry’s status to `documented`.
+- [x] **Warning — metadata.names_unresolved_status:** Review `lah-KAHN mis-TAI` in the persistent name entry. The proposal uses the Persian option in [[Languages]]’ Dunmari cultural analogue: distinct l/k/n/m/s/t consonants, short i for y, an eye-like ai diphthong, and final-syllable stress. This is an analogue-informed proposal, not an attested pronunciation or proof that the whole form is Dunmari; the Hindi alternative, intended vowels and stress remain uncertain. If accepted, copy `pronunciation: lah-KAHN mis-TAI` to frontmatter and change the entry’s status to `documented`.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated “Current Members” section begins with `%%^Campaign:None%%`; the documented shared-DM sentinel is `%%^Campaign:none%%`. Replace the opening marker with the lowercase form after confirming the intended publication filtering. The existing marker and table were preserved because this controls visibility.
 
 ### DM evidence

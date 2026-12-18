@@ -9,6 +9,7 @@ born: 1702
 gender: male
 title: King
 name: Arryn III
+pronunciation: AR-in
 affiliations:
   - {org: House of Lils, type: primary}
   - {place: Sembara, start: 1745}
@@ -22,6 +23,7 @@ dm_notes: none
 POV: 1740s
 ---
 # King Arryn III
+*(AR-in)*
 > [!taelgar-header]
 > (human, Sembaran, he/him, b. 1702)
 
@@ -34,7 +36,7 @@ The king of Sembara in the 1740s, he is a quiet ruler and has largely maintained
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Arryn III", role: "regnal", language: "Tyrwinghan", pronunciation: "AR-in the Third", notes: "The article says he was named after [[Arryn I]]. Proposed reading uses the Welsh analogue for their Tyrwinghan context in [[Languages]]: a as in father, final y as short i, and initial stress. Sembaran English AIR-in is an alternative; the exact name language is unrecorded.", status: "proposed"}
+- {name: "Arryn III", role: "regnal", language: "Tyrwinghan", pronunciation: "AR-in", notes: "The article says he was named after [[Arryn I]]. The reading uses the Welsh analogue for their Tyrwinghan context in [[Languages]]: a as in father, final y as short i, and initial stress. Sembaran English AIR-in is an alternative; the exact name language is unrecorded.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,6 +56,6 @@ Temporal coverage: a 1740s kingship portrait whose prose and affiliations place 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `AR-in the Third`, preserving the explicitly stated naming after [[Arryn I]]. [[Languages]]’ Welsh analogue for their Tyrwinghan context supports open `a`, final `y` as short /i/, and first-syllable stress; the Sembaran English alternative is `AIR-in`. Confirm or replace the reading; if accepted, copy it to frontmatter `pronunciation` and mark the entry `documented`.
+- [x] **Warning — metadata.names_unresolved_status:** The name block proposes `AR-in the Third`, preserving the explicitly stated naming after [[Arryn I]]. [[Languages]]’ Welsh analogue for their Tyrwinghan context supports open `a`, final `y` as short /i/, and first-syllable stress; the Sembaran English alternative is `AIR-in`. Confirm or replace the reading; if accepted, copy it to frontmatter `pronunciation` and mark the entry `documented`.
 - [ ] **Warning — temporal.date_block_conflict:** The kingship paragraph opens at `%%^Date:1740%%` but says he acceded in DR 1745, agreeing with both leader affiliations and [[Elaine II]]. A view dated DR 1740–1744 therefore exposes his later kingship. Copy-ready correction: replace only `%%^Date:1740%%` with `%%^Date:1745%%`. Preserve the paragraph and its end marker; human approval is required because this changes filtered visibility.
 %%^End%%

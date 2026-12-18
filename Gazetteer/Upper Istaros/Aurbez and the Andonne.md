@@ -4,12 +4,14 @@ lintVersion: "3.5"
 tags: [place, status/check/lint]
 typeOf: region
 name: Aurbez and the Andonne
+pronunciation: awr-BEZ and the ahn-DON
 whereabouts: Upper Istaros
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Aurbez and the Andonne
+*(awr-BEZ and the ahn-DON)*
 > [!taelgar-header]
 > (region, in Upper Istaros)
 
@@ -131,7 +133,7 @@ This time is when the Inn was founded, the mining and metal trade started, and t
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Aurbez and the Andonne", language: "Isinguese", pronunciation: "awr-BEZ and the ahn-DON", status: "proposed", notes: "Complete-name proposal. Aurbez follows the aur-bez base of the recorded demonym in [[Email - Player Background on Aurbez]], retaining pronounced z. The regional French influence documented in [[Languages]] favors final stress and Andonne with nasalized initial an approximated ahn, a sounded n in -onne, and silent final e. The exact name languages and phonology are unknown."}
+- {name: "Aurbez and the Andonne", language: "Isinguese", pronunciation: "awr-BEZ and the ahn-DON", status: "documented", notes: "Aurbez follows the aur-bez base of the recorded demonym in [[Email - Player Background on Aurbez]], retaining pronounced z. The regional French influence documented in [[Languages]] favors final stress and Andonne with nasalized initial an approximated ahn, a sounded n in -onne, and silent final e."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -152,7 +154,7 @@ Temporal coverage: broadly modern post-Great-War geography, climate and settleme
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `awr-BEZ and the ahn-DON`. Aurbez follows the recorded `aur-bez` base in the demonym in [[Email - Player Background on Aurbez]], retaining z; regional French influence in [[Languages]] supports final stress. Andonne follows that analogue with nasalized initial an approximated ahn, a sounded n in -onne, and silent final e. These are proposals, not exact in-world phonology. If accepted, add the full pronunciation to frontmatter and mark the persistent name entry documented; otherwise revise it and its derivation.
+- [x] **Warning — metadata.names_unresolved_status:** Review `awr-BEZ and the ahn-DON`. Aurbez follows the recorded `aur-bez` base in the demonym in [[Email - Player Background on Aurbez]], retaining z; regional French influence in [[Languages]] supports final stress. Andonne follows that analogue with nasalized initial an approximated ahn, a sounded n in -onne, and silent final e. These are proposals, not exact in-world phonology. If accepted, add the full pronunciation to frontmatter and mark the persistent name entry documented; otherwise revise it and its derivation.
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden block introduced as emails “probably mostly incorporated” repeats the public climate paragraph verbatim under its Climate label, and repeats substantial landscape descriptions under the ashen plains, central March, river borderlands, and Aurbez Plateau labels. Remove the repeated Climate paragraph beginning “The area is dominated by a large mountain chain” and ending “before the cooler winters come.” In the four landscape paragraphs, retain only distinct guidance: real-world analogues, uncertain population and loyalties, historical comparisons, and unresolved polity details; delete only clauses already represented in the visible regional sections. Keep the separate speculative pollution ideas, distance notes, and unadopted historical email account hidden. This bounded split avoids maintaining two copies while preserving the distinct development record.
 %%^End%%

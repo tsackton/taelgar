@@ -5,12 +5,14 @@ tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Songara
+pronunciation: sohn-GAH-rah
 whereabouts: Central Dunmar
 dm_owner: tim
 dm_notes: color
 POV: modern
 ---
 # Songara
+*(sohn-GAH-rah)*
 > [!taelgar-header]
 > (city, in Central Dunmar)
 
@@ -21,7 +23,7 @@ Songara is located in the productive [[Songara Plains]] on the western edge of t
 Songara's economy is based on trade, but it has seen its wealth and power diminish with the growth of the [[Darba]]-[[Chardon]] oceanic trade. The decline in cross-Dunmar traffic, and the concomitant decline in [[Dunmari Economy#Land Ownership|tithes paid by travelers]] for the favor of the [[Dunmari Religion|Dunmari gods]], has also had a significant impact on Songara's economy. However, Songara remains the center of the breeding, rearing, and trade of the famous Dunmari horses, with thriving horse markets.
 
 %%^Metadata:names:v1%%
-- {name: "Songara", language: "Dunmari", pronunciation: "sohn-GAH-rah", notes: "Proposal from the Dunmari cultural context and the Hindi or Persian analogue in [[Languages]], favoring a Hindi-informed reading: o is oh, ng is the voiced cluster in finger, g is hard, and the two a vowels are rendered ah. Stress and vowel lengths are tentative; a Persian-informed adaptation could stress the final syllable. The name's own language is not explicitly attested.", status: "proposed"}
+- {name: "Songara", language: "Dunmari", pronunciation: "sohn-GAH-rah", notes: "Reading from the Dunmari cultural context and the Hindi or Persian analogue in [[Languages]], favoring a Hindi-informed reading: o is oh, ng is the voiced cluster in finger, g is hard, and the two a vowels are rendered ah. A Persian-informed adaptation could stress the final syllable. The name's own language is not explicitly attested.", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -50,7 +52,7 @@ Temporal coverage: broadly modern geography and economic role, with historical b
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `sohn-GAH-rah`. No name-specific pronunciation or language attestation was found in the target, regional references, or the place-name draft. The Dunmari cultural context supplies the Hindi or Persian analogue in [[Languages]]; this proposal favors Hindi: `o` is read oh, `ng` is the voiced cluster in “finger”, `g` is hard, and the two `a` vowels are rendered ah. Stress and vowel lengths remain tentative; a Persian-informed adaptation could stress the final syllable. Confirm or revise the complete pronunciation, then mark the entry documented and copy the accepted primary pronunciation to frontmatter. Keep `language: unknown` unless the name’s language is established.
+- [x] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `sohn-GAH-rah`. No name-specific pronunciation or language attestation was found in the target, regional references, or the place-name draft. The Dunmari cultural context supplies the Hindi or Persian analogue in [[Languages]]; this proposal favors Hindi: `o` is read oh, `ng` is the voiced cluster in “finger”, `g` is hard, and the two `a` vowels are rendered ah. Stress and vowel lengths remain tentative; a Persian-informed adaptation could stress the final syllable. Confirm or revise the complete pronunciation, then mark the entry documented and copy the accepted primary pronunciation to frontmatter. Keep `language: unknown` unless the name’s language is established.
 
 - [ ] **Warning — coverage.later_material_change:** [[Session 117 (DuFr)]] records the Chardonian withdrawal from Songara in May DR 1749; [[Session 124 (DuFr)]] corroborates the withdrawal and reports the subsequent dispersal of deserters. The [[dunmar-frontier-139-session-recap#recap-003 | session 139 epilogue]], supported by finalized `beat-007`, places Songara in Sura’s central and eastern kingdom after Dunmar’s division. These changes materially affect the city’s recent history and political context, which the article omits. Choose whether to update the article and POV, defer that update with the appropriate human-selected game-update status, or intentionally preserve an earlier article and POV. Copy-ready addition if updating: “In May DR 1749, the Chardonian army withdrew from Songara. After Dunmar’s division, Songara remained part of the central and eastern kingdom ruled by [[Sura]].” Reconsider the unqualified opening “westernmost city in Dunmar” against the chosen realm and temporal frame; a bounded, frame-neutral replacement is “a city in northwestern [[Central Dunmar]]”. If retaining a broadly modern article with a dated withdrawal layer, the smallest supported proposal is `%%^Date:1749-05-25%%` around the withdrawal sentence, closed by `%%^End%%`; confirm a cutoff before placing the division/allegiance sentence in a new date block. Do not infer an exact division date from the epilogue’s mixed timeframes.
 

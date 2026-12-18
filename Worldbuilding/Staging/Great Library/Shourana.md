@@ -4,11 +4,14 @@ species: djinn
 gender: female
 name: Shourana
 aliases: [Duke of the Brittle Wind, Shuri]
+pronunciation: "shoo-RAH-nah"
 knownTo: [grli]
 POV: 1752
 ---
 # Shourana
+*(shoo-RAH-nah)*
 > [!taelgar-header]
+> (djinn, she/her)
 
 Shourana, Duke of the Brittle Wind, was one of the [[Dukes of the Four Winds]] of [[Sulmana]] until [[Azravan]] took her place. She fled with her betrothed, [[Nazeleen]], daughter of [[Zaranesa]]. The cloud fox [[Pipri]] calls her Shuri.
 
@@ -21,7 +24,7 @@ In the ruins of her [[Crystal Palace]], the [[Silver Tempests]] saw a [[Great Li
 %%
 
 %%^Metadata:names:v1%%
-- {name: Shourana, language: Auran, pronunciation: shoo-RAH-nah, status: proposed, notes: "The Duke of the Brittle Wind. Read ou as oo, as suggested by the u in Shuri."}
+- {name: Shourana, language: Auran, pronunciation: shoo-RAH-nah, status: documented}
 - {name: Duke of the Brittle Wind, language: Common, role: alias, status: documented}
-- {name: Shuri, role: alias, language: Auran, pronunciation: SHOO-ree, status: proposed, notes: "[[Pipri]] uses this short form of Shourana, retaining the shoo sound."}
+- {name: Shuri, role: alias, language: Auran, pronunciation: SHOO-ree, status: "documented", notes: "[[Pipri]] uses this short form of Shourana, retaining the shoo sound."}
 %%^End%%

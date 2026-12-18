@@ -1,17 +1,19 @@
 ---
 lintedAt: "2026-10-03T14:58:27-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 gender: male
 died: 1
 name: Azzan
+pronunciation: "AZ-zahn"
 knownTo: [grli]
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # Azzan
+*(AZ-zahn)*
 > [!taelgar-header]
 > (human, he/him)
 
@@ -24,25 +26,10 @@ Exact ancestry is left unclear. Based on [[West Coast History Framework]], it is
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Azzan", language: "Amani", pronunciation: "AZ-zahn", notes: "Cautious spelling-based proposal: two syllables, initial stress, zz as z, and final a as ah; no naming language or adopted phonology is established.", status: "proposed"}
+- {name: "Azzan", language: "Amani", pronunciation: "AZ-zahn", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern retrospective account of a Great War hero and the later northern tradition about Chardon; his exact ancestry and fate remain unestablished.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added `knownTo: [grli]` from the article and [[Dinia]]'s record of telling the Silver Tempests Azzan's story.
-- Added the primary name entry and a proposed pronunciation.
-- Added modern retrospective POV metadata and normalized frontmatter order.
-
-### Validated judgments
-- The visible account performs its bounded historical reference role; speculative shared commentary remains unpromoted.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** No accepted pronunciation or naming language is established. The name block proposes `AZ-zahn` from the spelling: two syllables, initial stress, `zz` as /z/, and final `a` as “ah.” Confirm or replace this cautious reading; if accepted, copy `pronunciation: AZ-zahn` into frontmatter and mark the entry `documented`.
-%%^End%%

@@ -5,12 +5,14 @@ tags: [person, status/cleanup/metadata, status/check/lint]
 species: centaur
 gender: female
 name: Theopheia
+pronunciation: "theh-oh-FAY-ah"
 knownTo: [grli]
 dm_owner: none
 dm_notes: none
 POV: 1740s
 ---
 # Theopheia
+*(theh-oh-FAY-ah)*
 > [!taelgar-header]
 > (centaur, she/her)
 
@@ -21,7 +23,7 @@ Theopheia is a centaur druid and the partner of [[Herasto]]. She serves as a sag
 %% Herasto's wife, a druid. She is friendly and welcoming and devoted to nature, has animals following her, will offer a prayer to the spirits before eating. Think a bit like Goldberry. %%
 
 %%^Metadata:names:v1%%
-- {name: "Theopheia",language: "Centaur",pronunciation: "theh-oh-FAY-ah",status: "proposed",notes: "Proposed using the qualified classical-Greek naming element for centaurs in Languages: th as in thin, ph adapted as f, ei as ay, and proposed stress on FAY. This is an English-readable Greek-informed adaptation, not established Centaur phonology."}
+- {name: "Theopheia", language: "Centaur", pronunciation: "theh-oh-FAY-ah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -39,6 +41,5 @@ Temporal coverage: a late-1740s portrait of Theopheia as Herasto’s partner and
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review proposed `theh-oh-FAY-ah` in the name block. [[Languages]] says centaur names are diverse but often contain a classical Greek element; this proposal uses th as in thin, ph adapted to f, ei as ay, and proposed penultimate stress. It is an English-readable Greek-informed adaptation, not a fixed Centaur rule. Accept and copy it to frontmatter, or supply the intended reading.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The final ordinary comment repeats the visible relationship, druid role, and friendly disposition in “Herasto's wife, a druid. She is friendly and welcoming and”. Replace that exact opening with “She is”, retaining the distinct remaining roleplaying guidance privately; the body already supplies the reader-facing identity and disposition. Leave the separate whereabouts reminder for the intended metadata review.
 %%^End%%

@@ -8,6 +8,7 @@ gender: male
 campaignInfo:
   - {campaign: grli, type: met, date: 1747-07-23}
 name: Mehrangeesa
+pronunciation: "meh-ran-GEE-sah"
 whereabouts:
   - {type: home, location: Sulmana}
   - {type: away, end: 1747-07-23, location: "Airion's Floating Tower"}
@@ -17,6 +18,7 @@ dm_notes: none
 POV: modern
 ---
 # Mehrangeesa
+*(meh-ran-GEE-sah)*
 > [!taelgar-header]
 > (elemental, he/him, lives in Sulmana)
 
@@ -33,7 +35,7 @@ Mehrangeesa is a djinni from [[Sulmana]], a city of the [[Elemental Plane of Air
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Mehrangeesa", language: "Auran", pronunciation: "meh-ran-GEE-sah", notes: "Cautious spelling-based proposal: four syllables, hard g, ee as in see, and proposed stress on GEE. The Primordial entry in [[Languages]] has no determined analogue or pronunciation rules; elemental identity alone does not establish the name's language.", status: "proposed"}
+- {name: "Mehrangeesa", language: "Auran", pronunciation: "meh-ran-GEE-sah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,7 +56,6 @@ Temporal coverage: a modern retrospective account of Mehrangeesa's origin, capti
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `meh-ran-GEE-sah` in the primary name entry. This is a cautious four-syllable spelling reading, with hard g, ee as in see, and proposed stress on GEE. [[Languages]] explicitly leaves the Primordial analogue undetermined, so it supplies no stronger pronunciation rule. If accepted, copy it to frontmatter `pronunciation` and mark the entry `documented`; otherwise revise the proposal.
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** In the `Campaign:none` block, the first bullet repeats the public origin/captivity account and the last repeats his assistance at Voltara. Make a bounded split: remove those repeated summaries, retain their source pointers and distinct context, and leave the other private guidance in place. The optional public detail supported by [[Great Library Session Notes - Arc 2]] is: “At the [[Battle of Voltara]], his wind kept arrows from reaching the walls and grounded the attacking manticores.” This preserves the useful distinction in how he aided the defense without duplicating the visible history.
 %%^End%%

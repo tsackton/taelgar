@@ -30,7 +30,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Rodnya Nivik", language: "Urskan", pronunciation: "rahd-NYAH NEE-vik", status: "proposed", notes: "Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; Nivik uses stressed ee and unstressed ih, softened consonants before i, and a hard final k. Initial stress in Nivik is provisional; no accepted pronunciation or exact name language is recorded."}
+- {name: "Rodnya Nivik", language: "Urskan", pronunciation: "rod-NYAH NEE-vik", status: "proposed", notes: "Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; Nivik uses stressed ee and unstressed ih, softened consonants before i, and a hard final k. Initial stress in Nivik is provisional; no accepted pronunciation or exact name language is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,7 +51,7 @@ Temporal coverage: a broadly modern account of Nivik’s place among Ursk’s ei
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `rahd-NYAH NEE-vik` in the persistent name entry. Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; Nivik uses stressed ee and unstressed ih, softened consonants before i, and a hard final k. Initial stress in Nivik is provisional; no accepted pronunciation or exact name language is recorded. Accept the intended complete reading in frontmatter and mark the entry documented, or supply a revised reading with its basis.
+- [ ] **Warning — metadata.names_unresolved_status:** Review `rod-NYAH NEE-vik` in the persistent name entry. Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; Nivik uses stressed ee and unstressed ih, softened consonants before i, and a hard final k. Initial stress in Nivik is provisional; no accepted pronunciation or exact name language is recorded. Accept the intended complete reading in frontmatter and mark the entry documented, or supply a revised reading with its basis.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The positive attestation may refer to remembered material or another off-vault source. Confirm whether useful unshared material remains; preserve `dm_notes: important` until that human review.
 %%^End%%

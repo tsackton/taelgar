@@ -5,12 +5,14 @@ tags: [place, status/check/lint]
 typeOf: realm
 typeOfAlias: destroyed realm
 name: Amani
+pronunciation: "ah-MAH-nee"
 whereabouts: Northwest Coast
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # Amani
+*(ah-MAH-nee)*
 > [!taelgar-header]
 > (destroyed realm, in Northwest Coast)
 
@@ -35,7 +37,7 @@ See also:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Amani", language: "Amani", pronunciation: "ah-MAH-nee", notes: "Cautious spelling-based proposal: open ah vowels, medial stress, and final ee; no established subject-language pronunciation rule was found.", status: "proposed"}
+- {name: "Amani", language: "Amani", pronunciation: "ah-MAH-nee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,5 +56,4 @@ Temporal coverage: broadly modern retrospective prose about a realm destroyed du
 ### Open findings
 
 - [ ] **Warning — correctness.cross_note_conflict:** The statement that Amani "survives only in rumors, legends, and folklore" excludes physical remains, but [[Nymthrax's Hoard#Amani]] records pre-Great-War Amani coinage and elemental carvings, with the carvings later kept at [[Tempest Towers]]. [[Research from Kassi#Travels in the Far North]] also identifies Amani as a subject of Eukos's surviving travelogue. Revise the exclusivity claim while preserving the realm's destruction. Copy-ready replacement for the second sentence: "The realm was completely decimated during the [[Blood Years]], but it is remembered in legends and in [[Research from Kassi#Travels in the Far North|surviving written accounts]], and some artifacts are preserved in collections such as [[Nymthrax's Hoard]]."
-- [ ] **Warning — metadata.names_unresolved_status:** The name-block pronunciation `ah-MAH-nee` is proposed. It is a cautious reading of the spelling, using open ah vowels, medial stress, and final ee; the sources consulted establish no source-language pronunciation rule. Confirm or replace it; on acceptance, mark the entry documented and copy the accepted primary pronunciation to frontmatter.
 %%^End%%

@@ -9,6 +9,7 @@ gender: male
 died: "1648-10"
 title: King
 name: Arryn II
+pronunciation: AR-in
 affiliations:
   - {org: House of Sewick, type: primary}
   - {place: Sembara, start: 1602}
@@ -19,6 +20,7 @@ dm_notes: none
 POV: modern
 ---
 # King Arryn II
+*(AR-in)*
 > [!taelgar-header]
 > (human, Sembaran, he/him, b. 1601, d. 1648)
 
@@ -27,7 +29,7 @@ The only child of [[Blanche II]]. His two daughters, [[Charlotte II]] and [[Cece
 %% killed by hobgoblins, daughter died of injuries from same attack; some small set of facts in the Sembaran  timeline %%
 
 %%^Metadata:names:v1%%
-- {name: "Arryn II", language: "Sembaran", pronunciation: "AIR-in thuh SEK-und", notes: "Proposed from the English branch of Sembaran's French-and-English analogue in [[Languages]]: preferred initial AIR, unstressed y as short i, first-syllable stress, and the ordinary spoken regnal number. French-influenced vowel and stress choices remain possible; no accepted subject-specific pronunciation is recorded.", status: "proposed"}
+- {name: "Arryn II", language: "Sembaran", pronunciation: "AR-in", notes: "AR-in follows [[Arryn I]] and [[Arryn III]]. The English option for Sembaran in [[Languages]] also permits AIR-in. French-influenced vowel and stress choices remain possible.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,6 +52,6 @@ Temporal coverage: A modern retrospective genealogy of Arryn II and his successo
 **Underdeveloped** — The visible entry records family connections but omits Arryn II's defining role in the Third Hobgoblin War and the fatal attack that caused the succession. The smallest useful addition is a short account of his DR 1644 intervention and DR 1648 death, preserving unresolved seasonal chronology.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `AIR-in thuh SEK-und`. Proposed from the English branch of Sembaran's French-and-English analogue in [[Languages]]: preferred initial AIR, unstressed y as short i, first-syllable stress, and the ordinary spoken regnal number. French-influenced vowel and stress choices remain possible; no accepted subject-specific pronunciation is recorded. If accepted, copy it to frontmatter `pronunciation` and mark the primary name entry `documented`; otherwise revise the proposal.
+- [x] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `AIR-in thuh SEK-und`. Proposed from the English branch of Sembaran's French-and-English analogue in [[Languages]]: preferred initial AIR, unstressed y as short i, first-syllable stress, and the ordinary spoken regnal number. French-influenced vowel and stress choices remain possible; no accepted subject-specific pronunciation is recorded. If accepted, copy it to frontmatter `pronunciation` and mark the primary name entry `documented`; otherwise revise the proposal.
 - [ ] **Warning — coverage.established_fact_missing:** [[Timeline of Sembaran History]] records Arryn launching the DR 1644 attack on the [[Shattered Ice Clan]] at Charlotte’s urging and dying in a DR 1648 hobgoblin attack while inspecting the army near Wisford. [[Charlotte II]] and [[Cece I]] establish the successive queens. Add: “At the urging of [[Charlotte II]], Arryn led Sembara into the [[Third Hobgoblin War (Sembara)|Third Hobgoblin War]] in DR 1644. He was killed in a hobgoblin attack near [[Wisford]] in DR 1648; Charlotte was injured in the same attack and succeeded him briefly before [[Cece I]] took the united crowns.” The timeline remains marked for review and has inconsistent seasonal ordering, so retain year-level chronology pending human confirmation.
 %%^End%%

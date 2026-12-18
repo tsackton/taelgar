@@ -9,6 +9,7 @@ campaignInfo:
 born: null
 gender: null
 name: Sh’shethis
+pronunciation: "shuh-SHEH-this"
 whereabouts:
   - {type: home, location: Elemental Plane of Air}
   - {type: away, start: 1000, end: 1749-01-08, location: Elemental Forge}
@@ -18,6 +19,7 @@ dm_notes: important
 POV: modern
 ---
 # Sh’shethis
+*(shuh-SHEH-this)*
 > [!taelgar-header]
 > (elemental, lives in Elemental Plane of Air)
 
@@ -26,7 +28,7 @@ POV: modern
 A strange creature of elemental air who was bound to the Elemental Forge in the [[Edge of Echoes]] for over 1000 years. Freed in DR 1749 by [[Dunmar Fellowship]].
 
 %%^Metadata:names:v1%%
-- {name: "Sh’shethis", language: "Auran", pronunciation: "shuh-SHEH-this", notes: "Cautious spelling-based proposal: sh in each initial cluster, a short supporting uh before the apostrophe, eh in the stressed syllable, and final th as in thin. [[Languages]] gives no determined Primordial analogue, and no name-specific pronunciation is recorded.", status: "proposed"}
+- {name: "Sh’shethis", language: "Auran", pronunciation: "shuh-SHEH-this", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +50,6 @@ Temporal coverage: a modern retrospective account ending with the release on DR 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `shuh-SHEH-this` in the primary name entry. No adopted pronunciation was found, and [[Languages]] leaves Primordial analogues undetermined. This cautious proposal reads sh normally, supplies a short uh to make the initial cluster pronounceable, places stress on SHEH, and reads final th as in thin; the inserted vowel and stress especially need confirmation. If accepted, copy it to frontmatter `pronunciation` and mark the entry `documented`; otherwise revise the proposal.
 
 - [ ] **Warning — metadata.relationship_date_conflict:** The Elemental Forge whereabouts starts in DR 1000 and ends in DR 1749, about 749 years, while the prose says “over 1000 years.” The author explicitly marks the start date unclear; [[Session 86 (DuFr)]] establishes ancient Drankorian captivity without an exact binding date. Confirm the intended chronology. If the numeric start is only a placeholder, the copy-ready replacement is `{type: away, end: 1749-01-08, location: Elemental Forge}`; otherwise supply a supported start or revise the duration. The uncertain value and cleanup status are preserved pending that choice.
 

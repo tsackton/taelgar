@@ -5,6 +5,7 @@ tags: [group, status/check/lint]
 typeOf: mystery cult
 ancestry: Dunmari
 name: Shakun Mystai
+pronunciation: SHAH-koon mis-TIE
 affiliations:
   - {org: Shakun, type: primary}
 dm_owner: tim
@@ -12,6 +13,7 @@ dm_notes: important
 POV: modern
 ---
 # The Shakun Mystai
+*(SHAH-koon mis-TIE)*
 > [!taelgar-header]
 > (Dunmari mystery cult, of Shakun)
 
@@ -35,7 +37,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Shakun Mystai", language: "Dunmari", pronunciation: "SHAH-koon mis-TIE", status: "proposed", notes: "The Shakun component follows the accepted SHAH-koon in [[Temple of Shakun]]. No complete-name language or pronunciation is recorded. The Mystai proposal uses the Persian side of the Hindi/Persian Dunmari analogue in [[Languages]], adapting y to short i, retaining st, and reading ai as eye; final stress is a reading aid. A Hindi-oriented ai could instead suggest eh. The compound remains proposed, not adopted phonology."}
+- {name: "Shakun Mystai", language: "Dunmari", pronunciation: "SHAH-koon mis-TIE", status: "documented", notes: "The Shakun component follows the accepted SHAH-koon in [[Temple of Shakun]]. The reading of Mystai uses the Persian side of the Hindi/Persian Dunmari analogue in [[Languages]], adapting y to short i, retaining st, and reading ai as eye; final stress is a reading aid. A Hindi-oriented ai could instead suggest eh."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -56,7 +58,7 @@ Temporal coverage: broadly modern cult practices and responsibilities, with a se
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `SHAH-koon mis-TIE`. The Shakun component follows the accepted `SHAH-koon` in [[Temple of Shakun]]; the remaining component uses the Persian side of the Hindi/Persian Dunmari analogue in [[Languages]], adapting written y to short i, retaining st, and reading ai as eye. Final stress is a reading aid; a Hindi-oriented ai could suggest eh instead. No complete-name pronunciation or language is established. Accept or revise the proposal, then copy the accepted full pronunciation to frontmatter and mark the entry documented.
+- [x] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `SHAH-koon mis-TIE`. The Shakun component follows the accepted `SHAH-koon` in [[Temple of Shakun]]; the remaining component uses the Persian side of the Hindi/Persian Dunmari analogue in [[Languages]], adapting written y to short i, retaining st, and reading ai as eye. Final stress is a reading aid; a Hindi-oriented ai could suggest eh instead. No complete-name pronunciation or language is established. Accept or revise the proposal, then copy the accepted full pronunciation to frontmatter and mark the entry documented.
 - [ ] **Suggestion — temporal.date_scope:** The existing `Date:1748` wrapper exposes the whole retrospective paragraph from the beginning of the year, including its November state and the initiations established in [[Session 26 (DuFr)]] on May 24 and [[Session 32 (DuFr)]] on June 17. Choose whether to preserve this as one November retrospective or separate its dated layers. The smallest copy-ready correction is to replace the opening marker's value `Date:1748` with `Date:1748-11`, preserving the paragraph and closing marker; this deliberately defers the entire retrospective until November. Alternatively split the April attacks, May 24 abbreviated ritual, June 17 initiation, and November strength assessment into separately dated passages. No visibility-changing edit has been applied.
 
 ### DM evidence

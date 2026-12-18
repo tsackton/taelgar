@@ -6,14 +6,14 @@ typeOf: topographical feature
 typeOfAlias: mountain range
 name: Mawar Mountains
 aliases: [Dahrat]
-pronunciation: MAH-wahr MOUN-tinz
+pronunciation: mah-WAHR
 whereabouts: Mawakel Peninsula
 dm_owner: tim
 dm_notes: none
 POV: modern
 ---
 # The Mawar Mountains
-*(MAH-wahr MOUN-tinz)*
+*(mah-WAHR)*
 > [!taelgar-header]
 > (mountain range, in Mawakel Peninsula)
 
@@ -31,7 +31,7 @@ Dahraz (dah-RAHZ) Qahrat (KAH-raht)
 %%
 
 %%^Metadata:names:v1%%
-- {name: Mawar Mountains, role: primary, language: Common, pronunciation: MAH-wahr MOUN-tinz,  status: documented}
+- {name: Mawar Mountains, role: primary, language: Common, pronunciation: mah-WAHR,  status: documented}
 - {name: Dahrat, role: local, language: Mawaran, pronunciation: DAH-raht, status: documented}
 %%^End%%
 

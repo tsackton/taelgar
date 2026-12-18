@@ -30,7 +30,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Rodnya Morozmir", language: "Urskan", pronunciation: "rahd-NYAH muh-rahz-MEER", status: "proposed", notes: "Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; the two unstressed o vowels are reduced toward uh and ah, z remains voiced before m, and final mir is read meer with tentative final stress. No name-specific language, stress, or accepted pronunciation is recorded."}
+- {name: "Rodnya Morozmir", language: "Urskan", pronunciation: "rod-NYAH muh-rahz-MEER", status: "proposed", notes: "Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; the two unstressed o vowels are reduced toward uh and ah, z remains voiced before m, and final mir is read meer with tentative final stress. No name-specific language, stress, or accepted pronunciation is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,7 +51,7 @@ Temporal coverage: a broadly modern account of Morozmir’s place among Ursk’s
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `rahd-NYAH muh-rahz-MEER` in the persistent name entry. Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; the two unstressed o vowels are reduced toward uh and ah, z remains voiced before m, and final mir is read meer with tentative final stress. No name-specific language, stress, or accepted pronunciation is recorded. Accept the intended complete reading in frontmatter and mark the entry documented, or supply a revised reading with its basis.
+- [ ] **Warning — metadata.names_unresolved_status:** Review `rod-NYAH muh-rahz-MEER` in the persistent name entry. Proposal using the Russian analogue for Urskan in [[Languages]]: Rodnya uses final stress and a softened n before ya; the two unstressed o vowels are reduced toward uh and ah, z remains voiced before m, and final mir is read meer with tentative final stress. No name-specific language, stress, or accepted pronunciation is recorded. Accept the intended complete reading in frontmatter and mark the entry documented, or supply a revised reading with its basis.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 95 - DM Notes]]

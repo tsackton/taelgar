@@ -28,7 +28,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Rodnya Kinzal", language: "Urskan", pronunciation: "ruhd-NYAH keen-ZAHL", status: "proposed", notes: "Proposed using the Urskan Russian analogue in [[Languages]]: unstressed o reduced toward uh, ny as a softened n followed by yah, i as ee, z as z, and a as ah. Final stress is a tentative Russian-style adaptation; neither full-name pronunciation nor exact name-language attribution is recorded."}
+- {name: "Rodnya Kinzal", language: "Urskan", pronunciation: "rod-NYAH keen-ZAHL", status: "proposed", notes: "Rodnya follows rod-NYAH in [[Rodnya]]. Proposed using the Urskan Russian analogue in [[Languages]]: Kinzal has i as ee, z as z, and a as ah. Final stress is a tentative Russian-style adaptation; neither full-name pronunciation nor exact name-language attribution is recorded."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,7 +52,7 @@ Temporal coverage: a late-1740s account of Kinzal’s magical specialization and
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `ruhd-NYAH keen-ZAHL` in `Metadata:names:v1`. Proposed using the Urskan Russian analogue in [[Languages]]: unstressed o reduced toward uh, ny as a softened n followed by yah, i as ee, z as z, and a as ah. Final stress is a tentative Russian-style adaptation; neither full-name pronunciation nor exact name-language attribution is recorded. If accepted, copy the complete pronunciation to frontmatter and set the entry to `status: documented`.
+- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `rod-NYAH keen-ZAHL` in `Metadata:names:v1`. Rodnya follows rod-NYAH in [[Rodnya]]. Proposed using the Urskan Russian analogue in [[Languages]]: Kinzal has i as ee, z as z, and a as ah. Final stress is a tentative Russian-style adaptation; neither full-name pronunciation nor exact name-language attribution is recorded. If accepted, copy the complete pronunciation to frontmatter and set the entry to `status: documented`.
 - [ ] **Warning — coverage.later_material_change:** [[Session 95 (DuFr)]] records Olen Vrask describing Kinzal as a particularly powerful rodnya seeking peace with [[Rhodar von Glauer]]; [[Session 96 (DuFr)]] records its mage taking part in the infernal contract ritual, and [[Session 97 (DuFr)]] records Rhodar’s death. These establish the bloodline’s central political program and its defeat, absent from the visible summary. Copy-ready candidate: “In spring DR 1749, [[Olen Vrask]] described Kinzal as one of the most powerful rodnye and a leading advocate of peace with [[Rhodar von Glauer]]. Its attempt to seal an infernal pact with the vampire lord was interrupted at [[Shadowkeep]] on May 3, and Rhodar was killed later that day.” Choose to adopt the update, defer it with the existing game-update tag, or deliberately retain the earlier snapshot. The dated paragraph could be isolated in a `Date:1749-05-03` block if approved; do not infer a new leader, loss of status, or further political outcome.
 
 ### DM evidence
