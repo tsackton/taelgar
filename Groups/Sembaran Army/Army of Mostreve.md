@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
-tags: [group, status/check/mike]
+tags: [group]
 typeOf: army
 name: Army of Mostreve
 dm_owner: mike
@@ -11,8 +11,6 @@ POV: modern
 # The Army of Mostreve
 > [!taelgar-header]
 > (army)
-
-%%@Mike: removed status/check/ai as it seemed to just be a typo cleanup %%
 
 The Army of Mostreve is the name used by many in Sembara for the three Guard Companies of Tyrwingha:
 

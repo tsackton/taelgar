@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:58:27-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/mike]
+tags: [person]
 species: human
 ancestry: Tyrwinghan
 gender: male
