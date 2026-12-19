@@ -5,6 +5,9 @@ tags: [meta, status/check/ai]
 
 He's looking for his bundle. As soon as he learns which way they came, he wants to know how they got across. Let him ask first.
 
+Tikkit
+
+
 > “You came across the river? All of you? How would I do it?”
 
 **Voice.** Frightened, ashamed of leaving, matter-of-fact about justice. Ask about silver and he sits up straight. He still worships Vraedhul. He took the Cindermaw for punishment and the rescue for vindication. He believes she has given him a second chance. His plans end at the far bank.
