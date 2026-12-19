@@ -10,6 +10,7 @@ campaignInfo:
 born: null
 gender: male
 name: Illaran
+pronunciation: "ee-LAH-rahn"
 affiliations:
   - {org: Crystal Peak, title: Guardian, type: ruler}
 whereabouts: Crystal Peak
@@ -19,6 +20,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Illaran
+*(ee-LAH-rahn)*
 > [!taelgar-header]
 > (fey, he/him, lives in Crystal Peak)
 
@@ -36,7 +38,7 @@ Physically, Illaran is dwarf-like: short and stout. His most distinguishable fea
 %%SECRET[v2:1bf4d8bd3e9f61263799270c669a8d1a]%%
 
 %%^Metadata:names:v1%%
-- {name: "Illaran", language: "Sylvan", pronunciation: "ee-LAH-rahn", notes: "Proposed using the Classical Greek tendency noted for Fey names in Languages: i as ee, a as ah, ll as l, and a provisional penultimate stress. Sylvan’s analogue is explicitly undetermined, so this is a naming-pattern proposal rather than an adopted phonological rule; the name’s language is not established.", status: "proposed"}
+- {name: "Illaran", language: "Sylvan", pronunciation: "ee-LAH-rahn", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -61,7 +63,6 @@ Temporal coverage: a DR 1740s portrait of the guardian of Crystal Peak, includin
 
 - [ ] **Warning — metadata.affiliation_type:** The Crystal Peak affiliation uses type: ruler, outside the member/primary/leader vocabulary in [[Metadata Specification]]. The visible note calls Illaran its guardian, and [[Session 63 (DuFr)]] calls him master of the mountain. If this denotes authority over Crystal Peak, use {org: Crystal Peak, title: Guardian, type: leader}; otherwise retain the Guardian title with type: member. Confirm the intended relationship before changing the value.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review ee-LAH-rahn in the name block. [[Languages]] notes a Classical Greek tendency among Fey names while explicitly leaving the Sylvan analogue undetermined. The proposal uses i as ee, a as ah, ll as l, and provisional penultimate stress; neither the source language nor exact in-world sound rules are established. Accept by copying pronunciation: ee-LAH-rahn to frontmatter and marking the entry documented, or supply the intended reading.
 
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated meeting line uses Campaign:DuFr. Replace only DuFr with the canonical dufr from [[Campaign Registry]], preserving the block’s other content until the separate date question is resolved.
 

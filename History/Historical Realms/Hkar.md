@@ -6,12 +6,14 @@ typeOf: island
 typeOfAlias: sunken island
 name: Hkar
 aliases: [Hkaran]
+pronunciation: "h-KAHR"
 whereabouts: Endless Ocean
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Hkar
+*(h-KAHR)*
 > [!taelgar-header]
 > (sunken island, in Endless Ocean)
 
@@ -25,7 +27,7 @@ Archon (AR-keh-on.) - home of urban
 %%
 
 %%^Metadata:names:v1%%
-- {name: Hkar, language: Hkaran, pronunciation: h-KAHR, notes: "Following the Hkaran guidance in [[Languages#Hkaran|Languages]], read as one syllable with a brief h before hard k, an open ah and a sounded r.", status: proposed}
+- {name: Hkar, language: Hkaran, pronunciation: h-KAHR, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -49,7 +51,6 @@ Temporal coverage: broadly modern traditions about humanity's ancient homeland a
 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The visible article omits the migrations and later civilization that make Hkar central to human history. [[Northerners]] describes the first migration, its west-coast settlement, and its departure before Hkar's later urban, arcane culture; [[Mariners]] records the later seafaring migration and its Eastern Green Sea settlements; [[Human Cultures of Taelgar]] identifies the urban magical culture of the Downfall refugees; and the public History section of [[Drankorian Empire]] establishes those refugees as Drankor's principal founders. Add a compact account, for example: “Long before the [[The Downfall|Downfall]], successive migrations carried human peoples from Hkar to other parts of Taelgar. Among them were the [[Northerners]], who settled along the western coast and spread north around the [[Sentinel Range|Sentinels]], and the [[Mariners]], who settled the [[Eastern Green Sea]] and spread west along its shores. Hkar's later society developed an urban magical culture associated with [[Mos Numena]]. Refugees from its destruction founded [[Drankor]], from which the [[Drankorian Empire]] grew.” This explains the homeland's lasting significance without assigning uncertain dates, inventing migration motives, or developing its deliberately open internal history.
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry proposes `h-KAHR` for human acceptance. [[Languages#Hkaran|Languages]] supplies only a broad Indo-European analogue for Hkaran, not exact rules for this name: the proposal uses one syllable, a brief h before hard k, an open ah vowel, and a pronounced r. The initial hk and vowel length remain uncertain, and the name's language is unestablished. Accept or replace the proposal; if accepted, add `pronunciation: h-KAHR` to frontmatter and change the entry to `status: documented`.
 
 ### DM evidence
 - [[_DM_/Brainstorming/Short Adventure Ideas (2025-2026)]]

@@ -12,6 +12,7 @@ born: null
 died: 1749-01-20
 gender: male
 name: Grash
+pronunciation: "GRASH"
 whereabouts:
   - {type: away, start: 1747, end: 1748-11-28, location: Kharsan}
   - {type: away, start: 1748-11-28, end: 1748-12-05, location: Garamjala}
@@ -23,6 +24,7 @@ dm_notes: important
 POV: modern
 ---
 # Grash
+*(GRASH)*
 > [!taelgar-header]
 > (undead, he/him, d. 1749)
 
@@ -37,7 +39,7 @@ Grash was rumored to once have been a knight from an unknown land, a warrior, sk
 How he acquired the [[Ring of Undying]], and how he found himself in [[Apollyon|Apollyon]]'s service, are not known.
 
 %%^Metadata:names:v1%%
-- {name: Grash, language: Orcish, pronunciation: GRASH, status: proposed, notes: "Cautious spelling-based proposal: one syllable, initial gr as in grasp, short a as in ash, and final sh as in ship. No name-specific pronunciation or source language is established in the reviewed evidence. The note also calls him Grash the Undying."}
+- {name: Grash, language: Orcish, pronunciation: GRASH, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

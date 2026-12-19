@@ -9,6 +9,7 @@ born: null
 gender: male
 player: John Leeker
 name: Alimash
+pronunciation: "AH-li-mash"
 affiliations:
   - {org: Dunmar Fellowship, title: Guest}
 knownTo: [dufr]
@@ -17,13 +18,14 @@ dm_notes: important
 POV: 1748
 ---
 # Alimash
+*(AH-li-mash)*
 > [!taelgar-header]
 > (human, he/him)
 
 Middle aged human marine and warrior from the [[Republic of Svolhas]]. Aided in the [[Session 62 (DuFr)|destruction of the aboleth]] and helped rescue [[Session 66 (DuFr)|Arryn from the mirror realm]]. Now potentially joining the service of [[Arryn]] the Wanderer.
 
 %%^Metadata:names:v1%%
-- {name: "Alimash", language: "Irrlan", pronunciation: "AH-li-mash", status: "proposed", notes: "Cautious spelling-based proposal: initial ah, unstressed li, and final mash with sh as in ship. No established name language or recorded pronunciation was found; the Dunmari language match is from the party affiliation, not this name."}
+- {name: "Alimash", language: "Irrlan", pronunciation: "AH-li-mash", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -45,7 +47,6 @@ Temporal coverage: an autumn DR 1748 portrait around the aboleth and Mirror Real
 
 - [ ] **Warning — coverage.later_material_change:** The final sentence leaves Alimash’s service to Arryn merely possible, while the November 13 timeline in [[Session 66 (DuFr)]] explicitly says he remains in Arryn’s service for the time being; [[Arryn]] independently preserves that outcome. Replacement candidate: “After helping free [[Arryn]] from the [[Mirror Realm]] in November 1748, Alimash remained in his service for the time being.” Update this relationship, defer it for a human game-update decision, or preserve an explicitly earlier snapshot; do not infer its later duration.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review proposed `AH-li-mash`: initial ah, unstressed li, and final mash with sh as in ship. This is a cautious spelling-based reading; no established name language or explicit pronunciation was found, and the packet’s Dunmari match comes from his affiliation rather than his name. Accept the complete reading into frontmatter and mark the entry documented, or supply the intended pronunciation.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Campaign Outline - Arcs and Levels]]

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 ancestry: Skaer
 campaignInfo:
@@ -9,6 +9,7 @@ campaignInfo:
 born: 1710
 gender: male
 name: Kaupa
+pronunciation: "KOW-pah"
 whereabouts:
   - {type: home, location: Skaerhem}
   - {type: home, start: 1745-04-11, location: Tollen}
@@ -18,6 +19,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Kaupa
+*(KOW-pah)*
 > [!taelgar-header]
 > (human, Skaer, he/him, b. 1710)
 
@@ -32,30 +34,10 @@ Kaupa serves as the informal center of the small Skaer community in Tollen, and 
 He is protective of the local Skaer and sees his role, in part, as the person who ensures that the local Skaer community thrives.
 
 %%^Metadata:names:v1%%
-- {name: "Kaupa", language: "Skaegish", pronunciation: "KOW-pah", notes: "Proposed from the Skaer cultural context and the Skaegish analogue in [[Languages]] (Finnish or Norwegian, with Swedish influences): prefer Finnish-style initial stress, au as ow in cow, and unaspirated k/p with final ah. Norwegian au can differ; the name's exact language and intended in-world reading remain unconfirmed.", status: "proposed"}
+- {name: "Kaupa", language: "Skaegish", pronunciation: "KOW-pah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a late-1740s portrait of Kaupa as the Skaer community representative based in Tollen; the move to Tollen is dated in whereabouts, but the duration of his representative role is not established.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter, added `knownTo: [dufr]`, and canonicalized equivalent campaign codes.
-- Added a proposed pronunciation and a late-1740s viewpoint for the current community role.
-
-### Validated judgments
-- The visible trade and community roles provide sufficient setting-specific substance.
-- Confirmed local sources support the positive dm_notes attestation; the attestation and private contents are preserved.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `KOW-pah` in the primary name entry. The Skaer context points to the Skaegish guidance in [[Languages]], which names Finnish or Norwegian with Swedish influences. The preferred proposal follows Finnish initial stress, au as ow in cow, unaspirated k/p, and final ah. Norwegian au can have a different value, so this is an analogue-informed proposal rather than established in-world phonology. If accepted, copy it to frontmatter `pronunciation` and mark the entry `documented`; otherwise revise the proposal.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Tollen DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 76 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 77 - DM Notes]]
-%%^End%%

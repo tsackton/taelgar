@@ -4,6 +4,7 @@ lintVersion: "3.5"
 tags: [place, status/check/lint]
 typeOf: island
 name: Pikkua
+pronunciation: "PIK-koo-ah"
 whereabouts:
   - {type: home, location: Skaerhem}
 dm_owner: tim
@@ -11,6 +12,7 @@ dm_notes: none
 POV: modern
 ---
 # Pikkua
+*(PIK-koo-ah)*
 > [!taelgar-header]
 > (island, in Skaerhem)
 
@@ -28,7 +30,7 @@ Pikkua’s people travel widely despite the island’s small size—young sailor
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Pikkua", language: "Skaegish", pronunciation: "PIK-koo-ah", status: "proposed", notes: "Proposal informed by the Finnish option in the Skaegish analogues in [[Languages]]: initial stress, a short clear i, doubled k held across the syllable boundary, u as oo, and final a as ah. Skaegish also allows Norwegian with Swedish influences; neither the name language nor exact in-world phonology is established."}
+- {name: "Pikkua", language: "Skaegish", pronunciation: "PIK-koo-ah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +50,6 @@ Temporal coverage: broadly modern reference description of the island community;
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed `PIK-koo-ah` in `Metadata:names:v1`. It uses the Finnish option in [[Languages]]’ Skaegish guidance: initial stress, a short clear i, doubled k held at the syllable boundary, u as oo, and final a as ah. The same guidance allows Norwegian with Swedish influences, so the proposal is culturally informed rather than exact in-world phonology, and the name language remains unknown. If accepted, add the pronunciation to frontmatter and mark the entry documented; otherwise revise it.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared “Meta/DM notes and campaign interactions” unit mixes source pointers and practical guidance with developed public-facing religious/visitor prose. Its first religious sentence supplies a coherent candidate for human adoption: “Religious life centers on devotion to [[Kaikkea]], whose speakers (hakeasa) guide the island’s rites and offer counsel to households.” [[Iskra's Story]] independently reports a local hakeasa, but does not establish all the paragraph’s shrines, wind-bells, guest-landing customs, or broad travel claims. Adopt the bounded religious account only after review; retain the practical bullets and unverified visitor/travel details as separate private development guidance. No hidden prose was promoted automatically.
 

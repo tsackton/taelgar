@@ -11,6 +11,7 @@ gender: male
 died: 1748-12-22
 name: Urgall the Black
 aliases: [Urgall]
+pronunciation: "UR-gahl"
 affiliations:
   - {place: Flaming Tempest, title: Captain, type: leader, start: 1}
 whereabouts:
@@ -23,6 +24,7 @@ dm_notes: color
 POV: modern
 ---
 # Urgall the Black
+*(UR-gahl)*
 > [!taelgar-header]
 > (human, Skaer, he/him, b. 1720, d. 1748)
 
@@ -37,7 +39,7 @@ He was [[Session 81 (DuFr)|killed]] by [[Dunmar Fellowship]] in December 1748.
 %%SECRET[v2:397dceda5ccd6a7e9379563d594fb808]%%
 
 %%^Metadata:names:v1%%
-- {name: Urgall the Black, language: Skaegish, pronunciation: OOR-gahl, status: proposed, notes: 'Proposal informed by the Finnish option in the Skaegish analogues in [[Languages]]: initial stress in Urgall, u as oo, hard g, open a, and a held double l; the English epithet keeps its ordinary reading. Norwegian-influenced u could be more fronted; exact in-world phonology is not established.'}
+- {name: Urgall the Black, language: Skaegish, pronunciation: UR-gahl, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -57,7 +59,6 @@ Temporal coverage: a modern retrospective of Urgall's exile and piracy, with a d
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The pronunciation `OOR-gahl` is recorded as `status: proposed` in Metadata:names:v1. The Skaegish guidance in [[Languages]] permits Finnish or Norwegian with Swedish influences. The proposal uses Finnish-like initial stress, u as oo, hard g, open a, and a held double l, with the English epithet read ordinarily. A Norwegian-influenced u could be more fronted; no exact in-world phonology settles the choice. Confirm or revise it; if accepted, copy `pronunciation: OOR-gahl` to frontmatter and change the entry to `status: documented`.
 - [ ] **Warning — consistency.cross_note_conflict:** Urgall’s whereabouts begins his stay in Vetta on `1748-05-01`, but [[Flaming Tempest]] gives arrival on `1748-05-03` in the reconstructed log and uses `Date:1748-05-22` for the docking passage. These records do not establish one consistent exact arrival date. Reconcile the whereabouts start with the ship chronology; if the reconstructed log is adopted, the bounded replacement is `{type: away, start: 1748-05-03, end: 1748-12-22, location: Vetta}`. Keep the spring-1748 prose until that human choice is made.
 
 ### DM evidence

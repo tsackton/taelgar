@@ -6,6 +6,7 @@ typeOf: settlement
 typeOfAlias: underwater city
 ancestry: merfolk
 name: Omi
+pronunciation: "OH-mee"
 whereabouts:
   - {type: home, location: Endless Ocean}
 dm_owner: tim
@@ -13,6 +14,7 @@ dm_notes: none
 POV: modern
 ---
 # Omi
+*(OH-mee)*
 > [!taelgar-header]
 > (underwater city, in Endless Ocean)
 
@@ -49,7 +51,7 @@ Relevant sources: [[Western Ocean]], [[Merfolk]], [[Ballad of the Jade Garden]],
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Omi, language: Merfolk, pronunciation: OH-mee, notes: "Proposed from the Merfolk naming guidance in [[Languages]], which has no fixed analogue but notes Classical or Japanese patterns with alternating consonant and vowel syllables: two syllables, pure o and i vowels, and a tentative first-syllable stress. No accepted pronunciation or exact source language is recorded.", status: proposed}
+- {name: Omi, language: Merfolk, pronunciation: OH-mee, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -76,7 +78,6 @@ Temporal coverage: broadly modern identity and geography, with the Dunmar Fronti
 ### Open findings
 
 - [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` block now contains the single world-map entry, but its locator is unknown. Supply the verified world-map locator in the existing `locator` field; the ocean location and folk-song distance do not establish a hex coordinate.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `OH-mee` in the persistent name entry. [[Languages]] gives Merfolk no fixed real-world analogue, but notes Classical or Japanese naming patterns and alternating consonant/vowel syllables. The proposal uses two syllables with pure o and i vowels; first-syllable stress is tentative. Neither the precise name language nor an accepted pronunciation is recorded. If accepted, copy it to frontmatter and mark the entry documented.
 - [ ] **Warning — correctness.cross_note_conflict:** The City of Kelp paragraph says Omi merfolk record history and lore through pictograph glyphs and mosaics, whereas [[Merfolk#At Home Underwater|Merfolk]] says they “have no writing.” [[Session 102 (DuFr)]] establishes pictographs and mosaics from excavations beneath Omi, but does not by itself identify all of those finds as contemporary merfolk record-keeping. Reconcile the narrow practice and the blanket species claim, preserving the archaeological evidence. A conservative candidate for the two record-keeping clauses in Omi is: “Pictographs and mosaics recovered from excavations beneath Omi depict strange forms and may preserve clues to the origins of the [[Sentient Ocean]]. Their relationship to present-day merfolk record-keeping is not established.” If Omi’s existing practice is independently confirmed, retain that exception and narrow the Merfolk statement instead.
 - [ ] **Warning — correctness.cross_note_conflict:** The final paragraph asserts that Buruli’s defeat and recovery of the jade “collapsed the portal in Omi.” [[Elemental Plane of Water#Portals to the Plane of Water|Elemental Plane of Water]] calls the collapse presumed, and [[Session 102 (DuFr)]] records escape over the rainbow bridge without an observation of the Omi portal afterward. Resolve the certainty difference. Conservative candidate for the first sentence: “The portal in Omi was presumed to have collapsed after the defeat of [[Buruli]] and recovery of the [[Jade Piece of Rai's Hand|jade]].” Preserve the separate rebuilding evidence and do not infer an observed collapse from the jade’s removal alone.
 

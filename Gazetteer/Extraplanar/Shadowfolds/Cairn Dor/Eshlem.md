@@ -6,12 +6,14 @@ typeOf: settlement
 typeOfAlias: village
 ancestry: "Yo'nari"
 name: Eshlem
+pronunciation: "ESH-lem"
 whereabouts: Cairn Dor
 dm_owner: none
 dm_notes: none
 POV: 1748
 ---
 # Eshlem
+*(ESH-lem)*
 > [!taelgar-header]
 > (village, in Cairn Dor)
 
@@ -22,7 +24,7 @@ The people of Eshlem, known as the Nurim-Dor, are descended from the [[Yo'nari]]
 Nightly customs are intended to delay sleep rather than welcome it. Bonfires, drinking, dancing, chanting, and communal celebrations keep villagers awake, and many inhabitants accept chronic exhaustion as an ordinary condition of life.
 
 %%^Metadata:names:v1%%
-- {name: "Eshlem", language: "Old Northros", pronunciation: "ESH-lem", notes: "Proposed using the Northros/Semitic naming context recorded in [[Yo'nari]] and [[Languages]], with Hebrew/Arabic comparators for Deno'qai: sh is read as sh and e as short eh; the initial stress is tentative. Eshlem's exact historical language and in-world phonology are not established.", status: "proposed"}
+- {name: "Eshlem", language: "Old Northros", pronunciation: "ESH-lem", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -55,7 +57,6 @@ Temporal coverage: the waking village and its customs before Yeshara's defeat in
 
 - [ ] **Warning — coverage.later_material_change:** [[Great Library Session Notes - Arc 5#Session 63]] records that the inhabitants of [[Cairn Dor]] fell asleep when [[Yeshara]] fell on October 14, DR 1748, and remained asleep when the visitors awoke on June 28, DR 1752. [[Cairn Dor]] identifies Eshlem as the home of most of those natives and confirms that their later fate is unknown. The present-tense village customs omit this durable change. Choose to update the article and POV, defer with the existing game-update tag, or intentionally retain the pre-defeat account and disposition that tag. A copy-ready addition, if updating, is: “When [[Yeshara]] fell in October DR 1748, the native inhabitants of [[Cairn Dor]], including the people of Eshlem, fell asleep. They remained asleep when the realm emerged from stasis in June DR 1752; their later fate is unknown.” If retaining both layers, propose `Date:1748-10-14` around the first sentence and `Date:1752-06-28` around the second, each with its matching End marker, after deciding visibility. No date block or game-update status was changed automatically.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `ESH-lem`. [[Yo'nari]] places this culture among early Northros speakers, while [[Languages]] gives Northros a general Semitic analogue and Deno'qai Hebrew or Arabic analogues. The proposal reads `sh` as sh and `e` as short eh; initial stress is tentative, and no exact historical language or phonology is established. Accept it by recording `pronunciation: ESH-lem` in frontmatter and marking the entry documented, or supply a correction; the name itself is unchanged.
 
 - [ ] **Warning — metadata.map_location_missing:** The required settlement map entry has an empty `locator`; no supported position for this extraplanar village is established in the consulted sources. Supply the appropriate map and a supported locator in `Metadata:map:v1`. Do not invent a Material Plane hex from the location of a portal into Cairn Dor.
 %%^End%%

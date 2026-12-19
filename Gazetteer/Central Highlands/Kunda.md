@@ -6,6 +6,7 @@ typeOf: settlement
 typeOfAlias: village
 ancestry: stoneborn
 name: Kunda
+pronunciation: "KOON-dah"
 whereabouts:
   - {type: primary, location: Indalas}
   - {type: secondary, location: Central Highlands}
@@ -14,6 +15,7 @@ dm_notes: color
 POV: modern
 ---
 # Kunda
+*(KOON-dah)*
 > [!taelgar-header]
 > (village, in Indalas / Central Highlands)
 
@@ -25,7 +27,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Kunda, language: Stoneborn, pronunciation: KOON-dah, status: proposed, notes: "Proposal informed by the Stoneborn analogue to Xhosan in Languages: pure u as oo and a as ah, retained n and d, and penultimate stress."}
+- {name: Kunda, language: Stoneborn, pronunciation: KOON-dah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,7 +52,6 @@ Temporal coverage: broadly modern village identification; the Drikod connection 
 ### Open findings
 
 - [ ] **Warning — metadata.map_location_missing:** The required settlement map block now has one `map: world` entry, but its `locator` remains blank. Supply the verified world-map hex in that existing entry; the reviewed sources do not establish a coordinate. Preserve the typed entry rather than substituting an empty locations list.
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent entry proposes `KOON-dah`, informed by the Stoneborn/Xhosan analogue in [[Languages]]: pure u as oo and a as ah, retained n and d, and penultimate stress. The name's own language and exact in-world phonology remain unestablished. Accept or revise the stored proposal; if accepted, copy the primary pronunciation to frontmatter and set the entry to `status: documented`.
 - [ ] **Warning — coverage.established_fact_missing:** The visible body contains no reference prose and omits Kunda's defining connection to [[Drikod]]. His note identifies it as his village, and [[Session 32 (DuFr)]] records his departure north toward his home village on DR 1748-06-20. The existing metadata identifies a stoneborn village in Indalas. The smallest useful addition is: “Kunda is a [[Stoneborn|stoneborn]] village in the [[Sentinel Range|Indalas]], the home village of [[Drikod]].” This records the place's identity without importing a campaign itinerary or inventing settlement details.
 
 ### DM evidence

@@ -11,6 +11,7 @@ born: 1724
 gender: female
 title: Laivan
 name: Iskra
+pronunciation: "EES-krah"
 whereabouts:
   - {type: home, location: Pikkua}
   - {type: home, start: 1743, location: Tollen}
@@ -20,6 +21,7 @@ dm_notes: none
 POV: 1748
 ---
 # Laivan Iskra
+*(EES-krah)*
 > [!taelgar-header]
 > (human, Skaer, she/her, b. 1724)
 
@@ -39,7 +41,7 @@ She told her story and history to Kenzo while they wandered [[Tollen]] together 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Iskra, language: Skaegish, pronunciation: EES-krah, status: proposed, notes: 'Proposal informed by the Finnish option in the Skaegish analogues in [[Languages]]: initial stress, ee-like i, hard sk, and open final a.'}
+- {name: Iskra, language: Skaegish, pronunciation: EES-krah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -59,7 +61,6 @@ Temporal coverage: a late-DR 1748 portrait of Iskra as a young priestess in Toll
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The pronunciation `EES-krah` is recorded as `status: proposed` in Metadata:names:v1. The Skaegish guidance in [[Languages]] permits Finnish or Norwegian with Swedish influences. The proposal uses the Finnish option: initial stress, ee-like i, hard sk, and open final a. No adopted in-world phonology or exact name-language attribution settles the choice. Confirm or revise it; if accepted, copy `pronunciation: EES-krah` to frontmatter and change the entry to `status: documented`.
 - [ ] **Warning — consistency.cross_note_conflict:** The campaign paragraph says Iskra told Kenzo her story “after the destruction of the [[Scepter of Command]],” but [[Session 81 (DuFr)]] dates collecting [[Iskra's Story]] to December 17, DR 1748 and the destruction to December 25. [[Session 83 (DuFr)]] separately records their later December 31 walk. Decide whether the paragraph refers to the first collection or a later retelling. For the documented collection, use: “She told [[Kenzo]] her story and history in [[Tollen]] on December 17, DR 1748, before the destruction of the [[Scepter of Command]].”
 
 ### DM evidence

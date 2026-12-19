@@ -61,7 +61,7 @@ Sources:
 
 %%^Metadata:names:v1%%
 - {name: Forquarion, language: Sylvan, pronunciation: for-KWAH-ree-on, status: documented}
-- {name: Malquin, role: alias, language: Old Zimkovan, pronunciation: mahl-KEEN, status: proposed, notes: "Name used by the villagers of Melusa. Compare [[Taquin]] (tah-KEEN)."}
+- {name: Malquin, role: alias, language: Old Zimkovan, pronunciation: mahl-KEEN, status: "documented", notes: "Name used by the villagers of Melusa. Compare [[Taquin]] (tah-KEEN)."}
 %%^End%%
 
 %%^povNotes:v1%%

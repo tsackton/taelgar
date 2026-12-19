@@ -11,6 +11,7 @@ activeYear: 1732
 gender: female
 name: Umli the Exile
 aliases: [Umli]
+pronunciation: "OOM-lee"
 whereabouts:
   - {type: home, end: 1731, location: Svinjo Mountains, wOrigin: "Exiled from <origin> in <enddate>"}
   - {type: home, start: 1732, location: Tollen, wHome: "Based in <home:r> (for <age>)"}
@@ -20,6 +21,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Umli the Exile
+*(OOM-lee)*
 > [!taelgar-header]
 > (stoneborn, she/her, b. 1666)
 
@@ -43,8 +45,7 @@ Though loosely affiliated with the [[University of Tollen]], she does not teach 
 %%SECRET[v2:fb83a07c7b5633edf08597937b2be2e7]%%
 
 %%^Metadata:names:v1%%
-- {name: "Umli the Exile", language: "Stoneborn", pronunciation: "oo-MM-lee", notes: "Proposed from the Stoneborn cultural context and its Xhosan analogue in [[Languages]]: the stem is read with a syllabic m between oo and lee, lengthened on that penultimate beat. The English epithet is read ordinarily; the complete name’s source language and tones are not established.", status: "proposed"}
-- {name: "Umli", role: "alias", language: "Stoneborn", pronunciation: "oo-MM-lee", notes: "The existing alias and visible short form; same Stoneborn/Xhosan-informed proposed stem reading as the primary entry, with syllabic m.", status: "proposed"}
+- {name: "Umli the Exile", language: "Stoneborn", pronunciation: "OOM-lee", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -65,7 +66,6 @@ Temporal coverage: a 1740s portrait of Umli as an active smith and private teach
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `oo-MM-lee` and the short form `oo-MM-lee`. The Stoneborn cultural context supplies the Xhosan analogue in [[Languages]]: u is read oo, i as ee, and m as a syllabic nasal before l, with length on that penultimate nasal beat; the epithet uses ordinary English pronunciation. The syllabic-nasal and penultimate-length treatment follows [Mncube’s Xhosa manual](https://emandulo.apc.uct.ac.za/collection/FHYA%20Depot/Mncube_F_S_M_Xhosa_Manual.pdf). Exact Stoneborn sound rules, tone and the complete name’s language are unestablished, so both entries remain proposed. Accept or replace them; on acceptance, mark them documented and copy the accepted primary pronunciation to frontmatter.
 
 - [ ] **Warning — metadata.campaign_date_conflict:** The campaignInfo and displayed header record a meeting on December 29th, DR 1748. [[Session 81 (DuFr)]] places the first meeting on December 17th, and [[Session 82 (DuFr)]] places the return consultation on December 30th. No consulted session supports December 29th. If this entry is intended to record the first meeting, replace it with `{campaign: dufr, date: 1748-12-17, type: met}` and regenerate the corresponding header. If it denotes another meeting, identify its source before choosing a different date.
 

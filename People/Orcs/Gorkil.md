@@ -9,6 +9,7 @@ born: 1729
 gender: male
 died: 1748-05-05
 name: Gorkil
+pronunciation: "gor-KEL"
 affiliations:
   - {org: "Grash's Horde", type: primary}
 whereabouts:
@@ -19,6 +20,7 @@ dm_notes: none
 POV: 1748
 ---
 # Gorkil
+*(gor-KEL)*
 > [!taelgar-header]
 > (orc, he/him, b. 1729, d. 1748)
 
@@ -37,7 +39,7 @@ Demanded to be killed and eventually got Seeker to do it with the _command_ spel
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Gorkil", language: "Orcish", pronunciation: "gor-KEEL", status: "proposed", notes: "Proposed from the Turkic analogue for Orcish in Languages: hard g and k, a pure o vowel, tapped r, clear ee for i, and final-syllable stress."}
+- {name: "Gorkil", language: "Orcish", pronunciation: "gor-KEL", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -57,7 +59,6 @@ Temporal coverage: a DR 1748 account of Gorkil's role in Grash's army and his fi
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review proposed pronunciation `gor-KEEL` in the name block. It uses the Turkic analogue for Orcish in [[Languages]]: hard g and k, a pure o vowel, a tapped r, clear ee for i and final-syllable stress. This is a cultural-analogue proposal, not established in-world phonology; the name’s source language remains unknown. If accepted, copy the pronunciation to frontmatter and mark the entry `documented`.
 
 - [ ] **Warning — correctness.cross_note_conflict:** The header says Gorkil was killed “in [[Kharsan]]”, but [[Session 21 (DuFr)]] places his interrogation and death in Havdar’s camp before the party travels toward Kharsan. The undated home entry supplies a misleading encounter location. Retain the Kharsan home, and consider adding `{type: away, start: 1748-05-05, end: 1748-05-05, location: "Havdar's camp"}` to whereabouts; then regenerate the header so the encounter location reads “at Havdar’s camp”. This is a source-backed correction proposal, not a change to his home.
 

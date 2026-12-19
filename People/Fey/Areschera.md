@@ -1,11 +1,12 @@
 ---
 lintedAt: "2026-10-03T13:42:28-04:00"
 lintVersion: "3.5"
-tags: [person, status/gameupdate/clee, status/check/lint]
+tags: [person, status/gameupdate/clee, status/check/lint, status/check/mike]
 species: fey
 gender: female
 died: 1720-02-21
 name: Areschera
+pronunciation: "ah-res-KEH-rah"
 whereabouts:
   - {type: home, location: Duskmire}
   - {type: away, location: Veltor, start: 1720-01-04, end: 9999}
@@ -15,8 +16,11 @@ dm_notes: color
 POV: 1720
 ---
 # Areschera
+*(ah-res-KEH-rah)*
 > [!taelgar-header]
 > (fey, she/her, d. 1720, lives in Duskmire)
+
+%% @Mike: check pronunciation %%
 
 > [!image|right standard]
 > ![[areschera.webp]]
@@ -32,7 +36,7 @@ She was a key participant in a more complex plot of Umbraeth's which is not capt
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Areschera", language: "Sylvan", pronunciation: "ah-res-KEH-rah", status: "proposed", notes: "Greek-informed proposal using the qualified Sylvan guidance in [[Languages]]: open ah vowels, short e vowels, s followed by a hard k for sch, and provisional penultimate stress. The guidance supplies no fixed Sylvan phonology or stress rule; the name language itself is not established."}
+- {name: "Areschera", language: "Sylvan", pronunciation: "ah-res-KEH-rah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -62,5 +66,4 @@ Temporal coverage: a DR 1720 portrait of Areschera as an active shapeshifting se
   %%^End%%
   ```
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the persistent pronunciation proposal `ah-res-KEH-rah`. [[Languages]] gives Sylvan no fixed analogue, while noting that many existing fey names use Classical Greek and that Polynesian or Hawaiian inspiration is possible. This proposal uses the Greek option: open ah vowels, short e vowels, `sch` as s plus a hard k, and provisional penultimate stress. These are suggested adaptations rather than an adopted Sylvan rule; the source language and stress are not established. Accept and copy the primary pronunciation to frontmatter, or replace the proposal.
 %%^End%%

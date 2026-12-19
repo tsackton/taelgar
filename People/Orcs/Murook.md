@@ -11,6 +11,7 @@ activeYear: 1735
 gender: female
 title: General
 name: Murook
+pronunciation: "moo-ROOK"
 affiliations: [Hezguli, People of the Rainbow]
 whereabouts:
   - {type: home, location: Nashtkar}
@@ -21,6 +22,7 @@ dm_notes: color
 POV: 1740s
 ---
 # General Murook
+*(moo-ROOK)*
 > [!taelgar-header]
 > (orc, she/her, b. 1716)
 
@@ -43,7 +45,7 @@ A formidable [[Orcs|orc]] woman in her prime, with pale green skin, Murook is us
 %%SECRET[v2:92cc5f0a1a2eb75466634bac4fc4e63e]%%
 
 %%^Metadata:names:v1%%
-- {name: "Murook", language: "Orcish", pronunciation: "moo-ROOK", status: "proposed", notes: "Turkic-informed adaptation using the Orcish analogue in [[Languages]]: u and the nonstandard oo spelling are read as rounded oo vowels, with a sounded r, hard final k, and proposed final-syllable stress. Exact Orcish vowel length and stress are not established; the name language itself is not documented."}
+- {name: "Murook", language: "Orcish", pronunciation: "moo-ROOK", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -64,7 +66,6 @@ Temporal coverage: a DR 1740s portrait of Lubash’s serving general and the Hez
 
 - [ ] **Warning — metadata.campaign_date_conflict:** The `campaignInfo` entry and generated header say the Fellowship met Murook on December 10, DR 1749. [[Session 76 (DuFr)]] records their audience with her on December 5, DR 1748, and [[Session 77 (DuFr)]] follows with her skyship visit that afternoon. Confirm whether the entry intends first contact; if so, use `{campaign: dufr, date: 1748-12-05, type: met}` and regenerate the associated header. The date and generated prose are preserved pending that decision.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the persistent pronunciation proposal `moo-ROOK`, informed by the Turkic analogue for Orcish in [[Languages]]. It treats both `u` and the nonstandard `oo` as rounded oo vowels, retains a sounded r and hard final k, and proposes final-syllable stress. This adapts the spelling to the analogue rather than claiming exact Orcish phonology; vowel length, stress, and the name’s in-world source language remain unconfirmed. Accept and copy the primary pronunciation to frontmatter, or replace the proposal.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Equipment Info DM Notes]]

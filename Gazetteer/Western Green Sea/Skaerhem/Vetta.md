@@ -4,12 +4,14 @@ lintVersion: "3.5"
 tags: [place, status/check/lint]
 typeOf: island
 name: Vetta
+pronunciation: "VET-tah"
 whereabouts: Skaerhem
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Vetta
+*(VET-tah)*
 > [!taelgar-header]
 > (island, in Skaerhem)
 
@@ -39,7 +41,7 @@ Yet, it has always been protected. It is said that the priest of the waters can 
 - (DR:: 1748-08-30): [[Urgall the Black]] and his crew are turned into undead by [[Mashtu the Corruptor]] in a ritual of corruption. 
 
 %%^Metadata:names:v1%%
-- {name: "Vetta", language: "Skaegish", pronunciation: "VET-tah", status: "proposed", notes: "Proposal informed by the Finnish option in the Skaegish guidance in [[Languages]]: initial stress, short e as in vet, a held double t, and final open ah. The Norwegian option also permits an initial-stress short-e reading; exact in-world phonology and the name’s language are not documented."}
+- {name: "Vetta", language: "Skaegish", pronunciation: "VET-tah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -61,7 +63,6 @@ Temporal coverage: broadly modern geography and religious traditions, with a dat
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `VET-tah`. The Finnish option in the Skaegish guidance in [[Languages]] motivates initial stress, short e, a held double t, and final open ah; the Norwegian option can support a similar initial-stress short-e reading. This remains an analogue-informed proposal because exact in-world phonology and the name’s language are undocumented. Accept or revise it, copy the accepted primary form to frontmatter, and mark the entry documented.
 
 - [ ] **Warning — coverage.later_material_change:** [[Session 81 (DuFr)]] establishes that Urgall and the demonic entity were defeated on December 22, DR 1748, the waters ran clear, remaining undead were cleared and sacred treasures returned on December 23, and the Scepter of Command was destroyed on December 25. The current History ends in August with the corruption unresolved, omitting a durable change central to the island. Candidate dated addition, to be adopted only after choosing visibility and temporal framing:
 
