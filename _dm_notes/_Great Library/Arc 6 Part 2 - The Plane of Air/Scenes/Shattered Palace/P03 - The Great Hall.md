@@ -1,9 +1,8 @@
----
-tags: [status/check/ai]
----
 # Great hall · The Devouring Storm
 
 [Monster](https://www.dndbeyond.com/monsters/7004569-devouring-storm) · [Taelgar Jr VTT](https://www.dndbeyond.com/games/1119927) · [[S03 - The Shattered Palace|Palace plan]] · [[P04 - The Captive Winds|Memories]] · [[#Hall plan|Map]]
+
+%% this was run slightly differently, but no point in revising now %%
 
 > [!important] Open with Inhale unless frost is already marked · Initiative +10 · AC 20 · HP 510
 > Gargantuan Elemental, CR 21. Fly 120 ft. (hover). Cold resistance, lightning immunity. Blindsight 60 ft., sees through fog and cloud. **Saves** Str +9 · Dex +10 · Con +15 · Int +4 · Wis +10 · Cha +12.

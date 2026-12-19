@@ -43,6 +43,5 @@ Temporal coverage: broadly modern settlement geography and reference description
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The world-map locator for Volya is blank. Supply a verified coordinate in the existing single-location map entry; the river confluence identifies the site without establishing a hex.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. The complete prepared local dossier has no candidates, while the shared Leis entry and Session 95 establish the public confluence/route context. The attestation may still represent remembered information or an off-vault source, so it has been preserved. Confirm the existing value or make the human-authored correction appropriate to the remaining private information.
 %%^End%%

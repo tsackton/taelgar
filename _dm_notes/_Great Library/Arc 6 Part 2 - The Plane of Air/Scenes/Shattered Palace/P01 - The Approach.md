@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # The approach · The outer courtyard
 
 [[The Plane of Air - Shattered Palace.canvas|Palace canvas]] · [[S03 - The Shattered Palace|Palace plan]] · [[S02 - Journey to the Palace|Eagles and carpet]]
@@ -14,11 +11,9 @@ tags: [status/check/ai]
 - **Directly overhead** · a row of arched windows the full width of the façade. Three vast silk curtains stream out through broken panes, then vanish inside the [[P02 - The Outer Galleries|upper gallery]]. The weeping comes from up there.
 - **Above** · [[S03 - The Shattered Palace#The little door|one intact tower]] rises from the northeast corner of the hall. A balcony under a steep silver spire, a blue door and a warm light. They can land there directly.
 
-**Where do they set down?** Through the ice to the hall floor, through the windows to the gallery, or straight up to the private tower. The tower has no surviving passage into the hall.
-
 ## The two scouts
 
-**On reaching them**, the Tempests recognize the rich blue and gold of Zaranesa’s household. Both djinn are dead. Little silver chimes hang from their belts. A low note, a higher one, then a long pause, as if waiting for a third.
+**On reaching them**, the Tempests recognize the rich blue and gold of Zaranesa’s household. Both djinn are dead. Little silver chimes hang from their belts. 
 
 **What happened.** As the scouts approached, the storm reached out from inside the palace and tore their winds away. Two fell where they stood. One managed to [[P04 - The Captive Winds#Each resistance spent|shout a warning]] before he died. The third escaped, grievously wounded.
 
@@ -27,7 +22,7 @@ tags: [status/check/ai]
 - **Arcana or magical investigation.** A faint trace of the violence lingers. Something tore the animating wind out of each djinn.
 - ***Speak with Dead*.** Lightning through the ice. The sensation of being pulled apart. Their companion flying clear. The scouts arrived after the women fled. Neither saw them or knows what his wind sensed after death.
 
-**For Zaranesa.** The Tempests can bring the bodies back to the carriage or take the two chimes home to him.
+**For Zaranesa.** The Tempests can bring the bodies back to the carriage or take other tokens home. 
 
 **Restoring life.** Releasing a wind never revives its djinn by itself. The expedition followed the attack and the bodies are already cold. For stronger magic, resolve the actual spell and its requirements. Even a restored scout has only the expedition’s memories.
 

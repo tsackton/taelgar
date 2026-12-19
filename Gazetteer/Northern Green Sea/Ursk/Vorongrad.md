@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/metadata]
+tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Vorongrad
@@ -19,7 +19,7 @@ POV: modern
 A fortified city built on rocky cliffs in the eastern part of [[Ursk]]; the primary port of call for the Urskan Navy.
 %%^Metadata:map:v2%%
 locations:
-  - {map: world}
+  - {map: world, locator: {x: 10037, y: 4394}, symbol: auto, label: true, importance: realm}
 %%^End%%
 
 %%^Metadata:names:v1%%
@@ -42,6 +42,5 @@ Temporal coverage: broadly modern fortified naval-port description; no narrower 
 
 ### Open findings
 
-- [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` single-location entry has an empty locator. Supply the settlement's verified world-map position as `- {map: world, locator: "<verified coordinate>"}`; the available prose does not establish a hex, so no coordinate was guessed.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The existing `important` attestation may refer to remembered or off-vault information. Confirm whether it remains accurate; do not remove or change it solely because the local search found no match.
 %%^End%%

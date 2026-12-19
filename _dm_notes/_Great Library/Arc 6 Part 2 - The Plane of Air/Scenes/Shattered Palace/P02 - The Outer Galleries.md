@@ -1,6 +1,3 @@
----
-tags: [status/check/ai]
----
 # The upper gallery · Pipri the cloud fox
 
 [[S03 - The Shattered Palace|Palace plan]] · [[P01 - The Approach|Courtyard]] · [[P03 - The Great Hall|Great hall]]
