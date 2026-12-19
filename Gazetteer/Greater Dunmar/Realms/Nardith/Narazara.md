@@ -8,12 +8,14 @@ typeOfAlias: village
 ancestry: dwarven
 destroyed: 1746
 name: Narazara
+pronunciation: "NAH-rah-zah-rah"
 whereabouts: Yuvanti Mountains
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Narazara
+*(NAH-rah-zah-rah)*
 > [!taelgar-header]
 > (village, in Yuvanti Mountains)
 
@@ -24,7 +26,7 @@ A small mountain village on the upper slopes of the [[Yuvanti Mountains]] that r
 %%
 
 %%^Metadata:names:v1%%
-- {name: Narazara, language: Dwarvish, pronunciation: "NAH-rah-zah-rah", notes: "Cautious spelling-based proposal: four syllables, open ah vowels, voiced z, and initial stress. The village is dwarven, but no source explicitly identifies the language or pronunciation of this name, so the Dwarvish analogue alone does not establish a name-language assignment.", status: proposed}
+- {name: Narazara, language: Dwarvish, pronunciation: "NAH-rah-zah-rah", status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -52,5 +54,4 @@ Temporal coverage: a modern retrospective summary of the village before and at i
 ### Open findings
 
 - [ ] **Warning — metadata.map_location_missing:** The required world-map entry has no locator. Supply Narazara’s supported world-map position in `- {map: world, locator: }`; the upper slopes of the Yuvanti Mountains do not establish a hex coordinate.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed “NAH-rah-zah-rah” pronunciation in Metadata:names:v1, or replace it. This is a cautious spelling-based reading with four syllables, open ah vowels, voiced z, and initial stress. No source establishes the name’s language or exact pronunciation; its dwarven population alone does not identify the name’s language, so the Tolkien Dwarvish analogue is not treated as exact phonology. Copy an accepted primary pronunciation to frontmatter.
 %%^End%%

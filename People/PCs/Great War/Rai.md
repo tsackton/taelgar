@@ -8,6 +8,7 @@ born: null
 gender: male
 player: David Kong
 name: Rai
+pronunciation: "RYE"
 affiliations:
   - {type: primary, org: Heroes of the Great War}
 knownTo: [dufr]
@@ -16,6 +17,7 @@ dm_notes: important
 POV: modern
 ---
 # Rai
+*(RYE)*
 > [!taelgar-header]
 > (elf, he/him)
 
@@ -30,7 +32,7 @@ Current whereabouts unknown, but was active in the Plaguelands after the Great W
 %%
 
 %%^Metadata:names:v1%%
-- {name: Rai, language: Elvish, pronunciation: RYE, notes: "Proposed using the Tolkien-style Elvish analogue in Languages as a guide: one syllable, with ai like the vowel in aisle. The name's in-world language and accepted pronunciation are not established.", status: proposed}
+- {name: Rai, language: Elvish, pronunciation: RYE, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -58,7 +60,6 @@ Temporal coverage: a broadly modern retrospective identification as a hero of th
 - [ ] **Warning — coverage.later_material_change:** The finalized [[dunmari-frontier-136-session-recap|Session 136 recap]], especially recap-001 and recap-010, records Rai's account of being pulled into Limbo with the monks, his aid in sealing the wound, and his farewell on DR 1749-09-16. These resolve the central fate left unaddressed by the article and supersede the ordinary NOTES comment's “Current whereabouts unknown” as a current description. Candidate: “Rai and the monks were drawn into [[Limbo]] during the failed ritual, where he sustained their sanctuary. On DR 1749-09-16 he helped [[Seeker]] seal the wound between Limbo and the [[Material Plane]]. As the monks escaped, [[Kyr]] appeared as a golden bird and urged Rai to rest. Rai's jade fell away; after wishing that [[Dimitaur]] might live as long as life gave him pleasure, he ascended a staircase and vanished.” Do not infer a death date or further destination. Choose whether to adopt this update and reassess POV, defer it and retain `status/gameupdate/dufr`, or intentionally preserve the earlier article and decide whether that tag should remain. If maintaining earlier-date filtering, the smallest proposed date layer is `%%^Date:1749-09-16%%` around the paragraph beginning “On DR 1749-09-16”, followed by `%%^End%%`; the linter has not applied this visibility change.
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary `%%NOTES` comment's opening description of Rai as a mage and its sentence about his winged familiar supply useful reader-facing identity that the visible article lacks. Consider adopting this bounded candidate: “Rai was a powerful [[Peronar]] mage, accompanied by the dragonet [[Dimitaur]].” The familiar's note supports the displayed spelling Dimitaur and species; retain the comment's different “Dimataur” spelling for human correction rather than treating it as a separate identity. Leave the unverified “last of the High Peronar” formulation and Hkar-origin explanation as review material: [[Peronar]] establishes a cultural connection with Hkar and Drankor, while its more specific origins remain provisional. Handle the comment's later-life material with the separate coverage finding rather than publishing an outdated whereabouts claim.
 - [ ] **Suggestion — classification.peronar_ancestry:** Frontmatter uses `subspecies: peronar`, while [[Peronar]] defines the Peronar as an elven subculture and [[Note Categorization]] distinguishes cultural ancestry from biological subspecies. Consider retaining `species: elf`, replacing `subspecies: peronar` with `ancestry: Peronar`, and regenerating the header through the usual process. The linter has preserved the existing classification pending that choice.
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes **RYE**. [[Languages]] supplies a Tolkien-style Elvish analogue for elves; the proposal uses a single syllable with initial r and ai pronounced like the vowel in “aisle.” This is an analogue-informed proposal, not an attested pronunciation, and Rai's name language remains `unknown`. Accept or revise it; if accepted, set frontmatter `pronunciation: RYE` and mark the matching entry `documented`.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

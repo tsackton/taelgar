@@ -5,6 +5,7 @@ tags: [person, status/check/lint]
 species: elf
 gender: female
 name: Landrel
+pronunciation: "LAHND-rehl"
 affiliations:
   - {org: Rangers, type: member}
 knownTo: [grli]
@@ -13,6 +14,7 @@ dm_notes: color
 POV: 1640s
 ---
 # Landrel
+*(LAHND-rehl)*
 > [!taelgar-header]
 > (elf, she/her)
 
@@ -31,7 +33,7 @@ Important part of Blue's backstory for vibes reasons and Blue's player is invest
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Landrel", language: "Elvish", pronunciation: "LAHND-rehl", notes: "Proposed from the Tolkien Elvish naming analogue in Languages, applied cautiously to this elven name: a as ah, e as eh, ordinary l/n/d/r consonants, and first-syllable stress in a two-syllable form. The name’s source language is not established.", status: "proposed"}
+- {name: "Landrel", language: "Elvish", pronunciation: "LAHND-rehl", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,7 +52,6 @@ Temporal coverage: Landrel’s established role belongs to Blue’s youth before
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed LAHND-rehl pronunciation in the name block. The Tolkien Elvish analogue in [[Languages]] supports ah for a and eh for e; the two-syllable form is proposed with initial stress and ordinary l/n/d/r consonants. The name’s source language and exact in-world phonology are unestablished. Accept by copying pronunciation: LAHND-rehl to frontmatter and marking the entry documented, or supply the intended pronunciation.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. The attestation may refer to remembered or other off-vault material. Preserve it unless its human owner decides that none is more accurate.
 %%^End%%

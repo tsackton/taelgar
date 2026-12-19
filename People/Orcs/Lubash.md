@@ -11,6 +11,7 @@ activeYear: 1735
 gender: male
 title: Chief
 name: Lubash
+pronunciation: "loo-BAHSH"
 affiliations:
   - People of the Rainbow
   - {org: Xurkhaz, type: leader, start: 1745}
@@ -21,6 +22,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Chief Lubash
+*(loo-BAHSH)*
 > [!taelgar-header]
 > (orc, he/him, b. 1691, lives in Uzgukhar)
 
@@ -47,7 +49,7 @@ Lubash has a pale green complexion and is bald. His features are striking, chara
 %%SECRET[v2:9941da82556eb5be71d78ea4e8875676]%%
 
 %%^Metadata:names:v1%%
-- {name: "Lubash", language: "Free Orcish", pronunciation: "loo-BAHSH", notes: "Proposal using the Turkic analogue for Orcish in [[Languages]]: u is oo, a is ah, sh represents sh, and final-syllable stress is a cautious choice; the broad analogue does not establish exact in-world phonology or the source language of this name.", status: "proposed"}
+- {name: "Lubash", language: "Free Orcish", pronunciation: "loo-BAHSH", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -68,7 +70,6 @@ Temporal coverage: a late-1740s portrait of Lubash as ruler following his DR 174
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `loo-BAHSH` in `Metadata:names:v1`. The Turkic analogue for Orcish in [[Languages]] motivates u as oo, a as ah, and sh as sh; final-syllable stress is a cautious choice. This broad analogue does not settle exact in-world phonology or the name language. Accept it by setting `pronunciation: loo-BAHSH` in frontmatter and changing the entry to `status: documented`, or supply the intended reading.
 - [ ] **Warning — metadata.campaign_interaction_date:** `campaignInfo` and the generated header record meeting the Dunmar Fellowship on DR 1748-12-10, but [[Session 76 (DuFr)]] dates their introduction and audience with Lubash to DR 1748-12-05, followed by dinner in [[Session 77 (DuFr)]] on the same day. Verify which interaction the field intends. For the first meeting, use `campaignInfo: [{campaign: dufr, date: 1748-12-05, type: met}]` and regenerate the displayed header; retain December 10 only if a separate intended interaction can be sourced.
 - [ ] **Warning — temporal.unanchored_relative_date:** “Chief Lubash ascended to the throne of Xurkhaz three years prior” has no reference date, while the note also includes events extending into 1749. The same note explicitly dates the accession to 1745 in its affiliation and Events section. Replace that opening sentence with: `Chief Lubash ascended to the throne of [[Xurkhaz]] in DR 1745.` This preserves the established date without making the prose depend on an unstated 1748 viewpoint.
 

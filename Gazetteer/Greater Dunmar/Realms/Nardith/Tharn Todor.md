@@ -7,12 +7,14 @@ typeOf: settlement
 typeOfAlias: city
 ancestry: dwarven
 name: Tharn Todor
+pronunciation: "THARN TOH-dor"
 whereabouts: Nardith
 dm_owner: tim
 dm_notes: color
 POV: modern
 ---
 # Tharn Todor
+*(THARN TOH-dor)*
 > [!taelgar-header]
 > (city, in Nardith)
 
@@ -29,7 +31,7 @@ Home of [[Riswynn]]
 %%
 
 %%^Metadata:names:v1%%
-- {name: Tharn Todor, language: Dwarvish, pronunciation: "THARN TOH-dor", status: proposed, notes: "Tolkien Dwarvish, the analogue in [[Languages]], informs this tentative adaptation for a dwarven city: articulate the r sounds and use clear o vowels rather than reducing the final vowel to a schwa. The th as in thin, broad ah, and first-syllable stress in Todor remain proposed choices; no name-specific language, pronunciation, or phonological rule is recorded."}
+- {name: Tharn Todor, language: Dwarvish, pronunciation: "THARN TOH-dor", status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -57,7 +59,6 @@ Temporal coverage: a broadly modern description of Tharn Todor as Nardith's firs
 **Underdeveloped**: the visible article identifies the capital but omits its central physical and settlement role as the vast underground home of most Nardikhun, its connection to the Long Road, and its refugee founding tradition around the Chalice of the Runepriest. These dimensions are established in shared sources. The smallest useful scope is a short city description and a short founding paragraph; no invented districts, rulers, or generic city checklist is required.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed `THARN TOH-dor` in Metadata:names:v1. The [[Languages]] Tolkien Dwarvish analogue is the strongest available cultural guidance for this dwarven city: the proposal articulates r and retains clear o vowels, including the last syllable. The th as in thin, broad ah, and stress on the first syllable of Todor are tentative adaptations rather than adopted phonological rules. No name-specific pronunciation or unambiguous source-language statement was found, so language remains unknown. If accepted, set frontmatter `pronunciation: THARN TOH-dor` and the entry's `status: documented`; otherwise revise the persistent proposal.
 
 - [x] **Warning — metadata.map_location_missing:** The required settlement map entry now has `map: world`, but its locator is unknown. Supply the verified world hex in the existing entry, for example `{map: world, locator: "<verified hex>"}`; do not infer it from Nardith's regional location.
 

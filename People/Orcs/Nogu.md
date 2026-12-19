@@ -9,6 +9,7 @@ campaignInfo:
 born: 1662
 gender: female
 name: Nogu
+pronunciation: "noh-GOO"
 affiliations:
   - {org: People of the Rainbow, type: primary}
 whereabouts:
@@ -20,13 +21,14 @@ dm_notes: color
 POV: 1748
 ---
 # Nogu
+*(noh-GOO)*
 > [!taelgar-header]
 > (orc, she/her, b. 1662, lives in Xurkhaz)
 
 An [[Orcs|orc]], trapped by [[Agata]] in the [[Mirror of Soul Trapping]] after refusing to reveal secrets of the [[Cloak of Rainbows]] and the [[People of the Rainbow]]. She is from [[Xurkhaz]], born in the 1660s, and spent around 60 years trapped before being finally freed into her people's care.
 
 %%^Metadata:names:v1%%
-- {name: "Nogu", language: "Free Orcish", pronunciation: "noh-GOO", notes: "Proposed using the Turkic analogue in Languages for Orcish: plain n and hard g, pure rounded o/u vowels, and final stress as a cautious Turkish-like option within the broad Turkic guidance.", status: "proposed"}
+- {name: "Nogu", language: "Free Orcish", pronunciation: "noh-GOO", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -45,7 +47,6 @@ Temporal coverage: Nogu after her DR 1748 release, with earlier captivity summar
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `noh-GOO` in `Metadata:names:v1`. [[Languages]] gives Orcish a broad Turkic analogue; the proposal uses plain n, hard g, pure rounded o/u vowels and final stress as a cautious Turkish-like option. The name language and exact in-world phonology remain unrecorded. If accepted, set `pronunciation: noh-GOO` in frontmatter and mark the entry documented.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. It may represent useful information in memory or another off-vault source, so the attestation is preserved.
 - [ ] **Warning — metadata.campaign_source_mismatch:** The `campaignInfo.format` and generated header point the December 5, 1748 release to [[Session 71 (DuFr)]], which instead records events on November 23. [[Session 77 (DuFr)]] records the release into Lubash's care on December 5. Replace those two link targets with `Session 77 (DuFr)`, retaining their existing display aliases and the supported date.
 %%^End%%

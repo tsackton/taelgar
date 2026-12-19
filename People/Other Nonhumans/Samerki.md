@@ -11,6 +11,7 @@ born: null
 gender: male
 died: 1748-05-29
 name: Samerki
+pronunciation: "SAH-mehr-kee"
 whereabouts:
   - {type: home}
   - {type: home, location: Garamjala Desert}
@@ -21,6 +22,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Samerki
+*(SAH-mehr-kee)*
 > [!taelgar-header]
 > (giant, he/him, d. 1748)
 
@@ -29,7 +31,7 @@ A servant of [[Agata]].
 %%SECRET[v2:200f4d510da173340309a26554947e11]%%
 
 %%^Metadata:names:v1%%
-- {name: Samerki, language: Giant, pronunciation: SAH-mehr-kee, status: proposed, notes: "Analogue-informed proposal using the Old Norse guidance for Giant in Languages: initial stress, a as ah, e as eh, hard k, and final i as ee. The name's language, vowel lengths, and exact in-world pronunciation are unrecorded."}
+- {name: Samerki, language: Giant, pronunciation: SAH-mehr-kee, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -51,7 +53,6 @@ Temporal coverage: Samerki's service to Agata in the 1740s, with his death recor
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `SAH-mehr-kee` in `Metadata:names:v1`. [[Languages]] supplies Old Norse as the Giant analogue; the proposal uses first-syllable stress, `a` as ah, `e` as eh, a hard `k`, and final `i` as ee. Samerki's name language and exact phonology are unrecorded, so the cultural analogue is guidance rather than proof and vowel lengths remain uncertain. Accept or revise the proposal, record an accepted primary form in frontmatter, and mark the entry documented only after human review.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing header uses `%%^Campaign:dufr%%`. [[Campaign Registry]] requires the lowercase code. Replace only that opening marker with `%%^Campaign:dufr%%`, preserving the contents and closing marker; the generated campaign block is left unchanged for human review.
 
 ### DM evidence

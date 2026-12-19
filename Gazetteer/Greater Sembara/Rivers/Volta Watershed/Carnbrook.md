@@ -6,6 +6,7 @@ tags: [place, status/check/lint]
 typeOf: waterway
 typeOfAlias: brook
 name: Carnbrook
+pronunciation: "KARN-brook"
 whereabouts:
   - {type: primary, location: Tollen}
   - {type: secondary, location: Volta Watershed}
@@ -14,6 +15,7 @@ dm_notes: none
 POV: modern
 ---
 # The Carnbrook
+*(KARN-brook)*
 > [!taelgar-header]
 > (brook, in Tollen / Volta Watershed)
 
@@ -22,7 +24,7 @@ A small brook that flows through [[Tollen]] in culverts.
 %% The name comes from the Skaer Kvernabok (Mill Brook); during the original settlement this brook was the original walls and was used as a mill stream %%
 
 %%^Metadata:names:v1%%
-- {name: "Carnbrook", language: "Tollish", pronunciation: "KARN-brook", status: "proposed", notes: "The Tollish English analogue in [[Languages]] favors initial stress, hard c, ar as in car, and brook with the vowel of book. The shared noncanonical comment proposes derivation from Skaer Kvernabok, meaning Mill Brook, and associates it with early milling and an ambiguously worded original boundary; these historical claims remain for human adoption. The accepted source language and pronunciation are not established."}
+- {name: "Carnbrook", language: "Tollish", pronunciation: "KARN-brook", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -54,7 +56,6 @@ Temporal coverage: broadly modern culverted urban brook; the date of culverting 
 
 - [ ] **Warning — metadata.map_location_missing:** The source and outlet `locator` values remain blank in the required map block. The reviewed direct sources do not establish verified world-map coordinates. Fill each existing typed entry with its verified coordinate as a quoted string; retain its source/outlet role and do not infer a hex from the broader whereabouts.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed complete pronunciation `KARN-brook` in the persistent name block. The Tollish English analogue in [[Languages]] favors initial stress, hard c, ar as in car, and brook with the vowel of book. The shared noncanonical comment proposes derivation from Skaer Kvernabok, meaning Mill Brook, and associates it with early milling and an ambiguously worded original boundary; these historical claims remain for human adoption. The accepted source language and pronunciation are not established. Accept or revise the proposal; if accepted, copy the complete value into frontmatter and mark the existing entry `documented`.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary comment beginning “The name comes from the Skaer Kvernabok” supplies a developed etymology and early use absent from the visible entry. Consider adopting: “The Carnbrook was used as a mill stream during Tollen's early settlement. Its name comes from the Skaer Kvernabok, meaning ‘Mill Brook’.” These remain claims from a noncanonical comment pending human acceptance. Preserve the separate “this brook was the original walls” clause as an unresolved note until its intended boundary meaning is clarified; do not publish that ambiguous clause as history.
 %%^End%%

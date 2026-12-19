@@ -8,12 +8,14 @@ born: 1500
 died: 1590
 gender: male
 name: Odim Mavdyrson
+pronunciation: "OH-dim MAHV-deer-son"
 knownTo: [dufr]
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Odim Mavdyrson
+*(OH-dim MAHV-deer-son)*
 > [!taelgar-header]
 > (giant, he/him, b. 1500, d. 1590)
 
@@ -22,7 +24,7 @@ POV: modern
 A fire giant, the son of [[Mavdyr]] (who was killed in the [[Fire War]]). Sought [[Dwarves]] for revenge; killed in the process but not before seeing [[Hagrim]] turn on [[Nora Silverspark|Nora]].
 
 %%^Metadata:names:v1%%
-- {name: "Odim Mavdyrson", language: "Giant", pronunciation: "OH-dim MAHV-dür-son", notes: "Proposed using the Old Norse analogue for Giant in [[Languages]]: initial stress in each name, sounded v and r, an open a, and y as rounded ee (ü). Vowel lengths are not marked in the spelling, so the English-readable rendering and exact name language remain uncertain.", status: "proposed"}
+- {name: "Odim Mavdyrson", language: "Giant", pronunciation: "OH-dim MAHV-deer-son", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -42,7 +44,6 @@ Temporal coverage: a broadly modern retrospective account of Odim’s revenge an
 
 - [ ] **Warning — correctness.cross_note_conflict:** The target gives `died: 1590` and says Odim was killed in the conflict where Hagrim turned on Nora. [[Chalice of the Runepriest#History of the Chalice]] dates that attack and betrayal to DR 1575-09-19; [[Session 58 (DuFr)]] connects the same battle to Morkalan’s creation. Reconcile the death year and battle chronology. If the dated chalice chronology is adopted, the candidate field is `died: 1575-09-19`; otherwise document the basis for 1590. No date was changed.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation of Odim Mavdyrson: `OH-dim MAHV-dür-son`. The Old Norse analogue for Giant in [[Languages]] informs initial stress, sounded v/r, open a, and rounded ee for y (ü). The exact name language and unmarked vowel quantities are not recorded, so this remains a proposal. The proposal is preserved in `Metadata:names:v1`; if accepted, copy it to frontmatter and mark the entry `documented`, or revise it with its derivation.
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The existing `dm_notes: important` may refer to memory or off-vault material. Confirm whether useful private information remains; keep the human attestation until that review.
 %%^End%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
-tags: [person, status/gameupdate/clee, status/check/lint]
+tags: [person, status/gameupdate/clee, status/check/lint, status/check/mike]
 species: dwarf
 ancestry: null
 born: 1453
@@ -9,6 +9,7 @@ gender: male
 player: Matt Rand
 name: Izgil Moonseeker
 aliases: [Durgil Barzinduk, Izgil]
+pronunciation: "IZ-gil"
 affiliations:
   - {org: Gemcrafters, type: primary}
   - {org: Heroes of Cleenseau}
@@ -22,8 +23,11 @@ dm_notes: important
 POV: 1719
 ---
 # Izgil Moonseeker
+*(IZ-gil)*
 > [!taelgar-header]
 > (dwarf, he/him, b. 1453)
+
+%% @Mike: check pronunciations %%
 
 > [!image|right standard]
 > ![[izgil-moonseeker.webp]]
@@ -65,8 +69,8 @@ table without id embed(link(image, "240")) as "Image", link(file.name, name) as 
 ```
 
 %%^Metadata:names:v1%%
-- {name: "Izgil Moonseeker", language: "Dwarvish", pronunciation: "IZ-gil MOON-see-ker", notes: "The 2023-01-07 names discussion records this as his outward-facing name with his new thuhr; his family still uses Durgil Barzinduk. The complete form mixes a dwarven personal name with an English-facing surname. Pronunciation proposal uses the Tolkien-Dwarvish naming analogue in [[Languages]] for Izgil: short i vowels, hard g, voiced z, and initial stress; Moonseeker has its ordinary English reading. No exact in-world pronunciation is recorded. See [[2023-01-07 - Discord Chat with Kaioty - Izgil's Names Family and Thuhr]].", status: "proposed"}
-- {name: "Durgil Barzinduk", role: "family name", language: "Dwarvish", pronunciation: "DOOR-gil bar-ZIN-dook", notes: "The 2023-01-07 names discussion identifies this as the form used by his family, retained after his second thuhr. Barzinduk is the Dwarvish form of Gemcrafter; see [[Gemcrafters]]. Pronunciation proposal adapts the Tolkien-Dwarvish analogue in [[Languages]] with u as oo, short i, hard g, and clear consonant clusters; the stresses on Dur and zin are provisional. See [[2023-01-07 - Discord Chat with Kaioty - Izgil's Names Family and Thuhr]].", status: "proposed"}
+- {name: "Izgil Moonseeker", language: "Dwarvish", pronunciation: "IZ-gil", status: "documented"}
+- {name: "Durgil Barzinduk", role: "family name", language: "Dwarvish", pronunciation: "DOOR-gil bar-ZIN-dook", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -89,7 +93,6 @@ Temporal coverage: a DR 1719 arrival portrait with selected earlier biography; t
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the stored proposals `IZ-gil MOON-see-ker` and `DOOR-gil bar-ZIN-dook`. The strongest available cultural guide is the Tolkien-Dwarvish analogue in [[Languages]]: these proposals use hard g, articulated consonants, short i, u as oo, and provisional stress; Moonseeker has its ordinary English reading. The 2023-01-07 names discussion establishes usage and the Dwarvish family form, not pronunciation. Accept or correct each proposal; copy an accepted primary pronunciation to frontmatter and mark the accepted entry documented.
 
 - [ ] **Error — privacy.unprotected_private_callout:** The callout headed “Izgil's Background (For Matt's Eyes Only)” is ordinary visible Markdown, with no private or campaign filter around it. A collapsed callout does not enforce the stated restriction. Human decision: if the restriction still applies, move this exact callout unchanged to the intended private sharing channel and remove it from the published body, or place it in an approved filtering structure; if it is intentionally public now, remove “(For Matt's Eyes Only)” from the heading. Do not change visibility until that choice is made.
 

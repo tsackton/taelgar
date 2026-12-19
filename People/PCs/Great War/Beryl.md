@@ -9,6 +9,7 @@ gender: male
 player: Mike Sackton
 died: 1545
 name: Beryl
+pronunciation: "BEH-ril"
 affiliations:
   - {type: primary, org: Heroes of the Great War}
   - {org: Rangers}
@@ -18,6 +19,7 @@ dm_notes: important
 POV: modern
 ---
 # Beryl
+*(BEH-ril)*
 > [!taelgar-header]
 > (human, Isinguer, he/him, b. 1502, d. 1545)
 
@@ -26,7 +28,7 @@ A hero of the [[Great War]], and the leader of [[Rangers]] in the 1540s, now in 
 Known for his staff, [[Analadin]], and his fox companion, [[Willow Wind]].
 
 %%^Metadata:names:v1%%
-- {name: Beryl, language: Isinguese, pronunciation: BEH-ril, status: proposed, notes: "From the Istabor Alliance. Read y as a short i, with stress on Ber."}
+- {name: Beryl, language: Isinguese, pronunciation: BEH-ril, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

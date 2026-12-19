@@ -9,6 +9,7 @@ campaignInfo:
 born: 1691
 gender: male
 name: Hugo Dupont
+pronunciation: "ew-GOH dew-POHN"
 affiliations: [University of Tollen]
 whereabouts:
   - {type: home, location: Tollen}
@@ -19,6 +20,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Hugo Dupont
+*(ew-GOH dew-POHN)*
 > [!taelgar-header]
 > (human, Isinguer, he/him, b. 1691, lives in Tollen)
 
@@ -33,7 +35,7 @@ He is well-known in the Isinguese community, and also well connected across the 
 %%SECRET[v2:1985a4c422bf8892807ca3f1e189d0dc]%%
 
 %%^Metadata:names:v1%%
-- {name: "Hugo Dupont", language: "Isinguese", pronunciation: "ü-GOH dü-POHN", notes: "Proposed from the northern French option in the Isinguese analogue in [[Languages]], selected for this French-shaped name: silent h and final t, ü for the French rounded u (ee with rounded lips), o as oh, and a nasal final on. The spelling POHN approximates that nasal vowel; avoid a hard final n. Exact name language is unrecorded.", status: "proposed"}
+- {name: "Hugo Dupont", language: "Isinguese", pronunciation: "ew-GOH dew-POHN", notes: "Proposed from the northern French option in the Isinguese analogue in [[Languages]], selected for this French-shaped name: silent h and final t, ü for the French rounded u (ee with rounded lips), o as oh, and a nasal final on. The spelling POHN approximates that nasal vowel; avoid a hard final n. Exact name language is unrecorded.", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -53,7 +55,6 @@ Temporal coverage: a 1740s portrait of Hugo’s teaching and community connectio
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `ü-GOH dü-POHN` from the northern French option in the Isinguese analogue in [[Languages]], selected for the French-shaped spelling: h and final t are silent, ü is the rounded French u (ee with rounded lips), o is oh, and the last on is nasal rather than a hard n. The precise name language is unrecorded; the Spanish option would produce a different reading. Confirm or revise the preferred French-informed proposal; if accepted, copy it to frontmatter and mark the entry `documented`.
 - [ ] **Warning — correctness.cross_note_conflict:** The dated `whereabouts` entry and generated meeting line place the December 29, 1748 encounter on [[Magus Street]]. [[Session 82 (DuFr)]] places Sarah’s introduction of Hugo at Guy Marchand’s Isinguese party on [[Scrollwright Street]], before the party later visits Magus Street. Human review should reconcile these two locations. The source-supported candidate is `{type: away, start: '1748-12-29', end: '1748-12-29', location: Scrollwright Street}`, followed by regeneration of the meeting line. The existing home entry for Tollen does not need changing.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The header contains `%%^Campaign:dufr%%`, while the registry’s authored code is lowercase `dufr`. Copy-ready marker: `%%^Campaign:dufr%%`; preserve the enclosed text and closing marker. The generated header is left for human refresh alongside the disputed meeting location.
 

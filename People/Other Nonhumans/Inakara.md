@@ -10,6 +10,7 @@ born: 1702
 gender: female
 died: "1748-07"
 name: Inakara
+pronunciation: "in-ah-KAH-rah"
 whereabouts: "Dwarven Outpost (Raven's Hold)"
 knownTo: [dufr]
 dm_owner: none
@@ -17,6 +18,7 @@ dm_notes: color
 POV: 1748
 ---
 # Inakara
+*(in-ah-KAH-rah)*
 > [!taelgar-header]
 > (derro, she/her, b. 1702, d. 1748, lives in Dwarven Outpost (Raven's Hold))
 
@@ -42,7 +44,7 @@ She will eventually get across that she'll let the party leave if they kill the 
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Inakara",language: "Dwarvish",pronunciation: "in-ah-KAH-rah",status: "proposed",notes: "Cautious spelling-based proposal: four syllables, short initial i, open a vowels, hard k, and tentative penultimate stress. No name-specific pronunciation or applicable language analogue is established."}
+- {name: "Inakara", language: "Dwarvish", pronunciation: "in-ah-KAH-rah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -63,7 +65,6 @@ Temporal coverage: Inakara’s life at the outpost in DR 1748 and the reported d
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `in-ah-KAH-rah` in `Metadata:names:v1`. This is a cautious spelling-based reading with four syllables, short initial i, open a vowels, hard k, and tentative penultimate stress; no stronger name-specific pronunciation or applicable language analogue is established. On acceptance, set `status: documented` and copy the accepted primary pronunciation to frontmatter.
 
 - [ ] **Warning — correctness.internal_conflict:** The visible death report and `died: 1748-07` place the killing in July, while the shared One Note comment ends “Last location (June 1748): killed by dwarven mission”. [[Magran Boulderbeard]] gives late July, and [[Session 46 (DuFr)]] records the report in August. Confirm the month rather than silently reconciling the notes. If retaining July, a copy-ready replacement for the stale comment line is `**Reported killed: July 1748, according to Travok Redpeak.**`
 

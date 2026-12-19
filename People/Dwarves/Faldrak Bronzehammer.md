@@ -11,6 +11,7 @@ gender: male
 image: faldrak-small.webp
 name: Faldrak Bronzehammer
 aliases: [Faldrak]
+pronunciation: "FAHL-drick"
 affiliations:
   - {org: Bronzehammers, type: primary}
 whereabouts:
@@ -25,6 +26,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Faldrak Bronzehammer
+*(FAHL-drick)*
 > [!taelgar-header]
 > (dwarf, he/him, b. 1516)
 
@@ -44,7 +46,7 @@ Despite his aging exterior and graying, rune-braided beard, Faldrak's eyes spark
 %%SECRET[v2:1da9cd38631c8b787cdfe27567301be9]%%
 
 %%^Metadata:names:v1%%
-- {name: Faldrak Bronzehammer, language: Dwarvish, pronunciation: "FAHL-drahk", status: proposed, notes: "Faldrak follows the Dwarvish cultural context and the analogue in [[Languages]]: distinct consonants, both a vowels as ah, and provisional initial stress. Bronzehammer is read as the transparent English compound. The full name's source language and exact pronunciation are not established."}
+- {name: Faldrak Bronzehammer, language: Dwarvish, pronunciation: "FAHL-drick", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -72,7 +74,6 @@ Temporal coverage: a late-1740s portrait of an aged runecrafter, with earlier Fe
 ### Open findings
 
 - [ ] **Warning — relationship.unresolved:** `affiliations: {org: Bronzehammers, type: primary}` does not resolve to a vault note or established identity, and the header repeats that clan label. The name/alias and filename checks found no clan page. Confirm whether Bronzehammers is the intended clan identity and authorize a minimal clan note, or supply the correct existing affiliation target. Preserve the current value until that identity decision is made.
-- [ ] **Warning — metadata.names_unresolved_status:** The new primary entry proposes `FAHL-drahk`. The Dwarvish analogue in [[Languages]] is the strongest available cultural guidance: the proposal keeps the written consonants distinct, reads both a vowels as ah, and provisionally stresses the first syllable; the transparent English surname is read BRONZ-ham-er. This is an analogue-informed proposal, not documented in-world phonology, and the full name’s language remains unknown. Accept or correct the pronunciation, then copy the accepted value to frontmatter and mark the entry documented.
 - [ ] **Warning — coverage.later_material_change:** The visible account records only the DR 1748 introduction. [[Session 84 (DuFr)]] records his recruitment bargain, [[Session 87 (DuFr)]] and [[Elemental Forge Hoard]] establish his completed craft with Seeker, [[Faldrak's Journal Notes]] identifies the successful flight of Pebblepeep, and [[Session 94 (DuFr)]] explicitly leaves him in command on DR 1749-04-11. [[Dunmar Fellowship Associates]] accordingly identifies him as a skyship captain. The finalized Session 139 beat facts (`_sessions/dunmar-frontier/dunmari-frontier-139/cleaned/dunmar-frontier-139-beat-facts.json`, beats 004 and 009) establish completed communication rings and a still-planned planar refit. Choose whether to update the article and its temporal interpretation, defer with a human-selected game-update status, or deliberately retain the earlier portrait. Copy-ready bounded update: “In DR 1749, Faldrak joined the crew of [[Vindristjarna]] and took command while the [[Dunmar Fellowship]] traveled ashore. At the [[Elemental Forge]], he and [[Seeker]] constructed the ship’s planar prism and icicle turret, and Faldrak made his stone bird Pebblepeep fly. By November, they had made four rings from the rainbow prism that allowed the fellowship to exchange messages and return to Vindristjarna; further work to prepare the ship for planar travel remained a plan.” If date-filtered visibility is wanted, retain the current portrait and add only the new material in dated layers for the completed January craft, command attested on April 11, and November plans; do not silently apply those visibility changes or present the refit as completed.
 - [ ] **Suggestion — editorial.reference_voice:** In `Overview`, “has become a subject of both admiration and curiosity” and “has left many in awe” repeat generalized praise without identifying an observer, an achievement, or a setting-specific consequence. Rewrite or remove those clauses during human review while preserving his Fahnukan origin, accidental Feywild sojourn, and the stated mixture of dwarven craftsmanship and fey enchantment. The concrete physical description need not be rewritten.
 

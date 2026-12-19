@@ -5,12 +5,14 @@ tags: [place, status/check/lint]
 typeOf: settlement
 typeOfAlias: city
 name: Uzgukhar
+pronunciation: "ooz-goo-KHAR"
 whereabouts: Xurkhaz
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Uzgukhar
+*(ooz-goo-KHAR)*
 > [!taelgar-header]
 > (city, in Xurkhaz)
 
@@ -45,7 +47,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Uzgukhar", language: "Free Orcish", pronunciation: "ooz-goo-KHAR", status: "proposed", notes: "A cultural-pattern proposal informed by the Orcish Turkic analogue inherited by Free Orcish in [[Languages]]: u as oo, hard g, kh as a rough back-of-mouth fricative, open ah, and tentative final stress. The People of the Rainbow context supports consulting that naming pattern, but it does not prove the name language or exact in-world phonology; no accepted pronunciation was found in the city, realm, or relevant session records."}
+- {name: "Uzgukhar", language: "Free Orcish", pronunciation: "ooz-goo-KHAR", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -71,7 +73,6 @@ Temporal coverage: broadly modern description of the city and its durable landma
 ### Open findings
 
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `ooz-goo-KHAR` in the persistent name entry. A cultural-pattern proposal informed by the Orcish Turkic analogue inherited by Free Orcish in [[Languages]]: u as oo, hard g, kh as a rough back-of-mouth fricative, open ah, and tentative final stress. The People of the Rainbow context supports consulting that naming pattern, but it does not prove the name language or exact in-world phonology; no accepted pronunciation was found in the city, realm, or relevant session records. If accepted, copy it into frontmatter and mark the existing entry `documented`.
 
 - [ ] **Warning — coverage.established_fact_missing:** The city guide omits the siege threatening its survival and the resulting commemorative landmark. [[War of the Cloak]], [[Session 88 (DuFr)]] and [[Session 89 (DuFr)]] establish that central history. Copy-ready history: “During the [[War of the Cloak]], [[Grash]]’s undead armies besieged Uzgukhar, but [[Riswynn]]’s magic prevented them from entering the city. The [[Siege of Uzgukhar|siege]] ended in the [[Battle for Uzgukhar]], when the [[Dunmar Fellowship]] defeated Grash and destroyed the [[Ring of Undying]], unmaking the undead sustained by it.” Copy-ready landmark addition: “A statue of [[Riswynn]] stands in the Plaza of Freedom, commemorating the city’s rescue in the [[War of the Cloak]].” Keep the paragraph date-free pending reconciliation of Session 88’s narrative year 1748 with its frontmatter/timeline year 1749; this proposal does not select between them or add information supported only by local DM notes.
 

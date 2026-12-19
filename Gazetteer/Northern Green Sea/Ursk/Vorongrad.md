@@ -43,6 +43,5 @@ Temporal coverage: broadly modern fortified naval-port description; no narrower 
 ### Open findings
 
 - [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` single-location entry has an empty locator. Supply the settlement's verified world-map position as `- {map: world, locator: "<verified coordinate>"}`; the available prose does not establish a hex, so no coordinate was guessed.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `vah-ruhn-GRAHT` in the persistent name entry. The Urskan context supplies the Russian analogue in [[Languages]]: reduce the unstressed o vowels, retain hard gr, use ah in the stressed final syllable, and devoice final d to t. Final-syllable stress and the exact name language are unconfirmed. If accepted, set `pronunciation: vah-ruhn-GRAHT` and mark the entry `documented`.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The existing `important` attestation may refer to remembered or off-vault information. Confirm whether it remains accurate; do not remove or change it solely because the local search found no match.
 %%^End%%

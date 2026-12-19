@@ -7,6 +7,7 @@ gender: female
 campaignInfo:
   - {campaign: grli, type: met, date: 1747-12-05}
 name: Diesa Shockstone
+pronunciation: "DEE-sah"
 affiliations:
   - {org: Shockstones, type: primary}
 whereabouts:
@@ -17,13 +18,14 @@ dm_notes: none
 POV: 1740s
 ---
 # Diesa Shockstone
+*(DEE-sah)*
 > [!taelgar-header]
 > (dwarf, she/her, lives in Zarkandur)
 
 Diesa is a prominent and wealthy dwarf, one of the elite of [[Zarkandur]]. She is also [[Brelith]]'s mother and [[Osrik]]'s wife. 
 
 %%^Metadata:names:v1%%
-- {name: Diesa Shockstone, language: Dwarvish, pronunciation: DEE-eh-sah, notes: "Analogue-informed proposal using the Tolkien Dwarvish guidance in [[Languages]]: distinct i/e/a vowels, plain d and s consonants, and tentative first-syllable stress; the family-name reading follows [[Brelith]]. The source language and vowel grouping are not established.", status: proposed}
+- {name: Diesa Shockstone, language: Dwarvish, pronunciation: DEE-sah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -43,6 +45,5 @@ Temporal coverage: a late-1740s portrait of her wealth, family relationships, an
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The persistent name entry proposes `DEE-eh-sah`. This uses the Tolkien Dwarvish analogue in [[Languages]] as guidance: separate i/e/a vowel sounds, plain d and s consonants, and tentative first-syllable stress; `SHOK-stohn` follows the family name in [[Brelith]]. The analogue does not establish this name’s source language or vowel grouping. Confirm or replace the proposal, then set `status: documented` and copy the accepted pronunciation to frontmatter.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing generated encounter line uses `%%^Campaign:grli%%`; its canonical registry code is `grli`. Regenerate the line from campaignInfo or replace only the opening marker with `%%^Campaign:grli%%`, preserving the line and its boundaries. The generated header and visibility marker were retained for human review.
 %%^End%%

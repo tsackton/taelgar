@@ -9,12 +9,14 @@ ancestry: orc
 campaignInfo: []
 destroyed: 1748-12-11
 name: Khumarz
+pronunciation: "khoo-MARZ"
 whereabouts: Xurkhaz
 dm_owner: tim
 dm_notes: color
 POV: 1748
 ---
 # Khumarz
+*(khoo-MARZ)*
 > [!taelgar-header]
 > (town, in Xurkhaz)
 
@@ -23,7 +25,7 @@ Khumarz is a fortified border town that serves as a vital outpost for the kingdo
 - (DR:: 1748-12-11): Khumarz is destroyed by [[Grash's Horde|Grash's army of undead]] in  [[Battle of the Kulthul]] during the [[War of the Cloak]]
 
 %%^Metadata:names:v1%%
-- {name: "Khumarz", language: "Free Orcish", pronunciation: "khoo-MARZ", notes: "Proposed from the Orcish cultural context and Turkic analogue in [[Languages]]: kh is approximated as a back-of-throat fricative, u as oo, a as open ah, r and voiced z are retained, and stress is final. Turkic does not define one exact spelling system, and the name-specific source language is not established.", status: "proposed"}
+- {name: "Khumarz", language: "Free Orcish", pronunciation: "khoo-MARZ", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -49,7 +51,6 @@ Temporal coverage: the visible description portrays the fortified town before it
 
 - [ ] **Warning — metadata.map_location_missing:** The required settlement map block now has its typed skeleton, but `locations[0].locator` is blank. Supply a verified world-map locator in `{map: world, locator: <verified locator>}`; no coordinate is established by the consulted text sources.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `khoo-MARZ`, stored as proposed. The Orcish cultural setting and Turkic analogue in [[Languages]] motivate a back-of-throat fricative for kh (reader-facing kh), oo for u, open ah for a, retained r and voiced z, and final stress. Turkic supplies no single exact spelling system; the name-specific source language and phonology remain unknown. Accept or revise, mark an accepted entry documented, and copy the primary pronunciation to frontmatter.
 
 - [ ] **Warning — temporal.mixed_viewpoints:** The description still says Khumarz “is a fortified border town” and that its gates “are guarded,” while frontmatter and History record its destruction on DR 1748-12-11. Choose a coherent historical account or a dated pre-destruction layer. For a historical account, a copy-ready paragraph is: “Before its destruction in DR 1748, Khumarz was a fortified border town that served as a vital outpost for the kingdom of [[Xurkhaz]]. Situated on the banks of the [[Kulthul]] River, it guarded the western border of the kingdom against the dangers of the [[Nashtkar]]. The town was enclosed by high walls made of thick stone, with watchtowers strategically placed along the ramparts to provide a clear view of the surrounding wilderness. The gates of Khumarz were guarded by heavily armed [[Orcs]], ever-vigilant against any threat that might arise from the cursed land beyond. The town's buildings were simple and functional, designed for defense and survival rather than aesthetic appeal.” Alternatively, preserve the existing descriptive paragraph verbatim inside a `Date:1748-12-11b` block and the existing destruction item inside a `Date:1748-12-11` block, using the adopted opening and End markers. These are human proposals because either choice changes temporal framing or filtered visibility; the staged POV records the supported DR 1748 snapshot without claiming a surviving garrison.
 

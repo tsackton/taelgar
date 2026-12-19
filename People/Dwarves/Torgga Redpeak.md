@@ -7,6 +7,7 @@ campaignInfo:
   - {campaign: dufr, date: 1748-08-06, type: met}
 gender: female
 name: Torgga Redpeak
+pronunciation: "TOR-gah"
 affiliations:
   - {org: Redpeaks, type: primary}
 whereabouts: Darba
@@ -16,13 +17,14 @@ dm_notes: color
 POV: 1748
 ---
 # Torgga Redpeak
+*(TOR-gah)*
 > [!taelgar-header]
 > (dwarf, she/her, lives in Darba)
 
 The matriarch of the Redpeak dwarves of [[Darba]].
 
 %%^Metadata:names:v1%%
-- {name: "Torgga Redpeak", language: "Dwarvish", pronunciation: "TOR-gah", status: "proposed", notes: "Analogue-informed adaptation of the Dwarvish guidance in Languages; exact name language and pronunciation are not established."}
+- {name: "Torgga Redpeak", language: "Dwarvish", pronunciation: "TOR-gah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -41,7 +43,6 @@ Temporal coverage: Torgga’s matriarchal role and home in Darba as encountered 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `TOR-gah` in `Metadata:names:v1`. The [[Languages]] Dwarvish analogue is Tolkien Dwarvish; the proposal retains audible t/r and a hard, slightly held double g, with a distinct final a and initial stress. The transparent surname uses “red-peak.” Exact vowel quality and stress are not supplied by the analogue, so this is a proposed adaptation, not established in-world phonology. On acceptance, mark the entry `documented` and copy the accepted primary pronunciation to frontmatter.
 - [ ] **Warning — correctness.cross_note_conflict:** `campaignInfo` and the generated meeting line say August 6th, 1748, while [[Session 46 (DuFr)]] places the arrival in Darba and meeting with Torgga on August 8th. Confirm the chronology; the source-supported candidate is `date: 1748-08-08`, with the generated meeting line refreshed to “August 8th, 1748.” No date has been changed.
 
 ### DM evidence

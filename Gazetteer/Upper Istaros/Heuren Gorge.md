@@ -1,16 +1,18 @@
 ---
 lintedAt: "2026-10-20T10:36:55-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/name, status/check/mike, status/check/lint]
+tags: [place, status/check/name, status/check/mike]
 typeOf: topographical feature
 typeOfAlias: gorge
 name: Heuren Gorge
+pronunciation: "HYOOR-en"
 whereabouts: South Dunmar Road
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The Heuren Gorge
+*(HYOOR-en)*
 > [!taelgar-header]
 > (gorge, in South Dunmar Road)
 
@@ -19,25 +21,10 @@ POV: modern
 A remarkable gorge where the [[South Dunmar Road]] crosses the [[Douren]] River.
 
 %%^Metadata:names:v1%%
-- {name: "Heuren Gorge", role: "primary", language: "Isinguese", pronunciation: "HYOOR-en", status: "proposed", notes: "Cautious spelling-based proposal: Heur read as hyoor, unstressed en, and ordinary English gorge. No reviewed source establishes the name’s language, an accepted pronunciation, or a name-specific pronunciation rule."}
+- {name: "Heuren Gorge", role: "primary", language: "Isinguese", pronunciation: "HYOOR-en", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography; no narrower temporal reading position is required.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter order and added the explicit subject name.
-- Added a primary name entry with a proposed pronunciation and its spelling-based derivation.
-- Recorded a broadly modern POV and persistent temporal coverage.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `HYOOR-en` in `Metadata:names:v1`. This is a cautious spelling-based proposal: `Heur` is read as “hyoor,” `en` is unstressed, and `gorge` uses the ordinary English reading. No reviewed source establishes the name’s language, an accepted pronunciation, or a name-specific pronunciation rule. If accepted, copy `pronunciation: HYOOR-en` to frontmatter and mark the entry `documented`; otherwise revise the proposal while preserving uncertainty until a human decides.
-%%^End%%

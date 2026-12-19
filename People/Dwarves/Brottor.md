@@ -6,6 +6,7 @@ species: dwarf
 gender: male
 died: 1748-03-14
 name: Brottor
+pronunciation: "BROT-tor"
 whereabouts:
   - {type: home, location: Chardon}
   - {type: away, end: 1748-03-14, location: Goldpeak Mines}
@@ -15,6 +16,7 @@ dm_notes: none
 POV: modern
 ---
 # Brottor
+*(BROT-tor)*
 > [!taelgar-header]
 > (dwarf, he/him, d. 1748, lives in Chardon)
 
@@ -26,7 +28,7 @@ He was the dwarf-looking creature at the abandoned camp that dissolved into gibb
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Brottor", language: "Dwarvish", pronunciation: "BROT-tor", notes: "Proposed from the dwarven name list in [[Playing a Dwarf]] and the Tolkien Dwarvish analogue in [[Languages]]: rounded o vowels, an audible doubled t, and tapped r; first-syllable stress is a practical proposal, not established in-world phonology.", status: "proposed"}
+- {name: "Brottor", language: "Dwarvish", pronunciation: "BROT-tor", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -47,5 +49,4 @@ Temporal coverage: a retrospective account of Brottor’s adventuring companions
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The shared `Game Update` comment preserves a developed expedition association and transformation account beyond the visible summary of Brottor’s death. Consider adding: “Brottor’s expedition sought treasure for the [[Great Library]]. After his corruption, a dwarf-shaped creature identified as Brottor dissolved into a pair of gibbering mouthers at the abandoned camp outside the [[Goldpeak Mines]].” The transformation is established by [[Great Library Session Notes - Arc 4#Session 58]]; the Great Library association remains a human adoption decision from the comment. The addition would clarify his expedition’s purpose and the form his corruption took. If adopted, retire only the corresponding duplicated comment text.
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed pronunciation `BROT-tor` in `Metadata:names:v1`. Proposed from the dwarven name list in [[Playing a Dwarf]] and the Tolkien Dwarvish analogue in [[Languages]]: rounded o vowels, an audible doubled t, and tapped r; first-syllable stress is a practical proposal, not established in-world phonology. If accepted, copy it to frontmatter `pronunciation` and mark the entry `documented`; otherwise revise the proposal. The name’s source language remains `unknown`.
 %%^End%%

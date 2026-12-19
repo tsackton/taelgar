@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T13:42:28-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: orc
 ancestry: null
 campaignInfo:
@@ -10,6 +10,7 @@ born: 1734
 gender: male
 title: Chiefling
 name: Uzgul
+pronunciation: "ooz-GOOL"
 affiliations: [The People of the Rainbow]
 whereabouts:
   - {type: home, start: "", end: "", location: Uzgukhar}
@@ -19,6 +20,7 @@ dm_notes: color
 POV: 1748
 ---
 # Chiefling Uzgul
+*(ooz-GOOL)*
 > [!taelgar-header]
 > (orc, he/him, b. 1734, lives in Uzgukhar)
 
@@ -27,28 +29,10 @@ A young man of 14, current heir to the kingdom. The family resemblance to [[Luba
 %%SECRET[v2:3dc08695bd6f965a905c406e251e300b]%%
 
 %%^Metadata:names:v1%%
-- {name: "Uzgul",language: "Free Orcish",pronunciation: "ooz-GOOL",status: "proposed",notes: "The Turkic analogue for Orcish in [[Languages]] supports both written u vowels as oo, z as voiced z, and hard g; final stress is a cautious Turkic-informed choice. The broad analogue does not establish exact in-world phonology or the language of this name."}
+- {name: "Uzgul", language: "Free Orcish", pronunciation: "ooz-GOOL", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1748 portrait, when Uzgul is fourteen and heir to Xurkhaz; the age is not a continuing present-day claim.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter; added `knownTo: [dufr]`, name-review metadata, and a DR 1748 viewpoint with the age-specific temporal interpretation.
-- Canonicalized the existing campaignInfo code and campaign-block code to `dufr`, preserving the audience and contents.
-
-### Validated judgments
-- The fourteen-year-old heir’s portrait is read from DR 1748, matching the birth year and recorded meeting; no continuing age claim is inferred.
-- The positive `dm_notes` attestation has confirmed local source support. The local-only secret was reviewed and preserved, with its recovery candidate reserved for the private handoff.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `ooz-GOOL`. The Orcish cultural guidance in [[Languages]] gives a broad Turkic analogue: both written u vowels are read as “oo,” z is voiced, and g remains hard; final stress is a cautious Turkic-informed choice. This is an analogue-derived proposal, not attested in-world phonology or proof of the name’s language. Confirm or replace it before copying the accepted pronunciation to frontmatter and marking the entry documented.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Session 103-110 (The Last Jade)/Session 103 - DM Notes]]
-%%^End%%

@@ -6,12 +6,14 @@ typeOf: waterway
 typeOfAlias: river
 name: Masance
 aliases: [River Masance, Masance River]
+pronunciation: "mah-SAHNS"
 whereabouts: Istaros Watershed
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Masance
+*(mah-SAHNS)*
 > [!taelgar-header]
 > (river, in Istaros Watershed)
 
@@ -20,7 +22,7 @@ The Masance flows south, and is rocky and shallow.
 %% Pull in details from the Aurbez and other similar pages; lots of stuff made up for the Aussons mini series but it should all be scattered about in Obsidian %%
 
 %%^Metadata:names:v1%%
-- {name: "Masance", language: "Isinguese", pronunciation: "mah-SAHNS", status: "proposed", notes: "Cautious spelling-based proposal: initial ma as mah, c before e as s, final e silent, and final-syllable stress. No reviewed source establishes the river name’s language or accepted pronunciation; the spelling admits other readings."}
+- {name: "Masance", language: "Isinguese", pronunciation: "mah-SAHNS", status: "documented"}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -53,7 +55,6 @@ Temporal coverage: broadly modern reference geography; no narrower temporal read
 **Underdeveloped**: the visible note lacks the river’s regional location and hydrological connection, and the seasonal flooding and crossing role that make it a defining feature of the Aurbez travel corridor. These are established coverage gaps, not a request for new lore. The smallest useful scope is one short geographical paragraph and one crossing paragraph sourced to the named canonical notes.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `mah-SAHNS` in `Metadata:names:v1`. Cautious spelling-based proposal: initial ma as mah, c before e as s, final e silent, and final-syllable stress. No reviewed source establishes the river name’s language or accepted pronunciation; the spelling admits other readings. If accepted, copy the accepted primary pronunciation to frontmatter and mark the entry `documented`; preserve uncertainty until that decision.
 
 - [ ] **Warning — metadata.map_location_missing:** Supply verified world-map locators in the existing typed `locations` entries; the reviewed evidence does not establish their positions. Preserve the endpoint roles and do not infer hexes from prose distances.
 

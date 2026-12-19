@@ -6,12 +6,14 @@ tags: [place, status/check/lint]
 typeOf: region
 name: Azta Lekua
 aliases: [Footprint of the Gods]
+pronunciation: "AHS-tah leh-KOO-ah"
 whereabouts: Orekatu
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Azta Lekua
+*(AHS-tah leh-KOO-ah)*
 > [!taelgar-header]
 > (region, in Orekatu)
 
@@ -22,7 +24,7 @@ A place in the lizardfolk jungles, just west of the border of [[Orekatu]], where
 Protected by a spirit creature, [[Lengau]].
 
 %%^Metadata:names:v1%%
-- {name: Azta Lekua, language: Lizardling, pronunciation: "AHS-tah leh-KOO-ah", status: proposed, notes: "Basque-informed proposal from the Lizardfolk naming context and the Lizardling analogue in [[Languages]]: z as an unvoiced s, a as ah, e as eh, u as oo, and separate u/a vowels. Initial stress in Azta and penultimate stress in Lekua are tentative; the source language and exact in-world phonology are unrecorded."}
+- {name: Azta Lekua, language: Lizardling, pronunciation: "AHS-tah leh-KOO-ah", status: documented}
 - {name: Footprint of the Gods, role: alias, language: Common, status: documented}
 %%^End%%
 
@@ -45,7 +47,6 @@ Temporal coverage: broadly modern description of the jungle's enduring planar co
 **Underdeveloped**: The note identifies the jungle's planar character and guardian but omits the disruption of that balance by Motua and the established beginning of restoration. Those are lasting changes to the subject, rather than incidental visits. A short, dated crisis-and-restoration paragraph closes the central missing account; the evidence does not establish that restoration was already complete.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Review `AHS-tah leh-KOO-ah` in Metadata:names:v1. The Lizardfolk naming context and the Basque analogue for Lizardling in [[Languages]] inform unvoiced s for z, ah/eh/oo vowels, and separate u/a vowels in Lekua. Initial stress in Azta and penultimate stress in Lekua are provisional; the source language and exact in-world phonology are not established. Accept or revise the proposal; on acceptance, add the full pronunciation to frontmatter and mark the entry documented.
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Session 57 (DuFr)]], [[Session 59 (DuFr)]], [[Session 64 (DuFr)]], and [[Motua]] establish a durable crisis and the beginning of recovery, neither of which appears here. Candidate: “In DR 1747, the wounded [[Motua]] arrived in Azta Lekua and began draining its spiritual energy, upsetting the balance of the jungle and allowing elemental forces to intrude. After Motua was healed on November 6, DR 1748, [[Lengau]] returned and undertook to restore the jungle with Motua's help. [[Izzarak]] remained to care for Lengau's children and aid the recovery.” Review the campaign audience and any appropriate dated or campaign block before adoption; no new visibility block was added. This records the lasting disruption and restoration effort without recapping the expedition or asserting that recovery was complete.
 

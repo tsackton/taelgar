@@ -7,6 +7,7 @@ ancestry: null
 born: 1589
 gender: female
 name: Vistra Fireforge
+pronunciation: "VIHS-trah"
 affiliations:
   - {org: The Iron Swan, title: Proprietor, type: leader, start: 1700}
 whereabouts:
@@ -19,6 +20,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Vistra Fireforge
+*(VIHS-trah)*
 > [!taelgar-header]
 > (dwarf, she/her, b. 1589)
 
@@ -51,7 +53,7 @@ Fairly old, late middle aged, maybe around 200. Born in the unsettled time after
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Vistra Fireforge", language: "Dwarvish", pronunciation: "VIHS-trah", notes: "Proposed using the Dwarvish analogue in Languages and the attested Vistra naming form in Dwarves; short i, sounded v and str, full final a, and tentative initial stress, with an ordinary English reading of Fireforge. The complete name language is not expressly attested.", status: "proposed"}
+- {name: "Vistra Fireforge", language: "Dwarvish", pronunciation: "VIHS-trah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -74,7 +76,6 @@ Temporal coverage: a 1740s portrait of Vistra as the settled innkeeper in Tokra,
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed `VIHS-trah` in `Metadata:names:v1`. Vistra appears in the [[Dwarves]] female-name list; the [[Languages]] analogue is Tolkien Dwarvish. The proposal uses short i, pronounced v and str, a full final a, and tentative first-syllable stress; the transparent surname uses its ordinary English reading. The analogue guides the proposal without establishing exact in-world phonology. Accept it by changing the entry to `status: documented` and copying the pronunciation to frontmatter, or revise it.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The final shared `One Note` comment repeats the visible account of owning the Iron Swan, origin in Nardith/Yuvanti, earlier adventuring, and birth after the Great War. Remove the repeated statements while retaining the distinct tentative age and early-generation guidance: `Old notes describe Vistra as late middle-aged, perhaps around 200, and among the early generations born in Nardith after the Great War. Reconcile the rough age estimate with born: 1589, which implies about 159 in DR 1748, before adopting it.` Keep this as editorial guidance until resolved; do not silently adopt the rough age estimate.
 
 ### DM evidence

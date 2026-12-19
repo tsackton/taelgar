@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: elf
 ka: 37
 gender: male
@@ -39,19 +39,3 @@ After escaping the manor, Gadin left with old pirate maps and an eye toward the 
 Temporal coverage: a DR 1748 portrait immediately after the escape from Perdoli Manor, with selected earlier backstory; his subsequent smuggling ventures are not described.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter ordering and collection formatting; preserved existing non-lint status tags and human DM attestations.
-- Added `knownTo: [lablost]` from the played session records and recorded the post-escape DR 1748 viewpoint.
-- Added name entries for the current display name Gadin and the preserved alternate spelling Gaudin, with pronunciation proposals.
-
-### Validated judgments
-- The account already includes the defining origin, fey pact, capture, escape, and intended smuggling direction. [[Labyrinths of the Lost - Session 1]] and [[Labyrinths of the Lost - Session 3]] corroborate the captivity and outcome; incidental combat details do not require expansion.
-- The existing filename, name, and alias are preserved as different recorded forms.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `GAH-deen` for Gadin and `GOW-deen` for Gaudin, or establish that both spellings share one spoken form. [[Languages]] supplies Tolkien Elvish as the cultural naming analogue: these proposals keep g hard, i as a clear ee vowel, initial stress, and au as the ow in cow. They are tentative adaptations; the sources record the spellings but no accepted pronunciation or explicit name language. Preserve both forms pending that choice, and copy only the accepted primary pronunciation to frontmatter.
-%%^End%%

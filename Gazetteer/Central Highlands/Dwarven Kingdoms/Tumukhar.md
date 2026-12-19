@@ -8,12 +8,14 @@ ancestry: dwarven
 campaignInfo:
   - {campaign: grli, type: explored, date: 1747-12-13}
 name: Tumukhar
+pronunciation: "TOO-moo-khar"
 whereabouts: "Am'khazar"
 dm_owner: none
 dm_notes: none
 POV: 1748
 ---
 # Tumukhar
+*(TOO-moo-khar)*
 > [!taelgar-header]
 > (city, in Am'khazar)
 
@@ -31,7 +33,7 @@ GL Arc 3 notes (campaign):
 %%
 
 %%^Metadata:names:v1%%
-- {name: Tumukhar, language: Dwarvish, pronunciation: TOO-moo-khar, status: proposed, notes: "Following the Tolkien Dwarvish model in Languages, both u vowels sound like oo, kh like the ch in loch, and ar like the ar in far."}
+- {name: Tumukhar, language: Dwarvish, pronunciation: TOO-moo-khar, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -57,7 +59,6 @@ Temporal coverage: a DR 1748 snapshot after the cursed cold, when the article de
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `TOO-moo-khar` in the persistent name entry. The dwarf context and [[Languages]]’ Tolkien Dwarvish analogue inform full oo vowels and kh as the throaty ch in loch, with final ar as in far. Initial stress is a tentative practical choice, and the exact name language remains unknown. Accept or correct the proposal; if accepted, copy the accepted form to frontmatter and mark the entry `documented`.
 
 - [ ] **Warning — metadata.map_location_missing:** The new settlement map entry has a blank `locator`. Supply Tumukhar’s verified world-map position in `Metadata:map:v1`; no coordinate was established by the reviewed evidence.
 

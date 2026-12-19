@@ -34,7 +34,7 @@ Meta/DM notes and campaign interactions:
 
 %%^Metadata:names:v1%%
 - {name: Svinjo Mountains, language: Vosic, pronunciation: SHEEF-nyo, status: documented}
-- {name: "Hrimthur",role: "frost giant name",language: "Giant",pronunciation: "HREEM-thoor",status: "proposed",notes: "The visible article establishes the frost giant exonym. Proposal uses the Old Norse analogue for Giant in [[Languages]]: retain initial hr, stress the first syllable, read i as ee and th as in thin, and approximate u with oo. Vowel length and the exact source language remain unconfirmed."}
+- {name: "Hrimthur", role: "frost giant name", language: "Giant", pronunciation: "HREEM-thoor", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -54,7 +54,6 @@ Temporal coverage: broadly modern mountain geography with undated historical and
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace proposed **HREEM-thoor** for the frost giant exonym Hrimthur. [[Languages#Giant|Giant]] supplies an Old Norse analogue: retain initial `hr`, stress the first syllable, read `i` as `ee`, `th` as in “thin,” and approximate `u` with `oo`. Vowel length and the exonym’s exact source language remain unconfirmed. Mark its name entry `documented` if accepted, or replace the proposed reading; preserve the accepted primary pronunciation.
 - [ ] **Warning — coverage.established_fact_missing:** The last visible paragraph presents dwarven and stoneborn habitation only as something “said to” exist and leaves Kaldhalla largely historical. The public account in [[Kaldhalla]] establishes present domination of northern Svinjo communities under [[Brimskarda]], with many dwarves and stoneborn exchanging labor for protected residence; [[Session 91 (DuFr)]] corroborates the dwarven arrangement. Add the bounded current account: “In the northern Svinjo, the frost giants of [[Kaldhalla]] dominate many dwarven and stoneborn communities, whose labor supports the giants in exchange for protection.” Revise the rumor-only framing where needed, retaining the distinction between present conditions and historical legend.
 
 ### DM evidence

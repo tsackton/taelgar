@@ -111,12 +111,12 @@ table without id embed(link(image, "240")) as "Image", link(file.name, name) as 
 ```
 
 %%^Metadata:names:v1%%
-- {name: "Viepuck", language: "Sembaran", pronunciation: "vyeh-PÜK", status: "proposed", notes: "Sembaran context supports a French-informed proposal using the southern analogue in [[Languages]]: ie as a glide plus eh, u as rounded ee, final ck as k, and final-syllable stress. An English-influenced VEE-puck is also possible; language and pronunciation are unconfirmed."}
-- {name: "Najeer Garay", role: "alias", language: "Sembaran", pronunciation: "nah-JEER gah-REH", status: "proposed", notes: "A merchant disguise used by Viepuck, not a separate son of Susanne Garay. Viepuck poses as a son of the Embry merchant [[Susanne Garay]]. Read jeer as in English. The surname follows the proposal in [[Garay Family]]."}
-- {name: "Najeer", role: "alias", language: "Sembaran", pronunciation: "nah-JEER", status: "proposed", notes: "Short form of Najeer Garay, with the same stress on jeer."}
-- {name: "Vala Xendra", role: "alias", language: "Sembaran", pronunciation: "VAH-lah ZEN-drah", status: "proposed", notes: "A servant-woman disguise used by Viepuck. The servant disguise has no fixed origin. Sembaran is a guess based on Viepuck’s upbringing in Embry. Read initial x as z and stress the first syllable of each name."}
-- {name: "Treph Hardpick", role: "alias", language: "Dwarvish", pronunciation: "TREF", status: "proposed", notes: "A dwarven laborer disguise used by Viepuck. The dwarven laborer is from Nardith. Read Treph as one syllable with ph as f."}
-- {name: "Sarlana Silversword", role: "alias", language: "Tollish", pronunciation: "sar-LAH-nah", status: "proposed", notes: "A warrior disguise used by Viepuck. The warrior is from Tollen. Read the given name with an open a and stress on the middle syllable."}
+- {name: "Viepuck", language: "Sembaran", pronunciation: "vyeh-PUCK", status: "documented", notes: "Sembaran context supports a French-informed proposal using the southern analogue in [[Languages]]: ie as a glide plus eh, u as rounded ee, final ck as k, and final-syllable stress. An English-influenced VEE-puck is also possible; language and pronunciation are unconfirmed."}
+- {name: "Najeer Garay", role: "alias", language: "Sembaran", pronunciation: "nah-JEER gah-REH", status: "documented", notes: "A merchant disguise used by Viepuck, not a separate son of Susanne Garay. Viepuck poses as a son of the Embry merchant [[Susanne Garay]]. Read jeer as in English. The surname follows the proposal in [[Garay Family]]."}
+- {name: "Najeer", role: "alias", language: "Sembaran", pronunciation: "nah-JEER", status: "documented", notes: "Short form of Najeer Garay, with the same stress on jeer."}
+- {name: "Vala Xendra", role: "alias", language: "Sembaran", pronunciation: "VAH-lah ZEN-drah", status: "documented", notes: "A servant-woman disguise used by Viepuck. The servant disguise has no fixed origin. Sembaran is a guess based on Viepuck’s upbringing in Embry. Read initial x as z and stress the first syllable of each name."}
+- {name: "Treph Hardpick", role: "alias", language: "Dwarvish", pronunciation: "TREF", status: "documented", notes: "A dwarven laborer disguise used by Viepuck. The dwarven laborer is from Nardith. Read Treph as one syllable with ph as f."}
+- {name: "Sarlana Silversword", role: "alias", language: "Tollish", pronunciation: "sar-LAH-nah", status: "documented", notes: "A warrior disguise used by Viepuck. The warrior is from Tollen. Read the given name with an open a and stress on the middle syllable."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -147,5 +147,4 @@ Temporal coverage: an early-campaign DR 1719 portrait and backstory through Octo
 
 - [ ] **Warning — privacy.unprotected_player_notes:** The two callouts titled “Viepuck’s Background (For Chris’ Eyes Only)” and “Viepuck’s Additional Character Info (For Chris’ Eyes Only)” are ordinary visible Markdown. Their titles do not enforce the stated audience. Decide the intended audience; if they should be withheld from public export, enclose the two callouts, from the first title through the final Sarlana image and before `### Items`, in a `Campaign:none` block with its matching `End` marker. This would make them shared DM material rather than enforce a Chris-only audience; use a separately approved private destination if that narrower boundary is required.
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `vyeh-PÜK` from the French side of the Sembaran analogue in [[Languages]]: ie is a glide plus eh, u is rounded ee, ck is k, and stress is final. The northern English side could instead support `VEE-puck`. The name’s actual language and pronunciation are not established. Confirm or replace the proposal, then copy an accepted primary reading to frontmatter and mark the entry documented; documented disguise names are retained without invented etymologies.
 %%^End%%

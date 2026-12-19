@@ -9,6 +9,7 @@ born: null
 gender: female
 player: Kate Sackton
 name: Riswynn
+pronunciation: "RISS-win"
 affiliations:
   - {org: Dunmar Fellowship, type: primary}
   - {org: Brawnanvils, type: primary}
@@ -18,6 +19,7 @@ dm_notes: important
 POV: 1748
 ---
 # Riswynn
+*(RISS-win)*
 > [!taelgar-header]
 > (dwarf, Nardith, she/her)
 
@@ -32,8 +34,8 @@ POV: 1748
 - (DR:: 1748-05-05): Riswynn arrives in Tharn Todor.
 
 %%^Metadata:names:v1%%
-- {name: "Riswynn", language: "Dwarvish", pronunciation: "RISS-win", status: "proposed", notes: "Riswynn appears in the [[Dwarves]] female-name list. The [[Languages]] analogue is Tolkien Dwarvish: the proposal uses an articulated r, voiceless s, and consonantal w. Short i-like vowels for i and y and first-syllable stress are tentative adaptations because no name-specific vowel or stress rule is recorded."}
-- {name: "Riswynn Brawnanvil", role: "alias", language: "Dwarvish", pronunciation: "RISS-win BRAWN-an-vil", status: "proposed", notes: "The full form is recorded in [[Session 6 (DuFr)]]. Riswynn follows the primary proposal; Brawnanvil follows the ordinary trade-tongue clan-name rendering described in [[Dwarves]], with English brawn and anvil. The complete form’s source language and accepted pronunciation are unrecorded."}
+- {name: "Riswynn", language: "Dwarvish", pronunciation: "RISS-win", status: "documented"}
+- {name: "Riswynn Brawnanvil", role: "alias", language: "Dwarvish", pronunciation: "RISS-win BRAWN-an-vil", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -56,7 +58,6 @@ Temporal coverage: a spring DR 1748 itinerary and portrait at the beginning of R
 **Underdeveloped**. The visible article records affiliations and five spring-1748 travel entries, but omits Riswynn’s clerical vocation and purpose, her defining acts of restoration, and her later Crown stewardship and unfinished quest. These are established gaps, not a request to invent a biography; the smallest useful scope is a short identity paragraph and a few dated statements of lasting consequences.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Review `RISS-win` and `RISS-win BRAWN-an-vil` in `Metadata:names:v1`. [[Dwarves]] explicitly includes Riswynn in its female-name list and describes trade-tongue clan surnames; [[Session 6 (DuFr)]] establishes the full form. The [[Languages]] Tolkien Dwarvish analogue informs an articulated r, voiceless s, and consonantal w, while short i-like vowels and initial stress remain tentative because the analogue gives no exact rule for this spelling. The surname uses ordinary English brawn and anvil. Accept or revise the proposals; on acceptance, mark the entries documented and put the accepted primary pronunciation in frontmatter. The complete forms’ source language remains unknown.
 
 - [ ] **Warning — coverage.established_fact_missing:** The article does not identify Riswynn’s clerical vocation or explain what drives her travels. [[Dunmar Fellowship]] identifies her as a dwarven cleric, [[Brawnanvils]] calls her a champion of the Bahrazel, and her own account in [[Visions of the Sentient Ocean]] connects her divine service to mending and restoring her people’s lost connections. A bounded opening is: “Riswynn Brawnanvil is a [[Nardith]] dwarf, a cleric and champion of the [[Bahrazel]], and a companion of the [[Dunmar Fellowship]]. She understands her service as the continuing work of mending: repairing what is broken and reconnecting her people with their past.” Keep this an account of her stated purpose, without inventing childhood, training, or a new explanation of her faith.
 
