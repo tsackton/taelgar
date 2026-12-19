@@ -11,6 +11,7 @@ born: 1665
 gender: male
 activeYear: 1735
 name: Elazar
+pronunciation: "eh-LAH-sahr"
 whereabouts: Bedez
 knownTo: [dufr]
 dm_owner: tim
@@ -18,6 +19,7 @@ dm_notes: important
 POV: 1748
 ---
 # Elazar
+*(eh-LAH-sahr)*
 > [!taelgar-header]
 > (lizardfolk, he/him, b. 1665, lives in Bedez)
 
@@ -62,7 +64,7 @@ Something was wrong with dinosaurs, must tell the elders.
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Elazar", language: "Lizardling", pronunciation: "eh-LAH-sahr", notes: "Proposed from the Lizardling Basque analogue in [[Languages]]: e as eh, both a vowels as ah, z as an unvoiced s, and a tapped final r; middle stress is a tentative practical choice, not an established Lizardling rule.", status: "proposed"}
+- {name: "Elazar", language: "Lizardling", pronunciation: "eh-LAH-sahr", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -82,7 +84,6 @@ Temporal coverage: a DR 1748 portrait of Elazar in the prime of his life; the da
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `eh-LAH-sahr` in `Metadata:names:v1`. The Lizardling Basque analogue in [[Languages]] informs eh, open ah vowels, unvoiced s for z, and a tapped r. Middle stress is provisional because no exact Lizardling stress rule is adopted. Accept it into frontmatter and mark the entry documented, or supply the intended form.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The “One Note” comment's opening two paragraphs (“About 80, in the prime of his life…” and “However, he is also something of an outcast…”) substantially repeat the visible description of his life stage, spiritual gifts, and outcast reputation. Remove those two duplicate paragraphs while retaining the distinct guidance beginning “Not that he is not believed…” and the subsequent “Notes / Info” material in the comment. This leaves one account of the public identity and preserves the private portrayal guidance; do not publish the remainder automatically.
 
 ### DM evidence

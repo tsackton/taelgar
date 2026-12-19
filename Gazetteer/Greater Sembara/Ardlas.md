@@ -4,14 +4,18 @@ lintVersion: "3.5"
 tags: [place, status/review, status/check/mike, status/check/lint]
 typeOf: realm
 name: Ardlas
+pronunciation: "ARD-lahs"
 whereabouts: Greater Sembara
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Ardlas
+*(ARD-lahs)*
 > [!taelgar-header]
 > (realm, in Greater Sembara)
+
+%% @Mike: check pronunciation %%
 
 %% @Mike: minor fixing of typos but otherwise think the geography/climate is fine.%%
 
@@ -50,7 +54,7 @@ A few probable but not certain facts:
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Ardlas", language: "Zimkovan", pronunciation: "ARD-lahs", status: "proposed", notes: "The Zimka settlement context here and the Zimkovan-speaking context in [[Zimka]] favor a Baltic-informed proposal using the Latvian option in [[Languages]]: initial stress, hard d and l, ah vowels, and a sounded final s. Lithuanian stress and a Sembaran French ard-LAH could differ; the source language and exact in-world pronunciation remain unknown."}
+- {name: "Ardlas", language: "Zimkovan", pronunciation: "ARD-lahs", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -71,7 +75,6 @@ Temporal coverage: broadly modern highland geography, climate, agriculture, and 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `ARD-lahs` in `Metadata:names:v1`. The Zimka settlement context here and the Zimkovan-speaking context in [[Zimka]] favor a Baltic-informed proposal using the Latvian option in [[Languages]]: initial stress, hard d and l, ah vowels, and a sounded final s. Lithuanian stress and a Sembaran French ard-LAH could differ; the source language and exact in-world pronunciation remain unknown. Accept or revise the complete reading; if accepted, copy it to frontmatter and mark the entry `documented`.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** The final ordinary comment beginning “Note: very little has been developed about the political organization of Ardlas” gives three developed claims before a separately labeled probable list. Consider adopting only that public-safe account to explain the region’s political and cultural context. Candidate: “Ardlas has close ties with the dwarven kingdoms, especially [[Khatridun]]. It was ruled by [[Drankorian Empire|Drankor]] during the Drankorian era, and [[Mos Numena]] is practiced here. Sembara ruled Ardlas during periods before and after the [[Great War]], although the dates and form of that rule remain unclear.” This is an adoption proposal from a noncanonical comment, not newly established canon. Retain the following probable migration and cultural-mixing ideas as unresolved notes. [[Sembara]] corroborates the broad dwarven alignment, but is itself under review.
 

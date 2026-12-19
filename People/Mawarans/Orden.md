@@ -1,12 +1,13 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 ancestry: Mawaran
 born: null
 gender: male
 name: Orden
+pronunciation: "OR-den"
 whereabouts: Hamri
 knownTo: [mawar]
 dm_owner: none
@@ -14,6 +15,7 @@ dm_notes: none
 POV: 1740s
 ---
 # Orden
+*(OR-den)*
 > [!taelgar-header]
 > (human, Mawaran, he/him, lives in Hamri)
 
@@ -32,26 +34,10 @@ He was a rebellious youth, shipped out as a teen with some "merchants" who turne
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Orden", language: "Mawaran", pronunciation: "OR-den", notes: "Proposed with the Mawaran Arabic analogue in Languages: both r and d are articulated and the written o and e are retained as an adapted-name reading rather than reduced to an English unstressed vowel; first-syllable stress is tentative because no Arabic spelling or name-specific rule is recorded.", status: "proposed"}
+- {name: "Orden", language: "Mawaran", pronunciation: "OR-den", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: Orden's beach-dwelling life and relationships in the DR 1740s, including Hiyasa's return and rescue in DR 1747; the date of his earlier estrangement is not established.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter and changed the established campaign code to `knownTo: [mawar]`.
-- Added persistent name metadata and a DR 1740s viewpoint.
-- Restored a missing space before the rescue link and corrected “turned out ot” to “turned out to” in the retained comment.
-
-### Validated judgments
-- The backstory comment explicitly preserves noncanonical possibilities; it remains hidden and unadopted.
-- [[Mawar Adventures Episode 03]] and [[Hiyasa]] support the family relationship and rescue account. Reviewed local-only mentions add no useful remainder beyond the shared record.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** The proposed pronunciation is `OR-den`. The Mawaran Arabic analogue in [[Languages]] favors articulated r and d; the written o and e are retained as an adapted-name reading, with tentative first-syllable stress. No Arabic spelling or name-specific rule establishes an exact reading, so the entry remains proposed. Accept it in frontmatter and mark the entry `documented`, or supply a correction.
-%%^End%%

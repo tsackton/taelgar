@@ -7,12 +7,14 @@ subTypeOf: null
 typeOfAlias: port town
 ancestry: kenku
 name: Wahacha
+pronunciation: "wah-HAH-chah"
 whereabouts: Vermillion Isles
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Wahacha
+*(wah-HAH-chah)*
 > [!taelgar-header]
 > (port town, in Vermillion Isles)
 
@@ -52,7 +54,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Wahacha", language: "Kenku", pronunciation: "wah-HAH-chah", status: "proposed", notes: "The islander Kenku context supplies the Sioux analogue in [[Languages]], qualified by [[Kenku]] as islander naming inspiration rather than established general phonology. Proposed open ah vowels, w and h as written, ch as the affricate in church, and tentative middle-syllable stress. No exact dialect, stress rule, or name language is established."}
+- {name: "Wahacha", language: "Kenku", pronunciation: "wah-HAH-chah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -72,6 +74,5 @@ Temporal coverage: broadly modern settlement layout, inhabitants, and chile trad
 ### Open findings
 
 - [ ] **Warning — metadata.map_location_missing:** The required `Metadata:map:v1` single-location entry has an empty locator. Supply the settlement's verified world-map position as `- {map: world, locator: "<verified coordinate>"}`; the available prose does not establish a hex, so no coordinate was guessed.
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise `wah-HAH-chah` in the persistent name entry. [[Languages]] supplies Sioux as the Kenku analogue, qualified in [[Kenku]] as islander naming inspiration rather than general established phonology. The proposal uses open ah vowels, w and h as written, ch as in church, and tentative middle-syllable stress. Neither an exact dialect nor a stress rule or name language is recorded. If accepted, set `pronunciation: wah-HAH-chah` and mark the entry `documented`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The `OneNote` comment's lines “Low town - bottom, docks, port” and “Main town scattered on cliffs and red stone pillars” substantially duplicate the first visible paragraph. Delete only those two source-summary lines, retaining the Kenku-name list, relationship reminder, and unresolved campaign-planning entries for separate DM review. This bounded split removes duplicate geography without promoting the remaining notes.
 %%^End%%

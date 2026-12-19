@@ -7,6 +7,7 @@ gender: female
 campaignInfo:
   - {campaign: grli, type: met, date: 1747-06-22}
 name: Iara
+pronunciation: "ee-AH-rah"
 whereabouts:
   - {type: home, location: Northwest Coast, end: 1747-06-01}
   - {type: away, start: 1747-06-01, end: "1747-10", location: Voltara}
@@ -17,6 +18,7 @@ dm_notes: none
 POV: 1748
 ---
 # Iara
+*(ee-AH-rah)*
 > [!taelgar-header]
 > (lizardfolk, she/her)
 
@@ -41,7 +43,7 @@ Later, she moved to the area around [[Lake Valandros]].
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Iara", language: "Lizardling", pronunciation: "ee-AH-rah", status: "proposed", notes: "The lizardfolk context suggests the Basque analogue for Lizardling in [[Languages]]: i as ee, open a vowels, and a lightly tapped r; the three syllables and middle stress are a tentative adaptation."}
+- {name: "Iara", language: "Lizardling", pronunciation: "ee-AH-rah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -64,7 +66,6 @@ Temporal coverage: Iara’s DR 1747 displacement and her subsequent settlement n
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The new name entry proposes `ee-AH-rah`; no accepted pronunciation is recorded. The lizardfolk context suggests the Basque analogue for Lizardling in [[Languages]], motivating i as ee, open a vowels, and a lightly tapped r; the three-syllable reading and middle stress remain provisional. Accept by setting `pronunciation: ee-AH-rah` in frontmatter and `status: documented` on the entry, or supply the intended pronunciation.
 
 - [ ] **Warning — coverage.later_material_change:** The opening frames the disappearance as mysterious, and the shared chronology ends before its resolution. [[Lizardfolk Village Disappearances]] and [[Great Library Session Notes - Arc 5]] establish that Yeshara’s forces held lizardfolk as dreamers in Cairn Dor; the raids stopped in September 1748, and surviving captives returned in June 1752. This resolves the phenomenon defining Iara’s displacement, but does not identify which people from her particular village survived or establish a reunion with her. Decide whether to update the account and POV, defer with the existing status/gameupdate/gl, or intentionally retain the earlier snapshot and review that tag. A bounded later-facing addition is: “The [[Lizardfolk Village Disappearances|disappearances]] were later traced to [[Yeshara]]’s forces, who held abducted lizardfolk in enchanted sleep in [[Cairn Dor]]. The surviving captives returned to the [[Material Plane]] in DR 1752.” If adopted while retaining the earlier article frame, put the first sentence inside a `Date:1748-10-14` block and the second inside a `Date:1752-06-28` block; these visibility changes require approval.
 %%^End%%

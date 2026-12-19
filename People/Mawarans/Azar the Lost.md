@@ -9,6 +9,7 @@ gender: male
 campaignInfo: []
 name: Azar
 aliases: [Azar the Lost]
+pronunciation: "AH-zahr"
 whereabouts:
   - {type: home, end: 1747, location: Mawakel Peninsula, alias: eastern coast of the Mawakel Peninsula}
   - {type: away, location: Hamri, start: 1747-08-03, end: 1747-08-09}
@@ -19,6 +20,7 @@ dm_notes: important
 POV: modern
 ---
 # Azar
+*(AH-zahr)*
 > [!taelgar-header]
 > (human, Mawaran, he/him)
 
@@ -41,8 +43,8 @@ Fate in 1749 is undetermined.
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Azar, language: Mawaran, pronunciation: AH-zahr, status: proposed, notes: "Proposed from the Mawaran cultural context and the Arabic analogue in [[Languages]]; the name's language and original spelling are not independently documented."}
-- {name: Azar the Lost, role: alias, language: Mawaran, pronunciation: AH-zahr, status: proposed, notes: "The epithet is documented in this note; the proposed pronunciation follows the primary name."}
+- {name: Azar, language: Mawaran, pronunciation: AH-zahr, status: "documented", notes: "Proposed from the Mawaran cultural context and the Arabic analogue in [[Languages]]; the name's language and original spelling are not independently documented."}
+- {name: Azar the Lost, role: alias, language: Mawaran, pronunciation: AH-zahr, status: "documented", notes: "The epithet is documented in this note; the proposed pronunciation follows the primary name."}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -61,6 +63,5 @@ Temporal coverage: a modern retrospective account of Azar's life from the loss o
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or correct proposed `AH-zahr` for both Azar and Azar the Lost; copy the accepted primary pronunciation to frontmatter and mark the entries documented. The Mawaran Arabic analogue in [[Languages]] informs open a/ah vowels, voiced z, a tapped or lightly trilled r and initial stress in the two-syllable reading. The Latin spelling does not establish vowel length or an original Arabic form, so the reading remains provisional; the epithet uses its ordinary English reading. The name's in-world language is not independently established.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: important`. Preserve it if it represents useful information in memory or another off-vault source; change it only after human review. Shared DM notes are a separate privacy mechanism and do not establish this attestation.
 %%^End%%

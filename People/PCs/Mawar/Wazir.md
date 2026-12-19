@@ -8,6 +8,7 @@ born: null
 gender: male
 player: Mike Sackton
 name: Wazir
+pronunciation: "wah-ZEER"
 affiliations:
   - {place: Leviathan Inn, title: Owner}
   - {org: Adventurers of Mawar}
@@ -18,6 +19,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Wazir
+*(wah-ZEER)*
 > [!taelgar-header]
 > (human, Mawaran, he/him, lives in Hamri)
 
@@ -133,7 +135,7 @@ But he does wonder, now and then, what the bones will say, when the time is righ
 %%
 
 %%^Metadata:names:v1%%
-- {name: Wazir, language: Mawaran, pronunciation: wah-ZEER, notes: "Proposed using the Arabic analogue for his Mawaran cultural setting in [[Languages#Mawaran]]: w as in water, short a, z as in zero, long ee for i, and final stress. The name's language and in-world pronunciation are not established.", status: proposed}
+- {name: Wazir, language: Mawaran, pronunciation: wah-ZEER, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -156,6 +158,5 @@ Temporal coverage: a late-1740s portrait of Wazir as the Leviathan Inn's owner a
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry proposes `wah-ZEER`. This uses the Arabic analogue recorded for Wazir's Mawaran cultural setting in [[Languages#Mawaran]]: initial w, short a, z, long ee for i, and final stress. The name's source language and exact in-world pronunciation are not established, so `language: unknown` and `status: proposed` are retained. Accept or revise the proposal; if accepted, add `pronunciation: wah-ZEER` to frontmatter and change this name entry to `status: documented`.
 - [ ] **Suggestion — editorial.prose_clarity:** The visible sentence “Tinkering and student of the arcane, especially his magical armor he crafted himself.” combines an activity and a person, and leaves the relationship between arcane study and the armor unclear. Preserve his tinkering, arcane study, and self-crafted armor, but choose the intended relationship. Candidate: “He is a tinkerer and student of the arcane, with a particular interest in the magical armor he crafted himself.”
 %%^End%%

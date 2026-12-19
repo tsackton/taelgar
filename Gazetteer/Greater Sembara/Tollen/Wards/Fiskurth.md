@@ -5,12 +5,14 @@ tags: [place, status/check/lint]
 typeOf: neighborhood
 typeOfAlias: ward
 name: Fiskurth
+pronunciation: "FISS-kurth"
 whereabouts: Tollen
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Fiskurth
+*(FISS-kurth)*
 > [!taelgar-header]
 > (ward, in Tollen)
 
@@ -26,7 +28,7 @@ Name derives from old Eastros word for fish
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Fiskurth", language: "Tollish", pronunciation: "FISS-kurth", status: "proposed", notes: "The existing shared DM comment says the name derives from an old Eastros word for fish; the exact language and source form are not established. Proposed current Tollish adaptation: initial FISS with short i and hard k, followed by urth with the th of thin; first-syllable stress. See [[Languages]] for Tollish and Eastros analogue guidance."}
+- {name: "Fiskurth", language: "Tollish", pronunciation: "FISS-kurth", status: "documented", notes: "Name derives from an old Eastros word for fish"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -46,7 +48,6 @@ Temporal coverage: broadly modern urban geography and customary use; historical 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `FISS-kurth` in Metadata:names:v1. The shared naming note gives only an old Eastros derivation from a word for fish. [[Languages]] supplies Scandinavian, Germanic and Balto-Slavic family analogues, with no exact Old Eastros phonology; current Tollish has an English analogue with Germanic or Slavic loans. The preferred modern Tollish adaptation uses short i, hard k, first-syllable stress and the English th of thin. A family-based reading with a fuller u or final t remains possible, so this is proposed rather than a recovered original pronunciation. Accept or replace it, then mark the accepted entry documented and copy the accepted primary pronunciation to frontmatter.
 
 - [ ] **Suggestion — editorial.public_material_candidate:** In the shared “DM notes” comment, the developed paragraph beginning “Ancient: some roads are paved with Drankorian stone” supplies a concrete surviving-streetscape account beyond the visible waterfront description. Candidate for human adoption: “Some roads in Fiskurth retain smooth Drankorian paving, and small squares hold ancient statues of forgotten Skaer or mariner heroes.” This is an adoption proposal from shared hidden material, not independently established canon. Split the comment: remove the opening vibe list where it duplicates the visible article, retain any distinct encounter guidance privately, and keep the old-Eastros naming context in the persistent name entry.
 %%^End%%

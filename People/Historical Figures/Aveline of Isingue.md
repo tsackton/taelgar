@@ -6,19 +6,21 @@ species: human
 ancestry: Isinguer
 gender: female
 name: Aveline of Isingue
+pronunciation: "av-uh-LEEN ease-en-GAY"
 knownTo: []
 dm_owner: none
 dm_notes: color
 POV: modern
 ---
 # Aveline of Isingue
+*(av-uh-LEEN ease-en-GAY)*
 > [!taelgar-header]
 > (human, Isinguer, she/her)
 
 Aveline was a painter who lived and worked in [[Isingue]], known for her vibrant and imaginative use of color.
 
 %%^Metadata:names:v1%%
-- {name: "Aveline of Isingue", language: "Isinguese", pronunciation: "av-uh-LEEN ease-en-GAY", notes: "Proposed from the French analogue for Isinguese in [[Languages]]: Aveline has an ah vowel, a light medial schwa, final-syllable prominence, and a silent final e. The full form retains the accepted ease-en-GAY pronunciation from [[Isingue]]. The Spanish analogue could instead favor ah-veh-LEE-neh; neither the name language nor exact in-world pronunciation is established.", status: "proposed"}
+- {name: "Aveline of Isingue", language: "Isinguese", pronunciation: "av-uh-LEEN ease-en-GAY", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -36,6 +38,5 @@ Temporal coverage: broadly modern retrospective reference to a historical painte
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `av-uh-LEEN ease-en-GAY` in `Metadata:names:v1`. Proposed from the French analogue for Isinguese in [[Languages]]: Aveline has an ah vowel, a light medial schwa, final-syllable prominence, and a silent final e. The full form retains the accepted ease-en-GAY pronunciation from [[Isingue]]. The Spanish analogue could instead favor ah-veh-LEE-neh; neither the name language nor exact in-world pronunciation is established. Candidate: accept the intended reading in frontmatter and mark the name entry documented, or supply the intended pronunciation.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. It may correctly refer to remembered or off-vault information. Human choice: retain `color` if useful private color remains, or change it to `none` if it does not.
 %%^End%%

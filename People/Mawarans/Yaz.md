@@ -1,13 +1,14 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 ancestry: Mawaran
 campaignInfo:
   - {campaign: dufr, person: Delwath, date: 1749-02-05, type: scryed}
 gender: male
 name: Yaz
+pronunciation: "YAHZ"
 whereabouts: Hamri
 knownTo: [mawar, dufr]
 dm_owner: none
@@ -15,6 +16,7 @@ dm_notes: none
 POV: 1740s
 ---
 # Yaz
+*(YAHZ)*
 > [!taelgar-header]
 > (human, Mawaran, he/him, lives in Hamri)
 
@@ -35,25 +37,10 @@ In early February DR 1749, [[Delwath]] scried [[Kaeso]] sitting quietly with [[Y
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Yaz, language: Mawaran, pronunciation: YAHZ, notes: "Proposed using the Arabic analogue for the Mawaran cultural context in [[Languages]]: one syllable, consonantal y, an open a vowel, and voiced z. Vowel length and the name language are not established.", status: proposed}
+- {name: Yaz, language: Mawaran, pronunciation: YAHZ, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a late DR 1740s portrait of Yaz as an elderly ocean watcher in Hamri, with campaign encounters in DR 1747 and DR 1749; earlier life and later circumstances are not described.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter and changed the registered `Mawar` alias to `mawar`; added `dufr` from the existing scrying record.
-- Added persistent name metadata with a proposed pronunciation and a DR 1740s temporal viewpoint.
-- Corrected the Mawar campaign opening marker from `MC` to `mawar` with explicit user approval; its prose and closing marker were preserved.
-
-### Validated judgments
-- The reference role and recorded appearances are corroborated by [[Mawar Adventures Episode 02]], [[Mawar Adventures Episode 05]], and [[Scrying Delwath Tollen Downtime]].
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Review `YAHZ` for Yaz. The proposal uses the Arabic analogue for the Mawaran cultural context in [[Languages]]: one syllable, consonantal y, an open a vowel, and voiced z. Vowel length and the name’s language remain unestablished. Accept by adding `pronunciation: YAHZ` to frontmatter and changing the name entry to `status: documented`, or supply the intended pronunciation.
-%%^End%%

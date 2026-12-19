@@ -6,12 +6,14 @@ typeOf: settlement
 typeOfAlias: town
 population: 3500
 name: Hamri
+pronunciation: "HAM-ree"
 whereabouts: Mawar Confederacy
 dm_owner: tim
 dm_notes: important
 POV: 1747
 ---
 # Hamri
+*(HAM-ree)*
 > [!taelgar-header]
 > (town, in Mawar Confederacy)
 
@@ -101,7 +103,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Hamri, language: Mawaran, pronunciation: HAM-ree, notes: cautious spelling-based reading; no language or name-specific pronunciation source was found, status: proposed}
+- {name: Hamri, language: Mawaran, pronunciation: HAM-ree, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -122,7 +124,6 @@ Temporal coverage: a DR 1747 town portrait; later developments through DR 1749 a
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The primary name entry retains the proposed pronunciation `HAM-ree` because no name-specific pronunciation or evidence establishing the name's language was found. It is only a cautious spelling-based reading. Accept it by copying `pronunciation: HAM-ree` to frontmatter and changing the entry to `status: documented`, or replace it with a sourced pronunciation.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The long “One Note” comment repeats the visible Fish Market account and preserves the former Marty draft now represented on [[Orden]], while mixing those duplicates with distinct unresolved Cursed Tower, Edward, and Trok material and a DM-only aside. Remove the duplicated Fish Market and Marty passages; retain the distinct material as a concise development/source note until its public or private disposition is decided.
 
 ### DM evidence

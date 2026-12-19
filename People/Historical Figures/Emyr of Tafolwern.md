@@ -1,17 +1,19 @@
 ---
 lintedAt: "2026-10-03T14:58:27-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 ancestry: Tyrwinghan
 gender: male
 name: Emyr of Tafolwern
+pronunciation: "EH-mir Tav-ol-WERN"
 knownTo: [dufr]
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Emyr of Tafolwern
+*(EH-mir Tav-ol-WERN)*
 > [!taelgar-header]
 > (human, Tyrwinghan, he/him)
 
@@ -22,23 +24,10 @@ He is best known for his treatise [[On Hidden Doors]], a polemic about temporary
 He also was a prominent critic of the [[Standard Multiversal Model]] conception of [[Echo Realms]], criticizing the idea of a source and reflected hierarchy.
 
 %%^Metadata:names:v1%%
-- {name: "Emyr of Tafolwern", language: "Tyrwinghan", pronunciation: "EH-mir Tav-ol-WERN", notes: "Proposed using the Welsh analogue for Tyrwinghan in [[Languages]]: short initial e, first-syllable stress in Emyr, final y approximated as the short i in bit, and a tapped or trilled r. The full form preserves the accepted Tav-ol-WERN from [[Tafolwern]], even though that established place-name stress differs from the usual Welsh pattern. The exact in-world pronunciation remains unconfirmed.", status: "proposed"}
+- {name: "Emyr of Tafolwern", language: "Tyrwinghan", pronunciation: "EH-mir Tav-ol-WERN", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern retrospective account of a scholar active in the DR 1600s and of his theories; no present office or changing living state is asserted.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added supported campaign-knowledge metadata, a persistent name entry, and a broadly modern retrospective POV with temporal-coverage guidance; normalized frontmatter.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Review `EH-mir Tav-ol-WERN` in `Metadata:names:v1`. Proposed using the Welsh analogue for Tyrwinghan in [[Languages]]: short initial e, first-syllable stress in Emyr, final y approximated as the short i in bit, and a tapped or trilled r. The full form preserves the accepted Tav-ol-WERN from [[Tafolwern]], even though that established place-name stress differs from the usual Welsh pattern. The exact in-world pronunciation remains unconfirmed. Candidate: accept the intended reading in frontmatter and mark the name entry documented, or supply the intended pronunciation.
-%%^End%%
