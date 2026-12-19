@@ -135,8 +135,6 @@ We end as the party departs the [[Imperial Palace]], with orders to keep their j
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the canonical long name in this field: `campaign: Dunmar Frontier`.
-
 - [ ] **Warning — temporal.date_mismatch:** The header starts on June 28, but DR and the dated overnight entry start on June 27. Regenerate the displayed range as “Jun 27, 1749 DR to Jun 29, 1749 DR” to include the separately spent night.
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** The closing “Detailed Summary” comment repeats the conversations at breakfast, the visit to Gaspar and the bargaining at the palace. Remove the duplicated outline after retaining separately any unique source-checking notes; verify divergent attributions and spellings against the session record first.

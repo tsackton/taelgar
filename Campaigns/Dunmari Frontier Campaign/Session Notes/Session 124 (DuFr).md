@@ -148,6 +148,5 @@ With these matters settled, the party continued on their careful course, steerin
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registered alias “Dunmari Frontier.” Use the canonical field value `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The final commented “Detailed Summary” repeats the return to the ship, the dream conversation with Xavier, Riswynn’s departure, and the prisoners’ interviews. Remove those repeated beats from the comment and retain the distinct table discussion and prospective plans as private notes.
 %%^End%%

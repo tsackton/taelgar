@@ -135,7 +135,6 @@ Satisfied and relieved, [[Tiberius]] promised to arrange a meeting with the [[Mi
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registry alias Dunmari Frontier. Replace the field with `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden Detailed Summary repeats the apartment visit, tavern debate, and interrogation already in the narrative. Remove those duplicate bullets after checking the distinct scouting and interrogation details. Keep any still-useful working notes in a shorter comment; several draft names differ from the visible account.
 - [ ] **Warning — consistency.internal_conflict:** The timeline places the Cackling Swan meeting in the afternoon while the narrative places it that evening. The recorded session places arrival in Chardon around noon, the visit to Xavier early in the afternoon, and departure for the Swan around 6:30 p.m. Suggested timeline sequence: “Around noon: Arrive in Chardon. Early afternoon: Visit Xavier and his family. Evening: Meet the Eightfold Flame at The Cackling Swan, then meet Tiberius aboard Auratan’s Pride.”
 %%^End%%

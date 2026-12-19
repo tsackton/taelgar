@@ -124,6 +124,5 @@ The party makes final preparations for their confrontation in Drankor, deciding 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes the current “Dunmari Frontier” as an alias. Use the canonical frontmatter entry `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.prose_clarity:** The departure summary and detailed account call Willow’s husband “Micah”, while the narrative links [[Mica Copperharp]]. Confirm the preferred spelling for the session record. If the reference-page spelling is intended, use “Mica” in the two summaries.
 %%^End%%

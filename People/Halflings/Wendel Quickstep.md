@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T12:58:09-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: halfling
 ancestry: null
 campaignInfo:
@@ -43,25 +43,4 @@ Wendel knows several regulars of [[The Windward Sail]] well, including:
 
 %%^povNotes:v1%%
 Temporal coverage: a late-1740s portrait of his ongoing tavern ownership and acquaintances, with ownership beginning in DR 1718. The first campaignInfo meeting with Wellby, DR 1738, retains its original qualification: "# date is approx".
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter order and collection formatting.
-- Added persistent name metadata and a supported temporal viewpoint.
-- Normalized campaignInfo to dufr and added knownTo: [dufr].
-- Preserved the exact inline YAML comment “# date is approx,” with its DR 1738 Wellby-meeting context, in persistent temporal metadata so frontmatter can be safely formatted.
-
-### Validated judgments
-- [[Session 80 (DuFr)]] corroborates Wendel’s tavern ownership and existing relationship with [[Nika Hyne]].
-- The positive dm_notes attestation has a confirmed local source match; the SECRET block was reviewed separately and retained.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** Three generated encounter lines use `%%^Campaign:dufr%%`; the canonical code is `dufr`. Regenerate the lines from campaignInfo or replace each opening marker with `%%^Campaign:dufr%%`, preserving the encounter text and boundaries. The generated header and visibility markers were retained for human review.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Tollen DM Notes]]
 %%^End%%

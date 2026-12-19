@@ -21,7 +21,7 @@ The mystery cult of the Dunmari god [[Laka]]. Guardians of secret knowledge, esp
 
 %%SECRET[v2:60be7cf0f5470ad1592a57a360cc44c6]%%
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Current Members
 
 ```taelgar-index
@@ -58,7 +58,6 @@ Temporal coverage: broadly modern; the visible account describes the cult's endu
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** [[Dunmari Mystery Cults]] establishes the cult’s role as keeper of Dunmari history and its base at the monastery near Tokra; [[Dunmari Government]] establishes the Speaker’s significant historical role in choosing the Samraat. Omitting that institutional account leaves the reference reduced to magical interests. Add: “The Lakan Mystai keep the secrets of Dunmari history and are based at the [[Lakan Monastery]] near [[Tokra]], with a presence elsewhere in Dunmar. During the Aatmaji Dynasty, their Speaker traditionally received dreams and visions from [[Laka]] guiding the choice of the Samraat; the temple conclave often confirmed the Speaker’s choice.” This keeps the succession role explicitly historical and does not infer a present selection procedure.
 - [x] **Warning — metadata.names_unresolved_status:** Review `lah-KAHN mis-TAI` in the persistent name entry. The proposal uses the Persian option in [[Languages]]’ Dunmari cultural analogue: distinct l/k/n/m/s/t consonants, short i for y, an eye-like ai diphthong, and final-syllable stress. This is an analogue-informed proposal, not an attested pronunciation or proof that the whole form is Dunmari; the Hindi alternative, intended vowels and stress remain uncertain. If accepted, copy `pronunciation: lah-KAHN mis-TAI` to frontmatter and change the entry’s status to `documented`.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated “Current Members” section begins with `%%^Campaign:None%%`; the documented shared-DM sentinel is `%%^Campaign:none%%`. Replace the opening marker with the lowercase form after confirming the intended publication filtering. The existing marker and table were preserved because this controls visibility.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

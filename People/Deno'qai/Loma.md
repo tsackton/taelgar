@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/cleanup/metadata, status/check/lint]
+tags: [person, status/cleanup/metadata]
 species: human
 ancestry: "Deno'qai"
 campaignInfo:
@@ -43,21 +43,4 @@ GL Arc 3 notes (sources and constraints)
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1747 portrait of Loma as a young scout, with a dated account of her journey in November and December of that year; her later life is not described.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added `knownTo: [grli]`, normalized the Great Library code in `campaignInfo` to `grli`, and formatted the frontmatter.
-- Recorded a DR 1747 viewpoint and persistent name metadata with a proposed pronunciation.
-- Corrected “November 23th” to “November 23rd” and replaced the obsolete combined source pointer with the two existing session-preparation note links.
-
-### Validated judgments
-- [[Great Library Session Notes - Arc 3]] supports the scout's journey and its dates; no material later change was found in the consulted references.
-- `status/cleanup/metadata` remains supported while the name metadata requires human review; the tag was preserved.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated header uses `Campaign:GL`, which resolves to `grli` in the campaign registry. The current site exporter compares casefolded literal identifiers without expanding aliases, so changing this marker would switch which campaign exports show the header. After confirming the intended export audience and aligning its configuration, replace only the opening marker `%%^Campaign:grli%%` with `%%^Campaign:grli%%`; preserve the header text and closing marker. This remains a proposal so the existing filtering is preserved.
 %%^End%%

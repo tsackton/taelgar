@@ -75,6 +75,5 @@ The session ends with [[Candrosa]] finishing this story, and everyone wondering 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes `Dunmari Frontier` as an alias. For the campaign field, use `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The mirror entry and [[Ivory Scroll Cap Vision]] date the vision to April 22. The narrative puts it the night before the April 24 arrival. If the dated entries stand, replace “The next day, the party arrives” with “On April 24, the party arrives” and describe the vision as taking place during the approach to Karawa.
 %%^End%%

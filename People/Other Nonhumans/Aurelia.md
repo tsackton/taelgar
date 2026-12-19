@@ -45,7 +45,6 @@ Temporal coverage: a DR 1740s portrait of Aurelia living in Tollen; the article 
 ### Open findings
 
 - [ ] **Warning — chronology.cross_note_conflict:** The visible article says Aurelia settled in Tollen in the 1730s, with whereabouts.start and activeYear set to 1733. [[Session 82 (DuFr)]] says that by December 1748 she had lived there for twenty years, suggesting about DR 1728. Decide whether “twenty years” is rounded and the 1733 metadata should stand, or the move should be dated approximately 1728. If the latter is adopted, use “Aurelia is a centaur woman, originally from a migrating tribe, who settled in [[Tollen]] around DR 1728,” and review whereabouts.start and activeYear together. The existing values are preserved pending that choice.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated header still uses `%%^Campaign:dufr%%`. The registry resolves it to lowercase `dufr`; use `%%^Campaign:dufr%%` for that marker, preserving the enclosed text and closing marker. The current scope marker was preserved for review.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 76-82 (The War of the Cloak)/Session 76 - DM Notes]]

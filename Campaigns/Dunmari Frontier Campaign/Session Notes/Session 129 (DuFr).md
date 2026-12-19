@@ -212,6 +212,5 @@ _The hobgoblin stirs under enchantment, groggy, then sits upright. His eyes dart
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias “Dunmari Frontier.” Use the registry’s canonical field value `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden “Detailed Summary” repeats the visible account from the fall of Dhrukmir through Szoltár’s interrogation. Retain distinct table notes and source details in the comment and trim the repeated scene summaries.
 %%^End%%

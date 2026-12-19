@@ -2,7 +2,7 @@
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
 displayDefaults: {endStatus: killed, boxInfo: "<subspecies> (<species>), <pronouns>", wPast: ""}
-tags: [person, status/check/lint]
+tags: [person]
 species: giant
 subspecies: oni
 campaignInfo:
@@ -36,38 +36,4 @@ A servant of [[Agata]].
 
 %%^povNotes:v1%%
 Temporal coverage: Samerki's service to Agata in the 1740s, with his death recorded in DR 1748; the beginning of that service is not established.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter layout and the `campaignInfo` code to `dufr`.
-- Added `knownTo: [dufr]` from the existing campaign interaction and [[Session 28 (DuFr)]].
-- Added a primary name entry with a proposed pronunciation, keeping the name's language unknown.
-- Added `POV: 1740s` and temporal coverage for the existing account.
-
-### Validated judgments
-- Confirmed local-only sources support the positive `dm_notes` attestation; their contents remain private.
-- Reviewed the SECRET block without changing its contents or visibility.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing header uses `%%^Campaign:dufr%%`. [[Campaign Registry]] requires the lowercase code. Replace only that opening marker with `%%^Campaign:dufr%%`, preserving the contents and closing marker; the generated campaign block is left unchanged for human review.
-
-### DM evidence
-- [[_DM_/Timelines/NPC Travels]]
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Uncategorized Events]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Campaign Outline - Arcs and Levels]]
-- [[_DM_/_Dunmari Frontier/Complicated OneNote NPCs/Cintra (OneNote)]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Agata Dustmother/Agata's Lair (OneNote)]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Agata Dustmother/Agata's Magic Items]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 27]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 28/Session 28]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 29]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Session 30/Agata's Lair, Revised]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Shakun's Heart (Session 26-32)/Shakun's Heart Overview]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Campaign Notes/OLD NOTES/Timeline - Dunmari Old]]
 %%^End%%

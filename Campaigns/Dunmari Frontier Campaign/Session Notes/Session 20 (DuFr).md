@@ -68,6 +68,5 @@ The next day, after avoiding a giant scorpion lying in wait to ambush some prey,
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes the current “Dunmari Frontier” as an alias. Use the canonical frontmatter entry `campaign: Dunmar Frontier`.
 - [ ] **Warning — chronology.internal_conflict:** The timeline puts departure on May 3 and arrival on May 5, matching the evening interrogation in [[Session 21 (DuFr)]]. The narrative moves from the departure to the battle with “The next day”. If the timeline governs, replace the opening of the final paragraph with “On May 5, after avoiding a giant scorpion”.
 %%^End%%

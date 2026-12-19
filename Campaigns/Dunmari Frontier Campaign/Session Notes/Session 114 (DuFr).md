@@ -164,6 +164,5 @@ Among the recovered scrolls are trade records and manifests detailing [[Drankori
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registry alias Dunmari Frontier. Replace the field with `campaign: Dunmar Frontier`.
 - [ ] **Warning — consistency.internal_conflict:** The Featuring line includes Wellby, but the players field and session participant roster list four players. Wellby stays behind in the narrative. Align the roster line with the session participants: `> *Featuring: [[Seeker]], [[Delwath]], [[Kenzo]], [[Riswynn]]*`.
 %%^End%%

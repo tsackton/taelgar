@@ -148,8 +148,6 @@ As the dust settled in the cold mountain air, the party found themselves on a de
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the canonical long name in this field: `campaign: Dunmar Frontier`.
-
 - [ ] **Suggestion — editorial.prose_clarity:** The title spells the ruler “Dhurkmir” while the article and [[Dhrukmir]] use “Dhrukmir.” Use “Dhrukmir’s Fall” for descTitle and the matching callout.
 
 - [ ] **Warning — editorial.attribution:** The opening attributes the teleport to Seeker. The session 128 polished transcript (u0225–u0228) records agreement to use his simulacrum. Proposed opening for that paragraph: “With preparations settled, Seeker 3 teleported the party into the tower. They arrived in a vast, thunder-racked chamber.”

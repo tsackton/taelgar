@@ -34,7 +34,7 @@ The [[Army of Mostreve]] is another major part of Tyrwingha.
 Religiously, little is remembered about the ancient gods of Tyrwingha, such as they were. The [[Mos Numena|Eight Divines]] are worshipped here much as they are elsewhere in [[Sembara]]. It is said that when Ethlenn made her bargain with the Drankorians (see below), she acknowledged the suzerainty of the Drankorian gods. However, the fey are remembered and honored alongside the gods -- the people of Tyrwingha have a deep respect for the traditions of the fey and what others might call superstition is here seen as simple common sense. The temple stewards in Tyrwingha often have a second job, ensuring the fairy rings are not disturbed, leaving out milk and brown bread for the pixies, and other such things.
 
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Places in Tyrwingha
 ```taelgar-index
 type: whereabouts
@@ -46,7 +46,7 @@ heading: false
 ```
 
 %%^End%%
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Cities in Tyrwingha
 ```taelgar-index
 type: whereabouts
@@ -97,7 +97,6 @@ locations:
 - [ ] **Warning — correctness.cross_note_conflict:** The political paragraph says freeholds are common and independent villages without a lord are not rare. [[Political Organization of Tyrwingha#Taxes and Land Organization]] instead says the freehold/crownhold distinction does not exist and land is held in trust for Ethlenn; its Village Organization section describes Courts of All and service owed through earls. Resolve how these terms and obligations fit together. The alternative folkland/service model in [[2024-03-17 - Tyrwingha]] is provisional Worldbuilding, not authority to replace either canonical account. Nearby comment candidate: `%% Political terminology unresolved: this article describes common freeholds and lordless villages, while [[Political Organization of Tyrwingha]] describes land held in trust for Ethlenn and villages owing service through earls. Reconcile tenure and village obligations; the alternative in [[2024-03-17 - Tyrwingha]] remains provisional. %%`
 - [ ] **Warning — editorial.prose_clarity:** The earls paragraph contains the damaged sentence “Today, the title has been exported to has lost some of its traditional meaning -- a noble who had pledged loyalty to Ethlenn in her court.” The destination after “exported to” is missing. Confirm the intended export claim, or use the bounded candidate “Today, the title has lost some of its traditional meaning: a noble who had pledged loyalty to Ethlenn in her court.” Do not invent a destination.
 - [ ] **Suggestion — editorial.prose_clarity:** The religious paragraph directs readers to Ethlenn’s Drankorian bargain “(see below),” but no account follows. Replace that broken reference with “(see [[Treaty of Tyrwingha]])”. The event note establishes the agreement and signatories, while its detailed terms remain explicitly dubious; the link must not be used to promote that hidden draft.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** Both private navigation tables use `%%^Campaign:None%%`. Proposed spelling for each is `%%^Campaign:none%%`, preserving every table and end marker. This lint leaves the originals intact because equivalent filtered visibility has not been established; apply only after human approval or such proof.
 
 ### DM evidence
 - [[_DM_/Brainstorming/Family Campaign Ideas]]

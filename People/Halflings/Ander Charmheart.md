@@ -37,7 +37,7 @@ A young, rambunctious and excessively curious halfling, traveling with the Charm
 - [[Garret Tealeaf]], occasional traveling companion 
 %%^End%%
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 
 ```dataview
 TABLE WITHOUT ID choice(contains(file.tags,"organization"), "Organization", "Person") as Type, name as Name, choice(species, species, typeof) as Info, file.link as Link
@@ -107,7 +107,6 @@ Temporal coverage: a late-1740s portrait of a young caravan scout, with the curs
 
 - [ ] **Warning — correctness.internal_conflict:** The shared One Note comment says “Age: late 30s” in its June DR 1748 frame, but `born: 1728` implies an age of about 20. Choose the intended age; if the birth year is retained, replace that comment line with `Age: about 20 in DR 1748`. Otherwise supply the intended birth year. Neither value was silently preferred.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The first two paragraphs of the shared One Note comment repeat the published Relationships and Events account, including the curse and the image of wounds remaining after the shrapnel has faded. Remove the duplicated family/curse material or retain only distinct editorial guidance; keep the separate private healing options and PC-interaction guidance nonpublic, and retain the disputed age until it is resolved. This bounded split would leave one reference account of his partial recovery.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated relationship-query block uses `%%^Campaign:None%%`, and the Events block uses `%%^Campaign:dufr%%`. Canonical replacements are `%%^Campaign:none%%` and `%%^Campaign:dufr%%` respectively; retain all enclosed content and closing boundaries. The existing visibility markers were preserved for human review.
 
 ### DM evidence
 - [[_DM_/Timelines/Old Timeline (Table)]]

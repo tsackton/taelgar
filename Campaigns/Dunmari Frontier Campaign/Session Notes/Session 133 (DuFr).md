@@ -151,7 +151,6 @@ Our session ends as the party mounted on the back of the silver dragon -- Kenzo,
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias “Dunmari Frontier.” Use the registered long name, `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden “Detailed Summary” repeats the combat narrative from the first metallic storms through the rout. Remove the parallel account after retaining any distinct turn-level details needed for reference.
 - [ ] **Warning — editorial.prose_clarity:** In the aerial exchange, “he shook off a blinding curse and jabbed at Kenzo” reads as if Wellby attacked Kenzo. The session transcript (u1079–u1129) assigns both actions to the Empress. Suggested wording: “Wellby’s lightning arrow cracked against the Empress, and his second arrow shattered one of the chaos storms into scree. She shook off the blinding curse and jabbed at Kenzo again.”
 - [ ] **Warning — source.internal_conflict:** The narrative attributes Seeker 5’s destruction to the chaos spear, while the detailed account gives the finishing blow to the sword. The session transcript (u0641–u0646) records a second sword strike carrying lightning. Suggested wording: “Her burning sword struck hard, and a second sword strike, brimming with lightning, shattered Seeker 5 into melting ice.”

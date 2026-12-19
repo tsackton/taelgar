@@ -102,8 +102,6 @@ That night, the party decides in the morning they will meet [[Mezzar]] by the Go
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes “Dunmari Frontier” as an alias. Replace the campaign field with `campaign: Dunmar Frontier`.
-
 - [ ] **Suggestion — editorial.shared_material_redundant:** The “Other Generations / Generation 1” comment offers an alternate generated title and summary of events covered in the public narrative. Remove that comment if the discarded draft is no longer needed.
 
 - [ ] **Warning — editorial.prose_clarity:** The tagline says the party meets the mysterious elf, but this session ends as they wait and [[Session 52 (DuFr)]] records his arrival. Align the tagline and its header display with the session boundary. Suggested wording: “in which the party hears conflicting accounts of a mysterious elf.”

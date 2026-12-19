@@ -14,7 +14,7 @@ POV: modern
 
 The Dunmari dynasty founded in the aftermath of the Great War. 
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Historical Members
 
 ```taelgar-index
@@ -55,7 +55,6 @@ Temporal coverage: broadly modern retrospective identification of the dynasty fo
 
 - [ ] **Warning — coverage.established_fact_missing:** The sole visible sentence omits the dynasty's defining political context. [[Dunmar#Nayan Dynasty]] dates its foundation to DR 1557 and locates its administrative center at Nayahar; [[Dunmari Government#Temple Conclave]] explains its semi-hereditary succession. Candidate: “Founded in DR 1557 after the [[Great War]], the Nayan dynasty established its administrative center at [[Nayahar]] and gradually reclaimed Dunmari territory eastward toward the [[Karawa Desert]]. Under its Samraats, appointment of heirs made the monarchy semi-hereditary, although the temple conclave retained the formal role of choosing the ruler.” These public sources establish the missing context independently of private notes.
 - [ ] **Warning — coverage.later_material_change:** [[Session 129 (DuFr)]] records the lasting settlement on July 25th, DR 1749, a central consequence absent from this dynasty account. Candidate: “On July 25th, DR 1749, a peace settlement divided [[Dunmar]] between [[Sura]] and [[Nayan Karnas]], while [[Darba]] became a free port.” Choose whether to incorporate this development, defer it with an appropriate human-assigned game-update tag, or explicitly preserve an earlier historical focus. If incorporating it into the broad retrospective article, the smallest visibility proposal is to wrap just this sentence in `%%^Date:1749-07-25%%` and `%%^End%%`; no date block was applied automatically. The source does not establish that the dynasty ended.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The historical-members query begins with `%%^Campaign:None%%`. The canonical shared-DM opener is `%%^Campaign:none%%`. Replace only that opener while retaining the query and its closing marker; this visibility-related syntax proposal has not been applied automatically.
 
 ### DM evidence
 - [[_DM_/Secret Worldbuilding/Dunmar Notes]]

@@ -59,5 +59,4 @@ Temporal coverage: a retrospective DR 1748 account of Vilaxes in the lower Goldp
 ### Open findings
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** The `Campaign:none` section titled “AI Vault Summary” substantially repeats the public account of Vilaxes’s lair, dominated kobolds, ambitions, statue, and defeat. Remove the repeated summaries, retaining the two source links ([[Great Library Session Notes - Arc 4]] and [[Goldpeak Mines - DM Notes]]) as a compact source-pointer comment. If the distinct remaining private minion guidance is useful, keep only that guidance in a separate bounded `Campaign:none` section; the ancillary combat details need not be added to the public reference note.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated header uses `Campaign:GL`; [[Campaign Registry]] specifies `Campaign:grli`. Replace the existing marker’s code with `grli` when regenerating the header; preserve the block’s boundaries.
 %%^End%%

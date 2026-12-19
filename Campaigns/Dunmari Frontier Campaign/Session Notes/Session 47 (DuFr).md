@@ -83,6 +83,5 @@ As the [[Emerald Song]] pulls into the [[Chardon]] docks in the midafternoon, on
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the registered long name in this field: `campaign: Dunmar Frontier`.
 - [ ] **Warning — chronology.source_conflict:** The timeline places the Illoria passage on August 14. The voyage begins August 9 and the Session 47 transcript places the sighting on the morning of sailing day five, which gives August 13 counting departure as day one. Verify the day count before adopting “August 13, morning: Sight Illoria off the starboard bow.”
 %%^End%%

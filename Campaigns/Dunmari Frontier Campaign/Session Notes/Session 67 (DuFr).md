@@ -84,8 +84,6 @@ We end the session as the party returns to [[Lastlight Falls]] and exits the [[F
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the canonical long name in this field: `campaign: Dunmar Frontier`.
-
 - [ ] **Suggestion — editorial.prose_clarity:** The timeline spells Typhina “Typhinia” twice and the narrative alternates between “Dasoclese” and “Dasocles.” Use “Typhina” in both timeline entries and “Dasoclese” for the name given by the harpies, matching [[Typhina]] and the historical alias in [[Agata]].
 
 - [ ] **Warning — editorial.attribution:** The summary places Riswynn and Delwath at Lastlight Falls, while the closing narrative identifies only Delwath waiting at the camp. The session transcript (u3157–u3184) shows Delwath at the tent. The narrower summary supported by that scene is “The party exits the Feywild at Lastlight Falls and finds Delwath camped there.”

@@ -134,6 +134,5 @@ Their strikes had bitten deep: the tsunami erased nearly a quarter of the host, 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registered alias `Dunmari Frontier`. Adopt the canonical field `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden “Detailed Summary” repeats the tsunami, earthquake, attack inside the centipede and final scrying already described in the narrative and timeline. Trim those repeated action summaries. Retain the distinct preparatory decisions and prospective plans in the comment for separate review.
 %%^End%%

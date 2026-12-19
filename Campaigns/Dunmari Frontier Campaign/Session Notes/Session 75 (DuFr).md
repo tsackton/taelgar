@@ -85,6 +85,5 @@ On the morning of Dec 4th, the party spies a fertile green crescent along the ed
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes “Dunmari Frontier” as an alias. Use `campaign: Dunmar Frontier` in frontmatter.
 - [ ] **Warning — metadata.session_header_conflict:** The header gives Tuesday, April 11 and features Delwath. Frontmatter and the registered session YAML give April 10 and list four participating PCs. Delwath acts in the narrative, but his player is absent from the registered participants. Refresh the two header lines to “On Earth: Monday Apr 10, 2023” and “Featuring: Seeker, Kenzo, Wellby, Riswynn” while preserving the character’s actions in the recap.
 %%^End%%

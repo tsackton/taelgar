@@ -99,6 +99,5 @@ As evening comes, the party receives a desperate plea for help from Riswynn: [[G
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes the existing alias `Dunmari Frontier`. Use the canonical long name in frontmatter: `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_ambiguity:** Summary reads as though the planar prism carries the party to Orenlas. Narrative says they fly there, land on the lakeshore, then use the bridge to disembark. Candidate: “At the edge of Orenlas, they use the planar prism to construct a rainbow bridge from the ship to the lakeshore. In the forest they experience dreamlike visions.”
 %%^End%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 ancestry: "Deno'qai"
 born: 1691
@@ -37,22 +37,4 @@ He is devoted to his village and community and concerned about Chardonian incurs
 
 %%^povNotes:v1%%
 Temporal coverage: a late-1740s portrait of Hakar as Raha's chief, with an approximate age description and a dated DR 1747 encounter; the beginning and end of his leadership are not established.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added `knownTo: [grli]` from the recorded campaign interaction and normalized frontmatter formatting.
-- Added `POV: 1740s` and a persistent temporal-coverage note.
-- Added a primary name entry with a proposed pronunciation and its derivation; retained `language: unknown` because the source language of the name is not recorded.
-- Converted the Great Library campaign alias `GL` to its canonical code `grli` in `campaignInfo`.
-- Corrected the ordinal typo “November 21th” to “November 21st.”
-
-### Validated judgments
-- [[Great Library Session Notes - Arc 3]] supports his leadership and concern about Chardonian incursions; [[Raha]] supports his local role.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated met-by header uses `Campaign:GL`; [[Campaign Registry]] defines the canonical value `grli`. The site builder’s `website/site_builder/comment_blocks.py` compares campaign identifiers directly after case-folding and does not resolve aliases, so changing this marker can change which exports display the line. Proposal for human approval: after confirming the intended Great Library export visibility, replace only `Campaign:GL` with `Campaign:grli` in that header marker, leaving the enclosed text and closing marker unchanged.
 %%^End%%

@@ -70,7 +70,7 @@ See [[Climate and Environment|the continental overview]] and [[Nevos and souther
 While historically the climate in this region was very different, in the current day this region is split between [hot arid desert and semi-arid scrub](https://geodiode.com/climate/hot-deserts), in the interior east of the [[Yuvanti Mountains]],  and both [tropical](https://geodiode.com/climate/tropical-monsoon-and-tropical-savannah) and [subtropical](https://geodiode.com/climate/humid-subtropical) humid monsoon climates on the coast, especially in [[Western Dunmar]] between the [[Yuvanti Mountains]] and the [[Nevos Sea]]. 
 
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 
 {real world climate analogs and inspiration}
 
@@ -81,7 +81,7 @@ _See more: {links}_
 
 {descriptive text of major era}
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ## DM Notes and Meta
 _See also: {links to lists, e.g. Places in Region}_
 
@@ -142,5 +142,4 @@ Temporal coverage: broadly modern physical geography and climate, with a brief a
 - [ ] **Warning — coverage.established_fact_missing:** “Civilizations and Cultures” has no visible account, and “Major Historical Eras” contains only placeholders. [[Dunmar]] establishes the region’s principal human realm, the inland pastoral/coastal agricultural distinction and its Drankorian and Dunmari historical layers; [[Nardith]] establishes the dwarven realm in the Yuvanti. Add a bounded overview, for example: “The largest populated realm is [[Dunmar]]. Inland Dunmari traditionally move with herds of horses, sheep and goats, while the western lowlands support more permanent agriculture. The [[Yuvanti Mountains]] are home to the dwarves of [[Nardith]], founded by refugees from [[Ardith]].” For the eras section: “Much of this region was once the heartland of the [[Drankorian Empire]]. [[Dunmar]] was founded in DR 1173 after the [[First Plague]] and prospered under the Aatmaji and Dharajun dynasties. The [[Great War]] reshaped its terrain and was followed by the foundation of the Nayan Dynasty and the dwarven kingdom of [[Nardith]].” These are regional summaries, not a campaign chronology.
 - [ ] **Warning — correctness.cross_note_conflict:** The introduction says the “Yuvanti Mountains rose from the sea.” [[Nardith]] instead says the mountains rose from the Dunmari plains, while [[Dunmar#Nayan Dynasty|Dunmar’s history]] identifies the Nayan Floodplains as the land emerging from the Nevos Sea. Reconcile which terrain emerged from the sea before revising. A candidate consistent with those sources is: “This region experienced considerable upheaval after the [[Great War]]: the [[Yuvanti Mountains]] and [[Garamjala Plateau]] rose, the [[Nayan Floodplains]] emerged from the [[Nevos Sea]], and much of the former fertile interior became desert.”
 - [ ] **Suggestion — editorial.prose_clarity:** “The Central Lowlands region is dominated by four major topographical features” changes the subject label from Greater Dunmar without explaining the relationship; the existing “Edit with changing definitions” comment leaves this unresolved. If the same region is intended, use: “Greater Dunmar is dominated by four major topographical features.” If Central Lowlands denotes a different scope, state that relationship and its boundaries before the list.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** Both the real-world-climate placeholder block and the “DM Notes and Meta” template use `%%^Campaign:None%%`. The adopted private sentinel is `%%^Campaign:none%%`. Confirm the intended publication filtering and replace each opening marker with that exact lowercase form; both blocks were preserved because their markers control visibility.
 %%^End%%

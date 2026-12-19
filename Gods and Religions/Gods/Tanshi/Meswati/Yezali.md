@@ -55,8 +55,6 @@ Freed finally by [[Delwath]] in his [[Session 54 (DuFr)|adventures]] in the [[Fo
 %%^End%%
 ```
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed alias pronunciation `AH-viss-kar` in `Metadata:names:v1`. The spelling and the “Shadow” identity are documented in [[Delwath]], but no accepted pronunciation or established language for this form was found. The proposal is deliberately spelling-based: aa as ah, i as in “hiss,” a hard k, and initial stress; the vowel values and stress remain uncertain. If accepted, mark that alias entry `documented`; otherwise supply the preferred alias pronunciation. Preserve the accepted primary `yeh-ZAH-lee` pronunciation.
-
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Delwath Solo Arc/Magic Items - Delwath Solo Arc]]
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Delwath Solo Arc/Main Quest/Battle of Darkfire]]

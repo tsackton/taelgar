@@ -80,7 +80,5 @@ With the undead defeated, the party rescues [[Tak]], who leads them to the ghost
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the canonical long name in this field: `campaign: Dunmar Frontier`.
-
 - [ ] **Suggestion — editorial.prose_clarity:** The introductory sentence can imply that all four dwarves owe the debt, while the narrative explicitly excepts Riswynn. Use “Riswynn meets three dwarves indebted to the Bahrazel in the Heart of the Mountain and joins their quest to redeem an evil dwarf in Morkalan.”
 %%^End%%

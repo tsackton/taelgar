@@ -145,7 +145,6 @@ That evening, the party shared a quiet bench with [[Marcella]], who spoke of her
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias “Dunmari Frontier.” Use the registered long name, `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden “Detailed Summary” repeats the visible council and interrogation narrative. Remove the parallel account after separating any unique working notes about the council or the march.
 - [ ] **Suggestion — editorial.prose_clarity:** The narrative gives both “Isengae’s magic” and “[[Isingue]]’s magic” for the same blessing. Use “[[Isingue]]’s magic” in Cateline’s warning for consistency with her account of the Heartroot.
 %%^End%%

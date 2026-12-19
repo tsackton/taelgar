@@ -62,5 +62,4 @@ Temporal coverage: a portrait of his stewardship and family around DR 1719–172
 
 - [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `JON-uh-thun HEN-win`. The English Sembaran analogue in [[Languages]] supports ordinary Jonathon and a provisional Henwyn reading with initial stress, short e, and wyn as win. The French alternative would alter the given-name consonants; the English-shaped spelling is the stronger cue, but the full pronunciation remains unconfirmed. Confirm or revise this reading; if accepted, copy it to frontmatter `pronunciation` and mark the entry documented.
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The history-lesson opener uses `%%^Campaign:clee%%`. The campaign registry gives `clee`; replace only that opener with `%%^Campaign:clee%%`, preserving the existing content and end marker.
 %%^End%%

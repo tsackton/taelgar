@@ -46,7 +46,6 @@ Temporal coverage: a DR 1748 snapshot of Melusine residing in her Amberglow grot
 ### Open findings
 
 - [ ] **Warning — campaign.encounter_date_conflict:** The campaignInfo date and generated header say November 15, 1748, but the Timeline of [[Session 67 (DuFr)]] places the water-nymph meeting on November 14 and the exit from the Feywild on November 15. Confirm the intended material-plane date. If following the session timeline, use `{campaign: dufr, type: met, date: 1748-11-14}` and update the displayed encounter date to November 14; retain the current date only with a documented reason for the distinction.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The header block uses `%%^Campaign:dufr%%`; the canonical registry code is `dufr`. Replace that opening marker with `%%^Campaign:dufr%%`, preserving the enclosed text and closing marker.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Feywild (Session 61)/Session 61/Session 61]]

@@ -116,7 +116,6 @@ As the pocket dimension closes, the party is caught in the backlash. For a momen
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the registered long name in this field: `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The Summary identifies chief [[Yota]] as a companion in the attack, but the Narrative names the old ranger [[Obel]] as the volunteer and guide. Obel’s entry and the Session 52 combat record confirm his participation. Suggested summary: “Joined by [[Theba]] and [[Obel]], the party attacks [[Mezzar|Grimbaskal]] in his lair and defeats him.”
 - [ ] **Warning — chronology.source_conflict:** The September 6–30 chronology agrees with the session YAML, but the spoken date at u3479–u3481 is August 6. Preserve both until the intended month is confirmed. Suggested note: “The written session chronology uses September. An August 6 date spoken at the table remains unreconciled.”
 %%^End%%

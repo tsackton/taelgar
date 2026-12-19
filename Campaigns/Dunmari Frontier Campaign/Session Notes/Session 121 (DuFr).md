@@ -190,7 +190,6 @@ Drawing closer, they observe that the darkness varies in density, with some area
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registry alias “Dunmari Frontier.” Use `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The closing “LONG NARRATIVE” comment retells the flight, confrontation with the riders, and arrival at Redsun Watch already recorded in the narrative and Scenes 1–7. Remove the duplicate retelling after checking its distinct recollections against the record of play.
 - [ ] **Warning — correctness.internal_conflict:** Scene 3 assigns the planned Ice Storm to Kenzo, while Scene 4 and the narrative assign the spell to Delwath. If the plan referred to the spell he subsequently cast, use “The party plans to use Delwath’s Ice Storm at extended range.”
 - [ ] **Warning — correctness.internal_conflict:** The June 13 timeline describes a dry river while the narrative and Scene 7 describe an unnaturally white river. If its water level is uncertain, use “Travel north past a white river surrounded by dead trees to Redsun Watch.”

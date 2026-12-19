@@ -21,7 +21,7 @@ Their traditional route brings them across the lower elevation eastern passes ac
 
 They are a serious trading family, and always travel prepared for danger, especially across the passes and the open frontier north of [[Karawa]]. 
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Members
 
 ```taelgar-index
@@ -79,7 +79,6 @@ Temporal coverage: broadly modern trading traditions, with a separate dated acco
 ### Open findings
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** The shared `One Note` comment repeats the visible account of Sembaran trade, the Karawa festival stop, caravan preparedness, and Ander's illness. Remove only those repeated descriptions; retain the distinct source notes about spices coming via Tollen, Sembaran wine, Bree's role as spokesperson, Callie's request for help, and the session-4 interaction as concise nonpublic source guidance. Preserve the earlier “every spring” route wording for review against the visible year-long Dunmar circuit rather than silently discarding that nuance. This bounded split would leave one reference account while preserving the source's additional and potentially unresolved details.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The Members query uses the legacy opening marker `%%^Campaign:None%%`. The canonical replacement is `%%^Campaign:none%%`, preserving the enclosed query and closing boundary. Retain the current marker until its filtering/export behavior is confirmed or the replacement is approved; it was not changed automatically.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Karawa (Sessions 4-6)/Individual Scenes]]

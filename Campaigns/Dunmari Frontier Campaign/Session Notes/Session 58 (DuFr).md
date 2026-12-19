@@ -89,6 +89,5 @@ Gathering letters to deliver, [[Riswynn]] heads east, connecting with [[Delwath]
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias “Dunmari Frontier.” Use the registry’s canonical field value, `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The narrative places the arrival at Tharn Todor in mid-October, while the timeline dates it to October 5. If the timeline is intended, change “until mid-October” to “until October 5.”
 %%^End%%

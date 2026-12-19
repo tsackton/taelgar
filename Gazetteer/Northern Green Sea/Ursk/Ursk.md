@@ -35,7 +35,7 @@ The northern coasts between Skaegenland and Ursk are inhospitable, with few or n
 - A dense cold forest of talking trees who attack and kill any wooden ship that attempts to anchor
 - The secret kingdom of a vampire who snacks on unwary sailors
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Places in Ursk
 ```taelgar-index
 type: whereabouts
@@ -147,8 +147,6 @@ Temporal coverage: broadly modern geography and trade, with attributed regional 
 - [ ] **Warning — correctness.cross_note_conflict:** The unqualified Rumors introduction says “no one has ventured into the interior and returned,” but [[Vargaldi]] describes inhabitants and guides of the northern forests, while [[Session 94 (DuFr)]], [[Session 95 (DuFr)]] and [[Session 97 (DuFr)]] record travel through the interior and return. Preserve the rumor list and its uncertainty, but decide whether the introduction is an explicitly earlier outsider view or a modern summary. Copy-ready modern replacement for that absolute sentence: “Outsider accounts of the interior are sparse, and many stories circulate about its inhabitants.” This bounds the perspective without declaring the listed rumors true or inventing outcomes for them.
 
 - [ ] **Suggestion — editorial.shared_material_redundant:** In the shared `NOTES, FROM GOOGLE DRIVE` comment, the `Climate` paragraphs beginning “Ursk lies largely…” and “The land rises gradually…” repeat most of the visible coastal-plains, winter, rivers and taiga account. Propose a bounded split: remove the repeated climate sentences while retaining distinct northern-boundary and analogue guidance. Copy-ready retained boundary sentence: “The land rises gradually to the north, and the northern edge of Ursk is defined by the rough, rugged mountains of the [[Yengorza Mountains]].” Keep the existing real-world climate-analogue paragraph as editorial guidance, and retain a concise unresolved pointer to the hidden Zimkova-highlands wording versus the visible Sembara Highlands wording until a human reconciles that distinction. Preserve the other unique draft material and its uncertainties; this is a cleanup proposal, not permission to adopt the whole comment.
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated Places in Ursk block begins `%%^Campaign:None%%`; [[Campaign Registry]] reserves the lowercase sentinel. Candidate: change only that opening marker to `%%^Campaign:none%%`, preserving the dataview code and closing marker exactly, after confirming the same private export behavior. No visibility-sensitive conversion was applied during this review.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Campaign Outline - Arcs and Levels]]

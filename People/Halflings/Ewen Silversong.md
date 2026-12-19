@@ -27,7 +27,7 @@ Songmaster and storyteller on the [[Emerald Song]].
 ## Relationships
 - [[Harol Silversong]], his nephew
 - [[Dani Silversong]], his granddaughter
-%%^Campaign:None%%
+%%^Campaign:none%%
 ```dataview
 TABLE WITHOUT ID choice(contains(file.tags,"organization"), "Organization", choice(contains(file.tags,"person"),"Person", "Thing")) as Type, name as Name, choice(species, species, typeof) as Info, file.link as Link
 FROM #person OR #organization OR #item
@@ -58,6 +58,5 @@ Temporal coverage: a late-1740s portrait of his shipboard role and family relati
 ### Open findings
 
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes: color`. Retain it if it represents useful remembered or off-vault information; otherwise a human may set `dm_notes: none`. The attestation was preserved.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated relationship-query block uses `%%^Campaign:None%%`; the canonical private-block sentinel is `%%^Campaign:none%%`. Replace only that opening marker or regenerate the block, preserving the query and closing boundary.
 - [ ] **Suggestion — editorial.header_typo:** The generated encounter header reads “August 21th, 1748.” Regenerate that header, or change only `21th` to `21st`; the event date and campaign boundary should remain unchanged. The generated header was preserved.
 %%^End%%

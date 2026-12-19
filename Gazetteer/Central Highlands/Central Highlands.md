@@ -207,7 +207,7 @@ See [[Climate and Environment|the continental overview]] and [[Western coast and
 
 {descriptive in world text about climate}
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 
 {real world climate analogs and inspiration}
 
@@ -218,7 +218,7 @@ _See more: {links}_
 
 {descriptive text of major era}
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ## DM Notes and Meta
 _See also: [[Places in the Central Highlands]]_
 
@@ -319,8 +319,6 @@ Temporal coverage: broadly modern regional geography after the Great War; the ol
 - [ ] **Warning — coverage.established_fact_missing:** Major Historical Eras still says “{descriptive text of major era}.” [[Sentinel Range]], [[Khatridun]], [[Nidzahar]], [[Crimson Forest]], and [[Session 52 (DuFr)]] establish central consequences that the regional history does not explain. A minimum candidate is: “The [[Great War]] and the conflicts that followed devastated the region. [[Khatridun]] lost its ancient capital, while [[Nidzahar]] gained trade and importance after the destruction of [[Ardith]] and the losses of Khatridun. The [[Crimson Forest]] saw heavy fighting in both the Great War and the [[Conclave War]]. Many surviving elves withdrew into hidden settlements, though the fate of many others remains unknown.” Keep Belegor's alternative explanations in [[Session 52 (DuFr)]] as uncertainty, rather than selecting one cause for the missing elves.
 
 - [ ] **Suggestion — editorial.prose_clarity:** The new introduction and several central sections remain visible brace-delimited placeholders, while the older Overview ends “The Sentinel Range creates a barrier to ...”. Complete the regional-format migration as a bounded human edit, retaining useful old geography and the existing map. Copy-ready replacement for the unfinished sentence: “The [[Sentinel Range]] forms a major barrier to east-west travel.” The unfinished wording was not completed automatically because its omitted continuation is unknown.
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The real-world climate placeholder and DM Notes and Meta blocks use `%%^Campaign:None%%`. The adopted private sentinel is `%%^Campaign:none%%`. After confirming that the export preserves their intended private visibility, replace only those two opening markers with the lowercase form, preserving both contents and closing markers. The existing lowercase climate-source block is already canonical; no visibility-sensitive conversion was applied.
 
 - [ ] **Warning — correctness.cross_note_conflict:** The old Major Features entries make [[Crimson Forest]] the northern end of [[Ainumarya]] and put [[Forest of Dreams]] north of Ainumarya. [[Forest of Dreams]] instead describes itself as part of Ainumarya, and [[On the Lost People of the Forests]] includes all three named forests in the historical great forest. The existing TO DO comment already leaves that boundary unresolved. Decide whether Ainumarya is being used historically or for a narrower modern forest extent before migrating these entries. A historical-use candidate is: “[[Ainumarya]] is the historical great forest on the western slopes of the [[Sentinel Range]], whose surviving named sections include the [[Elderwood]], [[Crimson Forest]], and [[Forest of Dreams]].” Retain the separate, more northerly [[Forest of Nightmares]] and do not infer identical modern borders.
 %%^End%%

@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint, status/check/mike]
+tags: [place, status/check/mike]
 typeOf: realm
 typeOfAlias: barony
 name: Barony of Aveil
@@ -72,7 +72,7 @@ mode: table
 heading: false
 ```
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### People in, or based in Barony of Aveil
 ```taelgar-index
 type: whereabouts
@@ -90,19 +90,4 @@ heading: false
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern reference geography and institutions.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter and added primary name and temporal POV metadata.
-- Corrected “and ancient” to “an ancient” and “a escarpment” to “an escarpment”.
-
-### Validated judgments
-- The existing reserved-value block contains a generated people-in-region query for DM use. Its original sentinel is preserved pending a visibility review.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing opening marker `%%^Campaign:None%%` uses a noncanonical reserved-value spelling. Copy-ready normalization proposal: `%%^Campaign:none%%`. Confirm the exporter’s treatment and intended filtered visibility before replacing it; validator recognition alone does not demonstrate equivalent visibility. The linter has preserved the original marker.
 %%^End%%

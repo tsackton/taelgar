@@ -315,7 +315,6 @@ The Satyr Valeris agreed to join their expedition with wry enthusiasm: "Anything
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes “Dunmari Frontier” as an alias. Use `campaign: Dunmar Frontier` in frontmatter.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The ordinary comment beginning “LONG VERSION” retells the celebration, duel, interviews, and departure already covered by the narrative and detailed outline. Compare the draft for unique wording worth retaining, then remove the duplicate account.
 - [ ] **Warning — correctness.internal_conflict:** The narrative requires Delwath to tell stories for two days, while the detailed outline gives the agreed stakes as one day. Verify the terms against the played exchange before harmonizing the two passages.
 - [ ] **Warning — correctness.internal_conflict:** The extended conversation identifies Kenzo’s necklace as Cloudspinner’s prison, while the detailed outline identifies Wellby as showing the necklace. Check who was wearing or carrying it in each exchange.

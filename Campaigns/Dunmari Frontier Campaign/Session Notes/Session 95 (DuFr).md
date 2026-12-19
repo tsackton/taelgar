@@ -249,6 +249,5 @@ The party is awoken by an invisible figure who reveals a political crisis involv
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias “Dunmari Frontier”. Adopt the registry spelling with `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_date_ambiguity:** The header ends on May 2. The timeline records the invisible visitor before dawn on May 3 and frontmatter gives May 3 as the end. If the timeline stands, update the displayed range to “Apr 15, 1749 DR to May 03, 1749 DR”.
 %%^End%%

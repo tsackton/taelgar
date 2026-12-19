@@ -68,6 +68,5 @@ The session ends in the early afternoon, as the party speculates on the nature o
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias “Dunmari Frontier.” Use the registry’s canonical field value, `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The summary and narrative give the third rune as “Warmth,” while Raw Notes call it “fire.” Confirm which wording was on the rune before aligning the two accounts.
 %%^End%%

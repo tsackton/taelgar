@@ -166,6 +166,5 @@ The party, using peaceful and diplomatic means, communicates with giants and dwa
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registered alias “Dunmari Frontier.” Use the canonical field value `campaign: Dunmar Frontier`.
 - [ ] **Warning — consistency.internal_conflict:** The session timeline and closing scene end on March 18, but the separate Mirror of the Past entry records March 27. [[Phasing Stone Vision]] independently gives March 27. Confirm whether the entry is intended as a later reference. If so, label its heading `### Mirror of the Past (after this session)` and keep the dates intact.
 %%^End%%

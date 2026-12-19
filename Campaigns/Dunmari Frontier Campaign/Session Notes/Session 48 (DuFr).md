@@ -72,6 +72,5 @@ The session ends as the party leaves [[The Chapterhouse]], heading to look for [
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registry alias Dunmari Frontier. Replace the field with `campaign: Dunmar Frontier`.
 - [ ] **Warning — consistency.internal_conflict:** The timeline sends the party to the Chapterhouse for Vola, while the narrative and session transcript distinguish the evening meeting at the Thirsty Scholar from lunch with Dee and Dain at the Chapterhouse the next day. Suggested evening entry: “Reconnect with [[Vola]] at [[The Thirsty Scholar]], discuss the [[Society of the Open Scroll]].”
 %%^End%%

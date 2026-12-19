@@ -66,6 +66,5 @@ With that, the party headed up the causeway to the fort, ready for anything.
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the registered long name in this field: `campaign: Dunmar Frontier`.
 - [ ] **Warning — chronology.source_conflict:** The header and timeline date the lizard fight to March 22 and Akan’s visit to March 23. [[Dunmar Frontier - Session 02]] dates them March 23 and 24, consistent with the session YAML’s opening date and the transcript’s next-morning meeting. Reconcile both accounts before changing dates. Pending that decision, a copy-ready qualification is “The lizards are defeated in the evening and Akan arrives the following morning. The two session records differ by one day on both dates.”
 %%^End%%

@@ -48,5 +48,4 @@ Temporal coverage: a late-DR 1719 portrait of her work and recent battle service
 ### Open findings
 
 - [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `ah-NYEHS ay-VEE`, using the French analogues for northern Isinguese and southern Sembaran in [[Languages]] as the strongest regional guidance. This reads `gn` as /ny/, the accented vowel as close /e/, and retains the given-name final /s/ by the Agnès pattern; `Evis` is provisionally read with initial /e/ and silent final `s`. The exact local name language and place-name reading remain unconfirmed. Preserve the authored spelling `Agnés`; confirm or replace the pronunciation before copying it to frontmatter and marking the entry `documented`.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated meeting line uses `%%^Campaign:clee%%`; the registry’s canonical code is `clee`. Copy-ready replacement opener: `%%^Campaign:clee%%`. Preserve the existing meeting text and end marker when regenerating or correcting the header.
 %%^End%%

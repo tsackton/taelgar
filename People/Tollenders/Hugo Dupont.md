@@ -56,7 +56,6 @@ Temporal coverage: a 1740s portrait of Hugo’s teaching and community connectio
 ### Open findings
 
 - [ ] **Warning — correctness.cross_note_conflict:** The dated `whereabouts` entry and generated meeting line place the December 29, 1748 encounter on [[Magus Street]]. [[Session 82 (DuFr)]] places Sarah’s introduction of Hugo at Guy Marchand’s Isinguese party on [[Scrollwright Street]], before the party later visits Magus Street. Human review should reconcile these two locations. The source-supported candidate is `{type: away, start: '1748-12-29', end: '1748-12-29', location: Scrollwright Street}`, followed by regeneration of the meeting line. The existing home entry for Tollen does not need changing.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The header contains `%%^Campaign:dufr%%`, while the registry’s authored code is lowercase `dufr`. Copy-ready marker: `%%^Campaign:dufr%%`; preserve the enclosed text and closing marker. The generated header is left for human refresh alongside the disputed meeting location.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 74-75 (Scepter)/Tollen DM Notes]]

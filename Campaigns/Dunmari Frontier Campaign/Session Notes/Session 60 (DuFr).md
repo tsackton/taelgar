@@ -65,6 +65,5 @@ We end as the [[Wave Dancer]] arrives in [[Wahacha]], and [[Wellby]] is given a 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes “Dunmari Frontier” as an alias. Use the canonical metadata line `campaign: Dunmar Frontier`.
 - [ ] **Warning — editorial.prose_clarity:** The opening calls the missing kenku experts on the Feywild, but the timeline and Makha’s account say they could direct Wellby to someone knowledgeable. Suggested opening: “[[Wellby]] helps a halfling ship escape pirates. In [[Wahacha]], he learns that two kenku who could direct him to someone knowledgeable about the [[Feywild]] have been kidnapped.”
 %%^End%%

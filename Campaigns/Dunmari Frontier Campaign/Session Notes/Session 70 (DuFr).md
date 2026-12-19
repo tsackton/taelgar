@@ -88,6 +88,5 @@ As the party rushes down the stairs, they emerge by the statue and attempt to fi
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registered alias `Dunmari Frontier`. Adopt the canonical field `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.prose_clarity:** “Pausing in thought he turns to Wellby as he begins to speak who tells a story” obscures the transition between speakers. The preceding paragraph follows Hralgar’s reaction, and the following sentence attributes the story to Wellby. Candidate: “[[Hralgar]] pauses in thought and turns to [[Wellby]], who tells a story of a wizard who trapped a prince, building a prison for him that the prince would forget was a prison.”
 %%^End%%

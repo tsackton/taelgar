@@ -2,7 +2,7 @@
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
 displayDefaults: {endStatus: "Killed by the [[Silver Tempests]] on"}
-tags: [person, status/check/lint]
+tags: [person]
 species: dragon
 subspecies: black dragon
 gender: male
@@ -32,7 +32,7 @@ In DR 1748, while investigating raids on Chardonian border forts caused by displ
 
 His lair contained many treasures from lost kingdoms of the north that were destroyed during and after the [[Great War]].
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 
 Exact history is not determined, but spent a long time collecting treasure from many lost kingdoms. See:
 - [[Nymthrax's Lair - DM Notes]]
@@ -46,19 +46,4 @@ Exact history is not determined, but spent a long time collecting treasure from 
 
 %%^povNotes:v1%%
 Temporal coverage: a modern retrospective account of Nymthrax’s rise in the DR 1730s–1740s and death in DR 1748; his earlier history remains unspecified.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Corrected “Her lair” to “His lair,” matching the note’s male metadata, surrounding masculine pronouns, and [[Great Library Session Notes - Arc 4]]; removed the duplicated space before the Blackwater Fens link.
-- Added `knownTo: [grli]`, persistent name metadata, and a modern retrospective temporal frame; normalized frontmatter formatting.
-
-### Validated judgments
-- [[Great Library Session Notes - Arc 4]] confirms Nymthrax’s death on DR 1748-02-15. The two undated home entries validly distinguish unspecified origin from the Blackwater Fens.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The source-pointer block begins with `%%^Campaign:None%%`; the adopted private sentinel is `%%^Campaign:none%%`. Replace only the opening marker with the lowercase form after confirming its intended visibility. The block’s research caveat and source pointers should remain private.
 %%^End%%

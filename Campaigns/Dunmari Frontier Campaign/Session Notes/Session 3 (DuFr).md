@@ -62,7 +62,5 @@ As peace and calm permeated the area after the destruction of the obsidian, the 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the canonical long name in this field: `campaign: Dunmar Frontier`.
-
 - [ ] **Suggestion — editorial.prose_clarity:** The entry counts three buildings and then lists headquarters, temple, and two towers. If each tower counts separately, use “only four buildings still had walls”; otherwise identify which structures were counted together.
 %%^End%%

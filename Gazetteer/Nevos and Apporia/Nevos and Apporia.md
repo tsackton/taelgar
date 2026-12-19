@@ -54,7 +54,7 @@ Dangerous Wildernesses: Yes
 
 {descriptive in world text about climate}
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 
 {real world climate analogs and inspiration}
 
@@ -65,7 +65,7 @@ _See more: {links}_
 
 {descriptive text of major era}
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ## DM Notes and Meta
 _See also: {links to lists, e.g. Places in Region}_
 
@@ -110,5 +110,4 @@ Temporal coverage: broadly modern regional geography and political relationships
 
 - [ ] **Warning — coverage.established_fact_missing:** The introduction, “Topography and Major Features,” “Major Historical Eras,” and “Climate” contain only placeholders despite established material in [[Apporia]], [[Emerald Bay]], [[Old Chardon Canal]], [[Illoria]], and [[Castrella]]. Add bounded summaries. Intro/geography candidate: “This region includes the [[Nevos Sea]], the islands of [[Illoria]], and [[Apporia|the Apporian Peninsula]]. Apporia stretches west between the [[Gulf of Chardon]] to the northeast, [[Emerald Bay]] and the Nevos Sea to the southeast, and the [[Endless Ocean]] to the west. The [[Old Chardon Canal]] crosses the base of the peninsula, connecting the two sides.” Historical candidate: “After the fall of Drankor, [[Castrella]] became a major maritime power. Following the [[Great War]], Illorian pirates controlled much of what is now [[Portalia]] and parts of [[Cedrano]]. The [[War of the Dark Rift]] devastated the Apporian coast; Chardon later consolidated control over Portalia and Cedrano.” A minimal sourced climate statement is: “The northern plain of [[Raziolo]] has hot, dry summers and mild winters.” These statements summarize the existing [[Apporia]] account; they do not establish a uniform climate for the whole region or fill the intentionally blank coasts and interior. Complete or remove unused template scaffolding as part of that bounded human edit.
 - [x] **Warning — metadata.names_unresolved_status:** The name block proposes **NEH-vohs and a-POHR-ree-ah**, combining a cautious spelling-based reading of Nevos with the documented **a-POHR-ree-ah** in [[Apporia]] and ordinary English “and.” Nevos has no established language or explicit pronunciation in the reviewed sources; the full compound is also unattested. Confirm or replace the complete proposal. If accepted, set frontmatter `pronunciation: NEH-vohs and a-POHR-ree-ah` and mark the entry documented; retain the unknown compound language unless supported.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The real-world-climate placeholder block and “DM Notes and Meta” block both open with `%%^Campaign:None%%`; the adopted private sentinel is `%%^Campaign:none%%`. Confirm the intended publication filtering, then replace both opening markers with that exact lowercase form. The markers were preserved because they control visibility.
 %%^End%%

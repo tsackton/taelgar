@@ -90,6 +90,5 @@ As she finishes speaking, she gives a slight bow, and then vanishes.
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registered alias “Dunmari Frontier.” Use the canonical field `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.prose_clarity:** The opening of the Tollen recap has a lone italic marker before “Over the past few days,” with no matching closing marker. If this first paragraph is intended as read-aloud text, close the emphasis immediately after “sell the trade goods.”
 %%^End%%

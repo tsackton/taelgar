@@ -65,6 +65,5 @@ After defeating these creatures, [[Vola]] Forena, the prisoner, is freed. As the
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registry alias “Dunmari Frontier.” Use `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The timeline counts a single jackalwere, while the summary and narrative describe two guards changing shape. If the detailed account governs, use “Kill the orc and two jackalweres guarding a prisoner.”
 %%^End%%

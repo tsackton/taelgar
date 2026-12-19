@@ -208,7 +208,6 @@ Blinded by Wellby’s second arrow, Apollyon transforms into mist, retreating th
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registered alias “Dunmari Frontier.” Use the canonical field `campaign: Dunmar Frontier`.
 - [ ] **Warning — consistency.internal_conflict:** The timeline puts the crown fight and temple entry on May 24, but the narrative and detailed summary put an overnight rest between them. [[Session 117 (DuFr)]] dates the immediate aftermath to the afternoon of May 24. Confirm when the party rested. If the timeline stands, replace the two references to entering the next morning with “The party prepares to enter the tomb.”
 - [ ] **Suggestion — editorial.prose_clarity:** The second “Narrative,” after “The Encounter with Apollyon,” repeats the entire first “Narrative” verbatim. Retain the first narrative and the distinct detailed summary, and remove the second narrative from its heading to the end.
 - [ ] **Suggestion — editorial.prose_clarity:** In the detailed summary, “Apollyon relates in rage” leaves his action unclear. If the curse is the intended response, use “Delwath engages Apollyon, who briefly curses him in a rage, showing his hatred of elves.”

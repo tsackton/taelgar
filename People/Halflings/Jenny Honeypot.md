@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T12:58:09-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: halfling
 gender: female
 campaignInfo:
@@ -27,21 +27,4 @@ Jenny Honeypot is a halfling merchant, wife of [[Mica Honeypot]], who operates a
 
 %%^povNotes:v1%%
 Temporal coverage: a late-1740s portrait of Jenny as leader of a Yuvanti trading caravan and wife of Mica; earlier and later circumstances are not described.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter order and collection formatting.
-- Quoted the existing “on” location prefix so YAML preserves it as text rather than interpreting it as a boolean.
-- Normalized the existing campaignInfo code from DuFr to dufr and added knownTo: [dufr].
-- Added persistent name metadata and the supported late-1740s viewpoint.
-
-### Validated judgments
-- [[Oskar in Tharn Todor]] records the attack and rescue of her caravan companions; no lasting change to the trade operation is established that requires adding a campaign recap.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing generated encounter line uses `%%^Campaign:dufr%%`; the canonical registry code is `dufr`. Regenerate that header from the now-canonical campaignInfo entry, or replace only the opening marker with `%%^Campaign:dufr%%`, retaining the line and its boundaries. The generated header and visibility marker were preserved for human review.
 %%^End%%

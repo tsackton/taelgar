@@ -159,6 +159,5 @@ Following their victory over the dragon, the party interacts with the Vargald co
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes the current “Dunmari Frontier” as an alias. Use the canonical frontmatter entry `campaign: Dunmar Frontier`.
 - [ ] **Warning — continuity.internal_conflict:** The fighting summary says the constructs were eliminated “before they self-destruct” and then says their explosion knocked Seeker unconscious. Check whether one or both exploded. Pending that distinction, the first bullet can end “Delwath and Wellby focus on the melting snow constructs.”
 %%^End%%

@@ -161,7 +161,6 @@ The group debated how to disperse the darkness—considering airlocks, pressure 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the registered long name in this field: `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The Summary calls Seeker’s form a giant centipede, while the Narrative says giant scorpion. In the recorded exchange the DM considers both, then explicitly corrects centipede to scorpion (Session 122 polished transcript, u2170–u2175). Suggested summary wording: “[[Seeker]], transforming into a giant scorpion, uses blindsight to help find an entrance to ancient underground tunnels.”
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden “Detailed Summary,” from “Scouting the Amberglow Keep and Lit Tower” through “Confronting Darkness Beneath Redsun Watch,” repeats the visible narrative from the approach to the lighting of the beacon. Remove the repeated scene outline after retaining any distinct table or adjudication details needed for future reference in a short private comment.
 - [ ] **Warning — temporal.watch_uncertain:** The header labels the Feywild watch “Evening.” The sunset light at the border with Hollowdark describes geography, and the isolated clock reference has no confirmed watch (Session 122 time markers, t10). Confirm the watch or use “In the Feywild: at the boundary of Amberglow and Hollowdark.”

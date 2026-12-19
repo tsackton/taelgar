@@ -29,7 +29,7 @@ What civilizations live in this region, beyond -- or within -- the desert is not
 ## Climate
 The climate of this region is varied, and not well known - but all the stories tell of hot and humid, or hot and dry places. 
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 There are no real canonical details about this region's climate although it is exclusively subtropical and tropical. The [[Great Desert]] is similar in size and climate to the Sahara; [[Orekatu]] has a tropical jungle feeling, perhaps similar to Panama.
 %%^End%%
 
@@ -38,7 +38,7 @@ _See more: the [[Founding of Dunmar]]_
 
 Nothing is known of the history of this region. Any people who live here are likely strange and foreign compared to the descendants of [[Drankor]]. The [[Dunmar|Dunmari]] claim to have come east from somewhere in this region soon after the fall of Drankor, but the exact location of the ancient Dunmari homeland has been lost.
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ## DM Notes and Meta
 *Area:* This region is poorly defined as little geographic development exists, but functionally it is everything east of the [[~Eastern Mountains~]] and south of the Green Sea coastal realms. 
 
@@ -83,5 +83,4 @@ Temporal coverage: a broadly modern, rumor-led account of the poorly known south
 
 - [ ] **Warning — correctness.shared_nonpublic_conflict:** The first legacy private block begins “There are no real canonical details about this region’s climate,” but K29–K30 of [[Climate and Weather Constraints]] retain broad Great Desert interior aridity and tropical warmth and moisture compatible with Orekatu’s forests. Replace that obsolete blanket claim while leaving detailed seasons and boundaries open. Candidate for that first sentence only: “Canonical climate constraints establish broad desert-interior aridity and tropical warmth and forest moisture in Orekatu; detailed rainfall seasons and regional boundaries remain open.” Retain the distinct real-world analogues inside their existing private wrapper.
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The note uses `%%^Campaign:dufr%%` once and `%%^Campaign:None%%` twice. The canonical opening markers are `%%^Campaign:dufr%%` and `%%^Campaign:none%%` respectively. Confirm equivalent export visibility, then replace only these three opening markers; preserve their enclosed text, ordering, and closing markers.
 %%^End%%

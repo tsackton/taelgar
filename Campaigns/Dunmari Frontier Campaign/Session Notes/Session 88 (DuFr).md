@@ -70,7 +70,5 @@ We end that evening, as the celebrations of survival and mourning for the dead l
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes Dunmari Frontier as an alias. Its canonical field value is `campaign: Dunmar Frontier`.
-
 - [ ] **Warning — correctness.internal_conflict:** The narrative opens the battle on January 20, 1748. The header, timeline, and [[Battle for Uzgukhar]] date it to January 20, 1749. Confirm the intended year; if the timeline governs, replace “January 20, 1748” with “January 20, 1749” in the narrative.
 %%^End%%

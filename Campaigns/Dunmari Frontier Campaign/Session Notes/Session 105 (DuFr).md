@@ -63,6 +63,5 @@ The session ends as the party prepares to face the vines and thorns in combat.
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registered alias `Dunmari Frontier`. Adopt the canonical field `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The timeline calls the flight to Canopy an hour’s journey, while the closing narrative says it took a few hours. Confirm the duration or use “Arrive as the sun sets” in the timeline and “reaching the grove in which [[Canopy]] is growing” in the narrative.
 %%^End%%

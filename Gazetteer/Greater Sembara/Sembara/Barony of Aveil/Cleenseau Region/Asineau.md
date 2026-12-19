@@ -57,7 +57,7 @@ The temple to [[The Wyrdling]] here is known for a chaotic painting on the wall,
 * [[Arnold the Miller]], a racist miller and baker, although no fan of Lorin's taxes
 * Celia, a young stablehand of 11 or 12, scrawny but not malnourished, known as Sweet Little Hayhead to the horses
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### People in, or based in Asineau
 ```taelgar-index
 type: whereabouts
@@ -98,5 +98,4 @@ Temporal coverage: a January DR 1720 village snapshot just after Lorin Valbert's
 
 - [ ] **Warning — coverage.later_material_change:** The residents list still describes Lorin as `recently fled`, and the village description says there is no blacksmith. [[Cleenseau - Session 28]] records Robin's acceptance of stewardship, and [[Cleenseau - Session 29]] records the new guard and village rebuilding; its finalized beat-facts `b01` also establishes new smithing, workshop, and glassmaking projects. This later civic state materially changes the article. A bounded dated addition is `From April DR 1720, [[Robin of Abenfyrd|Robin]] took stewardship of Asineau. The village gained a new guard under [[Odo Cordwaner]] and new smithing, workshop, and glassmaking projects.` If updating, reconcile the obsolete no-blacksmith sentence and residents list and approve an appropriate `Date:1720-04-01` layer; alternatively defer with the applicable game-update tag or intentionally retain this January snapshot. Do not change status or visibility until that decision.
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The roster starts with `%%^Campaign:None%%`; the documented sentinel is `%%^Campaign:none%%`. Proposed marker replacement: `%%^Campaign:none%%`, with the existing contents and `End` marker unchanged. Confirm equivalent exporter visibility before applying it; the original marker is preserved during this lint.
 %%^End%%

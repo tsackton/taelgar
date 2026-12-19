@@ -64,8 +64,6 @@ Temporal coverage: a DR 1740s portrait of the guardian of Crystal Peak, includin
 - [ ] **Warning — metadata.affiliation_type:** The Crystal Peak affiliation uses type: ruler, outside the member/primary/leader vocabulary in [[Metadata Specification]]. The visible note calls Illaran its guardian, and [[Session 63 (DuFr)]] calls him master of the mountain. If this denotes authority over Crystal Peak, use {org: Crystal Peak, title: Guardian, type: leader}; otherwise retain the Guardian title with type: member. Confirm the intended relationship before changing the value.
 
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated meeting line uses Campaign:DuFr. Replace only DuFr with the canonical dufr from [[Campaign Registry]], preserving the block’s other content until the separate date question is resolved.
-
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Seeker Solo Arc/Session 1 - Seeker]]
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Seeker Solo Arc/Session 2 - Seeker]]

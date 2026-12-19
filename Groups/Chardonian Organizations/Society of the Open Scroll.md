@@ -25,7 +25,7 @@ Generally speaking in favor of preserving knowledge, against chalyte magic, and 
 
 %%SECRET[v2:c7885752c7e2df12a31ae1df3eae9e69]%%
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Members
 
 ```taelgar-index
@@ -64,7 +64,6 @@ Temporal coverage: a 1740s institutional overview, with the recent expansion of 
 ### Open findings
 - [ ] **Warning — coverage.established_fact_missing:** The funding paragraph mentions the Great Library and unnamed individual patrons but omits [[Fausto]], whose reference note establishes extensive patronage of Society expeditions across Dunmar and the southern Sentinels. [[Session 79 (DuFr)]] records Valius's account of Fausto recruiting and coercing former Society treasure hunters. This is a defining institutional relationship, not an incidental party encounter. Add the public patronage account and decide the visibility of the coercion history separately. Copy-ready patronage candidate: "In the 1740s, [[Fausto]] was a prominent patron of the Society's expeditions across [[Dunmar]] and the southern [[Sentinel Range|Sentinels]], funding searches for Drankorian ruins and artifacts." Copy-ready historical candidate: "According to [[Valius]]'s account, Fausto recruited him and [[Vargus]] after their work as Society treasure hunters, then used the [[Crown of Purity]] against Vargus when he tried to leave." Preserve the attribution and do not identify the entire Society with [[The Cleansed]].
 - [ ] **Warning — coverage.later_material_change:** [[Session 125 (DuFr)]] records that, by DR 1749-06-27, Tiberius reported the Magistros's anger at the Society and University for failing to recognize Fausto's rise and the infiltration of the Hetaeri Magica. This changes the Society's political standing and is absent from the current institutional account. Human choice: update the article and reassess `POV`; defer the update and retain `status/gameupdate/dufr`; or deliberately preserve the earlier account and then decide whether to remove that tag. A minimal dated addition, proposed only, is `%%^Date:1749-06-27%%` followed by "By late June DR 1749, [[Tiberius]] reported that [[Mitus Verina Auratan]] was angry with the Society and the [[University of Chardon]] for failing to recognize [[Fausto]]'s rise and the infiltration of the [[Hetaeri Magica]] by [[The Cleansed]]." and `%%^End%%`. This does not establish the Society's later governance or survival; leave those questions unresolved unless further played evidence settles them.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The member-query block opens with `%%^Campaign:None%%`; the documented private sentinel is `%%^Campaign:none%%`. Approve that exact marker replacement after confirming the intended filtered visibility. The block and its Dataview code have been preserved.
 
 ### DM evidence
 - [[_DM_/Timelines/Old Timeline (Table)]]

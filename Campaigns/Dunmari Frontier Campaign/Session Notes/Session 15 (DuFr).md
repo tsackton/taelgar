@@ -79,6 +79,5 @@ On the top floor of the tower the giant [[Hralgar]] is chained to the floor, in 
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias Dunmari Frontier. Use the registry spelling `campaign: Dunmar Frontier`.
 - [ ] **Warning — consistency.internal_conflict:** The summary identifies 5031 as Dwarven reckoning. In the conversation Hralgar calls this the true reckoning, and its identification as Dwarven is conditional. To preserve that distinction, use “Hralgar calls the year 5031 by the true reckoning. If he means Dwarven reckoning, that would place him near the end of the Drankorian Empire.”
 %%^End%%

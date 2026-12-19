@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:58:27-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 ancestry: Chardonian
 gender: male
@@ -30,21 +30,4 @@ History does not record precisely Ikos' fate, though many believe he died fighti
 
 %%^povNotes:v1%%
 Temporal coverage: modern retrospective account of Great War tradition and its aftermath; Ikos’s precise fate remains uncertain.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added the primary name entry and the article’s POV and temporal-coverage note.
-- Recorded supported campaign knowledge in `knownTo`.
-- Corrected `[[Northerners|Northerner]]` → `[[Northerners|Northerners]]`; `Ikos plead desperately` → `Ikos pleaded desperately`; `hobgoblin hoards` → `hobgoblin hordes`.
-
-### Validated judgments
-- No additional validated judgments.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The header uses `%%^Campaign:grli%%`, and `campaignInfo` uses `GL`; [[Campaign Registry]] resolves both to `grli`. Replace those two values with `grli` together, preserving the date and enclosed header text. This proposal leaves the existing campaign block unchanged until the representation is approved.
-
 %%^End%%

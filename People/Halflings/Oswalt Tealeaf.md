@@ -70,8 +70,6 @@ Temporal coverage: a DR 1748 portrait of Oswalt as a newly married adventurer, w
 
 ### Open findings
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The authored campaign section begins with `%%^Campaign:dufr%%`; the canonical registry code is `dufr`. Replace that opening marker with `%%^Campaign:dufr%%`, retaining the existing boundaries and contents. This is proposed for human review because campaign markers control filtered visibility.
-
 - [ ] **Suggestion — editorial.shared_material_redundant:** The “old from onenote” comment substantially repeats the visible childhood, Agata attack, archery, and Jasmine account. Remove the duplicated prose while retaining its distinct kinship qualification for review. Copy-ready replacement comment: `%% Old notes describe Garret Tealeaf as Oswalt’s cousin twice removed. %%` This keeps the additional relationship detail noncanonical and nonpublic without retaining a second biography.
 
 ### DM evidence

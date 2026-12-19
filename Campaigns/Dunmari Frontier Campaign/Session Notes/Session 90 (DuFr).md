@@ -105,6 +105,5 @@ In the early morning hours, as the party sleeps on Vindristjarna, they are awake
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registry alias “Dunmari Frontier.” Use `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** The March 9 timeline places the attack “well after midnight” after the daytime meeting with Kecha, although the recorded end date is March 9. [[Session 91 (DuFr)]] places the attack late on March 9. Confirm the intended night. If the March 9 encounter date governs, use “Shadow hunter attack late that night.”
 %%^End%%

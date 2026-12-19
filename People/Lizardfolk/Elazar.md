@@ -33,7 +33,7 @@ A lizardfolk man in the prime of his life, a prophet, seer, and spirit guide who
 
 %%^End%%
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ## Relationships
 ```dataview
 TABLE WITHOUT ID choice(contains(file.tags,"organization"), "Organization", "Person") as Type, name as Name, choice(species, species, typeof) as Info, file.link as Link FROM #person OR #organization  
@@ -84,7 +84,6 @@ Temporal coverage: a DR 1748 portrait of Elazar in the prime of his life; the da
 
 - [ ] **Warning — metadata.names_unresolved_status:** Review `eh-LAH-sahr` in `Metadata:names:v1`. The Lizardling Basque analogue in [[Languages]] informs eh, open ah vowels, unvoiced s for z, and a tapped r. Middle stress is provisional because no exact Lizardling stress rule is adopted. Accept it into frontmatter and mark the entry documented, or supply the intended form.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The “One Note” comment's opening two paragraphs (“About 80, in the prime of his life…” and “However, he is also something of an outcast…”) substantially repeat the visible description of his life stage, spiritual gifts, and outcast reputation. Remove those two duplicate paragraphs while retaining the distinct guidance beginning “Not that he is not believed…” and the subsequent “Notes / Info” material in the comment. This leaves one account of the public identity and preserves the private portrayal guidance; do not publish the remainder automatically.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The Relationships block uses `%%^Campaign:None%%`; the canonical private sentinel is lowercase `none`. Replace that opening marker with `%%^Campaign:none%%`, preserving the generated query and closing marker.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Solo Arcs (Session 51-60)/Kenzo Solo Arc/Prequel - Kenzo]]

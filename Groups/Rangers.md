@@ -29,7 +29,7 @@ The [[Report on the Bogblight]] has some in world vibes about the rangers as wel
 
 %%
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Members
 
 ```taelgar-index
@@ -41,7 +41,7 @@ heading: false
 %%^End%%
 
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### Historical Members
 
 ```taelgar-index
@@ -103,7 +103,6 @@ Temporal coverage: a DR 1720s overview, anchored by the existing note’s 1720 f
 - [ ] **Warning — coverage.established_fact_missing:** [[Serpentine Wars]] establishes that the Rangers trace part of their origin to Addermarch’s guerrilla fighters during the Broken Scales War, and [[Beryl]] establishes his leadership in the DR 1540s. The public paragraph omits this defining history; the shared planning block does not substitute for it. Copy-ready addition: “The Rangers trace part of their origin to the guerrilla fighters who resisted Avatus’s occupation of [[Addermarch]] during the [[Serpentine Wars]]. [[Beryl]] led the Rangers in the DR 1540s.” Keep the proposed merger of Addermarch and Isingue traditions in planning until separately adopted.
 - [ ] **Warning — coverage.established_fact_missing:** [[War of the Ashen Horde]] and [[Refounded Alliance of Aurbez]] establish the Rangers’ central part in Aurbez’s defense and coordination, while [[Session 130 (DuFr)]] records Cateline’s account of their longstanding charge to protect Isingue’s surviving magic. The overview reduces these defining responsibilities to general peacekeeping. Copy-ready addition: “The Rangers fought beside Aurbeze militias in the [[War of the Ashen Horde]] in DR 1720, helping forge the [[Refounded Alliance of Aurbez]]. Within the Alliance they serve as scouts, messengers, and coordinators of communal defense. They also preserved an untainted fragment of [[Isingue]]’s living soil-magic, the [[Heartroot]], at Beryl’s command, guarding it in Aurbez until it could be restored to its homeland.” This states the established role without disclosing the guarded valley’s location.
 - [ ] **Warning — coverage.later_material_change:** [[Battle of Heartroot Vale]] establishes the Rangers’ defense of the Heartroot in August DR 1749, and [[dunmari-frontier-138-session-recap]] (recap-005) records its return and a Ranger camp at Isingue. This materially changes their regional role and fulfills the earlier guardianship objective. Choose whether to update the account and `POV`, defer with the retained `status/gameupdate/dufr`, or intentionally retain the earlier snapshot and decide whether to remove that tag. Copy-ready later account: “In DR 1749, the Rangers fought alongside the Aurbeze defenders and the [[Dunmar Fellowship]] in the [[Battle of Heartroot Vale]], preserving the Heartroot from the Empress of Chaos. After the corruption at Isingue was destroyed, Rangers helped return the Heartroot to its ancient cistern and established a camp to protect it as the waters began to recover.” If retaining the earlier frame with dated layers, the battle sentence can use a `Date:1749-08-12` block. Do not assign the restoration an exact date block until the recap’s inferred September 19 date is accepted; its October endpoint is also tentative. Johanne’s continuing role needs review before broadening the present-tense leadership claim to DR 1749.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The Members and Historical Members query blocks both open with `%%^Campaign:None%%`; the adopted private sentinel is `%%^Campaign:none%%`. Copy-ready opener for each: `%%^Campaign:none%%`. Confirm equivalent filtering/export behavior before replacing these visibility controls; the query bodies and existing markers have been preserved.
 
 ### DM evidence
 - [[_DM_/_Dunmari Frontier/Session 129 - (Plaguelands)/The Story of Apollyon and Cha'mutte]]

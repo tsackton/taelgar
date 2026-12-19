@@ -106,6 +106,5 @@ Confident in their new understanding and alliances, the party withdrew, teleport
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes `Dunmari Frontier` as an alias. For the campaign field, use `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden ‘Detailed Summary’ after the narrative repeats the preparations, vulture scouting, ogre conversation and giant’s proposed sabotage. Retain any source-only observations for verification in a short editorial comment, then remove the repeated account.
 %%^End%%

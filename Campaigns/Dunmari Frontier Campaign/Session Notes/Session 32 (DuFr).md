@@ -86,6 +86,5 @@ The morning after the [[Feast of Bhishma]], the party leaves [[Karawa]]: [[Driko
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias “Dunmari Frontier”. Adopt the registry spelling with `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.prose_clarity:** In Kenzo’s account, the sentence ending “like [[Chardon]], the darker side of human nature” leaves the relationship between the shield and that darker side unclear. Check what the players understood the shield to protect against. If the intended reading is protection against that darker side, the closing phrase could read “protecting [[Drankor]], and perhaps its descendants like [[Chardon]], from the darker side of human nature.”
 %%^End%%

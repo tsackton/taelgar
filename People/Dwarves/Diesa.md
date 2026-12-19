@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T12:58:09-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: dwarf
 gender: female
 campaignInfo:
@@ -30,20 +30,4 @@ Diesa is a prominent and wealthy dwarf, one of the elite of [[Zarkandur]]. She i
 
 %%^povNotes:v1%%
 Temporal coverage: a late-1740s portrait of her wealth, family relationships, and home in Zarkandur, anchored by the December DR 1747 visit; earlier and later circumstances are not established.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter order and collection formatting.
-- Added persistent name metadata and a supported temporal viewpoint.
-- Normalized campaignInfo to grli and added knownTo: [grli].
-
-### Validated judgments
-- The family relationships and Zarkandur identity agree with [[Brelith]], [[Osrik]], and [[Great Library Session Notes - Arc 3]]. Other people named Diesa and a generic name-list occurrence do not establish facts about this person.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing generated encounter line uses `%%^Campaign:grli%%`; its canonical registry code is `grli`. Regenerate the line from campaignInfo or replace only the opening marker with `%%^Campaign:grli%%`, preserving the line and its boundaries. The generated header and visibility marker were retained for human review.
 %%^End%%

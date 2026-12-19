@@ -79,8 +79,6 @@ Temporal coverage: broadly modern before Cloudspinner's restoration in DR 1749, 
 
 - [ ] **Warning — metadata.whereabouts_conflict:** The current entries keep Cloudspinner in the Portable Hole through DR 1749-06-14 and begin her renewed Amberglow home on DR 1749-06-15. [[Session 123 (DuFr)]] instead places her release at the Prismwell on DR 1749-06-13, with the party leaving her in Amberglow on June 14. Reconcile those entries with the session chronology; a day-granularity candidate is `{type: home, start: 1749-06-13, location: Amberglow}` and `{type: away, start: 1749-06-01, end: 1749-06-13, location: Portable Hole}`. The same-day transition can be recorded in prose if needed. Preserve the earlier location history until separately checked; no date values were changed automatically.
 
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing campaign opener uses `DuFr`. [[Campaign Registry]] requires the lowercase canonical code `dufr`; replace the opener with `%%^Campaign:dufr%%` while keeping the same content and campaign restriction.
-
 - [ ] **Suggestion — editorial.prose_clarity:** The recollection contains the visible empty-name placeholder `<>, the Lady of the Lake`. It interrupts the list of defenders without supplying an identity. Either supply a supported name or retain the established title alone; the bounded replacement is `the Lady of the Lake, who drained the river of time`. Do not invent a personal name.
 
 ### DM evidence

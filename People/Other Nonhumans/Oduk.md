@@ -58,7 +58,6 @@ Temporal coverage: broadly modern demon identity, with a dated DR 1748 summoning
 ### Open findings
 
 - [ ] **Warning — temporal.date_visibility:** The `Date:1748-03-01` block exposes the summoning and April banishment before either happened: [[Fraternity of the Empty Moon]] dates the summoning to March 19, and [[Session 11 (DuFr)]] dates the banishment to April 12. For date-filtered publication, replace the opening marker with `%%^Date:1748-03-19%%`, close that block after the sentence ending “Dunmari frontier,” and place the following banishment sentence in a separate `%%^Date:1748-04-12%%` block. Preserve the prose and use the standard closing marker for each block. These visibility changes require human approval.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The final paragraph uses `%%^Campaign:dufr%%`. Replace that opening marker with `%%^Campaign:dufr%%`, retaining the enclosed paragraph and its closing boundary. The existing visibility marker is preserved for human review.
 
 ### DM evidence
 - [[_DM_/Timelines/NPC Travels]]

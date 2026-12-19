@@ -73,8 +73,6 @@ During the [[War of the Cloak]], Grash invaded [[Xurkhaz]] to seize the [[Cloak 
 ```
 
 - [ ] **Warning — correctness.cross_note_conflict:** The first two whereabouts entries put the Kharsan-to-Garamjala transition on `1748-11-28`, while [[War of the Cloak#Events in the War]] explicitly dates Grash's departure from Kharsan to `1748-11-27`. Confirm which date governs before changing the recorded journey. If the war timeline is adopted, replace just those two entries with `{type: away, start: 1747, end: 1748-11-27, location: Kharsan}` and `{type: away, start: 1748-11-27, end: 1748-12-05, location: Garamjala}`. The same timeline dates the army's arrival at Uzgukhar to December 15, whereas Grash's whereabouts there begin December 14; verify whether his individual movement differed before adjusting that boundary.
-- [ ] **Warning — metadata.names_unresolved_status:** The new primary name entry proposes `GRASH`: one syllable, initial `gr` as in grasp, short `a` as in ash, and final `sh` as in ship. No explicit name pronunciation or established source language was found in the reviewed evidence, so this is a cautious spelling-based proposal, not an adopted language rule. Accept or correct it; if accepted, use `pronunciation: GRASH` in frontmatter and change the persistent entry to `status: documented`.
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** Both generated interaction lines use `%%^Campaign:dufr%%`. The registry resolves that alias to `dufr`; replace each opening marker with `%%^Campaign:dufr%%`, preserving the enclosed text and closing markers. The existing generated header is otherwise left unchanged.
 
 ### DM evidence
 - [[_DM_/Timelines/NPC Travels]]

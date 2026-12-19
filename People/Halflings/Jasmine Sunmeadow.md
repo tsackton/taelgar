@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T12:58:09-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: halfling
 ancestry: null
 campaignInfo:
@@ -47,27 +47,4 @@ As of DR 1748, assumed to be a level 1 druid
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1748 portrait of Jasmine as a newly married adventurer beginning her travels, with selected childhood backstory; later adventures are not described.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter order and collection formatting.
-- Added knownTo: [dufr], persistent name metadata, and the supported DR 1748 viewpoint.
-- Repaired the missing subject and closing comma in “with her new husband, she is journeying.”
-
-### Validated judgments
-- Confirmed local evidence supports the existing positive dm_notes attestation; its contents remain outside this report.
-- [[Session 47 (DuFr)]] supports the marriage and beginning of the shared journey; incidental shipboard conversation does not require additional reference prose.
-
-### Open findings
-
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The authored campaign section begins with `%%^Campaign:dufr%%`; the canonical registry code is `dufr`. Replace that opening marker with `%%^Campaign:dufr%%`, retaining the existing boundaries and contents. This is proposed for human review because campaign markers control filtered visibility.
-
-### DM evidence
-- [[_DM_/Timelines/Old Timeline (Table)]]
-- [[_DM_/Timelines/Unified Timeline From OneNote]]
-- [[_DM_/_Dunmari Frontier/Campaign Outline - Arcs and Levels]]
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Road to Chardon (Session 42-47)/Emerald Song (OneNote)]]
 %%^End%%

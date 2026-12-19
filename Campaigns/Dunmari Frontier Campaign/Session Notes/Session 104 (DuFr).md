@@ -80,7 +80,6 @@ As they arrive back on [[Vindristjarna]], the ship has reached the jungles of th
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias “Dunmari Frontier”. Adopt the registry spelling with `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_date_ambiguity:** The narrative places the jade dream on the evening of May 15 and the sighting of the tower the following morning. The timeline places the sighting on May 15. Confirm the night of the dream. If the timeline is correct, change “the evening of May 15th” to “the evening of May 14th”.
 - [ ] **Warning — correctness.internal_conflict:** The timeline puts the stone golem fight on the morning of May 16. The narrative has the party defeat it before resting and retrieving the treasure the next morning. Confirm the order. If the narrative is correct, move “defeats a stone golem” to the May 15 evening entry and retain the treasure recovery on May 16.
 %%^End%%

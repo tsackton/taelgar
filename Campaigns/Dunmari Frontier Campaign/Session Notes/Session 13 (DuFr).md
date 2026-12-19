@@ -71,7 +71,6 @@ Returning to their horses, the party heads south in the few hours of afternoon l
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes the existing alias `Dunmari Frontier`. Use the canonical long name in frontmatter: `campaign: Dunmar Frontier`.
 - [ ] **Warning — correctness.internal_conflict:** Timeline calls the guardian a “giant metal construct”, while Summary and Narrative call it stone. The session transcript at u2533–u2534 explicitly describes stone. Replace “strange giant metal construct” with “a strange giant stone construct”.
 - [ ] **Warning — correctness.internal_conflict:** Summary locates the summoning circle “on a bridge”, while Narrative places it on the ground beside the river. The DM locates it on the sandy riverbank at u1680–u1681. Replace “on a bridge” with “on the riverbank beside a bridge”.
 %%^End%%

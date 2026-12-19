@@ -69,7 +69,6 @@ As the session ends, the party is setting up camp in a small canyon about 1 ½ m
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign registry recognizes “Dunmari Frontier” as an alias. Use the registered long name in this field: `campaign: Dunmar Frontier`.
 - [ ] **Warning — chronology.source_conflict:** The frontmatter and header start June 1, while the first timeline entry places departure on June 2. The transcript opens at dawn and records two overnight stops, allowing June 1–3 or June 2–4. [[Garret Tealeaf]] also dates the rescue differently. Reconcile the start, rescue, and closing dates together. Pending review: “The party rides out at dawn, reaches Bas Udda on the second day, and enters the lair on the third.”
 - [ ] **Warning — chronology.source_conflict:** The timeline puts the final retreat in the evening. The Session 30 transcript puts arrival at camp at about 1:30–2 p.m. Verify the intended watch before replacing “evening” with “early afternoon.”
 - [ ] **Warning — correctness.source_conflict:** The closing paragraph frees an old man from the table and leaves the chair enchanted. In the Session 30 transcript (u3441–u3509), the man is freed from the chair and the table stays enchanted. Confirm the furniture identities against [[Shandar]] and [[Kaya]] before revising the linked names. A neutral interim wording is “Seeker breaks one enchantment, freeing an old Dunmari man. The other piece of furniture remains enchanted.”

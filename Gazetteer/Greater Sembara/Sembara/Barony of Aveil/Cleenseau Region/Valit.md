@@ -28,7 +28,7 @@ A small village overseen by the castellan of the [[Manor of Valit]] of about 50 
 * Henri, Odette, and Reynard, the three millers
 * Julien Leclair, the steward to the temples, and his wife, a skilled carpenter
 
-%%^Campaign:None%%
+%%^Campaign:none%%
 ### People in, or based in Valit
 ```taelgar-index
 type: whereabouts
@@ -67,5 +67,4 @@ Temporal coverage: a DR 1720 village snapshot after Alix Degwyn’s June 12 inst
 
 - [ ] **Warning — editorial.prose_clarity:** The first paragraph ends “Just under the eaves of the [[Cleenseau Wood]], is another small ancient shrine to the Wildling, said to date back” with no date or completed claim. Complete it from established evidence, or use the bounded candidate “Just under the eaves of the [[Cleenseau Wood]] is another small ancient shrine to the Wildling.” This preserves the shrine without inventing an age.
 - [ ] **Warning — correctness.cross_note_conflict:** The village describes “the three mills” beside the brook, whereas [[Manor of Valit#Economy]] names a small papermill and “three other mills” grinding grain; that same source’s opening also says three mills. Confirm whether the papermill is included in the three or is a fourth mill before changing either account. Nearby review-comment candidate: `%% Mill count unresolved: [[Valit]] and the opening of [[Manor of Valit]] say three mills; [[Manor of Valit#Economy]] describes a papermill plus three other grain mills. Confirm whether these describe the same set. %%`
-- [ ] **Suggestion — syntax.noncanonical_campaign_block:** The existing `%%^Campaign:None%%` marker is a noncanonical spelling. Proposed marker: `%%^Campaign:none%%`, with its existing body and end marker preserved exactly. Apply only after human approval or proof of equivalent filtered visibility; this lint preserves the original sentinel.
 %%^End%%

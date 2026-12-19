@@ -147,6 +147,5 @@ Our session ended as the Empress of Chaos closed through the sky, leaving the pa
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The registry recognizes “Dunmari Frontier” as an alias. Use `campaign: Dunmar Frontier` in frontmatter.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The hidden “Detailed Summary” repeats the visible flight, worm capture, ambush and teleport. Retain the distinct tactical details as play notes and check “Pre-dawn Heartwood Preparation” against the session boundary before trimming the overlapping recap. The visible ending stops as the Empress approaches.
 %%^End%%

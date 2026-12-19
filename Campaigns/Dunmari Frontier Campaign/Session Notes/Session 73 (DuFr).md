@@ -86,6 +86,5 @@ With that, the party seems to be awake in the library. Using the Dream Mirror, t
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the registry alias Dunmari Frontier. Replace the field with `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.prose_clarity:** “The manages to quickly get everyone oriented” lacks a subject. Confirm who takes the lead. If it is the party acting together, use “The party manages to quickly get everyone oriented, however, and heads into the darkness of the library.”
 %%^End%%

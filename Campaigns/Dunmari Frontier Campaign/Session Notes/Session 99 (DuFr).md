@@ -206,6 +206,5 @@ The party sails westward into the night, guided by stars and seeking a portal to
 
 ### Open findings
 
-- [ ] **Suggestion — campaign.noncanonical_name:** The campaign field uses the recognized alias `Dunmari Frontier`. The registry gives `campaign: Dunmar Frontier`.
 - [ ] **Suggestion — editorial.prose_clarity:** The Transcript summaries use “Karkara Island,” “Pipa,” and “Martina” for the island, captain, and navigator named in the narrative. Preserve the summary as a source and append an editorial note: “The names Karkara Island, Pipa, and Martina in these summaries correspond to [[Calcara Island]], [[Pippa Goodbarrow]], and [[Martino]] in the session narrative.”
 %%^End%%
