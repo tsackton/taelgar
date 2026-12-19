@@ -27,7 +27,7 @@ Tim Sackton
 
 <!-- SLOT: session.pcs -->
 - [[Acescale]]
-- [[Gaudin]]
+- [[Gadin]]
 - [[Loria Underbough|Loria]]
 - [[Dilion]]
 <!-- /SLOT -->
@@ -37,7 +37,7 @@ Acescale, Gaudin, Loria, Dilion
 <!-- /SLOT -->
 
 <!-- SLOT: session.pcs_inline -->
-[[Acescale]], [[Gaudin]], [[Loria Underbough|Loria]], [[Dilion]]
+[[Acescale]], [[Gadin]], [[Loria Underbough|Loria]], [[Dilion]]
 <!-- /SLOT -->
 
 <!-- SLOT: session.session_number -->
@@ -102,7 +102,7 @@ Sunday, December 10, 2023
 
 <!-- SLOT: combat.summary -->
 - Distraction and Shade Ambush: pirate shades, pirate shadows. The party turns magical light and tinkering into a distraction that covers the rope ladder descent, then destroys the pirate shades and shadows in the lower cavern.
-- Human Guard Ambush: human guard. After [[Grimstone]] refuses to be lured out, the party stops the returning guard from raising help; he chases [[Gaudin]] into an ambush and is killed by the [[Steampup|steampup]].
+- Human Guard Ambush: human guard. After [[Grimstone]] refuses to be lured out, the party stops the returning guard from raising help; he chases [[Gadin]] into an ambush and is killed by the [[Steampup|steampup]].
 - Grimstone's Lab Fight: [[Grimstone]], stone spider swarm, stone wasp. The party kills [[Grimstone]], survives his animated stone spider swarm and stone wasp, and prevents [[Acescale]] from fully petrifying.
 <!-- /SLOT -->
 
@@ -131,11 +131,11 @@ Sunday, December 10, 2023
 - alchemist's tools: usable tools and glass vials recovered from the guard's supplies and later carried into Acescale's epilogue.
   - [[Perdoli Manor]], 1748-10-18
   - [[Grimstone's Lair|Grimstone's lair]] -> mountain road below [[Perdoli Manor]], 1748-10-19
-- half-drunk brandy: bottle from the guard's crate, used by [[Gaudin]] while preparing another disguise.
+- half-drunk brandy: bottle from the guard's crate, used by [[Gadin]] while preparing another disguise.
   - [[Perdoli Manor]], 1748-10-18
 - potion grenades: Grimstone's thrown fire, smoke, and animation potions used in the laboratory fights.
   - [[Perdoli Manor]], 1748-10-18
-- scroll of Cure Wounds: healing scroll from the prior crypt cache, given to [[Gaudin]] after the guard fight.
+- scroll of Cure Wounds: healing scroll from the prior crypt cache, given to [[Gadin]] after the guard fight.
   - [[Perdoli Manor]], 1748-10-18
 - potion bandolier: Grimstone's belt of throwable potions, discussed as an opening target before the assault.
   - [[Perdoli Manor]], 1748-10-18

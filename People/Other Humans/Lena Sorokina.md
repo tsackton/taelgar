@@ -7,6 +7,7 @@ ancestry: Urskan
 gender: female
 name: Lena Sorokina
 aliases: [Lena]
+pronunciation: "LYEH-nuh suh-ROH-kee-nuh"
 whereabouts: Zvervinka
 knownTo: [dufr]
 dm_owner: tim
@@ -14,6 +15,7 @@ dm_notes: important
 POV: 1740s
 ---
 # Lena Sorokina
+*(LYEH-nuh suh-ROH-kee-nuh)*
 > [!taelgar-header]
 > (human, Urskan, she/her, lives in Zvervinka)
 
@@ -28,8 +30,7 @@ Lena is a member of the magical [[Eyes of Vedmakov|Watchers]], known for her pol
  %%
 
 %%^Metadata:names:v1%%
-- {name: "Lena Sorokina",language: "Urskan",pronunciation: "LYEH-nuh suh-ROH-kee-nuh",notes: "Proposed from the Russian analogue for Urskan in [[Languages]], using the established Urskan context: softened initial l, first-syllable stress in Lena and second-syllable stress in Sorokina, short unstressed vowels, and k before ee. Exact in-world pronunciation and name language remain unconfirmed.",status: "proposed"}
-- {name: "Lena",role: "short form",language: "Urskan",pronunciation: "LYEH-nuh",notes: "Established short form in this note and Session 94 (DuFr); pronunciation proposed from the same Russian analogue as the full name.",status: "proposed"}
+- {name: "Lena Sorokina", language: "Urskan", pronunciation: "LYEH-nuh suh-ROH-kee-nuh", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -48,7 +49,6 @@ Temporal coverage: a DR 1740s portrait of Lena as a Watcher and political contac
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed pronunciation `LYEH-nuh suh-ROH-kee-nuh` in `Metadata:names:v1`. Proposed from the Russian analogue for Urskan in [[Languages]], using the established Urskan context: softened initial l, first-syllable stress in Lena and second-syllable stress in Sorokina, short unstressed vowels, and k before ee. Exact in-world pronunciation and name language remain unconfirmed. If accepted, copy it to frontmatter `pronunciation` and mark the name entry `documented`.
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary comment beginning “A woman walks in” contains a developed description that is absent from the visible portrait. Consider adopting this public-safe subset: “Lena has a pale, narrow face, mostly blond hair streaked with white, and nearly white eyes with small blue irises. She wears well-tailored, fur-lined light-blue clothing bearing the Watchers’ eye symbol.” This would make her recognizable beyond her political role. After deciding on the description, retain only useful source or scene guidance from the raw excerpt; do not publish its incidental dialogue as biography.
 
 ### DM evidence

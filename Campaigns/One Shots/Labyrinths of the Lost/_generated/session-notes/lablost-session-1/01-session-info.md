@@ -27,7 +27,7 @@ Tim Sackton
 
 <!-- SLOT: session.pcs -->
 - [[Acescale]]
-- [[Gaudin]]
+- [[Gadin]]
 - [[Loria Underbough|Loria]]
 - [[Dilion]]
 <!-- /SLOT -->
@@ -37,7 +37,7 @@ Acescale, Gaudin, Loria, Dilion
 <!-- /SLOT -->
 
 <!-- SLOT: session.pcs_inline -->
-[[Acescale]], [[Gaudin]], [[Loria Underbough|Loria]], [[Dilion]]
+[[Acescale]], [[Gadin]], [[Loria Underbough|Loria]], [[Dilion]]
 <!-- /SLOT -->
 
 <!-- SLOT: session.session_number -->
@@ -108,7 +108,7 @@ Sunday, November 12, 2023
   - [[Perdoli Manor]], 1748-10-17
 - Acescale's playing cards: Reclaimed from the goblin loot after the first battle.
   - [[Perdoli Manor]], 1748-10-17
-- silver ring with weathered pearl: Recovered among the stolen gear and identified by [[Gaudin]] as his.
+- silver ring with weathered pearl: Recovered among the stolen gear and identified by [[Gadin]] as his.
   - [[Perdoli Manor]], 1748-10-17
 - stolen rations and brandy: The goblin guard room holds scavenged food, drink, and signs of repeated prisoner raids.
   - [[Perdoli Manor]], 1748-10-17

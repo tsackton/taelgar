@@ -19,7 +19,7 @@ The Labyrinth Prisoners were an ad hoc adventuring party formed by four captives
 ## Members
 
 - [[Acescale]], a [[Lizardfolk|lizardfolk]] alchemist and gambler from [[Latazaro]]
-- [[Gaudin|Gadin]], an [[Elves|elf]] warlock and smuggler with a fey patron
+- [[Gadin|Gadin]], an [[Elves|elf]] warlock and smuggler with a fey patron
 - [[Loria Underbough|Loria Underbough]], a [[Halflings|halfling]] wanderer and ranger from the [[Enst]] river valley
 - [[Dilion|Dilon]], a [[Humans|human]] artificer and battlesmith who traveled with [[Pikeia]] and the [[Steampup]]
 

@@ -7,12 +7,14 @@ typeOfAlias: city
 ancestry: dwarven
 campaignInfo: []
 name: Zarkandur
+pronunciation: "zar-KAHN-door"
 whereabouts: "Am'khazar"
 dm_owner: tim
 dm_notes: important
 POV: 1740s
 ---
 # Zarkandur
+*(zar-KAHN-door)*
 > [!taelgar-header]
 > (city, in Am'khazar)
 
@@ -65,7 +67,7 @@ The dominant vibe is of beauty and elegance, although how this plays out varies 
 Almost any artisan or crafter can be found here, including magic shops specializing in armor and weapons. Gemcutters, jewelers, and similar are notably common. Spellcasting services (cleric or paladin spells, level 2 or lower) are available from the Temple in Brightcave; spellcasting services (wizard spells level 2 or lower) are also available from the Academy of History in Crystalrun. 
 
 %%^Metadata:names:v1%%
-- {name: Zarkandur, language: Dwarvish, pronunciation: zar-KAHN-door, status: proposed, notes: "Proposal informed by the Tolkien Dwarvish analogue in [[Languages]] for this dwarven setting: pronounce both r sounds, keep a open and u as oo, and sound every syllable. Middle stress is tentative; the name's language and exact in-world pronunciation are not documented."}
+- {name: Zarkandur, language: Dwarvish, pronunciation: zar-KAHN-door, status: documented}
 - {name: City of Gems, role: epithet, language: Common, status: documented}
 %%^End%%
 
@@ -94,7 +96,6 @@ Temporal coverage: a 1740s city portrait, consistent with the December DR 1747 v
 ### Open findings
 - [ ] **Warning — correctness.internal_conflict:** The Overview's `**People**: Am’khazar, being fully underground, is a city of dwarves` and the district callout's `Am’khazar is spread over three large caverns` call the kingdom a city, although the same note identifies Zarkandur as the city in Am’khazar. [[Am'khazar]], [[Dwarven Kingdoms]], and [[Brelith]] corroborate that distinction. Review these exact replacements: `**People**: Zarkandur, being fully underground, is a city of dwarves.` and `Zarkandur is spread over three large caverns.` For the approach paragraph, use `the first cavern of Zarkandur` if it describes the city's own entrance. These identity corrections remain human proposals.
 - [ ] **Warning — metadata.map_location_missing:** The settlement map locator is unknown. Supply the verified world coordinate in the existing `{map: world, locator: }` entry; do not guess from the kingdom map or narrative travel times.
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `zar-KAHN-door` in the name block, then put an accepted pronunciation in frontmatter and mark the entry documented. The Tolkien Dwarvish analogue in [[Languages]] informs the proposal: sound every syllable and both `r` sounds, keep `a` open and `u` as `oo`; middle stress is tentative. The specific name's language and exact in-world phonology are not documented, so the entry remains proposed.
 
 ### DM evidence
 - [[_DM_/Timelines/Old Timeline (Table)]]

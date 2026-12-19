@@ -4,19 +4,21 @@ lintVersion: "3.5"
 tags: [person, status/check/lint]
 species: giant
 name: Dhrukmir
+pronunciation: "DROOK-meer"
 knownTo: [dufr]
 dm_owner: tim
 dm_notes: important
 POV: 1749
 ---
 # Dhrukmir
+*(DROOK-meer)*
 > [!taelgar-header]
 > (giant)
 
 The ruler of [[Ulgrathar]], obsessed with [[chalyte]].
 
 %%^Metadata:names:v1%%
-- {name: "Dhrukmir", language: "unknown", pronunciation: "DROOK-meer", status: "proposed", notes: "Pronunciation awaits human review of the available source material; no public pronunciation is recorded. The reading follows the DM notes for Session 128."}
+- {name: "Dhrukmir", language: "Giant", pronunciation: "DROOK-meer", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -38,7 +40,6 @@ Temporal coverage: a pre-defeat DR 1749 snapshot of Dhrukmir as ruler of Ulgrath
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Dhrukmir has no accepted pronunciation in the shared note, and the available recorded pronunciation is in local-only evidence. Review that source and explicitly adopt a pronunciation before changing the name entry from `unresolved`; private source wording has not been copied into shared metadata.
 
 - [ ] **Warning — coverage.established_fact_missing:** [[Session 127 (DuFr)]] establishes that Dhrukmir was a rogue stone giant who took over [[Ulgrathar]], controlled and enslaved its giants, and enforced his rule with a chalyte-powered death ray. The generic ruler description omits the defining nature of his rule. Copy-ready candidate for the historical frame: “Dhrukmir is a stone giant who seized [[Ulgrathar]] and enslaved its giant population, enforcing his rule with the chalyte-powered weapon [[Dauthleiptr|Dauðleiptr]].”
 

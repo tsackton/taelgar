@@ -8,6 +8,7 @@ campaignInfo:
   - {campaign: dufr, person: Riswynn, type: met, date: 1748-05-31}
 player: Isaac Sackton
 name: Eva
+pronunciation: "EH-vah"
 affiliations:
   - {org: "Oskar's Companions", title: One}
 whereabouts:
@@ -18,13 +19,14 @@ dm_notes: none
 POV: 1748
 ---
 # Eva
+*(EH-vah)*
 > [!taelgar-header]
 > (elf, she/her)
 
 Eva is an elven druid, known to travel with [[Ghemdorn]]. 
 
 %%^Metadata:names:v1%%
-- {name: Eva, language: Elvish, pronunciation: EH-vah, status: proposed, notes: "Elven druid. Read both vowels distinctly, with the final a as in [[Eira]]."}
+- {name: Eva, language: Elvish, pronunciation: EH-vah, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -9,6 +9,7 @@ campaignInfo:
 born: 1729
 gender: male
 name: Dag Hardstone
+pronunciation: "DAHG"
 affiliations:
   - {type: primary, org: Hardstones}
 whereabouts: Tokra
@@ -18,6 +19,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Dag Hardstone
+*(DAHG)*
 > [!taelgar-header]
 > (dwarf, he/him, b. 1729, lives in Tokra)
 
@@ -32,7 +34,7 @@ Kid, not yet learned his caste. Cursed by lycanthropy and cured by Delwath. As o
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Dag Hardstone", language: "Dwarvish", pronunciation: "DAHG", notes: "Using the Tolkien Dwarvish analogue in Languages: an open ah vowel and hard g in Dag; the translated clan name uses ordinary English Hardstone. The exact in-world vowel is unconfirmed. Dag is a child-name form in Dwarves; this note describes him before his naming pilgrimage.", status: "proposed"}
+- {name: "Dag Hardstone", language: "Dwarvish", pronunciation: "DAHG", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,7 +52,6 @@ Temporal coverage: Dag as a young member of the Hardstone clan in the late 1740s
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `DAHG` in `Metadata:names:v1`. [[Dwarves]] lists Dag as a child-name form and explains that clan names are commonly translated into the trade tongue. The Tolkien Dwarvish analogue in [[Languages]] supports a tentative open ah vowel and hard g; Hardstone uses ordinary English pronunciation. This is an analogue-informed proposal, not an adopted in-world rule. If accepted, copy `pronunciation: DAHG` to frontmatter and change the entry to `status: documented`; otherwise amend the proposal.
 - [ ] **Suggestion — editorial.shared_material_redundant:** In the ordinary `One Note` comment, “Cursed by lycanthropy and cured by Delwath.” repeats the immediately preceding campaign paragraph. Remove only that sentence, retaining the distinct caste and dated readiness notes. Leave the distinct remainder in its current private comment; no public promotion is proposed.
 
 ### DM evidence

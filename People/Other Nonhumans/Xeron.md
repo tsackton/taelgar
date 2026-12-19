@@ -6,6 +6,7 @@ species: aboleth
 campaignInfo:
   - {campaign: dufr, person: Riswynn, type: discovered, date: 1748-05-10}
 name: Xeron
+pronunciation: "ZEHR-on"
 whereabouts:
   - {type: home, location: Yuvanti Mountains}
 knownTo: [dufr]
@@ -14,6 +15,7 @@ dm_notes: none
 POV: modern
 ---
 # Xeron
+*(ZEHR-on)*
 > [!taelgar-header]
 > (aboleth, lives in Yuvanti Mountains)
 
@@ -33,7 +35,7 @@ Introduced in: [[Ep 1 Chuul]]:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Xeron, language: unknown, pronunciation: "ZEHR-on", notes: "Cautious spelling-based proposal: initial x as z, short eh, and first-syllable stress; no name-specific pronunciation or language is established.", status: proposed}
+- {name: Xeron, language: unknown, pronunciation: "ZEHR-on", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -55,6 +57,5 @@ Temporal coverage: a broadly modern reference to the ancient aboleth beneath the
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise the proposed `ZEHR-on`. Neither [[Oskar in Tharn Todor]] nor [[Ep 1 Chuul]] records a pronunciation or name language; this is a cautious spelling-based reading with initial x as z, short eh, and first-syllable stress. If accepted, set frontmatter `pronunciation: ZEHR-on` and the name entry to `status: documented`.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The opening DM-comment sentence “An ancient aboleth, now more stone than anything else, that no longer cares to meddle in the world” and the later “Vibe: a crystallized aboleth that no longer cares to meddle in the world” repeat the visible description. Remove those two duplicate sentences/lines while retaining the source pointer, the separate geological hypothesis, and the remaining DM/source notes in the hidden comment. This bounded split preserves distinct private guidance without maintaining two copies of the public description.
 %%^End%%

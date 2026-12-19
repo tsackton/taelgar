@@ -1,11 +1,12 @@
 ---
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 ancestry: Urskan
 gender: male
 name: Roman
+pronunciation: "rah-MAHN"
 affiliations:
   - {place: The Silver Wolf, type: leader, title: Owner}
 whereabouts: Zvervinka
@@ -15,6 +16,7 @@ dm_notes: color
 POV: 1749
 ---
 # Roman
+*(rah-MAHN)*
 > [!taelgar-header]
 > (human, Urskan, he/him, lives in Zvervinka)
 
@@ -27,28 +29,10 @@ Roman is a dapper, silver-haired gentleman who runs [[The Silver Wolf]], a high-
 %%SECRET[v2:ee7d418238381cb0a3cc30b65a1a6e40]%%
 
 %%^Metadata:names:v1%%
-- {name: "Roman", language: "Urskan", pronunciation: "rah-MAHN", status: "proposed", notes: "Proposed from the Russian analogue for Urksan in [[Languages]]: stress the second syllable, reduce the first o toward ah, and retain the r and n consonants; exact in-world pronunciation is unrecorded."}
+- {name: "Roman", language: "Urskan", pronunciation: "rah-MAHN", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1749 portrait of the Silver Wolf's proprietor in Zvervinka; earlier and later ownership and life stages are not established.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added supported name, campaign-knowledge, and temporal metadata; recorded the name pronunciation for human review.
-
-### Validated judgments
-- Sessions 94–95 support the innkeeper portrait and `knownTo: [dufr]`; routine dealings do not require a campaign log here.
-- Confirmed local DM sources support the positive attestation. The SECRET block was reviewed without copying its contents.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm the proposed pronunciation `rah-MAHN` in `Metadata:names:v1`. Proposed from the Russian analogue for Urksan in [[Languages]]: stress the second syllable, reduce the first o toward ah, and retain the r and n consonants; exact in-world pronunciation is unrecorded. If accepted, copy it to frontmatter `pronunciation` and change the entry to `status: documented`; otherwise supply the preferred pronunciation.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 94 - DM Notes]]
-- [[_DM_/_Dunmari Frontier/Session 83-97 (Ursk)/Session 95 - DM Notes]]
-%%^End%%

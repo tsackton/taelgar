@@ -27,7 +27,7 @@ Tim Sackton
 
 <!-- SLOT: session.pcs -->
 - [[Acescale]]
-- [[Gaudin]]
+- [[Gadin]]
 - [[Loria Underbough|Loria]]
 - [[Dilion]]
 <!-- /SLOT -->
@@ -37,7 +37,7 @@ Acescale, Gaudin, Loria, Dilion
 <!-- /SLOT -->
 
 <!-- SLOT: session.pcs_inline -->
-[[Acescale]], [[Gaudin]], [[Loria Underbough|Loria]], [[Dilion]]
+[[Acescale]], [[Gadin]], [[Loria Underbough|Loria]], [[Dilion]]
 <!-- /SLOT -->
 
 <!-- SLOT: session.session_number -->

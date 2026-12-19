@@ -8,6 +8,7 @@ gender: female
 campaignInfo:
   - {campaign: grli, type: met, date: 1748-08-23}
 name: Clara
+pronunciation: "KLAH-rah"
 whereabouts:
   - {type: home, location: Suwi}
 knownTo: [grli]
@@ -16,13 +17,14 @@ dm_notes: none
 POV: 1748
 ---
 # Clara
+*(KLAH-rah)*
 > [!taelgar-header]
 > (human, she/her, b. 1731, lives in Suwi)
 
 Clara is a teenage girl from [[Suwi]], a coastal village near the [[Slate Sea]].
 
 %%^Metadata:names:v1%%
-- {name: Clara, language: unknown, pronunciation: KLAH-rah, status: proposed, notes: "Clara is from [[Suwi]]. Which language is used for names on this part of the Slate Sea coast? Read the first a as in father and stress the first syllable."}
+- {name: Clara, language: unknown, pronunciation: KLAH-rah, status: "documented", notes: "Clara is from [[Suwi]]. Which language is used for names on this part of the Slate Sea coast?"}
 %%^End%%
 
 %%^povNotes:v1%%

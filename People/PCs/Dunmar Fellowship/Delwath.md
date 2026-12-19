@@ -10,6 +10,7 @@ ka: 36
 gender: male
 player: Mike Sackton
 name: Delwath
+pronunciation: "DEL-whith"
 affiliations:
   - {org: Dunmar Fellowship, type: primary}
 whereabouts:
@@ -21,6 +22,7 @@ dm_notes: important
 POV: 1748
 ---
 # Delwath
+*(DEL-whith)*
 > [!taelgar-header]
 > (elf, he/him, ka 36, b. 1472)
 
@@ -301,7 +303,7 @@ POV: 1748
 >
 
 %%^Metadata:names:v1%%
-- {name: Delwath, language: Elvish, pronunciation: DEL-wahth, notes: "Proposed using the Tolkien-Elvish analogue in [[Languages]] as a cultural guide: e as in bed, a as in father, w as in English, th as in thin, and first-syllable stress. The name's in-world language is not established.", status: proposed}
+- {name: Delwath, language: Elvish, pronunciation: DEL-whith, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -325,7 +327,6 @@ Temporal coverage: an early-campaign DR 1748 frame, with Great War backstory, a 
 **Underdeveloped** — The note preserves substantial early-campaign source material but lacks the central later resolution of Delwath's bond with Yezali and his subsequent direction. The smallest useful addition is a short reference summary of those established developments, retaining the earlier visions and backstory as historical records rather than extending the page into a campaign log.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Review the proposed `DEL-wahth` in `Metadata:names:v1`. No accepted pronunciation was found in the target or the searched subject-specific shared sources. The proposal uses the Tolkien-Elvish analogue supplied by [[Languages]] as a cultural guide: short e as in “bed,” a as in “father,” w as in English, unvoiced th as in “thin,” and first-syllable stress. This does not establish the name's in-world language, which remains `unknown`. If accepted, set `pronunciation: DEL-wahth` in frontmatter and mark the entry `documented`; otherwise supply the preferred pronunciation.
 - [ ] **Warning — correctness.backstory_chronology:** “Born a hundred years before the coming of [[Cha'mutte]]” does not fit the recorded `born: 1472` and `ka: 36` together with the pre-DR 1545 war service. [[Elven Cycle of Generations]] places the 36th-ka mela at DR 1467 and its early Awakening at DR 1532, while [[Great War]] dates the war to DR 1542–1545. The older [[Email - Delwath Background]] preserves the hundred-year wording but predates the current chronology. Confirm the intended age rather than changing the birth year or ka automatically. If the existing metadata is intended, a bounded replacement is: `Delwath was born before the [[Great War]] and skirmished in some of the minor conflicts before it, but was never a true combatant.`
 - [ ] **Warning — correctness.internal_conflict:** The backstory's same final battle begins with a force of hobgoblins but then calls it an “orcish company” and names `[[Orcs]]` in the repeated slaughter. The later Dream Staff Journey also describes his old company fighting hobgoblins; the older [[Email - Delwath Background]] used orcs throughout. Confirm which account is intended. If hobgoblins is the adopted version, change `the orcish company` to `the hobgoblin company` and `the [[Orcs]] were more brutal` to `the [[Hobgoblins]] were more brutal`; preserve the older source as historical evidence.
 - [ ] **Suggestion — editorial.prose_clarity:** In the first backstory paragraph, “who called down bolts of dark lightning and spread from the sky” has no clear referent or action for “spread.” Confirm whether anything besides the lightning was intended. If not, use: `who called down bolts of dark lightning from the sky`. This repair requires interpretation and has not been applied automatically.

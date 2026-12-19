@@ -6,6 +6,7 @@ species: human
 ancestry: Urskan
 gender: male
 name: Olen Vrask
+pronunciation: "OH-lehn VRAHSK"
 affiliations: [Rodnya Voknaz]
 knownTo: [dufr]
 dm_owner: tim
@@ -13,6 +14,7 @@ dm_notes: important
 POV: 1749
 ---
 # Olen Vrask
+*(OH-lehn VRAHSK)*
 > [!taelgar-header]
 > (human, Urskan, he/him)
 
@@ -25,7 +27,7 @@ Olen is a secretary and scribe for [[Branek Mirov]].
 %%SECRET[v2:319a69fa3cd9cdac63e83f0f88c0f88a]%%
 
 %%^Metadata:names:v1%%
-- {name: Olen Vrask, language: Urskan, pronunciation: OH-lyehn VRAHSK, status: proposed, notes: "Proposal informed by his Urskan cultural context and the Russian analogue in [[Languages]]; the name's language and initial stress in Olen are unconfirmed."}
+- {name: Olen Vrask, language: Urskan, pronunciation: OH-lehn VRAHSK, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -50,7 +52,6 @@ Temporal coverage: a DR 1749 portrait of Olen as Branek Mirov's secretary and sc
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Review `OH-lyehn VRAHSK`. The proposal uses the Russian analogue for Urskan in [[Languages]]: a full stressed o, a softened l before e, an ah vowel in Vrask, and retained vr/sk consonant clusters. Initial stress in Olen is conjectural; neither exact in-world phonology nor the name’s source language is documented. Accept into frontmatter and mark the entry documented, or replace the proposal.
 - [ ] **Warning — coverage.later_material_change:** The current one-line description as Branek’s secretary omits his consequential independent role in [[Session 95 (DuFr)]] and [[Session 97 (DuFr)]]. Candidate addition: `In May 1749, Olen recruited the [[Dunmar Fellowship]] to kill [[Rhodar von Glauer]], seeking to prevent an alliance between the vampire lord and [[Rodnya Kinzal]] and to change the political position of [[Rodnya Voknaz]]. After the Fellowship brought proof of the vampire’s defeat, Olen delivered the promised [[Jade Piece of Rai's Hand]].` This records the demonstrated bargain without asserting that he became the Rodnya’s leader. Choose to adopt the update with the appropriate temporal framing, defer it and retain `status/gameupdate/dufr`, or deliberately preserve the earlier portrait and reconsider that tag; no status or prose change was applied.
 
 ### DM evidence

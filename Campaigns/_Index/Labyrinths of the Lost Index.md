@@ -27,7 +27,7 @@ campaign: lablost
 | Player | Player role | Role source | Characters |
 | --- | --- | --- | --- |
 | Dylan | Core | PC notes | [[Dilion]] (member, party affiliation)<br>[[Pikeia]] (companion, party affiliation)<br>[[Steampup]] (companion, party affiliation) |
-| John Leeker | Core | PC notes | [[Gaudin]] (member, party affiliation) |
+| John Leeker | Core | PC notes | [[Gadin]] (member, party affiliation) |
 | Phil Grayson | Core | PC notes | [[Acescale]] (member, party affiliation) |
 | Sara Smith | Core | PC notes | [[Loria Underbough]] (member, party affiliation) |
 

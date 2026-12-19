@@ -7,12 +7,14 @@ typeOfAlias: secretive magocracy
 campaignInfo: []
 name: Ursk
 aliases: [Urskan]
+pronunciation: "URSK"
 whereabouts: Northern Green Sea
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Ursk
+*(URSK)*
 > [!taelgar-header]
 > (secretive magocracy, in Northern Green Sea)
 
@@ -112,7 +114,7 @@ Notes from GDrive, might not be accurate:
 %%
 
 %%^Metadata:names:v1%%
-- {name: Ursk, language: Urskan, pronunciation: OORSK, status: proposed, notes: "Proposal informed by the Urskan cultural context and the Russian analogue in [[Languages]]: u is read as oo in food, r may be lightly rolled, and the final sk cluster is retained, producing one syllable."}
+- {name: Ursk, language: Urskan, pronunciation: URSK, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -137,7 +139,6 @@ Temporal coverage: broadly modern geography and trade, with attributed regional 
 **Underdeveloped** — The visible article offers geography and trade but lacks the established eight-rodnya government, magical guard, and relationship with the Vargaldi/novja. It also omits the documented spring DR 1749 political and western-border changes. Add a short sourced institutions/people section and choose a dated treatment of the later changes; no general origin story or religion needs to be invented for this bounded repair.
 
 ### Open findings
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or revise the persistent proposal `OORSK`, one syllable, with `oo` as in “food,” an optionally lightly rolled `r`, and the final `sk` cluster retained. The strongest available basis is the Urskan cultural context and the Russian analogue supplied by [[Languages]]; neither the name's source language nor an exact in-world pronunciation is established. If accepted, add `pronunciation: OORSK` to frontmatter and mark the primary name entry `documented`, or replace the proposal with the intended reading.
 
 - [ ] **Warning — coverage.established_fact_missing:** The opening presents wizard rule only as rumor and the visible article does not identify its central institutions or constituent peoples. [[Rodnya]] establishes the eight ruling magical bloodlines, their invitation-based membership and collective defense; [[Eyes of Vedmakov]] identifies the magical guard; [[Vargaldi]] establishes settlement in Ursk and acceptance of the krev for protection. Copy-ready bounded addition: “Ursk is ruled by eight secretive magical bloodlines, the [[Rodnya|rodnye]], whose leaders cooperate to govern and defend the country. Membership is by invitation. The [[Eyes of Vedmakov]], also called the Watchers or Okolov, serve as Ursk's secret magical guard. Many [[Vargaldi]] have settled in Ursk, accepting the limitations of the krev rite in exchange for safety; others trade monster parts at [[Zvervinka]].” For the historical term, [[Philosopher's Information Concerning Rodnya Voknaz|the Forgotten Chronicler]] reports that Ursk expanded after the Great War and calls the incorporated Vargaldi the novja, or “new people.” Keep that history attributed if added; do not promote the detailed ritual drafts as established canon.
 

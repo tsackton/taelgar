@@ -8,6 +8,7 @@ campaignInfo: []
 born: 1695
 gender: female
 name: Kassi
+pronunciation: "kah-SEE"
 affiliations:
   - {org: Lakan Monastery, title: Librarian}
 whereabouts: Lakan Monastery
@@ -17,6 +18,7 @@ dm_notes: color
 POV: 1740s
 ---
 # Kassi
+*(kah-SEE)*
 > [!taelgar-header]
 > (human, Dunmari, she/her, b. 1695, lives in Lakan Monastery)
 
@@ -37,7 +39,7 @@ Has promised information and research on Rai, Anida/Yezali, and maps of the Tokr
 %%
 
 %%^Metadata:names:v1%%
-- {name: Kassi, language: unknown, pronunciation: kah-SEE, notes: "Pronunciation awaits human adoption; no accepted pronunciation or name-language attribution is recorded in the shared sources. The Lakan Monastery notes put the stress on the second syllable. The final i is read as ee.", status: proposed}
+- {name: Kassi, language: Dunmari, pronunciation: kah-SEE, status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -58,7 +60,6 @@ Temporal coverage: a 1740s portrait of Kassi as the Lakan Monastery's librarian 
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Kassi's pronunciation and the source language of her name are not accepted in shared name metadata. Review the linked DM evidence and adopt a complete pronunciation before replacing the unresolved entry. The [[Languages]] Dunmari analogue alone cannot settle the name's intended vowels and stress; no private pronunciation detail has been copied here. After deciding, add the accepted pronunciation to frontmatter and the name entry, set `status: documented`, and retain `language: unknown` unless its attribution is established.
 - [ ] **Suggestion — editorial.public_material_candidate:** The ordinary `notes` comment contains a coherent character description in “Shy, reclusive, hides in the library a lot” and “Deeply religious and dedicated to Laka; takes an intellectual form for her.” This public-safe description would distinguish her beyond her job and relationship, but its placement in shared notes does not establish adoption. If intended, add: “Kassi is shy and reclusive, spending much of her time in the library. Her devotion to [[Laka]] takes an intellectual form.” Keep the dated PC interactions as private reference notes, and retain any useful portrayal guidance separately from the adopted sentences and the repeated librarian/partner identification.
 
 ### DM evidence

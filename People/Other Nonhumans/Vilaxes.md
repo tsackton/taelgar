@@ -8,6 +8,7 @@ died: 1748-03-17
 campaignInfo:
   - {campaign: grli, type: killed, date: 1748-03-17}
 name: Vilaxes
+pronunciation: "vil-AK-seez"
 whereabouts:
   - {type: home, end: 1748-03-17, location: Goldpeak Mountain, alias: the lower Goldpeak ruins}
 knownTo: [grli]
@@ -16,6 +17,7 @@ dm_notes: none
 POV: 1748
 ---
 # Vilaxes
+*(vil-AK-seez)*
 > [!taelgar-header]
 > (aberration, d. 1748)
 
@@ -37,7 +39,7 @@ In the spring of DR 1748, [[Cassia]], [[Alton]], and [[Brottor]], a small group 
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Vilaxes", language: "unknown", pronunciation: "vil-AK-seez", status: "proposed", notes: "Cautious spelling-based proposal: initial v, short i and a, x as ks, final es as eez, and stress on the middle syllable; no established name language or pronunciation rule was found."}
+- {name: "Vilaxes", language: "unknown", pronunciation: "vil-AK-seez", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -56,7 +58,6 @@ Temporal coverage: a retrospective DR 1748 account of Vilaxes in the lower Goldp
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** The name block proposes `vil-AK-seez`, a cautious spelling-based reading with short i and a, x as ks, final es as eez, and middle-syllable stress. No established name language or stronger pronunciation rule was found in the reviewed sources. Confirm or replace this proposal; if accepted, copy it to frontmatter and mark the entry documented.
 - [ ] **Suggestion — editorial.shared_material_redundant:** The `Campaign:none` section titled “AI Vault Summary” substantially repeats the public account of Vilaxes’s lair, dominated kobolds, ambitions, statue, and defeat. Remove the repeated summaries, retaining the two source links ([[Great Library Session Notes - Arc 4]] and [[Goldpeak Mines - DM Notes]]) as a compact source-pointer comment. If the distinct remaining private minion guidance is useful, keep only that guidance in a separate bounded `Campaign:none` section; the ancillary combat details need not be added to the public reference note.
 - [ ] **Suggestion — syntax.noncanonical_campaign_block:** The generated header uses `Campaign:GL`; [[Campaign Registry]] specifies `Campaign:grli`. Replace the existing marker’s code with `grli` when regenerating the header; preserve the block’s boundaries.
 %%^End%%

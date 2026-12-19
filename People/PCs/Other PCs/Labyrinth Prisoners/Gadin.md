@@ -8,7 +8,7 @@ gender: male
 player: John Leeker
 ddbLink: https://www.dndbeyond.com/characters/112503920
 name: Gadin
-aliases: [Gaudin]
+pronunciation: "GAH-din"
 affiliations:
   - {org: Labyrinth Prisoners, type: primary}
 whereabouts:
@@ -21,6 +21,7 @@ dm_notes: none
 POV: 1748
 ---
 # Gadin
+*(GAH-din)*
 > [!taelgar-header]
 > (elf, he/him, ka 37)
 
@@ -31,8 +32,7 @@ Gadin was captured after leaving the fishing village of [[Redes]] to meet a cont
 After escaping the manor, Gadin left with old pirate maps and an eye toward the smuggling routes and hideouts they revealed.
 
 %%^Metadata:names:v1%%
-- {name: "Gadin", language: "Elvish", pronunciation: "GAH-deen", notes: "The current article uses Gadin; the filename and session links also preserve Gaudin. Proposal adapts the Tolkien-Elvish cultural naming analogue in [[Languages]], with hard g, open a, clear i (ee), and first-syllable stress.", status: "proposed"}
-- {name: "Gaudin", role: "alternate spelling", language: "Elvish", pronunciation: "GOW-deen", notes: "The existing alias and [[Labyrinths of the Lost - Session 1]] record this spelling. Proposal uses the Tolkien-Elvish analogue in [[Languages]], treating au as the ow in cow, with hard g, clear i (ee), and initial stress; whether this spelling has the same spoken form as Gadin requires human confirmation.", status: "proposed"}
+- {name: "Gadin", language: "Elvish", pronunciation: "GAH-din",  status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

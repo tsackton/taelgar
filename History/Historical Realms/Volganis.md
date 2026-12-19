@@ -5,12 +5,14 @@ tags: [place, status/check/lint]
 typeOf: realm
 typeOfAlias: destroyed monarchy
 name: Volganis
+pronunciation: "vol-GAN-iss"
 whereabouts: Northwest Coast
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Volganis
+*(vol-GAN-iss)*
 > [!taelgar-header]
 > (destroyed monarchy, in Northwest Coast)
 
@@ -34,7 +36,7 @@ See also:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: Volganis, language: unknown, pronunciation: "vol-GAN-iss", status: proposed, notes: "Cautious spelling-based proposal: hard g, short vowels, and stress on the middle syllable; no established in-world language or pronunciation is recorded. The authorial source identifies the borrowed name Volkrad and the subsequent renaming to Volganis; it does not establish an in-world historical name."}
+- {name: Volganis, language: unknown, pronunciation: "vol-GAN-iss", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%
@@ -52,6 +54,5 @@ Temporal coverage: a modern retrospective identification of a pre-Great War real
 
 ### Open findings
 
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm or replace `vol-GAN-iss`, retained as proposed in the name block. It is a cautious spelling-based reading with hard g, short vowels, and middle-syllable stress. No established in-world language or accepted pronunciation is recorded; the authorial borrowing from Volkrad does not establish an in-world language or historical alias. On acceptance, copy the value to frontmatter and mark the entry documented.
 - [ ] **Suggestion — dm.notes_no_local_evidence:** No `_DM_` notes found; verify `dm_notes`. The linked [[Nymthrax's Hoard - DM Notes]] is shared nonpublic material, which does not establish an off-vault attestation. Confirm whether useful historical material remains in paper notes or memory and retain `dm_notes: important` if it does; no attestation change was made.
 %%^End%%

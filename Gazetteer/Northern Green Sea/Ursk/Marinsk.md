@@ -1,16 +1,18 @@
 ---
 lintedAt: "2026-10-20T11:59:58-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/lint]
+tags: [place]
 typeOf: settlement
 typeOfAlias: city
 name: Marinsk
+pronunciation: "muh-REENSK"
 whereabouts: Ursk
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Marinsk
+*(muh-REENSK)*
 > [!taelgar-header]
 > (city, in Ursk)
 
@@ -32,25 +34,10 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Marinsk",language: "Urskan",pronunciation: "muh-REENSK",status: "proposed",notes: "Proposed using the Russian analogue for Urskan in [[Languages]] as a cultural guide: reduce unstressed a toward uh, read stressed i as ee, and retain the final nsk cluster. The name's specific language and stress are unrecorded."}
+- {name: "Marinsk", language: "Urskan", pronunciation: "muh-REENSK", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
 Temporal coverage: broadly modern settlement geography and reference description; no narrower current-era viewpoint is required.
 %%^End%%
 
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Normalized frontmatter, added the explicit name and broadly modern temporal metadata, and added the required settlement map block with its locator blank.
-- Added an analogue-informed pronunciation proposal and corrected the objective spelling error “vigiliantly” to “vigilantly”.
-
-### Validated judgments
-- [[Philosopher's Information Concerning Ursk]] supports the foreign port, Sovo approach, and comparative number of Eyes; the source remains an attributed in-world warning rather than omniscient proof of every practical inference.
-- The hidden block chiefly preserves provenance and unresolved cultural/geographic shorthand; it is not a developed public account awaiting adoption.
-
-### Open findings
-
-- [ ] **Warning — metadata.names_unresolved_status:** Confirm `muh-REENSK`, stored in `Metadata:names:v1`. The Russian analogue for Urskan in [[Languages]] supplies the cultural basis: unstressed a reduces toward uh, stressed i is ee, and the final nsk cluster is retained. The specific name language and stress are unrecorded, so this remains proposed. If accepted, add `pronunciation: muh-REENSK` to frontmatter and set the name entry to `status: documented`; otherwise provide the intended pronunciation.
-%%^End%%

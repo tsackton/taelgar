@@ -7,11 +7,13 @@ typeOf: settlement
 typeOfAlias: mythical city
 ancestry: null
 name: "Pu'aatar"
+pronunciation: "poo-AH-tar"
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # Pu'aatar
+*(poo-AH-tar)*
 > [!taelgar-header]
 > (mythical city)
 
@@ -23,7 +25,7 @@ DM notes / sources
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Pu'aatar", language: unknown, pronunciation: poo-AH-tar, status: proposed, notes: "Cautious spelling-based proposal: u as oo, aa as a sustained ah, the apostrophe as a syllable break, and stress on the middle syllable. No source language, adopted rule, analogue, or accepted pronunciation is established."}
+- {name: "Pu'aatar", language: unknown, pronunciation: poo-AH-tar, status: documented}
 %%^End%%
 
 %%^Metadata:map:v2%%
@@ -48,5 +50,4 @@ Temporal coverage: broadly modern account of a reputed city whose location and e
 
 ### Open findings
 - [ ] **Warning — metadata.map_location_missing:** The city's location is unknown in the article. Retain the blank locator until a human can supply a verified world coordinate in `{map: world, locator: }`; do not turn a legend or travel direction into a mapped fact.
-- [ ] **Warning — metadata.names_unresolved_status:** Accept or revise `poo-AH-tar` in the name block, then put an accepted pronunciation in frontmatter and mark the entry documented. This is only a cautious spelling-based reading: `u` as `oo`, `aa` as a sustained `ah`, the apostrophe as a syllable break, and middle stress. No source language, adopted pronunciation rule, cultural analogue, or accepted pronunciation is established.
 %%^End%%

@@ -5,12 +5,14 @@ tags: [place, status/check/lint, status/check/metadata]
 typeOf: settlement
 typeOfAlias: city
 name: Vorongrad
+pronunciation: "voh-ruhn-GRAHT"
 whereabouts: Ursk
 dm_owner: tim
 dm_notes: important
 POV: modern
 ---
 # Vorongrad
+*(voh-ruhn-GRAHT)*
 > [!taelgar-header]
 > (city, in Ursk)
 
@@ -21,7 +23,7 @@ locations:
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "Vorongrad", language: "Urskan", pronunciation: "vah-ruhn-GRAHT", status: "proposed", notes: "The Urskan context supplies the Russian analogue in [[Languages]]. Proposed reduced unstressed o vowels, a hard gr cluster, a full ah in the stressed final syllable, and final d devoiced to t. Final-syllable stress and the exact in-world name language remain unconfirmed."}
+- {name: "Vorongrad", language: "Urskan", pronunciation: "voh-ruhn-GRAHT", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%
