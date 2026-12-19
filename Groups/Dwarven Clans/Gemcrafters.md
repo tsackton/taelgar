@@ -2,7 +2,7 @@
 lintedAt: "2026-10-19T00:14:58-04:00"
 lintVersion: "3.5"
 displayDefaults: {defArt: the}
-tags: [group, status/check/mike]
+tags: [group]
 typeOf: clan
 ancestry: dwarven
 name: Gemcrafter Clan
@@ -15,8 +15,6 @@ POV: modern
 # The Gemcrafter Clan
 > [!taelgar-header]
 > (dwarven clan)
-
-%% @Mike: check pronunciation of dwarven version %%
 
 *in dwarvish, Barzinduk*
 

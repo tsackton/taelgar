@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T12:58:09-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint, status/check/mike]
+tags: [person, status/check/lint]
 species: dwarf
 ancestry: null
 campaignInfo:
@@ -23,8 +23,6 @@ POV: 1720
 *(DEES-lah)*
 > [!taelgar-header]
 > (dwarf, she/her, b. 1512)
-
-%% @Mike: check pronunciation %%
 
 [[Brot Starsearcher]]'s wife, a respected metalsmith in [[Taviose]]. A patient and loving companion to her somewhat scatterbrained spouse.
 

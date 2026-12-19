@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
-tags: [group, status/check/mike]
+tags: [group]
 typeOf: family
 typeOfAlias: merchant family
 ancestry: Sembaran
@@ -16,8 +16,6 @@ POV: modern
 *(gah-REH)*
 > [!taelgar-header]
 > (Sembaran merchant family)
-
-%% @Mike: check pronunciation - note if this changes Susanne Garay should as well %%
 
 A wealthy merchant family based in Embry, specializing in cloth.
 

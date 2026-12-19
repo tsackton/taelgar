@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint, status/check/mike]
+tags: [person, status/check/lint]
 species: human
 ancestry: Mawaran
 gender: female
@@ -18,8 +18,6 @@ POV: 1747
 *(SEH-fah)*
 > [!taelgar-header]
 > (human, Mawaran, she/her, d. 1747, lives in Hamri)
-
-%% @Mike: check pronunciation %%
 
 Sefa is an older woman, poor and addicted to [[Gatza]], who lives alone in the Drowned Flats, in Hamri. 
 

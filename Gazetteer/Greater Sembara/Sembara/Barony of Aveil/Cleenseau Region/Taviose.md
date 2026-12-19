@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T00:45:23-04:00"
 lintVersion: "3.5"
-tags: [place, testcase, status/check/lint, status/check/mike]
+tags: [place, testcase, status/check/lint]
 typeOf: settlement
 typeOfAlias: village
 population: 30
@@ -16,8 +16,6 @@ POV: 1720
 *(Ta-vi-ose)*
 > [!taelgar-header]
 > (village, in Manor of Cleenseau)
-
-%% @Mike: confirm map location %%
 
 A small hamlet in the [[Cleenseau Region]] on the edge of the [[Cleenseau Wood]], a mile and a half north of [[Cleenseau]] along a dirt track. The small hamlet is mostly woodcutters, charcoal makers, and pig farmers and is part of the manor of the Lord of Cleenseau. It consists of about ten buildings, only one of which is notable: a large, two-story stone building with three large oak trees carved on the lintel, the home of [[Perrin Voclain]].  It is said this was once holy to a *[[Kestavo]]* of the wood, who has long since departed.
 
@@ -54,7 +52,7 @@ heading: false
 
 %%^Metadata:map:v2%%
 locations:
-  - {map: world, locator: "141.153"}
+  - {map: world, locator: {x: 6108, y: 5643}}
 %%^End%%
 
 %%^povNotes:v1%%

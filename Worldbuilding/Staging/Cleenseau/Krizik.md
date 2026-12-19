@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/ai, status/check/mike]
+tags: [person, status/check/ai]
 species: kobold
 name: Krizik
 pronunciation: "KRIZ-ik"
@@ -9,8 +9,6 @@ knownTo: [clee]
 POV: 1720
 ---
 # Krizik
-
-%% @Mike: check pronunciation %%
 
 Krizik is a kobold who led warriors loyal to [[Krauzeth]] and favored raids and open destruction. The party captured Krizik after the ambush near [[Marwick]].
 

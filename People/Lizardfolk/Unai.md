@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-23T23:02:51-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/mike]
+tags: [person]
 species: lizardfolk
 ancestry: null
 gender: female
@@ -16,8 +16,6 @@ POV: 1720
 # Unai
 > [!taelgar-header]
 > (lizardfolk, she/her, b. 1602, lives in Ganboa)
-
-%% check mike - confirm pronunciation %%
 
 > [!image|right standard]
 > ![[lizardfolk-unai.webp]]

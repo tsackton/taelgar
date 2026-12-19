@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-09-05T23:30:02-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/mike]
+tags: [person]
 species: fey
 speciesAlias: fey lord
 gender: male
@@ -19,8 +19,6 @@ POV: 1730
 *(for-KWAH-ree-on)*
 > [!taelgar-header]
 > (fey, he/him, lives in Zeyfa's Realm)
-
-%% @Mike confirm Malquin pronunciation %%
 
 Forquarion the Frostbinder is a fey lord who rules [[Melusa]] from a floating palace of ice. The villagers of Melusa call him Malquin the Vaqar, and regard him as [[Zeyfa]]'s lieutenant; some worship him.
 

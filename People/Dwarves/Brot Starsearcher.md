@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T12:58:09-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint, status/check/mike]
+tags: [person, status/check/lint]
 species: dwarf
 born: 1579
 gender: nonbinary
@@ -22,8 +22,6 @@ POV: 1720
 *(BROHT)*
 > [!taelgar-header]
 > (dwarf, they/them, b. 1579)
-
-%% @Mike: check pronunciation %%
 
 > [!image|right standard]
 > ![[brot-portrait.webp]]

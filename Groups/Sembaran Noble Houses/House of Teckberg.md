@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
-tags: [group, status/check/mike]
+tags: [group]
 typeOf: family
 typeOfAlias: noble family
 name: House of Teckberg
@@ -15,8 +15,6 @@ POV: modern
 *(TEK-berg)*
 > [!taelgar-header]
 > (noble family)
-
-%% @Mike: check pronunciation - also using English-flavored version as other Sembaran houses %%
 
 A cadet branch of the [[House of Sewick]]. 
 

@@ -1,12 +1,12 @@
 ---
 lintedAt: "2026-10-03T13:42:28-04:00"
 lintVersion: "3.5"
-tags: [person, status/gameupdate/clee, status/check/lint, status/check/mike]
+tags: [person, status/gameupdate/clee, status/check/lint]
 species: fey
 gender: female
 died: 1720-02-21
 name: Areschera
-pronunciation: "ah-res-KEH-rah"
+pronunciation: "ah-res-SHARE-rah"
 whereabouts:
   - {type: home, location: Duskmire}
   - {type: away, location: Veltor, start: 1720-01-04, end: 9999}
@@ -16,11 +16,9 @@ dm_notes: color
 POV: 1720
 ---
 # Areschera
-*(ah-res-KEH-rah)*
+*(ah-res-SHARE-rah)*
 > [!taelgar-header]
 > (fey, she/her, d. 1720, lives in Duskmire)
-
-%% @Mike: check pronunciation %%
 
 > [!image|right standard]
 > ![[areschera.webp]]
@@ -36,7 +34,7 @@ She was a key participant in a more complex plot of Umbraeth's which is not capt
 %%
 
 %%^Metadata:names:v1%%
-- {name: "Areschera", language: "Sylvan", pronunciation: "ah-res-KEH-rah", status: "documented"}
+- {name: "Areschera", language: "Sylvan", pronunciation: "ah-res-SHARE-rah", status: "documented"}
 %%^End%%
 
 %%^povNotes:v1%%

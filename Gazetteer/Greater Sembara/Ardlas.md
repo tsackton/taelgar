@@ -15,8 +15,6 @@ POV: modern
 > [!taelgar-header]
 > (realm, in Greater Sembara)
 
-%% @Mike: check pronunciation %%
-
 %% @Mike: minor fixing of typos but otherwise think the geography/climate is fine.%%
 
 %% status/review -> really needs some mention of dwarves I think; also probably needs a comment about Lake Derwent %%

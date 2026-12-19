@@ -2,7 +2,7 @@
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
 displayDefaults: {startStatus: hatched from an egg on}
-tags: [person, status/check/lint, status/check/mike]
+tags: [person, status/check/lint]
 species: mysterious aberration
 born: 1719-11-05
 pronouns: it/they/him/her
@@ -20,12 +20,10 @@ POV: 1720s
 > [!taelgar-header]
 > (mysterious aberration, it/they/him/her, b. 1719)
 
-%% @Mike: check pronunciation and/or language %%
-
 A strange egg hatched by [[Viepuck]] into a mysterious flying octopus creature. Curious but very alien.
 
 %%^Metadata:names:v1%%
-- {name: "Es*tiasilos", language: "unknown", pronunciation: "ehs-tee-AH-see-lohs", status: "documented"}
+- {name: "Es*tiasilos", language: "unknown", pronunciation: "ehs-tee-ASS-lohs", status: "documented", notes: "A rough translation of a Far Realms, unspeakable name."}
 %%^End%%
 
 %%^povNotes:v1%%

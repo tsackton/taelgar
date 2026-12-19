@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/ai, status/check/mike]
+tags: [person, status/check/ai]
 species: kobold
 gender: female
 name: Vikka
@@ -10,8 +10,6 @@ knownTo: [clee]
 POV: 1720s
 ---
 # Vikka
-
-%% @Mike: check pronunciation %%
 
 Vikka is a kobold, [[Drubgrak|Drubgrak's]] sister, and one of the kobolds who wanted to escape [[Krauzeth]]. She surrendered to the party near [[Marwick]] and helped arrange the ambush that killed him.
 

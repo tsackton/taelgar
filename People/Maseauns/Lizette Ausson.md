@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:58:27-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/mike]
+tags: [person]
 species: human
 ancestry: Isinguer
 born: 1633
@@ -21,8 +21,6 @@ POV: 1700
 *(lee-ZET ah-SOHN)*
 > [!taelgar-header]
 > (human, Isinguer, she/her, b. 1633, d. 1702, lives in Laicon)
-
-%% @Mike: check pronunciation %%
 
 > [!image|right standard]
 > ![[lisette-ausson.webp]]

@@ -2,7 +2,7 @@
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
 displayDefaults: {partOf: "", boxInfo: "<ancestry:UA> <subtypeof:UA>"}
-tags: [group, status/check/mike]
+tags: [group]
 typeOf: family
 subTypeOf: noble house
 ancestry: Sembaran
@@ -19,8 +19,6 @@ POV: modern
 *(SEH-wik)*
 > [!taelgar-header]
 > (Sembaran noble house family)
-
-%% @Mike: check pronunciation - this matches proposal in Anne of Sewick, so if this changes that note also should change %%
 
 The founding royal house of modern [[Sembara]], the House of Sewick ruled between the 1420s and the 1720s. A cadet branch, the [[House of Lils]] rules today.
 

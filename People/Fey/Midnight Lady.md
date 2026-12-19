@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T13:42:28-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint, status/check/mike]
+tags: [person, status/check/lint]
 species: fey
 subspecies: hag
 name: The Midnight Lady
@@ -17,8 +17,6 @@ POV: 1720
 # The Midnight Lady
 > [!taelgar-header]
 > (fey, lives in Duskmire)
-
-%% @Mike: check pronunciation for Moriel %%
 
 A mysterious fey recently arrived in [[Peydon]]. Known by many in the village as the Night Witch. Her real name is Moriel.
 

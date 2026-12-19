@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
-tags: [group, status/check/mike]
+tags: [group]
 typeOf: family
 typeOfAlias: noble family
 ancestry: Sembaran
@@ -15,8 +15,6 @@ POV: modern
 *(en-TRAN-kah)*
 > [!taelgar-header]
 > (Sembaran noble family)
-
-%% @Mike: check pronunciation, I went with the more English-flavored version but there is a French-flavored alternative in the notes %%
 
 An ancient noble house in Sembara. Historically they claimed to trace their ancestry to [[Willibard the Dragonslayer]], a possibly mythical Sembaran knight, who was said to have slain Azaroth the Accursed, an acid-spitting dragon, said to have terrorized the [[Aine Hills]] after the [[Fall of Drankor]]. Chiefly known as the noble house of the first monarchs of Sembara, and obscure and of little importance since the [[Great War]].
 

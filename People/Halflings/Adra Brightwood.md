@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-08-28T16:53:46-04:00"
 lintVersion: "3.5"
-tags: [person, status/cleanup/text, status/check/lint, status/check/mike]
+tags: [person, status/cleanup/text, status/check/lint]
 species: halfling
 ancestry: null
 born: null
@@ -24,8 +24,6 @@ POV: 1720
 *(AH-drah)*
 > [!taelgar-header]
 > (halfling, she/her)
-
-%% @Mike: check pronunciation and/or language %%
 
 > [!image|right standard]
 > ![[adra-brightwood.webp]]

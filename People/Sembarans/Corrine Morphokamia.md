@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T09:37:56-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/mike]
+tags: [person]
 species: human
 gender: female
 name: Corrine Morphokamia
@@ -16,8 +16,6 @@ POV: 1720
 *(kor-REE-neh mor-foh-KAH-mee-ah)*
 > [!taelgar-header]
 > (human, she/her, lives in Enclaut)
-
-%% @MIke - check name block below %%
 
 > [!image|right standard]
 > ![[corrine-healthy.webp]]

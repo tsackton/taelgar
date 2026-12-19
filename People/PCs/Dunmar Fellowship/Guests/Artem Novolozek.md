@@ -2,7 +2,7 @@
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
 displayDefaults: {aNoDate: "Traveled with <affiliations>"}
-tags: [person, status/check/lint, status/check/mike]
+tags: [person, status/check/lint]
 species: human
 ancestry: Urskan
 campaignInfo: null
@@ -11,7 +11,7 @@ gender: male
 player: Mike Sackton
 name: Artem Novolozek
 aliases: [Artem]
-pronunciation: "ar-TYOM nuh-vuh-LOH-zyek"
+pronunciation: "ar-TEM nuh-vuh-LOH-zyek"
 affiliations:
   - {org: Dunmar Fellowship, title: Guest}
 whereabouts:
@@ -23,11 +23,9 @@ dm_notes: important
 POV: 1748
 ---
 # Artem Novolozek
-*(ar-TYOM nuh-vuh-LOH-zyek)*
+*(ar-TEM nuh-vuh-LOH-zyek)*
 > [!taelgar-header]
 > (human, Urskan, he/him)
-
-%% @Mike: check pronunciation %%
 
 > [!image|right standard]
 > ![[artem-portrait.webp]]
@@ -38,7 +36,7 @@ Human wizard, originally from [[Ursk]], but fled the magocracy there, bringing a
 %% Various notes about his background exist in email / Discord and could usefully be incorporated %%
 
 %%^Metadata:names:v1%%
-- {name: Artem Novolozek, language: Urskan, pronunciation: "ar-TYOM nuh-vuh-LOH-zyek", status: documented}
+- {name: Artem Novolozek, language: Urskan, pronunciation: "ar-TEM nuh-vuh-LOH-zyek", status: documented}
 %%^End%%
 
 %%^povNotes:v1%%

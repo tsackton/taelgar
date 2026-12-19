@@ -1,20 +1,18 @@
 ---
 lintedAt: "2026-10-19T07:04:00-04:00"
 lintVersion: "3.5"
-tags: [group, status/check/mike]
+tags: [group]
 typeOf: family
 name: House of Wisenfold
-pronunciation: "WYE-zen-fohld"
+pronunciation: "WIS-en-fohld"
 dm_owner: none
 dm_notes: none
 POV: modern
 ---
 # The House of Wisenfold
-*(WYE-zen-fohld)*
+*(WIS-en-fohld)*
 > [!taelgar-header]
 > (family)
-
-%% @Mike: check pronunciation (English Sembaran flavor) %%
 
 The Wisenfold family has significant presence along the upper Wistel, especially south and west of [[Gowerbourne]]. 
 
@@ -34,7 +32,7 @@ heading: false
 %%^End%%
 
 %%^Metadata:names:v1%%
-- {name: "House of Wisenfold", language: "Sembaran", pronunciation: "WYE-zen-fohld", status: "documented", notes: "No recorded pronunciation was found for Wisenfold. The English strand of the Sembaran analogue in [[Languages]] suggests sounded w, long i in wise, voiced s, an unstressed en, and long o in fold, with first-syllable stress. A short-i WIZ-en-fohld reading is also possible; the proposal remains uncertain."}
+- {name: "House of Wisenfold", language: "Sembaran", pronunciation: "WIS-en-fohld", status: "documented", notes: "No recorded pronunciation was found for Wisenfold. The English strand of the Sembaran analogue in [[Languages]] suggests sounded w, long i in wise, voiced s, an unstressed en, and long o in fold, with first-syllable stress. A short-i WIZ-en-fohld reading is also possible; the proposal remains uncertain."}
 %%^End%%
 
 %%^povNotes:v1%%

@@ -2,7 +2,7 @@
 lintedAt: "2026-10-03T16:58:26-04:00"
 lintVersion: "3.5"
 displayDefaults: {endStatus: killed in battle, dPast: "<endstatus:U> by [[Heroes of Cleenseau|The Heroes of Cleenseau]] on <enddate>"}
-tags: [person, status/check/lint, status/check/mike]
+tags: [person, status/check/lint]
 species: ogre
 gender: male
 died: 1719-12-06
@@ -18,8 +18,6 @@ POV: modern
 *(WAH-kog)*
 > [!taelgar-header]
 > (ogre, he/him, d. 1719, lives in Wakog's Camp)
-
-%% @Mike: check pronunciation and/or language %%
 
 > [!image|right standard]
 > ![[wakog.webp]]

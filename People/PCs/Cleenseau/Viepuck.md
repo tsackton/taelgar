@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
-tags: [person, status/gameupdate/clee, status/check/lint, status/check/mike]
+tags: [person, status/gameupdate/clee, status/check/lint]
 species: human
 ancestry: Sembaran
 born: 1706-10-01
@@ -22,8 +22,6 @@ POV: 1719
 # Viepuck
 > [!taelgar-header]
 > (human, Sembaran, he/him, b. 1706)
-
-%% @Mike review language and pronunciation for Viepuck’s five aliases. %%
 
 %% This page still reflects early game when Viepuck was disguised as Najeer. Needs a minimal rewrite %%
 

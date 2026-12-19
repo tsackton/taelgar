@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T17:51:33-04:00"
 lintVersion: "3.5"
-tags: [person, status/gameupdate/clee, status/check/lint, status/check/mike]
+tags: [person, status/gameupdate/clee, status/check/lint]
 species: dwarf
 ancestry: null
 born: 1453
@@ -26,8 +26,6 @@ POV: 1719
 *(IZ-gil)*
 > [!taelgar-header]
 > (dwarf, he/him, b. 1453)
-
-%% @Mike: check pronunciations %%
 
 > [!image|right standard]
 > ![[izgil-moonseeker.webp]]

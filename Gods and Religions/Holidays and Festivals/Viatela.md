@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-19T10:39:23-04:00"
 lintVersion: "3.5"
-tags: [status/review, background, status/check/lint, status/check/mike]
+tags: [status/review, background, status/check/lint]
 typeOf: holiday
 calendarEvents:
   - { annual: { calendar: DR, start: YR-12-11 } }
@@ -11,8 +11,6 @@ dm_owner: none
 dm_notes: color
 POV: modern
 ---
-
-%% @Mike: check pronunciation %%
 
 %% status/review ->  significant holiday but not enough information to actually really run  %%
 

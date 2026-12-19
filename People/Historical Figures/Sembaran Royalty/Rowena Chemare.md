@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:58:27-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/mike]
+tags: [person]
 species: human
 ancestry: Tollender
 gender: female
@@ -17,8 +17,6 @@ POV: modern
 *(roh-WEE-nuh CHEM-air)*
 > [!taelgar-header]
 > (human, Tollender, she/her, d. 1715)
-
-%% @Mike: check pronunciation %%
 
 The wife of [[Robert I]], she was killed by bandits in the [[Aine Hills]].
 

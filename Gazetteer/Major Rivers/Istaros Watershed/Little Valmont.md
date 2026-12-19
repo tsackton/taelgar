@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-20T07:22:39-04:00"
 lintVersion: "3.5"
-tags: [place, status/check/name, status/check/lint, status/check/metadata, status/check/mike]
+tags: [place, status/check/name, status/check/lint, status/check/metadata]
 typeOf: waterway
 typeOfAlias: river
 name: Little Valmont
@@ -15,8 +15,6 @@ POV: modern
 *(VAL-mont)*
 > [!taelgar-header]
 > (river, in Istaros Watershed)
-
-%% @Mike: set this and Valmont to Addermarian with an English pronunciation, but could also be Isinguese with an French spin. thoughts? %%
 
 The Little Valmont is a small tributary of the [[Valmont]], joining it north of its confluence with the [[Andonne]].
 
