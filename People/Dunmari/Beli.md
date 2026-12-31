@@ -1,7 +1,7 @@
 ---
 lintedAt: "2026-10-03T14:10:06-04:00"
 lintVersion: "3.5"
-tags: [person, status/check/lint]
+tags: [person]
 species: human
 ancestry: Dunmari
 campaignInfo:
@@ -24,10 +24,10 @@ POV: 1748
 
 An initiate of the [[Shakun Mystai]], a young woman skilled in healing and midwifery, with a hint of divine magic about her.
 
-%%SECERT In Dec 1745, assisted in the birth of Cintra's daughter, [[Jumi]].  %%
+%% In Dec 1745, she assisted in the birth of Cintra's daughter, [[Jumi]].  %%
 
 %%^Campaign:dufr%%
-In March 1748, helped the [[Dunmar Fellowship]] battle giant hyenas attacking Karawa. 
+In March 1748, helped the [[Dunmar Fellowship]] battle giant hyenas attacking Karawa, though her divine magic failed during this fight, likely due to the fact that the [[Heart of Shakun]] was missing from the [[Red Mesa]] at the time. 
 %%^End%%
 
 %%^Metadata:names:v1%%
@@ -36,25 +36,4 @@ In March 1748, helped the [[Dunmar Fellowship]] battle giant hyenas attacking Ka
 
 %%^povNotes:v1%%
 Temporal coverage: a DR 1748 portrait of Beli as a young Shakun initiate in Karawa; her later religious role and magical abilities are not established.
-%%^End%%
-
-%%^Lint%%
-## Taelgar note lint
-
-### Applied changes
-- Added `knownTo: [dufr]` from the recorded campaign interaction and normalized frontmatter formatting.
-- Added `POV: 1748` and a persistent temporal-coverage note.
-- Added a primary name entry with a proposed pronunciation and its derivation; retained `language: unknown` because the source language of the name is not recorded.
-- Corrected the ordinal typo “March 22th” to “March 22nd.”
-
-### Validated judgments
-- The current [[Dunmar Frontier - Session 01]] supports Beli’s role as a Shakun initiate and healer. The external local-source cluster supports the existing positive `dm_notes` attestation; no attestation change was made.
-
-### Open findings
-
-- [ ] **Error — privacy.secret_marker_misspelled:** The comment immediately after the opening paragraph starts with the misspelled marker word `SECERT`, which is an ordinary Git-shared comment rather than a recognized local-only secret marker. Confirm the intended privacy and, if local-only was intended, replace only `SECERT` with `SECRET` immediately after the opening percent signs, leaving the enclosed text and closing delimiter unchanged. This visibility-changing correction requires human approval.
-- [ ] **Warning — coverage.established_fact_missing:** The opening description mentions “a hint of divine magic,” but [[Dunmar Frontier - Session 01]] records her repeated failure to call on that power during the March 1748 attack. Qualify the account so her magical ability is not left without this material limitation. A bounded addition within the existing campaign paragraph is: “Her divine magic failed during the fight, though she later treated the wounded with the temple’s red ochre healing paste.” The source establishes that event, not permanent loss of her powers.
-
-### DM evidence
-- [[_DM_/_Dunmari Frontier/Dunmari Frontier OneNote/Adventures/Karawa Redux (Sessions 17-18)/Session 18]]
 %%^End%%

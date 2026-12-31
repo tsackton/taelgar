@@ -1,17 +1,17 @@
 ---
 name: adventure-design
-description: Guide a user interactively through Taelgar adventure premise and structure design using the vault templates and their cited scenario-design sources. Use to develop goals, challenges, outcomes, gameplay dynamics, a connected adventure outline, Canvas structure, and first-pass scene cores; detailed encounter construction and session prep are outside this skill's scope.
+description: Collaborate on Taelgar adventure design using the vault templates and their scenario-design sources. Develop a premise, gameplay, outcomes, connected outline, Canvas or scene cores. On request, develop, review or trim individual scenes and investigations for use at the table.
 ---
 
 # Adventure Design
 
-Guide the user from adventure premise to a buildable outline. Act primarily as a question system and critical design partner, helping the user make design decisions and recording them when authorized.
+Start at the scale the user asks for. Guide premise and structure design interactively. For a specific room, encounter or revision, go straight to [scene development](#scene-development) and keep the agreed structure intact.
 
 ## Authority and sources
 
 Follow the repository's `AGENTS.md` and any more specific instructions.
 
-At the start of a new design conversation:
+Start premise or structure design with the relevant vault sources.
 
 1. Read the complete target adventure Overview and Backstory notes when they exist.
 2. Read the current master templates:
@@ -34,13 +34,13 @@ Use the structure references cited in Scenes - Instructions for the relevant des
 
 - Ask one focused design question at a time unless the user asks for a broader worksheet or summary.
 - Begin from what the user has already established. Do not restart the process or ask them to repeat information available in the target notes or current conversation.
-- After an answer, briefly restate the adopted point, explain its design implication when useful, and ask the next question.
+- Ask the next question only when the answer affects play or a pending decision. When the user wants to move on, carry forward what matters and leave the rest open.
 - Treat the process as iterative. Return to earlier decisions when a later answer exposes a mismatch.
 - Distinguish clearly between user-adopted design, provisional possibilities, open questions, and vault-established facts.
-- Offer examples or alternatives only to clarify the question. Never silently choose one or promote an example into the adventure.
+- Offer examples or alternatives when asked or when they clarify a decision. Never silently choose one or promote an example into the adventure.
 - Challenge vague labels with concrete, player-facing questions, but do not demand unnecessary mechanics or exhaustive detail.
 - Do not assume open or branching structure is superior. Linear, branching, hub-based, and mixed adventures are all valid; choose from the intended gameplay.
-- Work at the current design scale. Resolve the adventure's broad structure before drilling into individual obstacles or NPC reactions, unless a specific detail is needed to test that structure.
+- During outline work, defer individual obstacles and NPC reactions unless needed to test the structure or requested by the user.
 - Respect explicitly deferred details and the user's chosen space for improvisation. A useful failure consequence and recovery route need not become an exhaustive contingency tree.
 
 ## Premise-stage workflow
@@ -101,9 +101,37 @@ When file creation or maintenance is authorized:
 - Create an Appendix only when adopted support material is shared across scenes; do not scaffold unused files merely because templates exist.
 - Verify Canvas JSON parses, node and edge IDs are unique, edges reference existing nodes, and file cards resolve to intended vault paths. Keep cards legible without overlap and preserve existing layout when making targeted updates. Verify note metadata and links under the vault rules.
 
+## Scene development
+
+When asked to develop or review a scene, read the current note, relevant connections and established events. Work through one room or interaction at a time when requested. For imminent play, prioritize what the party can reach tonight and identify what can wait.
+
+### Walk through play
+
+- Reconstruct the place before and after the last event. Who used it, what did they leave, what moved or broke, what still works? Check the view and routes from each entrance against adjoining rooms and maps.
+- Start with what players perceive and why they might act. “Inspect the miniature” works before anyone knows there is a mark on a wool bale. Let incidental details stay incidental. Drop a puzzle or minigame if its only purpose is to dispense a clue.
+- For a mechanism, picture normal operation, the physical obstruction and the response to a plausible attempt. Describe enough for the DM to adjudicate alternatives. Leave checks and DCs open when requested.
+
+### Trace each lead
+
+- Work both ways. What traces would these people naturally leave? Where would the needed evidence plausibly arise? Test what a witness actually knows and why an obvious ally hasn't already supplied the answer.
+- Show the literal finding. A bell engraved with a shepherd’s name identifies a person to seek. Players decide whether the missing travelers went there. Check how they can find that person with only this evidence.
+- Match checks to uncertainty. A broad search might need a roll. Someone who lifts the broken pots exposes the notebook beneath. Avoid requiring players to name the hidden fact in advance.
+- Test each route alone, out of order and after a miss. Vary how players can discover essential leads. Check for accidental bottlenecks, optional rewards made mandatory and clues that give away a later revelation.
+
+### Prepare the table copy
+
+Adapt the format to the scene. Investigations often work well in this order.
+
+1. **Set the scene** — visible layout, striking details, immediate changes.
+2. **Call to action** — recognizable opportunities and reasons to engage.
+3. **Investigation** — group each action with its check or bypass, finding and consequences.
+4. **Developments and exits** — brief finding/source table if useful, then actionable destinations and physical routes out.
+
+Use short bullets, bold cues and compact comparisons. Keep clues visible when callouts are closed. Collapse longer letters, dialogue or descriptions, preserving their voices. On review, try running the scene from the visible text. Check for discarded ideas in summaries, Canvas labels and neighboring notes. Flag discrepancies outside the requested edit.
+
 ## Authorship boundary
 
-Do not write the adventure for the user.
+Keep creative decisions with the user. Draft alternatives, sample prose or running notes when asked. Keep a chat review in chat.
 
 - Do not invent the premise, goal, outcomes, major challenge, X-factor, dynamics, lore, scenes, or solutions and present them as the answer.
 - Do help the user articulate, compare, stress-test, and refine their own ideas.
@@ -120,7 +148,7 @@ Do not edit vault files merely because a design point has been discussed. Mainta
 
 ## Scope boundary and handoff
 
-This skill covers premise design, adventure structure, and first-pass scene cores. It stops before detailed maps, encounter mechanics, stat blocks, complete running notes, or session prep.
+Premise and outline work stops at first-pass scene cores unless the user asks for scene development. Maps, stat blocks and full session preparation remain separate tasks.
 
 When the premise is sufficiently aligned:
 
@@ -129,4 +157,4 @@ When the premise is sufficiently aligned:
 3. offer to record the synthesis if it is not already saved;
 4. continue into structure when requested, without requiring every deferred detail to be resolved.
 
-When the structure is sufficiently aligned, summarize the connected outline, how its parts carry the adventure's dynamics and outcomes, and the remaining decisions needed for construction. Record it within existing authorization. Stop at this handoff unless the user requests further work; explain the scope boundary briefly if they request detailed construction, and extend the skill only when asked.
+When the structure is sufficiently aligned, summarize the connected outline, how its parts carry the adventure's dynamics and outcomes, and the remaining decisions needed for construction. Record it within existing authorization. Continue into individual scenes when requested.

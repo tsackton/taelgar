@@ -1,60 +1,115 @@
----
-tags: [status/check/ai]
----
 # The bedchamber
 
-[[The Plane of Air - Shattered Palace.canvas|Canvas]] · [[S03 - The Shattered Palace#The little door|Shared tower]] · [[P05 - The Sitting Room|Sitting room]] · [[P06 - The Conservatory|Conservatory]]
+## Set the scene
 
-The bedchamber holds two very different accounts of the women’s life away from court. Nazeleen’s souvenirs lead to the inn. Shourana’s correspondence leads to the shepherdess. Each search stands alone.
+Round chamber, tall arched windows closed. The spire rises impossibly high into a violet sky fading to black. Silver winds twist together, scatter into thousands of glimmering points, gather again. Each sweep lights the room.
 
-## Through the door
+- **Bed.** Enormous, floating a foot off the floor, driven against the wall. Carved ivory-white wood, midnight-blue silks, embroidered coverlets. A fox-sized hollow among the pillows.
+    - Sheer curtains on four slender posts, open to the silver winds above. One post snapped, silk trailing across the floor.
+- **Bedside · Toppled cabinet.** Shallow drawers torn loose. Among the scattered drawings, an exquisite portrait of Shourana fast asleep, her hair in considerable disarray.
+- **Wardrobe.** Carved dark wood, floor to ceiling along the curved wall. Doors sprung open, embroidered silks and jeweled belts spilling out.
+- **Dressing table.** One lamp still burning beside a cracked oval mirror. Two silver-backed hairbrushes, scattered pearls. Broken perfume bottles. A faint, unfamiliar sweetness.
 
-- Silk curtains billow through open windows beneath the silver spire. An enormous bed floats a few inches above the floor. Someone has appropriated nearly all the blankets. A hollow between the pillows is just the size of a fox.
-- A gust scatters painted cards from an overstuffed drawer. A familiar face skids across the floor, its nose exaggerated to an outrageous length. Another card sails out onto the stair.
-- On the other side of the bed, a much-folded letter marks a place in a book. The sheets of paper in the drawer beneath are neatly sorted and tied in bundles.
+## Call to action
 
-Pipri pounces on the card. “That one’s Shuri. She said he got the nose exactly right.” He knows which side is whose and can match a scent. He never went along on these outings.
+- **[[#Nazeleen’s drawings|Look through the drawings]].** Hundreds of portraits, from charcoal on scraps to painted miniatures on vellum.
+- **[[#Shourana’s wardrobe|Search the wardrobe]].** Behind the hanging robes, shelves of garments wrapped individually in silk.
 
-## Nazeleen’s keepsakes
+**Pipri** can sort belongings by scent using the hairbrushes. He stayed home on these outings.
 
-The loose cards are unsigned sketches. Hundreds more pictures lie mixed in with shells, theater programs and dried flowers. Some show the lovers in court dress. In others they’re hardly recognizable. A character sorting the pictures can look for a place they visited repeatedly.
+## Investigation
 
-**Finding a pattern.** A successful **DC 15 Intelligence (Investigation)** check identifies a series by the same artist. Grant Advantage for comparing backgrounds, recurring disguises or signatures. On a failure the character sorts out several artists but loses the thread among dozens of outings. Changing what they compare or matching a picture to an object from downstairs allows a fresh check.
+**Search the whole room** · One successful **DC 20 Investigation** check reveals both the inn drawings and the white coat. On a miss, try the focused searches below.
 
-**The caricatures.** In each drawing two ordinary djinn are laughing at the same table. The fashions change over the years. The artist’s stamp stays the same, **[[S04B - The Inn at the Crossing of the Winds|Inn at the Crossing of the Winds]]**. Shourana signed the earliest drawing. Nazeleen signed the last.
+### Nazeleen’s drawings
 
-> *For Nazeleen, on the occasion of our first evening as absolutely nobody of consequence.*
+**Leafing through** · Almost all Shourana. Mention the stranger in passing.
+
+- Shourana in ducal regalia overlooking Sulmana.
+- Six studies of her hands moving chess pieces.
+- Shourana laughing until she cries.
+- A stout, middle-aged djinn woman eating a pear tart.
+- Shourana standing perfectly still while Pipri tries to climb her.
+
+- **DC 15 Investigation** searching the drawings for people or places.
+- **No roll** comparing backgrounds, separating unfamiliar faces or looking for the inn.
+
+**The series** · Dozens of different faces. Same walnut table, mismatched chairs, deep arched window, pierced brass lamps. Sometimes a pear tart.
+
+**On the backs** · Give the annotations with the drawings. Nazeleen identifies her sitter as **Shourana** and the place as the **[[S04B - The Inn at the Crossing of the Winds|Inn at the Crossing of the Winds]]**.
+
+> [!quote]- Nazeleen’s annotations
+> *Shourana, at the Inn at the Crossing of the Winds. My first evening there. She has done something quite extraordinary with her nose.*
 >
-> *Our little secret. The one place in all the worlds where nobody knows who we are.*
+> *I asked her to hold still until I had finished the hands. Apparently this was an unreasonable request while there was still tart.*
+>
+> *I think I liked her best with the freckles.*
 
-The innkeeper knows the faces in any of these pictures. The characters can show one around without using the women’s real names.
+### Shourana’s wardrobe
 
-## Shourana’s letters
+Centuries of fashions. Traveling clothes and slippers among increasingly extravagant ducal robes.
 
-The page in the book has worn through at the folds. Only the closing lines survive. *I’ve let out the sleeves. You can tell me yourself if they’re still too short.* The same hand occurs among years of correspondence. Most bundles are bound in ribbon. One is wrapped in soft white wool.
+- Gown of translucent scales, a tiny thunderstorm in each.
+- Midnight-blue velvet coat. Silver embroidery so fine it seems to move.
+- Headdress of dozens of sapphires, each floating separately.
 
-**Tracing the writer.** A character who compares the letters can make a **DC 15 Intelligence (Investigation)** check to match the hand or a **DC 15 Wisdom (Insight)** check to pick out genuine intimacy amid the extravagantly affectionate language of court. Grant Advantage for examining the wool, tracing friends introduced by Nazeleen or having Pipri match the scent.
+**Under the silk** · Shourana’s most precious garments.
 
-On a failure the character finds plenty of kind words. A character who tried to match the handwriting can still read for tone, or vice versa. Comparing the letters with the conservatory gifts or matching sleeve measurements to Shourana’s coats also allows a fresh check with Advantage.
+- **DC 15 Investigation** searching the wardrobe for personal effects, unusual garments or traveling clothes.
+- **No roll** unwrapping the garments or looking specifically for cloud wool.
 
-**The invitation.** On a success the character finds the first letter in the wool bundle. It dates from shortly after Nazeleen brought Shourana to visit.
+**The coat** · Exceptionally fine, undyed white cloud wool. No embroidery, jewels or enchantment. Looks unworn. Paper crackles as the coat unfolds.
 
+**Inside breast pocket** · Folded letter from **[[S04A - The Cloud Shepherdess|Marjani]]**. Broken wax seal, a crook curled around a star. Nazeleen came to her when hurt or frightened. Marjani offers Shourana the same refuge.
+
+> [!quote]- Marjani’s letter
 > *My dear Shourana,*
 >
-> *I am sending along the coat. I hope I have got the sleeves right this time.*
+> *You will oblige me by trying this on before you tell me it fits. I have had quite enough experience of Nazeleen’s idea of a proper measurement.*
 >
-> *There is something I meant to tell you before you left. Whenever Nazeleen was hurt or frightened, she used to come running through my door.*
+> *There was something I meant to say to you before you left.*
 >
-> *I want you to know you can do the very same.*
+> *Whenever Nazeleen was hurt or frightened, she used to come running through my door. I had rather hoped, when she grew up, that she would have less occasion to do so.*
 >
-> *With love, the Cloud Shepherdess.*
+> *I want you to know that you may come running through it too.*
+>
+> *With love,*
+>
+> *Marjani*
 
-A pressed flower falls from the latest letter. The [[S04A - The Cloud Shepherdess|shepherdess]] asks when they’re coming to stay again. The offer still stands.
+### Other searches
 
-## Other searches
+- **Signs of flight.** Blast damage, no signs of packing. Neither woman reached the bedchamber.
+- **Enchantment.** The wardrobe keeps its contents fresh. The lamp stays lit and the bed floats.
 
-**Signs of flight.** Everything is in its accustomed place. Neither woman reached this room during the attack.
+## Developments and exits
 
-**Personal effects.** The wardrobe holds centuries of extraordinary clothes. The dressing table holds two brushes, perfumes and fine jewelry. Small enchantments keep the clothing fresh, the lamp lit and the bed afloat. Pipri can use the brushes to tell the two scents apart if the characters want him to sort the women’s belongings.
+| Finding | Source |
+| --- | --- |
+| Shourana wore many disguises at the **Inn at the Crossing of the Winds**. | [[#Nazeleen’s drawings\|Window table and annotations]] |
+| **Marjani** sheltered Nazeleen and invited Shourana to come to her too. | [[#Shourana’s wardrobe\|Letter in the coat]] |
 
-The stairs descend to the conservatory and sitting room. From the open windows the characters can fly straight to [[S03 - The Shattered Palace#Send the eagles|the carriage]].
+**At the inn** · Show the innkeeper the front of a drawing. He recognizes the table and his guest. No need to give either woman’s real name.
+
+**Stair down** · [[P06 - The Conservatory|Conservatory]] → [[P05 - The Sitting Room|sitting room]]. Unlatch the balcony door and fly to the [[S02 - Journey to the Palace|carriage]]. The eagles know both destinations.
+
+> [!example]- Loot · Bedchamber
+> Estimated Material Plane prices for an interested buyer.
+>
+> | Item | Value |
+> | --- | ---: |
+> | Gown of miniature thunderstorms | 15,000 gp |
+> | Midnight-blue velvet coat with moving silver embroidery | 5,000 gp |
+> | Floating sapphire headdress | 25,000 gp |
+> | Jeweled belts | 10,000 gp together |
+> | Other formal garments | 20,000 gp together |
+> | Remaining fine clothing | 5,000 gp together |
+> | Marjani’s white cloud-wool coat | 1,000 gp |
+> | Two silver-backed hairbrushes | 250 gp each |
+> | Scattered pearls | 2,000 gp together |
+> | Midnight-blue silks and embroidered coverlets | 2,500 gp together |
+> | Nazeleen’s drawings and miniatures | 5,000 gp as a collection |
+>
+> - **Worn outside the tower.** The storms flicker, silver thread moves and sapphires float around the wearer’s head. No combat benefits.
+> - **Preservation** belongs to the wardrobe. Removed clothes age normally. Marjani’s coat carries no enchantment.
+> - **Furnishings.** The bed floats but is enormous. The wardrobe follows the curve of the wall. The silver winds stay with the spire.

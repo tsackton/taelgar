@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="torvaine-plan" viewBox="0 0 736 692" width="1472" height="1384" role="img" aria-labelledby="torv-title torv-desc">
+<title id="torv-title">Torvaine Forest · Burial chamber and lower cavern</title>
+<desc id="torv-desc">Two floor plans, north up. Each square is five feet. The trench enters the grave from the south. Piri lies behind a slab to the west. Chevrons point downhill along the rope through a narrow, steeply descending fissure to the ledge in the lower cavern. The pool lies directly under the bier. Edwin is on the far wall. The southwest passage leads to the dwarven stairs.</desc>
+<style>
+#torvaine-plan{display:block}
+#torvaine-plan text{font-family:Helvetica,Arial,sans-serif;font-size:14px;fill:#2a2621}
+#torvaine-plan .heading{font-family:Georgia,serif;font-weight:600;font-size:21px}
+#torvaine-plan .fine{font-size:12px;fill:#625e58}
+#torvaine-plan .edge{fill:#fffcf4;stroke:#2a2621;stroke-width:2.4;stroke-linejoin:round}
+#torvaine-plan .rock{fill:url(#tvHatch);stroke:#625e58;stroke-width:1.7;stroke-linejoin:round}
+#torvaine-plan .call{stroke:#625e58;stroke-width:1.15;fill:none;stroke-linejoin:round}
+#torvaine-plan .call path{paint-order:stroke}
+#torvaine-plan .flow{stroke:#a04016;fill:none;stroke-linecap:round;stroke-width:2.6}
+#torvaine-plan .tint{fill:#a04016;font-weight:600}
+#torvaine-plan .blue{fill:#126977;font-weight:600}
+#torvaine-plan .pin{fill:#2a2621}
+#torvaine-plan .short{display:none}
+</style>
+<defs>
+<pattern id="tvGrid" x="16" y="0" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#c9c4b9" stroke-width="1.25"/></pattern>
+<pattern id="tvHatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="7" height="7" fill="#e4dfd5"/><path d="M0 0V7" stroke="#c9c4b9" stroke-width="1.6"/></pattern>
+<path id="tvTop" d="M336 257L335 228 339 206 345 191 349 170 317 167 301 155 293 138 279 139 272 156 249 152 242 131 251 117 273 117 289 112 292 94 308 83 332 80 345 69 375 72 390 64 413 70 425 81 444 63 449 65 453 61 467 65 484 51 494 55 501 53 503 56 524 47 533 44 548 63 558 62 569 80 584 87 573 101 557 91 550 80 540 82 528 65 512 69 505 74 489 69 473 83 454 80 448 90 444 89 434 101 441 106 448 123 433 146 426 164 390 169 386 190 396 205 401 226 400 257"/>
+<path id="tvLower" d="M168 662L188 634 204 606 185 595 183 582 158 575 151 550 162 524 146 509 150 483 171 469 148 459 139 442 146 429 168 429 176 405 192 395 186 379 200 360 227 355 248 333 271 342 294 322 326 332 351 321 363 338 390 334 405 327 419 342 450 334 475 355 491 352 512 368 531 368 555 387 552 398 566 393 578 392 592 383 595 385 605 379 613 396 600 403 591 401 580 412 574 415 578 441 591 467 579 487 590 504 581 524 592 545 576 556 554 554 548 578 523 580 507 601 475 603 462 621 433 619 409 638 392 630 380 618 355 635 332 631 318 622 285 638 272 619 246 612 233 627 205 679"/>
+<g id="tvSlab" stroke="#625e58" stroke-width="1.4"><path d="M-11 -7L1 -11 12 -6 9 7 -5 9 -12 2Z" fill="#e4dfd5"/><path d="M-11 -7L-4 1 9 7M-4 1L1 -11" fill="none" opacity=".5"/></g>
+<g id="tvRubble"><use xlink:href="#tvSlab" transform="translate(-11 3) scale(.55)"/><use xlink:href="#tvSlab" transform="translate(2 -2) scale(.65)"/><use xlink:href="#tvSlab" transform="translate(10 7) scale(.4)"/><path d="M-3 9l3 2 2 -4zM10 -11l5 2 -2 3z" fill="#625e58"/></g>
+<g id="tvPillar"><path class="rock" d="M-12 -17L4 -21 17 -13 21 4 15 15 0 21 -16 11 -20 -1Z"/><path d="M-9 -12L6 -14 15 1 8 12 -8 8 -13 -2Z" stroke="#625e58" fill="#e4dfd5"/><path d="M-12 -17L-9 -12M4 -21L6 -14M21 4L15 1M0 21L8 12M-16 11L-8 8" class="call"/></g>
+</defs>
+<rect width="736" height="692" fill="#fffcf4"/>
+<path d="M16 276H720" stroke="#c9c4b9"/>
+<g class="long">
+<text x="14" y="26" class="heading">The burial chamber</text>
+<text x="14" y="45" class="fine">25 × 15 ft</text>
+<text x="14" y="306" class="heading">The grick cavern</text>
+<text x="14" y="325" class="fine">70 × 50 ft · Ceiling 40 ft</text>
+<text x="717" y="306" text-anchor="end" class="fine">Same scale · 5 ft per square</text>
+<text x="705" y="22" text-anchor="middle">N</text><path d="M705 28L699 48 705 43 711 48Z" fill="#2a2621"/>
+<path d="M603 38h64m-64 -4v8m32 -8v8m32 -8v8" class="call"/><text x="635" y="29" text-anchor="middle" class="fine">10 ft</text>
+</g>
+<g stroke="url(#tvHatch)" stroke-width="20" fill="none" stroke-linejoin="round"><use xlink:href="#tvTop"/><use xlink:href="#tvLower"/></g>
+<use xlink:href="#tvTop" class="edge"/><use xlink:href="#tvLower" class="edge"/>
+<g fill="url(#tvGrid)"><use xlink:href="#tvTop"/><use xlink:href="#tvLower"/></g>
+<g stroke="#625e58" fill="#e4dfd5">
+<path d="M334 198l-10 -7 7 -10 -6 -14 16 -4 10 13 -9 20ZM396 200l4 -18 -11 -9 11 -12 18 7 -5 12 5 9 -11 9Z"/>
+<path d="M279 119l13 -7 7 26 -9 10 -9 -11z" stroke-width="2.2"/>
+<path d="M344 104H392V123H344Z M349 104V123 M387 104V123" stroke-width="1.8"/>
+<path d="M352 110h28m-28 6h28" opacity=".6"/>
+<circle cx="352" cy="113" r="4" fill="#fffcf4"/><path d="M356 113h14l13 -5m-13 5 13 5m-23 -10v10m5 -10v10m-8 -11 13 -1m-13 13 13 1" stroke-width="1.5" fill="none"/>
+<rect x="404" y="127" width="13" height="9" rx="1"/><path d="M410 127v9"/>
+<path d="M252 139l9 -8 1 9 5 -11 2 2" fill="none" stroke-width="2.4"/><circle cx="269" cy="126" r="3"/>
+</g>
+<path d="M365 92l8 10 -7 4 5 11 -8 8 6 6 -6 11" stroke="#126977" stroke-width="2" fill="none" stroke-dasharray="5 2"/>
+<use xlink:href="#tvRubble" transform="translate(276 145) rotate(-32) scale(.82)"/><use xlink:href="#tvRubble" transform="translate(333 184) rotate(80)"/><use xlink:href="#tvRubble" transform="translate(409 181) rotate(75)"/><use xlink:href="#tvRubble" transform="translate(323 150) scale(.7)"/><use xlink:href="#tvRubble" transform="translate(440 94) scale(.7)"/>
+<path class="flow" d="M420 111Q400 99 426 95L449 71 470 74 486 60 503 64 530 55 544 72 554 71 563 85 577 94 M606 389L595 394 591 393 576 403 560 407 541 433"/>
+<g class="flow" stroke-linejoin="round">
+<path d="M-6 -4.5L0 0 -6 4.5" transform="translate(443 77) rotate(-46)"/>
+<path d="M-6 -4.5L0 0 -6 4.5" transform="translate(481 64.4) rotate(-41)"/>
+<path d="M-6 -4.5L0 0 -6 4.5" transform="translate(522 57.7) rotate(-18)"/>
+<path d="M-6 -4.5L0 0 -6 4.5" transform="translate(561 82) rotate(57)"/>
+<path d="M-8 -6L0 0 -8 6" transform="translate(577 94) rotate(33)"/>
+<path d="M-8 -6L0 0 -8 6" transform="translate(541 433) rotate(126)"/>
+</g>
+<path d="M493 364l24 35 -5 17 12 31 25 14 33 6" fill="none" stroke="#625e58" stroke-width="2"/>
+<path d="M501 373l-7 6m16 7 -7 6m12 9 -9 1m6 13 -9 3m15 12 -8 5m16 13 -5 8m19 -1 -3 9m22 -2 -2 9m15 -7 -1 7" class="call"/>
+<path d="M308 470Q319 459 319 441T350 425Q368 405 393 428T426 458Q442 469 426 495T402 534Q391 546 359 540T312 518Q298 497 308 470Z" fill="#126977" fill-opacity=".22" stroke="#126977" stroke-width="2"/>
+<g fill="none" stroke="#126977" opacity=".8"><ellipse cx="368" cy="480" rx="9" ry="5"/><ellipse cx="368" cy="480" rx="18" ry="10"/><path d="M349 463q20 -9 39 0m-48 32q26 15 55 0m-77 -31q8 -10 8 -21m60 89q20 -3 24 -21"/></g>
+<use xlink:href="#tvPillar" transform="translate(411 413) scale(1.14)"/><use xlink:href="#tvPillar" transform="translate(274 490) scale(.84)"/><use xlink:href="#tvPillar" transform="translate(473 536) scale(1.1)"/><use xlink:href="#tvPillar" transform="translate(272 388) scale(.62)"/>
+<path d="M245 576L273 540 270 552 291 539 299 542 326 527 295 550 290 548 266 566 269 554Z M427 596L447 566 447 575 473 565 499 565 477 570 439 586 441 579Z M349 352L320 377 312 368 298 394 311 376 320 385Z" fill="#625e58"/>
+<path d="M167 427l18 7 -3 18 -14 16" fill="#e4dfd5" stroke="#2a2621" stroke-width="2"/>
+<circle cx="158" cy="444" r="5" fill="#a04016"/>
+<use xlink:href="#tvRubble" transform="translate(230 369)"/><use xlink:href="#tvRubble" transform="translate(561 527) rotate(-72)"/><use xlink:href="#tvRubble" transform="translate(354 606)"/><use xlink:href="#tvRubble" transform="translate(212 498) scale(.6)"/>
+<g class="long">
+<g class="call">
+<path d="M114 102H201L250 130M140 176H235L288 134M184 219H280L325 188M199 251H279L356 233"/>
+<path d="M352 108L321 61H227M363 142L433 168H478M417 130H482M575 92L594 73H607"/>
+<path d="M102 410H124L156 440M103 563H192L270 553M112 631H162L197 647M408 393L425 319H544L559 334M565 459L600 473H613M424 495L520 515H594M606 394L623 366H641M474 548L516 590H573"/>
+</g>
+<text x="15" y="98">Piri’s remains</text><text x="15" y="172">Fallen slab</text>
+<text x="15" y="215">Broken cairn</text><text x="15" y="247">Excavation trench</text>
+<text x="222" y="62" text-anchor="end">Officer’s bier</text>
+<text x="490" y="135">Empty coffer</text><text x="487" y="173" class="blue">Fissure below the bier</text>
+<text x="609" y="76" class="tint">Rope down</text><text x="609" y="94" class="fine">Steep slope · 30 ft</text>
+<text x="15" y="406" class="tint">Edwin</text><text x="15" y="426" class="fine">10 ft up</text>
+<text x="15" y="559">Fissures</text><text x="15" y="579" class="fine">10–20 ft deep</text>
+<text x="15" y="625">To the stairs</text><text x="15" y="646" class="fine">100 ft farther</text>
+<text x="566" y="340">Grick Ancient</text>
+<text x="648" y="370" class="tint">Rope</text>
+<text x="622" y="478">Ledge</text><text x="622" y="496" class="fine">12 ft up</text>
+<text x="602" y="520" class="blue">Pool below bier</text><text x="602" y="538" class="fine">20 ft across</text>
+<text x="580" y="595">Limestone</text><text x="580" y="613">column</text>
+</g>
+<g class="short">
+<g class="call"><path d="M115 110H190L265 133M202 220L327 182M404 41L369 108M460 184L368 137M599 110L575 94M103 432L158 444M100 634L200 644M598 373L574 399M611 464L545 447M607 522L425 495"/></g>
+<text x="12" y="43">Grave</text><text x="14" y="115">Piri</text><text x="14" y="225">Broken cairn</text><text x="322" y="36">Bier</text>
+<text x="466" y="192" class="blue">Fissure</text><text x="601" y="121" class="tint">Down</text>
+<text x="14" y="310">Grick cavern</text><text x="720" y="310" text-anchor="end">5 ft grid</text>
+<text x="14" y="426" class="tint">Edwin</text><text x="14" y="625">Stairs</text><text x="606" y="378" class="tint">Rope</text><text x="614" y="472">Ledge</text><text x="618" y="531" class="blue">Pool</text>
+</g>
+</svg>

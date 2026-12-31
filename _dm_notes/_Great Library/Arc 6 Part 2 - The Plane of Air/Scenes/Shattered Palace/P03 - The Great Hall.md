@@ -77,7 +77,7 @@ Choose one, never the same twice running. Open with the veil over the far side o
 | Center doors · columns 18–19 | +20 ft. | Directly over the grand entrance. No landing. |
 | East doors · column 31 | +20 ft. | Short ledge, broken stair, 10 ft. drop from the last step. |
 | Four round piers | 0 ft. | About four squares across. Use the rings for their footprints. Total cover behind solid stone. |
-| North stair | 0 to +20 ft. | Buried in rubble at the top. The tower is reached from outside. |
+| North stair | 0 to +20 ft. | The marble steps break off. High above them, an open arch in the northeast corner leads into the [[P05 - The Sitting Room\|sitting room]]. |
 
 **Starting positions.** Count squares from the left and top edges to the **center** of each piece. These are suggestions. Keep the space between the chime and the maw clear.
 
@@ -98,7 +98,7 @@ Keep the near edge of the storm within 60 ft. of the stair chime at the start. T
 - **Carpet.** 6 × 9 ft. Speed 30 ft. up to 800 lb., 15 ft. up to 1,600 lb. The carpet stays on course. Resolve the breath against each exposed rider. A creature tied to the carpet or a slab takes damage as usual and stays aboard.
 - **Retreat.** Withdraw up the southwest stair and bolt the doors, or leave through the cleared entrance. The storm stays in the hall.
 
-**At zero HP**, stop the lair effects. Any unspent sparks go dark. The white splinter rises. Give everyone [[P04 - The Captive Winds#The last breath|the last breath]]. If the storm is only driven off, its prisoners go with it. Fly out a gallery window or return to the [[P01 - The Approach|courtyard]] for the flight to the [[S03 - The Shattered Palace#The little door|tower balcony]].
+**At zero HP**, stop the lair effects. Any unspent sparks go dark. The white splinter rises. Give everyone [[P04 - The Captive Winds#The last breath|the last breath]]. If the storm is only driven off, its prisoners go with it. Once the hall is clear, the carpet can fly straight up past the broken stair into [[S03 - The Shattered Palace#The private tower|the tower]].
 
 > [!note]- How hard to run it
 > **Solo fight for four rested level 15 characters.** Aim for 4–5 rounds. Offer a landing before the first pull. If everyone stays on the carpet, a single cone can catch the whole party. Make the frost line and nearby cover obvious.

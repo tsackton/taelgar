@@ -1,6 +1,6 @@
 # The captive winds
 
-[[S03 - The Shattered Palace|Palace plan]] · [[P03 - The Great Hall|Back to the great hall]] · [[S03 - The Shattered Palace#The little door|Private tower]]
+[[S03 - The Shattered Palace|Palace plan]] · [[P03 - The Great Hall|Back to the great hall]] · [[S03 - The Shattered Palace#The private tower|Private tower]]
 
 ## After the Devouring Wind
 
@@ -15,7 +15,7 @@ For the first time since the characters entered the Crystal Palace they can hear
 
 If asked where Nazy and Shuri might have gone, Pipri suggests looking upstairs. They sometimes went away for days. Shuri always checked the view from her big round window before they left. He wants to come along.
 
-**Reaching the tower.** The southwest stair leads up to Pipri. The north stair ends in a heap of broken marble. From the gallery windows the characters can see lamplight shining through the one surviving spire. The carpet can carry them around the outside to [[S03 - The Shattered Palace#The little door|the balcony]]. They can rest safely in the tower.
+**Reaching the tower.** The southwest stair leads up to Pipri. High above the broken north stair, lamplight spills from an open archway. The carpet can fly straight through it into [[P05 - The Sitting Room|the sitting room]]. They can rest safely in the tower.
 
 ## The last breath
 
@@ -36,5 +36,5 @@ The white splinter melts on an outstretched hand. The Brittle Wind is gone. Noth
 During the fight, give the next memory to the character who forced the save. Unspent memories perish with the storm.
 
 1. **First scout.** You turn and shout, “Fly!” Far above the courtyard the third chime grows fainter. He’s getting away. The last thing you feel is relief.
-2. **Second scout.** A rider follows the surviving scout. The rider raises a wrist, flashing a copper cuff as a [[P05 - The Sitting Room#The enchanted window|signal]].
+2. **Second scout.** A rider follows the surviving scout. 
 3. **Nazeleen.** You can’t remember her name. You can’t remember your own. But you know you love her, and she’s terrified. You draw her close. “I’m here. I’ve got you.”

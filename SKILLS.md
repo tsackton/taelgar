@@ -1,6 +1,6 @@
 # Taelgar Skills
 
-Last reviewed: **2026-12-15**
+Last reviewed: **2026-12-26**
 
 This guide covers the 35 skills maintained in this repository under `.agents/skills/`. It does not list personal or installed plugin skills, which can vary between machines.
 
@@ -91,7 +91,7 @@ For a new computer, follow the [climate setup guide](_tools/Scripts/taelgar_envi
 | Skill | What it does | Example use case |
 | --- | --- | --- |
 | [capture-brainstorming-idea](.agents/skills/capture-brainstorming-idea/SKILL.md) | Saves casual ideas verbatim in a tagless monthly log, records their inspiration, and adds useful research, concrete color, and explained Taelgar connections. Research stays in the note; chat stays brief. | “I'm watching a documentary and will drop ideas—capture them with useful research and Taelgar connections.” |
-| [adventure-design](.agents/skills/adventure-design/SKILL.md) | Develops an adventure's premise, goals, challenges, outcomes, and connected structure with you, using the vault's templates. It can develop an outline, Canvas structure, and initial scene cores; detailed encounters and session preparation are separate work. | “Help me turn this adventure premise into a connected outline.” |
+| [adventure-design](.agents/skills/adventure-design/SKILL.md) | Develops a premise, goals, challenges, outcomes, connected outline, Canvas and scene cores with you. On request, works through individual scenes, checks how players can discover and follow clues, and trims notes for use at the table. | “Turn this premise into a connected outline.” · “Walk me through this room and see whether each clue gives the party somewhere to go.” |
 | [illustrate-note](.agents/skills/illustrate-note/SKILL.md) | Offers 5–6 illustration ideas for substantial notes or recaps, with more when the content warrants, then develops selected targets into evidence-based visual briefs. Presents A/B alternatives in consistent image blocks with visible labels and versions, critiques them at reading and full size, and makes targeted revisions with you. Only approved finals are exported; insertion requires separate authorization. | “Brainstorm a broad menu of illustrations for this history,” or “Refine this recap illustration so the action reads clearly and the materials feel distinct.” |
 | [taelgar-asset-review](.agents/skills/taelgar-asset-review/SKILL.md) | Reviews image and audio placement against vault and Core references, flags changes in publication eligibility, and shows PNG/SVG companions together. Moves approved files from the proposal. The image-property check reports broken references and optional wikilink conversions. | “Find misplaced campaign images,” or “Check the image properties on these notes.” |
 | [classify-taelgar-art-style](.agents/skills/classify-taelgar-art-style/SKILL.md) | Classifies images by visual treatment and looks up subjects, style descriptions and full-size examples in the self-contained Taelgar art gallery. | “Show me examples of ink and watercolor,” or “Find a visual reference for this scene.” |

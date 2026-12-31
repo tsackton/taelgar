@@ -27,7 +27,7 @@ The party battles darkmantles for [[uligium]] and travels back towards [[Roscomb
 
 - **(DR:: 1715-05-14), morning:** Over fried-mushroom pancakes in **[[Zibzig Sparkscale]]’s** lair, the kobold inventor shares directions to an [[uligium]] cache and warns of “lurkers above the water.” 
 - **(DR:: 1715-05-14), midday:** Reaching a pool-filled cavern beyond a chasm, the party is plunged into magical darkness as four **darkmantles** drop from the ceiling; [[Yvan Greenrabbit|Yvan]]’s fiery surges, [[Fazoth de Brune|Fazoth]]’s lightning-guided pseudodragon, and [[Drou]]’s tenacity shatter the creatures. Heated glass lures fresh **[[uligium]]** from the tunnel walls.
-- **(DR:: 1715-05-14), late afternoon:** Guided back to the surface route, they pacify the ogre and wolf at the cave mouth with [[Fazoth de Brune|Fazoth]]’s _Calm Emotions_ and escape unharmed, bearing four vials of [[uligium]].
+- **(DR:: 1715-05-14), midday:** Guided back to the surface route, they pacify the ogre and wolf at the cave mouth with [[Fazoth de Brune|Fazoth]]’s _Calm Emotions_ and escape unharmed, bearing four vials of [[uligium]].
 - **(DR:: 1715-05-14), night:** The heroes trek eastward and camp in open farmland en route to [[Roscombe]].
 - **(DR:: 1715-05-15), evening:** After a day’s march and a stop in [[Brantor]] to deliver their alchemical prize, the party arrives safely in **[[Roscombe]]**.
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "Adventure Design"
-  short_description: "Guided adventure premise and structure design"
-  default_prompt: "Use $adventure-design to guide me through the premise and structure of a Taelgar adventure."
+  short_description: "Design Taelgar adventures and prepare playable scenes"
+  default_prompt: "Use $adventure-design to help me outline a Taelgar adventure or work through a scene for the table."

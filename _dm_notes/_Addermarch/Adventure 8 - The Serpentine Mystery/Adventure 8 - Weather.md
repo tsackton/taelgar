@@ -53,23 +53,23 @@ July 6–9 and 14–19 offer the best stretches for carts. For walking, July 6�
 
 ### July 1–15
 
-| July | Roscombe | Torvaine Forest | Valcroix and the Velan | Adderfell |
-|---|---|---|---|---|
-| 1 | 76/54 · Breezy | 75/55 · Sun on the road, soft hollows | 81/57 · Bright, good footing | 82/61 · A breeze off the lake |
-| 2 | 79/56 · Mostly sunny | 78/56 · Dry, clear at the Watch | 84/59 · Warm among the orchards | 85/62 · Sunny, turning humid |
-| 3 | 81/62 · Evening thunder | 79/62 · Thunderstorm at dusk | 86/65 · Hot until an evening downpour | 87/67 · Close all evening. Storm arrives overnight |
-| 4 | 72/58 · Rain until noon | 70/59 · Morning rain. Trees drip well after it stops | 75/62 · A wet morning at the confluence | 77/64 · Rain lasts into the afternoon |
-| 5 | 75/52 · Fresh northwest wind | 74/53 · Bright gaps, slick shaded bends | 80/55 · Sunny. A fresh pulse of silty Umber water reaches town | 81/59 · Clear with a northwest breeze |
-| 6 | 77/53 · Sunny, breezy | 76/54 · Cool shade, road drying well | 82/56 · Mist at the confluence lifts early | 83/60 · Dawn mist on the lake, then clear |
-| 7 | 80/55 · Warm, bright | 79/56 · Dry road and a light breeze | 85/59 · Sunny along the river | 86/62 · Warm, clear evening |
-| 8 | 82/58 · Thin high cloud | 81/60 · High cloud over the canopy | 87/62 · Hot on the open river road | 87/65 · Hazy sun over the quays |
-| 9 | 85/62 · Hot, still | 84/64 · Close under the trees | 91/66 · Hottest afternoon on the valley road | 90/68 · Hazy lake, little wind |
-| 10 | 84/63 · Distant thunder, dry | 82/63 · Late thunder over the higher moor. Watch road stays dry | 89/67 · Faint thunder upriver | 90/69 · Hot, still evening by the lake |
-| 11 | 83/61 · Fifteen minutes of hard rain late | 80/62 · Heavy late storm. Water runs down the road | 88/65 · Downpour towards evening | 88/67 · Evening squall roughens the lake |
-| 12 | 78/60 · Dry morning, warm shower | 77/61 · A short shower sets the canopy dripping again | 82/64 · Brief rain. The Umber is likely up by afternoon | 83/65 · Grey morning, then sun and a passing shower |
-| 13 | 78/56 · Clearing | 78/57 · Sunny breaks. Shaded ruts still hold water | 84/59 · Fair overhead. Runoff colors the Velan below town | 84/62 · Bright afternoon on the quays |
-| 14 | 81/56 · Sunny | 80/57 · Dry through the woods | 86/60 · Firm tracks at Valcroix. Water may still be up farther down the Velan | 86/63 · Warm and clear |
-| 15 | 82/56 · Dry, breezy | 81/57 · Clear at the Watch, last deep ruts drying | 87/60 · Sunny, river settling | 87/64 · Fine, with a light afternoon breeze |
+| July | Roscombe                                  | Torvaine Forest                                                      | Valcroix and the Velan                                                        | Adderfell                                           |
+| ---- | ----------------------------------------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------- |
+| 1    | 76/54 · Breezy                            | 75/55 · Sun on the road, soft hollows                                | 81/57 · Bright, good footing                                                  | 82/61 · A breeze off the lake                       |
+| 2    | 79/56 · Mostly sunny                      | 78/56 · Dry, clear at the Watch                                      | 84/59 · Warm among the orchards                                               | 85/62 · Sunny, turning humid                        |
+| 3    | 81/62 · Evening thunder                   | 79/62 · Thunderstorm at dusk                                         | 86/65 · Hot until an evening downpour                                         | 87/67 · Close all evening. Storm arrives overnight  |
+| 4    | 72/58 · Rain until noon                   | 70/59 · Morning rain ending at daawn. Trees drip well after it stops | 75/62 · A wet morning at the confluence                                       | 77/64 · Rain lasts into the afternoon               |
+| 5    | 75/52 · Fresh northwest wind              | 74/53 · Bright gaps, slick shaded bends                              | 80/55 · Sunny. A fresh pulse of silty Umber water reaches town                | 81/59 · Clear with a northwest breeze               |
+| 6    | 77/53 · Sunny, breezy                     | 76/54 · Cool shade, road drying well                                 | 82/56 · Mist at the confluence lifts early                                    | 83/60 · Dawn mist on the lake, then clear           |
+| 7    | 80/55 · Warm, bright                      | 79/56 · Dry road and a light breeze                                  | 85/59 · Sunny along the river                                                 | 86/62 · Warm, clear evening                         |
+| 8    | 82/58 · Thin high cloud                   | 81/60 · High cloud over the canopy                                   | 87/62 · Hot on the open river road                                            | 87/65 · Hazy sun over the quays                     |
+| 9    | 85/62 · Hot, still                        | 84/64 · Close under the trees                                        | 91/66 · Hottest afternoon on the valley road                                  | 90/68 · Hazy lake, little wind                      |
+| 10   | 84/63 · Distant thunder, dry              | 82/63 · Late thunder over the higher moor. Watch road stays dry      | 89/67 · Faint thunder upriver                                                 | 90/69 · Hot, still evening by the lake              |
+| 11   | 83/61 · Fifteen minutes of hard rain late | 80/62 · Heavy late storm. Water runs down the road                   | 88/65 · Downpour towards evening                                              | 88/67 · Evening squall roughens the lake            |
+| 12   | 78/60 · Dry morning, warm shower          | 77/61 · A short shower sets the canopy dripping again                | 82/64 · Brief rain. The Umber is likely up by afternoon                       | 83/65 · Grey morning, then sun and a passing shower |
+| 13   | 78/56 · Clearing                          | 78/57 · Sunny breaks. Shaded ruts still hold water                   | 84/59 · Fair overhead. Runoff colors the Velan below town                     | 84/62 · Bright afternoon on the quays               |
+| 14   | 81/56 · Sunny                             | 80/57 · Dry through the woods                                        | 86/60 · Firm tracks at Valcroix. Water may still be up farther down the Velan | 86/63 · Warm and clear                              |
+| 15   | 82/56 · Dry, breezy                       | 81/57 · Clear at the Watch, last deep ruts drying                    | 87/60 · Sunny, river settling                                                 | 87/64 · Fine, with a light afternoon breeze         |
 
 ### July 16–31
 
