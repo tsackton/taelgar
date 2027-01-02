@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "0.1-weather-observations",
+  "provenance": {
+    "sessionId": "stars-stories-003",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-session.yaml",
+    "sessionYamlSha256": "f17e3191960c157cf94488e8ddc11ed3c5a0e05ad0b00cc66fcd0606dba663c3",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-transcript.md",
+    "transcriptSha256": "5e8aa72a9583af8cba1e8731f4aecb5ab5dddfadfbcb711f5b79548131be7660"
+  },
+  "observations": [
+    {
+      "id": "w01",
+      "date": "End of the second Mookball round",
+      "place": "Mookball field, Planet of the Mookers",
+      "weather": "Dense white fog spread across the sidelines during the winning play and dissipated shortly afterward. Its source was unclear.",
+      "evidence": [
+        {
+          "startUid": "u2102",
+          "endUid": "u2108",
+          "quote": "But actually, before we resolve that, I need to look at everybody's passive perception. Because this is… this has been a complex game. There's a lot to focus on, obviously, a lot of action on all parts of the field. But nobody has noticed an enormous… Cloud of fog that has begun spreading from this side."
+        },
+        {
+          "startUid": "u2132",
+          "endUid": "u2138",
+          "quote": "And Runa… Triumphantly stands up and bellows, MOOK! The Mookball Round is complete! And that is two rounds! For the… but instead of completing the sentence for the game, he looks up in puzzlement as he sees this spreading cloud of fog growing across the sidelines."
+        },
+        {
+          "startUid": "u2141",
+          "endUid": "u2151",
+          "quote": "The cube of force disappears the bucket having been… Just turned back off again. The excavator turns to drive out of the fog. The Mooker… in the ditch scrambles out. Big Mook carrying… oh, no, the other Mooker carrying the ball… slams it to the ground in frustration. And bellows, Moooo! The white, impenetrable cloud of fog passes over. What are you doing?"
+        },
+        {
+          "startUid": "u2154",
+          "endUid": "u2154",
+          "quote": "You all have time to take one action before the fog actually is gonna dissipate."
+        },
+        {
+          "startUid": "u2172",
+          "endUid": "u2176",
+          "quote": "Runa saw it. You've won the game, clearly. And so, the cloud… Passes over and dissipates. And Runa… wearing, now, his magical boots that relieve his arthritis so that he can move nearly at the speed of a normal Mooker trots onto the field to congratulate you."
+        },
+        {
+          "startUid": "u2244",
+          "endUid": "u2250",
+          "quote": "Well, Runa says, yes, that was a strange cloud. Hmm. It did pass quickly, though. And at that point, Big Mook trots up and says. We needed those potions. We were supposed to win this game. Well, we'd better find them. Maybe we can… split them up if we do. Yeah, worries."
+        }
+      ],
+      "review": "proposed"
+    }
+  ]
+}

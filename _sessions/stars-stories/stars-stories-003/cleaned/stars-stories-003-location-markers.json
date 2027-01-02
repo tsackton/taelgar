@@ -1,0 +1,743 @@
+{
+  "schemaVersion": "0.4-location-markers-draft",
+  "provenance": {
+    "sessionId": "stars-stories-003",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-session.yaml",
+    "sessionYamlSha256": "f17e3191960c157cf94488e8ddc11ed3c5a0e05ad0b00cc66fcd0606dba663c3",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-transcript.md",
+    "transcriptSha256": "5e8aa72a9583af8cba1e8731f4aecb5ab5dddfadfbcb711f5b79548131be7660"
+  },
+  "places": {
+    "p01": {
+      "label": "Planet of the Mookers",
+      "evidence": [
+        {
+          "startUid": "u0028",
+          "endUid": "u0033",
+          "quote": "Last session, you landed here on the planet of the Mookers, with its soft red moss, climbed… to the top of the hill known as the Hip of the World, and spoke with Runa paleo leader. And together, you watched the forest rise from this little planet high above. The forest you'd been at previously, with its little islands and castles and mountains, one of them sparkling."
+        },
+        {
+          "startUid": "u2592",
+          "endUid": "u2596",
+          "quote": "And Runa gestures all around. You see before you the remnants of what the Mookers once were before the asteroid. We believe that a great stone smashed into the planet of the Mookers. That."
+        },
+        {
+          "startUid": "u2592",
+          "endUid": "u2596",
+          "quote": "And Runa gestures all around. You see before you the remnants of what the Mookers once were before the asteroid. We believe that a great stone smashed into the planet of the Mookers. That."
+        }
+      ]
+    },
+    "p02": {
+      "label": "Mookball field",
+      "evidence": [
+        {
+          "startUid": "u0007",
+          "endUid": "u0007",
+          "quote": "We're back on the Mookball field."
+        },
+        {
+          "startUid": "u0028",
+          "endUid": "u0033",
+          "quote": "Last session, you landed here on the planet of the Mookers, with its soft red moss, climbed… to the top of the hill known as the Hip of the World, and spoke with Runa paleo leader. And together, you watched the forest rise from this little planet high above. The forest you'd been at previously, with its little islands and castles and mountains, one of them sparkling."
+        },
+        {
+          "startUid": "u0063",
+          "endUid": "u0064",
+          "quote": "So let's just describe… how your team is forming what you're doing standing around in the field after your swift victory in the first round."
+        },
+        {
+          "startUid": "u0167",
+          "endUid": "u0174",
+          "quote": "You're… you're on a field that's 200 by 100 feet at the long ends are antlers, down the center is a spinal cord, and at the edges are ribs of a gigantic ancient fossil Mooker. The ball is 3 foot diameter, furry. And the rule is… the teams alternate, making up a rule for the game. I'm gonna turn down the music which… Must be approved by the officiating referee in the spirit of Mookerly fairness."
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p01",
+          "evidence": [
+            {
+              "startUid": "u0007",
+              "endUid": "u0007",
+              "quote": "We're back on the Mookball field."
+            },
+            {
+              "startUid": "u0028",
+              "endUid": "u0033",
+              "quote": "Last session, you landed here on the planet of the Mookers, with its soft red moss, climbed… to the top of the hill known as the Hip of the World, and spoke with Runa paleo leader. And together, you watched the forest rise from this little planet high above. The forest you'd been at previously, with its little islands and castles and mountains, one of them sparkling."
+            },
+            {
+              "startUid": "u0063",
+              "endUid": "u0064",
+              "quote": "So let's just describe… how your team is forming what you're doing standing around in the field after your swift victory in the first round."
+            },
+            {
+              "startUid": "u0167",
+              "endUid": "u0174",
+              "quote": "You're… you're on a field that's 200 by 100 feet at the long ends are antlers, down the center is a spinal cord, and at the edges are ribs of a gigantic ancient fossil Mooker. The ball is 3 foot diameter, furry. And the rule is… the teams alternate, making up a rule for the game. I'm gonna turn down the music which… Must be approved by the officiating referee in the spirit of Mookerly fairness."
+            }
+          ]
+        }
+      ]
+    },
+    "p03": {
+      "label": "Factory",
+      "evidence": [
+        {
+          "startUid": "u0028",
+          "endUid": "u0033",
+          "quote": "Last session, you landed here on the planet of the Mookers, with its soft red moss, climbed… to the top of the hill known as the Hip of the World, and spoke with Runa paleo leader. And together, you watched the forest rise from this little planet high above. The forest you'd been at previously, with its little islands and castles and mountains, one of them sparkling."
+        },
+        {
+          "startUid": "u0049",
+          "endUid": "u0057",
+          "quote": "The Mookers off in a corner stomping in a mud puddle, discussing, in their Mook language, what they ought to do next with these strange two legs. And you'll also notice that they're going back and forth to the giant factory building which, as you recall, has a junk heap outside, and… unknown processes and mechanisms inside and appear to be, attaching some additional, tools and mechanisms to their bodies. They're getting serious."
+        },
+        {
+          "startUid": "u0678",
+          "endUid": "u0681",
+          "quote": "So, an event occurs, meanwhile. So, you're at the junk heap out around back of the factory. And you hear a rattling and a clanking sound, which, if you peek around the corner of the factory, you'll see… the excavator that you helped to land, on its way back to the field."
+        },
+        {
+          "startUid": "u0841",
+          "endUid": "u0849",
+          "quote": "Good lord. Well, the Mookers are debating, and you can sort of get pretty much underhoof if you want to, without being seen. So, they're inside the factory. Almost coming to blows with their antlers. And it appears to be the matter of dispute is a bucket. Sitting on the ground between them. It's a weird kind of bucket. Seems to have… like, 5… I don't know, 6, appendages sticking out of it?"
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p01",
+          "evidence": [
+            {
+              "startUid": "u0028",
+              "endUid": "u0033",
+              "quote": "Last session, you landed here on the planet of the Mookers, with its soft red moss, climbed… to the top of the hill known as the Hip of the World, and spoke with Runa paleo leader. And together, you watched the forest rise from this little planet high above. The forest you'd been at previously, with its little islands and castles and mountains, one of them sparkling."
+            },
+            {
+              "startUid": "u0049",
+              "endUid": "u0057",
+              "quote": "The Mookers off in a corner stomping in a mud puddle, discussing, in their Mook language, what they ought to do next with these strange two legs. And you'll also notice that they're going back and forth to the giant factory building which, as you recall, has a junk heap outside, and… unknown processes and mechanisms inside and appear to be, attaching some additional, tools and mechanisms to their bodies. They're getting serious."
+            },
+            {
+              "startUid": "u0678",
+              "endUid": "u0681",
+              "quote": "So, an event occurs, meanwhile. So, you're at the junk heap out around back of the factory. And you hear a rattling and a clanking sound, which, if you peek around the corner of the factory, you'll see… the excavator that you helped to land, on its way back to the field."
+            },
+            {
+              "startUid": "u0841",
+              "endUid": "u0849",
+              "quote": "Good lord. Well, the Mookers are debating, and you can sort of get pretty much underhoof if you want to, without being seen. So, they're inside the factory. Almost coming to blows with their antlers. And it appears to be the matter of dispute is a bucket. Sitting on the ground between them. It's a weird kind of bucket. Seems to have… like, 5… I don't know, 6, appendages sticking out of it?"
+            }
+          ]
+        }
+      ]
+    },
+    "p04": {
+      "label": "Junk heap",
+      "evidence": [
+        {
+          "startUid": "u0049",
+          "endUid": "u0057",
+          "quote": "The Mookers off in a corner stomping in a mud puddle, discussing, in their Mook language, what they ought to do next with these strange two legs. And you'll also notice that they're going back and forth to the giant factory building which, as you recall, has a junk heap outside, and… unknown processes and mechanisms inside and appear to be, attaching some additional, tools and mechanisms to their bodies. They're getting serious."
+        },
+        {
+          "startUid": "u0678",
+          "endUid": "u0681",
+          "quote": "So, an event occurs, meanwhile. So, you're at the junk heap out around back of the factory. And you hear a rattling and a clanking sound, which, if you peek around the corner of the factory, you'll see… the excavator that you helped to land, on its way back to the field."
+        }
+      ],
+      "relations": [
+        {
+          "relation": "near",
+          "target": "p03",
+          "evidence": [
+            {
+              "startUid": "u0049",
+              "endUid": "u0057",
+              "quote": "The Mookers off in a corner stomping in a mud puddle, discussing, in their Mook language, what they ought to do next with these strange two legs. And you'll also notice that they're going back and forth to the giant factory building which, as you recall, has a junk heap outside, and… unknown processes and mechanisms inside and appear to be, attaching some additional, tools and mechanisms to their bodies. They're getting serious."
+            },
+            {
+              "startUid": "u0678",
+              "endUid": "u0681",
+              "quote": "So, an event occurs, meanwhile. So, you're at the junk heap out around back of the factory. And you hear a rattling and a clanking sound, which, if you peek around the corner of the factory, you'll see… the excavator that you helped to land, on its way back to the field."
+            }
+          ]
+        }
+      ]
+    },
+    "p05": {
+      "label": "Lunk’s sideline",
+      "evidence": [
+        {
+          "startUid": "u0058",
+          "endUid": "u0062",
+          "quote": "And now, Runa, who is officiating the game, sitting on one side of the field, opposite from a young Mooker named Lunk who is boredly nibbling at the moss and bonking his antlers against the… trunk containing the potions. Runa… Awaits your team captain. Lyndria? To propose… For his approval, this round's rule."
+        },
+        {
+          "startUid": "u2184",
+          "endUid": "u2192",
+          "quote": "Now… Wha… Wait a moment… and Runa looks over at the other side of the field in puzzlement. Where did that little whippersnapper go? Oh, there he is! And Runa trots across to the far side of the field, where… Lunk was sitting directly opposite Runa on the far side. Like, up here, where the 100 is. And Lunk now seems to be… sleeping peacefully."
+        },
+        {
+          "startUid": "u2262",
+          "endUid": "u2266",
+          "quote": "You do see, in the muddy moss around the area where Lunk was sleeping, and the trunk had previously been some footprints. They are strange footprints. They appear to have… 3 toes, and they're… they're quite large. What would have 3 toes?"
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p02",
+          "evidence": [
+            {
+              "startUid": "u0058",
+              "endUid": "u0062",
+              "quote": "And now, Runa, who is officiating the game, sitting on one side of the field, opposite from a young Mooker named Lunk who is boredly nibbling at the moss and bonking his antlers against the… trunk containing the potions. Runa… Awaits your team captain. Lyndria? To propose… For his approval, this round's rule."
+            },
+            {
+              "startUid": "u2184",
+              "endUid": "u2192",
+              "quote": "Now… Wha… Wait a moment… and Runa looks over at the other side of the field in puzzlement. Where did that little whippersnapper go? Oh, there he is! And Runa trots across to the far side of the field, where… Lunk was sitting directly opposite Runa on the far side. Like, up here, where the 100 is. And Lunk now seems to be… sleeping peacefully."
+            },
+            {
+              "startUid": "u2262",
+              "endUid": "u2266",
+              "quote": "You do see, in the muddy moss around the area where Lunk was sleeping, and the trunk had previously been some footprints. They are strange footprints. They appear to have… 3 toes, and they're… they're quite large. What would have 3 toes?"
+            }
+          ]
+        }
+      ]
+    },
+    "p06": {
+      "label": "Landing spot of the yellow potion",
+      "evidence": [
+        {
+          "startUid": "u2324",
+          "endUid": "u2326",
+          "quote": "The other one, I think, landed and Lyndria watched where it fell, and then I feel like the Mookers prompted us to go pick it up after it had fallen, so that every single accounted-for potion would be in the trunk. But if I'm misremembering that, then it's still where I watched it land. But I thought we were forced to recover them all."
+        },
+        {
+          "startUid": "u2331",
+          "endUid": "u2332",
+          "quote": "Oh, okay. Then I know where it is."
+        },
+        {
+          "startUid": "u2356",
+          "endUid": "u2361",
+          "quote": "And so… Lyndria and Wasbeer retrieve the… missing potion which is yellow and sparkly. And with Runa, and also… you tromp over to the gigantic fossil moose skull containing the library. Alright, let's, oh, what do I press to… kill this whiteboard thing."
+        }
+      ],
+      "note": "The distance from the field is unclear."
+    },
+    "p07": {
+      "label": "Paleolibrary",
+      "evidence": [
+        {
+          "startUid": "u0028",
+          "endUid": "u0033",
+          "quote": "Last session, you landed here on the planet of the Mookers, with its soft red moss, climbed… to the top of the hill known as the Hip of the World, and spoke with Runa paleo leader. And together, you watched the forest rise from this little planet high above. The forest you'd been at previously, with its little islands and castles and mountains, one of them sparkling."
+        },
+        {
+          "startUid": "u0043",
+          "endUid": "u0048",
+          "quote": "Before the game, you visited a great library of the Mookers, which is situated inside of a gigantic fossil Mooker's skull. And there you learned a bit about the history of the game, and the idea that, as you're about to do. The turn… the teams take turns making up the rules for each round. You won the first round handily, even though it was the Mookers' rule, a basic game of ball in antler goal when, Merrin handily stole the ball right out from under their gigantic noses, safely avoiding their hooves, and Tevren's teleportation trick brought it right to the goal."
+        },
+        {
+          "startUid": "u2356",
+          "endUid": "u2361",
+          "quote": "And so… Lyndria and Wasbeer retrieve the… missing potion which is yellow and sparkly. And with Runa, and also… you tromp over to the gigantic fossil moose skull containing the library. Alright, let's, oh, what do I press to… kill this whiteboard thing."
+        },
+        {
+          "startUid": "u2369",
+          "endUid": "u2380",
+          "quote": "And… and so… you pass once again into the domain of Hieronymus, the librarian. And Runa explains the situation to Hieronymus who trundles over to the gigantic card catalog next to which is the ledger book. And he says, “Yes, someone borrowed On Untelling weeks ago.” And now… it is terribly overdue. That's right, Runa. I think this is all connected."
+        }
+      ],
+      "note": "Episode 2 identifies the library in the fossil skull as the Paleolibrary.",
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p01",
+          "evidence": [
+            {
+              "startUid": "u0028",
+              "endUid": "u0033",
+              "quote": "Last session, you landed here on the planet of the Mookers, with its soft red moss, climbed… to the top of the hill known as the Hip of the World, and spoke with Runa paleo leader. And together, you watched the forest rise from this little planet high above. The forest you'd been at previously, with its little islands and castles and mountains, one of them sparkling."
+            },
+            {
+              "startUid": "u0043",
+              "endUid": "u0048",
+              "quote": "Before the game, you visited a great library of the Mookers, which is situated inside of a gigantic fossil Mooker's skull. And there you learned a bit about the history of the game, and the idea that, as you're about to do. The turn… the teams take turns making up the rules for each round. You won the first round handily, even though it was the Mookers' rule, a basic game of ball in antler goal when, Merrin handily stole the ball right out from under their gigantic noses, safely avoiding their hooves, and Tevren's teleportation trick brought it right to the goal."
+            },
+            {
+              "startUid": "u2356",
+              "endUid": "u2361",
+              "quote": "And so… Lyndria and Wasbeer retrieve the… missing potion which is yellow and sparkly. And with Runa, and also… you tromp over to the gigantic fossil moose skull containing the library. Alright, let's, oh, what do I press to… kill this whiteboard thing."
+            },
+            {
+              "startUid": "u2369",
+              "endUid": "u2380",
+              "quote": "And… and so… you pass once again into the domain of Hieronymus, the librarian. And Runa explains the situation to Hieronymus who trundles over to the gigantic card catalog next to which is the ledger book. And he says, “Yes, someone borrowed On Untelling weeks ago.” And now… it is terribly overdue. That's right, Runa. I think this is all connected."
+            }
+          ]
+        }
+      ]
+    },
+    "p08": {
+      "label": "Outside the library",
+      "evidence": [
+        {
+          "startUid": "u2561",
+          "endUid": "u2568",
+          "quote": "Let's go outside. We'll just use… this one again, I guess. Does this have the stars on it? Yes. Yeah, if you look closely. Says Runa, and you can see… there are stars. Scattered about the sky, but not like in your drawing. Ours are actually star-shaped, and they are, evenly and harmoniously spaced apart, as you can see."
+        },
+        {
+          "startUid": "u2592",
+          "endUid": "u2596",
+          "quote": "And Runa gestures all around. You see before you the remnants of what the Mookers once were before the asteroid. We believe that a great stone smashed into the planet of the Mookers. That."
+        }
+      ],
+      "relations": [
+        {
+          "relation": "within",
+          "target": "p01",
+          "evidence": [
+            {
+              "startUid": "u2561",
+              "endUid": "u2568",
+              "quote": "Let's go outside. We'll just use… this one again, I guess. Does this have the stars on it? Yes. Yeah, if you look closely. Says Runa, and you can see… there are stars. Scattered about the sky, but not like in your drawing. Ours are actually star-shaped, and they are, evenly and harmoniously spaced apart, as you can see."
+            },
+            {
+              "startUid": "u2592",
+              "endUid": "u2596",
+              "quote": "And Runa gestures all around. You see before you the remnants of what the Mookers once were before the asteroid. We believe that a great stone smashed into the planet of the Mookers. That."
+            }
+          ]
+        }
+      ]
+    },
+    "p09": {
+      "label": "Seeker’s Castle",
+      "evidence": [
+        {
+          "startUid": "u2295",
+          "endUid": "u2297",
+          "quote": "Well… he's… Back down at the forest where you've come from. His castle is… not so far from Seeker's, you'd have to find… find a way to get there."
+        },
+        {
+          "startUid": "u2453",
+          "endUid": "u2455",
+          "quote": "No, no, no, no. The going home potion? Brings Seeker back to Seeker's Castle, or anybody that's traveling with him."
+        },
+        {
+          "startUid": "u2650",
+          "endUid": "u2653",
+          "quote": "So we go to Seeker's Castle, use the going home potion to Seeker to make Seeker appear, borrow Seeker's ship. Or convince Seeker to give us, or something like that. Fly to the stars, find the… teller. Tell a story about actually going home, and then maybe we can get home in time for my daughter's wedding."
+        }
+      ]
+    }
+  },
+  "markers": [
+    {
+      "id": "l01",
+      "source": {
+        "startUid": "u0007",
+        "endUid": "u0007"
+      },
+      "actors": [
+        "party"
+      ],
+      "type": "presence",
+      "reading": "The party regroups on the field between the fossil ribs after winning the first round.",
+      "evidence": [
+        {
+          "startUid": "u0007",
+          "endUid": "u0007",
+          "quote": "We're back on the Mookball field."
+        },
+        {
+          "startUid": "u0063",
+          "endUid": "u0064",
+          "quote": "So let's just describe… how your team is forming what you're doing standing around in the field after your swift victory in the first round."
+        },
+        {
+          "startUid": "u0167",
+          "endUid": "u0174",
+          "quote": "You're… you're on a field that's 200 by 100 feet at the long ends are antlers, down the center is a spinal cord, and at the edges are ribs of a gigantic ancient fossil Mooker. The ball is 3 foot diameter, furry. And the rule is… the teams alternate, making up a rule for the game. I'm gonna turn down the music which… Must be approved by the officiating referee in the spirit of Mookerly fairness."
+        }
+      ],
+      "place": "p02"
+    },
+    {
+      "id": "l02",
+      "source": {
+        "startUid": "u0561",
+        "endUid": "u0563"
+      },
+      "actors": [
+        "Tevren",
+        "Ariel"
+      ],
+      "type": "movement",
+      "reading": "Tevren and Ariel search the scrap behind the factory.",
+      "evidence": [
+        {
+          "startUid": "u0561",
+          "endUid": "u0563",
+          "quote": "That… yes. Ariel and I will go… Ariel and I will go poke around. The… junk."
+        },
+        {
+          "startUid": "u0620",
+          "endUid": "u0620",
+          "quote": "Ariel agrees to help you investigate the junk heap, absolutely."
+        },
+        {
+          "startUid": "u0678",
+          "endUid": "u0681",
+          "quote": "So, an event occurs, meanwhile. So, you're at the junk heap out around back of the factory. And you hear a rattling and a clanking sound, which, if you peek around the corner of the factory, you'll see… the excavator that you helped to land, on its way back to the field."
+        }
+      ],
+      "from": "p02",
+      "to": "p04",
+      "completion": "arrived"
+    },
+    {
+      "id": "l03",
+      "source": {
+        "startUid": "u0828",
+        "endUid": "u0828"
+      },
+      "actors": [
+        "Wasbeer Pete"
+      ],
+      "type": "movement",
+      "reading": "Wasbeer slips close enough to watch four Mookers argue over equipment inside.",
+      "evidence": [
+        {
+          "startUid": "u0828",
+          "endUid": "u0828",
+          "quote": "I'm gonna go spy."
+        },
+        {
+          "startUid": "u0831",
+          "endUid": "u0833",
+          "quote": "So you, go over to the factory where there's still… Loud sounds of the Mooker Mookball conference occurring inside. You… do you want to try to be stealthy and not be seen?"
+        },
+        {
+          "startUid": "u0841",
+          "endUid": "u0849",
+          "quote": "Good lord. Well, the Mookers are debating, and you can sort of get pretty much underhoof if you want to, without being seen. So, they're inside the factory. Almost coming to blows with their antlers. And it appears to be the matter of dispute is a bucket. Sitting on the ground between them. It's a weird kind of bucket. Seems to have… like, 5… I don't know, 6, appendages sticking out of it?"
+        },
+        {
+          "startUid": "u0850",
+          "endUid": "u0855",
+          "quote": "And… the… Biggest of the Mookers has a… Sort of like a bullhorn thing strapped around his neck, which he… threatens to use on the others. Hmm… there's only 4 of them there. And there's also an area where there's a big pile of dirt."
+        }
+      ],
+      "from": "p02",
+      "to": "p03",
+      "completion": "arrived"
+    },
+    {
+      "id": "l04",
+      "source": {
+        "startUid": "u1027",
+        "endUid": "u1033"
+      },
+      "actors": [
+        "Wasbeer Pete"
+      ],
+      "type": "movement",
+      "reading": "Wasbeer tests the sticky strip the opponents have laid across the field.",
+      "evidence": [
+        {
+          "startUid": "u1027",
+          "endUid": "u1033",
+          "quote": "The rumbling of the ground continues. The excavator has just pulled into the factory, the sledge has come out dumped the dark liquid such that it spreads all the way across the field. That's clearly one of their obstacles. Seems to be sort of in the middle. And… Oddly, one of the Mookers… it's just carrying around the bucket."
+        },
+        {
+          "startUid": "u1040",
+          "endUid": "u1040",
+          "quote": "I'm gonna sneak over…"
+        },
+        {
+          "startUid": "u1042",
+          "endUid": "u1042",
+          "quote": "Put a finger."
+        },
+        {
+          "startUid": "u1043",
+          "endUid": "u1046",
+          "quote": "Oh yeah, okay. Yeah, it's, very, very sticky. Actually, I don't know what the mechanical… like, the D&D mechanic for this should be… figure that out."
+        },
+        {
+          "startUid": "u1047",
+          "endUid": "u1048",
+          "quote": "Can, can Wasbeer figure out how wide it is? Give us a report on… the extent of the black sludge."
+        }
+      ],
+      "from": "p03",
+      "to": "p02",
+      "completion": "arrived"
+    },
+    {
+      "id": "l05",
+      "source": {
+        "startUid": "u1174",
+        "endUid": "u1174"
+      },
+      "actors": [
+        "Merrin Sweetwater",
+        "Wasbeer Pete"
+      ],
+      "type": "presence",
+      "reading": "The runners start at the far end of the opposing course.",
+      "evidence": [
+        {
+          "startUid": "u1174",
+          "endUid": "u1174",
+          "quote": "I think it's gonna be Merrin and Wasbeer together, right? Yeah."
+        },
+        {
+          "startUid": "u1178",
+          "endUid": "u1178",
+          "quote": "Yeah, you, yeah, sorry, you two start at the far end of the field."
+        },
+        {
+          "startUid": "u1194",
+          "endUid": "u1196",
+          "quote": "Merrin and Wasbeer are running the ball. On the opposite side of the field, we've got… Lyndria, Tevren, Ariel. So where are you guys each gonna be? It looks like… I'm in the second middle."
+        },
+        {
+          "startUid": "u1482",
+          "endUid": "u1482",
+          "quote": "What is this field of things immediately in front of me with polka dots?"
+        },
+        {
+          "startUid": "u1671",
+          "endUid": "u1671",
+          "quote": "So you're jumping from the edge of the field here? Yeah."
+        }
+      ],
+      "place": "p02"
+    },
+    {
+      "id": "l06",
+      "source": {
+        "startUid": "u1194",
+        "endUid": "u1196"
+      },
+      "actors": [
+        "Lyndria",
+        "Tevren",
+        "Ariel"
+      ],
+      "type": "presence",
+      "reading": "The defenders take the middle of their own half by the magnet.",
+      "evidence": [
+        {
+          "startUid": "u1194",
+          "endUid": "u1196",
+          "quote": "Merrin and Wasbeer are running the ball. On the opposite side of the field, we've got… Lyndria, Tevren, Ariel. So where are you guys each gonna be? It looks like… I'm in the second middle."
+        },
+        {
+          "startUid": "u1198",
+          "endUid": "u1201",
+          "quote": "No, so, Ariel and Lyndria are going to be… Manning the electromagnet trap. Yeah. Tevren actually could be just in the middle as well, because I can hit the grease trap is 60 feet, and the catapult trap is… 90 feet, so if I'm in the middle, I can hit both of them, so I think we're all sort of in the middle."
+        },
+        {
+          "startUid": "u1202",
+          "endUid": "u1203",
+          "quote": "Yeah. In our defensive obstacle-creating positions are all in the middle of our half the field."
+        },
+        {
+          "startUid": "u1529",
+          "endUid": "u1530",
+          "quote": "I'm just here in the middle. You're just looking…"
+        }
+      ],
+      "place": "p02"
+    },
+    {
+      "id": "l07",
+      "source": {
+        "startUid": "u2253",
+        "endUid": "u2257"
+      },
+      "actors": [
+        "Lyndria",
+        "Wasbeer Pete"
+      ],
+      "type": "presence",
+      "reading": "Lyndria and Wasbeer investigate where Lunk slept beside the trunk.",
+      "evidence": [
+        {
+          "startUid": "u2253",
+          "endUid": "u2257",
+          "quote": "And the Mookers start… pawing around at the ground, sniffling and snorting in the moss underfoot. And so… they don't seem to be very savvy investigators, though. If you're gonna find any subtle clues in the moss around the… area that Lunk was sitting, that might be a good… and, and where the… trunk containing the potions was until recently. It might be a good time to investigate that."
+        },
+        {
+          "startUid": "u2258",
+          "endUid": "u2259",
+          "quote": "Alright. We co-investigate."
+        },
+        {
+          "startUid": "u2260",
+          "endUid": "u2260",
+          "quote": "Yeah."
+        },
+        {
+          "startUid": "u2262",
+          "endUid": "u2266",
+          "quote": "You do see, in the muddy moss around the area where Lunk was sleeping, and the trunk had previously been some footprints. They are strange footprints. They appear to have… 3 toes, and they're… they're quite large. What would have 3 toes?"
+        },
+        {
+          "startUid": "u2269",
+          "endUid": "u2273",
+          "quote": "Could be. And then… As Lyndria pokes around, she notices under her foot, something stuck to it. And she peels it off. And it is… A shimmering and beautiful, long blue and green feather iridescent, sparkling in the light."
+        }
+      ],
+      "place": "p05"
+    },
+    {
+      "id": "l08",
+      "source": {
+        "startUid": "u2333",
+        "endUid": "u2333"
+      },
+      "actors": [
+        "Lyndria",
+        "Wasbeer Pete"
+      ],
+      "type": "movement",
+      "reading": "The pair retrieve the bottle where Lyndria saw it fall.",
+      "evidence": [
+        {
+          "startUid": "u2333",
+          "endUid": "u2333",
+          "quote": "The… and Skittle says, well, I'm not so fast right now, if you don't mind running and getting it."
+        },
+        {
+          "startUid": "u2334",
+          "endUid": "u2335",
+          "quote": "So I do. Someone… Just so that I don't get, you know, jumped by any mushrooms or anything."
+        },
+        {
+          "startUid": "u2337",
+          "endUid": "u2337",
+          "quote": "Safety in numbers."
+        },
+        {
+          "startUid": "u2338",
+          "endUid": "u2338",
+          "quote": "Yep, I'll eat them if I see any."
+        },
+        {
+          "startUid": "u2356",
+          "endUid": "u2361",
+          "quote": "And so… Lyndria and Wasbeer retrieve the… missing potion which is yellow and sparkly. And with Runa, and also… you tromp over to the gigantic fossil moose skull containing the library. Alright, let's, oh, what do I press to… kill this whiteboard thing."
+        }
+      ],
+      "from": "p05",
+      "to": "p06",
+      "completion": "arrived"
+    },
+    {
+      "id": "l09",
+      "source": {
+        "startUid": "u2356",
+        "endUid": "u2361"
+      },
+      "actors": [
+        "party"
+      ],
+      "type": "movement",
+      "reading": "The party goes with Runa to the library in the fossil skull and meets Hieronymus again.",
+      "evidence": [
+        {
+          "startUid": "u2356",
+          "endUid": "u2361",
+          "quote": "And so… Lyndria and Wasbeer retrieve the… missing potion which is yellow and sparkly. And with Runa, and also… you tromp over to the gigantic fossil moose skull containing the library. Alright, let's, oh, what do I press to… kill this whiteboard thing."
+        },
+        {
+          "startUid": "u2369",
+          "endUid": "u2380",
+          "quote": "And… and so… you pass once again into the domain of Hieronymus, the librarian. And Runa explains the situation to Hieronymus who trundles over to the gigantic card catalog next to which is the ledger book. And he says, “Yes, someone borrowed On Untelling weeks ago.” And now… it is terribly overdue. That's right, Runa. I think this is all connected."
+        }
+      ],
+      "mode": "walk",
+      "note": "Lyndria and Wasbeer retrieve the potion first. Their precise reunion point is unstated.",
+      "from": "p02",
+      "to": "p07",
+      "completion": "arrived"
+    },
+    {
+      "id": "l10",
+      "source": {
+        "startUid": "u2561",
+        "endUid": "u2568"
+      },
+      "actors": [
+        "party"
+      ],
+      "type": "movement",
+      "reading": "Runa takes the group outside to compare the stars with Tevren’s drawing.",
+      "evidence": [
+        {
+          "startUid": "u2561",
+          "endUid": "u2568",
+          "quote": "Let's go outside. We'll just use… this one again, I guess. Does this have the stars on it? Yes. Yeah, if you look closely. Says Runa, and you can see… there are stars. Scattered about the sky, but not like in your drawing. Ours are actually star-shaped, and they are, evenly and harmoniously spaced apart, as you can see."
+        },
+        {
+          "startUid": "u2592",
+          "endUid": "u2596",
+          "quote": "And Runa gestures all around. You see before you the remnants of what the Mookers once were before the asteroid. We believe that a great stone smashed into the planet of the Mookers. That."
+        }
+      ],
+      "note": "Going outside is inferred from the invitation and the view that follows.",
+      "from": "p07",
+      "to": "p08",
+      "completion": "arrived"
+    },
+    {
+      "id": "l11",
+      "source": {
+        "startUid": "u2650",
+        "endUid": "u2653"
+      },
+      "actors": [
+        "party"
+      ],
+      "type": "movement",
+      "reading": "They agree to take the going-home potion to speak with Seeker. No departure is played.",
+      "evidence": [
+        {
+          "startUid": "u2650",
+          "endUid": "u2653",
+          "quote": "So we go to Seeker's Castle, use the going home potion to Seeker to make Seeker appear, borrow Seeker's ship. Or convince Seeker to give us, or something like that. Fly to the stars, find the… teller. Tell a story about actually going home, and then maybe we can get home in time for my daughter's wedding."
+        },
+        {
+          "startUid": "u2681",
+          "endUid": "u2681",
+          "quote": "I think the next step is just you're gonna… you're gonna take the going home potion, and talk to Seeker about everything that's happened, and figure out what to do next."
+        },
+        {
+          "startUid": "u2682",
+          "endUid": "u2682",
+          "quote": "To go to Seeker."
+        },
+        {
+          "startUid": "u2686",
+          "endUid": "u2686",
+          "quote": "Let's go bother the dwarf."
+        }
+      ],
+      "mode": "going-home potion",
+      "from": "p08",
+      "to": "p09",
+      "completion": "planned"
+    }
+  ]
+}

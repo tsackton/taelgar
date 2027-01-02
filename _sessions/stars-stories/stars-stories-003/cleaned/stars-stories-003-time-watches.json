@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "0.1-time-watches",
+  "sessionYaml": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-session.yaml",
+  "source": {
+    "path": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-time-markers.json",
+    "sha256": "6a380a11a6aad7d3cba9396b22a1528ccf8a327b2263838fb4aa7886f300de92"
+  },
+  "transcript": {
+    "path": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-transcript.md",
+    "sha256": "5e8aa72a9583af8cba1e8731f4aecb5ab5dddfadfbcb711f5b79548131be7660"
+  },
+  "dateAssessment": "Episode 2 places the match at local night. Play resumes moments after the first round. Neither the transcript nor the manifest gives a DR date or a precise watch.",
+  "watches": [
+    {
+      "day": "Mookball night",
+      "clock": "local",
+      "startWatch": null,
+      "endWatch": null,
+      "basis": "open",
+      "summary": "Both teams build for one moon rib, about an hour. The potion search overlaps Runa’s invitation.",
+      "markers": [
+        "t01",
+        "t02",
+        "t03",
+        "t04"
+      ]
+    }
+  ],
+  "contextSources": [
+    {
+      "label": "Episode 2 · Mookball that night",
+      "path": "_sessions/stars-stories/stars-stories-002/cleaned/stars-stories-002-time-watches.json",
+      "sha256": "9839384578fd3452cd5b0af35f04744d9e4500e0d1ad2f245280db9527dfa43d"
+    }
+  ]
+}

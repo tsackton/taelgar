@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "0.5-time-markers-draft",
+  "provenance": {
+    "sessionId": "stars-stories-003",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-session.yaml",
+    "sessionYamlSha256": "f17e3191960c157cf94488e8ddc11ed3c5a0e05ad0b00cc66fcd0606dba663c3",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-transcript.md",
+    "transcriptSha256": "5e8aa72a9583af8cba1e8731f4aecb5ab5dddfadfbcb711f5b79548131be7660",
+    "yamlDates": {
+      "start": null,
+      "end": null
+    }
+  },
+  "markers": [
+    {
+      "id": "t01",
+      "reading": "The team huddles moments after Wasbeer’s first-round sprint.",
+      "source": {
+        "startUid": "u0063",
+        "endUid": "u0064"
+      },
+      "evidence": [
+        {
+          "startUid": "u0063",
+          "endUid": "u0064",
+          "quote": "So let's just describe… how your team is forming what you're doing standing around in the field after your swift victory in the first round."
+        },
+        {
+          "startUid": "u0095",
+          "endUid": "u0095",
+          "quote": "Which is an oddly similar game. And not even winded after his 90-foot sprint moments ago."
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "reading": "Both teams spend one moon rib building their courses before the horn.",
+      "source": {
+        "startUid": "u0469",
+        "endUid": "u0477"
+      },
+      "evidence": [
+        {
+          "startUid": "u0469",
+          "endUid": "u0477",
+          "quote": "I… the officiator of this Mookball game approve this rule with one addendum. I will sound… the Mooker horn as the indication to begin the race to the center. We will obtain… two practice Mookballs, one for each team. Your single moon rib of preparation? Looks over to the other team that's been listening from A little ways off begins… Now."
+        },
+        {
+          "startUid": "u0441",
+          "endUid": "u0447",
+          "quote": "The sky? Yes. Yes. Wonderful, isn't it? And we're fortunate that it does appear to move at a… constant rate, allowing us to measure… certain types of events, such as the… when viewed from the center of the field, the crossing of the moon past the central rib, and then down to the horizon, which perhaps we can use that type of measurement for the obstacle course construction. And that, in… time terms would be, like, 1 hour."
+        },
+        {
+          "startUid": "u0449",
+          "endUid": "u0452",
+          "quote": "And that… is one moonrib. For the purposes of stating the rules, of course. Are you ready to state your rule, Lyndria?"
+        },
+        {
+          "startUid": "u0461",
+          "endUid": "u0468",
+          "quote": "Each team shall have the duration of one moon rib to modify half of the field with barriers and obstacles to complicate the passage through this space. And then, once the teams have modified their halves of the fields, each team will have to move from the end towards the middle, bearing a practice Mookball, without letting that Mookball touch the ground, to bring it through the obstacles to the center of the field. And whichever team reaches… the actual Mookball and brings their practice Mookball to touch it faster succeeds."
+        },
+        {
+          "startUid": "u0688",
+          "endUid": "u0692",
+          "quote": "Inside the factory, mostly there's just loud mooking, which doesn't sound like… Straightforward collaboration… collaborative mooking. There seems to be some discussion and disagreement about the exact strategy they should take. Meanwhile, the moon is ribbing. But you still have some time."
+        },
+        {
+          "startUid": "u0949",
+          "endUid": "u0951",
+          "quote": "And how high is the… how high can you make a 100-foot-long wall? I guess if you've got the whole… Moon rib interval. It's an hour."
+        },
+        {
+          "startUid": "u1112",
+          "endUid": "u1113",
+          "quote": "So, Runa is pointedly looking over at the gradually setting moon. You have just a couple minutes left."
+        },
+        {
+          "startUid": "u1311",
+          "endUid": "u1314",
+          "quote": "Yeah, that's weird. Alright, the Mooker team is… is ready. And lifts their antlers to Runa. Oh, it's marking the field, thanks, Schwartz."
+        },
+        {
+          "startUid": "u1403",
+          "endUid": "u1404",
+          "quote": "Runa visually acknowledges the captain of each team raises a gigantic horn to his moose lips and blows it. That's the beginning."
+        }
+      ],
+      "duration": {
+        "value": 1,
+        "unit": "hour",
+        "precision": "approximate",
+        "basis": "The DM equates a moon rib to about an hour. The setting moon and race start confirm the interval."
+      },
+      "completion": "completed"
+    },
+    {
+      "id": "t03",
+      "reading": "Only a couple of minutes remain for construction as Runa watches the moon set.",
+      "source": {
+        "startUid": "u1112",
+        "endUid": "u1113"
+      },
+      "evidence": [
+        {
+          "startUid": "u1112",
+          "endUid": "u1113",
+          "quote": "So, Runa is pointedly looking over at the gradually setting moon. You have just a couple minutes left."
+        }
+      ],
+      "relations": [
+        {
+          "type": "during",
+          "target": "t02"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "reading": "Lyndria and Wasbeer recover the yellow potion while Runa invites the others to the library and the factions confer.",
+      "source": {
+        "startUid": "u2339",
+        "endUid": "u2342"
+      },
+      "evidence": [
+        {
+          "startUid": "u2339",
+          "endUid": "u2342",
+          "quote": "So while you're doing that, the Mooker factions are conferring with each other. Trying to decide what to do with this new turn of events. And… Runa, Turns to the rest of… what are you called? The Homeward Bound Team?"
+        },
+        {
+          "startUid": "u2333",
+          "endUid": "u2333",
+          "quote": "The… and Skittle says, well, I'm not so fast right now, if you don't mind running and getting it."
+        },
+        {
+          "startUid": "u2356",
+          "endUid": "u2361",
+          "quote": "And so… Lyndria and Wasbeer retrieve the… missing potion which is yellow and sparkly. And with Runa, and also… you tromp over to the gigantic fossil moose skull containing the library. Alright, let's, oh, what do I press to… kill this whiteboard thing."
+        }
+      ]
+    }
+  ],
+  "yamlCheck": {
+    "status": "compatible",
+    "dateAnchor": "Neither the manifest nor the players give a DR date. The mention of 11.30 concerns wrapping up play.",
+    "expectedDateBoundaries": null,
+    "supportedDateBoundaries": null,
+    "evidence": [
+      "t01",
+      "t02",
+      "t03",
+      "t04"
+    ],
+    "explanation": "The second round follows the first immediately. One moon rib measures construction, but the local moons do not fix a civil watch or calendar boundary."
+  }
+}

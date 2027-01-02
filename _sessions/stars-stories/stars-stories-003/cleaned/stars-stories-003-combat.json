@@ -1,0 +1,448 @@
+{
+  "schemaVersion": "0.1-combat-draft",
+  "provenance": {
+    "sessionId": "stars-stories-003",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-session.yaml",
+    "sessionYamlSha256": "f17e3191960c157cf94488e8ddc11ed3c5a0e05ad0b00cc66fcd0606dba663c3",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-transcript.md",
+    "transcriptSha256": "5e8aa72a9583af8cba1e8731f4aecb5ab5dddfadfbcb711f5b79548131be7660",
+    "segments": {
+      "path": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-segments.json",
+      "sha256": "e0ce070c999f40c8ab9ad81398b8e3eef89a3918ad2a89f6bf91ab1f3adcb34b",
+      "schemaVersion": "0.1-transcript-segments-draft"
+    }
+  },
+  "combats": [
+    {
+      "id": "c001",
+      "segmentId": "s006",
+      "encounter": "Mookball obstacle race",
+      "openingActions": [
+        {
+          "actor": "Tevren",
+          "summary": "Casts Grease on the bridge before the start. His maps give each other party member an extra d4 on initiative.",
+          "evidence": [
+            {
+              "startUid": "u1405",
+              "endUid": "u1417"
+            },
+            {
+              "startUid": "u1423",
+              "endUid": "u1423"
+            },
+            {
+              "startUid": "u1966",
+              "endUid": "u1978"
+            }
+          ],
+          "kind": "event"
+        },
+        {
+          "actor": "Lyndria",
+          "summary": "Casts Jump on both runners, Wasbeer and Merrin, just before the start. The party times its one-minute spells to the signal.",
+          "evidence": [
+            {
+              "startUid": "u1412",
+              "endUid": "u1417"
+            },
+            {
+              "startUid": "u1490",
+              "endUid": "u1501"
+            },
+            {
+              "startUid": "u1673",
+              "endUid": "u1674"
+            },
+            {
+              "startUid": "u2010",
+              "endUid": "u2010"
+            }
+          ],
+          "kind": "event"
+        },
+        {
+          "actor": "Runa",
+          "summary": "Acknowledges both captains and blows the horn to start the race.",
+          "evidence": [
+            {
+              "startUid": "u1400",
+              "endUid": "u1404"
+            }
+          ],
+          "kind": "event"
+        }
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "entries": [
+            {
+              "actor": "Mooker 3",
+              "summary": "Charges and backs off at midfield, mooking loudly.",
+              "evidence": [
+                {
+                  "startUid": "u1470",
+                  "endUid": "u1477"
+                },
+                {
+                  "startUid": "u1745",
+                  "endUid": "u1748"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Wasbeer Pete",
+              "summary": "Clears the first obstacle but fails the landing with Acrobatics 8. He stumbles onto undermined moss, releases the sack and fails a Dexterity save with another 8, falling into the pit.",
+              "evidence": [
+                {
+                  "startUid": "u1482",
+                  "endUid": "u1523"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Merrin’s bluebird",
+              "summary": "Flies beside Wasbeer at Merrin’s direction, gripping the sack all along. Takes its weight as Wasbeer lets go.",
+              "evidence": [
+                {
+                  "startUid": "u1495",
+                  "endUid": "u1496"
+                },
+                {
+                  "startUid": "u1513",
+                  "endUid": "u1517"
+                },
+                {
+                  "startUid": "u1546",
+                  "endUid": "u1548"
+                }
+              ],
+              "kind": "event"
+            },
+            {
+              "actor": "Lyndria",
+              "summary": "Mooks and waits in midfield for a chance to defend.",
+              "evidence": [
+                {
+                  "startUid": "u1524",
+                  "endUid": "u1541"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Mooker 4 (excavator driver)",
+              "summary": "Chases the bird through the slime on the ground. Scoop and Dump catches bird and bag on a failed DC 13 Dexterity save. The table treats the bird as grappled.",
+              "evidence": [
+                {
+                  "startUid": "u1542",
+                  "endUid": "u1564"
+                },
+                {
+                  "startUid": "u1613",
+                  "endUid": "u1639"
+                },
+                {
+                  "startUid": "u1646",
+                  "endUid": "u1657"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Mooker 5 (tunneler)",
+              "summary": "Surfaces with a spinning spiral on its snout and scrambles onto firm ground to give chase.",
+              "evidence": [
+                {
+                  "startUid": "u1565",
+                  "endUid": "u1571"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Ariel",
+              "summary": "Waits on defense by the electromagnet.",
+              "evidence": [
+                {
+                  "startUid": "u1572",
+                  "endUid": "u1575"
+                },
+                {
+                  "startUid": "u1733",
+                  "endUid": "u1744"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Big Mook",
+              "summary": "Flips the practice ball onto his antlers. The springs on his hooves make the leap a DC 10 Dexterity check. He clears the ditch and lands upright.",
+              "evidence": [
+                {
+                  "startUid": "u1584",
+                  "endUid": "u1605"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Merrin Sweetwater",
+              "summary": "Uses Jump to cross the pit and tries to free his bird. Fails to land on the scoop, briefly catches it and drops just short of the slime, correcting the initial landing description.",
+              "evidence": [
+                {
+                  "startUid": "u1658",
+                  "endUid": "u1697"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Tevren",
+              "summary": "Waits on defense without casting another spell.",
+              "evidence": [
+                {
+                  "startUid": "u1690",
+                  "endUid": "u1698"
+                },
+                {
+                  "startUid": "u1930",
+                  "endUid": "u1934"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Merrin’s bluebird",
+              "summary": "Attempts a Dexterity check to escape the scoop with the ball and gets 11.",
+              "evidence": [
+                {
+                  "startUid": "u1699",
+                  "endUid": "u1718"
+                }
+              ],
+              "kind": "event"
+            },
+            {
+              "actor": "Asa",
+              "summary": "Spends the team’s coaching benefit to give the bird one reroll. The new die comes up 5 and the bird remains trapped with the bag.",
+              "evidence": [
+                {
+                  "startUid": "u1720",
+                  "endUid": "u1732"
+                }
+              ],
+              "kind": "event"
+            },
+            {
+              "actor": "Mooker 2",
+              "summary": "Tries to spring over the ditch instead of crossing the bridge and falls in.",
+              "evidence": [
+                {
+                  "startUid": "u1726",
+                  "endUid": "u1748"
+                }
+              ],
+              "kind": "turn"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "entries": [
+            {
+              "actor": "Mooker 3",
+              "summary": "Stays at midfield mooking.",
+              "evidence": [
+                {
+                  "startUid": "u1745",
+                  "endUid": "u1748"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Wasbeer Pete",
+              "summary": "Jumps from the pit to recover the ball. Rolls 9 on Acrobatics and spends his second luck for another 9. Hits his head under the scoop and falls back without damage.",
+              "evidence": [
+                {
+                  "startUid": "u1749",
+                  "endUid": "u1784"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Lyndria",
+              "summary": "Pulses the magnet with Shocking Grasp. Big Mook fails his Dexterity save with 6 and cannot use his benefit on himself. His left front spring jerks sideways. He bats the ball high toward his teammate as he tips.",
+              "evidence": [
+                {
+                  "startUid": "u1785",
+                  "endUid": "u1838"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Mooker 4 (excavator driver)",
+              "summary": "Swings the excavator a quarter turn and flings the bird and ball toward the slime, freeing them from the scoop.",
+              "evidence": [
+                {
+                  "startUid": "u1830",
+                  "endUid": "u1845"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Merrin’s bluebird",
+              "summary": "Saves on Dexterity with 19, recovers two inches above the slime and carries the bag 40 feet up and 20 feet onward.",
+              "evidence": [
+                {
+                  "startUid": "u1856",
+                  "endUid": "u1876"
+                }
+              ],
+              "kind": "event"
+            },
+            {
+              "actor": "Mooker 5 (tunneler)",
+              "summary": "Pursues the ball across the slime, slowed by the crossing. The DM corrects the tunneler’s speed to 40 and confirms its identity.",
+              "evidence": [
+                {
+                  "startUid": "u1889",
+                  "endUid": "u1906"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Ariel",
+              "summary": "Hesitates between the Mooker and the ball. Hits the ball with a laser pistol on 13, singeing it and knocking it back over the pit.",
+              "evidence": [
+                {
+                  "startUid": "u1907",
+                  "endUid": "u1919"
+                },
+                {
+                  "startUid": "u1935",
+                  "endUid": "u1953"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Big Mook",
+              "summary": "Succeeds on Athletics with 16, leaping out to knock the ball higher with his antlers. Lands on the greased bridge and topples into the pit.",
+              "evidence": [
+                {
+                  "startUid": "u1954",
+                  "endUid": "u1978"
+                },
+                {
+                  "startUid": "u2018",
+                  "endUid": "u2019"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Merrin Sweetwater",
+              "summary": "Jumps over the slime, sets the tar alight and runs under the bird to catch the bag if it falls.",
+              "evidence": [
+                {
+                  "startUid": "u1992",
+                  "endUid": "u2017"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Tevren",
+              "summary": "Casts Grease at the bottom of the pit while the ball is airborne. Big Mook and Mooker 2 both pass DC 13 Dexterity saves and stay upright.",
+              "evidence": [
+                {
+                  "startUid": "u2018",
+                  "endUid": "u2038"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Mooker 2",
+              "summary": "Rolls a natural 20 on Athletics, springs out of the pit and catches the ball between his antlers. Carries it downfield.",
+              "evidence": [
+                {
+                  "startUid": "u2034",
+                  "endUid": "u2054"
+                }
+              ],
+              "kind": "turn"
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "entries": [
+            {
+              "actor": "Mooker 3",
+              "summary": "Activates the bucket. A 15-foot cube of force encloses the defender in front of the center ball, leaving the ball accessible.",
+              "evidence": [
+                {
+                  "startUid": "u2055",
+                  "endUid": "u2075"
+                },
+                {
+                  "startUid": "u2118",
+                  "endUid": "u2125"
+                }
+              ],
+              "kind": "turn"
+            },
+            {
+              "actor": "Fog",
+              "summary": "An enormous bank of fog spreads unnoticed as Wasbeer prepares to jump.",
+              "evidence": [
+                {
+                  "startUid": "u2102",
+                  "endUid": "u2113"
+                }
+              ],
+              "kind": "event"
+            },
+            {
+              "actor": "Wasbeer Pete",
+              "summary": "Rolls 16 on Acrobatics, jumps from the pit to the bluebird, takes the bag as the bird lets go, bounds around the cube and touches the practice ball to the official ball.",
+              "evidence": [
+                {
+                  "startUid": "u2076",
+                  "endUid": "u2100"
+                },
+                {
+                  "startUid": "u2110",
+                  "endUid": "u2125"
+                }
+              ],
+              "kind": "turn"
+            }
+          ]
+        }
+      ],
+      "ending": {
+        "summary": "Runa sees the touch and calls two rounds before the fog distracts him. The DM confirms the party won the game.",
+        "evidence": [
+          {
+            "startUid": "u2118",
+            "endUid": "u2138"
+          },
+          {
+            "startUid": "u2172",
+            "endUid": "u2183"
+          }
+        ]
+      }
+    }
+  ]
+}

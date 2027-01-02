@@ -1,0 +1,2187 @@
+{
+  "schemaVersion": 1,
+  "sessionYaml": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-session.yaml",
+  "inputs": {
+    "transcript": {
+      "sourceId": "transcriptProcessing.artifacts.polishedMarkdown",
+      "sha256": "5e8aa72a9583af8cba1e8731f4aecb5ab5dddfadfbcb711f5b79548131be7660"
+    },
+    "entityMap": {
+      "path": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-entity-map.json",
+      "sha256": "354a2daad3e8f382d2ce3e289d21424cf73872909fe3f5b0bb8cd384d163b7e5"
+    }
+  },
+  "interactions": [
+    {
+      "id": "i001",
+      "title": "The two sides of the field",
+      "entities": [
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e012",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e006",
+          "role": "cameo",
+          "action": "observed"
+        },
+        {
+          "id": "e007",
+          "role": "supporting",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u0049",
+        "endUid": "u0062"
+      },
+      "lines": [
+        "%% u0049:0-12, u0050:0-16, u0051:0-89, u0052:0-28, u0053:0-87, u0054:0-92, u0055:0-44, u0056:0-37, u0057:0-24 %%",
+        "DM: The Mookers off in a corner stomping in a mud puddle, discussing, in their Mook language, what they ought to do next with these strange two legs. And you'll also notice that they're going back and forth to the giant factory building which, as you recall, has a junk heap outside, and… unknown processes and mechanisms inside and appear to be, attaching some additional, tools and mechanisms to their bodies. They're getting serious.",
+        "",
+        "%% u0058:0-118, u0059:0-72, u0060:0-61, u0061:0-8, u0062:0-48 %%",
+        "DM: And now, Runa, who is officiating the game, sitting on one side of the field, opposite from a young Mooker named Lunk who is boredly nibbling at the moss and bonking his antlers against the… trunk containing the potions. Runa… Awaits your team captain. Lyndria? To propose… For his approval, this round's rule."
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: And so we begin session 3 of our Stars and Stories campaign. So… Quick recap. From last time, let's see, where were we?",
+          "DM: Last session, you landed here on the planet of the Mookers, with its soft red moss, climbed… to the top of the hill known as the Hip of the World, and spoke with Runa paleo leader. And together, you watched the forest rise from this little planet high above. The forest you'd been at previously, with its little islands and castles and mountains, one of them sparkling.",
+          "DM: And a little while later, a winged excavator came flapping up from that forest world and crash-landed tossing out its pilot, the Mooker Young Skittle. And then it took off again, and the party helped to bring it down safely. Tevren, jumping aboard bravely, Ariel throwing her steel defender in to fix it, and Wasbeer crucially, Waving it in with a pair of flowers for a safe landing.",
+          "DM: The trunk was full of the potions from Seeker's smashed closet. And quickly, Mookers from two factions arrived to dispute who the potions might now belong to. Big Mook, representing mechanicalists, and Asa of the Paleos. And the result of the negotiation was that the five of you agreed to play on behalf of the Paleos for half of the potions.",
+          "DM: Before the game, you visited a great library of the Mookers, which is situated inside of a gigantic fossil Mooker's skull. And there you learned a bit about the history of the game, and the idea that, as you're about to do. The turn… the teams take turns making up the rules for each round. You won the first round handily, even though it was the Mookers' rule, a basic game of ball in antler goal when, Merrin handily stole the ball right out from under their gigantic noses, safely avoiding their hooves, and Tevren's teleportation trick brought it right to the goal."
+        ],
+        "after": [
+          "DM: So let's just describe… how your team is forming what you're doing standing around in the field after your swift victory in the first round.",
+          "Merrin Sweetwater: But Merrin is, I mean, this is… this is like, you know, it's a sport, it's… it's… it's fun, it seems like, you know, everybody's… he's pumped up from the victory, you know, he's, motioning for everybody to huddle up, and let's come up with a good rule, and… you know, is, sort of cheering on the team. We need a good team name, he says.",
+          "DM: Totally, love it, love it. And just a little physical description. I know Merrin… Yeah.",
+          "Merrin Sweetwater: Jackie.",
+          "DM: Let's move through the… move them."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i002",
+      "title": "Runa calls on Lyndria",
+      "entities": [
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e007",
+          "role": "cameo",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u0316",
+        "endUid": "u0322"
+      },
+      "lines": [
+        "%% u0316:0-42, u0317:0-55, u0318:0-82, u0319:0-31, u0320:0-52, u0321:0-27, u0322:0-26 %%",
+        "DM: So the Mookers are now milling around with a variety of contraptions strapped to their… Harnesses. And Runa… with a resounding… creak of shoulder and knee joints popping, stands up. And points his nose at Lyndria. It's time. So now, Lyndria, you will state the rule. And the round will be held to the words that you say."
+      ],
+      "reviewContext": {
+        "before": [
+          "Lyndria: Yeah, exactly.",
+          "Wasbeer Pete: Go Home Potion? It's word, word, noun.",
+          "Tevren: What?",
+          "Merrin Sweetwater: I mean, that's too work.",
+          "Tevren: I'm happy with word word noun."
+        ],
+        "after": [
+          "Lyndria: We don't know how long their, like, days or sleep cycles are. Like, I don't know what a unit of time is here. But I don't want to say…",
+          "DM: The timing thing is suspect here, because I don't really know what that is. Hmm. Or you could just make up something that everyone can observe, maybe, as the way.",
+          "Lyndria: I mean…",
+          "DM: Actually, the simplest thing would be, instead of timing it, just have a head-to-head race so you can see who gets there first along the two obstacle courses.",
+          "Lyndria: One ball."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i003",
+      "title": "Asa proposes two practice balls",
+      "entities": [
+        {
+          "id": "e010",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e015",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e016",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e017",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e001",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u0395",
+        "endUid": "u0410"
+      },
+      "lines": [
+        "%% u0395:0-47 %%",
+        "Merrin Sweetwater: Is the race. Can we get two balls for the race?",
+        "",
+        "%% u0396:0-76, u0397:0-18, u0398:0-25, u0399:0-35 %%",
+        "DM: In the spirit, says Asa, of the aesthetics of the game, Simultaneous effort is… Viewed highly. So, a race to the center is a well-established concept, yes.",
+        "",
+        "%% u0400:0-64, u0401:0-212, u0402:0-46, u0403:0-19, u0404:0-30, u0405:0-27 %%",
+        "DM: Now, there are the practice Mookballs, They're not as beautiful. A bit mangy even, but they're roughly the same as the official one now in the center of the court. My suggestion is that we bring out one practice Mookball for each team, and leave the official one in the center. Perhaps the goal, even, is to touch your ball to that one, first. And Runa here will adjudicate in the event of a near tie.",
+        "",
+        "%% u0406:0-5 %%",
+        "Merrin Sweetwater: Okay.",
+        "",
+        "%% u0407:0-8 %%",
+        "Wasbeer Pete: Love it.",
+        "",
+        "%% u0408:0-50, u0409:0-41 %%",
+        "Merrin Sweetwater: But if you drop the practice Mookball, you're out. No, if it touches the ground, you're out.",
+        "",
+        "%% u0410:0-4 %%",
+        "Tevren: Yes."
+      ],
+      "reviewContext": {
+        "before": [
+          "Lyndria: First, it's…",
+          "DM: Oh, wait a second.",
+          "Lyndria: And if he says no, we'll say, we need this to last for a certain amount of time, our idea is to swing a tire back and forth along the thing for a pendulum, and he'll be like, no, no, I just have a clock.",
+          "Merrin Sweetwater: But the important…",
+          "DM: Processes."
+        ],
+        "after": [
+          "Merrin Sweetwater: And I guess, wait, is interference with the other team allowed? Is this just not something we…",
+          "DM: I assume that was what the entire game was gonna be. And it's gonna be a mess. I think we might need to… well, anyway, go ahead and state the rule.",
+          "Lyndria: I would still like to… get…",
+          "DM: You need to consult with Asa, okay.",
+          "Lyndria: Advice on… Boundaries regarding building your obstacle course. How long?"
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i004",
+      "title": "Measuring a moon rib",
+      "entities": [
+        {
+          "id": "e010",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e001",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u0415",
+        "endUid": "u0453"
+      },
+      "lines": [
+        "%% u0415:0-27 %%",
+        "Lyndria: I would still like to… get…",
+        "",
+        "%% u0416:0-35 %%",
+        "DM: You need to consult with Asa, okay.",
+        "",
+        "%% u0417:0-62, u0418:0-9 %%",
+        "Lyndria: Advice on… Boundaries regarding building your obstacle course. How long?",
+        "",
+        "%% u0419:0-16 %%",
+        "DM: Obstacle course.",
+        "",
+        "%% u0420:0-62, u0421:0-3 %%",
+        "Lyndria: When obstacle courses happen, how long does that usually take? Or…",
+        "",
+        "%% u0422:0-39 %%",
+        "DM: What type of meal? It sounds delicious.",
+        "",
+        "%% u0423:0-36, u0424:0-63, u0425:0-100 %%",
+        "Lyndria: We would like… Each team to… create… physical boundaries and barriers artificially on the field that provide a challenge towards the other… for the other team to overcome as they move across the field.",
+        "",
+        "%% u0426:0-37 %%",
+        "DM: Then you have construction equipment.",
+        "",
+        "%% u0427:0-5 %%",
+        "Lyndria: Nuts.",
+        "",
+        "%% u0428:0-10 %%",
+        "DM: Available?",
+        "",
+        "%% u0429:0-69, u0430:0-19, u0431:0-23 %%",
+        "Lyndria: This construction should not last so long that everybody gets hungry. It should be brief. Efficient construction.",
+        "",
+        "%% u0432:0-90 %%",
+        "DM: Very good, very good. We usually judge such things by the movement of the stars and moons.",
+        "",
+        "%% u0433:0-18 %%",
+        "Tevren: Did you say moons?",
+        "",
+        "%% u0434:0-35 %%",
+        "DM: Yes, of course, can't you see them?",
+        "",
+        "%% u0435:0-25 %%",
+        "Tevren: How many moons are there?",
+        "",
+        "%% u0436:0-118, u0437:0-42, u0438:0-20, u0439:0-14 %%",
+        "DM: You could see, I don't know, 3 from where you are? They're very similar to each other. Crescent moons all of the same… at the same angle, and at the same amount. Waning, or whatever. Same crescent.",
+        "",
+        "%% u0440:0-40 %%",
+        "Tevren: It is a strange astronomical phenomenon.",
+        "",
+        "%% u0441:0-39, u0442:0-53, u0443:0-38, u0444:0-37, u0445:0-54, u0446:0-165, u0447:0-34 %%",
+        "DM: The sky? Yes. Yes. Wonderful, isn't it? And we're fortunate that it does appear to move at a… constant rate, allowing us to measure… certain types of events, such as the… when viewed from the center of the field, the crossing of the moon past the central rib, and then down to the horizon, which perhaps we can use that type of measurement for the obstacle course construction. And that, in… time terms would be, like, 1 hour.",
+        "",
+        "%% u0448:0-14 %%",
+        "Lyndria: Awesome sauce.",
+        "",
+        "%% u0449:0-17, u0450:0-8, u0451:0-49, u0452:0-42 %%",
+        "DM: And that… is one moonrib. For the purposes of stating the rules, of course. Are you ready to state your rule, Lyndria?",
+        "",
+        "%% u0453:0-4 %%",
+        "Lyndria: Yes?"
+      ],
+      "reviewContext": {
+        "before": [
+          "Wasbeer Pete: Love it.",
+          "Merrin Sweetwater: But if you drop the practice Mookball, you're out. No, if it touches the ground, you're out.",
+          "Tevren: Yes.",
+          "Merrin Sweetwater: And I guess, wait, is interference with the other team allowed? Is this just not something we…",
+          "DM: I assume that was what the entire game was gonna be. And it's gonna be a mess. I think we might need to… well, anyway, go ahead and state the rule."
+        ],
+        "after": [
+          "DM: Yeah. The other fellows are restless, and Runa here is ready.",
+          "Lyndria: Alright. Our rule is that each team…",
+          "DM: Runa is, like, sneezing. My name? [garbled]",
+          "Lyndria: Each team shall have the duration of one moon rib to modify half of the field with barriers and obstacles to complicate the passage through this space. And then, once the teams have modified their halves of the fields, each team will have to move from the end towards the middle, bearing a practice Mookball, without letting that Mookball touch the ground, to bring it through the obstacles to the center of the field. And whichever team reaches… the actual Mookball and brings their practice Mookball to touch it faster succeeds.",
+          "DM: I… the officiator of this Mookball game approve this rule with one addendum. I will sound… the Mooker horn as the indication to begin the race to the center. We will obtain… two practice Mookballs, one for each team. Your single moon rib of preparation? Looks over to the other team that's been listening from A little ways off begins… Now."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i005",
+      "title": "Lyndria states the rule",
+      "entities": [
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e015",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e016",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e017",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e007",
+          "role": "supporting",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u0454",
+        "endUid": "u0479"
+      },
+      "lines": [
+        "%% u0454:0-5, u0455:0-55 %%",
+        "DM: Yeah. The other fellows are restless, and Runa here is ready.",
+        "",
+        "%% u0456:0-8, u0457:0-27 %%",
+        "Lyndria: Alright. Our rule is that each team…",
+        "",
+        "%% u0458:0-24, u0459:0-8, u0460:0-13 %%",
+        "((Runa sneezes))",
+        "",
+        "%% u0461:0-82, u0462:0-68, u0463:0-66, u0464:0-199, u0465:0-48, u0466:0-47, u0467:0-7, u0468:0-9 %%",
+        "Lyndria: Each team shall have the duration of one moon rib to modify half of the field with barriers and obstacles to complicate the passage through this space. And then, once the teams have modified their halves of the fields, each team will have to move from the end towards the middle, bearing a practice Mookball, without letting that Mookball touch the ground, to bring it through the obstacles to the center of the field. And whichever team reaches… the actual Mookball and brings their practice Mookball to touch it faster succeeds.",
+        "",
+        "%% u0469:0-40, u0470:0-36, u0471:0-2, u0472:0-28, u0473:0-50, u0474:0-58, u0475:0-36, u0476:0-74, u0477:0-12 %%",
+        "DM: I… the officiator of this Mookball game approve this rule with one addendum. I will sound… the Mooker horn as the indication to begin the race to the center. We will obtain… two practice Mookballs, one for each team. Your single moon rib of preparation? Looks over to the other team that's been listening from A little ways off begins… Now.",
+        "",
+        "%% u0478:0-51, u0479:0-31 %%",
+        "DM: The mechanical team thunders off to their workshop. Rumble, rumble, rumble, rumble."
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: It is a strange astronomical phenomenon.",
+          "DM: The sky? Yes. Yes. Wonderful, isn't it? And we're fortunate that it does appear to move at a… constant rate, allowing us to measure… certain types of events, such as the… when viewed from the center of the field, the crossing of the moon past the central rib, and then down to the horizon, which perhaps we can use that type of measurement for the obstacle course construction. And that, in… time terms would be, like, 1 hour.",
+          "Lyndria: Awesome sauce.",
+          "DM: And that… is one moonrib. For the purposes of stating the rules, of course. Are you ready to state your rule, Lyndria?",
+          "Lyndria: Yes?"
+        ],
+        "after": [
+          "Wasbeer Pete: We do have a plan, right?",
+          "Tevren: I mean… hopefully Ariel can… Make something in the…",
+          "Merrin Sweetwater: How are they? [garbled]",
+          "Tevren: In the junk heap. I can also… Help her poke around the junk heap? I don't know, what can the rest of you do? I can also, make, like, right before it starts, I can make a 10-foot square. Extremely slippery with grease.",
+          "Wasbeer Pete: So maybe we could funnel them in, or…"
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i006",
+      "title": "A dozen springs and the jar marked M-A-R-S",
+      "entities": [
+        {
+          "id": "e018",
+          "role": "star",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u0660",
+        "endUid": "u0670"
+      },
+      "lines": [
+        "%% u0660:0-50 %%",
+        "Tevren: Okay, the springs and the red dust seem promising.",
+        "",
+        "%% u0661:0-61, u0662:0-50 %%",
+        "DM: Okay, you take… As many springs as you can carry in a bucket which is a dozen of them, and the jar of red dust.",
+        "",
+        "%% u0663:0-5 %%",
+        "Tevren: Okay.",
+        "",
+        "%% u0664:0-26, u0665:0-81 %%",
+        "DM: The jar has a label on it. It has the letters M-A-R-S, but that doesn't really mean anything to most of you.",
+        "",
+        "%% u0666:0-26 %%",
+        "Tevren: Where does this… sorry, R…",
+        "",
+        "%% u0667:0-8 %%",
+        "Merrin Sweetwater: M-a-r-s.",
+        "",
+        "%% u0668:0-5 %%",
+        "DM: Yeah.",
+        "",
+        "%% u0669:0-5, u0670:0-17 %%",
+        "Merrin Sweetwater: Mars. That's from Mars."
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: I think the springs are what we want. We need to figure out if we have to make it into a… I don't know if we can make a magnet, but we can try.",
+          "DM: There's also a weird can opener-looking thing. Some… Strange, brightly colored, shiny building blocks. A jar of red dust. Hmm…",
+          "Tevren: A jar of red dust?",
+          "Wasbeer Pete: Like, that is a trap. Like, maybe you… you step on something, and it… it's like… it's like a mine, but it's like it pops up into the air and explodes, and you can't see where you're going, so you trip and drop the ball.",
+          "Merrin Sweetwater: Yeah."
+        ],
+        "after": [
+          "Tevren: Yeah. Okay, I will use… I'll use my tinker's tools. Let's see, I can make iron spikes? I can make a hunting trap. Oh, I can make ball bearings, that would make them fall.",
+          "Wasbeer Pete: Yes. That feels better than caltrops.",
+          "DM: So, an event occurs, meanwhile. So, you're at the junk heap out around back of the factory. And you hear a rattling and a clanking sound, which, if you peek around the corner of the factory, you'll see… the excavator that you helped to land, on its way back to the field.",
+          "Wasbeer Pete: They're gonna drive through the obstacle course with the excavator.",
+          "Lyndria: Or they're gonna dig a moat."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i007",
+      "title": "An argument inside the factory",
+      "entities": [
+        {
+          "id": "e007",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e020",
+          "role": "supporting",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u0841",
+        "endUid": "u0867"
+      },
+      "lines": [
+        "%% u0841:0-10, u0842:0-113, u0843:0-31, u0844:0-42, u0845:0-55, u0846:0-35, u0847:0-28, u0848:0-23, u0849:0-47 %%",
+        "DM: Good lord. Well, the Mookers are debating, and you can sort of get pretty much underhoof if you want to, without being seen. So, they're inside the factory. Almost coming to blows with their antlers. And it appears to be the matter of dispute is a bucket. Sitting on the ground between them. It's a weird kind of bucket. Seems to have… like, 5… I don't know, 6, appendages sticking out of it?",
+        "",
+        "%% u0850:0-33, u0851:0-37, u0852:0-35, u0853:0-31, u0854:0-34, u0855:0-58 %%",
+        "DM: And… the… Biggest of the Mookers has a… Sort of like a bullhorn thing strapped around his neck, which he… threatens to use on the others. Hmm… there's only 4 of them there. And there's also an area where there's a big pile of dirt.",
+        "",
+        "%% u0856:0-4, u0857:0-49, u0858:0-42 %%",
+        "Wasbeer Pete: Aww. This was less helpful than I thought it might be. Are they talking about what they're doing?",
+        "",
+        "%% u0859:0-88, u0860:0-73, u0861:0-33, u0862:0-36, u0863:0-25, u0864:0-36, u0865:0-115 %%",
+        "DM: They seem to be arguing about who gets which of the tools, and who will play which role. They have a pretty clear… Strategy works out… worked out, it sounds like. And, oh yeah, and one of them is… trying to get the other's attention. And putting on a harness which attaches to a kind of… a huge, what would you call that? A thing to carry a large quantity of something that's heavy that you pull on little skis?",
+        "",
+        "%% u0866:0-29 %%",
+        "Tevren: It has some kind of a sledge.",
+        "",
+        "%% u0867:0-37 %%",
+        "DM: A sledge full of a dark liquid, yeah."
+      ],
+      "reviewContext": {
+        "before": [
+          "Wasbeer Pete: Yes.",
+          "DM: They're pretty distracted, so… this is gonna be like a… Yeah, so you roll stealths.",
+          "Wasbeer Pete: Why is it not really interesting?",
+          "DM: I'm not even on d&D Beyond yet.",
+          "Wasbeer Pete: Here we go. A natural 20, 28 altogether."
+        ],
+        "after": [
+          "Wasbeer Pete: Hmm…",
+          "Tevren: Okay, well, while Wasbeer's investigating, Ariel and I should spend, like, 15 minutes seeing if we can get a magnet working here. Or 20 minutes, but then we'll need to switch to springs if we can't get… figure out a way to get a magnet. Shocking Grasp's a cantrip, so you can just cast it repeatedly.",
+          "DM: Alright, so you're going… Okay, so you're gonna try to make an electromagnet out of these weird springs. And how exactly are you setting this up?",
+          "Tevren: I mean… electromagnets themselves are fairly simple, right? Like…",
+          "DM: True, true, you just have a coil, and you run a current through it. I think."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i008",
+      "title": "The two balls touch",
+      "entities": [
+        {
+          "id": "e007",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e013",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e015",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e016",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e020",
+          "role": "supporting",
+          "action": "observed"
+        },
+        {
+          "id": "e021",
+          "role": "cameo",
+          "action": "observed"
+        },
+        {
+          "id": "e008",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2102",
+        "endUid": "u2183"
+      },
+      "lines": [
+        "%% u2102:0-37, u2103:0-49, u2104:0-127, u2105:0-49, u2106:0-25, u2107:0-5, u2108:0-10 %%",
+        "DM: ((Checking perception)) But nobody has noticed an enormous… Cloud of fog that has begun spreading from this side.",
+        "",
+        "%% u2109:0-10, u2110:0-64, u2111:0-45, u2112:0-5, u2113:0-41, u2114:0-11, u2115:0-8, u2116:0-35, u2117:0-8 %%",
+        "((Map clarification and the final check))",
+        "",
+        "%% u2118:0-11, u2119:0-7, u2120:0-129, u2121:0-24, u2122:0-90, u2123:0-24, u2124:0-27, u2125:0-83 %%",
+        "DM: Incredible! And so… the Honorable Mooker inside its cube of force hardly even knows what has occurred, because it happened outside the cube of force. And Wasbeer the Raccoon leaps up to the bird, who is confused for a moment, but then releases the ball in the bag bounces around the cube and then lands by the ball and, to the horror of the Mookers watching from all sides, taps the balls together.",
+        "",
+        "%% u2126:0-29, u2127:0-113, u2128:0-39, u2129:0-52, u2130:0-42, u2131:0-10 %%",
+        "DM: And then everyone looks over to Runa, officiating, to make sure that Runa is not asleep and has seen this incredible acrobatic feat completed. But you can't see Runa for some reason. Because… Oh, actually, no. Runa's on the other side. Just had it backwards. Runa is down there. Down here.",
+        "",
+        "%% u2132:0-33, u2133:0-18, u2134:0-31, u2135:0-23, u2136:0-8, u2137:0-118, u2138:0-29 %%",
+        "DM: And Runa… Triumphantly stands up and bellows, MOOK! The Mookball Round is complete! And that is two rounds! For the… but instead of completing the sentence for the game, he looks up in puzzlement as he sees this spreading cloud of fog growing across the sidelines.",
+        "",
+        "%% u2139:0-50, u2140:0-23 %%",
+        "Wasbeer Pete: What does that mean? For the game, shouts Wasbeer. For the game! ya Mooks!",
+        "",
+        "%% u2141:0-29, u2142:0-51, u2143:0-44, u2144:0-25, u2145:0-14, u2146:0-62, u2147:0-38, u2148:0-19, u2149:0-37, u2150:0-12, u2151:0-19 %%",
+        "DM: The cube of force disappears the bucket having been… Just turned back off again. The excavator turns to drive out of the fog. The Mooker… in the ditch scrambles out. Big Mook carrying… oh, no, the other Mooker carrying the ball… slams it to the ground in frustration. And bellows, Moooo! The white, impenetrable cloud of fog passes over. What are you doing?",
+        "",
+        "%% u2152:0-48, u2153:0-33 %%",
+        "Merrin Sweetwater: Let's see… I think I want to get out of the fog. I guess I'm not quite in the fog.",
+        "",
+        "%% u2154:0-80 %%",
+        "DM: You all have time to take one action before the fog actually is gonna dissipate.",
+        "",
+        "%% u2155:0-22, u2156:0-5, u2157:0-7, u2158:0-16, u2159:0-12, u2160:0-23, u2161:0-4, u2162:0-13, u2163:0-22, u2164:0-43, u2165:0-5, u2166:0-44, u2167:0-27, u2168:0-45 %%",
+        "((Postgame banter and reactions to the fog))",
+        "",
+        "%% u2169:0-15 %%",
+        "Wasbeer Pete: I'm gonna keep…",
+        "",
+        "%% u2170:0-19 %%",
+        "DM: You don't have any…",
+        "",
+        "%% u2171:0-103 %%",
+        "Wasbeer Pete: I'm bringing the other ball with me, so that it's clear that the two balls are touching the whole time.",
+        "",
+        "%% u2172:0-42, u2173:0-46, u2174:0-9, u2175:0-118, u2176:0-41 %%",
+        "DM: Runa saw it. You've won the game, clearly. And so, the cloud… Passes over and dissipates. And Runa… wearing, now, his magical boots that relieve his arthritis so that he can move nearly at the speed of a normal Mooker trots onto the field to congratulate you.",
+        "",
+        "%% u2177:0-31, u2178:0-37, u2179:0-12, u2180:0-5, u2181:0-34, u2182:0-102, u2183:0-23 %%",
+        "DM: On behalf of all Paleo Mookers I express hereby my gratitude to you for winning that hotly contested round of Mookball. Both of them, in fact, although the second one was harder fought than the first, and on your own rule. Truly an honorable win."
+      ],
+      "reviewContext": {
+        "before": [
+          "Wasbeer Pete: Yeah, yeah, so I'm gonna… I'm gonna jump over to the bird, I'm gonna grab the ball. To the north side of the cube, and then I'm gonna jump to the ball in the center. Like, I think as long as I can get the ball from the bird, I should be home free. I have plenty of movement, I have cunning action.",
+          "Tevren: Yeah.",
+          "Wasbeer Pete: Jump at that point, I can just run it. But I will have to pass a dreaded acrobatics check, I think, once again. To get out of this pit and over to the bird? Is that…",
+          "DM: That's correct.",
+          "Lyndria: Yep."
+        ],
+        "after": [
+          "DM: Now… Wha… Wait a moment… and Runa looks over at the other side of the field in puzzlement. Where did that little whippersnapper go? Oh, there he is! And Runa trots across to the far side of the field, where… Lunk was sitting directly opposite Runa on the far side. Like, up here, where the 100 is. And Lunk now seems to be… sleeping peacefully.",
+          "DM: And Runa trots over and says, Wake up! Wake up! You missed an incredible game of Mookball! That was a once-in-a-Mook life experience. And he gives him a… gentle tap with a hoof. And Lunk sputters awake. What happened? And Runa says, well, I think we've won. Half of these, half of these, and he looks to one side.",
+          "Merrin Sweetwater: Boom.",
+          "DM: When he looks to the other. Oh dear, says Runa.",
+          "DM: Anybody see what happened to the trunk of potions?"
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i009",
+      "title": "The missing prize",
+      "entities": [
+        {
+          "id": "e012",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e006",
+          "role": "star",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2184",
+        "endUid": "u2213"
+      },
+      "lines": [
+        "%% u2184:0-90, u2185:0-40, u2186:0-16, u2187:0-64, u2188:0-12, u2189:0-23, u2190:0-16, u2191:0-32, u2192:0-46 %%",
+        "DM: Now… Wha… Wait a moment… and Runa looks over at the other side of the field in puzzlement. Where did that little whippersnapper go? Oh, there he is! And Runa trots across to the far side of the field, where… Lunk was sitting directly opposite Runa on the far side. Like, up here, where the 100 is. And Lunk now seems to be… sleeping peacefully.",
+        "",
+        "%% u2193:0-38, u2194:0-114, u2195:0-23, u2196:0-24, u2197:0-14, u2198:0-39, u2199:0-29, u2200:0-25 %%",
+        "DM: And Runa trots over and says, Wake up! Wake up! You missed an incredible game of Mookball! That was a once-in-a-Mook life experience. And he gives him a… gentle tap with a hoof. And Lunk sputters awake. What happened? And Runa says, well, I think we've won. Half of these, half of these, and he looks to one side.",
+        "",
+        "%% u2201:0-5 %%",
+        "Merrin Sweetwater: Boom.",
+        "",
+        "%% u2202:0-27, u2203:0-19 %%",
+        "DM: When he looks to the other. Oh dear, says Runa.",
+        "",
+        "%% u2204:0-50 %%",
+        "DM: Anybody see what happened to the trunk of potions?",
+        "",
+        "%% u2205:0-15 %%",
+        "Wasbeer Pete: Cloud stole it!",
+        "",
+        "%% u2206:0-22 %%",
+        "Tevren: We need those potions!",
+        "",
+        "%% u2207:0-7, u2208:0-6 %%",
+        "Wasbeer Pete: [garbled] we do.",
+        "",
+        "%% u2209:0-7 %%",
+        "Lyndria: You go!",
+        "",
+        "%% u2210:0-41 %%",
+        "Wasbeer Pete: What will our word-word noun even be now?",
+        "",
+        "%% u2211:0-38 %%",
+        "DM: What would what? Oh, word, word, yeah.",
+        "",
+        "%% u2212:0-23 %%",
+        "Wasbeer Pete: If not, go home potion.",
+        "",
+        "%% u2213:0-22 %%",
+        "Merrin Sweetwater: Word, word, noun, yes."
+      ],
+      "reviewContext": {
+        "before": [
+          "Wasbeer Pete: I'm gonna keep…",
+          "DM: You don't have any…",
+          "Wasbeer Pete: I'm bringing the other ball with me, so that it's clear that the two balls are touching the whole time.",
+          "DM: Runa saw it. You've won the game, clearly. And so, the cloud… Passes over and dissipates. And Runa… wearing, now, his magical boots that relieve his arthritis so that he can move nearly at the speed of a normal Mooker trots onto the field to congratulate you.",
+          "DM: On behalf of all Paleo Mookers I express hereby my gratitude to you for winning that hotly contested round of Mookball. Both of them, in fact, although the second one was harder fought than the first, and on your own rule. Truly an honorable win."
+        ],
+        "after": [
+          "DM: And Asa says, Team, I congratulate you as well. You are welcome to join in the game of Mookball anytime. You played valiantly and expressed the spirit of the Mooker truly.",
+          "Lyndria: Let's go!",
+          "DM: [garbled]",
+          "Lyndria: Enthusiastically congratulate the… Meccano Mooker team for their hard-won and innovative gameplay as well.",
+          "DM: The mechanical Mookers… are cleaning their hooves of the grease. Huffily. These moose are sore losers a little bit. They do recognize the creative spirit of the rule that you created. And did enjoy the game as it was played, but they're a bit saddened to have lost, in spite of all their efforts. And Runa says, “Lunk!” What? What happened? It was right there next to you. And Lunk says, I remember… some feathers, I think. And starts to look around. At this point, you could… try to figure out what happened. Investigate various places."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i010",
+      "title": "Asa congratulates the visitors and Lunk recalls feathers",
+      "entities": [
+        {
+          "id": "e010",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e007",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e001",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e012",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e006",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e009",
+          "role": "supporting",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u2214",
+        "endUid": "u2251"
+      },
+      "lines": [
+        "%% u2214:0-104, u2215:0-66 %%",
+        "DM: And Asa says, Team, I congratulate you as well. You are welcome to join in the game of Mookball anytime. You played valiantly and expressed the spirit of the Mooker truly.",
+        "",
+        "%% u2216:0-9 %%",
+        "Lyndria: Let's go!",
+        "",
+        "%% u2217:0-7 %%",
+        "DM: [garbled]",
+        "",
+        "%% u2218:0-106 %%",
+        "Lyndria: Enthusiastically congratulate the… Meccano Mooker team for their hard-won and innovative gameplay as well.",
+        "",
+        "%% u2219:0-64, u2220:0-8, u2221:0-41, u2222:0-67, u2223:0-40, u2224:0-71, u2225:0-14, u2226:0-11, u2227:0-14, u2228:0-31, u2229:0-50, u2230:0-26, u2231:0-25, u2232:0-32, u2233:0-27 %%",
+        "DM: The mechanical Mookers… are cleaning their hooves of the grease. Huffily. These moose are sore losers a little bit. They do recognize the creative spirit of the rule that you created. And did enjoy the game as it was played, but they're a bit saddened to have lost, in spite of all their efforts. And Runa says, “Lunk!” What? What happened? It was right there next to you. And Lunk says, I remember… some feathers, I think. And starts to look around. ((Investigation options))",
+        "",
+        "%% u2234:0-14 %%",
+        "DM: Ask questions.",
+        "",
+        "%% u2235:0-30, u2236:0-65 %%",
+        "Merrin Sweetwater: So there was quite a fog, and… somebody took the potions, and now we see feathers on the ground?",
+        "",
+        "%% u2237:0-52 %%",
+        "DM: No, just Lunk said he saw some feathers, he thought.",
+        "",
+        "%% u2238:0-5 %%",
+        "Merrin Sweetwater: Okay.",
+        "",
+        "%% u2239:0-36 %%",
+        "Tevren: Wait, where… the cloud is… now gone.",
+        "",
+        "%% u2240:0-21 %%",
+        "DM: The cloud has passed.",
+        "",
+        "%% u2241:0-127 %%",
+        "Wasbeer Pete: Potions are gone. Lunk, have you ever seen a cloud like this before? Is this cloud thievery a commonplace thing in these parts?",
+        "",
+        "%% u2242:0-69 %%",
+        "DM: I don't… I don't remember a cloud. I was sleeping until a moment ago.",
+        "",
+        "%% u2243:0-77 %%",
+        "Wasbeer Pete: Like, come to life and steal things? No, never mind. What were you gonna say?",
+        "",
+        "%% u2244:0-47, u2245:0-33, u2246:0-46, u2247:0-59, u2248:0-42, u2249:0-23, u2250:0-14 %%",
+        "DM: Well, Runa says, yes, that was a strange cloud. Hmm. It did pass quickly, though. And at that point, Big Mook trots up and says. We needed those potions. We were supposed to win this game. Well, we'd better find them. Maybe we can… split them up if we do. Yeah, worries.",
+        "",
+        "%% u2251:0-19 %%",
+        "Tevren: Those potions, too."
+      ],
+      "reviewContext": {
+        "before": [
+          "Lyndria: You go!",
+          "Wasbeer Pete: What will our word-word noun even be now?",
+          "DM: What would what? Oh, word, word, yeah.",
+          "Wasbeer Pete: If not, go home potion.",
+          "Merrin Sweetwater: Word, word, noun, yes."
+        ],
+        "after": [
+          "DM: Look around.",
+          "DM: And the Mookers start… pawing around at the ground, sniffling and snorting in the moss underfoot. And so… they don't seem to be very savvy investigators, though. If you're gonna find any subtle clues in the moss around the… area that Lunk was sitting, that might be a good… and, and where the… trunk containing the potions was until recently. It might be a good time to investigate that.",
+          "Lyndria: Alright. We co-investigate.",
+          "Wasbeer Pete: Yeah.",
+          "DM: Okay."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i011",
+      "title": "Three toes and a feather",
+      "entities": [
+        {
+          "id": "e028",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e029",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e030",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e012",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e006",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e005",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2253",
+        "endUid": "u2297"
+      },
+      "lines": [
+        "%% u2253:0-97, u2254:0-63, u2255:0-61, u2256:0-69, u2257:0-93 %%",
+        "DM: And the Mookers start… pawing around at the ground, sniffling and snorting in the moss underfoot. And so… they don't seem to be very savvy investigators, though. If you're gonna find any subtle clues in the moss around the… area that Lunk was sitting, that might be a good… and, and where the… trunk containing the potions was until recently. It might be a good time to investigate that.",
+        "",
+        "%% u2258:0-8, u2259:0-18 %%",
+        "Lyndria: Alright. We co-investigate.",
+        "",
+        "%% u2260:0-5 %%",
+        "Wasbeer Pete: Yeah.",
+        "",
+        "%% u2261:0-5 %%",
+        "DM: Okay.",
+        "",
+        "%% u2262:0-105, u2263:0-16, u2264:0-49, u2265:0-41, u2266:0-23 %%",
+        "DM: You do see, in the muddy moss around the area where Lunk was sleeping, and the trunk had previously been some footprints. They are strange footprints. They appear to have… 3 toes, and they're… they're quite large. What would have 3 toes?",
+        "",
+        "%% u2267:0-5 %%",
+        "Lyndria: Bird.",
+        "",
+        "%% u2268:0-22 %%",
+        "Wasbeer Pete: Raccoon missing a toe?",
+        "",
+        "%% u2269:0-9, u2270:0-85, u2271:0-21, u2272:0-67, u2273:0-35 %%",
+        "DM: Could be. And then… As Lyndria pokes around, she notices under her foot, something stuck to it. And she peels it off. And it is… A shimmering and beautiful, long blue and green feather iridescent, sparkling in the light.",
+        "",
+        "%% u2274:0-31, u2275:0-4, u2276:0-8, u2277:0-11 %%",
+        "DM: And Runa looks over, and gasps. Aha! Peacock. The wizard.",
+        "",
+        "%% u2278:0-5, u2279:0-20 %%",
+        "Wasbeer Pete: Whoa. Do you know if this…",
+        "",
+        "%% u2280:0-11 %%",
+        "Tevren: The wizard?",
+        "",
+        "%% u2281:0-4, u2282:0-39 %%",
+        "DM: Yes. Surely you know of… Peacock the Wizard.",
+        "",
+        "%% u2283:0-31 %%",
+        "Wasbeer Pete: Yeah, but refresh our memories.",
+        "",
+        "%% u2284:0-51, u2285:0-84 %%",
+        "DM: He's the one with that beautiful castle down there not like Seeker's. A real castle. And that's where he puts on those wonderful shows.",
+        "",
+        "%% u2286:0-4 %%",
+        "Wasbeer Pete: Wow.",
+        "",
+        "%% u2287:0-45, u2288:0-36, u2289:0-40, u2290:0-62 %%",
+        "DM: I'm sure this is all just a misunderstanding. Says Runa. Peacock is a good wizard. He has seemed sad since he lost his hat. Perhaps there's a good reason for all of this, an explanation.",
+        "",
+        "%% u2291:0-75 %%",
+        "Wasbeer Pete: I had a friend who turned to shoplifting when they got depressed, I get it.",
+        "",
+        "%% u2292:0-55, u2293:0-9 %%",
+        "DM: I don't know what that means, but I see you sympathize. And then,",
+        "",
+        "%% u2294:0-39 %%",
+        "Tevren: Can we… Go talk to this peacock wizard.",
+        "",
+        "%% u2295:0-74, u2296:0-45, u2297:0-24 %%",
+        "DM: Well… he's… Back down at the forest where you've come from. His castle is… not so far from Seeker's, you'd have to find… find a way to get there."
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: I don't… I don't remember a cloud. I was sleeping until a moment ago.",
+          "Wasbeer Pete: Like, come to life and steal things? No, never mind. What were you gonna say?",
+          "DM: Well, Runa says, yes, that was a strange cloud. Hmm. It did pass quickly, though. And at that point, Big Mook trots up and says. We needed those potions. We were supposed to win this game. Well, we'd better find them. Maybe we can… split them up if we do. Yeah, worries.",
+          "Tevren: Those potions, too.",
+          "DM: Look around."
+        ],
+        "after": [
+          "Lyndria: Well, the excavator got there. How does that visiting work?",
+          "DM: And Skittle hobbles over. Says, well… I did fly it down and then back up once. But, I seem to have… injured my ankle in the crash. And also, the excavator got a little bit damaged. So… you could try, I suppose.",
+          "DM: Big Mook says, Well… Perhaps. This. The maiden voyage of our great project. But another one of the Mookers says, no, no, no, no, no. Can't give it to them to use. And Big Mook says, but maybe we can share the potions. And then Skittle says, Potions. That reminds me… I think, didn't one of the… no, two of the potions must have fallen out of the trunk while I was in the process of carefully landing, or crashing, as it were. Do you know what happened to them? Do it.",
+          "Wasbeer Pete: Did we… do we recover them?",
+          "Lyndria: We recovered all these…"
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i012",
+      "title": "Could the excavator make another flight?",
+      "entities": [
+        {
+          "id": "e003",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e002",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e009",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e031",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e007",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e006",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2298",
+        "endUid": "u2315"
+      },
+      "lines": [
+        "%% u2298:0-59 %%",
+        "Lyndria: Well, the excavator got there. How does that visiting work?",
+        "",
+        "%% u2299:0-25, u2300:0-52, u2301:0-20, u2302:0-30, u2303:0-49, u2304:0-29 %%",
+        "DM: And Skittle hobbles over. Says, well… I did fly it down and then back up once. But, I seem to have… injured my ankle in the crash. And also, the excavator got a little bit damaged. So… you could try, I suppose.",
+        "",
+        "%% u2305:0-29, u2306:0-5, u2307:0-39, u2308:0-56, u2309:0-29, u2310:0-54, u2311:0-57, u2312:0-76, u2313:0-73, u2314:0-34, u2315:0-6 %%",
+        "DM: Big Mook says, Well… Perhaps. This. The maiden voyage of our great project. But another one of the Mookers says, no, no, no, no, no. Can't give it to them to use. And Big Mook says, but maybe we can share the potions. ((Skittle recalls the spilled potions))"
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: I'm sure this is all just a misunderstanding. Says Runa. Peacock is a good wizard. He has seemed sad since he lost his hat. Perhaps there's a good reason for all of this, an explanation.",
+          "Wasbeer Pete: I had a friend who turned to shoplifting when they got depressed, I get it.",
+          "DM: I don't know what that means, but I see you sympathize. And then,",
+          "Tevren: Can we… Go talk to this peacock wizard.",
+          "DM: Well… he's… Back down at the forest where you've come from. His castle is… not so far from Seeker's, you'd have to find… find a way to get there."
+        ],
+        "after": [
+          "Wasbeer Pete: Did we… do we recover them?",
+          "Lyndria: We recovered all these…",
+          "Merrin Sweetwater: They recovered one of them.",
+          "Tevren: Yeah.",
+          "DM: Merrin got one. It was the strawberry bandage potion. I think that's…"
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i013",
+      "title": "Skittle remembers a second bottle",
+      "entities": [
+        {
+          "id": "e003",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e033",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e032",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e001",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e028",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e034",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e007",
+          "role": "cameo",
+          "action": "observed"
+        },
+        {
+          "id": "e008",
+          "role": "cameo",
+          "action": "observed"
+        }
+      ],
+      "source": {
+        "startUid": "u2305",
+        "endUid": "u2361"
+      },
+      "lines": [
+        "%% u2305:0-29, u2306:0-5, u2307:0-39, u2308:0-56, u2309:0-29, u2310:0-54, u2311:0-57, u2312:0-76, u2313:0-73, u2314:0-34, u2315:0-6 %%",
+        "DM: ((Discussion of the craft)) And then Skittle says, Potions. That reminds me… I think, didn't one of the… no, two of the potions must have fallen out of the trunk while I was in the process of carefully landing, or crashing, as it were. Do you know what happened to them? Do it.",
+        "",
+        "%% u2316:0-27 %%",
+        "Wasbeer Pete: Did we… do we recover them?",
+        "",
+        "%% u2317:0-23 %%",
+        "Lyndria: We recovered all these…",
+        "",
+        "%% u2318:0-27 %%",
+        "Merrin Sweetwater: They recovered one of them.",
+        "",
+        "%% u2319:0-5 %%",
+        "Tevren: Yeah.",
+        "",
+        "%% u2320:0-53, u2321:0-15 %%",
+        "DM: Merrin got one. It was the strawberry bandage potion. I think that's…",
+        "",
+        "%% u2322:0-30, u2323:0-59 %%",
+        "Tevren: Unless… Unless, Ariel got one… I don't remember, I was too busy trying to drive the thing.",
+        "",
+        "%% u2324:0-213, u2325:0-72, u2326:0-49 %%",
+        "Lyndria: The other one, I think, landed and Lyndria watched where it fell, and then I feel like the Mookers prompted us to go pick it up after it had fallen, so that every single accounted-for potion would be in the trunk. But if I'm misremembering that, then it's still where I watched it land. But I thought we were forced to recover them all.",
+        "",
+        "%% u2327:0-14 %%",
+        "Merrin Sweetwater: Yeah, I think…",
+        "",
+        "%% u2328:0-71 %%",
+        "Lyndria: They were all tracked by the Mookers who were attentively inventorying.",
+        "",
+        "%% u2329:0-46, u2330:0-118 %%",
+        "DM: There was one that flew out That you returned. The strawberry bandage one. And another one that flew out that you did not, because no one actually went and found it.",
+        "",
+        "%% u2331:0-9, u2332:0-24 %%",
+        "Lyndria: Oh, okay. Then I know where it is.",
+        "",
+        "%% u2333:0-97 %%",
+        "DM: The… and Skittle says, well, I'm not so fast right now, if you don't mind running and getting it.",
+        "",
+        "%% u2334:0-8, u2335:0-81 %%",
+        "Lyndria: So I do. Someone… Just so that I don't get, you know, jumped by any mushrooms or anything.",
+        "",
+        "%% u2336:0-33 %%",
+        "Wasbeer Pete: Yeah, I can… I… I can… How about…",
+        "",
+        "%% u2337:0-18 %%",
+        "Lyndria: Safety in numbers.",
+        "",
+        "%% u2338:0-32 %%",
+        "Wasbeer Pete: Yep, I'll eat them if I see any.",
+        "",
+        "%% u2339:0-79, u2340:0-57, u2341:0-32, u2342:0-45 %%",
+        "DM: So while you're doing that, the Mooker factions are conferring with each other. Trying to decide what to do with this new turn of events. And… Runa, Turns to the rest of… what are you called? The Homeward Bound Team?",
+        "",
+        "%% u2343:0-13, u2344:0-27, u2345:0-22 %%",
+        "((Team name corrections))",
+        "",
+        "%% u2346:0-15, u2347:0-9, u2348:0-8, u2349:0-29, u2350:0-50, u2351:0-56, u2352:0-20, u2353:0-29, u2354:0-162 %%",
+        "DM: Word noun team. And says. Perhaps? You should visit the library. I think that… this feather… Suggests a connection between certain events that might be of interest to you. And… there's a book. Now, unfortunately, the book… is not available currently, because it is overdue, unfortunately. But I can tell you all about that, and a few other things, if you'd like to come to the library.",
+        "",
+        "%% u2355:0-14 %%",
+        "Tevren: Sounds lovely.",
+        "",
+        "%% u2356:0-57, u2357:0-28, u2358:0-24, u2359:0-89, u2360:0-34, u2361:0-17 %%",
+        "DM: And so… Lyndria and Wasbeer retrieve the… missing potion which is yellow and sparkly. And with Runa, and also… you tromp over to the gigantic fossil moose skull containing the library. ((Closing the whiteboard))"
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: I don't know what that means, but I see you sympathize. And then,",
+          "Tevren: Can we… Go talk to this peacock wizard.",
+          "DM: Well… he's… Back down at the forest where you've come from. His castle is… not so far from Seeker's, you'd have to find… find a way to get there.",
+          "Lyndria: Well, the excavator got there. How does that visiting work?",
+          "DM: And Skittle hobbles over. Says, well… I did fly it down and then back up once. But, I seem to have… injured my ankle in the crash. And also, the excavator got a little bit damaged. So… you could try, I suppose."
+        ],
+        "after": [
+          "Tevren: Understood.",
+          "DM: Close whiteboard. Okay.",
+          "Tevren: Yep.",
+          "DM: I made, like, 7 Zoom backgrounds, and I'm still using them from last session. Amazing. Now we can go to the library, at least.",
+          "Merrin Sweetwater: Nice."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i014",
+      "title": "The card for On Untelling",
+      "entities": [
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e035",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e034",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e029",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e030",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e036",
+          "role": "star",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u2369",
+        "endUid": "u2412"
+      },
+      "lines": [
+        "%% u2369:0-33, u2370:0-45, u2371:0-46, u2372:0-33, u2373:0-46, u2374:0-17, u2375:0-17, u2376:0-14, u2377:0-10, u2378:0-32, u2379:0-19, u2380:0-30 %%",
+        "DM: And… and so… you pass once again into the domain of Hieronymus, the librarian. And Runa explains the situation to Hieronymus who trundles over to the gigantic card catalog next to which is the ledger book. And he says, “Yes, someone borrowed On Untelling weeks ago.” And now… it is terribly overdue. That's right, Runa. I think this is all connected.",
+        "",
+        "%% u2381:0-23, u2382:0-13, u2383:0-31, u2384:0-38, u2385:0-23, u2386:0-60, u2387:0-5, u2388:0-13, u2389:0-69, u2390:0-40, u2391:0-16 %%",
+        "DM: And Runa explains… Yes. Poor Peacock. He wished… to untell the story. The story of… losing his hat, you see. It made him very upset. And so he borrowed this book that tells Of a powerful magic. Here. Give me that. And Runa takes… somehow with his mouth or his hoof or something. The… card representing the book on untelling. And reads aloud.",
+        "",
+        "%% u2392:0-24, u2393:0-24, u2394:0-46, u2395:0-11, u2396:0-24, u2397:0-61, u2398:0-63, u2399:0-21, u2400:0-36, u2401:0-59, u2402:0-67, u2403:0-56 %%",
+        "DM: A story told in reverse can be made to unhappen. That is to say, never to have happened at all. This power can be wielded for good. But it is very dangerous, and requires a great magical power. The side effects… If wielded, by those… insufficiently careful can be… complex. Hmm. What does all that mean, this magic? Well, Peacock always had interesting magic at his wingtips. That was the basis for all those wonderful shows he used to put on. Think that you should go and talk to him about all this.",
+        "",
+        "%% u2404:0-34, u2405:0-23, u2406:0-27, u2407:0-4, u2408:0-9, u2409:0-73, u2410:0-85, u2411:0-21 %%",
+        "DM: Mmm… and Hieronymus says, Oh, yes. Normally, I'd use this. And he rings a little bell. Duh. It rings when you get close to the overdue book, you see. That's how we find them. But if Peacock's got it, he's all the way down at the forest. I won't be going there. So you may borrow it.",
+        "",
+        "%% u2412:0-10 %%",
+        "Lyndria: Thank you."
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: Yep.",
+          "DM: I made, like, 7 Zoom backgrounds, and I'm still using them from last session. Amazing. Now we can go to the library, at least.",
+          "Merrin Sweetwater: Nice.",
+          "Tevren: Haha.",
+          "Wasbeer Pete: Terrible."
+        ],
+        "after": [
+          "DM: I need to pause for a second. It's got a little garbled here. There's another book. Oh man, there's 200 books. Anyway, we can save that information for later, I guess.",
+          "DM: And Runa says, well… we're going to get those potions back. You should really talk to Seeker about it. They belonged to him, didn't they? But if… Peacock the Wizard's got them. And he wishes to do this untelling. Well, who knows what could happen? Perhaps we should go there first. What's that you're holding? he says to Lyndria. Who is the one holding… [garbled] holding the potion.",
+          "Lyndria: I'm holding a potion, I'm holding a book retrieval dingly, dingly dangly bell.",
+          "DM: Yes, you have both.",
+          "Tevren: Hmm."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i015",
+      "title": "Whose home?",
+      "entities": [
+        {
+          "id": "e033",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e035",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e005",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e036",
+          "role": "cameo",
+          "action": "interacted"
+        },
+        {
+          "id": "e029",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e034",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e006",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2418",
+        "endUid": "u2461"
+      },
+      "lines": [
+        "%% u2418:0-59, u2419:0-42, u2420:0-34, u2421:0-38, u2422:0-70, u2423:0-33, u2424:0-47, u2425:0-49, u2426:0-19 %%",
+        "DM: And Runa says, well… we're going to get those potions back. You should really talk to Seeker about it. They belonged to him, didn't they? But if… Peacock the Wizard's got them. And he wishes to do this untelling. Well, who knows what could happen? Perhaps we should go there first. What's that you're holding? he says to Lyndria. Who is the one holding… [garbled] holding the potion.",
+        "",
+        "%% u2427:0-78 %%",
+        "Lyndria: I'm holding a potion, I'm holding a book retrieval dingly, dingly dangly bell.",
+        "",
+        "%% u2428:0-19 %%",
+        "DM: Yes, you have both.",
+        "",
+        "%% u2429:0-4 %%",
+        "Tevren: Hmm.",
+        "",
+        "%% u2430:0-36, u2431:0-3, u2432:0-50 %%",
+        "DM: Well… have you got the rest of them? No. You weren't the one that made the cloud, were you?",
+        "",
+        "%% u2433:0-8 %%",
+        "Lyndria: Did not.",
+        "",
+        "%% u2434:0-113, u2435:0-5, u2436:0-27, u2437:0-52, u2438:0-33, u2439:0-24 %%",
+        "DM: Let me look a little closer, says Hieronymus, and lowers his enormous moose head down, down, close to the potion. Runa. Have you got those glasses? And Runa rummages around in the back of the library until he finds a pair of goggles and peers at the potion.",
+        "",
+        "%% u2440:0-25, u2441:0-27, u2442:0-25, u2443:0-52 %%",
+        "DM: And says, You're in luck! This isn't just any potion. It's a going home potion! Isn't what that what you were looking for all along?",
+        "",
+        "%% u2444:0-7 %%",
+        "Tevren: I mean.",
+        "",
+        "%% u2445:0-7 %%",
+        "Lyndria: Indeed.",
+        "",
+        "%% u2446:0-5 %%",
+        "Merrin Sweetwater: Yeah.",
+        "",
+        "%% u2447:0-4 %%",
+        "Tevren: Yes.",
+        "",
+        "%% u2448:0-39, u2449:0-25, u2450:0-62, u2451:0-78 %%",
+        "DM: Well… Perhaps you might want to use it. It does something useful for this situation, which will bring you right back to Seeker. So you can explain what's occurred. So you can explain what's occurred to him.",
+        "",
+        "%% u2452:0-39 %%",
+        "Tevren: Wait, it doesn't bring us to our homes?",
+        "",
+        "%% u2453:0-15, u2454:0-22, u2455:0-76 %%",
+        "DM: No, no, no, no. The going home potion? Brings Seeker back to Seeker's Castle, or anybody that's traveling with him.",
+        "",
+        "%% u2456:0-51, u2457:0-36 %%",
+        "Tevren: Tevren just, like, like… Puts his… his hand in his… in his, hand, his head in his hands.",
+        "",
+        "%% u2458:0-4, u2459:0-32 %%",
+        "DM: Why? Isn't that where you wish to go?",
+        "",
+        "%% u2460:0-77, u2461:0-16 %%",
+        "Tevren: No, I'm supposed to be on a spaceship tomorrow, leaving to explore the stars. And the planets…"
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: And Runa explains… Yes. Poor Peacock. He wished… to untell the story. The story of… losing his hat, you see. It made him very upset. And so he borrowed this book that tells Of a powerful magic. Here. Give me that. And Runa takes… somehow with his mouth or his hoof or something. The… card representing the book on untelling. And reads aloud.",
+          "DM: A story told in reverse can be made to unhappen. That is to say, never to have happened at all. This power can be wielded for good. But it is very dangerous, and requires a great magical power. The side effects… If wielded, by those… insufficiently careful can be… complex. Hmm. What does all that mean, this magic? Well, Peacock always had interesting magic at his wingtips. That was the basis for all those wonderful shows he used to put on. Think that you should go and talk to him about all this.",
+          "DM: Mmm… and Hieronymus says, Oh, yes. Normally, I'd use this. And he rings a little bell. Duh. It rings when you get close to the overdue book, you see. That's how we find them. But if Peacock's got it, he's all the way down at the forest. I won't be going there. So you may borrow it.",
+          "Lyndria: Thank you.",
+          "DM: I need to pause for a second. It's got a little garbled here. There's another book. Oh man, there's 200 books. Anyway, we can save that information for later, I guess."
+        ],
+        "after": [
+          "DM: And Runa points his snout up at one of the enormous skylights, which you realize is… either the… what? What would you call that? The nasal cavity? Or the eye socket? Yeah. The ancient moose and looks out at the stars. The stars… Those? May well have something to do with the situation we're in, but… no one I know has ever traveled to those stars, but… Just a moment. Hieronymus, don't you have… Don't you have a book about that? And he says, yes, yes, yes. Did you want Beyond the Stars? Well, the other one. The Star at the Bottom of the World.",
+          "DM: Which were you looking for?",
+          "Tevren: Wait, the Star at the Bottom of the World?",
+          "DM: Yes, yes, those are the two. Beyond the Stars and The Star at the Bottom of the World.",
+          "Tevren: How can a star be at the bottom of a world?"
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i016",
+      "title": "Two books about stars",
+      "entities": [
+        {
+          "id": "e035",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e001",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e037",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e038",
+          "role": "supporting",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u2462",
+        "endUid": "u2485"
+      },
+      "lines": [
+        "%% u2462:0-96, u2463:0-93, u2464:0-27, u2465:0-17, u2466:0-63, u2467:0-67, u2468:0-61, u2469:0-58, u2470:0-20, u2471:0-36 %%",
+        "DM: And Runa points his snout up at one of the enormous skylights, which you realize is… either the… what? What would you call that? The nasal cavity? Or the eye socket? Yeah. The ancient moose and looks out at the stars. The stars… Those? May well have something to do with the situation we're in, but… no one I know has ever traveled to those stars, but… Just a moment. Hieronymus, don't you have… Don't you have a book about that? And he says, yes, yes, yes. Did you want Beyond the Stars? Well, the other one. The Star at the Bottom of the World.",
+        "",
+        "%% u2472:0-27 %%",
+        "DM: Which were you looking for?",
+        "",
+        "%% u2473:0-42 %%",
+        "Tevren: Wait, the Star at the Bottom of the World?",
+        "",
+        "%% u2474:0-86 %%",
+        "DM: Yes, yes, those are the two. Beyond the Stars and The Star at the Bottom of the World.",
+        "",
+        "%% u2475:0-43 %%",
+        "Tevren: How can a star be at the bottom of a world?",
+        "",
+        "%% u2476:0-28 %%",
+        "DM: But I haven't read the book.",
+        "",
+        "%% u2477:0-5 %%",
+        "Lyndria: Both.",
+        "",
+        "%% u2478:0-49 %%",
+        "Tevren: Yeah, well, yes. Good point. We should read both.",
+        "",
+        "%% u2479:0-80, u2480:0-96, u2481:0-35, u2482:0-19, u2483:0-29, u2484:0-29, u2485:0-34 %%",
+        "DM: That's what I like to hear, said Hieronymus. You may claim one of these carrels. I'll bring the books over to you. Make yourself comfortable. Remember to wipe your hooves first. And he sets you up with, two books. ((Session timing))"
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: Wait, it doesn't bring us to our homes?",
+          "DM: No, no, no, no. The going home potion? Brings Seeker back to Seeker's Castle, or anybody that's traveling with him.",
+          "Tevren: Tevren just, like, like… Puts his… his hand in his… in his, hand, his head in his hands.",
+          "DM: Why? Isn't that where you wish to go?",
+          "Tevren: No, I'm supposed to be on a spaceship tomorrow, leaving to explore the stars. And the planets…"
+        ],
+        "after": [
+          "Tevren: Yes.",
+          "DM: So… Beyond the Stars, on the spine. It lists the author Floofer Kaploofer of the Floofer Cloud. And… there's an inscription just inside the cover. Stories make worlds. Worlds make stories. And there's a diagram of… Just concentric circles. And the whole thing is decorated with stars that seem to be emitting light. But the pages inside the book are Blank.",
+          "Tevren: Hmm.",
+          "DM: You can ask the librarian about that. But then the second book.",
+          "DM: The Star at the Bottom of the World is by… it lists Uncle Grisco, Disco and Disco and Papa Mole. The Mischief Moles. This is a smaller book, it's kind of muddy, has paw prints on it."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i017",
+      "title": "The inscription and the hole beneath the world",
+      "entities": [
+        {
+          "id": "e037",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e038",
+          "role": "star",
+          "action": "observed"
+        },
+        {
+          "id": "e039",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e040",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e041",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e042",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2487",
+        "endUid": "u2513"
+      },
+      "lines": [
+        "%% u2487:0-35, u2488:0-20, u2489:0-18, u2490:0-21, u2491:0-50, u2492:0-20, u2493:0-20, u2494:0-50, u2495:0-75, u2496:0-40 %%",
+        "DM: So… Beyond the Stars, on the spine. It lists the author Floofer Kaploofer of the Floofer Cloud. And… there's an inscription just inside the cover. Stories make worlds. Worlds make stories. And there's a diagram of… Just concentric circles. And the whole thing is decorated with stars that seem to be emitting light. But the pages inside the book are Blank.",
+        "",
+        "%% u2497:0-4 %%",
+        "Tevren: Hmm.",
+        "",
+        "%% u2498:0-63 %%",
+        "DM: You can ask the librarian about that. But then the second book.",
+        "",
+        "%% u2499:0-82, u2500:0-14, u2501:0-19, u2502:0-65 %%",
+        "DM: The Star at the Bottom of the World is by… it lists Uncle Grisco, Disco and Disco and Papa Mole. The Mischief Moles. This is a smaller book, it's kind of muddy, has paw prints on it.",
+        "",
+        "%% u2503:0-64, u2504:0-108, u2505:0-46, u2506:0-120, u2507:0-40, u2508:0-8, u2509:0-14, u2510:0-62, u2511:0-58, u2512:0-77 %%",
+        "DM: And this one is an account of the adventures of a group of moles out of sheer curiosity, tunneled deep, deep down under the ground, Until their tunnel broke through, a void a star-shaped hole In the bottom of the world. And through it, they saw another world, with enormous objects scattered around, many of which they could not understand. Things that looked like Beads and books flowers bugs. Pencils but far too large to be used by any reasonably sized creature. They realized, as they pushed their way through this hole that they dropped quite a bit of dirt and dust down onto the floor far below.",
+        "",
+        "%% u2513:0-86 %%",
+        "DM: They patched up the hole and returned to tell the story, and recorded it in this book."
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: But I haven't read the book.",
+          "Lyndria: Both.",
+          "Tevren: Yeah, well, yes. Good point. We should read both.",
+          "DM: That's what I like to hear, said Hieronymus. You may claim one of these carrels. I'll bring the books over to you. Make yourself comfortable. Remember to wipe your hooves first. And he sets you up with, two books. So, it's 11.30 now. I feel like we should decide… what you're going to do next. But I'll tell you about the books.",
+          "Tevren: Yes."
+        ],
+        "after": [
+          "Tevren: Meanwhile… hmm…",
+          "Merrin Sweetwater: I am losing steam.",
+          "Lyndria: Yes.",
+          "Tevren: And, like…",
+          "DM: This is, like, important information. But hard to make sense of so far. Beyond the Stars… has… blank pages, but Runa comes over and says, yes, This book. And her glowing antlers cause the pages to glow. And from them emerges the story of Floofer Kaploofer, of the Floofer Cloud."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i018",
+      "title": "The glowing pages and the rhyme",
+      "entities": [
+        {
+          "id": "e037",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e001",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e039",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e043",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e035",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e029",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2519",
+        "endUid": "u2548"
+      },
+      "lines": [
+        "%% u2519:0-37, u2520:0-33, u2521:0-81, u2522:0-24, u2523:0-24, u2524:0-75 %%",
+        "DM: ((Table aside)) Beyond the Stars… has… blank pages, but Runa comes over and says, yes, This book. And her glowing antlers cause the pages to glow. And from them emerges the story of Floofer Kaploofer, of the Floofer Cloud.",
+        "",
+        "%% u2525:0-25, u2526:0-138, u2527:0-74, u2528:0-78, u2529:0-61 %%",
+        "DM: One night, millennia ago, was so excited about bouncing that she could not get to sleep. And one night she bounced so high up that she bounced right through a star and looked through it to see what was on the other side, Beyond the Stars. And later, set those stories down, or perhaps our ancestors did, in this book. Or perhaps her descendants did, in this book, is what I mean.",
+        "",
+        "%% u2530:0-30 %%",
+        "Tevren: And what was Beyond the Stars?",
+        "",
+        "%% u2531:0-31, u2532:0-22, u2533:0-11 %%",
+        "DM: What she saw… is a bit garbled. But there is… a rhyme at the end.",
+        "",
+        "%% u2534:0-36, u2535:0-33, u2536:0-60, u2537:0-28, u2538:0-14, u2539:0-15 %%",
+        "DM: “Ascend in silence through the light. Speak no word till all is bright. In the dark, the Teller sleeps, and in soft light she tells. Your words are hers to keep. And her words becomes spells.”",
+        "",
+        "%% u2540:0-47, u2541:0-31, u2542:0-31, u2543:0-19, u2544:0-41, u2545:0-79 %%",
+        "DM: And Hieronymus says, yes, the rhyme of Floofer! That's what's Beyond the Stars. Make what sense of it you will. But there are many who claim to have spoken with the Teller. Or that she has appeared in their dreams, or… they in hers are… who knows what?",
+        "",
+        "%% u2546:0-25, u2547:0-41, u2548:0-20 %%",
+        "DM: This… Teller, by the way. This is who Peacock should be talking to about the untelling."
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: They patched up the hole and returned to tell the story, and recorded it in this book.",
+          "Tevren: Meanwhile… hmm…",
+          "Merrin Sweetwater: I am losing steam.",
+          "Lyndria: Yes.",
+          "Tevren: And, like…"
+        ],
+        "after": [
+          "Tevren: Hmm… Has anybody drawn pictures of the stars from different places?",
+          "DM: Now, what do you mean by that, says Runa.",
+          "Tevren: I'll just start sketching, like, a star map from… 43, or whatever my Taelgar world is. This, right? And if you go somewhere else, they look different. Like, from a different planet. Or from the other side.",
+          "Wasbeer Pete: What the.",
+          "DM: No, no, no, no, no. It's not like that at all. The stars are always the same here, they turn. And… yours are bunched up, strangely. Stars are supposed to look like this. Here."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i019",
+      "title": "Tevren draws his sky",
+      "entities": [
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e035",
+          "role": "supporting",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u2549",
+        "endUid": "u2585"
+      },
+      "lines": [
+        "%% u2549:0-67 %%",
+        "Tevren: Hmm… Has anybody drawn pictures of the stars from different places?",
+        "",
+        "%% u2550:0-41 %%",
+        "DM: Now, what do you mean by that, says Runa.",
+        "",
+        "%% u2551:0-49, u2552:0-36, u2553:0-63, u2554:0-30, u2555:0-23 %%",
+        "Tevren: I'll just start sketching, like, a star map from… 43, or whatever my Taelgar world is. This, right? And if you go somewhere else, they look different. Like, from a different planet. Or from the other side.",
+        "",
+        "%% u2556:0-9 %%",
+        "Wasbeer Pete: What the.",
+        "",
+        "%% u2557:0-93, u2558:0-37, u2559:0-37, u2560:0-5 %%",
+        "DM: No, no, no, no, no. It's not like that at all. The stars are always the same here, they turn. And… yours are bunched up, strangely. Stars are supposed to look like this. Here.",
+        "",
+        "%% u2561:0-17, u2562:0-15, u2563:0-56, u2564:0-31, u2565:0-44, u2566:0-54, u2567:0-44, u2568:0-53 %%",
+        "DM: Let's go outside. ((Choosing a background)) Yes. Yeah, if you look closely. Says Runa, and you can see… there are stars. Scattered about the sky, but not like in your drawing. Ours are actually star-shaped, and they are, evenly and harmoniously spaced apart, as you can see.",
+        "",
+        "%% u2569:0-32 %%",
+        "Tevren: And there's never any new stars?",
+        "",
+        "%% u2570:0-10 %%",
+        "DM: New stars?",
+        "",
+        "%% u2571:0-19, u2572:0-15, u2573:0-6, u2574:0-5, u2575:0-5 %%",
+        "((Brief interjections))",
+        "",
+        "%% u2576:0-17 %%",
+        "DM: What do you mean?",
+        "",
+        "%% u2577:0-42 %%",
+        "Tevren: There's never any new stars in your world?",
+        "",
+        "%% u2578:0-5 %%",
+        "DM: Stop.",
+        "",
+        "%% u2579:0-24 %%",
+        "Wasbeer Pete: When the seasons change?",
+        "",
+        "%% u2580:0-58, u2581:0-67 %%",
+        "Tevren: No, like… when… Catastrophes happen, and… Heroes are born. And die, Sacrificing themselves to save the world from devastation.",
+        "",
+        "%% u2582:0-55 %%",
+        "Wasbeer Pete: What in the world would that have to do with the stars?",
+        "",
+        "%% u2583:0-94 %%",
+        "DM: And Hieronymus says, haha, yes, yes, I see, of course! The fiction section is just over there!",
+        "",
+        "%% u2584:0-14 %%",
+        "Wasbeer Pete: Oh, ho, movie!",
+        "",
+        "%% u2585:0-3 %%",
+        "Tevren: No…"
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: And what was Beyond the Stars?",
+          "DM: What she saw… is a bit garbled. But there is… a rhyme at the end.",
+          "DM: “Ascend in silence through the light. Speak no word till all is bright. In the dark, the Teller sleeps, and in soft light she tells. Your words are hers to keep. And her words becomes spells.”",
+          "DM: And Hieronymus says, yes, the rhyme of Floofer! That's what's Beyond the Stars. Make what sense of it you will. But there are many who claim to have spoken with the Teller. Or that she has appeared in their dreams, or… they in hers are… who knows what?",
+          "DM: This… Teller, by the way. This is who Peacock should be talking to about the untelling."
+        ],
+        "after": [
+          "Merrin Sweetwater: M…",
+          "Tevren: Wait, has disaster never struck in your world?",
+          "Merrin Sweetwater: Like that, though?",
+          "DM: So… Surely… you know of THE disaster that struck.",
+          "Tevren: What is the day?"
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i020",
+      "title": "The demise of the great ancients",
+      "entities": [
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        }
+      ],
+      "source": {
+        "startUid": "u2587",
+        "endUid": "u2605"
+      },
+      "lines": [
+        "%% u2587:0-46 %%",
+        "Tevren: Wait, has disaster never struck in your world?",
+        "",
+        "%% u2588:0-18 %%",
+        "Merrin Sweetwater: Like that, though?",
+        "",
+        "%% u2589:0-49 %%",
+        "DM: So… Surely… you know of THE disaster that struck.",
+        "",
+        "%% u2590:0-16 %%",
+        "Tevren: What is the day?",
+        "",
+        "%% u2591:0-19 %%",
+        "Wasbeer Pete: That's weird, yeah.",
+        "",
+        "%% u2592:0-92, u2593:0-20, u2594:0-11, u2595:0-58, u2596:0-5 %%",
+        "DM: And Runa gestures all around. You see before you the remnants of what the Mookers once were before the asteroid. We believe that a great stone smashed into the planet of the Mookers. That.",
+        "",
+        "%% u2597:0-19 %%",
+        "Tevren: From another plane.",
+        "",
+        "%% u2598:0-80 %%",
+        "DM: We do not know from whence it came, but it was the demise of the great ancients.",
+        "",
+        "%% u2599:0-20, u2600:0-62, u2601:0-10, u2602:0-21, u2603:0-19 %%",
+        "Tevren: So… so where did it… the physics and metaphysics of your world seems strange to me. Asteroids. Crash between planes. Isn't this obvious?",
+        "",
+        "%% u2604:0-12, u2605:0-13 %%",
+        "DM: Mean planes. How peculiar."
+      ],
+      "reviewContext": {
+        "before": [
+          "Wasbeer Pete: What in the world would that have to do with the stars?",
+          "DM: And Hieronymus says, haha, yes, yes, I see, of course! The fiction section is just over there!",
+          "Wasbeer Pete: Oh, ho, movie!",
+          "Tevren: No…",
+          "Merrin Sweetwater: M…"
+        ],
+        "after": [
+          "DM: Well… Says Hieronymus, would you like to check out these books?",
+          "Tevren: Yes.",
+          "DM: Then perhaps you could do us a favor and see if you can find Peacock and get the unteller, or what was it called? On Untelling back for us.",
+          "Tevren: Yeah, we really need to get… home.",
+          "DM: Hmm… Hello."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i021",
+      "title": "A favor for Hieronymus",
+      "entities": [
+        {
+          "id": "e035",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e037",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e038",
+          "role": "supporting",
+          "action": "interacted"
+        },
+        {
+          "id": "e029",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e034",
+          "role": "supporting",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2606",
+        "endUid": "u2610"
+      },
+      "lines": [
+        "%% u2606:0-63 %%",
+        "DM: Well… Says Hieronymus, would you like to check out these books?",
+        "",
+        "%% u2607:0-4 %%",
+        "Tevren: Yes.",
+        "",
+        "%% u2608:0-68, u2609:0-58, u2610:0-12 %%",
+        "DM: Then perhaps you could do us a favor and see if you can find Peacock and get the unteller, or what was it called? On Untelling back for us."
+      ],
+      "reviewContext": {
+        "before": [
+          "DM: And Runa gestures all around. You see before you the remnants of what the Mookers once were before the asteroid. We believe that a great stone smashed into the planet of the Mookers. That.",
+          "Tevren: From another plane.",
+          "DM: We do not know from whence it came, but it was the demise of the great ancients.",
+          "Tevren: So… so where did it… the physics and metaphysics of your world seems strange to me. Asteroids. Crash between planes. Isn't this obvious?",
+          "DM: Mean planes. How peculiar."
+        ],
+        "after": [
+          "Tevren: Yeah, we really need to get… home.",
+          "DM: Hmm… Hello.",
+          "Tevren: Can you get us home?",
+          "DM: In.",
+          "DM: Beyond the Stars… the inscription there… stories make worlds, and worlds make stories. It has led some Mookers to speculate that… there's more to the story of this Floofer Kaploofer, that… Perhaps the Teller that she encountered has some power to shape the stories that make the worlds."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i022",
+      "title": "Can the Teller get them home?",
+      "entities": [
+        {
+          "id": "e043",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e037",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e039",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2611",
+        "endUid": "u2634"
+      },
+      "lines": [
+        "%% u2611:0-34 %%",
+        "Tevren: Yeah, we really need to get… home.",
+        "",
+        "%% u2612:0-11 %%",
+        "DM: Hmm… Hello.",
+        "",
+        "%% u2613:0-20 %%",
+        "Tevren: Can you get us home?",
+        "",
+        "%% u2614:0-3 %%",
+        "DM: In.",
+        "",
+        "%% u2615:0-40, u2616:0-45, u2617:0-37, u2618:0-58, u2619:0-25, u2620:0-21, u2621:0-15, u2622:0-42 %%",
+        "DM: Beyond the Stars… the inscription there… stories make worlds, and worlds make stories. It has led some Mookers to speculate that… there's more to the story of this Floofer Kaploofer, that… Perhaps the Teller that she encountered has some power to shape the stories that make the worlds.",
+        "",
+        "%% u2623:0-92 %%",
+        "Merrin Sweetwater: So we could tell a story where we're home, and then we'd be home. That sounds very familiar.",
+        "",
+        "%% u2624:0-36 %%",
+        "Tevren: Fairway, that's how the world works.",
+        "",
+        "%% u2625:0-19 %%",
+        "DM: This I do not know.",
+        "",
+        "%% u2626:0-35 %%",
+        "Merrin Sweetwater: That's totally how the world works.",
+        "",
+        "%% u2627:0-31, u2628:0-12 %%",
+        "DM: You'll have to find the Teller and ask her.",
+        "",
+        "%% u2629:0-11 %%",
+        "Tevren: The Teller?",
+        "",
+        "%% u2630:0-37, u2631:0-39 %%",
+        "DM: Somewhere out there Beyond the Stars. Or so Floofer Kaploofer seems to claim.",
+        "",
+        "%% u2632:0-35, u2633:0-29 %%",
+        "Tevren: Okay, so let's go Beyond the Stars. That can't be that difficult.",
+        "",
+        "%% u2634:0-78 %%",
+        "Wasbeer Pete: I mean, not any more difficult than anything else that's happened here so far."
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: So… so where did it… the physics and metaphysics of your world seems strange to me. Asteroids. Crash between planes. Isn't this obvious?",
+          "DM: Mean planes. How peculiar.",
+          "DM: Well… Says Hieronymus, would you like to check out these books?",
+          "Tevren: Yes.",
+          "DM: Then perhaps you could do us a favor and see if you can find Peacock and get the unteller, or what was it called? On Untelling back for us."
+        ],
+        "after": [
+          "DM: We've been…",
+          "Tevren: Got a junk heap. We've got a flying excavator. We've got… know how.",
+          "DM: Well, if you ask me, the mechanicals, Who've been doing their project, for centuries are not so well equipped to reach the stars. They think that by passing through the stars, they can untell the story of the asteroid, and then in that way somehow, reawaken, or maybe become These enormous ancient Mookers? I guess they want to be gigantic. I don't know why. At any rate, They've got in there… A horrendous shed over there, a craft. My guess is that it's… No more able to reach the stars than that ridiculous excavator.",
+          "DM: Now… Our friend Seeker. He's got a ship that might just be able to do it.",
+          "Merrin Sweetwater: So we go to Seeker's Castle, use the going home potion to Seeker to make Seeker appear, borrow Seeker's ship. Or convince Seeker to give us, or something like that. Fly to the stars, find the… teller. Tell a story about actually going home, and then maybe we can get home in time for my daughter's wedding."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i023",
+      "title": "Two ships and the story of the asteroid",
+      "entities": [
+        {
+          "id": "e007",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e031",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e044",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e005",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e002",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e033",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e043",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e045",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2636",
+        "endUid": "u2656"
+      },
+      "lines": [
+        "%% u2636:0-16, u2637:0-29, u2638:0-20 %%",
+        "Tevren: Got a junk heap. We've got a flying excavator. We've got… know how.",
+        "",
+        "%% u2639:0-85, u2640:0-55, u2641:0-99, u2642:0-66, u2643:0-51, u2644:0-64, u2645:0-8, u2646:0-86 %%",
+        "DM: Well, if you ask me, the mechanicals, Who've been doing their project, for centuries are not so well equipped to reach the stars. They think that by passing through the stars, they can untell the story of the asteroid, and then in that way somehow, reawaken, or maybe become These enormous ancient Mookers? I guess they want to be gigantic. I don't know why. At any rate, They've got in there… A horrendous shed over there, a craft. My guess is that it's… No more able to reach the stars than that ridiculous excavator.",
+        "",
+        "%% u2647:0-23, u2648:0-16, u2649:0-33 %%",
+        "DM: Now… Our friend Seeker. He's got a ship that might just be able to do it.",
+        "",
+        "%% u2650:0-109, u2651:0-82, u2652:0-87, u2653:0-26 %%",
+        "Merrin Sweetwater: So we go to Seeker's Castle, use the going home potion to Seeker to make Seeker appear, borrow Seeker's ship. Or convince Seeker to give us, or something like that. Fly to the stars, find the… teller. Tell a story about actually going home, and then maybe we can get home in time for my daughter's wedding.",
+        "",
+        "%% u2654:0-7 %%",
+        "Tevren: Clever.",
+        "",
+        "%% u2655:0-5, u2656:0-10 %%",
+        "DM: Plan. Session 4."
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: The Teller?",
+          "DM: Somewhere out there Beyond the Stars. Or so Floofer Kaploofer seems to claim.",
+          "Tevren: Okay, so let's go Beyond the Stars. That can't be that difficult.",
+          "Wasbeer Pete: I mean, not any more difficult than anything else that's happened here so far.",
+          "DM: We've been…"
+        ],
+        "after": [
+          "Wasbeer Pete: Good.",
+          "Tevren: Has, like, a plan.",
+          "Wasbeer Pete: Yeah, we… we do the one crazy thing after another, and then someone says, you're home, and we're home.",
+          "Tevren: Yeah, we just have to get through the stars, that's easy. I mean, not easy.",
+          "DM: I mean… there they are, Runa points with an antler."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i024",
+      "title": "Wasbeer tries to reach the stars",
+      "entities": [
+        {
+          "id": "e001",
+          "role": "star",
+          "action": "interacted"
+        },
+        {
+          "id": "e043",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e046",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e006",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2660",
+        "endUid": "u2679"
+      },
+      "lines": [
+        "%% u2660:0-75 %%",
+        "Tevren: Yeah, we just have to get through the stars, that's easy. I mean, not easy.",
+        "",
+        "%% u2661:0-51 %%",
+        "DM: I mean… there they are, Runa points with an antler.",
+        "",
+        "%% u2662:0-37 %%",
+        "Wasbeer Pete: Wasbeer jumps as high as he can jump.",
+        "",
+        "%% u2663:0-35 %%",
+        "Tevren: No, no, no, you need a rocket ship.",
+        "",
+        "%% u2664:0-4, u2665:0-5 %%",
+        "Wasbeer Pete: Hmm. Nice.",
+        "",
+        "%% u2666:0-29, u2667:0-29, u2668:0-71 %%",
+        "DM: You are a bit like a floofer. Floofers can boing very high. But you not quite so high. Perhaps they could teach you a trick or two.",
+        "",
+        "%% u2669:0-45 %%",
+        "Wasbeer Pete: Well, give me your words, and we'll find out.",
+        "",
+        "%% u2670:0-12 %%",
+        "DM: What's that?",
+        "",
+        "%% u2671:0-46 %%",
+        "Wasbeer Pete: I think I misunderstood your story. Nevermind.",
+        "",
+        "%% u2672:0-23 %%",
+        "DM: Oh, I'm not the Teller.",
+        "",
+        "%% u2673:0-64 %%",
+        "Tevren: The Teller's outside, the stars. The Teller is Beyond the Stars.",
+        "",
+        "%% u2674:0-5 %%",
+        "Merrin Sweetwater: Yeah.",
+        "",
+        "%% u2675:0-12, u2676:0-30, u2677:0-37, u2678:0-48, u2679:0-150 %%",
+        "DM: That's true. Or so it seems to be the case. The Floofers may know a thing or two. If you could get to the Floofer cloud, Although… the most straightforward way to get there would be to simply use Floofer Cloud Potion. Surely there was one of those in that chest, but it's gone now."
+      ],
+      "reviewContext": {
+        "before": [
+          "Tevren: Clever.",
+          "DM: Plan. Session 4.",
+          "Wasbeer Pete: Good.",
+          "Tevren: Has, like, a plan.",
+          "Wasbeer Pete: Yeah, we… we do the one crazy thing after another, and then someone says, you're home, and we're home."
+        ],
+        "after": [
+          "Wasbeer Pete: Alright, alright, so regroup. What's… what's our overall plan, and what's our next step here?",
+          "DM: I think the next step is just you're gonna… you're gonna take the going home potion, and talk to Seeker about everything that's happened, and figure out what to do next.",
+          "Tevren: To go to Seeker.",
+          "Merrin Sweetwater: Yes.",
+          "Tevren: This is where…"
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    },
+    {
+      "id": "i025",
+      "title": "Bargaining with Seeker",
+      "entities": [
+        {
+          "id": "e005",
+          "role": "star",
+          "action": "mentioned"
+        },
+        {
+          "id": "e044",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e033",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e043",
+          "role": "supporting",
+          "action": "mentioned"
+        },
+        {
+          "id": "e047",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e006",
+          "role": "cameo",
+          "action": "mentioned"
+        },
+        {
+          "id": "e029",
+          "role": "cameo",
+          "action": "mentioned"
+        }
+      ],
+      "source": {
+        "startUid": "u2680",
+        "endUid": "u2709"
+      },
+      "lines": [
+        "%% u2680:0-93 %%",
+        "Wasbeer Pete: Alright, alright, so regroup. What's… what's our overall plan, and what's our next step here?",
+        "",
+        "%% u2681:0-169 %%",
+        "DM: I think the next step is just you're gonna… you're gonna take the going home potion, and talk to Seeker about everything that's happened, and figure out what to do next.",
+        "",
+        "%% u2682:0-16 %%",
+        "Tevren: To go to Seeker.",
+        "",
+        "%% u2683:0-4 %%",
+        "Merrin Sweetwater: Yes.",
+        "",
+        "%% u2684:0-14 %%",
+        "Tevren: This is where…",
+        "",
+        "%% u2685:0-7 %%",
+        "DM: I mean…",
+        "",
+        "%% u2686:0-26 %%",
+        "Tevren: Let's go bother the dwarf.",
+        "",
+        "%% u2687:0-4 %%",
+        "Merrin Sweetwater: Yes.",
+        "",
+        "%% u2688:0-5 %%",
+        "Wasbeer Pete: Good.",
+        "",
+        "%% u2689:0-81 %%",
+        "Tevren: And… if he has a ship that takes us Beyond the Stars, We barter… Buy or steal it.",
+        "",
+        "%% u2690:0-4 %%",
+        "Merrin Sweetwater: Yep.",
+        "",
+        "%% u2691:0-5 %%",
+        "Wasbeer Pete: Good?",
+        "",
+        "%% u2692:0-28, u2693:0-43, u2694:0-31, u2695:0-8 %%",
+        "Tevren: And then we find the Teller. And Merrin's magical story about the world will turn to be magically true. Somehow.",
+        "",
+        "%% u2696:0-23, u2697:0-4, u2698:0-108 %%",
+        "DM: It's as simple as that. Yep. Normally, Seeker's not much for bargaining, but… you know… his potion closet is… Been totally ransacked, so…",
+        "",
+        "%% u2699:0-5 %%",
+        "Merrin Sweetwater: Yeah.",
+        "",
+        "%% u2700:0-45 %%",
+        "DM: Maybe there's something you could do for him.",
+        "",
+        "%% u2701:0-61 %%",
+        "Wasbeer Pete: Do we need to restock on potions in order to barter with him?",
+        "",
+        "%% u2702:0-9, u2703:0-39, u2704:0-44, u2705:0-28, u2706:0-51, u2707:0-11, u2708:0-16, u2709:0-67 %%",
+        "DM: Not sure. You could talk to Other Mouse about it. But if Peacock really has taken all of them. Might need to get them back. Well, you can talk to Seeker about it and find out. ((Closing remarks))"
+      ],
+      "reviewContext": {
+        "before": [
+          "Wasbeer Pete: I think I misunderstood your story. Nevermind.",
+          "DM: Oh, I'm not the Teller.",
+          "Tevren: The Teller's outside, the stars. The Teller is Beyond the Stars.",
+          "Merrin Sweetwater: Yeah.",
+          "DM: That's true. Or so it seems to be the case. The Floofers may know a thing or two. If you could get to the Floofer cloud, Although… the most straightforward way to get there would be to simply use Floofer Cloud Potion. Surely there was one of those in that chest, but it's gone now."
+        ],
+        "after": [
+          "Merrin Sweetwater: Yeah, that was fun. The, the, the Mookball was…",
+          "Wasbeer Pete: Mookball is amazing.",
+          "DM: Bizarre. The dynamics of the game worked out better than I expected.",
+          "Merrin Sweetwater: Yeah, it was crazy.",
+          "DM: Glad we figured out a way to play. Yeah."
+        ]
+      },
+      "review": {
+        "confidence": "high",
+        "status": "automatedReviewed"
+      }
+    }
+  ]
+}

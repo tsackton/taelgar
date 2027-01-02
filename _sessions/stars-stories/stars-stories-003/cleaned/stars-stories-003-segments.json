@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1-transcript-segments-draft",
+  "provenance": {
+    "sessionId": "stars-stories-003",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-session.yaml",
+    "sessionYamlSha256": "f17e3191960c157cf94488e8ddc11ed3c5a0e05ad0b00cc66fcd0606dba663c3",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-transcript.md",
+    "transcriptSha256": "5e8aa72a9583af8cba1e8731f4aecb5ab5dddfadfbcb711f5b79548131be7660"
+  },
+  "segments": [
+    {
+      "id": "s001",
+      "source": {
+        "startUid": "u0001",
+        "endUid": "u0022"
+      },
+      "category": "table_talk"
+    },
+    {
+      "id": "s002",
+      "source": {
+        "startUid": "u0023",
+        "endUid": "u0048"
+      },
+      "category": "session_framing"
+    },
+    {
+      "id": "s003",
+      "source": {
+        "startUid": "u0049",
+        "endUid": "u1203"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s004",
+      "source": {
+        "startUid": "u1204",
+        "endUid": "u1269"
+      },
+      "category": "table_talk"
+    },
+    {
+      "id": "s005",
+      "source": {
+        "startUid": "u1270",
+        "endUid": "u1398"
+      },
+      "category": "gameplay"
+    },
+    {
+      "id": "s006",
+      "source": {
+        "startUid": "u1399",
+        "endUid": "u2138"
+      },
+      "category": "combat",
+      "note": "The table commits to initiative for the obstacle race. Setup spells precede the horn. Runa calls the second win before the fog clears."
+    },
+    {
+      "id": "s007",
+      "source": {
+        "startUid": "u2139",
+        "endUid": "u2709"
+      },
+      "category": "gameplay",
+      "note": "The final reply about Seeker shares a turn with the first closing remarks."
+    },
+    {
+      "id": "s008",
+      "source": {
+        "startUid": "u2710",
+        "endUid": "u2734"
+      },
+      "category": "table_talk"
+    }
+  ]
+}

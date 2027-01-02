@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.1-environment-observations",
+  "provenance": {
+    "sessionId": "stars-stories-003",
+    "sessionYaml": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-session.yaml",
+    "sessionYamlSha256": "f17e3191960c157cf94488e8ddc11ed3c5a0e05ad0b00cc66fcd0606dba663c3",
+    "transcriptPath": "_sessions/stars-stories/stars-stories-003/cleaned/stars-stories-003-transcript.md",
+    "transcriptSha256": "5e8aa72a9583af8cba1e8731f4aecb5ab5dddfadfbcb711f5b79548131be7660"
+  },
+  "observations": [
+    {
+      "id": "e01",
+      "place": "Mookball field, Planet of the Mookers",
+      "basis": "observed",
+      "kind": "biome",
+      "description": "Soft red moss covers the ground. The living moss holds enough moisture to keep fire from spreading. Flowers grow on the field, with trees and shrubs nearby.",
+      "evidence": [
+        {
+          "startUid": "u0028",
+          "endUid": "u0033",
+          "quote": "Last session, you landed here on the planet of the Mookers, with its soft red moss, climbed… to the top of the hill known as the Hip of the World, and spoke with Runa paleo leader. And together, you watched the forest rise from this little planet high above. The forest you'd been at previously, with its little islands and castles and mountains, one of them sparkling."
+        },
+        {
+          "startUid": "u0082",
+          "endUid": "u0086",
+          "quote": "Slightly patting himself on the back. His bluebird is, like, fluttering around, like, chirping happily at the… at the big success of the… of the previous, run. No boots or anything, his feet are sort of squished and… squished in the mud and the dirt, and have a little bit of red stuff stuck all… stuck all over them."
+        },
+        {
+          "startUid": "u0091",
+          "endUid": "u0094",
+          "quote": "A little waistcoat. And he's let his pipe in, one hand go out as he examines the flower that he used to wave in the ship that he kept tucked in his belt afterwards, and now has begun eating it and picking other flowers off of the field for snacks. And… and is trying to get the other people in the party to realize that the ground is food, but there's not, I think, really other takers on that one. And he's… he's generally, like, he's enjoying the game, he's not… he's not really, like, a hyped-up-for-the-game sort of person, but he's having a good time with it. This is all, like, in good fun. Like, this is a person, you know, used to playing raccoon ball with his kids regularly, so this is…"
+        },
+        {
+          "startUid": "u0245",
+          "endUid": "u0247",
+          "quote": "Mooks eat. They're, they are… Herbivores. There are trees and shrubs around."
+        },
+        {
+          "startUid": "u0546",
+          "endUid": "u0549",
+          "quote": "No, no, no, I'm not gonna burn them, just the ground far ahead of them. That seems okay, right? Is this… I'm gonna test, is this stuff flammable? I just do a little test in a small area. But, like, moss on the ground is it flammable?"
+        },
+        {
+          "startUid": "u0550",
+          "endUid": "u0550",
+          "quote": "I mean, it doesn't, like… the fire doesn't spread because it's living moss, so it's got moisture in it, but it'll burn, yeah, with enough heat."
+        },
+        {
+          "startUid": "u2262",
+          "endUid": "u2266",
+          "quote": "You do see, in the muddy moss around the area where Lunk was sleeping, and the trunk had previously been some footprints. They are strange footprints. They appear to have… 3 toes, and they're… they're quite large. What would have 3 toes?"
+        }
+      ],
+      "review": "proposed"
+    }
+  ]
+}
