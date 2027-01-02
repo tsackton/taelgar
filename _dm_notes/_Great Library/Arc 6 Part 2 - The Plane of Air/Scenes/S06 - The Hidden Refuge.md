@@ -10,35 +10,20 @@ Places without winds are probably also weird and eerie for djinn. It is probably
 
 ## Finding the Lake
 
-The party has two obvious routes to the lake. From the Inn, they can ask the eagles to follow the compass direction that the swans were observed going. 
+The party has two obvious routes to the lake. From the Inn, they can ask the eagles to follow the compass direction that the swans were observed going. This will take them to the lake, though again the eagles may not be willing to cross over the quiet place. 
 
-
----
-
-
+From the cloud shepherdess, they can learn the name of the lake and rough directions to Tal Nishir. We still need to figure out why the cloud shepherdess would know the women fled here, but we'll develop that in [[S04A - The Cloud Shepherdess]]. 
 
 ## Approaching the lake
 
-The great currents divide around the lake and rejoin on the far side. No one comes here by accident. The eagles have to leave the currents and fly the whole way under their own power.
-
-- **From the [[S04B - The Inn at the Crossing of the Winds|Crossing]].** Follow the swans’ flight, arrow-straight across the currents. The regulars say there’s nothing out that way, unless you believe the stories about the lake.
-- **From [[S04A - The Cloud Shepherdess|Marjani’s pasture]].** Nazeleen sent Marjani word from the lake. If she trusts the Tempests, Marjani can tell them how to find it.
+This should feel weird. A very very still, almost silent approach. 
 
 ## Set the scene
 
-- **At a distance.** Sky above, sky below. A dark line of ripples spreads across the sky beneath the eagles.
-- **Closer.** A vast, shallow lake hanging in midair. Between gusts the water reflects the sky so perfectly the far shore seems to float.
-- **Little wooded islands.** Long grass, banks of golden reeds. Willow branches trail in the water.
-- **Among the reeds.** Two white swans. A thin silver line along the edge of Shourana’s wings. A fleck of gold beside Nazeleen’s left eye.
+- **At a distance.** Sky above, sky below. From a distance the lake is almost hard to see, it is just a thin dark line. 
+- **Closer.** A vast, shallow lake hanging in midair. The water is utterly, completely still, and reflects the sky so perfectly the far shore seems to float.
+- **Among the reeds.** Two white swans. 
 
-## The winds of the lake
+## The Swans
 
-**No wind comes here from outside. No wind ever leaves.** Breezes rise off the water, stir the reeds and die away over the lake. Little squalls race from island to island. Occasionally a thunderstorm blows up.
-
-- **For a djinn.** Ordinarily the winds bring a thousand faint impressions of the world beyond sight. Here, even in a gale, a djinn can feel entirely alone.
-- **News.** No scent, rumor or trace of the women reaches Azravan on the wind. Ordinary news travels only with the few visitors who make the crossing.
-- **Stories at the Crossing.** Djinn who came here to disappear. Travelers who returned centuries later astonished at how much the world had changed.
-
-> [!question]- Still open
-> - Did Nazeleen send a bird from the lake to carry her message to Marjani?
-> - Does the isolation ease Shourana’s pain now that the Brittle Wind is gone?
+**this needs some thought to consider how to play out the encounter with the swans. and how things move forward to the wind collector giant**
